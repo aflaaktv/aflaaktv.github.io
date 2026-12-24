@@ -30,14 +30,14 @@ const map = new maplibregl.Map({
 map.scrollZoom.setWheelZoomRate(1 / 300);
 let flying = false, active = -1, topic = '', timer = 0, playing = false, wide = !!maplibregl.flat;
 // If the globe never gets going, or its graphics stop for good, start again with the flat map.
-const swap = () => { if (!wide || !maplibregl.flat) location.replace(`${location.pathname}?flat${location.hash}`); };
+const swap = () => location.replace(`${location.pathname}?flat${location.hash}`);
 if (!maplibregl.flat) { const t = setTimeout(swap, 25000); let dead = 0; map.once('load', () => clearTimeout(t)); map.on('webglcontextlost', () => { dead = setTimeout(swap, 6000); }); map.on('webglcontextrestored', () => clearTimeout(dead)); } else $('[data-act=globe]').hidden = true;
 const fly = (o) => { flying = true; map.setMaxZoom(15.4); map.flyTo({ curve: 1.5, speed: 1.1, maxDuration: 5200, ...o }); map.once('moveend', () => { flying = false; }); };
 map.on('move', () => { if (!flying) { const c = map.getCenter(); map.setMaxZoom(Math.max(reach([c.lng, c.lat]), map.getZoom())); } });
 
 /* names of countries, written by the browser in the visitor's language and drawn once each */
 map.on('load', () => {
-  box.classList.add('ready'); $('.world')?.remove(); $('.mapload').remove(); app.removeAttribute('aria-busy');
+  box.classList.add('ready'); setTimeout(() => $('.world')?.remove(), 700); $('.mapload').remove(); app.removeAttribute('aria-busy');
   let names; try { names = new Intl.DisplayNames([lang], { type: 'region' }); } catch { return; }
   const font = getComputedStyle(app).fontFamily, feats = [];
   for (const row of data.lands.split(' ')) {
