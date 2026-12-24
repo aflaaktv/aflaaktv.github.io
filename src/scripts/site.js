@@ -9,7 +9,7 @@ function player() {
   const h = $('.hero[data-id]'); if (!h || globalThis.AFLAAK_PREVIEW) return;
   const w = document.createElement('div'), f = document.createElement('iframe'), l = document.documentElement.lang; w.className = 'screen'; w.append(f);
   f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = document.title;
-  const play = (at = 0) => { f.src = `https://www.youtube-nocookie.com/embed/${h.dataset.id}?autoplay=1&start=${at}&hl=${l}&cc_lang_pref=${l}`; if (!w.isConnected) h.append(w); h.classList.add('playing'); h.scrollIntoView({ behavior: 'smooth' }); };
+  const play = (at = 0) => { const n = $('#hint'); if (n) n.hidden = true; f.src = `https://www.youtube-nocookie.com/embed/${h.dataset.id}?autoplay=1&start=${at}&hl=${l}&cc_lang_pref=${l}`; if (!w.isConnected) h.append(w); h.classList.add('playing'); h.scrollIntoView({ behavior: 'smooth' }); };
   $('.play', h).addEventListener('click', (e) => { e.preventDefault(); play(); });
   $$('[data-at]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); play(+a.dataset.at); }));
 }
@@ -77,7 +77,7 @@ export function init() {
   stage(); halls(); $$('.sky').forEach(skyMachine); player(); quiz(); search(lang); comments(api, lang); visits(api, lang, path);
   const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); } }
   const nf = $('#nf'); if (nf) { const m = JSON.parse(nf.dataset.t), g = location.pathname.split('/')[1], k = m[g] ? g : store.get('lang') || wanted((x) => m[x]); if (m[k]) { nf.textContent = m[k][0]; $('#nfh').textContent = m[k][1]; $('#nfh').href = m[k][2]; } }
-  const h = $('#hint'), hs = $('#hints'); if (h && hs && !sl && !store.get('lang') && !store.get('nohint')) { const m = JSON.parse(hs.textContent), k = wanted((x) => x === lang || m[x]); if (k && k !== lang) { const a = $('a', h); a.textContent = m[k][0]; a.href = m[k][1]; a.lang = k; a.onclick = () => store.set('lang', k); $('button', h).onclick = () => { h.hidden = true; store.set('nohint', 1); }; h.hidden = false; } }
+  const h = $('#hint'), hs = $('#hints'); if (h && hs && !sl && !store.get('lang') && !store.get('nohint')) { const m = JSON.parse(hs.textContent), k = wanted((x) => x === lang || m[x]); if (k && k !== lang) { const a = $('a', h); a.textContent = m[k][0]; a.href = m[k][1]; a.lang = k; a.onclick = () => store.set('lang', k); $('button', h).onclick = () => { h.hidden = true; store.set('nohint', 1); }; h.hidden = false; addEventListener('scroll', () => { if (scrollY > innerHeight * 0.6) h.hidden = true; }, { passive: true }); } }
 }
 grow();
 if (!globalThis.AFLAAK_PREVIEW) init();
