@@ -28,8 +28,10 @@ export function text(v, lang) {
   const same = lang !== 'en' && y.p && y.p.slice(0, 60) === en.p?.slice(0, 60);
   const paras = (y.p ?? '').split('\n').slice(...(pick[v.id] ?? [0])).filter((p) => p.length > 24 && !credit.test(p));
   const chapters = (y.c || '').split('\n').filter(Boolean).map((c) => { const [, t, l] = c.match(/^(\d+:\d\d)\s+(.*)$/) ?? []; return t && { at: t.split(':').reduce((a, b) => a * 60 + +b, 0), t: t.replace(/^0(\d)/, '$1'), label: l }; }).filter(Boolean).map((c, i) => (add?.c ? { ...c, label: add.c[i] } : c));
+  const fr = (t) => (lang === 'fr' ? t?.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : t);
   const title = own?.title ?? (add?.t || clean(same && y.t === en.t ? v.en.title : y.t || v.en.title));
-  return { title, dek: own?.dek ?? add?.d ?? (same ? '' : paras[0]?.length < 90 && paras[1] ? paras.splice(0, 2).join(' ') : paras.shift() ?? ''), paras: same || add ? [] : paras, chapters, full: !!own, untranslated: !own && !add && (same || !y.p) };
+  const dek = own?.dek ?? add?.d ?? (same ? '' : paras[0]?.length < 90 && paras[1] ? paras.splice(0, 2).join(' ') : paras.shift() ?? '');
+  return { title: fr(title), dek: fr(dek), paras: same || add ? [] : paras.map(fr), chapters, full: !!own, untranslated: !own && !add && (same || !y.p) };
 }
 export const abs = (lang, path) => site + href(lang, path);
 export const thumb = (v, q = 'maxresdefault') => `https://i.ytimg.com/vi/${v.id}/${v.kind === 'film' ? q : 'hq720'}.jpg`;
