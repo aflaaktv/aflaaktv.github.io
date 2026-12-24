@@ -87,7 +87,7 @@ function card(i) {
   const it = items[i], a = sheet.querySelector('a'), im = sheet.querySelector('img'); a.href = it.u; im.src = `/photo/${it.pic}-800.webp`; im.style.objectPosition = it.at; sheet.querySelector('small').textContent = `${it.k} · ${it.y}`; const s = sheet.querySelector('strong'); s.textContent = it.t; s.lang = it.l; sheet.querySelector('span').textContent = it.v;
   const c = cards[i], r = c.getBoundingClientRect(), q = strip.getBoundingClientRect(); strip.scrollBy({ left: r.left + r.width / 2 - q.left - q.width / 2, behavior: calm ? 'auto' : 'smooth' }); arrange(true);
 }
-function select(i, o = {}) { const it = items[i], c = [it.p[1], it.p[0]], r = reach(c); card(i); history.replaceState(null, '', '#' + it.id); fly({ center: c, zoom: r > 14 ? 13.7 : r > 9 ? 8.6 : 4.6, offset: small ? [0, -60] : [rtl ? -150 : 150, -40], ...o }); }
+function select(i, o = {}) { const it = items[i], c = [it.p[1], it.p[0]], r = reach(c); card(i); history.replaceState(null, '', '#at-' + it.id); fly({ center: c, zoom: r > 14 ? 13.7 : r > 9 ? 8.6 : 4.6, offset: small ? [0, -60] : [rtl ? -150 : 150, -40], ...o }); }
 const shown = () => items.map((_, k) => k).filter((k) => !topic || items[k].topic === topic);
 const step = (d) => { const l = shown(), k = l.indexOf(active); select(l[k < 0 ? (d > 0 ? 0 : l.length - 1) : (k + d + l.length) % l.length]); };
 cards.forEach((c, k) => (c.onclick = () => { stop(); select(k); }));
@@ -105,6 +105,6 @@ $('[data-act=world]').onclick = () => { stop(); card(-1); fly({ ...HOME(), ...(w
 const flat = () => Math.max(0.4, Math.log2(box.clientWidth / 512));
 $('[data-act=globe]').onclick = (e) => { wide = !wide; map.setProjection({ type: wide ? 'mercator' : 'globe' }); e.currentTarget.setAttribute('aria-pressed', !wide); if (map.getZoom() < 4) fly({ ...HOME(), zoom: wide ? flat() : fit() }); };
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && !sheet.hidden && !document.querySelector('dialog[open]')) card(-1); });
-const open = () => { const k = items.findIndex((i) => '#' + i.id === decodeURIComponent(location.hash)); if (k >= 0) select(k); return k >= 0; };
+const open = () => { const k = items.findIndex((i) => '#at-' + i.id === decodeURIComponent(location.hash)); if (k >= 0) select(k); return k >= 0; };
 map.once('load', () => { if (!open() && !calm) { map.jumpTo({ center: [-40, 10], zoom: fit() - 0.5 }); fly({ ...HOME(), duration: 2600, curve: 1 }); } }); addEventListener('hashchange', open);
 
