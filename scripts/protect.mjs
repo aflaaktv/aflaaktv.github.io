@@ -11,7 +11,7 @@ for (const f of walk('dist').filter((f) => f.endsWith('.html') && !/\/google[0-9
   const h = fs.readFileSync(f, 'utf8'), hashes = new Set();
   if (/\son[a-z]+=/i.test(h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/>[^<]*</g, '><').replace(/"[^"]*"/g, '""'))) throw new Error(`${f}: an event written inside the page would be blocked`);
   for (const [, a, code] of h.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)) if (code && !/\ssrc=/.test(a) && runs.test((a.match(/type="([^"]*)"/) ?? [, ''])[1])) hashes.add(`'sha256-${createHash('sha256').update(code).digest('base64')}'`);
-  const csp = ["default-src 'none'", `script-src 'self' 'inline-speculation-rules'${[...hashes].map((x) => ' ' + x).join('')}`, "style-src 'self' 'unsafe-inline'", "img-src 'self' data:", "font-src 'self'", `connect-src 'self'${service}`, 'frame-src https://www.youtube-nocookie.com', "manifest-src 'self'", "base-uri 'none'", "form-action 'self'", 'upgrade-insecure-requests'].join('; ');
+  const csp = ["default-src 'none'", `script-src 'self' 'inline-speculation-rules'${[...hashes].map((x) => ' ' + x).join('')}`, "style-src 'self' 'unsafe-inline'", "img-src 'self' data:", ...(h.includes('id="mapdata"') ? ["worker-src 'self'"] : []), "font-src 'self'", `connect-src 'self'${service}`, 'frame-src https://www.youtube-nocookie.com', "manifest-src 'self'", "base-uri 'none'", "form-action 'self'", 'upgrade-insecure-requests'].join('; ');
   if (!h.includes('<meta charset="utf-8">')) throw new Error(`${f}: no charset line to put the policy after`);
   fs.writeFileSync(f, h.replace('<meta charset="utf-8">', `<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${csp}"><meta name="referrer" content="strict-origin-when-cross-origin">`)); n++;
 }
