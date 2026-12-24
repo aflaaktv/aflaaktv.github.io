@@ -1,10 +1,11 @@
 /**
  * AFLAAK: comments and visits for aflaak.tv. Runs free inside your own Google Sheet.
- * Tabs: "تعليقات" (comments), "زيارات" (visits), "التقرير" (daily report).
+ * Tabs: "تعليقات" (comments), "زيارات" (visits), "يوتيوب" (daily counts of the channel), "التقرير" (daily report).
+ * From YouTube it only reads the public counts of the channel and its videos. It cannot change anything there.
  * A comment appears on the site only after you choose "نشر" in its row.
  * No name, address or device number of a visitor is stored: only page, language, country (from the time zone), seconds and scroll depth.
  */
-var C = 'تعليقات', V = 'زيارات', R = 'التقرير', TZ = 'Asia/Kuwait', SITE = 'https://aflaak.tv/';
+var C = 'تعليقات', V = 'زيارات', R = 'التقرير', Y = 'يوتيوب', TZ = 'Asia/Kuwait', CHANNEL = 'UCgn9NwtTEC6k4pp_IecmxgQ';
 
 /** Run this once: makes the tabs and the daily report trigger. */
 function setup() {
@@ -14,6 +15,7 @@ function setup() {
   var c = ss.getSheetByName(C);
   c.getRange('F2:F').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['انتظار', 'نشر', 'رفض'], true).build());
   tab_(ss, V, ['الوقت', 'الصفحة', 'اللغة', 'الدولة', 'من أين', 'ثوانٍ', 'نسبة القراءة', 'جوال']);
+  tab_(ss, Y, ['اليوم', 'المعرّف', 'العنوان', 'المشاهدات', 'الإعجابات', 'التعليقات']);
   tab_(ss, R, ['']);
   var has = ScriptApp.getProjectTriggers().some(function (t) { return t.getHandlerFunction() === 'daily'; });
   if (!has) ScriptApp.newTrigger('daily').timeBased().everyDays(1).atHour(7).inTimezone(TZ).create();
@@ -66,7 +68,7 @@ function doPost(e) {
 /** Every morning: yesterday's figures on top of the report tab, one block per day. Old visits (over 90 days) are removed. */
 function daily() {
   var day = Utilities.formatDate(new Date(Date.now() - 864e5), TZ, 'yyyy-MM-dd');
-  var s = sheet_(R), lines = report_(day);
+  var s = sheet_(R), lines = report_(day).concat(youtube_());
   if (String(s.getRange(1, 1).getDisplayValue()).indexOf(day) >= 0) s.deleteRows(1, Math.min(s.getMaxRows() - 1, lines.length + 1));
   s.insertRowsBefore(1, lines.length + 1);
   s.getRange(1, 1, lines.length, 4).setNumberFormat('@').setValues(lines);
@@ -91,10 +93,33 @@ function report_(day) {
   Object.keys(e).sort(function (a, b) { return e[b] - e[a]; }).slice(0, 10).forEach(function (k) { out.push(['', k, String(e[k]), '']); });
   return out;
 }
-function prune_() {
-  var s = sheet_(V), r = rows_(V), cut = Date.now() - 90 * 864e5, n = 0;
+function prune_() { old_(V, 90); old_(Y, 400); }
+function old_(name, days) {
+  var s = sheet_(name), r = rows_(name), cut = Date.now() - days * 864e5, n = 0;
   while (n < r.length && new Date(r[n][0]).getTime() < cut) n++;
   if (n) s.deleteRows(2, n);
+}
+
+/** Today's public counts of the channel, kept in their tab, and what grew since the last count. */
+function youtube_() {
+  try {
+    var today = Utilities.formatDate(new Date(), TZ, 'yyyy-MM-dd'), day = function (t) { return t instanceof Date ? Utilities.formatDate(t, TZ, 'yyyy-MM-dd') : String(t).slice(0, 10); };
+    var ch = YouTube.Channels.list('statistics,contentDetails', { id: CHANNEL }).items[0], ids = [], page = '';
+    do { var p = YouTube.PlaylistItems.list('contentDetails', { playlistId: ch.contentDetails.relatedPlaylists.uploads, maxResults: 50, pageToken: page }); p.items.forEach(function (i) { ids.push(i.contentDetails.videoId); }); page = p.nextPageToken; } while (page && ids.length < 1000);
+    var now = [[today, 'القناة', 'المشتركون: ' + ch.statistics.subscriberCount, +ch.statistics.viewCount, '', '']];
+    for (var i = 0; i < ids.length; i += 50) YouTube.Videos.list('snippet,statistics', { id: ids.slice(i, i + 50).join(',') }).items.forEach(function (v) { now.push([today, v.id, safe_(v.snippet.title), +v.statistics.viewCount || 0, +v.statistics.likeCount || 0, +v.statistics.commentCount || 0]); });
+    var before = rows_(Y).filter(function (r) { return day(r[0]) < today; }), last = before.length ? day(before[before.length - 1][0]) : '', was = {};
+    before.forEach(function (r) { if (day(r[0]) === last) was[r[1]] = r; });
+    var s = sheet_(Y), mine = rows_(Y).filter(function (r) { return day(r[0]) === today; }).length;
+    if (mine) s.deleteRows(s.getLastRow() - mine + 1, mine);
+    s.getRange(s.getLastRow() + 1, 1, now.length, 6).setValues(now);
+    var subs = function (r) { return +String(r[2]).replace(/\D/g, ''); }, sign = function (n) { return (n > 0 ? '+' : '') + n; }, c = now[0], w = was['القناة'];
+    var out = [['يوتيوب ' + today, 'المشتركون: ' + subs(c) + (w ? ' (' + sign(subs(c) - subs(w)) + ')' : ''), 'كل المشاهدات: ' + c[3], w ? 'الجديد منذ ' + last + ': ' + sign(c[3] - w[3]) : 'أول قراءة، والمقارنة من الغد']];
+    out.push([w ? 'الأكثر مشاهدة منذ آخر قراءة' : 'الأكثر مشاهدة', '', '', '']);
+    var grow = function (r) { return r[3] - (w && was[r[1]] ? was[r[1]][3] : 0); };
+    now.slice(1).sort(function (a, b) { return grow(b) - grow(a); }).slice(0, 10).forEach(function (r) { out.push(['', r[2], (w ? sign(grow(r)) : String(r[3])), w ? 'المجموع: ' + r[3] : '']); });
+    return out;
+  } catch (x) { return [['يوتيوب', 'تعذّرت القراءة اليوم', String(x).slice(0, 200), '']]; }
 }
 
 function sheet_(n) { return SpreadsheetApp.getActive().getSheetByName(n); }
