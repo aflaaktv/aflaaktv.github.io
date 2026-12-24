@@ -1,0 +1,17 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
+import Photo from '../../../components/Photo.astro';
+import { ui } from '../../../data/ui.js';
+import { articles, full, langPaths, abs } from '../../../lib/content.js';
+import { picOf, credit } from '../../../data/pictures.js';
+export const getStaticPaths = () => (articles.length ? langPaths() : []);
+const { lang } = Astro.props;
+const u = ui[lang], own = full.includes(lang) ? lang : 'en', pic = picOf(articles[0]);
+const lead = { en: 'Longer reads on how things work and how we know, written by the AFLAAK team from the original studies.', ar: 'قراءات أطول عن الأشياء كيف تعمل وكيف عرفنا ذلك، يكتبها فريق أفلاك من الدراسات الأصلية.' }[lang];
+const ld = [{ '@type': 'ItemList', itemListElement: articles.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(own, `articles/${a.slug}/`), name: a[own].title })) }];
+---
+<Base lang={lang} path="articles/" title={{ en: 'Science articles', ar: 'مقالات علمية' }[lang] ?? u.articles} desc={lead ?? articles.map((a) => a.en.title).join(' · ')} noindex={!full.includes(lang)} seo={full} ld={ld}>
+  <header class="hero slim" style={`--c:${credit(pic).c}`}><div class="cam"><Photo name={pic} alt="" eager /></div><div class="say"><h1>{u.articles}</h1><p>{lead ?? u.fullNote}</p></div></header>
+  <section class="band"><div class="wall films">{articles.map((a) => <ArticleCard a={a} lang={lang} />)}</div></section>
+</Base>

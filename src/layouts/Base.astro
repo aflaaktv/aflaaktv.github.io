@@ -2,7 +2,7 @@
 import '../styles/site.css';
 import { langs, byCode, href, site, subscribe, channel, patreon } from '../data/langs.js';
 import { ui } from '../data/ui.js';
-import { full, abs } from '../lib/content.js';
+import { full, abs, articles } from '../lib/content.js';
 import { api } from '../config.js';
 import Photo from '../components/Photo.astro';
 import arHead from '@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2?url';
@@ -12,10 +12,10 @@ import laText from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin
 import cyHead from '@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-cyrillic-wght-normal.woff2?url';
 import cyText from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-cyrillic-wght-normal.woff2?url';
 const fonts = { arabic: [arHead, arText], latin: Astro.props.lang === 'vi' ? [laText] : [laHead, laText], cyrillic: [cyHead, cyText] };
-const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code), image = `${site}/photo/og-share.jpg`, ld = [], type = 'website', noindex = false, tone = '', video, published } = Astro.props;
+const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code), image = `${site}/photo/og-share.jpg`, ld = [], type = 'website', noindex = false, tone = '', video, published, seo = alts } = Astro.props;
 const to = path === "404/" ? "" : path;
 const L = byCode[lang], u = ui[lang], home = path === '' && !noindex;
-const nav = [['films/', u.films], ['news/', u.news], ['sky/', u.sky], ['map/', u.map]];
+const nav = [['films/', u.films], ['news/', u.news], ...(articles.length ? [['articles/', u.articles]] : []), ['sky/', u.sky], ['map/', u.map]];
 const own = full.includes(lang) ? lang : 'en';
 const about = { en: ['How we work', 'Privacy', 'Picture credits'], ar: ['كيف نعمل', 'الخصوصية', 'حقوق الصور'] };
 const org = { '@type': 'Organization', '@id': site + '/#org', name: 'AFLAAK', alternateName: ['أفلاك'], url: site + '/', logo: site + '/media/logo.png', sameAs: [channel, patreon], email: 'contact@aflaak.tv' };
@@ -32,7 +32,7 @@ const canon = abs(lang, to);
   <meta name="description" content={desc.slice(0, 300)} />
   {noindex ? <meta name="robots" content="noindex" /> : <><meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" /><link rel="canonical" href={canon} /></>}
   {(fonts[L.script] ?? []).map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
-  {!noindex && alts.map((c) => <link rel="alternate" hreflang={c === 'fil' ? 'fil' : c} href={abs(c, to)} />)}
+  {!noindex && seo.map((c) => <link rel="alternate" hreflang={c === 'fil' ? 'fil' : c} href={abs(c, to)} />)}
   {!noindex && <link rel="alternate" hreflang="x-default" href={abs('en', to)} />}
   <meta property="og:site_name" content="AFLAAK" /><meta property="og:type" content={type} />
   <meta property="og:title" content={title} /><meta property="og:description" content={desc.slice(0, 200)} />

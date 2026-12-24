@@ -34,7 +34,7 @@ function halls() {
 }
 // The photo you press grows into the opening photo of its page (browsers without view transitions simply open the page).
 function grow() {
-  document.addEventListener('click', (e) => { const a = e.target.closest?.('a[href*="/films/"],a[href*="/news/"]'), m = a && $('.ph', a); if (!m) return; $$('.film .hero .cam .ph').forEach((x) => (x.style.viewTransitionName = 'none')); m.style.viewTransitionName = 'pic'; }, true);
+  document.addEventListener('click', (e) => { const a = e.target.closest?.('a[href*="/films/"],a[href*="/news/"],a[href*="/articles/"]'), m = a && $('.ph', a); if (!m) return; $$('.film .hero .cam .ph').forEach((x) => (x.style.viewTransitionName = 'none')); m.style.viewTransitionName = 'pic'; }, true);
 }
 function comments(api, lang) {
   const c = $('.comments'); if (!c || !api) return; const form = $('form', c), list = $('.clist', c), none = $('.none', c), path = c.dataset.path;

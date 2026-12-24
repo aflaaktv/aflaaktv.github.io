@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 const has = fs.readdirSync('dist').filter((d) => fs.existsSync(`dist/${d}/films/index.html`)), site = 'https://aflaak.tv';
-const to = { 'about/': 'about/', 'contact/': 'about/', 'articles/': 'news/', 'videos/': 'films/', 'videos/the-logbook-of-merer/': 'films/merer-diary/', 'evidence/merer-stone-transport/': 'films/merer-diary/', 'knowledge/giza/': 'films/pyramids/', 'articles/ai-predictions-new-materials/': 'films/ai-materials/', 'articles/how-old-is-the-great-sphinx/': 'films/sphinx-age/', 'articles/roman-telescope-orion-nebula/': 'films/orion-roman/', '': '' };
+const to = { 'about/': 'about/', 'contact/': 'about/', 'articles/': fs.existsSync('dist/articles/index.html') ? 'articles/' : 'news/', 'videos/': 'films/', 'videos/the-logbook-of-merer/': 'films/merer-diary/', 'evidence/merer-stone-transport/': 'films/merer-diary/', 'knowledge/giza/': 'films/pyramids/', 'articles/ai-predictions-new-materials/': 'films/ai-materials/', 'articles/how-old-is-the-great-sphinx/': 'films/sphinx-age/', 'articles/roman-telescope-orion-nebula/': 'films/orion-roman/', '': '' };
 let n = 0;
 for (const old of fs.readFileSync('src/data/old-paths.txt', 'utf8').trim().split('\n')) {
   const file = `dist/${old}index.html`; if (fs.existsSync(file)) continue;

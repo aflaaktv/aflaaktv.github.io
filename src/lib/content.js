@@ -7,7 +7,15 @@ const mods = (g) => Object.values(g).map((m) => m.default);
 export const videos = mods(import.meta.glob('../../content/videos/*.js', { eager: true }))
   .filter((v) => !v.held || process.env.AFLAAK_HELD)
   .sort((a, b) => (a.date < b.date ? 1 : -1));
-export const news = mods(import.meta.glob('../../content/news/*.js', { eager: true })).sort((a, b) => (a.date + a.event < b.date + b.event ? 1 : -1));
+// Newest day first; inside a day the story with the smallest `rank` leads (1 = the main story of that day).
+const newest = (a, b) => (a.date !== b.date ? (a.date < b.date ? 1 : -1) : (a.rank ?? 5) - (b.rank ?? 5) || ((a.event ?? '') < (b.event ?? '') ? 1 : -1));
+export const minutes = (body) => Math.max(1, Math.round(body.split(/\s+/).length / 200));
+export const news = mods(import.meta.glob('../../content/news/*.js', { eager: true })).sort(newest);
+// Longer science articles (content/articles). The section stays out of the menu, the home page and the sitemap until the first one exists.
+export const articles = mods(import.meta.glob('../../content/articles/*.js', { eager: true })).sort(newest);
+// The news page holds the newest stories; once there are more, every month gets a page of its own.
+export const SHOW = 40;
+export const newsMonths = news.length > SHOW ? [...new Set(news.map((n) => n.date.slice(0, 7)))] : [];
 export const films = videos.filter((v) => v.kind === 'film');
 export const shorts = videos.filter((v) => v.kind === 'short');
 export const full = ['en', 'ar'];

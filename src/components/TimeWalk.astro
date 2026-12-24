@@ -2,13 +2,13 @@
 // Every story in one long corridor, from today back to the oldest.
 import Photo from './Photo.astro';
 import { ui, ago } from '../data/ui.js';
-import { videos, news, full, text, yearsAgo } from '../lib/content.js';
+import { videos, news, articles, full, text, yearsAgo } from '../lib/content.js';
 import { href } from '../data/langs.js';
-import { hero, credit } from '../data/pictures.js';
+import { hero, picOf, credit } from '../data/pictures.js';
 const { lang } = Astro.props;
 const u = ui[lang], own = full.includes(lang) ? lang : 'en';
 const items = [...videos.filter((v) => v.kind === 'film' || yearsAgo(v) >= 5).map((v) => ({ y: yearsAgo(v), pic: hero[v.slug], t: text(v, lang).title, u: href(lang, `films/${v.slug}/`), wide: v.kind === 'film' })),
-  ...news.filter((n) => n.year < 0).map((n) => ({ y: yearsAgo(n), pic: hero[n.slug], t: n[own].title, u: href(own, `news/${n.slug}/`), l: own, wide: true }))].sort((a, b) => a.y - b.y);
+  ...[...news.filter((n) => n.year < 0).slice(0, 8).map((n) => [n, 'news']), ...articles.filter((n) => n.year < 0).slice(0, 8).map((n) => [n, 'articles'])].map(([n, k]) => ({ y: yearsAgo(n), pic: picOf(n), t: n[own].title, u: href(own, `${k}/${n.slug}/`), l: own, wide: true }))].sort((a, b) => a.y - b.y);
 ---
 <section class="walk"><div class="walkhead band"><h2>{u.timeWalk}</h2><p class="acts"><button class="ic" data-go="-1" aria-label="‹"><svg viewBox="0 0 24 24"><path d="m14.500 5-7 7 7 7" /></svg></button><button class="ic" data-go="1" aria-label="›"><svg viewBox="0 0 24 24"><path d="m9.500 5 7 7-7 7" /></svg></button></p></div>
   <ol class="hall" tabindex="0" aria-label={u.timeWalk}>{items.map((x) => <li class:list={[x.wide && 'wide']} style={`--c:${credit(x.pic).c}`}><a href={x.u} lang={x.l} hreflang={x.l}><Photo name={x.pic} alt="" sizes={x.wide ? '(max-width:700px) 86vw, 46vw' : '(max-width:700px) 70vw, 24vw'} /><b lang={lang}>{ago(lang, x.y)}</b><strong>{x.t}</strong></a></li>)}</ol>

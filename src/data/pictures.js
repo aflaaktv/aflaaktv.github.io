@@ -14,6 +14,9 @@ export const inside = {
   'dream-stele': [['nose', 2]], 'wombat-cubes': [['wombat', 2]], 'merer-diary': [['papyrus', 1], ['giza', 2]], 'whale-52': [['whale', 2]], 'sphinx-nose': [['sphinx', 2]],
   'oldest-known-incense-arabia': [['desert', 2]], 'orion-roman': [['stars', 2]],
 };
+// A news story or an article can name its own photos in its file: pic: 'name', figs: [['name', section]].
+export const picOf = (x) => x.pic ?? hero[x.slug];
+export const figsOf = (x) => x.figs ?? inside[x.slug] ?? [];
 const cap = {
   tut: ['A replica of the golden mask of Tutankhamun, up close', 'نسخة مطابقة من قناع توت عنخ آمون الذهبي عن قرب'],
   tutmask: ['The mask that covered the face of the mummy. Exhibitions around the world also show exact copies of it.', 'القناع الذي غطّى وجه المومياء. وتعرض المتاحف الجوالة حول العالم نسخًا مطابقة منه أيضًا.'],
@@ -43,6 +46,6 @@ const cap = {
   earth: ['NASA’s Blue Marble. Satellites see the land in detail; the ocean floor stays hidden under a flat blue.', 'صورة «الرخامة الزرقاء» من ناسا. ترى الأقمار اليابسة بالتفصيل، ويبقى قاع المحيط مخفيًا تحت أزرق واحد.'],
   milky: ['Under the Milky Way during the Perseids', 'تحت درب التبانة ليلة شهب البرشاويات'], stars: ['The Milky Way over the sea', 'درب التبانة فوق البحر'],
 };
-export const caption = (name, lang) => (lang === 'ar' ? cap[name][1] : lang === 'en' ? cap[name][0] : '');
+export const caption = (name, lang) => ((c) => (lang === 'ar' ? c[1] : lang === 'en' ? c[0] : ''))(cap[name] ?? credits[name].cap);
 export const credit = (name) => credits[name];
-export const names = Object.keys(credits).filter((n) => cap[n]);
+export const names = Object.keys(credits).filter((n) => cap[n] ?? credits[n].cap);

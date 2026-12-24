@@ -1,15 +1,16 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import News from '../../../components/News.astro';
+import { href } from '../../../data/langs.js';
 import Photo from '../../../components/Photo.astro';
-import { ui } from '../../../data/ui.js';
-import { news, full, langPaths } from '../../../lib/content.js';
+import { ui, month } from '../../../data/ui.js';
+import { news, full, langPaths, newsMonths as months, SHOW } from '../../../lib/content.js';
 export const getStaticPaths = () => langPaths();
 const { lang } = Astro.props;
-const u = ui[lang];
+const u = ui[lang], own = full.includes(lang) ? lang : 'en';
 const lead = { en: 'Archaeology, science and space, written by the AFLAAK team from the original study or announcement. Every story says what is known and what is not.', ar: 'آثار وعلوم وفضاء، يكتبها فريق أفلاك من الدراسة أو الإعلان الأصلي. وفي كل خبر نقول ما هو معروف وما ليس معروفًا بعد.' }[lang];
 ---
-<Base lang={lang} path="news/" title={u.news} desc={lead ?? news.map((n) => n.en.title).join(' · ')} noindex={!full.includes(lang)}>
+<Base lang={lang} path="news/" seo={full} title={u.news} desc={lead ?? news.map((n) => n.en.title).join(' · ')} noindex={!full.includes(lang)}>
   <header class="hero slim" style="--c:#b9623a"><div class="cam"><Photo name="desert" alt="" eager /></div><div class="say"><h1>{u.news}</h1><p>{lead ?? u.fullNote}</p></div></header>
-  <section class="papers band"><News list={news} lang={lang} /></section>
+  <section class="papers band"><News list={news.slice(0, 4)} lang={lang} />{news.length > 4 && <News list={news.slice(4, SHOW)} lang={lang} lead={false} />}{months.length > 0 && <p class="acts filter">{months.map((m) => <a class="btn" href={href(own, `news/archive/${m}/`)} hreflang={own}>{month(lang, m)}</a>)}</p>}</section>
 </Base>
