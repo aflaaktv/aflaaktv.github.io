@@ -1,22 +1,8 @@
 ---
+// Comments on the site itself will need an account. Until then a film's comments are the ones under it on YouTube.
 import { ui } from '../data/ui.js';
-import { api } from '../config.js';
 import { watch } from '../lib/content.js';
-const { lang, path, v } = Astro.props;
+const { lang, v } = Astro.props;
 const u = ui[lang];
 ---
-<section class="comments" id="comments" data-path={path}>
-  {(api || v) && <h2>{u.comments}</h2>}
-  {api ? <>
-    <ol class="clist" aria-live="polite"></ol>
-    <p class="none">{u.noComments}</p>
-    <form>
-      <label>{u.name}<input id="c-name" name="name" maxlength="60" autocomplete="nickname" required /></label>
-      <label>{u.yourComment}<textarea id="c-text" name="text" rows="4" maxlength="1500" required></textarea></label>
-      <label class="hp" aria-hidden="true">Website<input id="c-site" name="site" tabindex="-1" autocomplete="off" /></label>
-      <p class="note">{u.modNote}</p>
-      <button>{u.send}</button>
-      <p class="done" role="status" hidden>{u.thanks}</p>
-    </form>
-  </> : v && <p><a class="btn" href={watch(v)}>{u.comments} · YouTube</a></p>}
-</section>
+{v && <section class="comments" id="comments"><h2>{u.comments}</h2><p><a class="btn" href={watch(v)}>{u.comments} · YouTube</a></p></section>}

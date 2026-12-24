@@ -1,7 +1,8 @@
 import { skyMachine } from './skymachine.js';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const store = { get: (k) => { try { return localStorage[k]; } catch { return null; } }, set: (k, v) => { try { localStorage[k] = v; } catch {} } };
+const store = { get: (k) => { try { const v = localStorage.getItem(k); return k !== 'lang' || /^[a-z]{2,3}(-Han[st])?$/.test(v) ? v : null; } catch { return null; } }, set: (k, v) => { try { localStorage[k] = v; } catch {} } };
 const esc = (s) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+if (location.protocol === 'http:' && location.hostname.endsWith('aflaak.tv')) location.protocol = 'https:';
 const NAV = { iw: 'he', nb: 'no', nn: 'no', tl: 'fil', in: 'id' };
 export function wanted(has) { for (let l of navigator.languages || []) { l = l.toLowerCase(); let b = l.split('-')[0]; b = b === 'zh' ? (/tw|hk|mo|hant/.test(l) ? 'zh-Hant' : 'zh-Hans') : NAV[b] || b; if (has(b)) return b; } }
 
@@ -36,14 +37,6 @@ function halls() {
 function grow() {
   document.addEventListener('click', (e) => { const a = e.target.closest?.('a[href*="/films/"],a[href*="/news/"],a[href*="/articles/"]'), m = a && $('.ph', a); if (!m) return; $$('.film .hero .cam .ph').forEach((x) => (x.style.viewTransitionName = 'none')); m.style.viewTransitionName = 'pic'; }, true);
 }
-function comments(api, lang) {
-  const c = $('.comments'); if (!c || !api) return; const form = $('form', c), list = $('.clist', c), none = $('.none', c), path = c.dataset.path;
-  if (!form) return;
-  const show = (rows) => { none.hidden = rows.length > 0; list.innerHTML = rows.map((r) => `<li><b>${esc(r.n)}<time>${new Date(r.d).toLocaleDateString(lang === 'ar' ? 'ar-u-nu-latn' : lang)}</time></b>${esc(r.t).replace(/\n/g, '<br>')}</li>`).join(''); };
-  if (api !== 'demo') new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); fetch(`${api}?a=list&p=${encodeURIComponent(path)}`).then((r) => r.json()).then(show).catch(() => {}); } }, { rootMargin: '800px' }).observe(c);
-  const t0 = Date.now();
-  form.addEventListener('submit', (e) => { e.preventDefault(); const f = new FormData(form); if (f.get('site')) return; const b = $('button', form); b.disabled = true; const done = () => { form.reset(); b.disabled = false; $('.done', form).hidden = false; }; if (api === 'demo') return done(); fetch(api, { method: 'POST', body: JSON.stringify({ a: 'comment', p: path, l: lang, n: f.get('name'), t: f.get('text'), s: Math.round((Date.now() - t0) / 1000) }) }).then(done).catch(() => { b.disabled = false; }); });
-}
 function visits(api, lang, path) {
   if (!/^https:/.test(api) || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent) || navigator.webdriver) return; const t0 = Date.now(); let deep = 0, sent = false, ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
   if (ref === location.hostname) ref = '';
@@ -74,7 +67,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); $$('.sky').forEach(skyMachine); player(); quiz(); search(lang); comments(api, lang); visits(api, lang, path);
+  stage(); halls(); $$('.sky').forEach(skyMachine); player(); quiz(); search(lang); visits(api, lang, path);
   const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); } }
   const nf = $('#nf'); if (nf) { const m = JSON.parse(nf.dataset.t), g = location.pathname.split('/')[1], k = m[g] ? g : store.get('lang') || wanted((x) => m[x]); if (m[k]) { nf.textContent = m[k][0]; $('#nfh').textContent = m[k][1]; $('#nfh').href = m[k][2]; } }
   const h = $('#hint'), hs = $('#hints'); if (h && hs && !sl && !store.get('lang') && !store.get('nohint')) { const m = JSON.parse(hs.textContent), k = wanted((x) => x === lang || m[x]); if (k && k !== lang) { const a = $('a', h); a.textContent = m[k][0]; a.href = m[k][1]; a.lang = k; a.onclick = () => store.set('lang', k); $('button', h).onclick = () => { h.hidden = true; store.set('nohint', 1); }; h.hidden = false; addEventListener('scroll', () => { if (scrollY > innerHeight * 0.6) h.hidden = true; }, { passive: true }); } }

@@ -1,19 +1,15 @@
 /**
- * AFLAAK: comments and visits for aflaak.tv. Runs free inside your own Google Sheet.
- * Tabs: "تعليقات" (comments), "زيارات" (visits), "يوتيوب" (daily counts of the channel), "التقرير" (daily report).
+ * AFLAAK: visits of aflaak.tv and the daily report. Runs free inside your own Google Sheet.
+ * Tabs: "زيارات" (visits), "يوتيوب" (daily counts of the channel), "التقرير" (daily report).
  * From YouTube it only reads the public counts of the channel and its videos. It cannot change anything there.
- * A comment appears on the site only after you choose "نشر" in its row.
  * No name, address or device number of a visitor is stored: only page, language, country (from the time zone), seconds and scroll depth.
  */
-var C = 'تعليقات', V = 'زيارات', R = 'التقرير', Y = 'يوتيوب', TZ = 'Asia/Kuwait', CHANNEL = 'UCgn9NwtTEC6k4pp_IecmxgQ';
+var V = 'زيارات', R = 'التقرير', Y = 'يوتيوب', TZ = 'Asia/Kuwait', CHANNEL = 'UCgn9NwtTEC6k4pp_IecmxgQ';
 
 /** Run this once: makes the tabs and the daily report trigger. */
 function setup() {
   var ss = SpreadsheetApp.getActive();
   ss.setSpreadsheetTimeZone(TZ);
-  tab_(ss, C, ['الوقت', 'الصفحة', 'اللغة', 'الاسم', 'التعليق', 'الحالة']);
-  var c = ss.getSheetByName(C);
-  c.getRange('F2:F').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['انتظار', 'نشر', 'رفض'], true).build());
   tab_(ss, V, ['الوقت', 'الصفحة', 'اللغة', 'الدولة', 'من أين', 'ثوانٍ', 'نسبة القراءة', 'جوال']);
   tab_(ss, Y, ['اليوم', 'المعرّف', 'العنوان', 'المشاهدات', 'الإعجابات', 'التعليقات']);
   tab_(ss, R, ['']);
@@ -28,36 +24,20 @@ function tab_(ss, name, head) {
   return s;
 }
 
-/** The site asks for the published comments of one page, or (with the report key) for a day's figures. */
-function doGet(e) {
-  var p = (e && e.parameter) || {};
-  if (p.a === 'list') {
-    var path = clean_(p.p, 120), cache = CacheService.getScriptCache(), key = 'c:' + path, hit = cache.get(key);
-    if (hit) return ContentService.createTextOutput(hit).setMimeType(ContentService.MimeType.JSON);
-    var out = JSON.stringify(rows_(C).filter(function (r) { return r[1] === path && r[5] === 'نشر'; }).slice(-200).map(function (r) { return { n: r[3], d: new Date(r[0]).toISOString(), t: r[4] }; }));
-    try { cache.put(key, out, 120); } catch (x) {}
-    return ContentService.createTextOutput(out).setMimeType(ContentService.MimeType.JSON);
-  }
-  return ContentService.createTextOutput('AFLAAK');
-}
+/** The web address gives nothing away: no figure can be read through it. */
+function doGet() { return ContentService.createTextOutput('AFLAAK'); }
 
+/** Takes one page view. Everything in it is checked, cut short and counted against a limit before it is written. */
 function doPost(e) {
   var b;
-  try { var raw = e.postData.contents; if (raw.length > 8000) throw 0; b = JSON.parse(raw); } catch (x) { return json_({ ok: false }); }
+  try { var raw = e.postData.contents; if (raw.length > 1000) throw 0; b = JSON.parse(raw); } catch (x) { return json_({ ok: false }); }
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(8000)) return json_({ ok: false });
   try {
     var page = clean_(b.p, 120), lang = clean_(b.l, 8);
-    if (!/^[\w\-\/]{1,120}$/.test(page) || !/^[\w-]{2,8}$/.test(lang)) return json_({ ok: false });
-    if (b.a === 'comment') {
-      var name = clean_(b.n, 60), text = clean_(b.t, 3000), secs = +b.s || 0;
-      if (!name || !text || secs < 3) return json_({ ok: false });
-      if (!under_('cm', 60)) return json_({ ok: false });
-      sheet_(C).appendRow([new Date(), page, lang, safe_(name), safe_(text), 'انتظار']);
-      return json_({ ok: true });
-    }
+    if (!/^\w[\w\-\/]{0,119}$/.test(page) || !/^\w[\w-]{1,7}$/.test(lang)) return json_({ ok: false });
     if (b.a === 'view') {
-      if (!under_('vw', 6000)) return json_({ ok: false });
+      if (!under_('vw', 600, 600) || !under_('day', 20000, 21600)) return json_({ ok: false });
       sheet_(V).appendRow([new Date(), page, lang, country_(clean_(b.z, 60)), safe_(clean_(b.r, 80)), num_(b.s, 3600), num_(b.d, 100), b.m ? 1 : 0]);
       return json_({ ok: true });
     }
@@ -77,18 +57,17 @@ function daily() {
 }
 function report_(day) {
   var d = function (t) { return Utilities.formatDate(new Date(t), TZ, 'yyyy-MM-dd'); };
-  var v = rows_(V).filter(function (r) { return d(r[0]) === day; }), c = rows_(C).filter(function (r) { return d(r[0]) === day; });
-  var wait = rows_(C).filter(function (r) { return r[5] === 'انتظار'; }).length;
+  var v = rows_(V).filter(function (r) { return d(r[0]) === day; });
   var secs = v.length ? Math.round(v.reduce(function (n, r) { return n + (+r[5] || 0); }, 0) / v.length) : 0;
-  var out = [['تقرير يوم ' + day, 'زيارات الصفحات: ' + v.length, 'متوسط الثواني: ' + secs, 'تعليقات جديدة: ' + c.length + '، بانتظارك: ' + wait]];
+  var out = [['تقرير يوم ' + day, 'زيارات الصفحات: ' + v.length, 'متوسط الثواني: ' + secs, 'من الجوال: ' + v.filter(function (r) { return +r[7]; }).length]];
   var top = function (title, list, idx, n) {
     var m = {}; list.forEach(function (r) { var k = r[idx] || 'مباشر'; m[k] = (m[k] || 0) + 1; });
     out.push([title, '', '', '']);
     Object.keys(m).sort(function (a, b) { return m[b] - m[a]; }).slice(0, n).forEach(function (k) { out.push(['', String(k), String(m[k]), '']); });
   };
   top('الدول', v, 3, 15); top('الأكثر قراءة', v, 1, 15); top('اللغات', v, 2, 10); top('من أين جاؤوا', v, 4, 8);
-  // engagement: people who read to the end or stayed two minutes, plus three points for a comment
-  var e = {}; v.forEach(function (r) { if (+r[6] >= 75 || +r[5] >= 120) e[r[1]] = (e[r[1]] || 0) + 1; }); c.forEach(function (r) { e[r[1]] = (e[r[1]] || 0) + 3; });
+  // engagement: people who read to the end or stayed two minutes
+  var e = {}; v.forEach(function (r) { if (+r[6] >= 75 || +r[5] >= 120) e[r[1]] = (e[r[1]] || 0) + 1; });
   out.push(['الأكثر تفاعلًا', '', '', '']);
   Object.keys(e).sort(function (a, b) { return e[b] - e[a]; }).slice(0, 10).forEach(function (k) { out.push(['', k, String(e[k]), '']); });
   return out;
@@ -128,8 +107,8 @@ function clean_(x, n) { return String(x == null ? '' : x).replace(/[\u0000-\u000
 /** Keeps a visitor's text from being read as a formula. */
 function safe_(x) { return /^[=+\-@]/.test(x) ? '\u200b' + x : x; }
 function num_(x, max) { return Math.max(0, Math.min(max, Math.round(+x) || 0)); }
-/** At most n of one kind in ten minutes, so nobody can flood the sheet. */
-function under_(k, n) { var c = CacheService.getScriptCache(), key = k + Math.floor(Date.now() / 6e5), v = +c.get(key) || 0; if (v >= n) return false; c.put(key, String(v + 1), 700); return true; }
+/** At most n of one kind in the given seconds, so nobody can flood the sheet. */
+function under_(k, n, secs) { var c = CacheService.getScriptCache(), key = k + Math.floor(Date.now() / 1e3 / secs), v = +c.get(key) || 0; if (v >= n) return false; c.put(key, String(v + 1), Math.min(21600, secs + 60)); return true; }
 function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 function country_(z) {
   if (!country_.m) { country_.m = {}; ZONES.split(';').forEach(function (x) { var q = x.split(':'); q[1].split(',').forEach(function (t) { country_.m[t] = q[0]; }); }); }
