@@ -1,0 +1,7 @@
+---
+// A photo of the site in two sizes. The visible point (x, y) keeps the subject in view however the frame is cropped.
+import { credit, caption } from '../data/pictures.js';
+const { name, lang = 'en', sizes = '100vw', eager = false, small = false, alt, class: c = '' } = Astro.props;
+const p = credit(name);
+---
+<img class:list={['ph', c]} src={`/photo/${name}-${small ? 400 : 800}.webp`} srcset={`/photo/${name}-400.webp 400w, /photo/${name}-800.webp ${Math.min(800, p.w)}w, /photo/${name}-1500.webp ${Math.min(1500, p.w)}w`} sizes={sizes} width={p.w} height={p.h} style={`object-position:${p.x}% ${p.y}%`} alt={alt ?? caption(name, lang)} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager && !small ? 'high' : small ? 'low' : undefined} decoding="async" />

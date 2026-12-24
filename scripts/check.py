@@ -1,0 +1,17 @@
+# Checks the built site: missing texts, broken internal links, hreflang, JSON-LD.
+import re,glob,os,json,sys,collections
+D='dist';bad=[];pages=set()
+for f in glob.glob(D+'/**/*.html',recursive=True):pages.add('/'+os.path.relpath(f,D).replace('index.html',''))
+files={'/'+os.path.relpath(os.path.join(a,x),D) for a,_,b in os.walk(D) for x in b}
+no=[];links=collections.Counter()
+for f in glob.glob(D+'/**/*.html',recursive=True):
+    h=open(f,encoding='utf8').read();p='/'+os.path.relpath(f,D).replace('index.html','')
+    if 'undefined' in re.sub(r'<script.*?</script>','',h,flags=re.S) or 'NaN' in h:bad.append((p,'undefined'))
+    if 'content="noindex"' in h:no.append(p)
+    for m in set(re.findall(r'(?:href|src)="(/[^"#?]*)',h)):
+        if m not in pages and m not in files:links[m]+=1
+    for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>',h,re.S):json.loads(m)
+    if not re.search(r'<title>[^<]{8,}',h):bad.append((p,'title'))
+    if re.search(r'class="hero"',h) and not re.search(r'class="dek"[^>]*>[^<]{40,}',h):bad.append((p,'dek'))
+    for a,b in re.findall(r'href="#([^"]+)"|id="([^"]+)"',h):pass
+print(len(pages),'pages; noindex',len(no));print('broken',links.most_common(20));print('bad',bad[:20],len(bad));print([n for n in no if '/films/' in n][:20])

@@ -1,0 +1,13 @@
+---
+import Photo from './Photo.astro';
+import { ui, ago, fill, num } from '../data/ui.js';
+import { text, yearsAgo } from '../lib/content.js';
+import { href } from '../data/langs.js';
+import { hero, credit } from '../data/pictures.js';
+const { v, lang, sizes = '(max-width:700px) 92vw, 33vw' } = Astro.props;
+const t = text(v, lang), pic = hero[v.slug];
+---
+<a class={`card ${v.kind}`} href={href(lang, `films/${v.slug}/`)} style={`--c:${credit(pic).c}`}>
+  <Photo name={pic} alt="" sizes={sizes} />
+  <span class="over"><strong>{t.title}</strong><span class="sub">{ago(lang, yearsAgo(v))} · {v.kind === 'film' ? fill(ui[lang].min, num(lang, Math.round(v.dur / 60))) : ui[lang][v.topic]}</span></span>
+</a>

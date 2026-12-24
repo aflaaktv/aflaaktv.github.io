@@ -1,0 +1,29 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Photo from '../../../components/Photo.astro';
+import Fig from '../../../components/Fig.astro';
+import News from '../../../components/News.astro';
+import Sources from '../../../components/Sources.astro';
+import Share from '../../../components/Share.astro';
+import Comments from '../../../components/Comments.astro';
+import { ui, date } from '../../../data/ui.js';
+import { news, full, langPaths, abs, topicName } from '../../../lib/content.js';
+import { href, site } from '../../../data/langs.js';
+import { render } from '../../../lib/markup.js';
+import { hero, inside, credit, caption } from '../../../data/pictures.js';
+export const getStaticPaths = () => langPaths(full).flatMap((p) => news.map((n) => ({ params: { ...p.params, slug: n.slug }, props: { ...p.props, slug: n.slug } })));
+const { lang, slug } = Astro.props;
+const n = news.find((x) => x.slug === slug), u = ui[lang], a = n[lang], path = `news/${slug}/`, art = render(a.body, n.sources);
+const T = { en: ['What we know', 'What we do not know yet', 'Written by the AFLAAK team from the original study and statements listed above. The discovery belongs to the people named there.', 'Corrections:', 'Opening photo'], ar: ['ما نعرفه', 'ما لا نعرفه بعد', 'كتبها فريق أفلاك من الدراسة والتصريحات الأصلية المذكورة أعلاه. والاكتشاف لأصحابه المذكورين فيها.', 'للتصحيح:', 'صورة الافتتاح'] }[lang];
+const ld = [{ '@type': 'NewsArticle', headline: a.title.slice(0, 110), description: a.dek, image: [`${site}/photo/${hero[slug]}-1500.webp`], datePublished: n.date, dateModified: n.updated ?? n.date, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: abs(lang, path), inLanguage: lang, citation: Object.values(n.sources).map((s) => s[2]) }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [u.news, 'news/'], [a.title, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) }];
+const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
+---
+<Base lang={lang} path={path} title={a.title} desc={a.dek} alts={full} type="article" ld={ld} published={n.date} image={`${site}/photo/og-${pic}.jpg`}>
+  <article class="film story" style={`--c:${pc.c}`}>
+    <header class="hero"><div class="cam"><Photo name={pic} lang={lang} eager /></div><div class="say"><h1>{a.title}</h1><p class="dek">{a.dek}</p><p class="acts"><span class="sub" style="margin:0">{topicName(lang, n.topic)} · {date(lang, n.date)}</span></p></div></header>
+    <div class="body"><aside><details open><summary>{T[0]}</summary><ul>{a.known.map((k) => <li>{k}</li>)}</ul></details><details open><summary>{T[1]}</summary><ul>{a.unknown.map((k) => <li>{k}</li>)}</ul></details></aside>
+    <div class="text"><div class="prose">{art.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([x]) => <Fig name={x} lang={lang} />)}<Fragment set:html={h} /></>)}</div>
+      <Share lang={lang} url={abs(lang, path)} title={a.title} /><section id="sources"><h2>{u.sources}</h2><Sources sources={n.sources} lang={lang} /><p class="note">{T[2]} {T[3]} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p><p class="note">{T[4]}: {caption(pic, lang)}. {pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section><Comments lang={lang} path={`news/${slug}`} /></div></div>
+  </article>
+  <section class="band more papers"><h2>{u.next}</h2><News list={news.filter((x) => x !== n).slice(0, 3)} lang={lang} lead={false} /></section>
+</Base>

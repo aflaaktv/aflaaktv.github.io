@@ -1,0 +1,20 @@
+---
+// The opening screen: every film gets the whole window in turn, and the strip below moves between them.
+import Photo from './Photo.astro';
+import { ui, ago } from '../data/ui.js';
+import { films, text, yearsAgo } from '../lib/content.js';
+import { href } from '../data/langs.js';
+import { hero, credit } from '../data/pictures.js';
+const { lang } = Astro.props;
+const u = ui[lang], list = films.slice(0, 6);
+const pause = { en: 'Pause', ar: 'إيقاف مؤقت' }[lang] ?? 'Pause';
+---
+<section class="stage" aria-roledescription="carousel" aria-label={u.films}>
+  {list.map((v, i) => { const t = text(v, lang), pic = hero[v.slug]; return <article class:list={['slide', !i && 'on']} style={`--c:${credit(pic).c}`} aria-hidden={i ? 'true' : undefined} inert={i ? true : undefined}>
+    <div class="cam"><Photo name={pic} lang={lang} eager={!i} /></div>
+    <div class="say"><h2><a href={href(lang, `films/${v.slug}/`)}>{t.title}</a></h2><p>{t.dek}</p>
+      <p class="acts"><a class="btn go" href={href(lang, `films/${v.slug}/`)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z" /></svg>{u.watch}</a><a class="btn" href={href(lang, `films/${v.slug}/`) + '#sources'}>{u.sources}</a></p></div>
+  </article>; })}
+  <div class="strip"><button class="hold" aria-label={pause} aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" /></svg></button>
+    {list.map((v, i) => { const pic = hero[v.slug]; return <button class="tab" data-i={i} aria-current={i ? undefined : 'true'} aria-label={text(v, lang).title}><Photo name={pic} alt="" sizes="270px" small eager /><span>{ago(lang, yearsAgo(v))}</span><i></i></button>; })}</div>
+</section>

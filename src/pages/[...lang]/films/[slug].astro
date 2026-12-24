@@ -1,0 +1,55 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Photo from '../../../components/Photo.astro';
+import Fig from '../../../components/Fig.astro';
+import Level from '../../../components/Level.astro';
+import Card from '../../../components/Card.astro';
+import Sources from '../../../components/Sources.astro';
+import Share from '../../../components/Share.astro';
+import Comments from '../../../components/Comments.astro';
+import { ui, year, date, fill, num, ago } from '../../../data/ui.js';
+import { videos, text, langPaths, abs, thumb, watch, yearsAgo, topicName } from '../../../lib/content.js';
+import { href, langs, site } from '../../../data/langs.js';
+import { render } from '../../../lib/markup.js';
+import { hero, inside, credit, caption } from '../../../data/pictures.js';
+export const getStaticPaths = () => langPaths().flatMap((p) => videos.map((v) => ({ params: { ...p.params, slug: v.slug }, props: { ...p.props, slug: v.slug } })));
+const { lang, slug } = Astro.props;
+const v = videos.find((x) => x.slug === slug), u = ui[lang], t = text(v, lang), path = `films/${slug}/`;
+const art = t.full ? render(v[lang].body, v.sources) : null;
+const alts = langs.map((l) => l.code).filter((c) => !text(v, c).untranslated);
+const url = abs(lang, path), iso = `PT${Math.floor(v.dur / 60)}M${v.dur % 60}S`;
+const desc = t.dek || v.en.dek;
+const T = { en: { says: 'What the evidence says', on: 'On this page', jump: 'Watch from', short: 'Link to this page’s sources', wrong: 'Found a mistake? Write to', upd: 'Published', eds: 'Written by the AFLAAK team and checked against the sources above.', pic: 'Opening photo' }, ar: { says: 'ماذا تقول الأدلة', on: 'في هذه الصفحة', jump: 'شاهد من', short: 'رابط صفحة المصادر', wrong: 'وجدت خطأ؟ اكتب إلى', upd: 'نُشر في', eds: 'كتبها فريق أفلاك وراجعها على المصادر أعلاه.', pic: 'صورة الافتتاح' } }[lang];
+const mm = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+const ld = [
+  { '@type': 'VideoObject', '@id': url + '#video', name: t.title, description: desc, thumbnailUrl: [thumb(v)], uploadDate: v.date + 'T18:00:00+03:00', duration: iso, embedUrl: `https://www.youtube.com/embed/${v.id}`, url: watch(v), inLanguage: 'en', publisher: { '@id': site + '/#org' }, ...(t.chapters.length ? { hasPart: t.chapters.map((c, i) => ({ '@type': 'Clip', name: c.label, startOffset: c.at, endOffset: t.chapters[i + 1]?.at ?? v.dur, url: watch(v, c.at) })) } : {}) },
+  ...(art ? [{ '@type': 'Article', headline: t.title.slice(0, 110), description: desc, image: [`${site}/photo/${hero[slug]}-1500.webp`, thumb(v)], datePublished: v.date, dateModified: v.updated ?? '2026-12-24', author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: url, inLanguage: lang, video: { '@id': url + '#video' }, citation: Object.values(v.sources).map((s) => s[2] ?? s[1]) }] : []),
+  { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [u.films, 'films/'], [t.title, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) },
+];
+const near = videos.filter((x) => x !== v).sort((a, b) => (b.topic === v.topic) - (a.topic === v.topic) || Math.abs(yearsAgo(a) - yearsAgo(v)) - Math.abs(yearsAgo(b) - yearsAgo(v))).slice(0, 4);
+const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
+---
+<Base lang={lang} path={path} title={t.title} desc={desc} alts={alts} image={thumb(v)} type="article" ld={ld} published={v.date} noindex={t.untranslated && !t.full}>
+  <article class="film" style={`--c:${pc.c}`}>
+    <header class="hero" class:list={v.kind} data-id={v.id}>
+      <div class="cam"><Photo name={pic} lang={lang} eager /></div>
+      <div class="say"><h1>{t.title}</h1>{t.dek && <p class="dek">{t.dek}</p>}
+        <p class="acts"><a class="btn go play" href={watch(v)} aria-label={u.play}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z" /></svg>{u.watch} {mm(v.dur)}</a><a class="btn" href="#sources">{u.sources}</a><span class="sub">{topicName(lang, v.topic)} · {v.year >= 2015 ? date(lang, v.date) : year(lang, v.year)}</span></p></div>
+    </header>
+    <div class="body">
+      <aside>
+        {t.chapters.length > 0 && <details open><summary>{u.chapters}</summary><ol class="chap">{t.chapters.map((c) => <li><a href={watch(v, c.at)} data-at={c.at}><b>{c.t}</b> {c.label}</a></li>)}</ol></details>}
+        {art && art.toc.length > 2 && <details open><summary>{T.on}</summary><ol class="toc">{art.toc.map((h) => <li><a href={`#${h.id}`}>{h.t}</a></li>)}</ol></details>}
+        <p><button class="btn copy" data-copy={`${site}/s/${v.code}/`} data-done={u.copied}>{u.share}</button></p>
+      </aside>
+      <div class="text">
+        {t.full && <section class="verdicts" aria-labelledby="says"><h2 id="says">{T.says}</h2><ul class="claims">{v[lang].claims.map(([c, n, why, at]) => <li><Level n={n} lang={lang} /><strong>{c}</strong><p>{why}{at != null && at > 0 && <> <a href={watch(v, at)} data-at={at}>{T.jump} {mm(at)}</a></>}</p></li>)}</ul></section>}
+        {art ? <div class="prose">{art.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([n]) => <Fig name={n} lang={lang} />)}<Fragment set:html={h} /></>)}</div> : <div class="prose">{t.paras.map((p) => <p>{p}</p>)}<p class="note">{u.fullNote} <a href={href('en', path)} hreflang="en" lang="en">English</a> · <a href={href('ar', path)} hreflang="ar" lang="ar">العربية</a></p></div>}
+        <Share lang={lang} url={url} title={t.title} />
+        <section id="sources"><h2>{u.sources}</h2><Sources sources={v.sources} lang={lang} />{T && <p class="note">{T.eds} {T.wrong} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p>}<p class="note">{T && `${T.pic}: ${caption(pic, lang)}. `}{pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section>
+        <Comments lang={lang} path={`films/${slug}`} v={v} />
+      </div>
+    </div>
+  </article>
+  <section class="band more"><h2>{u.next}</h2><div class="wall small">{near.map((x) => <Card v={x} lang={lang} sizes="(max-width:860px) 50vw, 25vw" />)}</div></section>
+</Base>

@@ -1,0 +1,39 @@
+import fs from 'node:fs';
+import raw from '../data/youtube.json';
+import { langs, byCode, href, site } from '../data/langs.js';
+import { ui } from '../data/ui.js';
+const now = new Date();
+const mods = (g) => Object.values(g).map((m) => m.default);
+export const videos = mods(import.meta.glob('../../content/videos/*.js', { eager: true }))
+  .filter((v) => !v.held || process.env.AFLAAK_HELD)
+  .sort((a, b) => (a.date < b.date ? 1 : -1));
+export const news = mods(import.meta.glob('../../content/news/*.js', { eager: true })).sort((a, b) => (a.date + a.event < b.date + b.event ? 1 : -1));
+export const films = videos.filter((v) => v.kind === 'film');
+export const shorts = videos.filter((v) => v.kind === 'short');
+export const full = ['en', 'ar'];
+const thisYear = now.getFullYear();
+export const yearsAgo = (v) => (v.year < 0 ? thisYear - v.year - 1 : thisYear - v.year);
+const clean = (t) => t.replace(/\s*#[\p{L}\p{N}_]+/gu, '').replace(/^["“«„](.*)["”»“]$/u, '$1').trim();
+// Which paragraphs of the YouTube description hold the story (the rest is credits, links and calls to subscribe).
+const pick = { 'y-wSgkiMtnU': [-2], '_sPnK-My5TY': [-1], '773xpMCzNvw': [0, 1], 'zzUPRb2DJzY': [0, 2], 'i-GwtPlFvLw': [0, 2], 'JX-hO_7ZUw4': [0, 1], gEE_nUZ3r7Q: [0, 2], 'Qj-CDDdImNw': [0, 1], GDJ2RfBwQ7I: [0, 1], EX68mMur9wc: [0, 1], c8rV63l_IRc: [0, 2], OogqT3ilP_w: [0, 2], ER9w5ke8t1M: [0, 1], 'y0Gj_PoSL5Q': [0, 1], t1XY6yxCaeM: [0, 3] };
+const credit = /CC BY|Wikimedia|Pexels|Mixkit|doi:|EA 58|Geoarchaeology|PNAS|Retraction Watch|Joseph DePasquale|https?:|▶|\/\s*aflaak|Binghamton|Live Science|NPR|Wikipedia/;
+// Our own short texts for the pages that YouTube has no translation for: video|language|title|text
+const extra = {};
+for (const r of fs.readFileSync('src/data/extra.txt', 'utf8').split('\n')) { const [v, l, t, d, c] = r.split('|'); if (d) (extra[v] ??= {})[l] = { t, d, c: c?.split(';') }; }
+// Localised title, text and chapters. YouTube's own translations are the source for the languages without a full article.
+export function text(v, lang) {
+  const y = raw[v.id]?.[byCode[lang].yt] ?? {}, en = raw[v.id]?.en ?? {};
+  const add = extra[v.id]?.[lang];
+  const own = full.includes(lang) ? v[lang] : undefined;
+  const same = lang !== 'en' && y.p && y.p.slice(0, 60) === en.p?.slice(0, 60);
+  const paras = (y.p ?? '').split('\n').slice(...(pick[v.id] ?? [0])).filter((p) => p.length > 24 && !credit.test(p));
+  const chapters = (y.c || '').split('\n').filter(Boolean).map((c) => { const [, t, l] = c.match(/^(\d+:\d\d)\s+(.*)$/) ?? []; return t && { at: t.split(':').reduce((a, b) => a * 60 + +b, 0), t: t.replace(/^0(\d)/, '$1'), label: l }; }).filter(Boolean).map((c, i) => (add?.c ? { ...c, label: add.c[i] } : c));
+  const title = own?.title ?? (add?.t || clean(same && y.t === en.t ? v.en.title : y.t || v.en.title));
+  return { title, dek: own?.dek ?? add?.d ?? (same ? '' : paras[0]?.length < 90 && paras[1] ? paras.splice(0, 2).join(' ') : paras.shift() ?? ''), paras: same || add ? [] : paras, chapters, full: !!own, untranslated: !own && !add && (same || !y.p) };
+}
+export const abs = (lang, path) => site + href(lang, path);
+export const thumb = (v, q = 'maxresdefault') => `https://i.ytimg.com/vi/${v.id}/${v.kind === 'film' ? q : 'hq720'}.jpg`;
+export const watch = (v, at) => (v.kind === 'film' ? `https://www.youtube.com/watch?v=${v.id}${at ? `&t=${at}s` : ''}` : `https://www.youtube.com/shorts/${v.id}`);
+export const langPaths = (list = langs.map((l) => l.code)) => list.map((c) => ({ params: { lang: c === 'en' ? undefined : c }, props: { lang: c } }));
+export const levelKey = (n) => `lv${n}`;
+export const topicName = (lang, t) => ui[lang][t];

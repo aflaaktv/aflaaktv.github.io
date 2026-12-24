@@ -1,0 +1,15 @@
+// The site before 2027 had other addresses (/lang/de/articles/...). Each one that search engines or people may still hold opens the page that replaced it.
+import fs from 'node:fs';
+import path from 'node:path';
+const has = fs.readdirSync('dist').filter((d) => fs.existsSync(`dist/${d}/films/index.html`)), site = 'https://aflaak.tv';
+const to = { 'about/': 'about/', 'contact/': 'about/', 'articles/': 'news/', 'videos/': 'films/', 'videos/the-logbook-of-merer/': 'films/merer-diary/', 'evidence/merer-stone-transport/': 'films/merer-diary/', 'knowledge/giza/': 'films/pyramids/', 'articles/ai-predictions-new-materials/': 'films/ai-materials/', 'articles/how-old-is-the-great-sphinx/': 'films/sphinx-age/', 'articles/roman-telescope-orion-nebula/': 'films/orion-roman/', '': '' };
+let n = 0;
+for (const old of fs.readFileSync('src/data/old-paths.txt', 'utf8').trim().split('\n')) {
+  const file = `dist/${old}index.html`; if (fs.existsSync(file)) continue;
+  const [, code = 'en', rest] = old.match(/^lang\/([^/]+)\/(.*)$/) ?? [, 'en', old];
+  const c = { 'zh-hk': 'zh-Hant', 'zh-tw': 'zh-Hant', 'zh-hant': 'zh-Hant', 'zh-hans': 'zh-Hans' }[code] ?? code.split('-')[0], base = c !== 'en' && has.includes(c) ? `/${c}/` : '/';
+  let url = base + to[rest]; if (to[rest] === undefined || !fs.existsSync(`dist${url}index.html`)) url = base;
+  fs.mkdirSync(path.dirname(file), { recursive: true }); n++;
+  fs.writeFileSync(file, `<!doctype html><html lang="${c}"><head><meta charset="utf-8"><title>AFLAAK | aflaak.tv</title><link rel="canonical" href="${site}${url}"><meta http-equiv="refresh" content="0;url=${url}"><script>location.replace(${JSON.stringify(url)}+location.hash)</script></head><body><a href="${url}">aflaak.tv</a></body></html>`);
+}
+console.log(n, 'old addresses lead to their new pages');

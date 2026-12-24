@@ -1,0 +1,155 @@
+#M merer dek (43)
+c8rV63l_IRc|es|Llevó un diario mientras construía la Gran Pirámide|Un hombre llamado Merer llevó un diario mientras transportaba piedra para la Gran Pirámide. Se halló junto al mar Rojo en 2013, y no dice cómo subieron los bloques.
+c8rV63l_IRc|pt|Ele manteve um diário enquanto construía a Grande Pirâmide|Um homem chamado Merer manteve um diário enquanto transportava pedra para a Grande Pirâmide. Foi achado junto ao mar Vermelho em 2013 e não diz como os blocos subiram.
+c8rV63l_IRc|fr|Il a tenu un journal pendant la construction de la Grande Pyramide|Un homme nommé Merer a tenu un journal pendant qu’il transportait la pierre de la Grande Pyramide. Retrouvé près de la mer Rouge en 2013, il ne dit pas comment les blocs ont été hissés.
+c8rV63l_IRc|de|Er führte Tagebuch beim Bau der Großen Pyramide|Ein Mann namens Merer führte Tagebuch, während er Steine für die Große Pyramide transportierte. 2013 wurde es am Roten Meer gefunden. Wie die Blöcke nach oben kamen, verrät es nicht.
+c8rV63l_IRc|it|Tenne un diario mentre costruiva la Grande Piramide|Un uomo di nome Merer tenne un diario mentre trasportava la pietra per la Grande Piramide. Fu ritrovato presso il Mar Rosso nel 2013 e non dice come furono sollevati i blocchi.
+c8rV63l_IRc|nl|Hij hield een dagboek bij tijdens de bouw van de Grote Piramide|Een man genaamd Merer hield een logboek bij terwijl hij steen vervoerde voor de Grote Piramide. Het werd in 2013 bij de Rode Zee gevonden en zegt niet hoe de blokken omhooggingen.
+c8rV63l_IRc|ca|Va escriure un diari mentre es construïa la Gran Piràmide|Un home anomenat Merer va portar un diari mentre transportava pedra per a la Gran Piràmide. Es va trobar vora la mar Roja el 2013 i no diu com van pujar els blocs.
+c8rV63l_IRc|ru|Он вёл дневник, строя Великую пирамиду|Человек по имени Мерер вёл журнал, перевозя камень для Великой пирамиды. Журнал нашли у Красного моря в 2013 году, и в нём ни слова о том, как поднимали блоки.
+c8rV63l_IRc|uk|Він вів щоденник, будуючи Велику піраміду|Чоловік на ім’я Мерер вів журнал, перевозячи камінь для Великої піраміди. Його знайшли біля Червоного моря 2013 року, і там немає ні слова про те, як піднімали блоки.
+c8rV63l_IRc|bg|Водил дневник, докато строял Голямата пирамида|Човек на име Мерер водил дневник, докато превозвал камък за Голямата пирамида. Намерен е край Червено море през 2013 г. и не казва как са вдигани блоковете.
+c8rV63l_IRc|sr|Водио је дневник док је градио Велику пирамиду|Човек по имену Мерер водио је дневник док је превозио камен за Велику пирамиду. Пронађен је крај Црвеног мора 2013. и не каже како су блокови подигнути.
+c8rV63l_IRc|hr|Vodio je dnevnik dok je gradio Veliku piramidu|Čovjek po imenu Merer vodio je dnevnik dok je prevozio kamen za Veliku piramidu. Pronađen je kraj Crvenog mora 2013. i ne kaže kako su blokovi podignuti.
+c8rV63l_IRc|sl|Pisal je dnevnik, ko je gradil Veliko piramido|Mož po imenu Merer je vodil dnevnik, medtem ko je prevažal kamen za Veliko piramido. Našli so ga ob Rdečem morju leta 2013, o dvigovanju blokov pa ne pove nič.
+c8rV63l_IRc|sk|Písal si denník pri stavbe Veľkej pyramídy|Muž menom Merer si viedol denník, kým vozil kameň na Veľkú pyramídu. Našli ho pri Červenom mori v roku 2013 a o tom, ako sa bloky dostali hore, mlčí.
+c8rV63l_IRc|cs|Psal si deník při stavbě Velké pyramidy|Muž jménem Merer si vedl deník, když vozil kámen na Velkou pyramidu. Našel se u Rudého moře v roce 2013 a o tom, jak se bloky dostaly nahoru, mlčí.
+c8rV63l_IRc|pl|Prowadził dziennik podczas budowy Wielkiej Piramidy|Człowiek imieniem Merer prowadził dziennik, wożąc kamień na budowę Wielkiej Piramidy. Znaleziono go nad Morzem Czerwonym w 2013 roku. Nie mówi, jak podnoszono bloki.
+c8rV63l_IRc|hu|Naplót vezetett a Nagy Piramis építésekor|Egy Merer nevű férfi naplót vezetett, miközben követ szállított a Nagy Piramishoz. 2013-ban találták meg a Vörös-tengernél, és nem árulja el, hogyan emelték fel a tömböket.
+c8rV63l_IRc|ro|A ținut un jurnal în timp ce construia Marea Piramidă|Un om pe nume Merer a ținut un jurnal în timp ce transporta piatră pentru Marea Piramidă. A fost găsit lângă Marea Roșie în 2013 și nu spune cum au fost ridicate blocurile.
+c8rV63l_IRc|sq|Mbajti ditar ndërsa ndërtonte Piramidën e Madhe|Një burrë me emrin Merer mbajti ditar ndërsa transportonte gurë për Piramidën e Madhe. U gjet pranë Detit të Kuq në vitin 2013 dhe nuk tregon si u ngritën blloqet.
+c8rV63l_IRc|el|Κρατούσε ημερολόγιο χτίζοντας τη Μεγάλη Πυραμίδα|Ένας άντρας με το όνομα Μέρερ κρατούσε ημερολόγιο όσο μετέφερε πέτρα για τη Μεγάλη Πυραμίδα. Βρέθηκε στην Ερυθρά Θάλασσα το 2013 και δεν λέει πώς ανέβηκαν οι ογκόλιθοι.
+c8rV63l_IRc|tr|Büyük Piramit’i inşa ederken günlük tuttu|Merer adında bir adam, Büyük Piramit için taş taşırken günlük tuttu. 2013’te Kızıldeniz kıyısında bulunan günlük, blokların nasıl yükseltildiğini söylemiyor.
+c8rV63l_IRc|uz|U Buyuk ehromni qurayotib kundalik yuritgan|Merer ismli kishi Buyuk ehrom uchun tosh tashirkan, kundalik yuritgan. U 2013-yilda Qizil dengiz bo‘yida topilgan va bloklar qanday ko‘tarilganini aytmaydi.
+c8rV63l_IRc|ka|ის დღიურს წერდა დიდი პირამიდის მშენებლობისას|კაცი, სახელად მერერი, დღიურს წერდა, სანამ დიდი პირამიდისთვის ქვას ეზიდებოდა. ის 2013 წელს წითელ ზღვასთან იპოვეს და არ ამბობს, როგორ აჰქონდათ ლოდები.
+c8rV63l_IRc|he|הוא כתב יומן בזמן בניית הפירמידה הגדולה|אדם בשם מרר ניהל יומן בזמן שהוביל אבן לפירמידה הגדולה. היומן נמצא ליד ים סוף ב-2013, והוא לא מספר איך הועלו האבנים.
+c8rV63l_IRc|fa|او هنگام ساختن هرم بزرگ دفتر خاطرات می‌نوشت|مردی به نام مرر هنگام حمل سنگ برای هرم بزرگ دفتر روزانه می‌نوشت. این دفتر در سال ۲۰۱۳ کنار دریای سرخ پیدا شد و نمی‌گوید سنگ‌ها چگونه بالا رفتند.
+c8rV63l_IRc|hi|महान पिरामिड बनाते हुए उसने डायरी लिखी|मेरेर नाम का एक आदमी महान पिरामिड के लिए पत्थर ढोते हुए रोज़नामचा लिखता था। यह 2013 में लाल सागर के पास मिला, और इसमें यह नहीं लिखा कि पत्थर ऊपर कैसे चढ़े।
+c8rV63l_IRc|th|เขาจดบันทึกระหว่างสร้างมหาพีระมิด|ชายชื่อเมเรอร์จดบันทึกระหว่างขนหินไปสร้างมหาพีระมิด บันทึกนี้ถูกพบใกล้ทะเลแดงในปี 2013 และไม่ได้บอกว่าหินถูกยกขึ้นไปอย่างไร
+c8rV63l_IRc|vi|Ông viết nhật ký khi xây Đại Kim tự tháp|Một người tên Merer đã ghi nhật ký khi chở đá xây Đại Kim tự tháp. Nhật ký được tìm thấy gần Biển Đỏ năm 2013, và không nói các khối đá được đưa lên bằng cách nào.
+c8rV63l_IRc|id|Ia menulis buku harian saat membangun Piramida Agung|Seorang pria bernama Merer menulis catatan harian saat mengangkut batu untuk Piramida Agung. Catatan itu ditemukan di dekat Laut Merah pada 2013 dan tidak menjelaskan bagaimana balok-balok dinaikkan.
+c8rV63l_IRc|ms|Dia menulis diari ketika membina Piramid Agung|Seorang lelaki bernama Merer menulis catatan harian ketika mengangkut batu untuk Piramid Agung. Catatan itu ditemui berhampiran Laut Merah pada 2013 dan tidak menyebut bagaimana bongkah batu dinaikkan.
+c8rV63l_IRc|fil|Nagsulat siya ng talaarawan habang itinatayo ang Dakilang Piramide|Isang lalaking nagngangalang Merer ang nagsulat ng talaarawan habang naghahakot ng bato para sa Dakilang Piramide. Natagpuan ito sa Dagat na Pula noong 2013, at hindi nito sinasabi kung paano iniakyat ang mga bloke.
+c8rV63l_IRc|zh-Hans|他一边建造大金字塔，一边写日记|一个名叫梅勒的人在为大金字塔运送石料时写下了日志。这份日志2013年在红海边被发现，却没有说明石块是怎样升上去的。
+c8rV63l_IRc|zh-Hant|他一邊建造大金字塔，一邊寫日記|一個名叫梅勒的人在為大金字塔運送石料時寫下了日誌。這份日誌2013年在紅海邊被發現，卻沒有說明石塊是怎樣升上去的。
+c8rV63l_IRc|ja|大ピラミッドを建てながら日記をつけた男|メレルという男は、大ピラミッドの石を運びながら日誌をつけていました。2013年に紅海のそばで見つかった日誌は、石がどう持ち上げられたかを語りません。
+c8rV63l_IRc|ko|대피라미드를 지으며 일기를 쓴 남자|메레르라는 남자는 대피라미드에 쓸 돌을 나르며 일지를 썼습니다. 2013년 홍해 근처에서 발견된 이 일지는 돌을 어떻게 올렸는지는 말해 주지 않습니다.
+c8rV63l_IRc|sv|Han förde dagbok medan han byggde den stora pyramiden|En man vid namn Merer förde loggbok medan han fraktade sten till den stora pyramiden. Den hittades vid Röda havet 2013 och säger inget om hur blocken lyftes.
+c8rV63l_IRc|no|Han førte dagbok mens han bygde Den store pyramiden|En mann ved navn Merer førte loggbok mens han fraktet stein til Den store pyramiden. Den ble funnet ved Rødehavet i 2013 og sier ikke hvordan blokkene kom opp.
+c8rV63l_IRc|da|Han førte dagbog, mens han byggede Den Store Pyramide|En mand ved navn Merer førte logbog, mens han sejlede sten til Den Store Pyramide. Den blev fundet ved Det Røde Hav i 2013 og siger ikke, hvordan blokkene kom op.
+c8rV63l_IRc|fi|Hän piti päiväkirjaa rakentaessaan suurta pyramidia|Merer-niminen mies piti lokikirjaa kuljettaessaan kiveä suureen pyramidiin. Se löytyi Punaisenmeren rannalta vuonna 2013, eikä se kerro, miten lohkareet nostettiin.
+c8rV63l_IRc|is|Hann hélt dagbók á meðan hann reisti pýramídann mikla|Maður að nafni Merer hélt dagbók á meðan hann flutti stein í pýramídann mikla. Hún fannst við Rauðahafið árið 2013 og segir ekkert um hvernig steinarnir fóru upp.
+c8rV63l_IRc|et|Ta pidas päevikut suurt püramiidi ehitades|Mees nimega Merer pidas päevikut, vedades kive suure püramiidi jaoks. See leiti 2013. aastal Punase mere äärest ega ütle, kuidas plokid üles saadi.
+c8rV63l_IRc|lt|Jis rašė dienoraštį statydamas Didžiąją piramidę|Vyras, vardu Mereris, rašė dienoraštį, plukdydamas akmenis Didžiajai piramidei. Jis rastas prie Raudonosios jūros 2013 m. ir nepasako, kaip blokai buvo pakelti.
+#W whale
+t1XY6yxCaeM|fr|La baleine la plus seule n’est peut-être pas seule|Une baleine appelle à 52 hertz, une fréquence qu’aucune autre ne semble utiliser. Personne ne l’a jamais vue, et depuis 2010 on entend une seconde voix.
+t1XY6yxCaeM|it||Una balena canta a 52 hertz, una frequenza che nessun’altra sembra usare. Nessuno l’ha mai vista, e dal 2010 si sente una seconda voce.
+t1XY6yxCaeM|nl||Een walvis roept op 52 hertz, een toon die geen andere lijkt te gebruiken. Niemand heeft hem ooit gezien, en sinds 2010 is er een tweede stem.
+t1XY6yxCaeM|ca|La balena més solitària potser no està sola|Una balena canta a 52 hertz, una freqüència que cap altra sembla fer servir. Ningú no l’ha vista mai, i des del 2010 se sent una segona veu.
+t1XY6yxCaeM|uk||Кит кличе на частоті 52 герци, якою, схоже, не користується жоден інший. Його ніхто ніколи не бачив, а з 2010 року чути другий голос.
+t1XY6yxCaeM|bg|Най-самотният кит може би не е сам|Един кит пее на 52 херца, честота, която никой друг кит сякаш не използва. Никой не го е виждал, а от 2010 г. се чува втори глас.
+t1XY6yxCaeM|sr|Најусамљенији кит можда није сам|Један кит се оглашава на 52 херца, на фреквенцији коју изгледа не користи ниједан други. Нико га никада није видео, а од 2010. чује се и други глас.
+t1XY6yxCaeM|hr|Najusamljeniji kit možda nije sam|Jedan se kit glasa na 52 herca, na frekvenciji kojom se, čini se, ne služi nijedan drugi. Nitko ga nikad nije vidio, a od 2010. čuje se i drugi glas.
+t1XY6yxCaeM|sl|Najbolj osamljeni kit morda ni sam|Kit se oglaša pri 52 hercih, na frekvenci, ki je menda ne uporablja noben drug. Nihče ga ni nikoli videl, od leta 2010 pa se sliši še drugi glas.
+t1XY6yxCaeM|sk||Jedna veľryba volá na 52 hertzoch, na frekvencii, ktorú zrejme nepoužíva žiadna iná. Nikto ju nikdy nevidel a od roku 2010 počuť aj druhý hlas.
+t1XY6yxCaeM|cs||Jedna velryba volá na 52 hertzech, na frekvenci, kterou zřejmě nepoužívá žádná jiná. Nikdo ji nikdy neviděl a od roku 2010 je slyšet i druhý hlas.
+t1XY6yxCaeM|pl||Pewien wieloryb śpiewa na 52 hercach, częstotliwości, której chyba nie używa żaden inny. Nikt go nigdy nie widział, a od 2010 roku słychać drugi głos.
+t1XY6yxCaeM|hu|A legmagányosabb bálna talán nincs is egyedül|Egy bálna 52 hertzen énekel, olyan frekvencián, amelyet úgy tűnik, senki más nem használ. Soha senki nem látta, és 2010 óta egy második hang is hallatszik.
+t1XY6yxCaeM|ro||O balenă cântă la 52 de herți, o frecvență pe care nicio alta nu pare să o folosească. Nimeni nu a văzut-o vreodată, iar din 2010 se aude o a doua voce.
+t1XY6yxCaeM|sq|Balena më e vetmuar ndoshta nuk është vetëm|Një balenë thërret në 52 herc, një frekuencë që asnjë tjetër nuk duket se e përdor. Askush nuk e ka parë kurrë, dhe që nga viti 2010 dëgjohet një zë i dytë.
+t1XY6yxCaeM|el||Μια φάλαινα καλεί στα 52 χερτς, σε συχνότητα που καμία άλλη δεν φαίνεται να χρησιμοποιεί. Κανείς δεν την έχει δει ποτέ, και από το 2010 ακούγεται μια δεύτερη φωνή.
+t1XY6yxCaeM|uz|Eng yolg‘iz kit balki yolg‘iz emasdir|Bir kit 52 gers chastotada kuylaydi, bunday tovushni boshqa hech bir kit ishlatmaydi shekilli. Uni hech kim ko‘rmagan, 2010-yildan beri esa ikkinchi ovoz ham eshitiladi.
+t1XY6yxCaeM|ka|ყველაზე მარტოსული ვეშაპი შეიძლება მარტო არ იყოს|ერთი ვეშაპი 52 ჰერცზე მღერის, სიხშირეზე, რომელსაც თითქოს სხვა არცერთი იყენებს. ის არავის უნახავს, 2010 წლიდან კი მეორე ხმაც ისმის.
+t1XY6yxCaeM|he|אולי הלווייתן הבודד בעולם אינו לבד|לווייתן קורא ב-52 הרץ, תדר שנראה שאף לווייתן אחר אינו משתמש בו. איש לא ראה אותו מעולם, ומאז 2010 נשמע קול שני.
+t1XY6yxCaeM|fa|شاید تنهاترین نهنگ جهان تنها نباشد|نهنگی با بسامد ۵۲ هرتز می‌خواند، بسامدی که گویا هیچ نهنگ دیگری به کار نمی‌برد. هیچ‌کس هرگز آن را ندیده و از سال ۲۰۱۰ صدای دومی هم شنیده می‌شود.
+t1XY6yxCaeM|th||วาฬตัวหนึ่งร้องที่ความถี่ 52 เฮิรตซ์ ซึ่งดูเหมือนไม่มีวาฬตัวอื่นใช้ ไม่เคยมีใครเห็นมัน และตั้งแต่ปี 2010 มีเสียงที่สองดังขึ้น
+t1XY6yxCaeM|vi||Một con cá voi hát ở 52 hertz, tần số dường như không con nào khác dùng. Chưa ai từng thấy nó, và từ năm 2010 đã có giọng thứ hai.
+t1XY6yxCaeM|fil||May balyenang umaawit sa 52 hertz, dalas na tila walang ibang gumagamit. Wala pang nakakita rito, at mula 2010 ay may narinig nang ikalawang tinig.
+t1XY6yxCaeM|zh-Hans||有一头鲸以52赫兹鸣叫，似乎没有别的鲸使用这个频率。从来没有人见过它，而自2010年起，人们又听到了第二个声音。
+t1XY6yxCaeM|zh-Hant|最孤獨的鯨魚，也許並不孤單|有一頭鯨以52赫茲鳴叫，似乎沒有別的鯨使用這個頻率。從來沒有人見過牠，而自2010年起，人們又聽到了第二個聲音。
+t1XY6yxCaeM|ja||52ヘルツで鳴くクジラがいます。ほかのクジラは使わないとみられる高さです。姿を見た人はおらず、2010年からは二つ目の声も聞こえています。
+t1XY6yxCaeM|ko||52헤르츠로 노래하는 고래가 있습니다. 다른 고래는 쓰지 않는 듯한 주파수입니다. 아무도 본 적이 없고, 2010년부터는 두 번째 목소리도 들립니다.
+t1XY6yxCaeM|sv||En val sjunger på 52 hertz, en frekvens som ingen annan tycks använda. Ingen har någonsin sett den, och sedan 2010 hörs en andra röst.
+t1XY6yxCaeM|no||En hval synger på 52 hertz, en frekvens ingen andre ser ut til å bruke. Ingen har noen gang sett den, og siden 2010 er det hørt en stemme til.
+t1XY6yxCaeM|da||En hval synger ved 52 hertz, en frekvens, som ingen anden synes at bruge. Ingen har nogensinde set den, og siden 2010 er der hørt en stemme mere.
+t1XY6yxCaeM|fi||Eräs valas laulaa 52 hertsin taajuudella, jota mikään muu valas ei näytä käyttävän. Kukaan ei ole koskaan nähnyt sitä, ja vuodesta 2010 on kuultu toinen ääni.
+t1XY6yxCaeM|is|Einmana hvalurinn er kannski ekki einn|Hvalur syngur á 52 hertsum, tíðni sem enginn annar virðist nota. Enginn hefur nokkurn tíma séð hann og frá 2010 hefur önnur rödd heyrst.
+t1XY6yxCaeM|et|Kõige üksildasem vaal ei pruugigi üksi olla|Üks vaal laulab 52 hertsi juures, sagedusel, mida ükski teine ei paista kasutavat. Keegi pole teda kunagi näinud ja alates 2010. aastast kostab ka teine hääl.
+t1XY6yxCaeM|lt|Vienišiausias banginis galbūt nėra vienas|Banginis dainuoja 52 hercų dažniu, kurio, regis, nenaudoja joks kitas. Jo niekas niekada nematė, o nuo 2010 m. girdėti ir antras balsas.
+#N new materials
+y0Gj_PoSL5Q|ca|La IA va predir 2,2 milions de materials nous|La IA de Google va predir 2,2 milions d’estructures cristal·lines noves. Unes 380.000 semblen les més estables, i els laboratoris ja n’havien fet 736.
+y0Gj_PoSL5Q|uk||ШІ Google передбачив 2,2 мільйона нових кристалічних структур. Близько 380 000 виглядають найстабільнішими, а 736 з них лабораторії вже створили.
+y0Gj_PoSL5Q|bg|ИИ предсказа 2,2 милиона нови материала|ИИ на Google предсказа 2,2 милиона нови кристални структури. Около 380 000 изглеждат най-стабилни, а 736 вече са създадени в лаборатории.
+y0Gj_PoSL5Q|sr|ВИ је предвидела 2,2 милиона нових материјала|Гуглова ВИ предвидела је 2,2 милиона нових кристалних структура. Око 380.000 изгледа најстабилније, а 736 су лабораторије већ направиле.
+y0Gj_PoSL5Q|hr|Umjetna inteligencija predvidjela je 2,2 milijuna novih materijala|Googleova umjetna inteligencija predvidjela je 2,2 milijuna novih kristalnih struktura. Oko 380.000 izgleda najstabilnije, a 736 su laboratoriji već napravili.
+y0Gj_PoSL5Q|sl|Umetna inteligenca je napovedala 2,2 milijona novih materialov|Googlova umetna inteligenca je napovedala 2,2 milijona novih kristalnih struktur. Okoli 380.000 je videti najstabilnejših, 736 pa so jih laboratoriji že izdelali.
+y0Gj_PoSL5Q|sk||Umelá inteligencia Googlu predpovedala 2,2 milióna nových kryštálových štruktúr. Asi 380 000 vyzerá najstabilnejšie a 736 už laboratóriá vyrobili.
+y0Gj_PoSL5Q|cs||Umělá inteligence Googlu předpověděla 2,2 milionu nových krystalových struktur. Asi 380 000 vypadá nejstabilněji a 736 už laboratoře vyrobily.
+y0Gj_PoSL5Q|pl||AI Google przewidziała 2,2 miliona nowych struktur krystalicznych. Około 380 000 wygląda na najbardziej stabilne, a 736 laboratoria już wytworzyły.
+y0Gj_PoSL5Q|hu|A mesterséges intelligencia 2,2 millió új anyagot jósolt meg|A Google mesterséges intelligenciája 2,2 millió új kristályszerkezetet jósolt meg. Mintegy 380 000 tűnik a legstabilabbnak, 736-ot pedig a laboratóriumok már elő is állítottak.
+y0Gj_PoSL5Q|ro||Inteligența artificială de la Google a prezis 2,2 milioane de structuri cristaline noi. Circa 380.000 par cele mai stabile, iar 736 fuseseră deja obținute în laborator.
+y0Gj_PoSL5Q|sq|IA parashikoi 2,2 milionë materiale të reja|IA e Google parashikoi 2,2 milionë struktura të reja kristalore. Rreth 380.000 duken më të qëndrueshmet, dhe laboratorët kishin bërë tashmë 736 prej tyre.
+y0Gj_PoSL5Q|el||Η τεχνητή νοημοσύνη της Google πρόβλεψε 2,2 εκατομμύρια νέες κρυσταλλικές δομές. Περίπου 380.000 φαίνονται οι πιο σταθερές και τα εργαστήρια είχαν ήδη φτιάξει 736.
+y0Gj_PoSL5Q|uz|Sun’iy intellekt 2,2 million yangi materialni bashorat qildi|Google sun’iy intellekti 2,2 million yangi kristall tuzilmasini bashorat qildi. Taxminan 380 000 tasi eng barqaror ko‘rinadi, 736 tasini laboratoriyalar allaqachon yaratgan.
+y0Gj_PoSL5Q|ka|ხელოვნურმა ინტელექტმა 2,2 მილიონი ახალი მასალა იწინასწარმეტყველა|Google-ის ხელოვნურმა ინტელექტმა 2,2 მილიონი ახალი კრისტალური სტრუქტურა იწინასწარმეტყველა. დაახლოებით 380 000 ყველაზე სტაბილური ჩანს, 736 კი ლაბორატორიებში უკვე შექმნილია.
+y0Gj_PoSL5Q|he|בינה מלאכותית חזתה 2.2 מיליון חומרים חדשים|הבינה המלאכותית של גוגל חזתה 2.2 מיליון מבנים גבישיים חדשים. כ-380 אלף נראים היציבים ביותר, ו-736 מהם כבר יוצרו במעבדות.
+y0Gj_PoSL5Q|fa|هوش مصنوعی ۲٫۲ میلیون مادهٔ تازه را پیش‌بینی کرد|هوش مصنوعی گوگل ۲٫۲ میلیون ساختار بلوری تازه پیش‌بینی کرد. حدود ۳۸۰ هزار تا پایدارترین به نظر می‌رسند و آزمایشگاه‌ها پیش‌تر ۷۳۶ تا را ساخته بودند.
+y0Gj_PoSL5Q|th||AI ของ Google ทำนายโครงสร้างผลึกใหม่ 2.2 ล้านแบบ ราว 380,000 แบบดูเสถียรที่สุด และห้องทดลองสร้างได้แล้ว 736 แบบ
+y0Gj_PoSL5Q|vi||AI của Google dự đoán 2,2 triệu cấu trúc tinh thể mới. Khoảng 380.000 có vẻ ổn định nhất, và các phòng thí nghiệm đã tạo ra 736 trong số đó.
+y0Gj_PoSL5Q|fil||Hinulaan ng AI ng Google ang 2.2 milyong bagong istrukturang kristal. Mga 380,000 ang mukhang pinakamatatag, at 736 ang nagawa na ng mga laboratoryo.
+y0Gj_PoSL5Q|zh-Hans||谷歌的人工智能预测了220万种新的晶体结构。其中约38万种看起来最稳定，实验室已经独立制出了736种。
+y0Gj_PoSL5Q|zh-Hant|AI 預測了220萬種新材料|Google 的人工智慧預測了220萬種新的晶體結構。其中約38萬種看起來最穩定，實驗室已經獨立製出了736種。
+y0Gj_PoSL5Q|sv||Googles AI förutsade 2,2 miljoner nya kristallstrukturer. Omkring 380 000 ser stabilast ut, och 736 hade laboratorier redan framställt.
+y0Gj_PoSL5Q|no||Googles KI forutså 2,2 millioner nye krystallstrukturer. Rundt 380 000 ser mest stabile ut, og 736 var allerede laget i laboratorier.
+y0Gj_PoSL5Q|da||Googles AI forudsagde 2,2 millioner nye krystalstrukturer. Omkring 380.000 ser mest stabile ud, og 736 var allerede fremstillet i laboratorier.
+y0Gj_PoSL5Q|fi||Googlen tekoäly ennusti 2,2 miljoonaa uutta kiderakennetta. Noin 380 000 näyttää vakaimmilta, ja laboratoriot olivat jo valmistaneet niistä 736.
+y0Gj_PoSL5Q|is|Gervigreind spáði fyrir um 2,2 milljónir nýrra efna|Gervigreind Google spáði fyrir um 2,2 milljónir nýrra kristalbygginga. Um 380.000 virðast stöðugastar og rannsóknarstofur höfðu þegar búið til 736 þeirra.
+y0Gj_PoSL5Q|et|Tehisintellekt ennustas 2,2 miljonit uut materjali|Google’i tehisintellekt ennustas 2,2 miljonit uut kristallstruktuuri. Umbes 380 000 näivad kõige püsivamad ja 736 olid laborid juba valmistanud.
+y0Gj_PoSL5Q|lt|DI numatė 2,2 milijono naujų medžiagų|„Google“ dirbtinis intelektas numatė 2,2 milijono naujų kristalų struktūrų. Apie 380 000 atrodo stabiliausios, o 736 laboratorijos jau buvo pagaminusios.
+#O ocean
+773xpMCzNvw|hr|71 % oceanskog dna još nije kartirano|Samo je 28,7 % oceanskog dna detaljno kartirano. Zaranjamo ispod granice svjetla da vidimo što je dolje i što znanost još ne zna.
+773xpMCzNvw|fa|۷۱ درصد کف اقیانوس هنوز نقشه‌برداری نشده است|تنها ۲۸٫۷ درصد از کف اقیانوس با دقت نقشه‌برداری شده است. به فراسوی مرز نور می‌رویم تا ببینیم آن پایین چیست و علم هنوز چه نمی‌داند.
+773xpMCzNvw|ca|El 71% del fons oceànic encara no està cartografiat|Només el 28,7% del fons oceànic s’ha cartografiat en detall. Baixem més enllà de la llum per veure què hi ha i què no sap encara la ciència.
+773xpMCzNvw|hu|Az óceánfenék 71%-a még feltérképezetlen|Az óceánfenéknek csak 28,7%-át térképezték fel részletesen. A fény határa alá merülünk, hogy lássuk, mi van odalent, és mit nem tud még a tudomány.
+773xpMCzNvw|sl|71 % oceanskega dna še ni kartiranega|Podrobno je kartiranega le 28,7 % oceanskega dna. Spustimo se pod mejo svetlobe, da vidimo, kaj je tam spodaj in česa znanost še ne ve.
+773xpMCzNvw|bg|71% от океанското дъно все още не е картографирано|Само 28,7% от океанското дъно е картографирано подробно. Спускаме се отвъд светлината, за да видим какво има долу и какво науката още не знае.
+773xpMCzNvw|sr|71% океанског дна још није мапирано|Само 28,7% океанског дна је детаљно мапирано. Зарањамо испод границе светлости да видимо шта је доле и шта наука још не зна.
+773xpMCzNvw|he|71% מקרקעית האוקיינוס עדיין לא מופו|רק 28.7% מקרקעית האוקיינוס מופו בפירוט. אנחנו צוללים אל מעבר לאור כדי לראות מה יש שם ומה המדע עדיין לא יודע.
+773xpMCzNvw|sq|71% e fundit të oqeanit ende nuk është hartuar|Vetëm 28,7% e fundit të oqeanit është hartuar me hollësi. Zhytemi përtej dritës për të parë çfarë ka poshtë dhe çfarë nuk di ende shkenca.
+773xpMCzNvw|uz|Okean tubining 71 foizi hali xaritaga tushirilmagan|Okean tubining atigi 28,7 foizi batafsil xaritalangan. Yorug‘lik yetmaydigan joyga tushib, u yerda nima borligini va fan hali nimani bilmasligini ko‘ramiz.
+773xpMCzNvw|ka|ოკეანის ფსკერის 71% ჯერ კიდევ არ არის რუკაზე|ოკეანის ფსკერის მხოლოდ 28,7% არის დეტალურად დატანილი რუკაზე. სინათლის მიღმა ჩავდივართ, რომ ვნახოთ, რა არის იქ და რა არ იცის ჯერ მეცნიერებამ.
+773xpMCzNvw|is|71% hafsbotnsins er enn ókortlagt|Aðeins 28,7% hafsbotnsins hafa verið kortlögð í smáatriðum. Við köfum niður fyrir ljósið til að sjá hvað er þar og hvað vísindin vita ekki enn.
+773xpMCzNvw|et|71% ookeanipõhjast on endiselt kaardistamata|Üksikasjalikult on kaardistatud vaid 28,7% ookeanipõhjast. Sukeldume valguse piirist allapoole, et näha, mis seal on ja mida teadus veel ei tea.
+773xpMCzNvw|lt|71 % vandenyno dugno vis dar nekartografuota|Išsamiai kartografuota tik 28,7 % vandenyno dugno. Neriame žemiau šviesos ribos pažiūrėti, kas ten yra ir ko mokslas dar nežino.
+773xpMCzNvw|zh-Hant|71% 的海底仍未繪製成圖|只有28.7%的海底被詳細測繪過。我們潛到光線之下，看看那裡有什麼，以及科學還不知道什麼。
+#C crystals
+ER9w5ke8t1M|hr|48 000 kristala. Umjetna inteligencija predvidjela je još 380 000.|Ljudi su pronašli 48 000 stabilnih kristala. Umjetna inteligencija zatim je predvidjela još 380 000, a laboratoriji su ih već napravili 736.
+ER9w5ke8t1M|fa|۴۸ هزار بلور؛ هوش مصنوعی ۳۸۰ هزار تای دیگر را پیش‌بینی کرد|انسان ۴۸ هزار بلور پایدار یافته بود. سپس هوش مصنوعی ۳۸۰ هزار تای دیگر را پیش‌بینی کرد و آزمایشگاه‌ها تاکنون ۷۳۶ تا را ساخته‌اند.
+ER9w5ke8t1M|ca|48.000 cristalls. I la IA en va predir 380.000 més.|Els humans havien trobat 48.000 cristalls estables. Després una IA en va predir 380.000 més, i els laboratoris ja n’han fet 736.
+ER9w5ke8t1M|hu|48 000 kristály. Az MI további 380 000-et jósolt meg.|Az emberek 48 000 stabil kristályt találtak. Azután egy mesterséges intelligencia további 380 000-et jósolt meg, és a laboratóriumok már 736-ot elő is állítottak.
+ER9w5ke8t1M|sl|48.000 kristalov. Umetna inteligenca je napovedala še 380.000.|Ljudje so našli 48.000 stabilnih kristalov. Potem je umetna inteligenca napovedala še 380.000 novih, laboratoriji pa so jih že izdelali 736.
+ER9w5ke8t1M|bg|48 000 кристала. ИИ предсказа още 380 000.|Хората бяха открили 48 000 стабилни кристала. След това ИИ предсказа още 380 000, а лабораториите вече са създали 736 от тях.
+ER9w5ke8t1M|sr|48.000 кристала. ВИ је предвидела још 380.000.|Људи су пронашли 48.000 стабилних кристала. Онда је ВИ предвидела још 380.000, а лабораторије су их већ направиле 736.
+ER9w5ke8t1M|he|48,000 גבישים. בינה מלאכותית חזתה עוד 380,000|בני אדם מצאו 48,000 גבישים יציבים. אחר כך חזתה בינה מלאכותית עוד 380,000, ומעבדות כבר יצרו 736 מהם.
+ER9w5ke8t1M|sq|48.000 kristale. IA parashikoi edhe 380.000 të tjera.|Njerëzit kishin gjetur 48.000 kristale të qëndrueshme. Pastaj një IA parashikoi edhe 380.000 të tjera, dhe laboratorët kanë bërë tashmë 736.
+ER9w5ke8t1M|uz|48 000 kristall. Sun’iy intellekt yana 380 000 tasini bashorat qildi.|Odamlar 48 000 barqaror kristallni topgan edi. Keyin sun’iy intellekt yana 380 000 tasini bashorat qildi, laboratoriyalar 736 tasini yaratib bo‘ldi.
+ER9w5ke8t1M|ka|48 000 კრისტალი. ხელოვნურმა ინტელექტმა კიდევ 380 000 იწინასწარმეტყველა.|ადამიანებმა 48 000 სტაბილური კრისტალი იპოვეს. შემდეგ ხელოვნურმა ინტელექტმა კიდევ 380 000 იწინასწარმეტყველა, ლაბორატორიებმა კი უკვე 736 შექმნეს.
+ER9w5ke8t1M|is|48.000 kristallar. Gervigreind spáði fyrir um 380.000 í viðbót.|Menn höfðu fundið 48.000 stöðuga kristalla. Þá spáði gervigreind fyrir um 380.000 í viðbót og rannsóknarstofur hafa þegar búið til 736.
+ER9w5ke8t1M|et|48 000 kristalli. Tehisintellekt ennustas veel 380 000.|Inimesed olid leidnud 48 000 püsivat kristalli. Siis ennustas tehisintellekt veel 380 000 ja laborid on neist 736 juba valmistanud.
+ER9w5ke8t1M|lt|48 000 kristalų. DI numatė dar 380 000.|Žmonės buvo radę 48 000 stabilių kristalų. Tada dirbtinis intelektas numatė dar 380 000, o laboratorijos jau pagamino 736.
+ER9w5ke8t1M|zh-Hant|4.8萬種晶體，AI 又預測了38萬種|人類找到了4.8萬種穩定晶體。之後人工智慧又預測了38萬種，實驗室已經製出了736種。
+#X singles
+gEE_nUZ3r7Q|ca|Napoleó no va trencar el nas de l’Esfinx|L’exèrcit de Napoleó no va trencar el nas de l’Esfinx. Un dibuix de 1737 ja la mostra sense nas, dècades abans que ell arribés.
+XXSPECjdw1U|zh-Hant|獅身人面像底下藏著失落的圖書館嗎？|1930年代，美國靈媒埃德加·凱西說，亞特蘭提斯的難民把紀錄藏在獅身人面像附近。1991年的掃描發現了空洞，但從未有人找到任何紀錄。
+#A moai
+zzUPRb2DJzY|ca|18 persones van fer caminar una estàtua de 4 tones|La gent de Rapa Nui sempre ha dit que els moai van caminar fins al seu lloc. El 2012, divuit persones amb tres cordes van fer avançar una rèplica de 4,35 tones uns cent metres.
+zzUPRb2DJzY|uk|18 людей змусили йти чотиритонну статую|Жителі Рапа-Нуї завжди казали, що моаї самі дійшли до своїх місць. У 2012 році вісімнадцять людей із трьома мотузками провели копію вагою 4,35 тонни приблизно на сто метрів.
+zzUPRb2DJzY|sl|18 ljudi je 4-tonski kip pripravilo do hoje|Prebivalci Rapa Nuija so vedno pravili, da so moai do svojih mest prišli peš. Leta 2012 je osemnajst ljudi s tremi vrvmi premaknilo 4,35-tonsko kopijo približno sto metrov.
+zzUPRb2DJzY|fil|18 tao ang nagpalakad sa estatwang 4 na tonelada|Laging sinasabi ng mga taga-Rapa Nui na naglakad ang mga moai patungo sa kanilang puwesto. Noong 2012, labingwalong tao na may tatlong lubid ang nagpalakad sa replikang 4.35 tonelada nang mga isandaang metro.
+zzUPRb2DJzY|hi|18 लोगों ने 4 टन की मूर्ति को चलाया|रापा नुई के लोग हमेशा कहते आए हैं कि मोआई अपनी जगह तक चलकर गए। 2012 में अठारह लोगों ने तीन रस्सियों से 4.35 टन की प्रतिकृति को लगभग सौ मीटर चलाया।
+#T king tut
+tvra3wcPnXA|ca|La tomba de Tutankamon: encara sense resoldre|Tutankamon va morir amb uns dinou anys i sense hereu. Més de 3.300 anys després, metges i arqueòlegs encara discuteixen com va morir, qui eren els seus pares i què pot quedar amagat darrere els murs de la seva tomba.|La pintura encara era humida;Un infant en un tron trencat;El retorn dels antics déus;Una reina i cap hereu;El misteri mèdic;Què va matar el rei?;La tomba i el descobriment;“Coses meravelloses”;Una daga del cel;Primera llegenda: la maledicció;Segona llegenda: assassinat?;Carter es va endur objectes de la tomba?;Què hi ha darrere el mur?;Els escanejos de radar;Queda una pregunta
+tvra3wcPnXA|uk|Гробниця Тутанхамона: досі не розгадана|Тутанхамон помер приблизно у дев’ятнадцять років, не залишивши спадкоємця. Понад 3300 років по тому лікарі та археологи досі сперечаються, як він помер, хто були його батьки і що може ховатися за стінами його гробниці.|Фарба ще не висохла;Дитина на зламаному троні;Повернення старих богів;Цариця і жодного спадкоємця;Медична загадка;Що вбило царя?;Гробниця та відкриття;«Чудові речі»;Кинджал із неба;Перша легенда: прокляття;Друга легенда: вбивство?;Чи брав Картер речі з гробниці?;Що ховається за стіною?;Радарні сканування;Залишилося одне питання
+tvra3wcPnXA|sl|Tutankamonova grobnica: še vedno nerešena|Tutankamon je umrl pri približno devetnajstih letih in ni zapustil dediča. Več kot 3300 let pozneje se zdravniki in arheologi še vedno prepirajo, kako je umrl, kdo so bili njegovi starši in kaj se morda skriva za stenami njegove grobnice.|Barva je bila še mokra;Otrok na zlomljenem prestolu;Vrnitev starih bogov;Kraljica in nobenega dediča;Medicinska uganka;Kaj je ubilo kralja?;Grobnica in odkritje;»Čudovite reči«;Bodalo z neba;Prva legenda: prekletstvo;Druga legenda: umor?;Je Carter vzel predmete iz grobnice?;Kaj je za steno?;Radarska snemanja;Ostaja eno vprašanje
+tvra3wcPnXA|fil|Ang libingan ni Tutankhamun: hindi pa rin nalulutas|Namatay si Tutankhamun sa edad na mga labinsiyam at walang naiwang tagapagmana. Makalipas ang mahigit 3,300 taon, pinagtatalunan pa rin kung paano siya namatay, sino ang mga magulang niya, at ano ang maaaring nakatago sa likod ng mga dingding ng libingan.|Basa pa ang pintura;Isang bata sa sirang trono;Ang pagbabalik ng mga lumang diyos;Isang reyna, walang tagapagmana;Ang hiwagang medikal;Ano ang pumatay sa hari?;Ang libingan at ang pagkatuklas;“Mga kahanga-hangang bagay”;Isang punyal mula sa langit;Unang alamat: ang sumpa;Ikalawang alamat: pagpatay?;Kumuha ba si Carter ng mga gamit?;Ano ang nasa likod ng dingding?;Ang mga scan ng radar;Isang tanong ang natitira
+tvra3wcPnXA|hi|तूतनखामुन का मकबरा: अब भी अनसुलझा|तूतनखामुन की मृत्यु लगभग उन्नीस साल की उम्र में हुई और उसका कोई वारिस नहीं था। 3,300 से ज़्यादा साल बाद भी चिकित्सक और पुरातत्वविद बहस करते हैं कि वह कैसे मरा, उसके माता-पिता कौन थे और मकबरे की दीवारों के पीछे क्या छिपा हो सकता है।|रंग अभी गीला था;टूटे सिंहासन पर एक बच्चा;पुराने देवताओं की वापसी;एक रानी, और कोई वारिस नहीं;चिकित्सा की पहेली;राजा की मौत किससे हुई?;मकबरा और उसकी खोज;“अद्भुत चीज़ें”;आसमान से आया खंजर;पहली किंवदंती: श्राप;दूसरी किंवदंती: हत्या?;क्या कार्टर ने मकबरे से चीज़ें लीं?;दीवार के पीछे क्या है?;रडार स्कैन;एक सवाल बाकी है

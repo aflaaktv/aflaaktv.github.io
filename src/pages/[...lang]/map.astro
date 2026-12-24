@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import World from '../../components/World.astro';
+import { ui, year } from '../../data/ui.js';
+import { full, langPaths } from '../../lib/content.js';
+import { places } from '../../lib/places.js';
+export const getStaticPaths = () => langPaths();
+const { lang } = Astro.props;
+const u = ui[lang], own = full.includes(lang) ? lang : 'en', groups = places(lang);
+---
+<Base lang={lang} path="map/" title={u.map} desc={u.mapLead}>
+  <section class="worldwrap"><div class="band worldhead" style="padding-top:clamp(130px,12vw,170px)"><h1>{u.map}</h1><p class="lede">{u.mapLead}</p></div><World lang={lang} linkAll />
+    <div class="band"><div class="places">{groups.map((g, i) => <section id={`g${i}`}>{g.items.map((it) => <a href={it.u}><Photo name={it.pic} alt="" sizes="96px" /><strong lang={it.news ? own : undefined}>{it.t}</strong><span class="sub">{it.news ? `${u.news} · ` : ''}{year(lang, it.y)}</span></a>)}</section>)}</div></div>
+  </section>
+</Base>

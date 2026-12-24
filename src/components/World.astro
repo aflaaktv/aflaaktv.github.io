@@ -1,0 +1,12 @@
+---
+// NASA's Blue Marble with a round photo wherever a story happened. Longitude and latitude map straight onto the picture.
+import Photo from './Photo.astro';
+import { ui } from '../data/ui.js';
+import { places } from '../lib/places.js';
+import { href } from '../data/langs.js';
+const { lang, linkAll = false } = Astro.props;
+const groups = places(lang), N = 74, S = -50;
+---
+<div class="world"><div class="globe"><Photo name="earth" alt={ui[lang].mapLead} sizes="(max-width:860px) 230vw, 100vw" class="sat" />
+  {groups.map((g, i) => <a class="pin" href={g.items.length > 1 || linkAll ? `${href(lang, 'map/')}#g${i}` : g.items[0].u} style={`left:${(((g.p[1] + 180) / 360) * 100).toFixed(2)}%;top:${(((N - g.p[0]) / (N - S)) * 100).toFixed(2)}%`} aria-label={g.items.map((x) => x.t).join(' · ')}><Photo name={g.items[0].pic} alt="" sizes="80px" small />{g.items.length > 1 && <b>{g.items.length}</b>}<span>{g.items[0].t}</span></a>)}
+</div></div>

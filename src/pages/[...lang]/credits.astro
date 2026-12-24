@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import { full, langPaths } from '../../lib/content.js';
+import { names, credit, caption } from '../../data/pictures.js';
+export const getStaticPaths = () => langPaths(full);
+const { lang } = Astro.props;
+const T = { en: ['Picture credits', 'Every photo on this site, who made it and under which licence we use it. The photos are cropped and made smaller to fit the pages.', 'Licence', 'Original'], ar: ['حقوق الصور', 'كل صور الموقع ومن التقطها وبأي رخصة نستخدمها. وقد اقتُصّت الصور وصُغّرت لتناسب الصفحات.', 'الرخصة', 'الأصل'] }[lang];
+---
+<Base lang={lang} path="credits/" title={T[0]} desc={T[1]} alts={full}>
+  <header class="hero slim" style="--c:#a8552c"><div class="cam"><Photo name="lascaux" alt="" eager /></div><div class="say"><h1>{T[0]}</h1><p class="dek">{T[1]}</p></div></header>
+  <section class="band"><ul class="shots">{names.map((n) => { const p = credit(n); return <li><Photo name={n} alt="" sizes="300px" /><p>{caption(n, lang)}</p><span class="sub"><bdi>{p.by}</bdi> · {p.licUrl ? <a href={p.licUrl} rel="license noopener">{p.lic}</a> : p.lic} · <a href={p.src} rel="noopener">{T[3]}</a></span></li>; })}</ul></section>
+</Base>

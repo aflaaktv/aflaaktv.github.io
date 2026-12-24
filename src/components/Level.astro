@@ -1,0 +1,5 @@
+---
+import { ui } from '../data/ui.js';
+const { n, lang } = Astro.props;
+---
+<span class={`level v${n}`}><i aria-hidden="true">{[1, 2, 3, 4].map((i) => <b class={i <= n ? 'on' : ''} />)}</i>{ui[lang][`lv${n}`]}</span>

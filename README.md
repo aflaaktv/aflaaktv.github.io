@@ -1,12 +1,12 @@
-# AFLAAK documentary studio website
+# aflaak.tv
 
-The site is built with Astro and Tailwind and published as static HTML on GitHub Pages. No visitor account, server, or paid service is needed to read the site.
+The website of the AFLAAK documentary channel: articles, rated claims and sources for every film, discoveries, a sky machine and a map, in 44 languages. A static site made with Astro and published on GitHub Pages.
 
-## Update the journal or video library
+- `content/videos/`: one file for each film, with its article, claims and sources. A film with `held: true` stays off the site.
+- `content/news/`: one file for each story.
+- `src/data/`: texts of the interface, translated titles and chapters, photo credits.
+- `backend/`: the comments and visits service for Google Apps Script.
 
-1. Download and extract `aflaak-source.zip`. Use Node.js 22 or newer and run `npm ci`.
-2. Add or edit Markdown in `src/content/articles/`. Keep titles and descriptions specific; verify sources and links. Update the video library in `src/site.js` and static images in `public/media/`.
-3. Run `npm run dev` for a local preview, then `npm run build`. `SITE_URL` sets the canonical origin (default `https://aflaaktv.github.io`), and `BASE_PATH` is available when deploying to a project subpath.
-4. Check the built website locally with `npm run preview`. Zip the **contents** of `dist` as `aflaak-site.zip`, then replace the site's artifact and the source ZIP in the main branch. The Pages workflow publishes the reviewed build.
+`npm ci && npm run build && npm run check` makes the site in `dist/`. A push to `main` publishes it. The site before December 2026 is kept in the branch `old-site`.
 
-The Orion image and processing credits are on the linked NASA Science release. The site uses the AFLAAK logo and the existing AFLAAK YouTube thumbnails. Fonts are self-hosted, open-license packages; their licenses are in the source archive. Video links open on YouTube and are not loaded automatically.
+Photographs belong to their authors and keep their own licences: see https://aflaak.tv/credits/.

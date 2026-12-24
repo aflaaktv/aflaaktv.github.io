@@ -1,0 +1,18 @@
+---
+import { ui, year } from '../data/ui.js';
+const { lang, head = 'h2' } = Astro.props;
+const u = ui[lang], H = head;
+const marks = [-10500, -2560, -1323, -30, 1378, new Date().getFullYear()];
+const more = { en: ['Show constellations', 'Spring equinox, just before dawn', 'Orion at its highest', 'Orion’s Belt stands {n}° high'], ar: ['أظهر الكوكبات', 'الاعتدال الربيعي قبيل الفجر', 'الجبار في أعلى موضع له', 'ارتفاع حزام الجبار {n}°'] }[lang] ?? null;
+---
+<section class="sky" data-bc={u.bc} data-ad={u.ad} data-more={more ? JSON.stringify(more) : ''}>
+  <canvas aria-hidden="true"></canvas>
+  <div class="skytop"><H>{u.sky}</H><p>{u.skyLead}</p></div>
+  <div class="skyctl">
+    <output class="yr">{year(lang, -2560)}</output>
+    <p class="cap"></p>
+    <input type="range" min="-10500" max="2026" step="10" value="-2560" id="sky-year" aria-label={u.sky} />
+    <div class="marks">{marks.map((y) => <button data-y={y}>{year(lang, y)}</button>)}</div>
+    <div class="faces" role="group"><button data-face="s" aria-pressed="true">{u.south}</button><button data-face="e" aria-pressed="false">{u.east}</button></div>
+  </div>
+</section>

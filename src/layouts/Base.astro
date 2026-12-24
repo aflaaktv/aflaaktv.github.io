@@ -1,0 +1,75 @@
+---
+import '../styles/site.css';
+import { langs, byCode, href, site, subscribe, channel, patreon } from '../data/langs.js';
+import { ui } from '../data/ui.js';
+import { full, abs } from '../lib/content.js';
+import { api } from '../config.js';
+import Photo from '../components/Photo.astro';
+import arHead from '@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2?url';
+import arText from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2?url';
+import laHead from '@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-latin-wght-normal.woff2?url';
+import laText from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wght-normal.woff2?url';
+import cyHead from '@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-cyrillic-wght-normal.woff2?url';
+import cyText from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-cyrillic-wght-normal.woff2?url';
+const fonts = { arabic: [arHead, arText], latin: Astro.props.lang === 'vi' ? [laText] : [laHead, laText], cyrillic: [cyHead, cyText] };
+const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code), image = `${site}/photo/og-share.jpg`, ld = [], type = 'website', noindex = false, tone = '', video, published } = Astro.props;
+const to = path === "404/" ? "" : path;
+const L = byCode[lang], u = ui[lang], home = path === '' && !noindex;
+const nav = [['films/', u.films], ['news/', u.news], ['sky/', u.sky], ['map/', u.map]];
+const own = full.includes(lang) ? lang : 'en';
+const about = { en: ['How we work', 'Privacy', 'Picture credits'], ar: ['كيف نعمل', 'الخصوصية', 'حقوق الصور'] };
+const org = { '@type': 'Organization', '@id': site + '/#org', name: 'AFLAAK', alternateName: ['أفلاك'], url: site + '/', logo: site + '/media/logo.png', sameAs: [channel, patreon], email: 'contact@aflaak.tv' };
+const graph = { '@context': 'https://schema.org', '@graph': [org, ...(home ? [{ '@type': 'WebSite', '@id': site + '/#site', url: site + '/', name: 'AFLAAK', alternateName: ['أفلاك', L.name], inLanguage: lang, publisher: { '@id': site + '/#org' } }] : []), ...ld] };
+const pageTitle = home ? `${L.name === 'AFLAAK' ? 'AFLAAK' : `${L.name} | AFLAAK`}: ${title}` : `${title} | ${L.name}`;
+const canon = abs(lang, to);
+---
+<!doctype html>
+<html lang={lang} dir={L.dir} data-script={L.script}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={desc.slice(0, 300)} />
+  {noindex ? <meta name="robots" content="noindex" /> : <><meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" /><link rel="canonical" href={canon} /></>}
+  {(fonts[L.script] ?? []).map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
+  {!noindex && alts.map((c) => <link rel="alternate" hreflang={c === 'fil' ? 'fil' : c} href={abs(c, to)} />)}
+  {!noindex && <link rel="alternate" hreflang="x-default" href={abs('en', to)} />}
+  <meta property="og:site_name" content="AFLAAK" /><meta property="og:type" content={type} />
+  <meta property="og:title" content={title} /><meta property="og:description" content={desc.slice(0, 200)} />
+  <meta property="og:url" content={canon} /><meta property="og:image" content={image} /><meta property="og:locale" content={lang.replace('-', '_')} />
+  {published && <meta property="article:published_time" content={published} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="color-scheme" content="light dark" /><meta name="theme-color" content="#0c0a09" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="apple-touch-icon" href="/media/logo.png" /><link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="AFLAAK" href={`/rss-${own}.xml`} />
+  <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
+  <script type="speculationrules" set:html={JSON.stringify({ prerender: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/s/*' } }] }, eagerness: 'moderate' }] })} />
+  {home && lang === 'en' && <script is:inline>try{var s=localStorage.lang;if(!s&&!/bot|crawl|spider|lighthouse|preview/i.test(navigator.userAgent)&&!navigator.webdriver){var A="ar es pt fr de it nl ca ru uk bg sr hr sl sk cs pl hu ro sq el tr uz ka he fa hi th vi id ms fil ja ko sv no da fi is et lt".split(" ");for(var l of navigator.languages||[]){l=l.toLowerCase();var b=l.split("-")[0];if(b=="en")break;if(b=="zh"){s=/tw|hk|mo|hant/.test(l)?"zh-Hant":"zh-Hans";break}b={iw:"he",nb:"no",nn:"no",tl:"fil","in":"id"}[b]||b;if(A.includes(b)){s=b;break}}}if(s&&s!="en")location.replace("/"+s+"/"+location.hash)}catch(e){}</script>}
+</head>
+<body class={tone} data-lang={lang} data-api={api} data-path={path}>
+  <a class="skip" href="#main">{u.read}</a>
+  <header class="top">
+    <a class="brand" href={href(lang)} aria-label="AFLAAK">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M27 3h10l17 42H43L32 15 21 45H10z" fill="currentColor" /><path d="M41 9.5C52 5 60.500 5.500 61 10.500 61.800 19 43 32 24 37.500 11 41 3 39.800 3 34.800c0-4 5-9.300 13.500-14.300C10.500 25.500 7.500 29 8 31.300c1 3.700 11 2.200 22-2.300C45 23 56 14.500 55 11c-.6-2-6-2.300-14-1.500z" fill="#e8b33a" /></svg>
+      <span>{L.name}</span>
+    </a>
+    <nav aria-label="AFLAAK">{nav.map(([p, t]) => <a href={href(lang, p)} aria-current={path.startsWith(p) ? 'page' : undefined}>{t}</a>)}{full.includes(lang) && <a href={href(lang, 'evidence/')} aria-current={path === 'evidence/' ? 'page' : undefined}>{u.evidence}</a>}</nav>
+    <div class="tools">
+      <button class="ic" data-open="search" aria-label={u.search}><svg viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500" /><path d="m15.500 15.500 5 5" /></svg></button>
+      <button class="lang" data-open="langs" aria-label={u.language}><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z" /></svg><span>{L.own}</span></button>
+    </div>
+  </header>
+  <main id="main"><slot /></main>
+  <footer>
+    <section class="scene"><Photo name="milky" alt="" /><div><p class="sign">{u.tagline}</p><p class="acts"><a class="btn go" href={subscribe}>{u.subscribe}</a></p></div></section>
+    <div class="fnav"><nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}<a href={href(own, 'evidence/')} hreflang={own} lang={own}>{ui[own].evidence}</a><a href={href(own, 'about/')} hreflang={own} lang={own}>{about[own][0]}</a><a href={href(own, 'credits/')} hreflang={own} lang={own}>{about[own][2]}</a><a href={href(own, 'privacy/')} hreflang={own} lang={own}>{about[own][1]}</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={patreon}>Patreon</a><a href={`/rss-${own}.xml`}>RSS</a></nav>
+    <nav class="flangs" aria-label={u.language}>{langs.map((l) => <a href={abs(alts.includes(l.code) ? l.code : l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</nav>
+    </div>
+  </footer>
+  <dialog id="search"><form method="dialog"><input type="search" id="q" placeholder={u.search} aria-label={u.search} autocomplete="off" /><button aria-label="×">×</button></form><ol class="hits"></ol></dialog>
+  <dialog id="langs"><form method="dialog"><h2>{u.language}</h2><button aria-label="×">×</button></form><div class="grid">{langs.map((l) => <a href={abs(l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} dir={l.dir} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</div></dialog>
+  <aside class="hint" id="hint" hidden><a></a><button aria-label="×">×</button></aside>
+  <script type="application/json" id="hints" set:html={JSON.stringify(Object.fromEntries(alts.filter((c) => c !== lang).map((c) => [c, [ui[c].suggest, href(c, to)]])))} />
+  <script src="../scripts/site.js"></script>
+</body>
+</html>

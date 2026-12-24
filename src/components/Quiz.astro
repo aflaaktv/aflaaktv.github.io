@@ -1,0 +1,15 @@
+---
+import { ui } from '../data/ui.js';
+import { videos } from '../lib/content.js';
+import { href } from '../data/langs.js';
+import Photo from './Photo.astro';
+import { hero } from '../data/pictures.js';
+const { lang, head = 'h2' } = Astro.props;
+const u = ui[lang], H = head;
+const T = { en: { a: ['The evidence backs it', 'Still disputed', 'Legend'], n: 'Next claim', s: 'Your score', r: ['Right.', 'Not quite.'] }, ar: { a: ['تدعمه الأدلة', 'ما زال موضع خلاف', 'أسطورة'], n: 'الادعاء التالي', s: 'نقاطك', r: ['صحيح.', 'ليس تمامًا.'] } }[lang];
+const all = videos.flatMap((v) => v[lang].claims.map(([c, n, w]) => ({ c, n, w, t: v[lang].title, u: href(lang, `films/${v.slug}/`), p: hero[v.slug] })));
+---
+<section class="quiz"><div class="qpic"><Photo name="sphinxnight" alt="" /></div>
+  <div class="card q" data-t={JSON.stringify(T)} data-lv={JSON.stringify([0, 1, 2, 3, 4].map((n) => u[`lv${n}`]))}><H>{u.quiz}</H><p class="claim"></p><div class="opts">{T.a.map((a, i) => <button data-a={i}>{a}</button>)}</div><div class="ans" aria-live="polite" hidden></div><p class="score"></p></div>
+  <script type="application/json" id="claims" set:html={JSON.stringify(all).replace(/</g, '\\u003c')} />
+</section>

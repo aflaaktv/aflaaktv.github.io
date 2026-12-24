@@ -1,0 +1,10 @@
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// Turns an article body into HTML, one part per section, so that photos can stand between them. "## " starts a heading; [id] cites a source from the article's list.
+export function render(body, sources) {
+  const ids = Object.keys(sources), toc = [], parts = [''];
+  for (const b of body.trim().split(/\n\s*\n/)) {
+    if (b.startsWith('## ')) { const t = esc(b.slice(3).trim()), id = `p${toc.length + 1}`; toc.push({ id, t }); parts.push(`<h2 id="${id}">${t}</h2>\n`); }
+    else parts[parts.length - 1] += `<p>${esc(b.trim()).replace(/\s?\[([a-z0-9]+)\]/g, (m, k) => (ids.includes(k) ? `<a class="cite" href="#src-${k}">${ids.indexOf(k) + 1}</a>` : m))}</p>\n`;
+  }
+  return { parts, toc, words: body.split(/\s+/).length };
+}

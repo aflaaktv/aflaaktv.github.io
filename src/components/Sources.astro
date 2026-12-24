@@ -1,0 +1,5 @@
+---
+const { sources, lang } = Astro.props;
+const kind = { en: { study: 'Study', agency: 'Institution', museum: 'Museum', book: 'Book', press: 'Report', archive: 'Archive' }, ar: { study: 'دراسة', agency: 'مؤسسة', museum: 'متحف', book: 'كتاب', press: 'تقرير', archive: 'أرشيف' } }[lang === 'ar' ? 'ar' : 'en'];
+---
+<ol class="srcs">{Object.entries(sources).map(([k, [type, ref, url]]) => <li id={`src-${k}`}><span class="kind">{kind[type]}</span><span lang="en" dir="ltr">{ref} {url && <a href={url} rel="noopener">{new URL(url).hostname.replace(/^www\./, '')}</a>}</span></li>)}</ol>
