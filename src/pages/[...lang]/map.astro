@@ -20,8 +20,9 @@ const lands = 'EG,29,26.6,1.6 SA,45,24,1.6 LY,17.5,27,2.6 SD,30,15.5,2.2 DZ,2.5,
 const json = JSON.stringify({ lang, items, earth, lands, words: { map: u.map } }).replace(/</g, '\\u003c');
 ---
 <Base lang={lang} path="map/" title={u.map} desc={u.mapLead}>
-  <section class="mapapp" aria-label={u.map}>
-    <div class="mapbox"></div><World lang={lang} />
+  <section class="mapapp" aria-label={u.map} aria-busy="true">
+    <noscript><style>.mapkeys,.tbar button,.topics,.tline,.mapload{display:none!important}</style></noscript>
+    <div class="mapbox"></div><World lang={lang} /><div class="mapload" aria-hidden="true"></div>
     <div class="maptop"><div><h1>{u.map}</h1><p>{u.mapLead}</p></div>
       <div class="topics"><button type="button" data-topic="" aria-pressed="true">{every}</button>{topics.map((t) => <button type="button" data-topic={t} aria-pressed="false">{u[t]}</button>)}</div></div>
     <div class="mapkeys"><button type="button" data-act="in" aria-label={zin} title={zin}><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></svg></button><button type="button" data-act="out" aria-label={zout} title={zout}><svg viewBox="0 0 24 24"><path d="M5 12h14" /></svg></button><button type="button" data-act="world" aria-label={all} title={all}><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg></button><button type="button" data-act="globe" aria-label={globe} title={globe} aria-pressed="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500" /><path d="M3.500 12h17M12 3.500c3 3 4 5.500 4 8.500s-1 5.500-4 8.500c-3-3-4-5.500-4-8.500s1-5.500 4-8.500z" /></svg></button></div>

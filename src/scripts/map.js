@@ -1,7 +1,9 @@
 // The interactive map: a globe of real satellite pictures that turns into a flat map as you dive in.
 // Photo pins gather where they would overlap and part as you come closer; the strip below holds the same stories in order of time.
-import * as maplibregl from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
+// The globe needs 3D graphics. Without them (old phones, graphics switched off) or when its program cannot be fetched, a flat map takes its place.
+const able = () => { if (new URLSearchParams(location.search).has('flat')) return false; try { const g = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: true }); g?.getExtension('WEBGL_lose_context')?.loseContext(); return !!g; } catch { return false; } };
+const plain = () => import('./flatmap.js'), maplibregl = able() ? await import('maplibre-gl').catch(plain) : await plain();
 const app = document.querySelector('.mapapp'), $ = (s) => app.querySelector(s), data = JSON.parse($('#mapdata').textContent);
 const { items, earth, words: w, lang } = data, small = matchMedia('(max-width:860px)').matches, SIZE = small ? 50 : 62, DEEP = 13.3;
 const digits = new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-latn' : lang);
@@ -26,13 +28,16 @@ const map = new maplibregl.Map({
   locale: { 'Map.Title': w.map }, style: { version: 8, projection: { type: 'globe' }, sources: src, layers, sky: { 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 0.9, 5, 0.6, 7, 0] } },
 });
 map.scrollZoom.setWheelZoomRate(1 / 300);
-let flying = false, active = -1, topic = '', timer = 0, playing = false, wide = false;
+let flying = false, active = -1, topic = '', timer = 0, playing = false, wide = !!maplibregl.flat;
+// If the globe never gets going, or its graphics stop for good, start again with the flat map.
+const swap = () => { if (!wide || !maplibregl.flat) location.replace(`${location.pathname}?flat${location.hash}`); };
+if (!maplibregl.flat) { const t = setTimeout(swap, 25000); let dead = 0; map.once('load', () => clearTimeout(t)); map.on('webglcontextlost', () => { dead = setTimeout(swap, 6000); }); map.on('webglcontextrestored', () => clearTimeout(dead)); } else $('[data-act=globe]').hidden = true;
 const fly = (o) => { flying = true; map.setMaxZoom(15.4); map.flyTo({ curve: 1.5, speed: 1.1, maxDuration: 5200, ...o }); map.once('moveend', () => { flying = false; }); };
 map.on('move', () => { if (!flying) { const c = map.getCenter(); map.setMaxZoom(Math.max(reach([c.lng, c.lat]), map.getZoom())); } });
 
 /* names of countries, written by the browser in the visitor's language and drawn once each */
 map.on('load', () => {
-  box.classList.add('ready'); $('.world')?.remove();
+  box.classList.add('ready'); $('.world')?.remove(); $('.mapload').remove(); app.removeAttribute('aria-busy');
   let names; try { names = new Intl.DisplayNames([lang], { type: 'region' }); } catch { return; }
   const font = getComputedStyle(app).fontFamily, feats = [];
   for (const row of data.lands.split(' ')) {
@@ -101,12 +106,13 @@ const go = () => { const l = shown(); if (!playing) return; if (active === l.at(
 play.onclick = () => { if (playing) return stop(); playing = true; play.setAttribute('aria-pressed', 'true'); if (active === shown().at(-1)) active = -1; go(); };
 for (const e of ['mousedown', 'touchstart', 'wheel']) box.addEventListener(e, (x) => { if (!x.target.closest('.mk')) stop(); }, { passive: true });
 /* topics and buttons */
-app.querySelectorAll('[data-topic]').forEach((b) => (b.onclick = () => { stop(); topic = b.dataset.topic; app.querySelectorAll('[data-topic]').forEach((x) => x.setAttribute('aria-pressed', x === b)); cards.forEach((c, k) => { c.parentElement.hidden = topic && items[k].topic !== topic; }); if (active >= 0 && topic && items[active].topic !== topic) card(-1); arrange(true); if (topic) { const P = shown().map((k) => items[k].p); if (P.length) { const c = P.reduce((a, p) => [a[0] + p[1] / P.length, a[1] + p[0] / P.length], [0, 0]); if (P.every((p) => Math.abs(p[1] - c[0]) < 12)) fly({ center: c, zoom: 5.4 }); else fly(HOME()); } } }));
+app.querySelectorAll('[data-topic]').forEach((b) => (b.onclick = () => { stop(); topic = b.dataset.topic; app.querySelectorAll('[data-topic]').forEach((x) => x.setAttribute('aria-pressed', x === b)); cards.forEach((c, k) => { c.parentElement.hidden = topic && items[k].topic !== topic; }); if (active >= 0 && topic && items[active].topic !== topic) card(-1); arrange(true); if (topic) { const P = shown().map((k) => items[k].p); if (P.length) { const c = P.reduce((a, p) => [a[0] + p[1] / P.length, a[1] + p[0] / P.length], [0, 0]); if (P.every((p) => Math.abs(p[1] - c[0]) < 12)) fly({ center: c, zoom: 5.4 }); else whole(); } } }));
 $('[data-act=in]').onclick = () => { stop(); map.zoomIn(); }; $('[data-act=out]').onclick = () => { stop(); map.zoomOut(); };
-$('[data-act=world]').onclick = () => { stop(); card(-1); fly({ ...HOME(), ...(wide ? { zoom: flat() } : {}) }); };
+$('[data-act=world]').onclick = () => { stop(); card(-1); whole(); };
+const whole = (o) => fly({ ...HOME(), ...(wide ? { zoom: flat() } : {}), ...o });
 const flat = () => Math.max(0.4, Math.log2(box.clientWidth / 512));
-$('[data-act=globe]').onclick = (e) => { wide = !wide; map.setProjection({ type: wide ? 'mercator' : 'globe' }); e.currentTarget.setAttribute('aria-pressed', !wide); if (map.getZoom() < 4) fly({ ...HOME(), zoom: wide ? flat() : fit() }); };
+$('[data-act=globe]').onclick = (e) => { wide = !wide; map.setProjection({ type: wide ? 'mercator' : 'globe' }); e.currentTarget.setAttribute('aria-pressed', !wide); if (map.getZoom() < 4) whole(); };
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && !sheet.hidden && !document.querySelector('dialog[open]')) card(-1); });
 const open = () => { const k = items.findIndex((i) => '#at-' + i.id === decodeURIComponent(location.hash)); if (k >= 0) select(k); return k >= 0; };
-map.once('load', () => { if (!open() && !calm) { map.jumpTo({ center: [-40, 10], zoom: fit() - 0.5 }); fly({ ...HOME(), duration: 2600, curve: 1 }); } }); addEventListener('hashchange', open);
+map.once('load', () => { if (open()) return; if (wide) map.jumpTo({ ...HOME(), zoom: flat() }); else if (!calm) { map.jumpTo({ center: [-40, 10], zoom: fit() - 0.5 }); whole({ duration: 2600, curve: 1 }); } }); addEventListener('hashchange', open);
 
