@@ -11,7 +11,7 @@ const boxOf = (x0, y0, x1, y1, z) => { const [a, d] = lonlat(x0, y0, z), [c, b] 
 const near = earth.r.map((r) => { const [x, y] = r.split('-').map(Number); return { id: r, b: boxOf(x, y, x + 1, y + 1, 7) }; });
 const close = earth.s.map((s) => ({ id: s, b: boxOf(...s.split('-').map(Number), 11) }));
 const within = (l, [lng, lat], pad = 0) => l.some(({ b }) => lng >= b[0] - pad && lng <= b[2] + pad && lat >= b[1] - pad && lat <= b[3] + pad);
-const reach = (c) => (within(close, c, 0.02) ? 15 : within(near, c, 0.3) ? 11 : 7.6);  // how close the pictures stay sharp
+const reach = (c) => (within(close, c, 0.02) ? 15 : within(near, c, 0.3) ? 11 : 7);  // how close the pictures stay sharp
 const url = (p) => `${location.origin}/earth/${p}/{z}/{x}/{y}.webp`;
 
 maplibregl.setWorkerUrl(new URL(workerUrl, location.href).href);
@@ -37,8 +37,8 @@ map.on('load', () => {
   const font = getComputedStyle(app).fontFamily, feats = [];
   for (const row of data.lands.split(' ')) {
     const [c, lng, lat, z] = row.split(','), t = names.of(c); if (!t || t === c) continue;
-    const k = document.createElement('canvas'), x = k.getContext('2d'), f = `600 ${z < 2.6 ? 30 : 26}px ${font}`; x.font = f; k.width = Math.ceil(x.measureText(t).width) + 16; k.height = 52;
-    x.font = f; x.textBaseline = 'middle'; x.direction = rtl ? 'rtl' : 'ltr'; x.textAlign = 'center'; x.lineJoin = 'round'; x.lineWidth = 6; x.strokeStyle = '#06102699'; x.strokeText(t, k.width / 2, 26); x.fillStyle = '#ffffffe6'; x.fillText(t, k.width / 2, 26);
+    const k = document.createElement('canvas'), x = k.getContext('2d'), f = `600 ${z < 2.6 ? 34 : 29}px ${font}`; x.font = f; k.width = Math.ceil(x.measureText(t).width) + 16; k.height = 56;
+    x.font = f; x.textBaseline = 'middle'; x.direction = rtl ? 'rtl' : 'ltr'; x.textAlign = 'center'; x.lineJoin = 'round'; x.lineWidth = 6; x.strokeStyle = '#06102699'; x.strokeText(t, k.width / 2, 28); x.fillStyle = '#ffffffe6'; x.fillText(t, k.width / 2, 28);
     map.addImage(c, x.getImageData(0, 0, k.width, k.height), { pixelRatio: 2 }); feats.push({ type: 'Feature', properties: { c, z: +z }, geometry: { type: 'Point', coordinates: [+lng, +lat] } });
   }
   map.addSource('lands', { type: 'geojson', data: { type: 'FeatureCollection', features: feats } });
@@ -60,8 +60,8 @@ function arrange(force) {
   for (const p of [...on].sort((a, b) => (b.i === active) - (a.i === active) || (b.it.film - a.it.film) || a.i - b.i)) { const g = groups.find((g) => dist(g[0].it.p, p.it.p, z) < SIZE * 0.96); g ? g.push(p) : groups.push([p]); }
   for (const p of pins) { p.lead = false; p.group = [p.i]; p.el.hidden = !on.includes(p); }
   for (const g of groups) {
-    const ring = g.length > 1 && z >= DEEP, R = Math.max(SIZE * 0.78, (SIZE * 0.56) / Math.sin(Math.PI / g.length));
-    [...g].sort((a, b) => a.i - b.i).forEach((p, k) => { const a = (k / g.length) * 2 * Math.PI - Math.PI / 2; p.to = ring ? [p.it.p[1], p.it.p[0], Math.cos(a) * R, Math.sin(a) * R] : [g[0].it.p[1], g[0].it.p[0], 0, 0]; p.lead = ring || p === g[0]; p.group = ring ? [p.i] : g.map((q) => q.i); p.el.classList.toggle('ring', ring); });
+    const ring = g.length > 1 && z >= DEEP, lift = z >= 10.5 ? -SIZE * 0.84 : 0, R = Math.max(SIZE * 1.15, (SIZE * 0.6) / Math.sin(Math.PI / g.length));
+    [...g].sort((a, b) => a.i - b.i).forEach((p, k) => { const a = (k / g.length) * 2 * Math.PI - Math.PI / 2; p.to = ring ? [p.it.p[1], p.it.p[0], Math.cos(a) * R, Math.sin(a) * R] : [g[0].it.p[1], g[0].it.p[0], 0, lift]; p.lead = ring || p === g[0]; p.group = ring ? [p.i] : g.map((q) => q.i); p.el.classList.toggle('stem', !!lift && !ring); p.el.classList.toggle('spot', ring && !k); p.el.style.setProperty('--dx', `${-p.to[2]}px`); p.el.style.setProperty('--dy', `${-p.to[3]}px`); });
   }
   for (const p of pins) { const n = p.group.length; p.el.classList.toggle('off', !p.lead); p.el.tabIndex = p.lead ? 0 : -1; p.el.classList.toggle('on', p.i === active); p.el.lastChild.textContent = p.lead && n > 1 ? digits.format(n) : ''; p.el.setAttribute('aria-label', p.group.map((k) => items[k].t).join(' · ')); }
   if (!moving) moving = requestAnimationFrame(glide);

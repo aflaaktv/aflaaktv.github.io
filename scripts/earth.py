@@ -112,7 +112,7 @@ def finish(a, box, px_m):  # a = red, green, blue, near infrared
 def season(lat): return ('6', '7', '8') if lat >= 24 else ('1', '2', '12') if lat <= -24 else ('1', '4', '7', '10')
 _days = {}
 def region(box):
-    T, w, h = frame(box); z, x0, y0, x1, y1 = box; lo0, la1 = lonlat(x0, y0, z); lo1, la0 = lonlat(x1, y1, z); out = np.full((4, h, w), np.nan, 'f4')
+    T, w, h = frame(box); z, x0, y0, x1, y1 = box; lo0, la1 = lonlat(x0, y0, z); lo1, la0 = lonlat(x1, y1, z); out, tot = np.zeros((4, h, w), 'f4'), np.zeros((h, w), 'f4')
     for zn in range(int((lo0 + 180) // 6) + 1, int((lo1 - 1e-6 + 180) // 6) + 2):
         for bi in range(max(0, int((la0 + 80) // 8)), min(19, int((la1 + 80) // 8)) + 1):
             c = f'{zn:02d}{BANDS[bi]}'; lat = -80 + 8 * bi; ds = []
@@ -122,8 +122,9 @@ def region(box):
             with ThreadPoolExecutor(16) as ex: got = list(ex.map(lambda q: warp(f'{MOSAIC}/{q[0]}{c}/{q[1]}.tif', T, w, h, R.cubic), [(d, b) for b in ('B04', 'B03', 'B02', 'B08') for d in ds]))
             k = len(ds); bands = [[g for g in got[i * k:i * k + k] if g is not None] for i in range(4)]
             if not all(bands): continue
-            a = np.stack([np.nanmedian(np.stack(b), 0) for b in bands]); e0, e1 = [int((v + 180) / 360 * 2 ** z * S - x0 * S) for v in (zn * 6 - 186, zn * 6 - 180)]; core = np.zeros((h, w), bool); core[:, max(0, e0):max(0, e1)] = True
-            m = np.isfinite(a).all(0) & (core | ~np.isfinite(out).all(0)); out[:, m] = a[:, m]; print('  mosaic', c, flush=True)
+            a = np.stack([np.nanmedian(np.stack(b), 0) for b in bands]); e0, e1 = [int((v + 180) / 360 * 2 ** z * S - x0 * S) for v in (zn * 6 - 186, zn * 6 - 180)]; X = np.arange(w); W = np.clip(1 - np.maximum(np.maximum(e0 - X, X - e1), 0) / 90, 1e-4, 1)[None] * np.ones((h, 1), 'f4')  # neighbouring source pictures fade into each other
+            m = np.isfinite(a).all(0); out[:, m] += a[:, m] * W[m]; tot[m] += W[m]; print('  mosaic', c, flush=True)
+    out = np.where(tot > 0, out / np.maximum(tot, 1e-9), np.nan)
     return finish(out, box, 2 * H / 2 ** z / S * math.cos(math.radians((la0 + la1) / 2)))
 
 def square(lat, lon):
