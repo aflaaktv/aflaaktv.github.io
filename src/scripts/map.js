@@ -63,7 +63,7 @@ function arrange(force) {
     const ring = g.length > 1 && z >= DEEP, lift = z >= 10.5 ? -SIZE * 0.84 : 0, R = Math.max(SIZE * 1.15, (SIZE * 0.6) / Math.sin(Math.PI / g.length));
     [...g].sort((a, b) => a.i - b.i).forEach((p, k) => { const a = (k / g.length) * 2 * Math.PI - Math.PI / 2; p.to = ring ? [p.it.p[1], p.it.p[0], Math.cos(a) * R, Math.sin(a) * R] : [g[0].it.p[1], g[0].it.p[0], 0, lift]; p.lead = ring || p === g[0]; p.group = ring ? [p.i] : g.map((q) => q.i); p.el.classList.toggle('stem', !!lift && !ring); p.el.classList.toggle('spot', ring && !k); p.el.style.setProperty('--dx', `${-p.to[2]}px`); p.el.style.setProperty('--dy', `${-p.to[3]}px`); });
   }
-  for (const p of pins) { const n = p.group.length; p.el.classList.toggle('off', !p.lead); p.el.tabIndex = p.lead ? 0 : -1; p.el.classList.toggle('on', p.i === active); p.el.lastChild.textContent = p.lead && n > 1 ? digits.format(n) : ''; p.el.setAttribute('aria-label', p.group.map((k) => items[k].t).join(' · ')); }
+  for (const p of pins) { const n = p.group.length; p.el.classList.toggle('off', !p.lead); p.el.tabIndex = p.lead ? 0 : -1; p.lead ? p.el.removeAttribute('aria-hidden') : p.el.setAttribute('aria-hidden', 'true'); p.el.classList.toggle('on', p.i === active); p.el.lastChild.textContent = p.lead && n > 1 ? digits.format(n) : ''; p.el.setAttribute('aria-label', p.group.map((k) => items[k].t).join(' · ')); }
   if (!moving) moving = requestAnimationFrame(glide);
 }
 function glide() {
@@ -87,7 +87,9 @@ function card(i) {
   const it = items[i], a = sheet.querySelector('a'), im = sheet.querySelector('img'); a.href = it.u; im.src = `/photo/${it.pic}-800.webp`; im.style.objectPosition = it.at; sheet.querySelector('small').textContent = `${it.k} · ${it.y}`; const s = sheet.querySelector('strong'); s.textContent = it.t; s.lang = it.l; sheet.querySelector('span').textContent = it.v;
   const c = cards[i], r = c.getBoundingClientRect(), q = strip.getBoundingClientRect(); strip.scrollBy({ left: r.left + r.width / 2 - q.left - q.width / 2, behavior: calm ? 'auto' : 'smooth' }); arrange(true);
 }
-function select(i, o = {}) { const it = items[i], c = [it.p[1], it.p[0]], r = reach(c); card(i); history.replaceState(null, '', '#at-' + it.id); fly({ center: c, zoom: r > 14 ? 13.7 : r > 9 ? 8.6 : 4.6, offset: small ? [0, -60] : [rtl ? -150 : 150, -40], ...o }); }
+// a place known only roughly is shown from farther away
+const fine = (p) => Math.max(...p.map((v) => (String(v).split('.')[1] ?? '').length));
+function select(i, o = {}) { const it = items[i], c = [it.p[1], it.p[0]], r = reach(c), d = fine(it.p); card(i); history.replaceState(null, '', '#at-' + it.id); fly({ center: c, zoom: d < 2 ? (r > 9 ? 6.6 : 4.6) : r > 14 ? (d < 3 ? 11.6 : 13.7) : r > 9 ? 8.6 : 4.8, offset: small ? [0, -60] : [rtl ? -150 : 150, -40], ...o }); }
 const shown = () => items.map((_, k) => k).filter((k) => !topic || items[k].topic === topic);
 const step = (d) => { const l = shown(), k = l.indexOf(active); select(l[k < 0 ? (d > 0 ? 0 : l.length - 1) : (k + d + l.length) % l.length]); };
 cards.forEach((c, k) => (c.onclick = () => { stop(); select(k); }));
