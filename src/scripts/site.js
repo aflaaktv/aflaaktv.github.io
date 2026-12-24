@@ -38,10 +38,11 @@ function grow() {
   document.addEventListener('click', (e) => { const a = e.target.closest?.('a[href*="/films/"],a[href*="/news/"],a[href*="/articles/"]'), m = a && $('.ph', a); if (!m) return; $$('.film .hero .cam .ph').forEach((x) => (x.style.viewTransitionName = 'none')); m.style.viewTransitionName = 'pic'; }, true);
 }
 function visits(api, lang, path) {
-  if (!/^https:/.test(api) || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent) || navigator.webdriver) return; const t0 = Date.now(); let deep = 0, sent = false, ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
+  if (!/^https:/.test(api) || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent) || navigator.webdriver) return; let t0 = Date.now(), deep = 0, sent = false, ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
   if (ref === location.hostname) ref = '';
   addEventListener('scroll', () => { deep = Math.max(deep, Math.round((100 * (scrollY + innerHeight)) / document.documentElement.scrollHeight)); }, { passive: true });
-  const send = () => { if (sent) return; sent = true; navigator.sendBeacon(api, JSON.stringify({ a: 'view', p: path || 'home', l: lang, z: Intl.DateTimeFormat().resolvedOptions().timeZone, r: ref, s: Math.min(3600, Math.round((Date.now() - t0) / 1000)), d: deep, m: innerWidth < 700 ? 1 : 0 })); };
+  document.addEventListener('prerenderingchange', () => { t0 = Date.now(); });
+  const send = () => { if (sent || document.prerendering) return; sent = true; navigator.sendBeacon(api, JSON.stringify({ a: 'view', p: path || 'home', l: lang, z: Intl.DateTimeFormat().resolvedOptions().timeZone, r: ref, s: Math.min(3600, Math.round((Date.now() - t0) / 1000)), d: deep, m: innerWidth < 700 ? 1 : 0 })); };
   addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && send()); addEventListener('pagehide', send);
 }
 function quiz() {
