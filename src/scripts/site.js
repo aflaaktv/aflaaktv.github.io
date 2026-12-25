@@ -1,10 +1,12 @@
 import { skyMachine } from './skymachine.js';
 import { wanted } from './wanted.js';
+import { mark, team } from './team.js';
 export { wanted };
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const store = { get: (k) => { try { const v = localStorage.getItem(k); return k !== 'lang' || /^[a-z]{2,3}(-Han[st])?$/.test(v) ? v : null; } catch { return null; } }, set: (k, v) => { try { localStorage[k] = v; } catch {} } };
 const esc = (s) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 if (location.protocol === 'http:' && location.hostname.endsWith('aflaak.tv')) location.protocol = 'https:';
+mark();
 
 function player() {
   const h = $('.hero[data-id]'); if (!h || globalThis.AFLAAK_PREVIEW) return;
@@ -59,11 +61,11 @@ function seen() { const e = $('.seen[data-page]'); if (e) (globalThis.requestIdl
 // The question of this page, if it has one.
 function question() { const e = $('.pollbox'); if (e) (globalThis.requestIdleCallback ?? setTimeout)(() => import('./poll.js').then((m) => m.onPage(e)).catch(() => {})); }
 function visits(api, lang, path) {
-  if (!/^https:/.test(api) || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent) || navigator.webdriver) return; let t0 = Date.now(), deep = 0, sent = false, ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
+  if (!/^https:/.test(api) || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent) || navigator.webdriver || team()) return; let t0 = Date.now(), deep = 0, sent = false, ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
   if (ref === location.hostname) ref = '';
   addEventListener('scroll', () => { deep = Math.max(deep, Math.round((100 * (scrollY + innerHeight)) / document.documentElement.scrollHeight)); }, { passive: true });
   document.addEventListener('prerenderingchange', () => { t0 = Date.now(); });
-  const send = () => { if (sent || document.prerendering) return; sent = true; navigator.sendBeacon(api, JSON.stringify({ a: 'view', p: path || 'home', l: lang, z: Intl.DateTimeFormat().resolvedOptions().timeZone, r: ref, s: Math.min(3600, Math.round((Date.now() - t0) / 1000)), d: deep, m: innerWidth < 700 ? 1 : 0 })); };
+  const send = () => { if (sent || document.prerendering || team()) return; sent = true; navigator.sendBeacon(api, JSON.stringify({ a: 'view', p: path || 'home', l: lang, z: Intl.DateTimeFormat().resolvedOptions().timeZone, r: ref, s: Math.min(3600, Math.round((Date.now() - t0) / 1000)), d: deep, m: innerWidth < 700 ? 1 : 0 })); };
   addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && send()); addEventListener('pagehide', send);
 }
 function quiz() {
