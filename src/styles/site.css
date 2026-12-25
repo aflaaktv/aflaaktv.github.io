@@ -101,6 +101,11 @@ img,svg{max-width:100%}button,input,textarea{font:inherit;color:inherit}button{c
 .hall a::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,color-mix(in oklab,var(--c) 30%,#070505) 2%,#0b0807b8 30%,#0000 66%)}
 .hall b{font:var(--hw) calc(var(--k)*clamp(38px,15cqw,92px))/1.12 var(--head);margin-bottom:8px;text-wrap:balance}.hall .wide b{font-size:calc(var(--k)*clamp(38px,11.500cqw,100px))}.hall i{font-style:normal;font-size:clamp(16px,1.2vw,19px);color:#efe0c4}.walkhead .lede{margin:12px 0 0;color:#d9d0c6}.hall strong{padding-top:.2em;font-weight:500;font-size:clamp(17px,1.35vw,21px);line-height:1.4;max-width:24em}
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.hall .ph{animation:drift linear both;animation-timeline:view(inline)}@keyframes drift{from{scale:1.18;translate:5% 0}to{scale:1.18;translate:-5% 0}}}}
+/* Small motions, by the browser alone: the opening photo settles, photos settle into their cards, evidence rises and its dots fill. No text is ever fully hidden. */
+@media(prefers-reduced-motion:no-preference){.film .hero .cam .ph{animation:settle 7s both cubic-bezier(.2,.7,.2,1)}@keyframes settle{from{scale:1.1}}
+@supports(animation-timeline:view()){.card:not(.q),.stories a{view-timeline:--in}.card:not(.q) .ph,.stories .frame .ph{animation:settle linear both;animation-timeline:--in;animation-range:entry 0% cover 45%}
+.claims li{view-timeline:--li;animation:lift linear both;animation-timeline:view();animation-range:entry 0% entry 100%}@keyframes lift{from{opacity:.35;translate:0 24px}}
+.claims .level b{animation:dot linear both;animation-timeline:--li;animation-range:entry 60% cover 22%}.claims .level b:nth-child(2){animation-range:entry 80% cover 26%}.claims .level b:nth-child(3){animation-range:entry 100% cover 30%}.claims .level b:nth-child(4){animation-range:entry 100% cover 34%}@keyframes dot{from{scale:.2}}}}
 @media(max-width:700px){.hall li{height:min(62svh,520px)}.hall li.wide{aspect-ratio:4/4.900}.walkhead .acts{display:none}}
 
 /* world */
