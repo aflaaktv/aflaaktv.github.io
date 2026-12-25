@@ -1,0 +1,43 @@
+name: Follow the community
+# Every post has a page of its own on the site. This looks for posts that were added, edited, hidden or deleted, and builds the site again when there are any.
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: community-pages
+  cancel-in-progress: true
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.look.outputs.changed }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - id: look
+        env:
+          CI: 'true'
+        run: node scripts/community-changed.mjs
+  # Holds the right to start the build, and runs nothing from the repository.
+  build:
+    needs: look
+    if: needs.look.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Build the site again, unless a build is under way or has just failed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUNS: repos/${{ github.repository }}/actions/workflows/publish-pages.yml
+        run: |
+          last=$(gh api "$RUNS/runs?per_page=1" --jq '.workflow_runs[0] | if .status != "completed" then "busy" elif .conclusion != "success" and (now - (.created_at | fromdate)) < 10800 then "failed" else "free" end')
+          echo "last build: $last"
+          if [ "$last" = free ]; then gh api -X POST "$RUNS/dispatches" -f ref=main; fi

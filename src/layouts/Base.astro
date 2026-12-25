@@ -40,7 +40,7 @@ const canon = abs(lang, to);
   {noindex ? <meta name="robots" content="noindex" /> : <><meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" /><link rel="canonical" href={canon} /></>}
   {(fonts[L.script] ?? []).map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
   {!noindex && seo.map((c) => <link rel="alternate" hreflang={c === 'fil' ? 'fil' : c} href={abs(c, to)} />)}
-  {!noindex && <link rel="alternate" hreflang="x-default" href={abs('en', to)} />}
+  {!noindex && <link rel="alternate" hreflang="x-default" href={abs(seo.includes('en') ? 'en' : seo[0], to)} />}
   <meta property="og:site_name" content="AFLAAK" /><meta property="og:type" content={type} />
   <meta property="og:title" content={title} /><meta property="og:description" content={desc.slice(0, 200)} />
   <meta property="og:url" content={canon} /><meta property="og:image" content={image} /><meta property="og:locale" content={lang.replace('-', '_')} />

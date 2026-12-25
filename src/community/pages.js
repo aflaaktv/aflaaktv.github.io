@@ -1,0 +1,27 @@
+// The community's live posts, articles and film suggestions, read while the site is being built, so that each has a page of its own for search engines and for sharing.
+// Only what every visitor may read comes here: the same address and the same rules as the visitor's own browser. Nothing of it is kept in the repository.
+// AFLAAK_POSTS=file.json builds with invented posts, for a test. Where the service can't be reached the build stops on GitHub, so that the site that is up stays as it is; on another computer it goes on without posts.
+import { community } from './config.js';
+const { url, key } = community, PER = 500;
+const get = async (path) => { let last; for (let i = 0; i < 4; i++) { try { const r = await fetch(url + '/rest/v1/' + path, { headers: { apikey: key }, signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(`${r.status} ${(await r.text()).slice(0, 200)}`); return await r.json(); } catch (e) { last = e; await new Promise((f) => setTimeout(f, 3000 * (i + 1))); } } throw last; };
+async function load() {
+  const env = globalThis.process?.env ?? {}; if (env.AFLAAK_POSTS) return JSON.parse((await import('node:fs')).readFileSync(env.AFLAAK_POSTS, 'utf8'));
+  if (!community.open || !/^https:/.test(url)) return [];
+  try {
+    const all = []; for (let from = 0; ; from += PER) { const l = await get(`posts?select=id,kind,idea,film,size,article,sources,topic,title,body,lang,created_at,edited_at,replies,likes,author:profiles(handle,name,role),photos!photos_post_id_fkey(path,w,h,place,stored,want)&status=eq.live&order=id.desc&limit=${PER}&offset=${from}`); all.push(...l); if (l.length < PER) break; }
+    const ar = new Map(); for (let from = 0; ; from += PER) { const l = await get(`translations?select=post_id,src,title,body&lang=eq.ar&post_id=not.is.null&order=post_id&limit=${PER}&offset=${from}`); for (const x of l) ar.set(x.post_id, x); if (l.length < PER) break; }
+    // Members whose first contribution has not come up yet have no name to show; their posts wait for the next build.
+    return all.filter((p) => p.author).map((p) => ({ ...p, ar: p.author.role === 'mod' && p.lang !== 'ar' ? ar.get(p.id) ?? null : null }));
+  } catch (e) { if (env.CI) throw new Error(`The community's posts could not be read: ${e.message}`); console.warn('built without the community\'s posts:', e.message); return []; }
+}
+const said = (p) => (p.title || p.body).replace(/\s+/g, ' ').trim(), cut = (t, n) => (t.length > n ? `${t.slice(0, n).replace(/\s+\S*$/, '')}…` : t);
+// One entry for a post: `langs` are the languages of the page around it in which it exists (its own, and Arabic for a post by the team that has a checked translation).
+const shape = (p) => { const own = p.lang === 'ar' ? 'ar' : 'en', langs = [...new Set(p.ar ? [own, 'ar'] : [own])], photos = (p.photos ?? []).filter((f) => f.stored === 'photos' && f.want === 'live').sort((a, b) => a.place - b.place).map((f) => ({ w: f.w, h: f.h, src: `${url}/storage/v1/object/public/photos/${f.path}` })); return { ...p, langs, photos }; };
+let kept; export const posts = () => (kept ??= load().then((l) => l.map(shape)));
+export const textIn = (p, lang) => (lang === 'ar' && p.ar ? { ...p.ar, lang: 'ar' } : { title: p.title, body: p.body, lang: p.lang });
+export const headline = (t) => cut(said(t), 110) || 'AFLAAK';
+export const summary = (t) => cut((t.title ? t.body : t.body).replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim(), 260);
+// A line or two with nothing beside it is no page for a search engine; it still has its address.
+export const thin = (p) => !p.photos.length && !p.size && (p.title + p.body).replace(/https?:\/\/\S+/g, '').length < 120;
+// What the pages hold, in one short mark: when it differs from the mark on the site, something was added, changed, hidden or deleted. Likes and comments don't count.
+export async function state() { const { createHash } = await import('node:crypto'), l = (await posts()).map((p) => [p.id, p.edited_at, p.title, p.idea, p.film, p.author.name, p.author.handle, p.photos.map((f) => f.src), p.ar?.title ?? null, p.body.length]).sort((a, b) => a[0] - b[0]); return createHash('sha256').update(JSON.stringify(l)).digest('hex').slice(0, 24); }

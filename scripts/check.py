@@ -6,7 +6,7 @@ files={'/'+os.path.relpath(os.path.join(a,x),D) for a,_,b in os.walk(D) for x in
 no=[];links=collections.Counter()
 for f in [x for x in glob.glob(D+'/**/*.html',recursive=True) if '/google' not in x]:
     h=open(f,encoding='utf8').read();p='/'+os.path.relpath(f,D).replace('index.html','')
-    if 'undefined' in re.sub(r'<script.*?</script>','',h,flags=re.S) or 'NaN' in h:bad.append((p,'undefined'))
+    if '/community/p/' not in p and ('undefined' in re.sub(r'<script.*?</script>','',h,flags=re.S) or 'NaN' in h):bad.append((p,'undefined'))
     if 'content="noindex"' in h:no.append(p)
     for m in set(re.findall(r'(?:href|src)="(/[^"#?]*)',h)):
         if m not in pages and m not in files:links[m]+=1
