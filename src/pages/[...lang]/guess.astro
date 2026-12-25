@@ -15,7 +15,8 @@ const json = JSON.stringify({ lang, loc: locale(lang), url: abs(lang, 'guess/'),
 ---
 <Base lang={lang} path="guess/" title={t.title} desc={t.dek} image="https://aflaak.tv/guess/og-guess.jpg">
   <section class="gz" aria-label={t.title}>
-    <div class="gz-pic"><img alt={t.alt} decoding="async" fetchpriority="high" /><p class="gz-by" lang="en" dir="ltr">The Metropolitan Museum of Art · CC0</p></div>
+    <script type="application/json" id="gz" set:html={json} />
+    <div class="gz-pic"><img alt={t.alt} decoding="async" fetchpriority="high" /><script is:inline>/* the photo's size and address before anything is drawn, so that nothing jumps (the same day as src/lib/day.js) */(() => { const d = new Date(), l = JSON.parse(document.getElementById('gz').textContent).list, t = Math.max(1, Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(2026, 11, 25)) / 864e5) + 1), a = +location.hash.slice(1), n = a >= 1 && a <= t && Number.isInteger(a) ? a : t, [i, w, h, c] = l[(n - 1) % l.length], m = document.currentScript.previousElementSibling, z = (k) => Math.round(w * Math.min(1, k / Math.max(w, h))); m.closest('.gz').style.setProperty('--c', c); m.width = w; m.height = h; m.style.setProperty('--r', w / h); m.sizes = '(max-width:860px) 100vw, 48vw'; m.srcset = `/guess/${i}-s.webp ${z(620)}w, /guess/${i}-l.webp ${z(1300)}w`; m.src = `/guess/${i}-l.webp`; })();</script><p class="gz-by" lang="en" dir="ltr">The Metropolitan Museum of Art · CC0</p></div>
     <div class="gz-side">
       <header><p class="gz-no"><b></b><time></time></p><h1>{t.title}</h1><p class="gz-dek">{t.dek}</p></header>
       <h2>{t.where}</h2>
@@ -30,12 +31,11 @@ const json = JSON.stringify({ lang, loc: locale(lang), url: abs(lang, 'guess/'),
         <p class="gz-score"><b>0</b><span>/100</span></p>
         <dl><div><dt>{t.where}</dt><dd></dd><dd class="gz-off"></dd><dd class="gz-sq"></dd></div><div><dt>{t.when}</dt><dd></dd><dd class="gz-off"></dd><dd class="gz-sq"></dd></div></dl>
         <div class="gz-story"><p class="note"></p><h2></h2><p></p></div>
-        <p class="acts"><button type="button" class="btn go gz-share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v6h14v-6" /></svg><span>{u.send_on}</span></button><a class="btn gz-rec" rel="noopener" hreflang="en">{t.record}</a></p>
+        <p class="acts"><button type="button" class="btn go gz-share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v6h14v-6" /></svg><span>{u.send_on}</span></button><a class="btn gz-rec" href="https://www.metmuseum.org/art/collection" rel="noopener" hreflang="en">{t.record}</a></p>
         <p class="gz-streak" hidden>{t.streak}: <b></b></p>
         <p class="gz-next">{t.next} <b dir="ltr"></b></p>
       </div>
     </div>
-    <script type="application/json" id="gz" set:html={json} />
   </section>
   <section class="gz-old band" hidden><h2>{t.earlier}</h2><ol></ol></section>
   <Doors lang={lang} />
