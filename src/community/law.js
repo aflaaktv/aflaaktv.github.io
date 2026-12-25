@@ -61,7 +61,7 @@ export const privacy = {
     ['Your rights', 'In the settings you can correct your details, download everything we hold about you, and delete your account with all it contains. You can also write to aflaak-community@googlegroups.com, and you can complain to the data protection authority of your country.'],
     ['Young people', 'The community is for people aged 16 or older. If you know that a younger child has an account, tell us and we will remove it.'],
   ]],
-  ar: ['حساب فقط إن أردت.', [
+  ar: ['فتح الحساب اختياري.', [
     ['حسابك', 'إن فتحت حسابًا حفظنا بريدك، ونسخة مشفّرة من كلمة مرورك لا نستطيع قراءتها، واسم المستخدم، والاسم الذي اخترته، ويوم موافقتك على الشروط. ولا يظهر بريدك للأعضاء أبدًا. وإن دخلت بحساب Google أعطتنا Google بريدك ورقم حسابك لديها فقط، ولا نحصل على كلمة مرورك ولا جهات اتصالك ولا ملفاتك. وتعرف Google حينها أنك تستخدم هذا الموقع. ونحتاج إلى هذا لتشغيل حسابك.'],
     ['ما تفعله في المجتمع', 'نحفظ منشوراتك وتعليقاتك وصورك وإعجاباتك ومن تتابعهم أو تحظرهم وإشعاراتك وبلاغاتك. المنشورات والتعليقات والصور وصفحتك عامة يقرؤها الجميع. أما من تتابعهم ومن تحظرهم فلا يراهم غيرك. ونحذف من الصورة المكان والكاميرا والوقت المخفية فيها قبل حفظها.'],
     ['الأمان', 'لنمنع البرامج الآلية نحفظ رمزًا مشفّرًا للشبكة التي فُتح منها الحساب الجديد مدة أقصاها يومان، ونعدّ مرات الكتابة لكل حساب. وما نزيله نحتفظ به حتى 180 يومًا في حال اعترضت أو طلبه القانون، ثم نحذفه.'],
