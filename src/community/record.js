@@ -14,7 +14,7 @@ function sheet(r, url) {
     best.length > 0 && part(w.best, rows(best, (x) => [...post(x, x.kind === 'best' ? w.asBest : x.kind === 'liked' ? `${w.likes}: ${nf(x.likes)}` : w.asPick), x.said && h('span', { dir: 'auto' }, x.said)])),
     r.list?.length > 0 && part(`${w.wrote} (${nf(r.posts)})`, rows(r.list, (x) => post(x, x.kind === 'talk' ? t.talkKind : t.postKind))),
     r.links?.length > 0 && part(`${w.sources} (${nf(r.sources)})`, h('p', { class: 'note' }, w.sourcesSay), h('ul', { class: 'src' }, r.links.map((u) => h('li', {}, outside(u))))),
-    h('footer', {}, h('p', {}, w.limits), h('p', {}, `${w.read} ${day(r.day)}. ${url ? w.check : ''}`, url && h('bdi', { dir: 'ltr' }, ` ${url}`))));
+    h('div', { class: 'recend' }, h('p', {}, w.limits), h('p', {}, `${w.read} ${day(r.day)}. ${url ? w.check : ''}`, url && h('bdi', { dir: 'ltr' }, ` ${url}`))));
 }
 const page = (...k) => h('div', { class: 'cbody one' }, h('div', { class: 'main' }, k));
 const print = () => h('button', { type: 'button', class: 'btn', onclick: () => window.print() }, T().rec.pdf);
