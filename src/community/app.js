@@ -5,7 +5,7 @@ import { shrink } from './image.js';
 const TOPICS = ['arch', 'civ', 'sci', 'odd'];
 const $ = (s, r = document) => r.querySelector(s);
 export async function start(api) {
-  const t = T(), L = lang() === 'ar' ? 'ar' : 'en', root = $('#app'), hero = $('.hero'), bar = $('#cbar'), site = L === 'ar' ? '/ar' : ''; let me = null, open = { signups: true, writing: true }, turn = 0;
+  const t = T(), L = lang() === 'ar' ? 'ar' : 'en', root = $('#app'), hero = $('.hero'), bar = $('#cbar'), site = L === 'ar' ? '/ar' : ''; let me = null, open = { signups: true, writing: true, mailway: false }, turn = 0;
   const go = (p) => { location.hash = p; }, home = () => go('/');
   const back = () => { const b = new URLSearchParams(globalThis.AFLAAK_QUERY ?? location.search).get('back'); if (b && /^\/(?!\/)[\w./-]*$/.test(b) && !b.includes('..')) leave(b + '#comments'); else { go('/'); } };
   const gate = () => go(api.signedIn() ? '/finish' : '/join');
@@ -15,14 +15,14 @@ export async function start(api) {
   const viaGoogle = (words, what) => { const b = h('button', { type: 'button', class: 'btn goog', onclick: () => press(b, () => api.googleGo({ lang: L, back: new URLSearchParams(globalThis.AFLAAK_QUERY ?? location.search).get('back') ?? '', what }))() }, mark(), words); return b; };
   const byMail = () => open.mailway !== false; // accounts by email and password
   const google = () => api.google && [viaGoogle(t.google), byMail() && h('p', { class: 'orline' }, h('span', {}, t.orMail))];
-  const only = (title, why) => [narrow(h('div', { class: 'sheet' }, h('h1', {}, title), h('p', { class: 'note' }, t.joinSay), !open.signups && h('p', { class: 'wait' }, t.e.signups_closed), google(), h('p', { class: 'problem', role: 'alert' }, why)))];
+  const only = (why) => [narrow(h('div', { class: 'sheet' }, h('h1', {}, t.enter), h('p', { class: 'note' }, t.enterSay), !open.signups && h('p', { class: 'wait' }, t.e.signups_closed), google(), h('p', { class: 'problem', role: 'alert' }, why)))];
   const came = await api.googleBack(); if (came) { const to = `${came.lang === 'ar' ? '/ar' : ''}/community/${came.back ? `?back=${encodeURIComponent(came.back)}` : ''}#/${came.error ? `in/${came.error}` : came.what === 'erase' ? 'settings' : 'finish'}`; if (came.lang && (came.lang !== L || came.back)) { location.replace(to); return; } history.replaceState(null, '', to.slice(to.indexOf('#'))); }
   const know = async () => { me = await api.me().catch((x) => { if (x.message === 'offline') toast(t.e.offline); return null; }); if (me?.profile?.role === 'mod') me.step = me.mod || (await api.steps().catch(() => [])).length > 0; try { if (me?.profile) localStorage.setItem('aflaak-me', JSON.stringify({ n: me.profile.name, h: me.profile.handle, u: me.unseen })); else localStorage.removeItem('aflaak-me'); } catch {} drawBar(); };
 
   function drawBar() {
     const p = me?.profile;
     bar.replaceChildren(...(p ? [h('a', { class: 'btn go', href: link('/new') }, icon('pen'), t.write), h('a', { class: 'ic', href: link('/notices'), 'aria-label': `${t.notices}${me.unseen ? ` (${me.unseen})` : ''}` }, icon('bell'), me.unseen > 0 && h('b', {}, nf(me.unseen))), me.step && h('a', { class: 'ic', href: link('/mod'), 'aria-label': t.mod }, icon('shield')), h('a', { class: 'ic', href: link('/settings'), 'aria-label': t.settings }, icon('gear')), h('a', { class: 'mine', href: link(`/u/${p.handle}`), 'aria-label': t.me }, face(p))].filter(Boolean)
-      : [h('a', { class: 'btn go', href: link('/join') }, t.join), h('a', { class: 'btn', href: link('/in') }, t.signIn)]));
+      : byMail() ? [h('a', { class: 'btn go', href: link('/join') }, t.join), h('a', { class: 'btn', href: link('/in') }, t.signIn)] : [h('a', { class: 'btn go', href: link('/in') }, t.enter)])); // by Google, joining and signing in are the same button
   }
   // The opening photo follows the topic.
   const looks = JSON.parse($('#looks').textContent);
@@ -61,7 +61,7 @@ export async function start(api) {
         h('div', { class: 'cnav' }, words ? h('h2', {}, `${t.searchIn} «${words}»`) : h('nav', { 'aria-label': t.community }, tabs.map((k) => h('a', { href: link(k === 'new' ? at : `${at === '/' ? '' : at}/${k}`), 'aria-current': k === tab ? 'page' : null }, t.tabs[k]))), h('form', { class: 'find', role: 'search', onsubmit: (e) => { e.preventDefault(); if (q.value.trim()) go(`/find/${encodeURIComponent(q.value.trim())}`); else home(); } }, icon('find'), q)),
         !words && me?.profile && h('a', { class: 'prompt', href: link(topic ? `/new/${topic}` : '/new') }, face(me.profile), h('span', {}, t.postPh), icon('photo')),
         ...(await stream(words ? { words } : { tab, topic, kind: tab === 'talk' ? 'talk' : null }, words ? t.none : tab === 'following' ? t.noneFollow : null))),
-      h('aside', { class: 'side' }, !me?.profile && h('div', { class: 'joinbox' }, h('p', {}, t.joinSay), h('p', { class: 'acts' }, h('a', { class: 'btn go', href: link('/join') }, t.join))), rulesNote()))];
+      h('aside', { class: 'side' }, !me?.profile && h('div', { class: 'joinbox' }, h('p', {}, t.joinSay), h('p', { class: 'acts' }, h('a', { class: 'btn go', href: link('/join') }, byMail() ? t.join : t.enter))), rulesNote()))];
     },
     async post(id) {
       heroOff(true); const p = await api.post(id); if (!p) return [narrow(h('h1', {}, t.noPost), h('p', {}, h('a', { class: 'btn', href: base() + '#/' }, t.back)))]; document.title = `${p.title || p.body.slice(0, 60)} | ${t.community}`; document.documentElement.style.setProperty('--c', looks[p.topic].c);
@@ -91,7 +91,7 @@ export async function start(api) {
     },
     // ----- accounts
     async join() {
-      heroOff(true); if (me?.profile) { back(); return []; } if (api.signedIn()) return pages.finish(); if (!byMail()) return only(t.join, ''); const f = names(), email = field('email', t.email, { autocomplete: 'email', inputmode: 'email', dir: 'ltr' }), pass = secret(t.password, t.passHint, 'new-password'), b = h('button', { class: 'btn go' }, t.create);
+      heroOff(true); if (me?.profile) { back(); return []; } if (api.signedIn()) return pages.finish(); if (!byMail()) return only(''); const f = names(), email = field('email', t.email, { autocomplete: 'email', inputmode: 'email', dir: 'ltr' }), pass = secret(t.password, t.passHint, 'new-password'), b = h('button', { class: 'btn go' }, t.create);
       const form = h('form', { class: 'sheet', onsubmit: press(b, async () => { const o = f.read(); if (!(await api.handleFree(o.handle))) throw new Error('handle'); if (pass.input.value.length < 10) throw new Error('weak'); await api.signUp({ email: email.input.value, password: pass.input.value, lang: L }); hold = { email: email.input.value, ...o }; go('/code'); }) },
         h('h1', {}, t.join), h('p', { class: 'note' }, t.joinSay), !open.signups && h('p', { class: 'wait' }, t.e.signups_closed), google(), email.el, pass.el, f.el, h('p', { class: 'problem', role: 'alert' }), h('p', { class: 'acts' }, b), h('p', {}, t.have, ' ', h('a', { href: link('/in') + '' }, t.signIn)));
       return [narrow(form)];
@@ -104,7 +104,7 @@ export async function start(api) {
     },
     async finish() { heroOff(true); if (!api.signedIn()) { go('/join'); return []; } if (me?.profile) { back(); return []; } const f = names(), b = h('button', { class: 'btn go' }, t.create); return [narrow(h('form', { class: 'sheet', onsubmit: press(b, async () => { await api.join({ ...f.read(), terms: open.terms, lang: L }); await know(); back(); }) }, h('h1', {}, t.finishH), h('p', {}, t.finishSay), f.el, h('p', { class: 'problem', role: 'alert' }), h('p', { class: 'acts' }, b, h('button', { type: 'button', class: 'btn', onclick: out }, t.signOut))))]; },
     async enter(why) {
-      heroOff(true); if (me?.profile) { back(); return []; } const wrong = ['google', 'google_no', 'signups_closed', 'too_many', 'offline'].includes(why) ? t.e[why] : ''; if (!byMail()) return only(t.signIn, wrong); const email = field('email', t.email, { autocomplete: 'username', inputmode: 'email', dir: 'ltr' }), pass = secret(t.password, null, 'current-password'), b = h('button', { class: 'btn go' }, t.signIn);
+      heroOff(true); if (me?.profile) { back(); return []; } const wrong = ['google', 'google_no', 'google_lost', 'signups_closed', 'too_many', 'offline'].includes(why) ? t.e[why] : ''; if (!byMail()) return only(wrong); const email = field('email', t.email, { autocomplete: 'username', inputmode: 'email', dir: 'ltr' }), pass = secret(t.password, null, 'current-password'), b = h('button', { class: 'btn go' }, t.signIn);
       return [narrow(h('form', { class: 'sheet', onsubmit: press(b, async () => { await api.signIn(email.input.value, pass.input.value); await know(); if (!me?.profile) return go('/finish'); if (me.step) return go('/mod'); back(); }) }, h('h1', {}, t.signIn), google(), email.el, pass.el, h('p', { class: 'problem', role: 'alert' }, wrong), h('p', { class: 'acts' }, b, h('a', { href: link('/forgot') }, t.forgot)), h('p', {}, t.noHave, ' ', h('a', { href: link('/join') }, t.join))))];
     },
     async forgot() { heroOff(true); const email = field('email', t.email, { autocomplete: 'email', dir: 'ltr' }), b = h('button', { class: 'btn go' }, t.sendCode); return [narrow(h('form', { class: 'sheet', onsubmit: press(b, async () => { await api.forgot(email.input.value); hold = { email: email.input.value, recover: true }; go('/code'); }) }, h('h1', {}, t.newPass), h('p', {}, t.forgotSay), email.el, h('p', { class: 'problem', role: 'alert' }), h('p', { class: 'acts' }, b)))]; },
@@ -157,7 +157,7 @@ export async function start(api) {
   }
 
   async function show() {
-    const mine = ++turn, [a = '', b, c] = location.hash.replace(/^#\/?/, '').split('/').map((x) => { try { return decodeURIComponent(x); } catch { return ''; } }); document.title = `${t.community} | ${L === 'ar' ? 'أفلاك' : 'AFLAAK'}`; root.classList.add('busy');
+    const mine = ++turn, [a = '', b, c] = location.hash.replace(/^#\/?/, '').split('/').map((x) => { try { return decodeURIComponent(x); } catch { return ''; } }); document.title = `${t.community} | ${L === 'ar' ? 'أفلاك' : 'AFLAAK'}`; root.classList.add('busy'); bar.hidden = !me?.profile && !byMail() && ['in', 'join'].includes(a);
     const route = { '': () => pages.feed(), talk: () => pages.feed(null, 'talk'), top: () => pages.feed(null, 'top'), following: () => pages.feed(null, 'following'), t: () => (TOPICS.includes(b) ? pages.feed(b, ['talk', 'top'].includes(c) ? c : 'new') : pages.feed()), find: () => pages.feed(null, 'new', b), p: () => pages.post(parseInt(b, 10) || 0), u: () => pages.member(b ?? ''), new: () => pages.write(b), edit: () => pages.write(null, parseInt(b, 10)), join: () => pages.join(), code: () => pages.code(), finish: () => pages.finish(), in: () => pages.enter(b), forgot: () => pages.forgot(), notices: () => pages.notices(), settings: () => pages.settings(), me: () => { go(me?.profile ? `/u/${me.profile.handle}` : api.signedIn() ? '/finish' : '/in'); return []; }, mod: () => pages.mod() }[a] ?? (() => pages.feed());
     let out; try { out = await route(); } catch (x) { console.error(x); out = [narrow(h('p', { class: 'problem' }, err(x)), h('p', {}, h('button', { class: 'btn', onclick: show }, t.retry)))]; }
     if (mine !== turn) return; root.replaceChildren(...out.flat().filter(Boolean)); root.classList.remove('busy'); if (document.body.classList.contains('inner')) scrollTo(0, 0); document.querySelectorAll('#topics a').forEach((x) => x.setAttribute('aria-current', x.dataset.k === (a === 't' ? b : a === '' ? 'all' : '') ? 'true' : 'false'));

@@ -4,6 +4,8 @@ const { url, key } = community, K = 'aflaak-session', G = 'aflaak-google';
 const fail = (m) => { throw new Error(m); };
 let s = null; try { s = JSON.parse(localStorage.getItem(K)); } catch {}
 const keep = (v) => { s = v && { a: v.access_token, r: v.refresh_token, x: Date.now() + v.expires_in * 1000 }; try { if (s) localStorage.setItem(K, JSON.stringify(s)); else { localStorage.removeItem(K); localStorage.removeItem('aflaak-me'); } } catch {} };
+// What this browser asked Google, kept until the answer comes. It is kept for the whole browser and not for one tab: a phone can bring the answer back in another window.
+const asked = { all() { try { const m = JSON.parse(localStorage.getItem(G)) ?? {}; return Object.fromEntries(Object.entries(m).filter(([, o]) => Date.now() - o.at < 1800000).slice(-5)); } catch { return {}; } }, put(m) { if (Object.keys(m).length) localStorage.setItem(G, JSON.stringify(m)); else localStorage.removeItem(G); }, take(k) { const m = this.all(), o = Object.hasOwn(m, k) ? m[k] : null; if (o) { delete m[k]; this.put(m); } return o; } };
 addEventListener('storage', (e) => { if (e.key === K) { try { s = JSON.parse(e.newValue); } catch { s = null; } } });
 const CODES = { invalid_credentials: 'bad_login', otp_expired: 'bad_code', weak_password: 'weak', same_password: 'same_password', over_email_send_rate_limit: 'wait', over_request_rate_limit: 'wait', email_address_invalid: 'bad_email', validation_failed: 'bad_email', signup_disabled: 'signups_closed', mfa_verification_failed: 'bad_code', user_already_exists: 'already', email_exists: 'already' };
 async function call(path, { method = 'POST', body, raw, headers = {}, open = false } = {}) {
@@ -50,14 +52,15 @@ export const api = {
   google: !!community.google,
   async googleGo(o) {
     const rnd = () => [...crypto.getRandomValues(new Uint8Array(24))].map((b) => b.toString(16).padStart(2, '0')).join(''), nonce = rnd(), state = rnd(), hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(nonce)))].map((b) => b.toString(16).padStart(2, '0')).join('');
-    sessionStorage.setItem(G, JSON.stringify({ ...o, nonce, state, at: Date.now() }));
+    asked.put({ ...asked.all(), [state]: { ...o, nonce, at: Date.now() } });
     location.assign(`https://accounts.google.com/o/oauth2/v2/auth?${new URLSearchParams({ client_id: community.google, redirect_uri: `${location.origin}/community/`, response_type: 'id_token', scope: 'openid email', nonce: hash, state, prompt: 'select_account', hl: o.lang })}`);
     await new Promise((r) => setTimeout(r, 6000));
   },
   async googleBack() {
     if (!/^#(?!\/).*(id_token|error)=/.test(location.hash)) return null;
-    const p = new URLSearchParams(location.hash.slice(1)); history.replaceState(null, '', location.pathname + '#/'); let o = null; try { o = JSON.parse(sessionStorage.getItem(G)); sessionStorage.removeItem(G); } catch {}
-    if (!o || !o.state || p.get('state') !== o.state || Date.now() - o.at > 900000) return { ...o, error: 'google' };
+    const p = new URLSearchParams(location.hash.slice(1)); history.replaceState(null, '', location.pathname + '#/'); const o = asked.take(p.get('state') ?? '');
+    // Not asked from this browser, or answered already: the answer is thrown away unread. Whoever is signed in stays signed in.
+    if (!o) { let l = null; try { l = localStorage.getItem('lang'); } catch {} l ??= navigator.languages?.[0] ?? ''; return { lang: /^ar/i.test(l) ? 'ar' : 'en', ...(s ? {} : { error: 'google_lost' }) }; }
     if (!p.get('id_token')) return { ...o, error: p.get('error') === 'access_denied' ? 'google_no' : 'google' };
     try { keep(await call('/auth/v1/token?grant_type=id_token', { open: true, body: { provider: 'google', id_token: p.get('id_token'), nonce: o.nonce } })); return o; } catch (x) { return { ...o, error: ['signups_closed', 'too_many', 'offline'].includes(x.message) ? x.message : 'google' }; }
   },
