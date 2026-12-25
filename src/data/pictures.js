@@ -2,6 +2,7 @@
 // A new video or story needs one line in `hero`; add its photo with scripts/photos.py (author and licence are required).
 import credits from './photos.json';
 export const hero = {
+  'cleopatra-tomb': 'cleo',
   'king-tut': 'tut', 'sphinx-age': 'sphinx', pyramids: 'giza', 'ocean-floor': 'vent', 'ai-materials': 'bismuth',
   'walking-moai': 'moai', 'hall-of-records': 'sphinxnight', 'roman-dodecahedron': 'dodeca2', 'dream-stele': 'roberts', 'sphinx-nose': 'nose', 'orion-roman': 'orion',
   'timothy-dexter': 'dexter', 'wombat-cubes': 'wombat2', 'merer-diary': 'felucca', 'hidden-rooms': 'gallery', crystals: 'naica', 'new-materials': 'fluorite', 'whale-52': 'whale2',
@@ -9,6 +10,7 @@ export const hero = {
 };
 // slug: [photo, number of the section it stands before]
 export const inside = {
+  'cleopatra-tomb': [['cleo2', 3]],
   'king-tut': [['tutwall', 2], ['tutmask', 4], ['tutdig', 6], ['valley', 8]], 'sphinx-age': [['nose', 2], ['sphinx2', 5]], pyramids: [['felucca', 2], ['gallery', 5], ['gizasun', 7]],
   'ocean-floor': [['earth', 2]], 'walking-moai': [['moai2', 2]], 'hall-of-records': [['paws', 2]], 'roman-dodecahedron': [['dodeca', 2]],
   'dream-stele': [['nose', 2]], 'wombat-cubes': [['wombat', 2]], 'merer-diary': [['papyrus', 1], ['giza', 2]], 'whale-52': [['whale', 2]], 'sphinx-nose': [['sphinx', 2]],
@@ -18,6 +20,8 @@ export const inside = {
 export const picOf = (x) => x.pic ?? hero[x.slug];
 export const figsOf = (x) => x.figs ?? inside[x.slug] ?? [];
 const cap = {
+  cleo: ['Marble head in the Altes Museum in Berlin, usually identified as Cleopatra VII', 'رأس رخامي في متحف آلتس ببرلين، يُنسب عادةً إلى كليوباترا السابعة'],
+  cleo2: ['Cleopatra and her son Caesarion on the wall of the temple of Dendera', 'كليوباترا وابنها قيصرون على جدار معبد دندرة'],
   tut: ['A replica of the golden mask of Tutankhamun, up close', 'نسخة مطابقة من قناع توت عنخ آمون الذهبي عن قرب'],
   tutmask: ['The mask that covered the face of the mummy. Exhibitions around the world also show exact copies of it.', 'القناع الذي غطّى وجه المومياء. وتعرض المتاحف الجوالة حول العالم نسخًا مطابقة منه أيضًا.'],
   tutwall: ['The painted burial chamber of Tutankhamun, tomb KV62', 'حجرة الدفن المرسومة في مقبرة توت عنخ آمون (KV62)'],

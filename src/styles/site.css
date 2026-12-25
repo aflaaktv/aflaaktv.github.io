@@ -40,6 +40,7 @@ img,svg{max-width:100%}button,input,textarea{font:inherit;color:inherit}button{c
 .band{padding:clamp(56px,8vw,120px) var(--pad)}
 .note,.sub{font-size:14.500px;color:var(--soft)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border:1.5px solid currentColor;border-radius:4px;background:none;text-decoration:none;font-weight:600;font-size:17px;transition:background .2s,color .2s}
+.btn[hidden]{display:none}.btn.due,.btn.due:hover{cursor:default;background:var(--gold);border-color:var(--gold);color:#171311}.chap a:not([href]){cursor:default}
 .btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn.go{background:var(--gold);border-color:var(--gold);color:#171311}.btn.go:hover{background:#fff;border-color:#fff}.btn svg{width:22px;fill:currentColor}[dir=rtl] .btn svg{margin-inline:0}
 .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0}

@@ -12,7 +12,15 @@ function player() {
   f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = document.title;
   const play = (at = 0) => { const n = $('#hint'); if (n) n.hidden = true; f.src = `https://www.youtube-nocookie.com/embed/${h.dataset.id}?autoplay=1&start=${at}&hl=${l}&cc_lang_pref=${l}`; if (!w.isConnected) h.append(w); h.classList.add('playing'); h.scrollIntoView({ behavior: 'smooth' }); };
   $('.play', h).addEventListener('click', (e) => { e.preventDefault(); play(); });
-  $$('[data-at]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); play(+a.dataset.at); }));
+  $$('[data-at]').forEach((a) => a.addEventListener('click', (e) => { if (!a.href) return; e.preventDefault(); play(+a.dataset.at); }));
+}
+// A page that is online before its film: the date in the reader's own time, and the player by itself when the film is out.
+function opening() {
+  const all = $$('[data-from],[data-until]'), links = $$('[data-href]'); if (!all.length && !links.length) return;
+  $$('time[data-loc]').forEach((e) => { try { e.textContent = new Intl.DateTimeFormat(e.dataset.loc, { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }).format(new Date(e.dateTime)); } catch {} });
+  const look = () => { const now = Date.now(); let next = 1 / 0; const past = (iso) => { const d = Date.parse(iso) - now; if (d > 0) next = Math.min(next, d); return d <= 0; };
+    all.forEach((e) => { const f = e.dataset.from; e.hidden = f ? !past(f) : past(e.dataset.until); }); links.forEach((a) => past(a.dataset.on) && (a.href = a.dataset.href));
+    if (next < 1 / 0) setTimeout(look, Math.min(next + 300, 6e5)); }; look();
 }
 // Opening screen: one film at a time, eight seconds each, until the visitor holds it or scrolls away.
 function stage() {
@@ -74,7 +82,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); $$('.sky').forEach(skyMachine); player(); quiz(); search(lang); account(); comments(); visits(api, lang, path);
+  stage(); halls(); $$('.sky').forEach(skyMachine); opening(); player(); quiz(); search(lang); account(); comments(); visits(api, lang, path);
   const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); } }
   const nf = $('#nf'); if (nf) { const m = JSON.parse(nf.dataset.t), g = location.pathname.split('/')[1], k = m[g] ? g : store.get('lang') || wanted((x) => m[x]); if (m[k]) { nf.textContent = m[k][0]; $('#nfh').textContent = m[k][1]; $('#nfh').href = m[k][2]; }
     // The sources page of a film that came out this minute: say so, look again every 15 seconds for ten minutes, and open it as soon as it is there.

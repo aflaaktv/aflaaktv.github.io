@@ -20,6 +20,9 @@ export const films = videos.filter((v) => v.kind === 'film');
 export const shorts = videos.filter((v) => v.kind === 'short');
 export const full = ['en', 'ar'];
 const thisYear = now.getFullYear();
+// A film page may go online before its film (`opens`: the moment the film is out, `written`: the day the page went online). Until then the page shows the date in place of the player.
+export const opened = (v) => !v.opens || now >= new Date(v.opens);
+export const online = (v) => (v.opens && v.written) || v.date;
 export const yearsAgo = (v) => (v.year < 0 ? thisYear - v.year - 1 : thisYear - v.year);
 const clean = (t) => t.replace(/\s*#[\p{L}\p{N}_]+/gu, '').replace(/^["“«„](.*)["”»“]$/u, '$1').trim();
 // Which paragraphs of the YouTube description hold the story (the rest is credits, links and calls to subscribe).

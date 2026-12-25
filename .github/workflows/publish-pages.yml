@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Once a day, so that a film whose hour has come enters the site map, the search data and the readers' letter.
+  schedule:
+    - cron: '10 12 * * *'
 permissions: {}
 concurrency:
   group: github-pages

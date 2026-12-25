@@ -416,5 +416,27 @@
   "lic": "CC BY-SA 4.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "src": "https://commons.wikimedia.org/wiki/File:Linnutee_-_Milky_Way_(9)_copy.jpg"
+ },
+ "cleo": {
+  "w": 1016,
+  "h": 916,
+  "x": 48,
+  "y": 34,
+  "c": "#a5431f",
+  "by": "Richard Mortel",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Cleopatra_VII,_40-30_BCE;_Altes_Museum,_Berlin_(2)_(28399851109).jpg"
+ },
+ "cleo2": {
+  "w": 1048,
+  "h": 789,
+  "x": 45,
+  "y": 40,
+  "c": "#c79a5e",
+  "by": "Olaf Tausch",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Dendera_Tempel_Kleopatra_Cäsarion_06.jpg"
  }
 }

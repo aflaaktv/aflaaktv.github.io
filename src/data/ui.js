@@ -14,5 +14,8 @@ const ARTICLES = 'en:Articles|ar:المقالات|es:Artículos|pt:Artigos|fr:Ar
 for (const r of ARTICLES.split('|')) { const [c, t] = r.split(':'); ui[c].articles = t; }
 for (const r of SHARE.split('|')) { const [c, t] = r.split(':'); ui[c].send_on = t; }
 export const mins = (lang, n) => (lang === 'ar' ? new Intl.NumberFormat('ar-u-nu-latn', { style: 'unit', unit: 'minute', unitDisplay: 'long' }).format(n) : fill(ui[lang].min, num(lang, n)));
+export const locale = (lang) => (lang === 'ar' ? 'ar-u-nu-latn-ca-gregory' : lang === 'fa' ? 'fa-u-ca-gregory' : lang === 'th' ? 'th-u-ca-gregory' : lang);
+// Day and hour of a coming film. The page turns it into the reader's own time (site.js).
+export const moment = (lang, iso) => new Intl.DateTimeFormat(locale(lang), { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit', timeZone: 'UTC', timeZoneName: 'short' }).format(new Date(iso));
 export const month = (lang, m) => new Intl.DateTimeFormat(lang === 'ar' ? 'ar-u-nu-latn-ca-gregory' : lang === 'fa' ? 'fa-u-ca-gregory' : lang === 'th' ? 'th-u-ca-gregory' : lang, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${m}-01`));
 export const date = (lang, d) => new Intl.DateTimeFormat(lang === 'ar' ? 'ar-u-nu-latn-ca-gregory' : lang === 'fa' ? 'fa-u-ca-gregory' : lang === 'th' ? 'th-u-ca-gregory' : lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(d));

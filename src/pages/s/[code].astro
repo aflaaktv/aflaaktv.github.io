@@ -5,15 +5,15 @@ import Photo from '../../components/Photo.astro';
 import { hero, credit } from '../../data/pictures.js';
 import Sources from '../../components/Sources.astro';
 import { ui } from '../../data/ui.js';
-import { videos, text, watch, abs } from '../../lib/content.js';
+import { videos, text, watch, abs, opened } from '../../lib/content.js';
 import { langs, href } from '../../data/langs.js';
 export const getStaticPaths = () => videos.map((v) => ({ params: { code: v.code }, props: { slug: v.slug } }));
-const v = videos.find((x) => x.slug === Astro.props.slug), u = ui.en;
+const v = videos.find((x) => x.slug === Astro.props.slug), u = ui.en, soon = !opened(v);
 const loc = Object.fromEntries(langs.map((l) => { const t = text(v, l.code), k = ui[l.code]; return [l.code, [t.title, k.srcLead, k.article, k.watch, k.allFilms, href(l.code, `films/${v.slug}/`), href(l.code, 'films/'), l.dir, k.sources]]; }));
 ---
 <Base lang="en" path={`films/${v.slug}/`} title={`${v.en.title}: sources`} desc={`${u.srcLead} ${v.en.title}`} noindex >
   <article class="film" style={`--c:${credit(hero[v.slug]).c}`}><header class="hero"><div class="cam"><Photo name={hero[v.slug]} alt="" eager /></div><div class="say"><h1 data-l="0">{v.en.title}</h1><p class="dek" data-l="1">{u.srcLead}</p>
-    <p class="acts"><a class="btn go" data-l="2" data-h="5" href={href('en', `films/${v.slug}/`)}>{u.article}</a><a class="btn" data-l="3" href={watch(v)}>{u.watch}</a><a class="btn" data-l="4" data-h="6" href="/films/">{u.allFilms}</a></p></div></header>
+    <p class="acts"><a class="btn go" data-l="2" data-h="5" href={href('en', `films/${v.slug}/`)}>{u.article}</a><a class="btn" data-l="3" href={watch(v)} data-from={soon ? v.opens : undefined} hidden={soon}>{u.watch}</a><a class="btn" data-l="4" data-h="6" href="/films/">{u.allFilms}</a></p></div></header>
     <div class="body one"><div class="text"><section id="sources" style="margin:0"><h2 data-l="8">{u.sources}</h2><Sources sources={v.sources} lang="en" /></section></div></div></article>
   <script type="application/json" id="sloc" set:html={JSON.stringify(loc).replace(/</g, '\\u003c')} />
 </Base>
