@@ -12,7 +12,7 @@
 
 /* The header stays in view while the page moves under it. */
 .topmark{position:absolute;top:0;left:0;width:1px;height:70px;pointer-events:none}
-.top{position:fixed}.top.stuck{padding-block:9px;background:#0c0a09;box-shadow:0 1px 0 #ffffff24}.top.stuck .brand svg{width:42px}
+.top{position:fixed}.top .brand{flex:none}.top.stuck{padding-block:9px;background:#0c0a09;box-shadow:0 1px 0 #ffffff24}.top.stuck .brand svg{width:42px}
 @media(max-width:860px){.top.stuck nav{display:none}.top.stuck .brand svg{width:38px}}
 html{scroll-padding-top:86px}
 @media(min-width:1000px){.film aside{top:88px;max-height:calc(100vh - 116px)}body .side{top:88px}}

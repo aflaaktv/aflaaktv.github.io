@@ -7,7 +7,7 @@ export const rules = {
     ['Share what is yours to share', 'Post photos you took, photos with an open licence, or photos you have permission for, and name the photographer. If a picture was made or altered by a computer, say so.'],
     ['Leave the past where it is', 'No buying, selling or valuing of antiquities, no directions to unguarded sites, no praise for illegal digging. Found something? Leave it in place and tell your local antiquities authority.'],
     ['Keep people safe', 'No sexual content, no gore, and nothing that harms or exploits a child, which we also report to the authorities. No private details of anyone, such as an address, a phone number or a document.'],
-    ['No selling', 'No advertising, no repeated links, no collecting of members’ details.'],
+    ['No selling', 'No advertising by members, no repeated links, no collecting of members’ details.'],
     ['What we do', 'What you write appears at once, and the team looks through it afterwards. What several members report can be hidden until we have looked at it. We may hide or remove what breaks these rules at any time, and we tell its author why we removed it. Reports made in bad faith stop counting. Repeated or grave cases end in a suspended or closed account.'],
     ['If you disagree', 'Write to aflaak-community@googlegroups.com with the address of the post. A person reads every message. To point us to something wrong, press Report under it.'],
   ]],
@@ -17,7 +17,7 @@ export const rules = {
     ['شارك ما يحق لك نشره', 'انشر صورًا التقطتها أنت، أو صورًا برخصة مفتوحة، أو صورًا أُذن لك بنشرها، واذكر اسم المصوّر. وإن كانت الصورة مصنوعة أو معدّلة بالحاسوب فقل ذلك.'],
     ['اترك الماضي في مكانه', 'لا بيع للآثار ولا شراء ولا تثمين، ولا إرشاد إلى مواقع بلا حراسة، ولا تشجيع على الحفر غير القانوني. وجدت شيئًا؟ اتركه في مكانه وأبلغ هيئة الآثار في بلدك.'],
     ['حافظ على سلامة الناس', 'لا محتوى جنسيًا ولا مشاهد دموية، ولا شيء يؤذي طفلًا أو يستغله، وهذا نبلّغ عنه السلطات أيضًا. ولا معلومات خاصة عن أي شخص، كعنوان أو رقم هاتف أو وثيقة.'],
-    ['لا إعلانات', 'لا دعاية ولا روابط متكررة ولا جمع لبيانات الأعضاء.'],
+    ['لا ترويج من الأعضاء', 'لا دعاية ولا روابط متكررة ولا جمع لبيانات الأعضاء.'],
     ['ماذا نفعل نحن', 'يظهر ما تكتبه فورًا، ويراجعه الفريق بعد نشره. وما يبلّغ عنه عدة أعضاء قد يُخفى حتى نراجعه. وقد نخفي أو نزيل ما يخالف هذه القواعد في أي وقت، ونخبر كاتبه بسبب الإزالة. والبلاغات الكيدية لا يُعتد بها. وتكرار المخالفة أو خطورتها قد يوقف الحساب أو يغلقه.'],
     ['إن لم توافق على قرارنا', 'اكتب إلى aflaak-community@googlegroups.com واذكر عنوان المنشور. يقرأ كل رسالة شخص حقيقي. ولتنبيهنا إلى شيء مخالف اضغط «إبلاغ» تحته.'],
   ]],
@@ -52,7 +52,7 @@ export const terms = {
 };
 // Added to the privacy page when the community is open.
 export const privacy = {
-  en: ['No advertising trackers. An account only if you want one.', [
+  en: ['An account only if you want one.', [
     ['Your account', 'If you open an account we keep your email, a scrambled form of your password that we cannot read, your username, the name you chose, and the day you accepted the terms. Your email is never shown to other members. If you come in with Google, Google gives us your email address and the number of your Google account, nothing else: not your password, contacts or files. Google then knows that you use this site. We need these to run your account.'],
     ['What you do in the community', 'We keep your posts, comments, photos, likes, the members you follow or block, your notifications and your reports. Posts, comments, photos and your page are public: anyone can read them. Whom you follow and whom you block is visible only to you. We remove the place, camera and time hidden in a photo before we keep it.'],
     ['Safety', 'To stop robots we keep a scrambled code of the network a new account came from, for up to two days, and we count how often an account writes. What we remove is kept for up to 180 days in case you object or the law requires it, and then deleted.'],
@@ -61,7 +61,7 @@ export const privacy = {
     ['Your rights', 'In the settings you can correct your details, download everything we hold about you, and delete your account with all it contains. You can also write to aflaak-community@googlegroups.com, and you can complain to the data protection authority of your country.'],
     ['Young people', 'The community is for people aged 16 or older. If you know that a younger child has an account, tell us and we will remove it.'],
   ]],
-  ar: ['لا متتبعات إعلانات. وحساب فقط إن أردت.', [
+  ar: ['حساب فقط إن أردت.', [
     ['حسابك', 'إن فتحت حسابًا حفظنا بريدك، ونسخة مشفّرة من كلمة مرورك لا نستطيع قراءتها، واسم المستخدم، والاسم الذي اخترته، ويوم موافقتك على الشروط. ولا يظهر بريدك للأعضاء أبدًا. وإن دخلت بحساب Google أعطتنا Google بريدك ورقم حسابك لديها فقط، ولا نحصل على كلمة مرورك ولا جهات اتصالك ولا ملفاتك. وتعرف Google حينها أنك تستخدم هذا الموقع. ونحتاج إلى هذا لتشغيل حسابك.'],
     ['ما تفعله في المجتمع', 'نحفظ منشوراتك وتعليقاتك وصورك وإعجاباتك ومن تتابعهم أو تحظرهم وإشعاراتك وبلاغاتك. المنشورات والتعليقات والصور وصفحتك عامة يقرؤها الجميع. أما من تتابعهم ومن تحظرهم فلا يراهم غيرك. ونحذف من الصورة المكان والكاميرا والوقت المخفية فيها قبل حفظها.'],
     ['الأمان', 'لنمنع البرامج الآلية نحفظ رمزًا مشفّرًا للشبكة التي فُتح منها الحساب الجديد مدة أقصاها يومان، ونعدّ مرات الكتابة لكل حساب. وما نزيله نحتفظ به حتى 180 يومًا في حال اعترضت أو طلبه القانون، ثم نحذفه.'],
