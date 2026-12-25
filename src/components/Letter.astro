@@ -9,5 +9,5 @@ const { lang, head = 'h2', class: c = '' } = Astro.props, t = letter[lang] ?? le
 ---
 {community.open && <form class:list={['mailme', c]} data-letter={own} data-sent={t.sent} data-again={t.again} lang={letter[lang] ? undefined : 'en'}>
   <div><H>{t.title}</H><p>{t.line}</p></div>
-  <div class="mailrow"><label class="vh" for={id}>{t.mail}</label><input id={id} type="email" name="email" required maxlength="200" autocomplete="email" inputmode="email" dir="ltr" placeholder={t.mail} /><button class="btn go">{t.btn}</button><p class="mailnote" role="status">{t.note} <a href={href(own, 'privacy/')}>{ui[own].privacy}</a></p></div>
+  <div class="mailrow"><label class="vh" for={id}>{t.mail}</label><input id={id} type="email" name="email" required maxlength="200" autocomplete="email" inputmode="email" dir="auto" placeholder={t.mail} /><button class="btn go">{t.btn}</button><p class="mailnote" role="status">{t.note} <a href={href(own, 'privacy/')}>{ui[own].privacy}</a></p></div>
 </form>}
