@@ -20,7 +20,7 @@ function names(t) { const out = []; let at = 0; for (const m of t.matchAll(/(^|[
 // Addresses inside a text become links that pass on no trust; everything else stays plain text.
 export function text(t) {
   const out = []; let at = 0;
-  for (const m of t.matchAll(/https?:\/\/[^\s<>"'«»]+[^\s<>"'«».,;:!?؟،)\]]/g)) { out.push(...names(t.slice(at, m.index))); let u; try { u = new URL(m[0]); } catch {} out.push(u && /^https?:$/.test(u.protocol) && !u.username ? h('a', { href: u.href, rel: 'nofollow ugc noopener noreferrer', target: '_blank', dir: 'ltr' }, u.hostname + (u.pathname + u.search).slice(0, 28) + ((u.pathname + u.search).length > 28 ? '…' : '')) : m[0]); at = m.index + m[0].length; }
+  for (const m of t.matchAll(/https?:\/\/[^\s<>"'«»…]+[^\s<>"'«»….,;:!?؟،)\]]/g)) { out.push(...names(t.slice(at, m.index))); let u; try { u = new URL(m[0]); } catch {} out.push(u && /^https?:$/.test(u.protocol) && !u.username ? h('a', { href: u.href, rel: 'nofollow ugc noopener noreferrer', target: '_blank', dir: 'ltr' }, u.hostname + (u.pathname + u.search).slice(0, 28) + ((u.pathname + u.search).length > 28 ? '…' : '')) : m[0]); at = m.index + m[0].length; }
   out.push(...names(t.slice(at))); return out;
 }
 export const nf = (n) => new Intl.NumberFormat(lang() === 'ar' ? 'ar-u-nu-latn' : lang(), { notation: n > 9999 ? 'compact' : 'standard' }).format(n);
