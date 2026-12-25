@@ -12,7 +12,7 @@ export const hero = {
 export const inside = {
   'cleopatra-tomb': [['cleo2', 3]],
   'king-tut': [['tutwall', 2], ['tutmask', 4], ['tutdig', 6], ['valley', 8]], 'sphinx-age': [['nose', 2], ['sphinx2', 5]], pyramids: [['felucca', 2], ['gallery', 5], ['gizasun', 7]],
-  'ocean-floor': [['earth', 2]], 'walking-moai': [['moai2', 2]], 'hall-of-records': [['paws', 2]], 'roman-dodecahedron': [['dodeca', 2]],
+  'ocean-floor': [['earth', 2], ['nodules', 4]], 'walking-moai': [['moai2', 2]], 'hall-of-records': [['paws', 2]], 'roman-dodecahedron': [['dodeca', 2]],
   'dream-stele': [['nose', 2]], 'wombat-cubes': [['wombat', 2]], 'merer-diary': [['papyrus', 1], ['giza', 2]], 'whale-52': [['whale', 2]], 'sphinx-nose': [['sphinx', 2]],
   'oldest-known-incense-arabia': [['desert', 2]], 'orion-roman': [['stars', 2]],
 };

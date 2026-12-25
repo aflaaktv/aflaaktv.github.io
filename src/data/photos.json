@@ -453,5 +453,20 @@
    "The Seated Scribe, a painted limestone statue from Saqqara, more than 4,500 years old. Louvre Museum",
    "الكاتب الجالس، تمثال من الحجر الجيري الملوّن من سقارة عمره أكثر من 4500 سنة. متحف اللوفر"
   ]
+ },
+ "nodules": {
+  "w": 1403,
+  "h": 789,
+  "x": 50,
+  "y": 55,
+  "c": "#b08a5a",
+  "by": "ROV KIEL 6000, GEOMAR",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:2019-03-06_20-49-22_Sonne_SO268-1_029ROV04_OnlyLogo_klein_original(1).jpg",
+  "cap": [
+   "A sponge on the plain of the Clarion-Clipperton Zone in 2019. The dark lumps around it are nodules.",
+   "إسفنجة على سهل منطقة كلاريون كليبرتون عام 2019. الكتل الداكنة حولها هي العقد المعدنية."
+  ]
  }
 }
