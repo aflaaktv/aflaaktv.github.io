@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Sebuah bintang muda menarik atmosfer planetnya ke arah dirinya
+D Hubble melihat hidrogen dari planet DS Tucanae A b jatuh ke arah bintangnya, dituntun oleh medan magnet bintang itu.
+K Hidrogen planet bergerak ke arah bintang dengan kecepatan 100 hingga 400 km/detik
+K Planet seukuran Neptunus ini mengelilingi bintangnya setiap delapan hari dan berjarak sekitar 140 tahun cahaya
+K Studi ini terbit di Nature Astronomy
+U Apakah planet itu akan kehilangan seluruh atmosfernya
+U Seberapa umum isapan magnetik di sekitar bintang lain
+===
+Banyak planet yang mengorbit dekat bintangnya kehilangan gas. Cahaya bintang memanaskan atmosfer atasnya, dan angin bintang biasanya meniup gas yang lolos ke luar angkasa. Namun, di sekitar bintang muda DS Tucanae A, Teleskop Antariksa Hubble melihat kebalikannya: hidrogen dari planet bergerak ke arah bintang dengan kecepatan 100 hingga 400 kilometer per detik [nasa].
+
+Planet itu, DS Tucanae A b, kira-kira seukuran Neptunus. Planet ini mengelilingi bintangnya setiap delapan hari, pada jarak kurang dari 13 juta kilometer. Bintangnya mirip Matahari tetapi masih muda, dan berjarak sekitar 140 tahun cahaya. Teleskop TESS milik NASA menemukan planet ini pada 2019 [nasa].
+
+## Terperangkap di garis-garis magnet
+
+Tim ini dipimpin Leonardo dos Santos dari Space Telescope Science Institute, dan modelnya dibuat oleh Andres Presa dari Universitas Leiden. Mereka menjelaskan alirannya begini: gas yang meninggalkan planet ditangkap oleh garis-garis medan magnet bintang dan dibawa di sepanjang garis itu ke kutub-kutub magnet bintang, tempat bintang menelannya. Mereka menyebutnya isapan magnetik, jenis kontak antara bintang dan planetnya yang belum pernah teramati sebelumnya [nasa] [paper]. Hubble juga menemukan hidrogen di depan dan di belakang planet [nasa].
+
+Bintang muda seperti ini sangat aktif, dan medan magnetnya kusut: sebagian garis menghubungkan kedua kutubnya, sebagian membentuk lengkungan kecil, dan sebagian lagi menjulur jauh ke luar angkasa [nasa].
+
+## Planet yang menyusut
+
+Massa planet ini kurang dari 15 kali massa Bumi, dan mungkin kehilangan gas lebih dari empat kali massa Bumi setiap miliar tahun. Dengan laju ini, planet itu bisa kehilangan seluruh atmosfernya dan berakhir sebagai inti berbatu yang padat. Kehilangan ini diperkirakan melambat seiring bintangnya menua dan menjadi lebih tenang [nasa].
+
+Parke Loyd dari Eureka Scientific, salah satu anggota tim, mengatakan bahwa hasil awal dari sebuah survei yang masih berlangsung menunjukkan banyak planet memiliki atmosfer yang lolos seperti ini [nasa].

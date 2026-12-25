@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Một ngôi sao trẻ đang kéo bầu khí quyển của hành tinh về phía mình
+D Hubble thấy hydro từ hành tinh DS Tucanae A b rơi về phía ngôi sao, được từ trường của ngôi sao dẫn đường.
+K Hydro của hành tinh đang di chuyển về phía ngôi sao với tốc độ 100 đến 400 km/s
+K Hành tinh có kích thước cỡ Sao Hải Vương, quay quanh ngôi sao mỗi tám ngày và cách chúng ta khoảng 140 năm ánh sáng
+K Nghiên cứu được đăng trên Nature Astronomy
+U Liệu hành tinh có mất toàn bộ bầu khí quyển hay không
+U Hiện tượng hút từ phổ biến đến đâu quanh các ngôi sao khác
+===
+Nhiều hành tinh quay gần ngôi sao của mình đang mất khí. Ánh sáng của ngôi sao làm nóng tầng khí quyển trên của chúng, và gió sao thường thổi phần khí thoát ra vào không gian. Nhưng quanh ngôi sao trẻ DS Tucanae A, kính viễn vọng không gian Hubble đã thấy điều ngược lại: hydro từ hành tinh di chuyển về phía ngôi sao với tốc độ 100 đến 400 kilômét mỗi giây [nasa].
+
+Hành tinh DS Tucanae A b có kích thước gần bằng Sao Hải Vương. Nó quay quanh ngôi sao của mình mỗi tám ngày, ở khoảng cách chưa đến 13 triệu kilômét. Ngôi sao giống Mặt Trời nhưng còn trẻ, và cách chúng ta khoảng 140 năm ánh sáng. Kính viễn vọng TESS của NASA đã phát hiện hành tinh này vào năm 2019 [nasa].
+
+## Bị giữ trên các đường sức từ
+
+Nhóm nghiên cứu do Leonardo dos Santos thuộc Viện Khoa học Kính viễn vọng Không gian dẫn đầu, còn các mô hình do Andres Presa thuộc Đại học Leiden xây dựng. Họ giải thích dòng chảy như sau: khí rời khỏi hành tinh bị các đường sức của từ trường ngôi sao bắt giữ và dẫn dọc theo đó tới các cực từ của ngôi sao, nơi ngôi sao nuốt nó. Họ gọi đây là hiện tượng hút từ, một kiểu tiếp xúc giữa ngôi sao và hành tinh của nó chưa từng được quan sát [nasa] [paper]. Hubble cũng tìm thấy hydro ở phía trước và phía sau hành tinh [nasa].
+
+Một ngôi sao trẻ như thế này hoạt động rất mạnh, và từ trường của nó rối rắm: có đường nối hai cực của nó, có đường tạo thành những vòng nhỏ, và có đường vươn xa vào không gian [nasa].
+
+## Một hành tinh đang nhỏ dần
+
+Hành tinh có khối lượng chưa bằng 15 lần Trái Đất, và có thể đang mất hơn bốn lần khối lượng Trái Đất về khí sau mỗi tỷ năm. Với tốc độ này, nó có thể mất toàn bộ bầu khí quyển và chỉ còn lại một lõi đá đặc. Sự mất mát được cho là sẽ chậm lại khi ngôi sao già đi và dịu xuống [nasa].
+
+Parke Loyd của Eureka Scientific, một thành viên của nhóm, cho biết những kết quả đầu tiên của một cuộc khảo sát vẫn đang diễn ra cho thấy nhiều hành tinh có bầu khí quyển đang thoát ra giống như hành tinh này [nasa].

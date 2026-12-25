@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Sebuah bintang muda menarik atmosfera planetnya ke arah dirinya
+D Hubble melihat hidrogen dari planet DS Tucanae A b jatuh ke arah bintangnya, dipandu oleh medan magnet bintang itu.
+K Hidrogen planet bergerak ke arah bintang pada kelajuan 100 hingga 400 km/s
+K Planet sebesar Neptun ini mengelilingi bintangnya setiap lapan hari dan terletak kira-kira 140 tahun cahaya jauhnya
+K Kajian ini diterbitkan dalam Nature Astronomy
+U Sama ada planet itu akan kehilangan seluruh atmosferanya
+U Sejauh mana sedutan magnet biasa berlaku di sekitar bintang lain
+===
+Banyak planet yang mengorbit dekat dengan bintangnya kehilangan gas. Cahaya bintang memanaskan atmosfera atasnya, dan angin bintang lazimnya meniup gas yang terlepas ke angkasa. Namun di sekitar bintang muda DS Tucanae A, Teleskop Angkasa Hubble melihat sebaliknya: hidrogen dari planet bergerak ke arah bintang pada kelajuan 100 hingga 400 kilometer sesaat [nasa].
+
+Planet itu, DS Tucanae A b, lebih kurang sebesar Neptun. Ia mengelilingi bintangnya setiap lapan hari pada jarak kurang daripada 13 juta kilometer. Bintangnya menyerupai Matahari tetapi masih muda, dan terletak kira-kira 140 tahun cahaya jauhnya. Teleskop TESS milik NASA menemui planet ini pada 2019 [nasa].
+
+## Terperangkap pada garis magnet
+
+Pasukan ini diketuai oleh Leonardo dos Santos dari Space Telescope Science Institute, dan modelnya dibina oleh Andres Presa dari Universiti Leiden. Mereka menerangkan aliran itu begini: gas yang meninggalkan planet ditangkap oleh garis medan magnet bintang dan dibawa di sepanjangnya ke kutub magnet bintang, di mana bintang menelannya. Mereka menamakannya sedutan magnet, sejenis sentuhan antara bintang dengan planetnya yang tidak pernah diperhatikan sebelum ini [nasa] [paper]. Hubble juga menemui hidrogen di hadapan dan di belakang planet [nasa].
+
+Bintang muda seperti ini sangat aktif, dan medan magnetnya berselirat: sesetengah garis menghubungkan kedua-dua kutubnya, sesetengah membentuk gelung kecil dan yang lain menganjur jauh ke angkasa [nasa].
+
+## Planet yang mengecut
+
+Jisim planet ini kurang daripada 15 kali jisim Bumi, dan mungkin kehilangan gas melebihi empat kali jisim Bumi setiap bilion tahun. Pada kadar ini, ia boleh kehilangan seluruh atmosferanya dan berakhir sebagai teras berbatu yang padat. Kehilangan itu dijangka menjadi perlahan apabila bintang semakin tua dan tenang [nasa].
+
+Parke Loyd dari Eureka Scientific, salah seorang ahli pasukan, berkata keputusan awal tinjauan yang masih berjalan menunjukkan banyak planet mempunyai atmosfera yang terlepas seperti ini [nasa].

@@ -40,3 +40,6 @@ whale|Một con cá voi lưng gù. Chưa ai từng chụp được con cá voi 5
 whale2|Một con cá voi lưng gù phóng lên khỏi mặt nước
 milky|Dưới Dải Ngân Hà trong mưa sao băng Anh Tiên
 scribe|Viên thư lại ngồi, tượng đá vôi sơn màu từ Saqqara, hơn 4.500 năm tuổi. Bảo tàng Louvre
+houadmosaic|Chi tiết một nền nhà thờ Byzantine khác ở tỉnh Idlib: bức khảm của nhà thờ Thánh George ở Houad, có niên đại năm 568, nay ở bảo tàng Maarat al-Numan. Đây không phải phát hiện mới.
+hubblesm4|Kính viễn vọng không gian Hubble, chụp từ tàu con thoi Atlantis năm 2009. Đây không phải ảnh của hành tinh hay ngôi sao của nó.
+haruna|Núi Haruna nhìn từ Shibukawa. Đá bọt thế kỷ thứ 6 của nó đã vùi lấp các ngôi mộ; bản thân các ngôi mộ không có trong ảnh.

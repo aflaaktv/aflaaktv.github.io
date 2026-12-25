@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Hinihila ng isang batang bituin ang atmospera ng planeta nito palapit sa sarili
+D Nakita ng Hubble ang hydrogen mula sa planetang DS Tucanae A b na bumabagsak sa bituin nito, na ginagabayan ng magnetic field ng bituin.
+K Gumagalaw ang hydrogen ng planeta papunta sa bituin sa bilis na 100 hanggang 400 km/s
+K Kasinlaki ng Neptune ang planeta, umiikot sa bituin nito tuwing walong araw at mga 140 light-year ang layo
+K Nailathala ang pag-aaral sa Nature Astronomy
+U Kung mawawala ba sa planeta ang buong atmospera nito
+U Gaano kadalas ang magnetic na paghigop sa paligid ng ibang mga bituin
+===
+Maraming planeta na umiikot malapit sa kanilang mga bituin ang nawawalan ng gas. Pinapainit ng liwanag ng bituin ang kanilang itaas na atmospera, at kadalasang itinataboy ng hangin ng bituin ang tumatakas na gas papunta sa kalawakan. Ngunit sa paligid ng batang bituin na DS Tucanae A, nakita ng Hubble Space Telescope ang kabaligtaran: hydrogen mula sa planeta na gumagalaw papunta sa bituin sa bilis na 100 hanggang 400 kilometro bawat segundo [nasa].
+
+Halos kasinlaki ng Neptune ang planetang DS Tucanae A b. Umiikot ito sa bituin nito tuwing walong araw, sa layong mas mababa sa 13 milyong kilometro. Kahawig ng Araw ang bituin pero bata pa ito, at mga 140 light-year ang layo. Natuklasan ng teleskopyong TESS ng NASA ang planeta noong 2019 [nasa].
+
+## Nahuli sa mga magnetic na linya
+
+Pinamumunuan ang koponan ni Leonardo dos Santos ng Space Telescope Science Institute, at ginawa ni Andres Presa ng Leiden University ang mga modelo nito. Ganito nila ipinaliliwanag ang daloy: ang gas na umaalis sa planeta ay nahuhuli ng mga linya ng magnetic field ng bituin at dinadala sa kahabaan ng mga ito hanggang sa mga magnetic pole ng bituin, kung saan nilulunok ito ng bituin. Tinatawag nila itong magnetic na paghigop, isang uri ng ugnayan ng bituin at planeta nito na hindi pa kailanman naoobserbahan [nasa] [paper]. Nakakita rin ang Hubble ng hydrogen sa harap at likod ng planeta [nasa].
+
+Napakaaktibo ng isang batang bituin na tulad nito, at magulo ang magnetic field nito: may mga linyang nagdurugtong sa mga pole nito, may bumubuo ng maliliit na loop, at may umaabot nang malayo sa kalawakan [nasa].
+
+## Isang planetang lumiliit
+
+Mas mababa sa 15 beses ng masa ng Earth ang masa ng planeta, at maaaring nawawalan ito ng gas na higit sa apat na masa ng Earth bawat bilyong taon. Sa ganitong bilis, maaaring mawala ang buong atmospera nito at maiwan na lamang ang isang siksik at mabatong core. Inaasahang babagal ang pagkawala habang tumatanda at kumakalma ang bituin [nasa].
+
+Sinabi ni Parke Loyd ng Eureka Scientific, isang miyembro ng koponan, na ipinahihiwatig ng mga unang resulta ng isang survey na nagpapatuloy pa na maraming planeta ang may mga atmosperang tumatakas tulad nito [nasa].
