@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Hvordan ble pyramidene egentlig bygget?
+D En loggbok, en forsvunnet elv og en haug våt sand svarer på mer av spørsmålet enn noen tapt teknologi. Én del er fortsatt åpen.
+C Organiserte arbeidslag med husrom og mat bygde Kheopspyramiden | Merers loggbok og arbeiderbyen i Giza viser hvordan arbeidet ble styrt.
+C Steinen til pyramiden kom sjøveien | Loggboken, pollen og borekjerner peker alle på en gren av Nilen ved Giza.
+C Våt sand gjorde sledene lettere å trekke | Fysikken er målt. Et gravmaleri viser væske som helles ut.
+C Ramper løftet pyramidens blokker | Ramper er den eneste metoden med fysiske spor. Den nøyaktige utformingen er ukjent.
+C Det finnes et stort skjult hulrom inne i Kheopspyramiden | Tre myonteknikker er enige. Formålet er ikke kjent.
+C Satellitter så et skjult nettverk under pyramidene | Artikkelen ble trukket tilbake i august 2026.
+C Pyramidens blokker ble støpt som betong | Geologer finner naturlig, lagdelt kalkstein.
+C Kheopspyramiden var et kraftverk | Ingen ledninger, brensel, avfall eller tekster støtter det.
+F I kildelisten var essays av spesialister merket som studier. De har nå fått en egen betegnelse.
+===
+Ingen byggetegning er bevart. Det finnes noe som nesten er bedre: arbeidsdagboken til en mann som fraktet stein til Kheopspyramiden. Rundt den har det samlet seg bevis fra elveslam, steinbruddsvegger og partikkelfysikk. Filmen sorterer dem i fire nivåer, fra bevist til udokumentert. Her er saksmappen.
+
+## Mennene som bygde den
+
+I 2013 fant et fransk-egyptisk lag ledet av Pierre Tallet papyrusruller i Wadi al-Jarf, en havn ved Rødehavet. De er de eldste kjente papyrusene med skrift. I dem noterer en inspektør ved navn Merer, halvdag for halvdag, hvordan laget hans fraktet kalkstein fra Tura til Giza og rapporterte til Ankhhaf, kongens halvbror [smith]. Tallets utgave anslår laget til rundt 40 mann og daterer loggboken til år 26 av Kheops' regjeringstid, det siste som er kjent [merer].
+
+Sør for sfinksen har Mark Lehners lag gravd ut byen der slike mennesker bodde: bakerier, brakker og store mengder storfebein [smith]. Dette var organisert arbeid med husrom og mat.
+
+## Elven som er borte
+
+Pyramidene står i utkanten av ørkenen, langt fra dagens Nil. To studier forklarer hvorfor det ikke var noe problem. Pollen fra flomsletten ved Giza viser at en arm av elven holdt seg høy gjennom regjeringstidene til Kheops, Khefren og Menkaure [sheisha]. I 2024 sporet radarbilder og borekjerner en for lengst uttørket gren, kalt Ahramat, langs foten av platået der de fleste pyramidene står, med prosesjonsveier som ender ved bredden [ahramat].
+
+## Å flytte steinen
+
+Et egyptisk gravmaleri viser en mann som heller væske foran en slede med en enorm statue. I 2014 testet fysikere i Amsterdam ideen. Litt vann gjør sand stivere og reduserer friksjonen kraftig. For mye vann ødelegger effekten [sand].
+
+I alabastbruddet i Hatnub avdekket arkeologer en bratt rampe fra Kheops' tid, med trapper og stolpehull på sidene, bygd for å dra blokker opp skråninger på 20 prosent eller mer [hatnub]. Det beviser at Kheops' arbeidere kunne trekke tung last opp bratte ramper. Det beviser ikke at det samme systemet sto i Giza.
+
+## Å løfte den
+
+Dette er den åpne delen. Rette, sikksakkformede, spiralformede og innvendige ramper er alle foreslått. I 2026 viste en datamodell at en rampe som ble spart ut langs pyramidens kanter og fylt igjen til slutt, kunne få steinene på plass innenfor Kheops' regjeringstid [edge]. En modell som virker, er en mulighet, ikke et funn. Ingen har ennå avdekket rampen som gjorde Kheopspyramiden ferdig.
+
+## Hulrommene og radarpåstanden
+
+Kosmiske stråler passerer gjennom stein og tynnes ut underveis. Ved hjelp av dem fant ScanPyramids-laget i 2017 et hulrom på minst 30 meter over Det store galleriet [void], og i 2023 målte det opp en korridor på rundt ni meter bak nordsiden [corridor]. Tre påvisningsmetoder var enige om det første. Hva rommene var til, er ukjent.
+
+En annen artikkel fra 2022 hevdet at satellittradar hadde sett et nettverk av strukturer inne i pyramiden. Tidsskriftet trakk den tilbake 10. august 2026 og viste til alvorlige metodiske svakheter og statistiske feil. Forfatterne er uenige [retraction].
+
+## Betong, Orion og et kraftverk
+
+Ideen om at blokkene ble støpt som betong, er undersøkt og besvart av geologer, som finner naturlig kalkstein med fossiler og lag på plass [concrete]. Orion-sammenfallet krever et kart som er snudd opp ned [krupp]. For kraftverket finnes det ingen ledninger, ikke noe brensel, ikke noe avfall og ingen tekst. En idé uten spor er en fortelling.

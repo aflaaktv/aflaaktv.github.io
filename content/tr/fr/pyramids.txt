@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Comment les pyramides ont-elles vraiment été construites ?
+D Un journal de bord, un fleuve disparu et un tas de sable mouillé répondent mieux à la question que n’importe quelle technologie perdue. Une partie reste ouverte.
+C Des équipes organisées, logées et nourries, ont construit la Grande Pyramide | Le journal de Merer et la ville des ouvriers à Gizeh montrent comment le travail était dirigé.
+C La pierre de la pyramide est arrivée par l’eau | Le journal, les pollens et les carottes de sol désignent tous un bras du Nil à Gizeh.
+C Le sable mouillé rendait les traîneaux plus faciles à tirer | La physique a été mesurée. Une peinture de tombe montre un liquide que l’on verse.
+C Des rampes ont élevé les blocs de la pyramide | Les rampes sont la seule méthode dont il reste des traces matérielles. Leur forme exacte est inconnue.
+C Il y a un grand vide caché dans la Grande Pyramide | Trois techniques à muons concordent. Sa fonction n’est pas connue.
+C Des satellites ont vu un réseau caché sous les pyramides | L’article a été rétracté en août 2026.
+C Les blocs de la pyramide ont été coulés comme du béton | Les géologues trouvent un calcaire naturel, en couches.
+C La Grande Pyramide était une centrale électrique | Aucun câblage, combustible, déchet ni texte ne l’appuie.
+F Dans la liste des sources, des essais de spécialistes étaient présentés comme des études. Ils ont désormais leur propre mention.
+===
+Aucun plan de construction n’a survécu. Il existe presque mieux : le journal de travail d’un homme qui transportait la pierre jusqu’à la Grande Pyramide. Autour de lui se sont accumulées des preuves venues de la vase du fleuve, des parois de carrière et de la physique des particules. Le film les classe en quatre niveaux, du prouvé à l’infondé. Voici le dossier.
+
+## Les hommes qui l’ont construite
+
+En 2013, une équipe franco-égyptienne dirigée par Pierre Tallet a trouvé des papyrus au Ouadi el-Jarf, un port de la mer Rouge. Ce sont les plus anciens papyrus inscrits connus. Un inspecteur nommé Merer y note, demi-journée par demi-journée, comment son équipe convoyait du calcaire de Toura à Gizeh, sous l’autorité d’Ânkhhaf, le demi-frère du roi [smith]. L’édition de Tallet évalue l’équipe à une quarantaine d’hommes et date le journal de l’an 26 du règne de Khéops, le dernier connu [merer].
+
+Au sud du Sphinx, l’équipe de Mark Lehner a mis au jour la ville où vivaient ces gens : des boulangeries, des casernements et de grandes quantités d’os de bœuf [smith]. C’était un travail organisé, avec le gîte et le couvert.
+
+## Le fleuve disparu
+
+Les pyramides se dressent au bord du désert, loin du Nil d’aujourd’hui. Deux études expliquent pourquoi ce n’était pas un problème. Les pollens de la plaine inondable de Gizeh montrent qu’un bras du fleuve est resté haut pendant les règnes de Khéops, Khéphren et Mykérinos [sheisha]. En 2024, des images radar et des carottes de sol ont suivi un bras depuis longtemps disparu, nommé Ahramat, au pied du plateau où se trouvent la plupart des pyramides, avec des chaussées qui s’arrêtent sur sa rive [ahramat].
+
+## Déplacer la pierre
+
+Une peinture de tombe égyptienne montre un homme qui verse un liquide devant un traîneau portant une statue géante. En 2014, des physiciens d’Amsterdam ont testé l’idée. Un peu d’eau raffermit le sable et réduit nettement le frottement. Trop d’eau gâche l’effet [sand].
+
+Dans la carrière d’albâtre de Hatnoub, des archéologues ont dégagé une rampe abrupte de l’époque de Khéops, bordée d’escaliers et de trous de poteaux, construite pour hisser des blocs sur des pentes de 20 % ou plus [hatnub]. Elle prouve que les ouvriers de Khéops savaient tirer de lourdes charges sur des rampes raides. Elle ne prouve pas que le même système existait à Gizeh.
+
+## La soulever
+
+C’est la partie ouverte. Rampes droites, en zigzag, en spirale, internes : toutes ont été proposées. En 2026, un modèle informatique a montré qu’une rampe laissée le long des arêtes de la pyramide, puis comblée à la fin, pouvait mettre les pierres en place dans la durée du règne de Khéops [edge]. Un modèle qui fonctionne est une possibilité, pas une découverte. Personne n’a encore dégagé la rampe qui a achevé la Grande Pyramide.
+
+## Les vides et l’affirmation radar
+
+Les rayons cosmiques traversent la pierre et se raréfient en chemin. Grâce à eux, l’équipe ScanPyramids a trouvé en 2017 un vide d’au moins 30 mètres de long au-dessus de la Grande Galerie [void], et a mesuré en 2023 un couloir d’environ neuf mètres derrière la face nord [corridor]. Trois méthodes de détection s’accordent sur le premier. On ignore à quoi servaient ces espaces.
+
+Un autre article, de 2022, affirmait qu’un radar satellitaire avait vu un réseau de structures à l’intérieur de la pyramide. Sa revue l’a rétracté le 10 août 2026, en invoquant de graves défauts de méthode et des erreurs statistiques. Les auteurs contestent cette décision [retraction].
+
+## Le béton, Orion et une centrale électrique
+
+L’idée de blocs coulés comme du béton a été étudiée par des géologues, qui y ont répondu : ils trouvent un calcaire naturel, avec ses fossiles et ses couches en place [concrete]. La correspondance avec Orion exige une carte retournée [krupp]. Pour la centrale électrique, il n’y a ni câblage, ni combustible, ni déchets, ni texte. Une idée sans trace est une histoire.

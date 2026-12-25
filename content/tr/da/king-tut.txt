@@ -1,0 +1,45 @@
+# 5bddd160b9
+T Tutankhamons grav: det, der stadig er uløst
+D Han døde omkring nitten år gammel og efterlod sig ingen arving. Hundrede års undersøgelser har afklaret nogle spørgsmål om ham og rejst andre.
+C Tutankhamon blev dræbt af et slag i hovedet | CT-skanningen i 2005 fandt intet slag. Det løse knoglestykke forklares med håndteringen af mumien.
+C Tutankhamons forældre var bror og søster | DNA-profilerne af manden i KV55 og Den Yngre Dame støtter det. Deres navne er en anden sag.
+C Tutankhamons dolk blev lavet af en meteorit | To uafhængige studier målte nikkel og kobolt, som kun meteorjern indeholder.
+C Åbningen af Tutankhamons grav udløste en forbandelse | De, der blev udsat for »forbandelsen«, levede omtrent lige så længe som de andre.
+C Malaria og en knoglesygdom slog Tutankhamon ihjel | Det er det mest kendte forslag. Fagfolk har publiceret mindst to andre.
+C Nefertiti ligger bag en væg i Tutankhamons grav | Den tredje og grundigste radarundersøgelse fandt intet skjult kammer.
+C Howard Carter beholdt genstande fra graven | Et brev fra 1934 og Metropolitan-museets tilbagelevering af 19 genstande peger begge i den retning.
+F I kildelisten stod Factum Foundation som museum. Det er en fond og står nu som institution.
+===
+Howard Carter nåede den forseglede dør i november 1922. Bag den lå den mest fuldstændige kongegrav, der nogensinde er fundet i Egypten, og også en af de mærkeligste: en lille grav, proppet med genstande, med brune pletter hen over de nymalede vægge. Drengen derinde er blevet røntgenfotograferet, skannet og prøveudtaget mere end nogen anden farao. Denne artikel følger beviserne i filmen og siger ligeud, hvor de holder op.
+
+## En begravelse, der virker forhastet
+
+De brune pletter var der allerede, da Carters hold fotograferede væggene. Mikrobiologer fra Harvard fandt melaniner i dem, et biprodukt af svampe eller bakterier, og intet tegn på, at noget stadig lever eller vokser der [spots]. Ralph Mitchell, som ledede arbejdet, foreslog, at malingen stadig var fugtig, da graven blev lukket. Han kaldte det et gæt, og det bør vi også gøre. Det passer dog med en konge, der døde ung, før en større grav var færdig.
+
+## Hvem hans forældre var
+
+Mellem 2007 og 2009 tog et hold ledet af Zahi Hawass prøver af elleve beslægtede kongelige mumier. Deres genetiske profiler pegede på manden i grav KV55 og kvinden kendt som Den Yngre Dame (KV35YL) som Tutankhamons forældre og tydede på, at de to var bror og søster [jama]. De fleste egyptologer anser manden i KV55 for at være Akhenaton, men hans alder ved døden diskuteres stadig. Den Yngre Dame har intet navn.
+
+## Hvad han døde af
+
+Den gamle mordhistorie kom fra et røntgenbillede, der viste et løst knoglestykke inde i kraniet. CT-skanningen i 2005 fandt intet slag mod hovedet. Den fandt derimod et brækket ben [ct].
+
+Studiet fra 2010 føjede en smertefuld knoglesygdom i venstre fod og spor af malariaparasitten til. Ingen af lidelserne ville have dræbt ham alene, skrev forfatterne, og de pegede på knoglenekrose sammen med malaria som den mest sandsynlige årsag [jama]. To specialister i tropemedicin svarede i samme tidsskrift, at voksne, der er vokset op med malaria, som regel overlever den, og foreslog seglcellesygdom i stedet [timmann]. I 2024 argumenterede en anden artikel for en sprængt milt [spleen]. Tre respektable forklaringer er tre for mange til at kalde sagen afsluttet.
+
+## En dolk fra himlen
+
+En af de to dolke på hans krop havde en jernklinge, der næsten ikke var rustet, fra en tid før Egypten udvandt jern af malm. Et studie fra 2016 målte 10,8 procent nikkel og 0,58 procent kobolt i den, en meteorits fingeraftryk [comelli]. Et japansk og egyptisk hold bekræftede resultatet i 2022, fandt spor af meteorittens eget krystalmønster i klingen og viste, at den blev smedet ved lav varme. Limen på guldgrebet tyder på, at dolken blev lavet i udlandet og kan have været en gave [matsui].
+
+## Forbandelsen på prøve
+
+Lord Carnarvon døde fem måneder efter åbningen, og aviserne klarede resten. I 2002 testede en statistiker historien. Af 44 vesterlændinge, som Carter nævnte som værende i Egypten på det tidspunkt, var 25 til stede ved en åbning eller en undersøgelse. De blev i gennemsnit 70 år mod 75 for de andre, en forskel, der let kan skyldes tilfældigheder [nelson].
+
+## Det, Carter tog med sig
+
+I 1934 skrev filologen Alan Gardiner til Carter, at en amulet, som Carter havde givet ham, var blevet sat i forbindelse med andre fra graven af lederen af Det Egyptiske Museum. Brevet blev offentliggjort i 2022 [gardiner]. I 2010 anerkendte Metropolitan-museet i New York Egyptens ejendomsret til 19 små genstande, der kom fra graven [met]. Noget forlod graven, som ikke skulle have gjort det. Hvor meget vides ikke.
+
+## Bag den malede væg
+
+I 2015 foreslog egyptologen Nicholas Reeves, at svage linjer i pudset markerede to skjulte døråbninger, og at Nefertiti lå bag den ene af dem [reeves]. En første radarundersøgelse så ud til at støtte ham. En anden gjorde ikke. Den tredje, ledet af Franco Porcelli fra Det Polytekniske Universitet i Torino og bekendtgjort i 2018, fandt ingen kamre og sagde det med meget stor sikkerhed [radar] [npr].
+
+Nefertitis grav er ikke identificeret. Den ligger blot ikke bag den væg, så vidt de bedste målinger kan sige.

@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Miten pyramidit todella rakennettiin?
+D Lokikirja, kadonnut joki ja kasa märkää hiekkaa vastaavat kysymykseen paremmin kuin mikään kadonnut teknologia. Yksi osa on yhä avoinna.
+C Järjestäytyneet työryhmät, joille annettiin majoitus ja ruoka, rakensivat Suuren pyramidin | Mererin lokikirja ja Gizan työläiskaupunki osoittavat, miten työtä johdettiin.
+C Pyramidin kivi tuli vesitse | Lokikirja, siitepöly ja kairausnäytteet viittaavat kaikki Niilin haaraan Gizan luona.
+C Märkä hiekka helpotti rekien vetämistä | Fysiikka on mitattu. Hautamaalauksessa näkyy, miten nestettä kaadetaan.
+C Pyramidin lohkareet nostettiin ramppeja pitkin | Rampit ovat ainoa menetelmä, josta on aineellisia jälkiä. Tarkkaa rakennetta ei tunneta.
+C Suuren pyramidin sisällä on suuri kätketty ontelo | Kolme myonimenetelmää on yhtä mieltä. Sen tarkoitusta ei tunneta.
+C Satelliitit näkivät pyramidien alla kätketyn verkoston | Artikkeli vedettiin pois elokuussa 2026.
+C Pyramidin lohkareet valettiin kuin betoni | Geologit löytävät luonnollista, kerroksellista kalkkikiveä.
+C Suuri pyramidi oli voimalaitos | Mikään johdotus, polttoaine, jäte tai teksti ei tue sitä.
+F Lähdeluettelossa asiantuntijoiden esseet oli merkitty tutkimuksiksi. Niillä on nyt oma merkintänsä.
+===
+Rakennuspiirustusta ei ole säilynyt. On jotakin melkein parempaa: työpäiväkirja mieheltä, joka kuljetti kiveä Suurelle pyramidille. Sen ympärille on kertynyt todisteita joen liejusta, louhosten seinistä ja hiukkasfysiikasta. Elokuva jakaa ne neljään tasoon, todistetusta perusteettomaan. Tässä on asiakirjavihko.
+
+## Miehet, jotka sen rakensivat
+
+Vuonna 2013 Pierre Tallet’n johtama ranskalais-egyptiläinen ryhmä löysi papyruksia Wadi al-Jarfista, Punaisenmeren satamasta. Ne ovat vanhimmat tunnetut kirjoitetut papyrukset. Niissä Merer-niminen tarkastaja merkitsee puolipäivä kerrallaan muistiin, miten hänen ryhmänsä kuljetti kalkkikiveä Turasta Gizaan ja raportoi Ankhhafille, kuninkaan velipuolelle [smith]. Tallet’n julkaisu arvioi ryhmän noin 40 miehen suuruiseksi ja ajoittaa lokikirjan Kheopsin hallituskauden 26. vuoteen, joka on viimeinen tunnettu [merer].
+
+Sfinksin eteläpuolella Mark Lehnerin ryhmä on kaivanut esiin kaupungin, jossa tällaiset ihmiset asuivat: leipomoita, parakkeja ja suuria määriä naudanluita [smith]. Tämä oli järjestäytynyttä työtä, johon kuuluivat majoitus ja ruoka.
+
+## Joki, jota ei enää ole
+
+Pyramidit seisovat aavikon laidalla, kaukana nykyisestä Niilistä. Kaksi tutkimusta selittää, miksi se ei ollut ongelma. Gizan tulvatasangon siitepöly osoittaa, että joen haara pysyi korkealla Kheopsin, Khefrenin ja Menkauren hallituskausien ajan [sheisha]. Vuonna 2024 tutkakuvat ja kairausnäytteet jäljittivät kauan sitten kuivuneen, Ahramatiksi nimetyn haaran sen ylätasangon juurelta, jolla useimmat pyramidit seisovat; pyramidien kulkutiet päättyvät sen rantaan [ahramat].
+
+## Kiven siirtäminen
+
+Egyptiläisessä hautamaalauksessa mies kaataa nestettä jättiläispatsasta kuljettavan reen eteen. Vuonna 2014 amsterdamilaiset fyysikot testasivat ajatuksen. Pieni määrä vettä jäykistää hiekkaa ja vähentää kitkaa jyrkästi. Liika vesi pilaa vaikutuksen [sand].
+
+Hatnubin alabasterilouhoksesta arkeologit paljastivat Kheopsin aikaisen jyrkän rampin, jonka reunoilla oli portaat ja paalunreikiä ja joka oli rakennettu lohkareiden vetämiseen 20 prosentin tai sitäkin jyrkempiin rinteisiin [hatnub]. Se todistaa, että Kheopsin työläiset osasivat vetää raskaita kuormia jyrkkiä ramppeja ylös. Se ei todista, että sama järjestelmä olisi ollut Gizassa.
+
+## Kiven nostaminen
+
+Tämä on avoin osa. Suoria, sahaavia, kierteisiä ja sisäisiä ramppeja on kaikkia ehdotettu. Vuonna 2026 tietokonemalli osoitti, että pyramidin reunoille avoimeksi jätetty ja lopuksi täytetty ramppi saattoi saada kivet paikoilleen Kheopsin hallituskaudella [edge]. Toimiva malli on mahdollisuus, ei löytö. Kukaan ei ole vielä paljastanut ramppia, jolla Suuri pyramidi saatiin valmiiksi.
+
+## Ontelot ja tutkaväite
+
+Kosmiset säteet kulkevat kiven läpi ja harvenevat matkalla. Niiden avulla ScanPyramids-ryhmä löysi vuonna 2017 vähintään 30 metriä pitkän ontelon Suuren gallerian yläpuolelta [void] ja mittasi vuonna 2023 noin yhdeksän metriä pitkän käytävän pohjoissivun takaa [corridor]. Kolme havaintomenetelmää oli ensimmäisestä yhtä mieltä. Mitä varten tilat olivat, ei tiedetä.
+
+Erillinen artikkeli vuodelta 2022 väitti satelliittitutkan nähneen rakenteiden verkoston pyramidin sisällä. Lehti veti sen pois 10. elokuuta 2026 vakavien menetelmällisten puutteiden ja tilastollisten virheiden vuoksi. Tekijät ovat eri mieltä [retraction].
+
+## Betoni, Orion ja voimalaitos
+
+Ajatusta, että lohkareet valettiin kuin betoni, ovat tutkineet ja siihen ovat vastanneet geologit, jotka löytävät luonnollista kalkkikiveä, fossiilit ja kerrokset paikoillaan [concrete]. Orionin vastaavuus vaatii ylösalaisin käännetyn kartan [krupp]. Voimalaitoksen puolesta ei ole johdotusta, polttoainetta, jätettä eikä tekstiä. Ajatus ilman jälkeä on tarina.

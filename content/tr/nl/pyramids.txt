@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Hoe zijn de piramides echt gebouwd?
+D Een logboek, een verdwenen rivier en een hoop nat zand beantwoorden meer van de vraag dan welke verloren technologie ook. Eén deel is nog open.
+C Georganiseerde ploegen met onderdak en voedsel bouwden de Grote Piramide | Merers logboek en de arbeidersstad bij Gizeh laten zien hoe het werk werd geleid.
+C De steen voor de piramide kwam over water | Het logboek, stuifmeel en boorkernen wijzen allemaal op een Nijltak bij Gizeh.
+C Nat zand maakte de sleden lichter te trekken | De natuurkunde is gemeten. Een grafschildering toont vloeistof die wordt uitgegoten.
+C Hellingen brachten de blokken van de piramide omhoog | Hellingen zijn de enige methode met fysieke sporen. Het precieze ontwerp is onbekend.
+C Er is een grote verborgen holte in de Grote Piramide | Drie muonentechnieken zijn het eens. Het doel is niet bekend.
+C Satellieten zagen een verborgen netwerk onder de piramides | Het artikel werd in augustus 2026 ingetrokken.
+C De blokken van de piramide werden gegoten als beton | Geologen vinden natuurlijke, gelaagde kalksteen.
+C De Grote Piramide was een energiecentrale | Geen bedrading, brandstof, afval of tekst ondersteunt dat.
+F In de bronnenlijst stonden essays van specialisten vermeld als studies. Ze hebben nu een eigen aanduiding.
+===
+Er is geen bouwtekening bewaard gebleven. Er is iets wat bijna beter is: het werkdagboek van een man die steen naar de Grote Piramide verscheepte. Daaromheen heeft zich bewijs verzameld uit rivierslib, steengroevewanden en deeltjesfysica. De film ordent het in vier niveaus, van bewezen tot ongegrond. Dit is het dossier.
+
+## De mannen die haar bouwden
+
+In 2013 vond een Frans-Egyptisch team onder leiding van Pierre Tallet papyri in Wadi al-Jarf, een haven aan de Rode Zee. Het zijn de oudste beschreven papyri die we kennen. Daarin noteert een inspecteur met de naam Merer, halve dag na halve dag, hoe zijn ploeg kalksteen van Tura naar Gizeh vervoerde en verslag uitbracht aan Ankhhaf, de halfbroer van de koning [smith]. Tallets uitgave schat de ploeg op ongeveer 40 man en dateert het logboek in jaar 26 van Cheops' regering, het laatste dat bekend is [merer].
+
+Ten zuiden van de Sfinx heeft het team van Mark Lehner de stad opgegraven waar zulke mensen woonden: bakkerijen, barakken en grote hoeveelheden runderbotten [smith]. Dit was georganiseerde arbeid, met onderdak en voedsel.
+
+## De rivier die verdwenen is
+
+De piramides staan aan de rand van de woestijn, ver van de Nijl van nu. Twee studies verklaren waarom dat geen probleem was. Stuifmeel uit de overstromingsvlakte van Gizeh laat zien dat een arm van de rivier hoog bleef staan tijdens de regeringen van Cheops, Chefren en Menkaure [sheisha]. In 2024 volgden radarbeelden en boorkernen een allang verdwenen tak, Ahramat genoemd, langs de voet van het plateau waar de meeste piramides staan, met processiewegen die aan de oever eindigen [ahramat].
+
+## De steen verplaatsen
+
+Een Egyptische grafschildering toont een man die vloeistof uitgiet voor een slede met een reusachtig beeld. In 2014 testten natuurkundigen in Amsterdam het idee. Een beetje water maakt zand stijver en vermindert de wrijving sterk. Te veel water bederft het effect [sand].
+
+In de albastgroeve van Hatnub legden archeologen een steile helling uit de tijd van Cheops bloot, geflankeerd door trappen en paalgaten, gebouwd om blokken hellingen van 20 procent of meer op te trekken [hatnub]. Dat bewijst dat de arbeiders van Cheops zware lasten steile hellingen op konden trekken. Het bewijst niet dat hetzelfde systeem in Gizeh stond.
+
+## De steen optillen
+
+Dit is het open deel. Rechte, zigzaggende, spiraalvormige en inwendige hellingen zijn allemaal voorgesteld. In 2026 liet een computermodel zien dat een helling die langs de randen van de piramide werd opengelaten en aan het eind werd opgevuld, de stenen binnen de regering van Cheops op hun plaats kon krijgen [edge]. Een model dat werkt is een mogelijkheid, geen vondst. Niemand heeft tot nu toe de helling blootgelegd waarmee de Grote Piramide werd voltooid.
+
+## De holtes en de radarclaim
+
+Kosmische straling gaat door steen heen en dunt onderweg uit. Daarmee vond het team van ScanPyramids in 2017 een holte van minstens 30 meter lang boven de Grote Galerij [void], en in 2023 mat het een gang van ongeveer negen meter lang achter de noordzijde op [corridor]. Drie detectiemethoden waren het over de eerste eens. Waar de ruimtes voor dienden, is onbekend.
+
+Een ander artikel, uit 2022, beweerde dat satellietradar een netwerk van structuren in de piramide had gezien. Het tijdschrift trok het op 10 augustus 2026 in wegens ernstige methodologische gebreken en statistische fouten. De auteurs zijn het daar niet mee eens [retraction].
+
+## Beton, Orion en een energiecentrale
+
+Het idee dat de blokken als beton werden gegoten, is onderzocht en beantwoord door geologen, die natuurlijke kalksteen vinden met fossielen en lagen op hun plaats [concrete]. De overeenkomst met Orion vraagt om een kaart die ondersteboven is gedraaid [krupp]. Voor de energiecentrale is er geen bedrading, geen brandstof, geen afval en geen tekst. Een idee zonder spoor is een verhaal.

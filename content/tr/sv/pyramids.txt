@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Hur byggdes pyramiderna egentligen?
+D En loggbok, en försvunnen flod och en hög våt sand besvarar mer av frågan än någon förlorad teknik. En del är fortfarande öppen.
+C Organiserade arbetslag med husrum och mat byggde Cheopspyramiden | Merers loggbok och arbetarstaden i Giza visar hur arbetet sköttes.
+C Pyramidens sten kom vattenvägen | Loggboken, pollen och borrkärnor pekar alla på en gren av Nilen vid Giza.
+C Våt sand gjorde slädarna lättare att dra | Fysiken är uppmätt. En gravmålning visar vätska som hälls ut.
+C Ramper lyfte pyramidens block | Ramper är den enda metoden med fysiska spår. Den exakta utformningen är okänd.
+C Det finns ett stort dolt hålrum inne i Cheopspyramiden | Tre myontekniker är överens. Syftet är inte känt.
+C Satelliter såg ett dolt nätverk under pyramiderna | Artikeln drogs tillbaka i augusti 2026.
+C Pyramidens block göts som betong | Geologer finner naturlig, skiktad kalksten.
+C Cheopspyramiden var ett kraftverk | Inga ledningar, inget bränsle, inget avfall och inga texter stöder det.
+F I källförteckningen var essäer av specialister märkta som studier. De har nu fått en egen beteckning.
+===
+Ingen ritning finns bevarad. Det finns något som nästan är bättre: arbetsdagboken från en man som fraktade sten till Cheopspyramiden. Runt den har bevis samlats från flodslam, stenbrottsväggar och partikelfysik. Filmen sorterar dem i fyra nivåer, från bevisat till ogrundat. Här är akten.
+
+## Männen som byggde den
+
+År 2013 hittade en fransk-egyptisk grupp ledd av Pierre Tallet papyrusrullar i Wadi al-Jarf, en hamn vid Röda havet. De är de äldsta kända papyrusarna med skrift. I dem antecknar en inspektör vid namn Merer, halvdag för halvdag, hur hans lag fraktade kalksten från Tura till Giza och rapporterade till Ankhhaf, kungens halvbror [smith]. Tallets utgåva anger laget till omkring 40 man och daterar loggboken till år 26 av Cheops regeringstid, det sista som är känt [merer].
+
+Söder om sfinxen har Mark Lehners grupp grävt ut staden där sådana människor bodde: bagerier, baracker och stora mängder nötben [smith]. Det var organiserat arbete med husrum och mat.
+
+## Floden som är borta
+
+Pyramiderna står i öknens utkant, långt från dagens Nil. Två studier förklarar varför det inte var något problem. Pollen från flodslätten vid Giza visar att en arm av floden höll sig hög under Cheops, Chefrens och Menkaures regeringstider [sheisha]. År 2024 spårade radarbilder och borrkärnor en sedan länge uttorkad gren, kallad Ahramat, längs foten av platån där de flesta pyramiderna står, med processionsvägar som slutar vid dess strand [ahramat].
+
+## Att flytta stenen
+
+En egyptisk gravmålning visar en man som häller vätska framför en släde med en jättelik staty. År 2014 prövade fysiker i Amsterdam idén. Lite vatten gör sand styvare och minskar friktionen kraftigt. För mycket vatten förstör effekten [sand].
+
+I alabasterbrottet i Hatnub frilade arkeologer en brant ramp från Cheops tid, kantad av trappor och stolphål, byggd för att dra block uppför lutningar på 20 procent eller mer [hatnub]. Det bevisar att Cheops arbetare kunde dra tung last uppför branta ramper. Det bevisar inte att samma system stod i Giza.
+
+## Att lyfta den
+
+Det här är den öppna delen. Raka, sicksackformade, spiralformade och invändiga ramper har alla föreslagits. År 2026 visade en datormodell att en ramp som lämnades öppen längs pyramidens kanter och fylldes igen på slutet kunde få stenarna på plats inom Cheops regeringstid [edge]. En modell som fungerar är en möjlighet, inte ett fynd. Ingen har ännu frilagt den ramp som gjorde Cheopspyramiden färdig.
+
+## Hålrummen och radarpåståendet
+
+Kosmiska strålar passerar genom sten och tunnas ut på vägen. Med hjälp av dem hittade ScanPyramids-gruppen 2017 ett minst 30 meter långt hålrum ovanför Stora galleriet [void], och 2023 mätte den upp en omkring nio meter lång korridor bakom nordsidan [corridor]. Tre detektionsmetoder var överens om det första. Vad utrymmena var till för är okänt.
+
+En annan artikel från 2022 hävdade att satellitradar hade sett ett nätverk av strukturer inne i pyramiden. Tidskriften drog tillbaka den den 10 augusti 2026 och hänvisade till allvarliga metodbrister och statistiska fel. Författarna håller inte med [retraction].
+
+## Betong, Orion och ett kraftverk
+
+Idén att blocken göts som betong har undersökts och besvarats av geologer, som finner naturlig kalksten med fossil och skikt på plats [concrete]. Överensstämmelsen med Orion kräver en karta som vänts upp och ned [krupp]. För kraftverket finns inga ledningar, inget bränsle, inget avfall och ingen text. En idé utan spår är en berättelse.
