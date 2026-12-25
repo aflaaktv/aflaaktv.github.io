@@ -43,5 +43,5 @@ export async function comments(api, me, where, { locked = false, gate, best = nu
 }
 export const rulesNote = () => { const t = T(), l = lang() === 'ar' ? '/ar' : ''; return h('div', { class: 'rulesnote' }, h('h2', {}, t.rulesH), h('ul', {}, t.rulesShort.map((r) => h('li', {}, r))), h('a', { href: `${l}/community/rules/` }, t.rulesAll)); };
 // The way to the page for whoever wants to write a whole article.
-export const writeNote = () => { const [title, line, l] = lang() === 'ar' ? ['اكتب معنا', 'عندك مقالة كاملة؟ يراجعها فريق أفلاك وتُنشر في الموقع باسمك.', '/ar'] : ['Write with us', 'Have a whole article in mind? The AFLAAK team reviews it, and it appears on the site under your name.', '']; return h('div', { class: 'rulesnote' }, h('h2', {}, title), h('p', {}, line), h('a', { href: `${l}/write/` }, title)); };
+export const writeNote = () => { const [title, line, l] = lang() === 'ar' ? ['اكتب معنا', 'عندك مقالة كاملة؟ اكتبها هنا، وتظهر فورًا باسمك.', '/ar'] : ['Write with us', 'Have a whole article in mind? Write it here, and it appears at once under your name.', '']; return h('div', { class: 'rulesnote' }, h('h2', {}, title), h('p', {}, line), h('p', { class: 'acts' }, h('a', { class: 'btn', href: link('/article') }, T().art.add)), h('a', { href: `${l}/write/` }, T().art.tips)); };
 export { share };

@@ -12,7 +12,7 @@ function sheet(r, url) {
   return h('article', { class: 'rec' }, h('p', { class: 'recbrand' }, h('b', {}, 'AFLAAK'), h('span', {}, w.of)), h('h1', { dir: 'auto' }, r.name), h('p', { class: 'note', dir: 'ltr' }, `@${r.handle}`), r.since && h('p', {}, `${w.since} ${day(r.since)}`), empty && h('p', { class: 'note' }, w.empty),
     r.topics && (r.topics.length > 0 || r.pages > 0) && part(w.topics, rows(r.topics, (x) => [h('b', {}, t.topics[x.topic]), h('span', {}, [x.posts && `${w.posts}: ${nf(x.posts)}`, x.sourced && `${w.sourced}: ${nf(x.sourced)}`, x.comments && `${w.comments}: ${nf(x.comments)}`].filter(Boolean).join(' · '))]), r.pages > 0 && h('p', {}, `${w.pages}: ${nf(r.pages)}`)),
     best.length > 0 && part(w.best, rows(best, (x) => [...post(x, x.kind === 'best' ? w.asBest : x.kind === 'liked' ? `${w.likes}: ${nf(x.likes)}` : w.asPick), x.said && h('span', { dir: 'auto' }, x.said)])),
-    r.list?.length > 0 && part(`${w.wrote} (${nf(r.posts)})`, rows(r.list, (x) => post(x, x.kind === 'idea' ? t.idea.kind : x.kind === 'talk' ? t.talkKind : t.postKind))),
+    r.list?.length > 0 && part(`${w.wrote} (${nf(r.posts)})`, rows(r.list, (x) => post(x, x.kind === 'article' ? t.art.team : x.kind === 'idea' ? t.idea.kind : x.kind === 'talk' ? t.talkKind : t.postKind))),
     r.links?.length > 0 && part(`${w.sources} (${nf(r.sources)})`, h('p', { class: 'note' }, w.sourcesSay), h('ul', { class: 'src' }, r.links.map((u) => h('li', {}, outside(u))))),
     h('div', { class: 'recend' }, h('p', {}, w.limits), h('p', {}, `${w.read} ${day(r.day)}. ${url ? w.check : ''}`, url && h('bdi', { dir: 'ltr' }, ` ${url}`))));
 }
