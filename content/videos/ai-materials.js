@@ -1,5 +1,5 @@
 export default {
-  id: 'lpi2-QBCae8', slug: 'ai-materials', code: 'materials', kind: 'film', topic: 'sci', date: '2026-11-29', dur: 902, year: 2023, place: [37.8765, -122.2506],
+  id: 'lpi2-QBCae8', slug: 'ai-materials', code: 'materials', kind: 'film', topic: 'sci', date: '2026-11-29', updated: '2026-12-25', dur: 902, year: 2023, place: [37.8765, -122.2506],
   shape: '50,6,2 88,28,2 88,72,2 50,94,2 12,72,2 12,28,2 50,50,3 31,39,0 69,39,0 50,72,0|0-1 1-2 2-3 3-4 4-5 5-0 6-0 6-2 6-4 7-5 7-6 8-1 8-6 9-3 9-6',
   en: {
     title: 'AI predicted millions of materials. Can we make them?',
@@ -8,7 +8,7 @@ export default {
 
 ## The list
 
-Google DeepMind's GNoME system learned from about 48,000 crystals known to be stable. It then proposed 2.2 million new structures that the calculations favour. Of the most stable group, about 380,000, other scientists had already made 736 independently [gnome] [deepmind].
+About 48,000 crystals were known to be stable by calculation. Google DeepMind's GNoME system proposed 2.2 million new structures that the calculations favour. Of the most stable group, about 380,000, other scientists had already made 736 independently [gnome] [deepmind].
 
 That sentence needs care. Stable on paper means that a crystal should not fall apart into something else at absolute zero. It does not say how to cook it, whether it survives in air, or whether it is useful for anything.
 
@@ -39,7 +39,7 @@ Between a prediction and a product stand synthesis, scale, cost and safety. That
 
 ## القائمة
 
-تعلّم نظام GNoME من غوغل ديب مايند من نحو 48 ألف بلورة معروفة بثباتها، ثم اقترح 2.2 مليون بنية جديدة ترجّحها الحسابات. ومن المجموعة الأكثر ثباتًا، وهي نحو 380 ألفًا، كان علماء آخرون قد صنعوا 736 بنية بشكل مستقل [gnome] [deepmind].
+كانت نحو 48 ألف بلورة معروفة بثباتها حسابيًا. ثم اقترح نظام GNoME من غوغل ديب مايند 2.2 مليون بنية جديدة ترجّحها الحسابات. ومن المجموعة الأكثر ثباتًا، وهي نحو 380 ألفًا، كان علماء آخرون قد صنعوا 736 بنية بشكل مستقل [gnome] [deepmind].
 
 هذه الجملة تحتاج إلى حذر. الثبات على الورق يعني أن البلورة لا ينبغي أن تتفكك إلى شيء آخر عند الصفر المطلق. ولا يخبرنا كيف نطبخها، ولا هل تصمد في الهواء، ولا هل تنفع في شيء.
 
@@ -63,6 +63,7 @@ Between a prediction and a product stand synthesis, scale, cost and safety. That
       ['يستطيع الذكاء الاصطناعي تصميم مادة بخاصية محددة', 3, 'ثبت ذلك في المختبر لمادة واحدة، ضمن 20% من الهدف.', 355, 'mattergen'],
     ],
   },
+  fixes: [{ d: '2026-12-25', en: 'We wrote that GNoME learned from 48,000 stable crystals. That is the number that was known before it; the system learned from a larger database of materials.', ar: 'كتبنا أن GNoME تعلّم من 48 ألف بلورة ثابتة. هذا هو العدد الذي كان معروفًا قبله، أما النظام فتعلّم من قاعدة بيانات أكبر للمواد.' }],
   sources: {
     gnome: ['study', 'Merchant A. et al. (2023). Scaling deep learning for materials discovery. Nature.', 'https://www.nature.com/articles/s41586-023-06735-9'],
     deepmind: ['firm', 'Google DeepMind (2023). Millions of new materials discovered with deep learning.', 'https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/'],
