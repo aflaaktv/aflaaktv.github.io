@@ -1,0 +1,9 @@
+---
+// The place for this page's question (src/scripts/poll.js). It stays empty where there is none.
+import { community } from '../community/config.js';
+import { pollWords } from '../data/votes.js';
+import { href } from '../data/langs.js';
+import '../styles/poll.css';
+const { lang, page } = Astro.props;
+---
+{community.open && <div class="pollbox" data-page={page} data-w={JSON.stringify(pollWords(lang))} data-talk={`${href(lang, 'community/')}#/p/`} hidden></div>}

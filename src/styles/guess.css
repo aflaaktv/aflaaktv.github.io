@@ -29,3 +29,5 @@
 .gz-door{background:radial-gradient(80% 90% at 26% 50%,color-mix(in oklab,var(--c) 36%,#0c0a09),#0c0a09 80%) #0c0a09;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,90px);align-items:center;padding:clamp(48px,6vw,96px) var(--pad)}.gz-door a.gz-im{justify-self:end}.gz-door img{display:block;width:auto;height:auto;max-width:100%;max-height:min(64svh,560px);border-radius:3px;box-shadow:0 26px 70px #000b}.gz-door p:not(.acts){font-size:clamp(18px,1.600vw,23px);line-height:1.5;max-width:30em;margin:14px 0 24px;color:#efe7dd}
 [dir=rtl] .gz-door{background:radial-gradient(80% 90% at 74% 50%,color-mix(in oklab,var(--c) 36%,#0c0a09),#0c0a09 80%) #0c0a09}
 @media(max-width:860px){.gz-door{grid-template-columns:1fr;gap:24px}.gz-door a.gz-im{justify-self:start}.gz-door img{max-height:50svh}}
+/* the visitor's place among today's players */
+.gz-place{margin:0 0 18px;line-height:1.5;color:#efe7dd}.gz-place[hidden]{display:none}.gz-place b{display:block;font-size:20px;color:#fff}.gz-place b:empty{display:none}.gz-picb svg{fill:none!important;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}

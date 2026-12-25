@@ -2,6 +2,7 @@
 // A page for one post, article or film suggestion of the community. Its text is in the page itself, for search engines and for sharing; in the reader's browser the community takes over in the same place,
 // with likes and comments, and with what the text is at that moment. A text that was hidden or deleted since the last build therefore does not show any more.
 import Base from '../../../../layouts/Base.astro';
+import ClubData from '../../../../components/ClubData.astro';
 import '../../../../styles/community.css';
 import { langPaths, abs, full } from '../../../../lib/content.js';
 import { href, site } from '../../../../data/langs.js';
@@ -41,6 +42,7 @@ const ld = [{ '@type': p.size ? 'Article' : 'DiscussionForumPosting', headline: 
     <p class="acts"><a class="btn" href={home}>{t.community}</a></p>
   </div></div></div>
   <script type="application/json" id="looks" set:html={JSON.stringify(looks)} />
+  <ClubData lang={lang} />
   <script>
     import { service } from '../../../../community/box.js';
     import { start } from '../../../../community/app.js';

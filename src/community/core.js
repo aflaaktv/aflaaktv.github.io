@@ -1,5 +1,6 @@
 // Small tools shared by the community pages and the comment box. Text from people only ever enters the page as text, never as HTML.
 import { say, words } from './strings.js';
+import { minutes } from './minutes.js';
 export const lang = () => document.documentElement.lang || 'en';
 export const T = () => say(lang());
 export const err = (e) => T().e[e?.message] ?? T().e.try_again;
@@ -18,10 +19,11 @@ export function icon(name) { const s = document.createElementNS(SVG, 'svg'), p =
 // @name inside a text leads to that member's page.
 function names(t) { const out = []; let at = 0; for (const m of t.matchAll(/(^|[^A-Za-z0-9_@/.])@([A-Za-z0-9_]{3,20})(?![A-Za-z0-9_@]|\.[A-Za-z0-9])/g)) { const i = m.index + m[1].length; out.push(t.slice(at, i), h('a', { href: `${base()}#/u/${m[2].toLowerCase()}`, class: 'at', dir: 'ltr' }, '@' + m[2])); at = i + m[2].length + 1; } out.push(t.slice(at)); return out; }
 // Addresses inside a text become links that pass on no trust; everything else stays plain text.
-export function text(t) {
-  const out = []; let at = 0;
-  for (const m of t.matchAll(/https?:\/\/[^\s<>"'«»…]+[^\s<>"'«»….,;:!?؟،)\]]/g)) { out.push(...names(t.slice(at, m.index))); let u; try { u = new URL(m[0]); } catch {} out.push(u && /^https?:$/.test(u.protocol) && !u.username ? h('a', { href: u.href, rel: 'nofollow ugc noopener noreferrer', target: '_blank', dir: 'ltr' }, u.hostname + (u.pathname + u.search).slice(0, 28) + ((u.pathname + u.search).length > 28 ? '…' : '')) : m[0]); at = m.index + m[0].length; }
-  out.push(...names(t.slice(at))); return out;
+// With a film, a time such as 12:40 becomes a link that opens the film there.
+export function text(t, film) {
+  const out = [], plain = (x) => minutes(x, film).flatMap((m) => (typeof m === 'string' ? names(m) : [h('a', { href: m.url, class: 'min', rel: 'noopener', target: '_blank', dir: 'ltr' }, m.t)])); let at = 0;
+  for (const m of t.matchAll(/https?:\/\/[^\s<>"'«»…]+[^\s<>"'«»….,;:!?؟،)\]]/g)) { out.push(...plain(t.slice(at, m.index))); let u; try { u = new URL(m[0]); } catch {} out.push(u && /^https?:$/.test(u.protocol) && !u.username ? h('a', { href: u.href, rel: 'nofollow ugc noopener noreferrer', target: '_blank', dir: 'ltr' }, u.hostname + (u.pathname + u.search).slice(0, 28) + ((u.pathname + u.search).length > 28 ? '…' : '')) : m[0]); at = m.index + m[0].length; }
+  out.push(...plain(t.slice(at))); return out;
 }
 export const nf = (n) => new Intl.NumberFormat(lang() === 'ar' ? 'ar-u-nu-latn' : lang(), { notation: n > 9999 ? 'compact' : 'standard' }).format(n);
 export const counted = (n) => { const c = T().count, k = new Intl.PluralRules(words[lang()] ? lang() : 'en').select(n); return (c[k] ?? c.other).replace('{n}', nf(n)); };

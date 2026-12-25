@@ -14,6 +14,7 @@ import Player from '../../../components/Player.astro';
 import Talk from '../../../components/Talk.astro';
 import Suggest from '../../../components/Suggest.astro';
 import Comments from '../../../components/Comments.astro';
+import Poll from '../../../components/Poll.astro';
 import { pathOf } from '../../../data/paths.js';
 import { ui, year, date, fill, num, ago, moment, locale } from '../../../data/ui.js';
 import { newsOf, videos, text, langPaths, abs, thumb, watch, yearsAgo, topicName, opened, posted, tongues } from '../../../lib/content.js';
@@ -56,6 +57,7 @@ const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
         <p><button class="btn copy" data-copy={`${site}/s/${v.code}/`} data-done={u.copied}>{u.share}</button></p>
       </aside>
       <div class="text">
+        <Poll lang={lang} page={`films/${slug}`} />
         {t.full && <section class="verdicts" aria-labelledby="says"><h2 id="says">{T.says}</h2><ul class="claims">{v[lang].claims.map(([c, n, why, at]) => <li><Level n={n} lang={lang} /><strong>{c}</strong><p>{why}{at != null && at > 0 && <> <a href={watch(v, at)} data-at={at} data-from={wait} hidden={soon}>{T.jump} {mm(at)}</a></>}</p></li>)}</ul></section>}
         {page && <Byline lang={lang} written={written} updated={updated} />}
         {page ? <div class="prose">{page.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([n]) => <Fig name={n} lang={lang} />)}<Fragment set:html={h} /></>)}</div> : <div class="prose">{t.paras.map((p) => <p>{p}</p>)}<p class="note">{readIn[lang]} <Tongues codes={tongues(v)} path={path} /></p></div>}

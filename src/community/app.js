@@ -5,6 +5,8 @@ import { voteButton, stateMark, filmLink, intro, ideaNote, form as ideaForm } fr
 import { minutes, mark as artMark, read as readArticle } from './article.js';
 import { shrink } from './image.js';
 import { translated } from './tr.js';
+import { draw as pollBox } from '../scripts/poll.js';
+import { filmOf } from './minutes.js';
 import { bell, hush } from './bell.js';
 import { built, pageOf } from './built.js';
 import { sight } from '../scripts/views.js';
@@ -36,6 +38,8 @@ export async function start(api) {
   const looks = JSON.parse($('#looks').textContent);
   function look(k, title, dek) { const v = looks[k] ?? looks.home, i = $('.ph', hero); if (i.dataset.n !== v.name) { i.dataset.n = v.name; i.srcset = v.srcset; i.src = v.src; i.style.objectPosition = v.at; } document.documentElement.style.setProperty('--c', v.c); hero.style.setProperty('--c', v.c); $('h1', hero).textContent = title; $('.dek', hero).textContent = dek; }
   const at1 = (page) => (page.startsWith('guess/') ? `${rootOf()}/guess/#${+page.slice(6)}` : `${page.startsWith('films/') ? rootOf() : full()}/${page}/#comments`); // the page a comment stands under
+  // A post whose question belongs to a film: times written there open the film.
+  const films = JSON.parse($('#films')?.textContent || '{}'), pw = JSON.parse($('#pw')?.textContent || 'null'), filmAt = (p) => filmOf(films[p.poll?.page]);
   const heroOff = (off) => document.body.classList.toggle('inner', off);
 
   const gallery = (ps, whole = false) => { if (!ps?.length) return null; const g = h('div', { class: `pics n${Math.min(ps.length, 4)}` }, ps.map((f, i) => f.src && h('button', { type: 'button', 'aria-label': f.alt || `${t.photos} ${i + 1}`, onclick: () => zoom(ps, i) }, h('img', { src: whole && ps.length === 1 ? f.src : f.thumb ?? f.src, width: f.w, height: f.h, alt: f.alt ?? '', loading: 'lazy', decoding: 'async' })))), by = [...new Set(ps.map((f) => f.credit).filter(Boolean))]; return by.length ? [g, h('p', { class: 'credit' }, `${t.photoCredit}: `, h('bdi', {}, by.join(', ')))] : g; };
@@ -55,7 +59,7 @@ export async function start(api) {
         me?.mod && [p.pinned ? t.unpin : t.pin, async () => { await api.act(p.pinned ? 'unpin' : 'pin', 'post', p.id); p.pinned = !p.pinned; toast(t.saved); }], me?.mod && [p.locked ? t.unlock : t.lock, async () => { await api.act(p.locked ? 'unlock' : 'lock', 'post', p.id); p.locked = !p.locked; toast(t.saved); }],
         me?.mod && !own && [t.removeIt, async () => { const why = await askText(t.removeIt, t.why, t.removeIt); if (why === null) return; await api.act('remove', 'post', p.id, why); if (whole) home(); else el.remove(); }, true]])),
       p.status !== 'live' && h('p', { class: 'wait' }, p.status === 'held' ? t.held : t.hidden),
-      translated(p, (x, l) => { const long = !whole && x.body.length > 420; return [p.kind === 'talk' && h(tag, { dir: 'auto', lang: l }, whole ? x.title : h('a', at(p), x.title)), x.body && h('div', { class: 'txt', dir: 'auto', lang: l }, text(long ? x.body.slice(0, 380).replace(/\s+\S*$/, '').replace(/\n+[^\n]{1,30}:$/, '') + '… ' : x.body), long && h('a', { ...at(p), lang: lang() }, t.more))]; }), p.idea && filmLink(p), whole && p.size ? translated(p, (x, l) => readArticle({ ...x, lang: l ?? p.lang }, (f) => f.src && gallery([f], true)), 'article') : gallery(p.size ? p.photos?.slice(0, 1) : p.photos, whole), p.quote && quotebox(p.quoted),
+      translated(p, (x, l) => { const long = !whole && x.body.length > 420; return [p.kind === 'talk' && h(tag, { dir: 'auto', lang: l }, whole ? x.title : h('a', at(p), x.title)), x.body && h('div', { class: 'txt', dir: 'auto', lang: l }, text(long ? x.body.slice(0, 380).replace(/\s+\S*$/, '').replace(/\n+[^\n]{1,30}:$/, '') + '… ' : x.body, filmAt(p)), long && h('a', { ...at(p), lang: lang() }, t.more))]; }), p.poll && pw && p.status === 'live' && pollBox(p.poll, pw), p.idea && filmLink(p), whole && p.size ? translated(p, (x, l) => readArticle({ ...x, lang: l ?? p.lang }, (f) => f.src && gallery([f], true)), 'article') : gallery(p.size ? p.photos?.slice(0, 1) : p.photos, whole), p.quote && quotebox(p.quoted),
       p.status === 'live' && h('div', { class: 'row' }, p.idea ? voteButton(api, me, p, gate) : likeButton(api, me, p, { post: p.id }, gate), h('a', { ...at(p), class: 'act', 'aria-label': counted(p.replies) }, icon('talk'), p.replies ? nf(p.replies) : ''), eye, h('button', { type: 'button', class: 'act', 'aria-label': t.quote, title: t.quote, onclick: () => (me?.profile ? go(`/quote/${p.id}`) : gate()) }, icon('quote')), keep, h('button', { type: 'button', class: 'act', 'aria-label': t.share, onclick: () => share(location.origin + (pageOf(p.id, true) ?? link(`/p/${p.id}`)), p.title || p.body.slice(0, 80)) }, icon('share'))));
     if (p.status === 'live') sight(el, p.id, (n) => { p.views = n; look(); });
     return el;
@@ -87,7 +91,7 @@ export async function start(api) {
     async suggest() { heroOff(true); if (!me?.profile) { later('/suggest'); gate(); return []; } return [narrow(ideaForm(api, { topics: TOPICS, go }))]; },
     async post(id) {
       heroOff(true); const p = await api.post(id); if (!p) return [narrow(h('h1', {}, t.noPost), h('p', {}, h('a', { class: 'btn', href: base() + '#/' }, t.back)))]; document.title = `${p.tr?.text.title || p.title || p.body.slice(0, 60)} | ${t.community}`; document.documentElement.style.setProperty('--c', looks[p.topic].c);
-      return [narrow(h('p', { class: 'up' }, h('a', { href: link(`/t/${p.topic}`) }, icon('back'), t.topics[p.topic])), card(p, true), p.status === 'live' && me?.profile && p.author?.id === me.profile.id && (await bell(api, true)), p.status === 'live' && (await comments(api, me, { post: p.id }, { locked: p.locked && !me?.mod, gate, best: p.best, pick: p.kind === 'talk' && !!me?.profile && p.author?.id === me.profile.id, again: show })))];
+      return [narrow(h('p', { class: 'up' }, h('a', { href: link(`/t/${p.topic}`) }, icon('back'), t.topics[p.topic])), card(p, true), p.status === 'live' && me?.profile && p.author?.id === me.profile.id && (await bell(api, true)), p.status === 'live' && (await comments(api, me, { post: p.id, film: filmAt(p), hint: pw?.hint }, { locked: p.locked && !me?.mod, gate, best: p.best, pick: p.kind === 'talk' && !!me?.profile && p.author?.id === me.profile.id, again: show })))];
     },
     async member(handle) {
       heroOff(true); const p = await api.member(handle); if (!p) return [narrow(h('h1', {}, t.noMember), h('p', {}, h('a', { class: 'btn', href: base() + '#/' }, t.back)))]; const own = me?.profile?.id === p.id; if (own && me.profile.photo) p.photo = me.profile.photo; document.title = `${p.name} | ${t.community}`;

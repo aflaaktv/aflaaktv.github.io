@@ -1,0 +1,11 @@
+---
+// What the community's pages know about votes and films: the words of a vote, and for each film page the film itself, so that a time in a comment opens it.
+import { videos } from '../lib/content.js';
+import { pollWords } from '../data/votes.js';
+import { playable } from '../community/minutes.js';
+import '../styles/poll.css';
+const { lang } = Astro.props, json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
+const films = Object.fromEntries(videos.filter(playable).map((v) => [`films/${v.slug}`, playable(v)]));
+---
+<script type="application/json" id="films" set:html={json(films)} />
+<script type="application/json" id="pw" set:html={json(pollWords(lang))} />

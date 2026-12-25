@@ -4,8 +4,10 @@ import { ui } from '../data/ui.js';
 import { community } from '../community/config.js';
 import '../styles/community.css';
 import { watch } from '../lib/content.js';
+import { pollWords } from '../data/votes.js';
+import { playable } from '../community/minutes.js';
 const { lang, path, v } = Astro.props;
 const u = ui[lang];
 ---
-{community.open ? <section class="comments com" id="comments" data-path={path} data-club><h2>{u.comments}</h2></section>
+{community.open ? <section class="comments com" id="comments" data-path={path} data-film={playable(v)} data-hint={playable(v) && pollWords(lang).hint} data-club><h2>{u.comments}</h2></section>
   : v && <section class="comments" id="comments"><h2>{u.comments}</h2><p><a class="btn" href={watch(v)}>{u.comments} · YouTube</a></p></section>}

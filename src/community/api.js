@@ -1,6 +1,7 @@
 // The page's side of the community service (Supabase). It holds no secret: what a visitor or a member may do is decided by the server rules in backend/community.
 import { community } from './config.js';
 import { reader, onAsk } from './tr.js';
+import { pollsOf } from '../scripts/poll.js';
 const { url, key } = community, K = 'aflaak-session', G = 'aflaak-google';
 const fail = (m) => { throw new Error(m); };
 let s = null; try { s = JSON.parse(localStorage.getItem(K)); } catch {}
@@ -62,7 +63,7 @@ async function quoted(rows) {
   const qs = await get(`posts?select=id,title,body,status,author:profiles(handle,name)&status=eq.live&id=in.(${ids.join()})`).catch(() => []); await speak(qs, 'post'); for (const r of rows) if (r.quote) r.quoted = qs.find((q) => q.id === r.quote) ?? null;
 }
 async function dress(rows, what) {
-  const ids = rows.filter((r) => r.status === 'live').map((r) => +r.id), num = what === 'post' && ids.length ? get(`views?select=post_id,n&post_id=in.(${ids.join()})`).catch(() => []) : [], more = [speak(rows, what), what === 'post' && quoted(rows)];
+  const ids = rows.filter((r) => r.status === 'live').map((r) => +r.id), num = what === 'post' && ids.length ? get(`views?select=post_id,n&post_id=in.(${ids.join()})`).catch(() => []) : [], more = [speak(rows, what), what === 'post' && quoted(rows), what === 'post' && pollsOf(ids, reader()).then((ps) => { for (const r of rows) r.poll = ps.find((p) => p.post_id === r.id); }).catch(() => {})];
   if (s && rows.length) { const col = what === 'post' ? 'post_id' : 'comment_id', mine = new Set((await get(`likes?select=${col}&${col}=in.(${rows.map((r) => +r.id).join()})`)).map((x) => x[col])); for (const r of rows) r.liked = mine.has(r.id);
     if (what === 'post') { const kept = new Set((await get(`saves?select=post_id&post_id=in.(${rows.map((r) => +r.id).join()})`).catch(() => [])).map((x) => x.post_id)); for (const r of rows) r.saved = kept.has(r.id); }
     else { const off = new Set((await get('mutes?select=muted').catch(() => [])).map((x) => x.muted)); for (const r of rows) r.muted = off.has(r.author?.id); } }
@@ -114,7 +115,7 @@ export const api = {
   addComment: (o) => rpc('add_comment', { p_post: o.post ?? null, p_page: o.page ?? null, p_parent: o.parent ?? null, p_body: o.body }), delComment: (id) => rpc('delete_comment', { p_id: id }),
   addArticle: async (o) => { const r = await rpc('add_article', { p_topic: o.topic, p_title: o.title, p_intro: o.intro, p_article: o.body, p_sources: o.sources, p_photos: o.photos, p_lang: o.lang }); if (o.photos.length) await call('/functions/v1/photo', { body: {} }).catch(() => {}); return r; }, editArticle: (id, o) => rpc('edit_article', { p_id: id, p_title: o.title, p_intro: o.intro, p_article: o.body, p_sources: o.sources }),
   addIdea: (o) => rpc('add_idea', { p_topic: o.topic, p_title: o.title, p_body: o.body, p_lang: o.lang }), closeIdeas: (title) => rpc('close_ideas', { p_title: title }),
-  save: (id, on) => rpc('set_save', { p_post: id, p_on: on }), best: (post, comment) => rpc('set_best', { p_post: post, p_comment: comment }), topics: async () => (s ? (await get('topics?select=topic')).map((x) => x.topic) : []), topic: (k, on) => rpc('set_topic', { p_topic: k, p_on: on }),
+  vote: (body) => rpc('vote', body), save: (id, on) => rpc('set_save', { p_post: id, p_on: on }), best: (post, comment) => rpc('set_best', { p_post: post, p_comment: comment }), topics: async () => (s ? (await get('topics?select=topic')).map((x) => x.topic) : []), topic: (k, on) => rpc('set_topic', { p_topic: k, p_on: on }),
   record: (token) => rpc('record', { p_token: token }), myRecord: () => rpc('my_record'), setRecord: (o) => rpc('set_record', { p_on: o.on, p_parts: o.parts, p_picks: o.picks, p_new: !!o.fresh }),
   mute: (id, on) => rpc('set_mute', { p_who: id, p_on: on }), quiet: (kinds) => rpc('set_quiet', { p_kinds: kinds }), mutes: async () => (await get('mutes?select=who:profiles!mutes_muted_fkey(id,handle,name)&limit=100')).map((b) => b.who).filter(Boolean),
   like: (o, on) => rpc('set_like', { p_post: o.post ?? null, p_comment: o.comment ?? null, p_on: on }), follow: (id, on) => rpc('set_follow', { p_who: id, p_on: on }), block: (id, on) => rpc('set_block', { p_who: id, p_on: on }),

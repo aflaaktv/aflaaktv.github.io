@@ -2,6 +2,7 @@
 import { Map as Flat, Marker } from './flatmap.js';
 import { score, squares } from '../lib/score.js';
 import { today, dateOf, pick, midnight } from '../lib/day.js';
+import { placeOf } from './place.js';
 // Remembering a visitor's answers, points and days in a row, on their own device only: the privacy page says so ("On your device"). Nothing of it is sent.
 const KEEP = true;
 const app = document.querySelector('.gz'), $ = (s, r = app) => r.querySelector(s), D = JSON.parse($('#gz').textContent), T = D.t;
@@ -73,11 +74,25 @@ function reveal(fresh) {
   // show both pins, with room around them
   const x0 = mx(guess[1]), y0 = my(guess[0]); let dx = mx(answer.at[1]) - x0; dx -= Math.round(dx); const dy = my(answer.at[0]) - y0, w = box.clientWidth, h2 = box.clientHeight, z = Math.min(4.6, Math.log2(Math.min((w * 0.62) / Math.max(1e-4, Math.abs(dx)), (h2 * 0.5) / Math.max(1e-4, Math.abs(dy))) / W));
   const cy = y0 + dy / 2, lat = (Math.atan(Math.sinh(Math.PI * (1 - 2 * cy))) * 180) / Math.PI; map.flyTo({ center: [(x0 + dx / 2) * 360 - 180, lat], zoom: z, duration: 1400, curve: 1.2 });
-  const url = D.url + (n === today() ? '' : `#${n}`), text = `${T.title} #${plain(n)}\n📍 ${squares(s.place)}\n⏳ ${squares(s.time)}\n${plain(s.all)}/100\n${url}`;
-  const share = $('.gz-share'); share.onclick = async () => { try { if (navigator.share && matchMedia('(pointer:coarse)').matches) return await navigator.share({ text }); } catch (e) { if (e.name === 'AbortError') return; } try { await navigator.clipboard.writeText(text); const l = $('span', share), was = l.textContent; if (was === D.copied) return; l.textContent = D.copied; setTimeout(() => (l.textContent = was), 1800); } catch {} };
+  const url = D.url + (n === today() ? '' : `#${n}`), text = `${T.title} #${plain(n)}\n📍 ${squares(s.place)}\n⏳ ${squares(s.time)}\n${plain(s.all)}/100\n`;
+  let rank = ''; stand(n, s.all, (line) => { rank = line; });
+  const card = { D, no: plain(n), all: plain(s.all), squares: [s.place, s.time].map((x) => [...squares(x)].filter((c) => c === '🟨').length), img: $('.gz-pic img'), rank: () => rank, url, name: `aflaak-${n}.png` }, picb = $('.gz-picb'); let drawn = null;
+  // The picture is made ahead of the press: some phones open their share window only right after a touch.
+  const make = () => (drawn ??= import('./guesscard.js').then((m) => m.make(card)).catch((e) => { drawn = null; throw e; })); setTimeout(() => make().catch(() => {}), fresh ? 1600 : 400);
+  picb.onclick = async () => { picb.disabled = true; try { await (await make()).send(); } catch {} picb.disabled = false; };
+  const share = $('.gz-share'); share.onclick = async () => { try { if (navigator.share && matchMedia('(pointer:coarse)').matches) return await navigator.share({ text: text + (rank && `${rank}\n`) + url }); } catch (e) { if (e.name === 'AbortError') return; } try { await navigator.clipboard.writeText(text + (rank && `${rank}\n`) + url); const l = $('span', share), was = l.textContent; if (was === D.copied) return; l.textContent = D.copied; setTimeout(() => (l.textContent = was), 1800); } catch {} };
   if (fresh) { const k = kept.get(); (k.pts ??= {})[n] ??= s.all; if (n === today() && !(k.last >= n)) { k.run = k.last === n - 1 ? (k.run || 0) + 1 : 1; k.last = n; k.was = [guess, year, s.all]; } kept.set(k); }
   if (n === today()) { const k = kept.get(); if (KEEP) { const e = $('.gz-streak'); e.hidden = false; $('b', e).textContent = plain(k.run || 1); } }
   if (fresh) $('.gz-map').scrollIntoView({ block: small ? 'start' : 'nearest', behavior: calm ? 'auto' : 'smooth' });
+}
+
+// How today's points compare with everyone's who played today. The points alone are sent, once; the answers stay here.
+async function stand(day, pts, told) {
+  const e = $('.gz-place'); e.hidden = true; if (!D.v || day !== today()) return; const k = kept.get(), code = k.sent === day ? null : (k.code?.n === day ? k.code.k : [...crypto.getRandomValues(new Uint8Array(16))].map((b) => b.toString(16).padStart(2, '0')).join('')); if (code) { k.code = { n: day, k: code }; kept.set(k); }
+  const r = await placeOf(day, pts, code); if (!r || n !== day) return; if (code) { const now = kept.get(); now.sent = day; delete now.code; kept.set(now); }
+  const [b, s] = e.children, num = (x) => new Intl.NumberFormat(nums).format(x), at = (t, o) => t.replace(/\{(\w+)\}/g, (x, w) => o[w]);
+  if (r.above === undefined) { b.textContent = ''; s.textContent = at(D.v.few, { need: num(r.need), n: num(r.players) }); } else { const line = r.above > 0 ? at(D.v.beat, { p: new Intl.NumberFormat(nums, { style: 'percent' }).format(r.above / 100) }) : ''; b.textContent = line; s.textContent = at(D.v.avg, { n: num(r.mean) }); told(line); }
+  e.hidden = false;
 }
 
 /* the day */

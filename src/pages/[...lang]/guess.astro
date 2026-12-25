@@ -2,16 +2,19 @@
 import Base from '../../layouts/Base.astro';
 import Doors from '../../components/Doors.astro';
 import { guess } from '../../data/guess.js';
+import { votes } from '../../data/votes.js';
+import { community } from '../../community/config.js';
 import { ui, locale } from '../../data/ui.js';
 import { mapWords } from '../../data/mapwords.js';
 import { lands } from '../../data/lands.js';
 import { langPaths, abs } from '../../lib/content.js';
+import { byCode } from '../../data/langs.js';
 import { pieces } from '../../../content/guess/pieces.js';
 import '../../styles/guess.css';
 export const getStaticPaths = () => langPaths();
-const { lang } = Astro.props, t = guess[lang], u = ui[lang], [zin, zout, , , , prev, next] = mapWords[lang];
+const { lang } = Astro.props, t = guess[lang], u = ui[lang], [zin, zout, , , , prev, next] = mapWords[lang], w = votes[lang];
 // Only the photos travel with the page. The answers come one by one, after the guess (src/pages/data/guess).
-const json = JSON.stringify({ lang, loc: locale(lang), url: abs(lang, 'guess/'), t, bc: u.bc, ad: u.ad, copied: u.copied, map: u.map, en: u.enOnly, lands, list: pieces.map(({ id, w, h, col }) => [id, w, h, col]) }).replace(/</g, '\\u003c');
+const json = JSON.stringify({ lang, v: community.open ? { beat: w.beat, avg: w.avg, few: w.few } : null, dare: w.dare, brand: byCode[lang].name, loc: locale(lang), url: abs(lang, 'guess/'), t, bc: u.bc, ad: u.ad, copied: u.copied, map: u.map, en: u.enOnly, lands, list: pieces.map(({ id, w, h, col }) => [id, w, h, col]) }).replace(/</g, '\\u003c');
 ---
 <Base lang={lang} path="guess/" title={t.title} desc={t.dek} image="https://aflaak.tv/guess/og-guess.jpg">
   <section class="gz" aria-label={t.title}>
@@ -29,9 +32,10 @@ const json = JSON.stringify({ lang, loc: locale(lang), url: abs(lang, 'guess/'),
       <p class="acts gz-go"><button type="button" class="btn go" disabled>{t.check}</button></p>
       <div class="gz-end" aria-live="polite" hidden>
         <p class="gz-score"><b>0</b><span>/100</span></p>
+        <p class="gz-place" hidden><b></b><span></span></p>
         <dl><div><dt>{t.where}</dt><dd></dd><dd class="gz-off"></dd><dd class="gz-sq"></dd></div><div><dt>{t.when}</dt><dd></dd><dd class="gz-off"></dd><dd class="gz-sq"></dd></div></dl>
         <div class="gz-story"><p class="note"></p><h2></h2><p></p></div>
-        <p class="acts"><button type="button" class="btn go gz-share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v6h14v-6" /></svg><span>{u.send_on}</span></button><a class="btn gz-rec" href="https://www.metmuseum.org/art/collection" rel="noopener" hreflang="en">{t.record}</a></p>
+        <p class="acts"><button type="button" class="btn go gz-share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v6h14v-6" /></svg><span>{u.send_on}</span></button><button type="button" class="btn gz-picb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 16l5-5 4 4 2-2 5 5M15.5 9h.01" /></svg><span>{w.pic}</span></button><a class="btn gz-rec" href="https://www.metmuseum.org/art/collection" rel="noopener" hreflang="en">{t.record}</a></p>
         <p class="gz-streak" hidden>{t.streak}: <b></b></p>
         <p class="gz-next">{t.next} <b dir="ltr"></b></p>
       </div>
