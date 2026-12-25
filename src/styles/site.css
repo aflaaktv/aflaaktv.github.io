@@ -43,6 +43,7 @@ img,svg{max-width:100%}button,input,textarea{font:inherit;color:inherit}button{c
 .btn[hidden]{display:none}.btn.due,.btn.due:hover{cursor:default;background:var(--gold);border-color:var(--gold);color:#171311}.chap a:not([href]){cursor:default}
 .btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn.go{background:var(--gold);border-color:var(--gold);color:#171311}.btn.go:hover{background:#fff;border-color:#fff}.btn svg{width:22px;fill:currentColor}[dir=rtl] .btn svg{margin-inline:0}
+.acts.talk{margin-block:26px}.talk>.btn{padding-block:12px;line-height:1.45}
 .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0}
 .ic{width:52px;height:52px;border:1.5px solid currentColor;border-radius:4px;background:none;display:grid;place-items:center;padding:0}.ic:hover{background:var(--ink);color:var(--bg)}
 .ic svg,.lang svg,.hold svg{width:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
