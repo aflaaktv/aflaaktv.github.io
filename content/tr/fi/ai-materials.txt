@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Tekoäly ennusti miljoonia materiaaleja. Voimmeko valmistaa ne?
+D Tietokone voi ehdottaa kiteen sekunneissa. Varsinainen koe alkaa, kun siitä pitäisi tulla jauhetta astiaan.
+C Tekoäly ennusti 2,2 miljoonaa uutta kiderakennetta | Se on Nature-lehden artikkelissa raportoitu tulos, ja aineisto on julkinen.
+C Jokainen tekoälyn ennustama kide voidaan valmistaa | Laskettu vakaus ei ole resepti. Vain pieni osa on valmistettu.
+C Robottilaboratorio teki 41 uutta materiaalia 17 päivässä | Se on ensimmäisen artikkelin luku. Korjauksen jälkeen se on 36 tavoitetta 57:stä, uusia järjestelmälle eikä aina tieteelle.
+C Tekoäly voi suunnitella materiaalin valitun ominaisuuden mukaan | Se osoitettiin laboratoriossa yhdelle materiaalille, 20 prosentin tarkkuudella tavoitteesta.
+F Kirjoitimme, että GNoME oppi 48 000 vakaasta kiteestä. Se on ennen sitä tunnettujen määrä; järjestelmä oppi suuremmasta materiaalitietokannasta.
+===
+Jokainen tekniikan harppaus on odottanut materiaalia: pronssia, terästä, piitä, akun litiumyhdisteitä. Uusien löytäminen oli ennen hidasta, kokeilun, erehdyksen ja onnen varassa. Marraskuussa 2023 kaksi artikkelia ilmestyi rinnakkain Nature-lehdessä ja antoi ymmärtää, että etsintä voisi nopeutua paljon. Tämä artikkeli seuraa tuota lupausta tietokoneen luettelosta astiassa olevaan jauheeseen ja kertoo, mitä siitä jäi, kun muut olivat tarkistaneet sen.
+
+## Miksi materiaali vie niin kauan
+
+Puhelimen akku kuuluu menestystarinoihin, ja silti se vei kaksi vuosikymmentä. Stanley Whittingham rakensi 1970-luvulla litiumakun, joka toimi mutta oli liian räjähdysaltis myytäväksi. Vuonna 1980 John Goodenough osoitti, että eräs kobolttioksidi pystyi antamaan noin neljä volttia. Vuonna 1985 Akira Yoshino teki ensimmäisen markkinoille sopivan version, ja tällaiset akut tulivat kauppoihin vuonna 1991 [nobel]. Oikea yhdiste oli vain yksi askel. Se piti löytää, valmistaa, kesyttää, saada suurtuotantoon ja maksaa.
+
+Suurinta osaa tästä tietokone ei pysty tekemään. Se pystyy ehdottamaan, mistä etsiä.
+
+## Luettelo
+
+Ennen Google DeepMindin työtä noin 48 000 kidettä tiedettiin laskelmien perusteella vakaiksi. Yhtiön järjestelmä GNoME aloitti julkisesta materiaalitietokannasta ja opetti sitten itseään kierros kierrokselta: ehdota rakenteita, tarkista ne kvanttifysiikan yhtälöillä, opi virheistä, ehdota uudelleen. Lopputulos oli 2,2 miljoonaa rakennetta, jotka näyttivät vakaammilta kuin ennestään tunnetut. Noin 380 000 niistä muodostaa lopullisen luettelon vakaimmista [gnome].
+
+Niiden joukossa on noin 52 000 kerroksellista kidettä, perhe, johon kuuluvat grafiitti ja sen sukulaiset. Muut laboratoriot olivat valmistaneet rakenteista 736 toisistaan riippumatta [gnome] [deepmind]. Se on hyvä merkki menetelmälle. Se on myös pieni osa kokonaisuudesta.
+
+Sana ”vakaa” vaatii tässä varovaisuutta. Se tarkoittaa, että kiteen ei pitäisi hajota joksikin muuksi absoluuttisessa nollapisteessä, laskelmassa. Se ei kerro, miten kide valmistetaan, säilyykö se ilmassa tai onko siitä mihinkään hyötyä.
+
+## Mitä kemistit löysivät luettelosta
+
+Vuonna 2024 kaksi kokenutta materiaalikemistiä, Anthony Cheetham ja Ram Seshadri, kävi läpi julkaistun luettelon ja luki 250 merkinnän otoksen tarkasti. Yli 18 000 merkintää sisältää prometiumia, aktiniumia tai protaktiniumia, radioaktiivisia alkuaineita, jotka ovat niin harvinaisia, ettei kukaan rakentaisi niistä mitään. Toiset asettavat kaksi samankaltaista metallia siistiin kuvioon kohdassa, jossa luonto sekoittaisi ne sattumanvaraisesti. He eivät olleet vielä löytäneet silmiinpistävän uutta yhdistettä, ja koska minkään merkinnän käyttöä ei ollut osoitettu, he puhuivat mieluummin ehdotetuista yhdisteistä kuin materiaaleista [cheetham].
+
+He eivät hylänneet menetelmää. He pitivät ehdotettuja koostumuksia uskottavina ja toivoivat, että siihen rakennettaisiin enemmän kemian tietämystä [cheetham].
+
+## Ominaisuuden pyytäminen
+
+GNoME seuloo. Microsoftin MatterGen aloittaa toisesta päästä: kuvaile haluamasi ominaisuus, ja se piirtää siihen sopivan rakenteen. Se oppi noin 608 000 vakaasta materiaalista. Se aloittaa sattumanvaraisesti hajallaan olevista atomeista ja siirtää ne askel askeleelta kiteeksi [msr].
+
+Yksi ehdotus valmistettiin laboratoriossa Shenzhenissä. Mallilta oli pyydetty materiaalia, joka vastustaa puristusta 200 gigapascalin arvolla. Mitattu arvo oli 169, eli 20 prosentin sisällä tavoitteesta [mattergen] [msr]. Todellisessa näytteessä tantaali- ja kromiatomit olivat vaihtaneet paikkoja sattumanvaraisesti, mitä ehdotus ei näyttänyt [msr].
+
+Sekoittumisella on merkitystä. Vuonna 2026 Materials Horizons -lehden artikkeli esitti, että malli ”ennustaa yhdisteitä opetusaineistosta”, kuten sen otsikko sanoo [juelsholt]. Jos näin on, koe osoittaa, että malli pystyy löytämään sopivan materiaalin. Se ei osoita, että malli olisi keksinyt sellaisen. Joka tapauksessa yksi näyte on alku eikä tilasto.
+
+## Robottilaboratorio ja sen korjaus
+
+Berkeleyssä A-Lab antoi ohjelmiston ja robottien työskennellä yhdessä 17 päivää. Ohjelmisto oli oppinut yli 30 000 julkaistusta reseptistä. Se valitsi jauheet, robotit sekoittivat ne ja veivät ne uuneihin, röntgensäteet näyttivät, mitä oli syntynyt, ja kun resepti epäonnistui, ohjelmisto ehdotti toista [alab]. Ensimmäinen artikkeli laski 41 uutta yhdistettä 58 yrityksestä.
+
+Toiset kemistit lukivat röntgenkuviot uudelleen. Maaliskuussa 2024 ryhmä Princetonista ja Lontoosta päätteli, ettei yksikään tuotteista ollut uusi. Noin kaksi kolmasosaa, he kirjoittivat, oli luultavasti tunnettuja yhdisteitä, joissa metallit ovat sekoittuneet sattumanvaraisesti [leeman].
+
+Tekijät kävivät sitten jokaisen kuvion läpi käsin. Heidän tammikuussa 2026 julkaistu korjauksensa sanoo, että 36 raportoiduista 40 onnistumisesta piti paikkansa, että neljää ei voitu vahvistaa pelkästään röntgensäteillä ja että yksi muu oli vahingossa ollut mukana opetusaineistossa. He tekivät myös selväksi, että ”uusi” tarkoitti uutta järjestelmälle, ei aina uutta tieteelle [correction]. Korjattu luku on 36 onnistumista 57:stä [alab].
+
+Meistä tämä on tarinan paras osa. Väite kutistui julkisesti, koska ihmiset tarkistivat sen.
+
+## Pienempi väite, joka piti
+
+Hiljaisempi ennustamisen laji esittää yhden kapean kysymyksen ja testaa sen sitten. Cornellista johdettu ryhmä rakensi mallin yli 4 000 suprajohteen tiedoista; suprajohteet ovat materiaaleja, jotka johtavat sähköä häviöttä, kun ne ovat riittävän kylmiä. Malli oppi arvioimaan, missä lämpötilassa häviö katoaa. Platinan, lyijyn ja vismutin yhdisteelle se ilmoitti 2,93 astetta absoluuttisen nollapisteen yläpuolella. Heidän työtoverinsa Princetonissa valmistivat sen ja mittasivat 2,98 [lesser].
+
+Kukaan ei johdota sillä kaupunkia, sillä se on pidettävä kylmempänä kuin miinus 270 celsiusastetta. Mutta luku oli lähellä, malli näytti, mitä johtolankaa se oli käyttänyt, ja kide oli todellinen. Tältä näyttää tarkistettu ennuste.
+
+## Mitä odottaa
+
+Ennusteen ja tuotteen välissä ovat valmistus, mittakaava, hinta ja turvallisuus. Litiumakulla tuo matka kesti 1970-luvulta vuoteen 1991, eivätkä monet materiaalit koskaan pääse sen päähän.
+
+Se, mikä on muuttunut, on jonon alku. Tutkijat voivat nyt aloittaa pitkästä luettelosta hyviä arvauksia, ja robotit voivat kokeilla joitakin niistä kellon ympäri. Hidas osa on siirtynyt ehdokkaiden löytämisestä niiden valmistamiseen ja siihen, että uunista tullut luetaan rehellisesti. Mikä niistä joskus päätyy puhelimeen, sitä ei tiedä vielä kukaan.

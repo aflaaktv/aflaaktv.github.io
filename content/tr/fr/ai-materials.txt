@@ -1,0 +1,60 @@
+# ddd4cb295f
+T L’IA a prédit des millions de matériaux. Peut-on les fabriquer ?
+D Un ordinateur peut proposer un cristal en quelques secondes. La vraie épreuve commence quand il faut en faire une poudre dans une coupelle.
+C L’IA a prédit 2,2 millions de nouvelles structures cristallines | C’est le résultat annoncé dans l’article de Nature, et les données sont publiques.
+C Tous les cristaux prédits par l’IA peuvent être fabriqués | Une stabilité calculée n’est pas une recette. Seule une petite part a été fabriquée.
+C Un laboratoire robotisé a fabriqué 41 nouveaux matériaux en 17 jours | C’est le compte du premier article. Après la correction, c’est 36 cibles sur 57, nouvelles pour le système et pas toujours pour la science.
+C L’IA peut concevoir un matériau ayant une propriété choisie | Cela a été montré en laboratoire pour un matériau, à moins de 20 % de la cible.
+F Nous avions écrit que GNoME avait appris à partir de 48 000 cristaux stables. C’est le nombre connu avant lui ; le système a appris à partir d’une base de données de matériaux plus vaste.
+===
+Chaque bond technologique a attendu un matériau : le bronze, l’acier, le silicium, les composés de lithium d’une batterie. En trouver de nouveaux était autrefois lent, une affaire d’essais, d’erreurs et de chance. En novembre 2023, deux articles parus côte à côte dans Nature ont laissé entendre que la recherche pourrait s’accélérer nettement. Cet article suit cette promesse d’une liste sur un ordinateur jusqu’à une poudre dans une coupelle, et dit ce qu’il en est resté une fois que d’autres ont vérifié.
+
+## Pourquoi un matériau prend tant de temps
+
+La batterie du téléphone est l’une des réussites, et elle a pourtant demandé deux décennies. Dans les années 1970, Stanley Whittingham construisit une batterie au lithium qui fonctionnait mais était trop explosive pour être vendue. En 1980, John Goodenough montra qu’un oxyde de cobalt pouvait donner environ quatre volts. En 1985, Akira Yoshino réalisa la première version bonne pour le marché, et ces batteries arrivèrent dans les magasins en 1991 [nobel]. Le bon composé n’était qu’une étape. Il fallait le trouver, le fabriquer, le dompter, le produire à grande échelle et le payer.
+
+Un ordinateur ne peut pas faire l’essentiel de tout cela. Ce qu’il peut faire, c’est suggérer où chercher.
+
+## La liste
+
+Avant les travaux de Google DeepMind, environ 48 000 cristaux étaient connus comme stables d’après le calcul. Son système, GNoME, est parti d’une base de données publique de matériaux, puis s’est formé lui-même par cycles : proposer des structures, les vérifier avec les équations de la physique quantique, apprendre des erreurs, proposer de nouveau. Il a abouti à 2,2 millions de structures qui semblaient plus stables que ce que l’on connaissait. Environ 380 000 d’entre elles forment la liste finale des plus stables [gnome].
+
+On y trouve quelque 52 000 cristaux en couches, une famille qui comprend le graphite et ses parents. D’autres laboratoires avaient fabriqué indépendamment 736 des structures [gnome] [deepmind]. C’est bon signe pour la méthode. C’est aussi une petite part de l’ensemble.
+
+Le mot « stable » demande ici de la prudence. Il veut dire qu’un cristal ne devrait pas se décomposer en autre chose au zéro absolu, dans un calcul. Il ne dit pas comment le préparer, s’il résiste à l’air, ni s’il sert à quoi que ce soit.
+
+## Ce que des chimistes ont trouvé dans la liste
+
+En 2024, deux chimistes des matériaux expérimentés, Anthony Cheetham et Ram Seshadri, ont parcouru la liste publiée et lu de près un échantillon de 250 entrées. Plus de 18 000 entrées contiennent du prométhium, de l’actinium ou du protactinium, des éléments radioactifs si rares que personne n’en ferait quoi que ce soit. D’autres disposent deux métaux semblables selon un motif ordonné, là où la nature les mélangerait au hasard. Ils n’avaient pas encore trouvé de composé franchement nouveau et, comme aucun usage n’avait été montré pour aucune entrée, ils préféraient parler de composés proposés et non de matériaux [cheetham].
+
+Ils n’ont pas rejeté la méthode. Ils ont jugé crédibles les compositions proposées et demandé que l’on y intègre davantage de connaissances en chimie [cheetham].
+
+## Demander une propriété
+
+GNoME filtre. MatterGen, de Microsoft, part de l’autre bout : décrivez la propriété voulue et il dessine une structure qui y répond. Il a appris à partir d’environ 608 000 matériaux stables. Il commence avec des atomes dispersés au hasard et les déplace, pas à pas, jusqu’à former un cristal [msr].
+
+Une de ses propositions a été fabriquée dans un laboratoire de Shenzhen. On avait demandé au modèle un matériau résistant à la compression avec une valeur de 200 gigapascals. La valeur mesurée était de 169, à moins de 20 % de la cible [mattergen] [msr]. Dans l’échantillon réel, les atomes de tantale et de chrome avaient échangé leurs places au hasard, ce que la proposition ne montrait pas [msr].
+
+Ce mélange a son importance. En 2026, un article de Materials Horizons a soutenu que le modèle « prédit des composés issus du jeu de données d’entraînement », comme le dit son titre [juelsholt]. Si c’est le cas, l’essai montre que le modèle sait trouver un matériau qui convient. Il ne montre pas qu’il en a inventé un. De toute façon, un seul échantillon est un début et non une statistique.
+
+## Le laboratoire robotisé et sa correction
+
+À Berkeley, l’A-Lab a fait travailler ensemble un logiciel et des robots pendant 17 jours. Le logiciel avait appris à partir de plus de 30 000 recettes publiées. Il choisissait les poudres, des robots les mélangeaient et les portaient aux fours, des rayons X montraient ce qui s’était formé, et quand une recette échouait, le logiciel en proposait une autre [alab]. Le premier article comptait 41 nouveaux composés pour 58 tentatives.
+
+D’autres chimistes ont relu les diagrammes de rayons X. En mars 2024, un groupe de Princeton et de Londres a conclu qu’aucun des produits n’était nouveau. Environ les deux tiers, écrivaient-ils, étaient probablement des composés connus dans lesquels les métaux sont mélangés au hasard [leeman].
+
+Les auteurs ont alors repris chaque diagramme à la main. Leur correction, publiée en janvier 2026, indique que 36 des 40 réussites annoncées ont tenu, que quatre ne pouvaient être confirmées par les seuls rayons X, et qu’une autre figurait par erreur dans les données d’entraînement. Ils ont aussi précisé que « nouveau » voulait dire nouveau pour le système, pas toujours nouveau pour la science [correction]. Le chiffre corrigé est de 36 sur 57 [alab].
+
+Nous pensons que c’est la meilleure partie de l’histoire. L’affirmation a rétréci, publiquement, parce que des gens ont vérifié.
+
+## Une affirmation plus petite, qui a tenu
+
+Une sorte de prédiction plus discrète pose une seule question étroite, puis la met à l’épreuve. Une équipe menée depuis Cornell a construit un modèle à partir de données sur plus de 4 000 supraconducteurs, des matériaux qui conduisent l’électricité sans perte quand ils sont assez froids. Il a appris à estimer à quelle température la perte disparaît. Pour un composé de platine, de plomb et de bismuth, il a annoncé 2,93 degrés au-dessus du zéro absolu. Leurs collègues de Princeton l’ont fabriqué et ont mesuré 2,98 [lesser].
+
+Personne ne câblera une ville avec, car il faut le maintenir au-dessous de moins 270 degrés Celsius. Mais le chiffre était proche, le modèle montrait quel indice il avait utilisé, et le cristal était réel. Voilà à quoi ressemble une prédiction vérifiée.
+
+## À quoi s’attendre
+
+Entre une prédiction et un produit, il y a la synthèse, l’échelle, le coût et la sécurité. Pour la batterie au lithium, ce chemin a duré des années 1970 à 1991, et beaucoup de matériaux n’en atteignent jamais le bout.
+
+Ce qui a changé, c’est le début de la file. Les scientifiques peuvent désormais partir d’une longue liste de bonnes hypothèses, et des robots peuvent en essayer certaines jour et nuit. La partie lente s’est déplacée de la recherche de candidats à leur fabrication, et à la lecture honnête de ce qui est sorti du four. Lequel finira un jour dans un téléphone, personne ne le sait encore.

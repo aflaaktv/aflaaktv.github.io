@@ -1,0 +1,60 @@
+# ddd4cb295f
+T AI forudsagde millioner af materialer. Kan vi lave dem?
+D En computer kan foreslå en krystal på få sekunder. Den egentlige prøve begynder, når den skal blive til et pulver i en skål.
+C AI forudsagde 2,2 millioner nye krystalstrukturer | Det er det resultat, der er rapporteret i Nature-artiklen, og dataene er offentlige.
+C Alle krystaller, som AI har forudsagt, kan laves | Beregnet stabilitet er ikke en opskrift. Kun en lille del er blevet lavet.
+C Et robotlaboratorium lavede 41 nye materialer på 17 dage | Det er tallet i den første artikel. Efter rettelsen er det 36 af 57 mål, nye for systemet og ikke altid for videnskaben.
+C AI kan designe et materiale med en valgt egenskab | Det blev vist i laboratoriet for ét materiale, inden for 20 % af målet.
+F Vi skrev, at GNoME lærte af 48.000 stabile krystaller. Det er det antal, der var kendt før det; systemet lærte af en større database over materialer.
+===
+Hvert spring i teknologien har ventet på et materiale: bronze, stål, silicium, litiumforbindelserne i et batteri. At finde nye plejede at være langsomt, et spørgsmål om forsøg, fejl og held. I november 2023 stod to artikler side om side i Nature og tydede på, at søgningen kunne gå meget hurtigere. Denne artikel følger det løfte fra en liste på en computer til et pulver i en skål og siger, hvad der var tilbage af det, efter at andre havde kontrolleret det.
+
+## Hvorfor et materiale tager så lang tid
+
+Batteriet i telefonen er en af succeshistorierne, og det tog alligevel to årtier. Stanley Whittingham byggede i 1970'erne et litiumbatteri, der virkede, men var for eksplosivt til at blive solgt. I 1980 viste John Goodenough, at et koboltoxid kunne give omkring fire volt. I 1985 lavede Akira Yoshino den første version, der egnede sig til markedet, og sådanne batterier nåede butikkerne i 1991 [nobel]. Den rigtige forbindelse var kun ét skridt. Den skulle findes, laves, tæmmes, produceres i stor skala og betales.
+
+Det meste af det kan en computer ikke gøre. Det, den kan gøre, er at foreslå, hvor man bør lede.
+
+## Listen
+
+Før Google DeepMinds arbejde var omkring 48.000 krystaller kendt som stabile ud fra beregninger. Deres system, GNoME, begyndte med en offentlig database over materialer og lærte derefter sig selv i runder: foreslå strukturer, kontrollér dem med kvantefysikkens ligninger, lær af fejlene, foreslå igen. Det endte med 2,2 millioner strukturer, der så mere stabile ud end det, der var kendt i forvejen. Omkring 380.000 af dem udgør den endelige liste over de mest stabile [gnome].
+
+Blandt dem er omkring 52.000 lagdelte krystaller, en familie, der omfatter grafit og dens slægtninge. Andre laboratorier havde lavet 736 af strukturerne uafhængigt af dette [gnome] [deepmind]. Det er et godt tegn for metoden. Det er også en lille del af det hele.
+
+»Stabil« skal bruges med omtanke her. Det betyder, at en krystal ikke skulle falde fra hinanden til noget andet ved det absolutte nulpunkt, i en beregning. Det siger ikke, hvordan den skal fremstilles, om den kan tåle luft, eller om den er nyttig til noget.
+
+## Hvad kemikere fandt på listen
+
+I 2024 gennemgik to erfarne materialekemikere, Anthony Cheetham og Ram Seshadri, den offentliggjorte liste og læste et udvalg på 250 poster grundigt. Mere end 18.000 poster indeholder promethium, actinium eller protactinium, radioaktive grundstoffer, der er så sjældne, at ingen ville bygge noget af dem. Andre placerer to lignende metaller i et ordnet mønster, hvor naturen ville blande dem tilfældigt. De havde endnu ikke fundet en slående ny forbindelse, og da der ikke var påvist en anvendelse for nogen post, foretrak de at tale om foreslåede forbindelser og ikke om materialer [cheetham].
+
+De afviste ikke metoden. De kaldte de foreslåede sammensætninger troværdige og bad om, at mere kemisk viden blev bygget ind i den [cheetham].
+
+## At bede om en egenskab
+
+GNoME sorterer. MatterGen, fra Microsoft, begynder i den anden ende: Beskriv den egenskab, du vil have, og den tegner en struktur, der passer. Den lærte af omkring 608.000 stabile materialer. Den begynder med atomer spredt tilfældigt og flytter dem, skridt for skridt, ind i en krystal [msr].
+
+Ét design blev lavet i et laboratorium i Shenzhen. Modellen var blevet bedt om et materiale, der modstår sammenpresning med en værdi på 200 gigapascal. Den målte værdi var 169, inden for 20 procent af målet [mattergen] [msr]. I den virkelige prøve havde tantal- og chromatomerne byttet plads tilfældigt, hvilket designet ikke viste [msr].
+
+Den blanding har betydning. I 2026 hævdede en artikel i Materials Horizons, at modellen »forudsiger forbindelser fra træningsdatasættet«, som det hedder i titlen [juelsholt]. I så fald viser prøven, at modellen kan finde et passende materiale. Den viser ikke, at modellen opfandt det. Under alle omstændigheder er én prøve en begyndelse og ikke en statistik.
+
+## Robotlaboratoriet og dets rettelse
+
+I Berkeley lod A-Lab software og robotter arbejde sammen i 17 dage. Softwaren havde lært af mere end 30.000 offentliggjorte opskrifter. Den valgte pulverne, robotter blandede dem og bar dem til ovnene, røntgenstråler viste, hvad der var dannet, og når en opskrift slog fejl, foreslog softwaren en anden [alab]. Den første artikel talte 41 nye forbindelser ud af 58 forsøg.
+
+Andre kemikere læste røntgenmønstrene igen. I marts 2024 konkluderede en gruppe fra Princeton og London, at ingen af produkterne var nye. Omkring to tredjedele, skrev de, var sandsynligvis kendte forbindelser, hvor metallerne er blandet tilfældigt [leeman].
+
+Forfatterne gik derefter hvert mønster igennem i hånden. Deres rettelse, offentliggjort i januar 2026, siger, at 36 af de 40 rapporterede succeser holdt, at fire ikke kunne bekræftes med røntgen alene, og at én mere ved en fejl havde været med i træningsdataene. De gjorde også klart, at »ny« betød ny for systemet, ikke altid ny for videnskaben [correction]. Det rettede tal er 36 ud af 57 [alab].
+
+Vi synes, at det er den bedste del af historien. Påstanden skrumpede, i fuld offentlighed, fordi folk kontrollerede den.
+
+## En mindre påstand, der holdt
+
+En mere stilfærdig slags forudsigelse stiller ét snævert spørgsmål og afprøver det så. Et hold ledet fra Cornell byggede en model på optegnelser om mere end 4.000 superledere, materialer, der leder strøm uden tab, når de er kolde nok. Den lærte at anslå, ved hvilken temperatur tabet forsvinder. For en forbindelse af platin, bly og bismut sagde den 2,93 grader over det absolutte nulpunkt. Deres kolleger i Princeton lavede den og målte 2,98 [lesser].
+
+Ingen vil trække strøm i en by med den, for den skal holdes koldere end minus 270 grader celsius. Men tallet var tæt på, modellen viste, hvilket spor den havde brugt, og krystallen var virkelig. Sådan ser en kontrolleret forudsigelse ud.
+
+## Hvad man kan vente
+
+Mellem en forudsigelse og et produkt står fremstilling, skala, pris og sikkerhed. For litiumbatteriet varede den vej fra 1970'erne til 1991, og mange materialer når aldrig frem.
+
+Det, der har ændret sig, er begyndelsen af køen. Forskere kan nu begynde med en lang liste af gode gæt, og robotter kan prøve nogle af dem døgnet rundt. Den langsomme del har flyttet sig fra at finde kandidater til at lave dem og til ærligt at læse, hvad der kom ud af ovnen. Hvilken af dem der en dag ender i en telefon, ved ingen endnu.

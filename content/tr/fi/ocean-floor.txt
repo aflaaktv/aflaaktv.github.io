@@ -1,0 +1,56 @@
+# 8ee706e146
+T Mitä on merenpohjan kartoittamattomassa osassa?
+D Yli kahta kolmasosaa merenpohjasta ei ole koskaan mitattu tarkasti. Se, minkä siitä olemme nähneet omin silmin, mahtuisi pieneen osavaltioon.
+C 71 % merenpohjasta on yhä kartoittamatta | Seabed 2030 ilmoitti kartoitetuksi osuudeksi 28,7 % huhtikuussa 2026.
+C Olemme nähneet noin 0,001 % syvänmeren pohjasta | Se on arvio kirjatuista sukelluksista. Osaa sukelluksista ei ole koskaan julkistettu.
+C Merenpohjan nodulit tuottavat happea pimeässä | Laitteet kirjasivat nousun. Myöhemmät artikkelit kiistävät syyn, ja lehti harkitsee tutkimusta koskevia huomautuksia.
+C Vuoden 1979 kaivoskoe näkyy merenpohjassa yhä | Tutkijat palasivat vuonna 2023 ja löysivät jäljet noin 4 700 metrin syvyydestä.
+F Bellin ja työtovereiden tutkimuksen linkki johti lehdistötiedotteeseen. Se johtaa nyt itse tutkimukseen.
+===
+Usein kuulee, että Kuu on kartoitettu paremmin kuin merenpohja. Yhdessä täsmällisessä mielessä se on totta. Valo ja tutka kulkevat tyhjän avaruuden halki, mutta merivedessä ne sammuvat parhaimmillaankin muutamassa kymmenessä metrissä [mayer]. Syvyyden kartoittamiseksi laivan on purjehdittava sen yli ja lähetettävä ääntä alas. Tämä artikkeli laskeutuu portaittain: mitä on mitattu, mitä arvioidaan, mitä on nähty ja mitä kukaan ei ole vielä ratkaissut.
+
+## Näkymättömän pohjan piirtäminen
+
+Nykyaikainen mittausalus lähettää viuhkan äänikeiloja ja mittaa jokaisen kaiun ajan [noaamap]. Mitä syvempää vesi on, sitä leveämmän alueen yksi keila peittää. Siksi Seabed 2030, maailman karttoja kokoava hanke, vaatii vähemmän yksityiskohtia veden syvetessä: 100 metrin ruutuja matalammassa vedessä ja 800 metrin ruutuja syvimmissä haudoissa [mayer]. Ruutu lasketaan kartoitetuksi, kun yksikin luotaus osuu siihen.
+
+Sen mittapuun mukaan maailman merenpohjasta oli kartoitettu 28,7 prosenttia huhtikuussa 2026, vuoden jälkeen, joka toi lisää lähes viisi miljoonaa neliökilometriä [iho]. Jäljelle jää 71,3 prosenttia. Kartoitettu osa on noin 104 miljoonaa neliökilometriä, yli kaksi kolmasosaa kaiken kuivan maan pinta-alasta [iho].
+
+Loppu on hidasta työtä. Vuonna 2018 hankkeen tutkijat arvioivat, että yksi ainoa laiva tarvitsisi noin 350 vuotta yli 200 metrin syvyisten vesien loppuun saattamiseen ja vielä noin 620 vuotta mataliin meriin [mayer]. Siksi he luottavat moneen laivaan yhtä aikaa ja luotauksiin, joita yrityksillä ja virastoilla jo on mutta joita ne eivät ole koskaan jakaneet.
+
+## Mitä satelliitit voivat tuntea
+
+Kartoittamaton ei tarkoita tuntematonta. Merenalaisella vuorella on ylimääräistä massaa. Sen painovoima vetää vettä puoleensa ja kohottaa merenpintaa yläpuolellaan aivan vähän, ja satelliitit pystyvät mittaamaan tuon kohouman [swot]. Yhdysvaltalais-ranskalainen SWOT-satelliitti, joka laukaistiin joulukuussa 2022, tekee tämän niin hyvin, että sen yhden vuoden aineisto näyttää enemmän yksityiskohtia kuin kolmenkymmenen vuoden vanhemmat mittaukset [yu]. Tunnettujen merenalaisten vuorten määrä voi nousta 44 000:sta 100 000:een [swot].
+
+Kuva on silti epätarkka, erottelukyvyltään noin kahdeksan kilometriä [yu]. Kadonneen matkustajakoneen MH370 etsintä osoittaa, mitä epätarkka tarkoittaa. Laivat kartoittivat noin 279 000 neliökilometriä Intian valtamerta vuosina 2014–2016. Alueen aiemmissa kartoissa yksi piste vastasi yli viittä neliökilometriä. Laivat erottivat jalkapallokentän kokoisia muotoja. Ne kartoittivat merenalaisen vuorenrinteen, joka laskee yli viisi kilometriä, sekä yli 150 merenalaista vuorta ja pienempää kukkulaa [mh370].
+
+Aukot voivat vahingoittaa ihmisiä. Vuonna 2005 yhdysvaltalainen sukellusvene San Francisco törmäsi merenalaiseen vuoreen, jota ei ollut sen kartoissa [noaamap].
+
+## Kartoitettu ei ole nähty
+
+Kartta antaa paikan muodon, ei sitä, mitä siellä elää. Siihen tarvitaan joku, joka katsoo, kameralla tai ikkunasta. Vuonna 2025 Katy Croff Bellin johtama ryhmä kokosi 43 681 merkintää syvistä sukelluksista, joita oli tehty vuodesta 1958 lähtien. Yhteensä ne kattavat enintään 3 823 neliökilometriä, noin 0,001 prosenttia syvänmeren pohjasta [bell]. Tekijät vertaavat sitä Rhode Islandiin, Yhdysvaltojen pienimpään osavaltioon.
+
+Otos on myös vino. Viisi maata teki 97 prosenttia sukelluksista, ja kanjoneissa ja rinteillä käytiin paljon useammin kuin laajoilla tasangoilla [bell]. Jotkin yritykset ja hallitukset pitävät sukelluksensa omana tietonaan, joten todellinen luku on suurempi. Vaikka se olisi kymmenkertainen, se olisi yhä vain noin 0,01 prosenttia [bellnews].
+
+Yksi katse voi muuttaa kokonaisen tieteen. Helmikuussa 1977 geologit laskivat kameran noin 2 500 metriin lähellä Galápagossaaria etsiäkseen lämpimiä lähteitä. Mukana ei ollut biologia, koska kukaan ei kuvitellut sellaista tarvittavan. He löysivät lähteet ja niiden ympäriltä simpukoita, sinisimpukoita, rapuja ja putkimatoja, jotka elivät veden kemiasta eivätkä auringonvalosta [whoi].
+
+## Metallikivien tasanko
+
+Havaijin ja Meksikon välissä on Clarion-Clippertonin vyöhyke, noin kuusi miljoonaa neliökilometriä syvää tasankoa, josta suuri osa on täynnä tummia metallipitoisia kivimöykkyjä, joita kutsutaan noduleiksi. Yritykset haluavat louhia niitä. Biologit, jotka kokosivat tiedot yhteen vuonna 2023, laskivat vyöhykkeeltä 5 578 eläinlajia ja arvioivat, ettei 88–92 prosentilla niistä ollut vielä tieteellistä nimeä [rabone].
+
+Tiedämme vähän siitä, mitä kaivostoiminta jättäisi jälkeensä. Vuonna 1979 koelaite ajoi tasangon poikki noin 4 700 metrin syvyydessä. Tutkijat palasivat vuonna 2023. Jäljet olivat yhä paikoillaan. Mudan pienet eläimet olivat suurelta osin palanneet, ja joitakin suurempia yksisoluisia eliöitä oli asettunut sinne. Yhteen paikkaan kiinnittyneenä elävät suuremmat eläimet olivat yhä hyvin harvassa [track].
+
+## Happiarvoitus
+
+Vuonna 2024 eräs ryhmä kertoi jotakin outoa samalta vyöhykkeeltä. Pohjalle asetetuissa suljetuissa kammioissa, täydessä pimeydessä, hapen pitäisi hitaasti vähetä, kun eläimet ja mikrobit käyttävät sitä. Sen sijaan se nousi, joissakin kammioissa yli kolminkertaiseksi normaalitasoon nähden kahdessa päivässä. Tekijät mittasivat jopa 0,95 volttia nodulien pinnan pisteiden väliltä ja ehdottivat, että kivet voivat toimia kuin paristot ja hajottaa merivettä [dark].
+
+Väite on kiistanalainen. Meriveden hajottaminen tällä tavoin vaatii noin 1,6 volttia, kuten tekijät itse sanovat [dark]. Joulukuussa 2025 joukko arvostelijoita esitti, että kammioihin jäänyt ilma voisi selittää nousun, ja huomautti, ettei kukaan ollut mitannut vetyä, jota pitäisi syntyä hapen mukana [downes]. Vuonna 2026 toinen artikkeli ei löytänyt yhteyttä nodulien ja hapen välillä; happi nousi myös kammioissa, joissa noduleita ei ollut [webber]. Ja huhtikuusta 2026 lähtien ensimmäisessä tutkimuksessa on ollut lehden huomautus: toimittajat harkitsevat sitä koskevia huomautuksia ja kertovat lisää, kun ovat valmiita [dark].
+
+Kiistan kummallakin puolella on rahaa. The Metals Company, joka haluaa louhia nodulit, oli ensimmäisen tutkimuksen päärahoittaja [dark]. Useat arvostelijoista työskentelevät sille, kuten he itse ilmoittavat [downes] [webber]. Vuoden 2026 artikkelin arvioijatkaan eivät olleet yksimielisiä: syyskuuhun mennessä kaksi oli hyväksynyt sen, yhdellä oli varauksia ja kaksi ei ollut hyväksynyt sitä [webber]. Laitteet kirjasivat nousun. Tuottiko merenpohja tuon hapen, on avoin kysymys.
+
+## Kuka päättää
+
+Syvä tasanko on kaikkien maiden aluevesien ulkopuolella, joten sen säännöt laatii Kansainvälinen merenpohjajärjestö. Heinäkuussa 2026 sen neuvosto päätti jälleen istunnon hyväksymättä kaivostoiminnan sääntöjä ja siirsi seuraavat neuvottelut maaliskuuhun 2027 [isa].
+
+Me muut olemme merenpohjasta riippuvaisempia kuin huomaamme. Siellä lepäävät kaapelit kuljettavat yli 99 prosenttia maiden välillä kulkevasta datasta, ja ne vaurioituvat 150–200 kertaa vuodessa, enimmäkseen kalastusvälineiden ja ankkureiden takia [itu]. Myös tsunamivaroitukset ja ilmastotutkimus tarvitsevat sen muotoa [noaamap].
+
+Varmuudella voi sanoa vain vähän. Olemme mitanneet hieman yli neljänneksen merenpohjasta emmekä ole katsoneet siitä juuri mitään. On vaikea arvioida, minkä arvoinen paikka on, kun kukaan ei ole piirtänyt sitä.

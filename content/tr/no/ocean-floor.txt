@@ -1,0 +1,56 @@
+# 8ee706e146
+T Hva ligger på den ukartlagte havbunnen?
+D Mer enn to tredjedeler av havbunnen er aldri målt i detalj. Det vi har sett av den med egne øyne, ville fått plass i en liten delstat.
+C 71 % av havbunnen er fortsatt ikke kartlagt | Seabed 2030 oppga den kartlagte andelen til 28,7 % i april 2026.
+C Vi har sett omtrent 0,001 % av dyphavsbunnen | Det er et anslag ut fra registrerte dykk. Noen dykk ble aldri offentliggjort.
+C Noduler på havbunnen lager oksygen i mørket | Instrumenter registrerte en økning. Senere artikler bestrider årsaken, og tidsskriftet vurderer innvendinger mot studien.
+C En prøve med gruvedrift fra 1979 kan fortsatt ses på havbunnen | Forskere dro tilbake i 2023 og fant sporene på rundt 4700 meters dyp.
+F Lenken til studien av Bell og kolleger førte til pressemeldingen. Den fører nå til selve studien.
+===
+Vi hører ofte at månen er bedre kartlagt enn havbunnen. Det er sant i én presis betydning. Lys og radar krysser tomt rom, men i sjøvann svinner de i beste fall innen noen titalls meter [mayer]. For å kartlegge dypet må et skip seile over det og sende ned lyd. Denne artikkelen går ned trinn for trinn: hva som er målt, hva som er anslått, hva som er sett, og hva ingen har avgjort ennå.
+
+## Å tegne en bunn man ikke kan se
+
+Et moderne kartleggingsskip sender ut en vifte av lydstråler og måler tiden for hvert ekko [noaamap]. Jo dypere vannet er, desto bredere blir flekken som én stråle dekker. Derfor krever Seabed 2030, prosjektet som samler verdens kart, mindre detaljer når vannet blir dypere: ruter på 100 meter i grunnere vann og 800 meter i de dypeste gropene [mayer]. En rute regnes som kartlagt når én eneste dybdemåling faller i den.
+
+Etter det målet var 28,7 prosent av verdens havbunn kartlagt i april 2026, etter et år som la til nesten fem millioner kvadratkilometer [iho]. Da gjenstår 71,3 prosent. Den kartlagte delen tilsvarer rundt 104 millioner kvadratkilometer, mer enn to tredjedeler av arealet av all tørr mark [iho].
+
+Resten er langsomt arbeid. I 2018 anslo forskerne bak prosjektet at ett enkelt skip ville trenge omtrent 350 år på å fullføre vannet som er dypere enn 200 meter, og rundt 620 år til på de grunne havområdene [mayer]. Derfor regner de med mange skip samtidig, og med dybdemålinger som selskaper og etater allerede har, men aldri har delt.
+
+## Hva satellitter kan kjenne
+
+Ukartlagt betyr ikke ukjent. Et undersjøisk fjell har ekstra masse. Tyngdekraften trekker vann mot det og hever havoverflaten over det ørlite, og satellitter kan måle den kulen [swot]. Den amerikanske og franske satellitten SWOT, som ble skutt opp i desember 2022, gjør dette så godt at ett år med data fra den viser flere detaljer enn tretti år med eldre målinger [yu]. Antallet kjente undersjøiske fjell kan stige fra 44 000 til 100 000 [swot].
+
+Det er fortsatt et uskarpt bilde, med en oppløsning på rundt åtte kilometer [yu]. Letingen etter det savnede passasjerflyet MH370 viser hva uskarpt betyr. Skip kartla omkring 279 000 kvadratkilometer av Indiahavet mellom 2014 og 2016. På de tidligere kartene over området sto ett punkt for mer enn fem kvadratkilometer. Skipene kunne skjelne former på størrelse med en fotballbane. De kartla en undersjøisk fjellside som faller mer enn fem kilometer, og mer enn 150 undersjøiske fjell og mindre høyder [mh370].
+
+Hullene kan skade mennesker. I 2005 kjørte den amerikanske ubåten San Francisco inn i et undersjøisk fjell som ikke sto på kartene om bord [noaamap].
+
+## Kartlagt er ikke sett
+
+Et kart gir formen på et sted, ikke hva som lever der. Til det må noen se etter, med kamera eller gjennom et vindu. I 2025 samlet et lag ledet av Katy Croff Bell 43 681 opptegnelser av dype dykk gjort siden 1958. Til sammen dekker de høyst 3823 kvadratkilometer, omtrent 0,001 prosent av dyphavsbunnen [bell]. Forfatterne sammenligner det med Rhode Island, den minste delstaten i USA.
+
+Utvalget er også skjevt. Fem land sto for 97 prosent av dykkene, og kløfter og skråninger ble besøkt langt oftere enn de vide slettene [bell]. Noen selskaper og regjeringer holder dykkene sine for seg selv, så det virkelige tallet er høyere. Selv om det var ti ganger høyere, ville det fortsatt bare være rundt 0,01 prosent [bellnews].
+
+Ett blikk kan endre en vitenskap. I februar 1977 senket geologer et kamera rundt 2500 meter ned nær Galápagosøyene for å lete etter varme kilder. Det var ingen biolog om bord, for ingen trodde at det trengtes en. De fant kildene, og rundt dem skjell, blåskjell, krabber og rørormer som levde av kjemien i vannet og ikke av sollys [whoi].
+
+## Sletten av metallstein
+
+Mellom Hawaii og Mexico ligger Clarion-Clipperton-sonen, omkring seks millioner kvadratkilometer dyp slette, og store deler av den er strødd med mørke klumper av metallrik stein som kalles noduler. Selskaper vil utvinne dem. Biologer som samlet opptegnelsene i 2023, talte 5578 dyrearter fra sonen og anslo at 88 til 92 prosent av dem ikke hadde noe vitenskapelig navn ennå [rabone].
+
+Vi vet litt om hva gruvedrift ville etterlate seg. I 1979 kjørte en testmaskin over sletten på omtrent 4700 meters dyp. Forskere kom tilbake i 2023. Sporene var der fortsatt. Små dyr i slammet var stort sett kommet tilbake, og noen større encellede organismer hadde flyttet inn. Større dyr som lever fast på ett sted, var fortsatt svært sjeldne [track].
+
+## Oksygengåten
+
+I 2024 meldte et lag om noe merkelig fra den samme sonen. I lukkede kamre satt ned på bunnen, i fullstendig mørke, skulle oksygenet sakte ha falt etter hvert som dyr og mikrober brukte det. I stedet steg det, i noen kamre til mer enn tre ganger det normale nivået i løpet av to dager. Forfatterne målte opptil 0,95 volt mellom punkter på overflaten av nodulene og foreslo at steinene kan virke som batterier og spalte sjøvann [dark].
+
+Påstanden er omstridt. Å spalte sjøvann på den måten krever rundt 1,6 volt, som forfatterne selv sier [dark]. I desember 2025 hevdet en gruppe kritikere at luft fanget i kamrene kunne forklare økningen, og påpekte at ingen hadde målt hydrogenet som skulle ha dukket opp sammen med oksygenet [downes]. I 2026 fant en annen artikkel ingen sammenheng mellom nodulene og oksygenet, som også steg i kamre uten noduler [webber]. Og siden april 2026 bærer den første studien en merknad fra tidsskriftet sitt: Redaktørene vurderer innvendinger mot den og vil si mer når de er ferdige [dark].
+
+Det står penger på begge sider av denne striden. The Metals Company, som vil utvinne nodulene, var hovedfinansiør av den første studien [dark]. Flere av kritikerne arbeider for selskapet, som de selv opplyser [downes] [webber]. Fagfellene som vurderte artikkelen fra 2026, var heller ikke enige: I september hadde to godkjent den, én hadde forbehold, og to hadde ikke godkjent den [webber]. Instrumentene registrerte en økning. Om havbunnen laget det oksygenet, er et åpent spørsmål.
+
+## Hvem som bestemmer
+
+Den dype sletten ligger utenfor alle lands farvann, så reglene for den lages av Den internasjonale havbunnsmyndigheten. I juli 2026 avsluttet rådet dens igjen en sesjon uten å vedta reglene for gruvedrift, og satte de neste samtalene til mars 2027 [isa].
+
+Vi andre er mer avhengige av havbunnen enn vi merker. Kabler som ligger på den, bærer over 99 prosent av dataene som går mellom land, og de skades 150 til 200 ganger i året, mest av fiskeredskap og ankere [itu]. Tsunamivarsler og klimastudier trenger også formen på den [noaamap].
+
+Det som kan sies med sikkerhet, er beskjedent. Vi har målt litt mer enn en fjerdedel av havbunnen og sett på nesten ingenting av den. Det er vanskelig å bedømme hva et sted er verdt når ingen har tegnet det.

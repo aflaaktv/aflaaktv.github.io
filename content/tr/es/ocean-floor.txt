@@ -1,0 +1,56 @@
+# 8ee706e146
+T ¿Qué hay en el fondo oceánico sin cartografiar?
+D Más de dos tercios del lecho marino nunca se han medido en detalle. Lo que hemos visto de él con nuestros propios ojos cabría en un estado pequeño.
+C El 71 % del fondo marino sigue sin cartografiar | Seabed 2030 cifró la parte cartografiada en el 28,7 % en abril de 2026.
+C Hemos visto alrededor del 0,001 % del fondo del mar profundo | Es una estimación a partir de las inmersiones registradas. Algunas nunca se hicieron públicas.
+C Los nódulos del fondo marino producen oxígeno en la oscuridad | Los instrumentos registraron un aumento. Artículos posteriores discuten la causa, y la revista está valorando objeciones al estudio.
+C Una prueba minera de 1979 todavía se ve en el fondo marino | Unos científicos volvieron en 2023 y encontraron las huellas a unos 4700 metros.
+F El enlace al estudio de Bell y sus colegas llevaba a su nota de prensa. Ahora lleva al propio estudio.
+===
+A menudo se oye que la Luna está mejor cartografiada que el fondo del mar. Es cierto en un sentido preciso. La luz y el radar cruzan el espacio vacío, pero en el agua de mar se apagan, en el mejor de los casos, en unas decenas de metros [mayer]. Para cartografiar las profundidades, un barco tiene que navegar por encima y enviar sonido hacia abajo. Este artículo desciende por pasos: lo que se ha medido, lo que se estima, lo que se ha visto y lo que nadie ha resuelto todavía.
+
+## Dibujar un fondo que no se ve
+
+Un barco cartográfico moderno emite un abanico de haces de sonido y cronometra cada eco [noaamap]. Cuanto más profunda es el agua, más ancha es la zona que cubre un haz. Por eso Seabed 2030, el proyecto que reúne las cartas del mundo, pide menos detalle a medida que aumenta la profundidad: cuadros de 100 metros de lado en aguas menos profundas y de 800 metros en las fosas más hondas [mayer]. Un cuadro cuenta como cartografiado en cuanto cae en él un solo sondeo.
+
+Con esa medida, en abril de 2026 estaba cartografiado el 28,7 por ciento del fondo marino mundial, tras un año que añadió casi cinco millones de kilómetros cuadrados [iho]. Queda el 71,3 por ciento. La parte cartografiada equivale a unos 104 millones de kilómetros cuadrados, más de dos tercios de la superficie de toda la tierra firme [iho].
+
+El resto es un trabajo lento. En 2018 los científicos del proyecto calcularon que un solo barco necesitaría unos 350 años para terminar las aguas de más de 200 metros de profundidad, y unos 620 más para los mares poco profundos [mayer]. Por eso cuentan con muchos barcos a la vez, y con sondeos que empresas y organismos ya tienen pero nunca han compartido.
+
+## Lo que los satélites pueden notar
+
+Sin cartografiar no significa desconocido. Una montaña submarina tiene masa adicional. Su gravedad atrae agua hacia ella y eleva muy ligeramente la superficie del mar que tiene encima, y los satélites pueden medir ese bulto [swot]. El satélite estadounidense y francés SWOT, lanzado en diciembre de 2022, lo hace tan bien que un año de sus datos muestra más detalle que treinta años de mediciones anteriores [yu]. El número de montes submarinos conocidos podría pasar de 44 000 a 100 000 [swot].
+
+Sigue siendo una imagen borrosa, con una resolución de unos ocho kilómetros [yu]. La búsqueda del avión de pasajeros desaparecido MH370 muestra qué significa borrosa. Unos barcos cartografiaron unos 279 000 kilómetros cuadrados del océano Índico entre 2014 y 2016. En los mapas anteriores de la zona, un punto representaba más de cinco kilómetros cuadrados. Los barcos podían distinguir formas del tamaño de un campo de fútbol. Cartografiaron una ladera submarina que cae más de cinco kilómetros, y más de 150 montes submarinos y colinas menores [mh370].
+
+Los huecos pueden hacer daño a la gente. En 2005 el submarino estadounidense San Francisco chocó contra un monte submarino que no figuraba en sus cartas [noaamap].
+
+## Cartografiado no es visto
+
+Una carta da la forma de un lugar, no lo que vive en él. Para eso alguien tiene que mirar, con una cámara o por una ventanilla. En 2025 un equipo dirigido por Katy Croff Bell reunió 43 681 registros de inmersiones profundas hechas desde 1958. Juntas cubren como mucho 3823 kilómetros cuadrados, alrededor del 0,001 por ciento del fondo del mar profundo [bell]. Los autores lo comparan con Rhode Island, el estado más pequeño de Estados Unidos.
+
+La muestra además está descompensada. Cinco países hicieron el 97 por ciento de las inmersiones, y los cañones y las laderas se visitaron mucho más que las amplias llanuras [bell]. Algunas empresas y gobiernos se guardan sus inmersiones, así que la cifra real es mayor. Aunque fuera diez veces mayor, seguiría siendo solo un 0,01 por ciento, más o menos [bellnews].
+
+Una mirada puede cambiar una ciencia. En febrero de 1977 unos geólogos bajaron una cámara a unos 2500 metros cerca de las islas Galápagos para buscar manantiales cálidos. No había ningún biólogo a bordo, porque nadie imaginó que haría falta uno. Encontraron los manantiales y, a su alrededor, almejas, mejillones, cangrejos y gusanos tubícolas que vivían de la química del agua y no de la luz del sol [whoi].
+
+## La llanura de piedras de metal
+
+Entre Hawái y México está la zona Clarion-Clipperton, unos seis millones de kilómetros cuadrados de llanura profunda, en gran parte sembrada de masas oscuras de roca rica en metales llamadas nódulos. Hay empresas que quieren extraerlos. Los biólogos que reunieron los registros en 2023 contaron 5578 especies animales de la zona, y calcularon que entre el 88 y el 92 por ciento de ellas aún no tenía nombre científico [rabone].
+
+Sabemos un poco de lo que la minería dejaría tras de sí. En 1979 una máquina de prueba recorrió la llanura a unos 4700 metros de profundidad. Unos científicos volvieron en 2023. Las huellas seguían allí. Los animales pequeños del lodo habían regresado en gran parte, y se habían instalado algunos organismos unicelulares de mayor tamaño. Los animales más grandes que viven fijos en un sitio seguían siendo muy escasos [track].
+
+## El enigma del oxígeno
+
+En 2024 un equipo informó de algo extraño en la misma zona. En cámaras selladas colocadas en el fondo, en total oscuridad, el oxígeno debería bajar despacio a medida que lo consumen animales y microbios. En lugar de eso subió, en algunas cámaras a más del triple del nivel normal en dos días. Los autores midieron hasta 0,95 voltios entre puntos de la superficie de los nódulos, y propusieron que las piedras pueden actuar como pilas y descomponer el agua de mar [dark].
+
+La afirmación está en disputa. Descomponer así el agua de mar requiere unos 1,6 voltios, como dicen los propios autores [dark]. En diciembre de 2025 un grupo de críticos sostuvo que el aire atrapado en las cámaras podía explicar el aumento, y señaló que nadie había medido el hidrógeno que debería aparecer con el oxígeno [downes]. En 2026 otro artículo no halló relación entre los nódulos y el oxígeno, que también subía en cámaras sin nódulos [webber]. Y desde abril de 2026 el primer estudio lleva una nota de su revista: los editores están valorando objeciones sobre él y dirán más cuando terminen [dark].
+
+Hay dinero en los dos lados de esta discusión. The Metals Company, que quiere extraer los nódulos, fue la principal financiadora del primer estudio [dark]. Varios de los críticos trabajan para ella, como ellos mismos declaran [downes] [webber]. Los revisores del artículo de 2026 tampoco se pusieron de acuerdo: en septiembre dos lo habían aprobado, uno tenía reservas y dos no lo habían aprobado [webber]. Los instrumentos registraron un aumento. Si el fondo marino produjo ese oxígeno es una pregunta abierta.
+
+## Quién decide
+
+La llanura profunda está fuera de las aguas de cualquier país, así que sus normas las hace la Autoridad Internacional de los Fondos Marinos. En julio de 2026 su consejo volvió a cerrar una sesión sin aprobar las normas de la minería, y fijó las próximas conversaciones para marzo de 2027 [isa].
+
+Los demás dependemos del fondo marino más de lo que notamos. Los cables que descansan en él transportan más del 99 por ciento de los datos que pasan de un país a otro, y sufren daños entre 150 y 200 veces al año, sobre todo por artes de pesca y anclas [itu]. Los avisos de tsunami y los estudios del clima también necesitan su forma [noaamap].
+
+Lo que se puede decir con seguridad es modesto. Hemos medido algo más de una cuarta parte del fondo oceánico y no hemos mirado casi nada de él. Es difícil juzgar cuánto vale un lugar cuando nadie lo ha dibujado.

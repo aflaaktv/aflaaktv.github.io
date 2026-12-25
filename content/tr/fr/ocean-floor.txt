@@ -1,0 +1,56 @@
+# 8ee706e146
+T Qu’y a-t-il sur le fond océanique non cartographié ?
+D Plus des deux tiers du fond marin n’ont jamais été mesurés en détail. Ce que nous en avons vu de nos yeux tiendrait dans un petit État.
+C 71 % du fond marin n’est toujours pas cartographié | Seabed 2030 chiffrait la part cartographiée à 28,7 % en avril 2026.
+C Nous avons vu environ 0,001 % du fond des grandes profondeurs | C’est une estimation tirée des plongées enregistrées. Certaines n’ont jamais été rendues publiques.
+C Des nodules du fond marin produisent de l’oxygène dans le noir | Des instruments ont enregistré une hausse. Des articles ultérieurs en contestent la cause, et la revue examine des réserves sur l’étude.
+C Un essai minier de 1979 se voit encore sur le fond marin | Des scientifiques y sont retournés en 2023 et ont trouvé les traces vers 4 700 mètres.
+F Le lien vers l’étude de Bell et ses collègues menait à son communiqué de presse. Il mène désormais à l’étude elle-même.
+===
+On entend souvent dire que la Lune est mieux cartographiée que le fond des mers. C’est vrai en un sens précis. La lumière et le radar traversent le vide, mais dans l’eau de mer ils s’éteignent au mieux en quelques dizaines de mètres [mayer]. Pour cartographier les profondeurs, un navire doit passer au-dessus et envoyer du son vers le bas. Cet article descend par étapes : ce qui a été mesuré, ce qui est estimé, ce qui a été vu, et ce que personne n’a encore tranché.
+
+## Dessiner un fond que l’on ne voit pas
+
+Un navire de levé moderne émet un éventail de faisceaux sonores et chronomètre chaque écho [noaamap]. Plus l’eau est profonde, plus la surface couverte par un faisceau est large. Seabed 2030, le projet qui rassemble les cartes du monde, demande donc moins de détail à mesure que l’eau s’approfondit : des carrés de 100 mètres de côté en eau moins profonde et de 800 mètres dans les fosses les plus profondes [mayer]. Un carré compte comme cartographié dès qu’un seul sondage y tombe.
+
+À cette aune, 28,7 % du fond marin mondial était cartographié en avril 2026, après une année qui en a ajouté près de cinq millions de kilomètres carrés [iho]. Restent 71,3 %. La partie cartographiée représente environ 104 millions de kilomètres carrés, plus des deux tiers de la surface de toutes les terres émergées [iho].
+
+Le reste est un travail lent. En 2018, les scientifiques du projet estimaient qu’un seul navire mettrait environ 350 ans à achever les eaux de plus de 200 mètres de profondeur, et environ 620 de plus pour les mers peu profondes [mayer]. Ils comptent donc sur de nombreux navires à la fois, et sur des sondages que des entreprises et des administrations possèdent déjà mais n’ont jamais partagés.
+
+## Ce que les satellites peuvent sentir
+
+Non cartographié ne veut pas dire inconnu. Une montagne sous-marine a un surcroît de masse. Sa gravité attire l’eau et soulève très légèrement la surface de la mer au-dessus d’elle, et les satellites savent mesurer cette bosse [swot]. Le satellite américain et français SWOT, lancé en décembre 2022, le fait si bien qu’une année de ses données montre plus de détails que trente ans de mesures antérieures [yu]. Le nombre de monts sous-marins connus pourrait passer de 44 000 à 100 000 [swot].
+
+L’image reste floue, avec une résolution d’environ huit kilomètres [yu]. La recherche de l’avion de ligne disparu MH370 montre ce que flou veut dire. Entre 2014 et 2016, des navires ont cartographié quelque 279 000 kilomètres carrés de l’océan Indien. Sur les cartes précédentes de la zone, un point représentait plus de cinq kilomètres carrés. Les navires pouvaient distinguer des formes de la taille d’un terrain de football. Ils ont relevé un versant sous-marin qui descend de plus de cinq kilomètres, et plus de 150 monts sous-marins et collines plus petites [mh370].
+
+Les lacunes peuvent blesser des gens. En 2005, le sous-marin américain San Francisco a heurté un mont sous-marin absent de ses cartes [noaamap].
+
+## Cartographié ne veut pas dire vu
+
+Une carte donne la forme d’un lieu, pas ce qui y vit. Pour cela, il faut que quelqu’un regarde, avec une caméra ou par un hublot. En 2025, une équipe dirigée par Katy Croff Bell a réuni 43 681 relevés de plongées profondes effectuées depuis 1958. Ensemble, elles couvrent au plus 3 823 kilomètres carrés, soit environ 0,001 % du fond des grandes profondeurs [bell]. Les auteurs comparent cette surface à celle du Rhode Island, le plus petit État des États-Unis.
+
+L’échantillon est aussi déséquilibré. Cinq pays ont effectué 97 % des plongées, et les canyons et les pentes ont été visités bien plus souvent que les vastes plaines [bell]. Des entreprises et des gouvernements gardent leurs plongées pour eux, si bien que le chiffre réel est plus élevé. Même dix fois plus élevé, il ne serait encore que d’environ 0,01 % [bellnews].
+
+Un seul regard peut changer une science. En février 1977, des géologues descendirent une caméra à environ 2 500 mètres près des îles Galápagos pour chercher des sources chaudes. Il n’y avait pas de biologiste à bord, car personne n’imaginait qu’il en faudrait un. Ils trouvèrent les sources et, autour d’elles, des palourdes, des moules, des crabes et des vers tubicoles, qui vivaient de la chimie de l’eau et non de la lumière du soleil [whoi].
+
+## La plaine aux pierres de métal
+
+Entre Hawaï et le Mexique s’étend la zone de Clarion-Clipperton, environ six millions de kilomètres carrés de plaine profonde, en grande partie jonchée de masses sombres de roche riche en métaux, appelées nodules. Des entreprises veulent les exploiter. Les biologistes qui ont rassemblé les relevés en 2023 ont compté 5 578 espèces animales dans la zone, et estimé que 88 à 92 % d’entre elles n’avaient pas encore de nom scientifique [rabone].
+
+Nous savons un peu ce que l’exploitation laisserait derrière elle. En 1979, un engin d’essai a roulé sur la plaine à environ 4 700 mètres de profondeur. Des scientifiques y sont retournés en 2023. Les traces étaient toujours là. Les petits animaux de la vase étaient en grande partie revenus, et quelques organismes unicellulaires plus grands s’étaient installés. Les animaux plus gros, qui vivent fixés au même endroit, restaient très rares [track].
+
+## L’énigme de l’oxygène
+
+En 2024, une équipe a signalé quelque chose d’étrange dans la même zone. Dans des chambres étanches posées sur le fond, dans l’obscurité totale, l’oxygène devrait baisser lentement à mesure que les animaux et les microbes le consomment. Il a au contraire augmenté, dans certaines chambres jusqu’à plus de trois fois le niveau normal en deux jours. Les auteurs ont mesuré jusqu’à 0,95 volt entre des points de la surface des nodules, et proposé que ces pierres puissent agir comme des piles et décomposer l’eau de mer [dark].
+
+L’affirmation est contestée. Décomposer ainsi l’eau de mer demande environ 1,6 volt, comme le disent les auteurs eux-mêmes [dark]. En décembre 2025, un groupe de critiques a fait valoir que de l’air piégé dans les chambres pouvait expliquer la hausse, et noté que personne n’avait mesuré l’hydrogène qui devrait apparaître avec l’oxygène [downes]. En 2026, un autre article n’a trouvé aucun lien entre les nodules et l’oxygène, qui augmentait aussi dans des chambres sans nodules [webber]. Et depuis avril 2026, la première étude porte une note de sa revue : la rédaction examine des réserves à son sujet, et en dira plus quand elle aura terminé [dark].
+
+Il y a de l’argent des deux côtés de ce débat. The Metals Company, qui veut exploiter les nodules, était le principal financeur de la première étude [dark]. Plusieurs des critiques travaillent pour elle, comme ils le déclarent eux-mêmes [downes] [webber]. Les évaluateurs de l’article de 2026 n’étaient pas d’accord entre eux non plus : en septembre, deux l’avaient approuvé, un avait des réserves et deux ne l’avaient pas approuvé [webber]. Les instruments ont enregistré une hausse. Que le fond marin ait produit cet oxygène reste une question ouverte.
+
+## Qui décide
+
+La plaine profonde se trouve hors des eaux de tout pays, et ses règles sont donc fixées par l’Autorité internationale des fonds marins. En juillet 2026, son conseil a de nouveau clos une session sans adopter les règles de l’exploitation, et fixé les prochaines discussions à mars 2027 [isa].
+
+Nous dépendons tous du fond marin plus que nous ne le remarquons. Les câbles qui y reposent transportent plus de 99 % des données échangées entre pays, et ils sont endommagés 150 à 200 fois par an, surtout par des engins de pêche et des ancres [itu]. Les alertes aux tsunamis et les études climatiques ont elles aussi besoin de connaître sa forme [noaamap].
+
+Ce que l’on peut dire avec assurance est modeste. Nous avons mesuré un peu plus d’un quart du fond océanique et n’en avons regardé presque rien. Il est difficile de juger de la valeur d’un lieu que personne n’a dessiné.

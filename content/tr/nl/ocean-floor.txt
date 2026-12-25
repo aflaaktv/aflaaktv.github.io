@@ -1,0 +1,56 @@
+# 8ee706e146
+T Wat ligt er op de onbekende oceaanbodem?
+D Meer dan twee derde van de zeebodem is nooit in detail gemeten. Wat we er met eigen ogen van hebben gezien, past in een kleine staat.
+C 71% van de zeebodem is nog niet in kaart gebracht | Seabed 2030 stelde het in kaart gebrachte deel in april 2026 op 28,7%.
+C We hebben ongeveer 0,001% van de diepzeebodem gezien | Het is een schatting op basis van geregistreerde duiken. Sommige duiken zijn nooit openbaar gemaakt.
+C Knollen op de zeebodem maken zuurstof in het donker | Instrumenten legden een stijging vast. Latere artikelen betwisten de oorzaak, en het tijdschrift overweegt bezwaren tegen de studie.
+C Een mijnbouwproef uit 1979 is nog altijd te zien op de zeebodem | Wetenschappers gingen in 2023 terug en vonden de sporen op ongeveer 4700 meter diepte.
+F De link naar de studie van Bell en collega's leidde naar het persbericht. Hij leidt nu naar de studie zelf.
+===
+We horen vaak dat de maan beter in kaart is gebracht dan de zeebodem. In één precieze betekenis is dat waar. Licht en radar doorkruisen de lege ruimte, maar in zeewater doven ze op zijn best binnen enkele tientallen meters uit [mayer]. Om de diepte in kaart te brengen moet een schip eroverheen varen en geluid naar beneden sturen. Dit artikel daalt in stappen af: wat is gemeten, wat wordt geschat, wat is gezien en wat nog niemand heeft uitgemaakt.
+
+## Een bodem tekenen die je niet ziet
+
+Een modern opnemingsschip zendt een waaier van geluidsbundels uit en meet de tijd van elke echo [noaamap]. Hoe dieper het water, hoe breder de plek die één bundel bestrijkt. Daarom vraagt Seabed 2030, het project dat de kaarten van de wereld verzamelt, minder detail naarmate het water dieper wordt: vakken van 100 meter breed in ondieper water en 800 meter breed in de diepste troggen [mayer]. Een vak telt als in kaart gebracht zodra er één enkele loding in valt.
+
+Volgens die maatstaf was in april 2026 28,7 procent van de zeebodem in de wereld in kaart gebracht, na een jaar waarin er bijna vijf miljoen vierkante kilometer bij kwam [iho]. Dan blijft 71,3 procent over. Het in kaart gebrachte deel komt neer op ongeveer 104 miljoen vierkante kilometer, meer dan twee derde van de oppervlakte van al het droge land [iho].
+
+De rest is langzaam werk. In 2018 schatten de wetenschappers achter het project dat één schip ongeveer 350 jaar nodig zou hebben voor het water dieper dan 200 meter, en nog eens ongeveer 620 jaar voor de ondiepe zeeën [mayer]. Daarom rekenen ze op veel schepen tegelijk, en op lodingen die bedrijven en instanties al hebben maar nooit hebben gedeeld.
+
+## Wat satellieten kunnen voelen
+
+Niet in kaart gebracht betekent niet onbekend. Een onderzeese berg heeft extra massa. Zijn zwaartekracht trekt water aan en tilt het zeeoppervlak erboven heel licht op, en satellieten kunnen die bult meten [swot]. De Amerikaans-Franse satelliet SWOT, gelanceerd in december 2022, doet dit zo goed dat één jaar aan gegevens meer detail toont dan dertig jaar aan oudere metingen [yu]. Het aantal bekende onderzeese bergen kan stijgen van 44.000 naar 100.000 [swot].
+
+Het blijft een wazig beeld, met een resolutie van ongeveer acht kilometer [yu]. De zoektocht naar het vermiste passagiersvliegtuig MH370 laat zien wat wazig betekent. Schepen brachten tussen 2014 en 2016 zo'n 279.000 vierkante kilometer van de Indische Oceaan in kaart. Op de eerdere kaarten van het gebied stond één punt voor meer dan vijf vierkante kilometer. De schepen konden vormen ter grootte van een voetbalveld onderscheiden. Ze brachten een onderzeese berghelling in kaart die meer dan vijf kilometer daalt, en meer dan 150 onderzeese bergen en kleinere heuvels [mh370].
+
+De gaten kunnen mensen schaden. In 2005 voer de Amerikaanse onderzeeër San Francisco tegen een onderzeese berg die niet op zijn kaarten stond [noaamap].
+
+## In kaart gebracht is niet gezien
+
+Een kaart geeft de vorm van een plek, niet wat er leeft. Daarvoor moet iemand kijken, met een camera of door een raam. In 2025 verzamelde een team onder leiding van Katy Croff Bell 43.681 gegevens van diepe duiken sinds 1958. Samen beslaan die hoogstens 3823 vierkante kilometer, ongeveer 0,001 procent van de diepzeebodem [bell]. De auteurs vergelijken dat met Rhode Island, de kleinste staat van de Verenigde Staten.
+
+De steekproef is bovendien scheef. Vijf landen voerden 97 procent van de duiken uit, en canyons en hellingen werden veel vaker bezocht dan de uitgestrekte vlaktes [bell]. Sommige bedrijven en regeringen houden hun duiken voor zichzelf, dus het werkelijke getal ligt hoger. Zelfs als het tien keer zo hoog was, zou het nog maar ongeveer 0,01 procent zijn [bellnews].
+
+Eén blik kan een wetenschap veranderen. In februari 1977 lieten geologen bij de Galapagoseilanden een camera ongeveer 2500 meter zakken om warme bronnen te zoeken. Er was geen bioloog aan boord, omdat niemand dacht dat er een nodig zou zijn. Ze vonden de bronnen, en eromheen schelpdieren, mosselen, krabben en kokerwormen, die leefden van de chemie van het water en niet van zonlicht [whoi].
+
+## De vlakte van metaalstenen
+
+Tussen Hawaï en Mexico ligt de Clarion-Clippertonzone, ongeveer zes miljoen vierkante kilometer diepe vlakte, waarvan een groot deel bezaaid is met donkere brokken metaalrijk gesteente die knollen worden genoemd. Bedrijven willen ze winnen. Biologen die in 2023 de gegevens bijeenbrachten, telden 5578 diersoorten uit de zone en schatten dat 88 tot 92 procent daarvan nog geen wetenschappelijke naam had [rabone].
+
+We weten een beetje over wat mijnbouw zou achterlaten. In 1979 reed een testmachine over de vlakte op ongeveer 4700 meter diepte. Wetenschappers keerden in 2023 terug. De sporen waren er nog. Kleine dieren in de modder waren grotendeels teruggekomen, en enkele grotere eencellige wezens waren er gaan wonen. Grotere dieren die vast op één plek leven, waren nog altijd zeer schaars [track].
+
+## Het zuurstofraadsel
+
+In 2024 meldde een team iets vreemds uit dezelfde zone. In afgesloten kamers op de bodem, in volledige duisternis, zou de zuurstof langzaam moeten dalen doordat dieren en microben die verbruiken. In plaats daarvan steeg ze, in sommige kamers binnen twee dagen tot meer dan drie keer het normale niveau. De auteurs maten tot 0,95 volt tussen punten op het oppervlak van knollen en opperden dat de stenen als batterijen kunnen werken en zeewater kunnen splitsen [dark].
+
+De bewering is omstreden. Zeewater op die manier splitsen vergt ongeveer 1,6 volt, zoals de auteurs zelf zeggen [dark]. In december 2025 betoogde een groep critici dat in de kamers gevangen lucht de stijging kon verklaren, en merkte op dat niemand de waterstof had gemeten die samen met de zuurstof zou moeten verschijnen [downes]. In 2026 vond een ander artikel geen verband tussen de knollen en de zuurstof, die ook steeg in kamers zonder knollen [webber]. En sinds april 2026 draagt de eerste studie een aantekening van haar tijdschrift: de redactie overweegt bezwaren tegen de studie en zal meer zeggen als ze klaar is [dark].
+
+Aan beide kanten van dit debat staat geld. The Metals Company, dat de knollen wil winnen, was de belangrijkste financier van de eerste studie [dark]. Verscheidene critici werken voor dat bedrijf, zoals zij zelf vermelden [downes] [webber]. Ook de beoordelaars van het artikel uit 2026 waren het niet met elkaar eens: in september hadden twee het goedgekeurd, had één voorbehoud en hadden twee het niet goedgekeurd [webber]. De instrumenten legden een stijging vast. Of de zeebodem die zuurstof maakte, is een open vraag.
+
+## Wie beslist
+
+De diepe vlakte ligt buiten de wateren van elk land, dus worden haar regels gemaakt door de Internationale Zeebodemautoriteit. In juli 2026 sloot haar raad opnieuw een zitting af zonder de regels voor mijnbouw aan te nemen, en zette de volgende gesprekken op maart 2027 [isa].
+
+Wij allemaal zijn meer van de zeebodem afhankelijk dan we merken. Kabels die erop liggen vervoeren meer dan 99 procent van de gegevens die tussen landen gaan, en ze raken 150 tot 200 keer per jaar beschadigd, meestal door vistuig en ankers [itu]. Ook tsunamiwaarschuwingen en klimaatonderzoek hebben zijn vorm nodig [noaamap].
+
+Wat met zekerheid gezegd kan worden is bescheiden. We hebben iets meer dan een kwart van de oceaanbodem gemeten en naar bijna niets ervan gekeken. Het is moeilijk te beoordelen wat een plek waard is als niemand haar heeft getekend.

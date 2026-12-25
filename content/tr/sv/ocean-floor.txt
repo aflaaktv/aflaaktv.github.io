@@ -1,0 +1,56 @@
+# 8ee706e146
+T Vad finns på den okartlagda havsbotten?
+D Mer än två tredjedelar av havsbotten har aldrig mätts i detalj. Det vi har sett av den med egna ögon skulle få plats i en liten delstat.
+C 71 % av havsbotten är fortfarande okartlagd | Seabed 2030 angav den kartlagda andelen till 28,7 % i april 2026.
+C Vi har sett ungefär 0,001 % av djuphavsbotten | Det är en uppskattning utifrån registrerade dyk. En del dyk har aldrig offentliggjorts.
+C Noduler på havsbotten bildar syre i mörkret | Instrument registrerade en ökning. Senare artiklar ifrågasätter orsaken, och tidskriften överväger invändningar mot studien.
+C Ett gruvförsök från 1979 syns fortfarande på havsbotten | Forskare återvände 2023 och hittade spåren på omkring 4 700 meters djup.
+F Länken till studien av Bell och kollegor ledde till dess pressmeddelande. Den leder nu till själva studien.
+===
+Man hör ofta att månen är bättre kartlagd än havsbotten. Det är sant i en exakt mening. Ljus och radar korsar den tomma rymden, men i havsvatten försvinner de i bästa fall inom några tiotal meter [mayer]. För att kartlägga djupet måste ett fartyg segla över det och sända ned ljud. Den här artikeln går nedåt i steg: vad som har mätts, vad som uppskattas, vad som har setts och vad ingen har avgjort än.
+
+## Att rita en botten man inte kan se
+
+Ett modernt mätfartyg sänder ut en solfjäder av ljudstrålar och tar tid på varje eko [noaamap]. Ju djupare vattnet är, desto bredare blir fläcken som en stråle täcker. Därför kräver Seabed 2030, projektet som samlar världens kartor, mindre detaljer när vattnet blir djupare: rutor på 100 meter i grundare vatten och 800 meter i de djupaste gravarna [mayer]. En ruta räknas som kartlagd när en enda lodning hamnar i den.
+
+Med det måttet var 28,7 procent av världens havsbotten kartlagd i april 2026, efter ett år som lade till nästan fem miljoner kvadratkilometer [iho]. Kvar är 71,3 procent. Den kartlagda delen motsvarar omkring 104 miljoner kvadratkilometer, mer än två tredjedelar av ytan av all torr mark [iho].
+
+Resten är långsamt arbete. År 2018 uppskattade forskarna bakom projektet att ett enda fartyg skulle behöva omkring 350 år för att bli klart med vattnet djupare än 200 meter, och ungefär 620 år till för de grunda haven [mayer]. Därför räknar de med många fartyg samtidigt, och med lodningar som företag och myndigheter redan har men aldrig har delat med sig av.
+
+## Vad satelliter kan känna
+
+Okartlagd betyder inte okänd. Ett undervattensberg har extra massa. Dess gravitation drar vatten till sig och höjer havsytan ovanför en aning, och satelliter kan mäta den bulan [swot]. Den amerikanska och franska satelliten SWOT, som sköts upp i december 2022, gör det så bra att ett års data från den visar fler detaljer än trettio års äldre mätningar [yu]. Antalet kända undervattensberg kan stiga från 44 000 till 100 000 [swot].
+
+Det är fortfarande en suddig bild, med en upplösning på omkring åtta kilometer [yu]. Sökandet efter det försvunna passagerarplanet MH370 visar vad suddig betyder. Fartyg kartlade omkring 279 000 kvadratkilometer av Indiska oceanen mellan 2014 och 2016. På de tidigare kartorna över området stod en punkt för mer än fem kvadratkilometer. Fartygen kunde urskilja former stora som en fotbollsplan. De kartlade en bergssida under vattnet som faller mer än fem kilometer, och mer än 150 undervattensberg och mindre kullar [mh370].
+
+Luckorna kan skada människor. År 2005 körde den amerikanska ubåten San Francisco på ett undervattensberg som inte fanns på dess sjökort [noaamap].
+
+## Kartlagd är inte sedd
+
+En karta ger formen på en plats, inte vad som lever där. För det måste någon titta, med kamera eller genom ett fönster. År 2025 samlade en grupp ledd av Katy Croff Bell 43 681 uppgifter om djupa dyk gjorda sedan 1958. Tillsammans täcker de som mest 3 823 kvadratkilometer, omkring 0,001 procent av djuphavsbotten [bell]. Författarna jämför det med Rhode Island, den minsta delstaten i USA.
+
+Urvalet är också skevt. Fem länder stod för 97 procent av dyken, och raviner och sluttningar besöktes långt oftare än de vida slätterna [bell]. En del företag och regeringar håller sina dyk för sig själva, så den verkliga siffran är högre. Även om den vore tio gånger högre skulle det fortfarande bara vara omkring 0,01 procent [bellnews].
+
+En enda blick kan förändra en vetenskap. I februari 1977 sänkte geologer ned en kamera omkring 2 500 meter nära Galápagosöarna för att leta efter varma källor. Det fanns ingen biolog ombord, för ingen kunde tänka sig att en skulle behövas. De hittade källorna, och runt dem musslor, blåmusslor, krabbor och rörmaskar som levde på vattnets kemi och inte på solljus [whoi].
+
+## Slätten av metallstenar
+
+Mellan Hawaii och Mexiko ligger Clarion-Clippertonzonen, omkring sex miljoner kvadratkilometer djup slätt, till stor del beströdd med mörka klumpar av metallrik sten som kallas noduler. Företag vill bryta dem. Biologer som sammanställde uppgifterna 2023 räknade 5 578 djurarter från zonen och uppskattade att 88 till 92 procent av dem ännu inte hade något vetenskapligt namn [rabone].
+
+Vi vet en del om vad gruvdrift skulle lämna efter sig. År 1979 körde en testmaskin över slätten på omkring 4 700 meters djup. Forskare återvände 2023. Spåren fanns kvar. Små djur i leran hade i stort sett kommit tillbaka, och några större encelliga organismer hade flyttat in. Större djur som lever fast på ett ställe var fortfarande mycket sällsynta [track].
+
+## Syregåtan
+
+År 2024 rapporterade en grupp något märkligt från samma zon. I förslutna kammare som ställts på botten, i totalt mörker, borde syret långsamt sjunka när djur och mikrober använder det. I stället steg det, i några kammare till mer än tre gånger den normala nivån inom två dagar. Författarna mätte upp till 0,95 volt mellan punkter på nodulernas yta och föreslog att stenarna kan fungera som batterier och spjälka havsvatten [dark].
+
+Påståendet är omstritt. Att spjälka havsvatten på det sättet kräver omkring 1,6 volt, som författarna själva säger [dark]. I december 2025 hävdade en grupp kritiker att luft som fångats i kamrarna kunde förklara ökningen, och påpekade att ingen hade mätt den vätgas som borde uppträda tillsammans med syret [downes]. År 2026 fann en annan artikel inget samband mellan nodulerna och syret, som också steg i kammare utan noduler [webber]. Och sedan april 2026 bär den första studien en anmärkning från sin tidskrift: redaktörerna överväger invändningar mot den och kommer att säga mer när de är klara [dark].
+
+Det finns pengar på båda sidor i den här tvisten. The Metals Company, som vill bryta nodulerna, var den främsta finansiären av den första studien [dark]. Flera av kritikerna arbetar för företaget, vilket de själva uppger [downes] [webber]. Granskarna av artikeln från 2026 var inte heller överens: i september hade två godkänt den, en hade förbehåll och två hade inte godkänt den [webber]. Instrumenten registrerade en ökning. Om havsbotten bildade det syret är en öppen fråga.
+
+## Vilka som bestämmer
+
+Den djupa slätten ligger utanför alla länders vatten, så dess regler skrivs av Internationella havsbottenmyndigheten. I juli 2026 avslutade dess råd återigen en session utan att anta reglerna för gruvdrift, och lade nästa samtal i mars 2027 [isa].
+
+Vi andra är mer beroende av havsbotten än vi märker. Kablar som ligger på den bär över 99 procent av de data som går mellan länder, och de skadas 150 till 200 gånger om året, mest av fiskeredskap och ankare [itu]. Tsunamivarningar och klimatstudier behöver också dess form [noaamap].
+
+Det som kan sägas med säkerhet är blygsamt. Vi har mätt lite mer än en fjärdedel av havsbotten och tittat på nästan ingenting av den. Det är svårt att bedöma vad en plats är värd när ingen har ritat den.

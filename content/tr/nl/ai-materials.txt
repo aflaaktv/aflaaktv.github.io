@@ -1,0 +1,60 @@
+# ddd4cb295f
+T AI voorspelde miljoenen materialen. Kunnen we ze maken?
+D Een computer kan in seconden een kristal voorstellen. De echte proef begint wanneer het een poeder in een schaaltje moet worden.
+C AI voorspelde 2,2 miljoen nieuwe kristalstructuren | Dat is het gerapporteerde resultaat van het artikel in Nature, en de gegevens zijn openbaar.
+C Elk kristal dat AI voorspelde kan gemaakt worden | Berekende stabiliteit is geen recept. Slechts een klein deel is gemaakt.
+C Een robotlab maakte 41 nieuwe materialen in 17 dagen | Dat is het aantal uit het eerste artikel. Na de correctie zijn het er 36 van 57 doelen, nieuw voor het systeem en niet altijd voor de wetenschap.
+C AI kan een materiaal met een gekozen eigenschap ontwerpen | Het is in het lab aangetoond voor één materiaal, binnen 20% van het doel.
+F We schreven dat GNoME leerde van 48.000 stabiele kristallen. Dat is het aantal dat ervóór bekend was; het systeem leerde van een grotere databank van materialen.
+===
+Elke sprong in de technologie heeft op een materiaal gewacht: brons, staal, silicium, de lithiumverbindingen in een batterij. Nieuwe vinden ging vroeger langzaam, een kwestie van proberen, fouten maken en geluk. In november 2023 verschenen twee artikelen naast elkaar in Nature die suggereerden dat het zoeken veel sneller zou kunnen gaan. Dit artikel volgt die belofte van een lijst op een computer tot een poeder in een schaaltje, en zegt wat ervan overbleef nadat anderen het hadden nagekeken.
+
+## Waarom een materiaal zo lang duurt
+
+De batterij in de telefoon is een van de succesverhalen, en toch kostte die twee decennia. Stanley Whittingham bouwde in de jaren zeventig een lithiumbatterij die werkte maar te explosief was om te verkopen. In 1980 toonde John Goodenough aan dat een kobaltoxide ongeveer vier volt kon leveren. In 1985 maakte Akira Yoshino de eerste versie die geschikt was voor de markt, en zulke batterijen lagen in 1991 in de winkels [nobel]. De juiste verbinding was maar één stap. Ze moest worden gevonden, gemaakt, getemd, op grote schaal geproduceerd en betaald.
+
+Het meeste daarvan kan een computer niet. Wat hij wel kan, is voorstellen waar je moet zoeken.
+
+## De lijst
+
+Vóór het werk van Google DeepMind waren er ongeveer 48.000 kristallen bekend die volgens berekeningen stabiel zijn. Het systeem van DeepMind, GNoME, begon met een openbare databank van materialen en leerde daarna in rondes van zichzelf: structuren voorstellen, ze controleren met de vergelijkingen van de kwantumfysica, leren van de fouten, opnieuw voorstellen. Het eindigde met 2,2 miljoen structuren die er stabieler uitzagen dan wat al bekend was. Ongeveer 380.000 daarvan vormen de uiteindelijke lijst van de stabielste [gnome].
+
+Daaronder zijn zo'n 52.000 gelaagde kristallen, een familie waartoe grafiet en zijn verwanten behoren. Andere laboratoria hadden 736 van de structuren onafhankelijk gemaakt [gnome] [deepmind]. Dat is een goed teken voor de methode. Het is ook een klein deel van het geheel.
+
+'Stabiel' vraagt hier om voorzichtigheid. Het betekent dat een kristal bij het absolute nulpunt niet in iets anders uiteen zou moeten vallen, in een berekening. Het zegt niet hoe je het maakt, of het in lucht blijft bestaan, of dat het ergens nuttig voor is.
+
+## Wat chemici in de lijst vonden
+
+In 2024 namen twee ervaren materiaalchemici, Anthony Cheetham en Ram Seshadri, de gepubliceerde lijst door en lazen ze een steekproef van 250 vermeldingen nauwkeurig. Meer dan 18.000 vermeldingen bevatten promethium, actinium of protactinium, radioactieve elementen die zo schaars zijn dat niemand er iets van zou bouwen. Andere zetten twee verwante metalen in een net patroon waar de natuur ze willekeurig zou mengen. Ze hadden nog geen opvallend nieuwe verbinding gevonden, en omdat voor geen enkele vermelding een toepassing was aangetoond, spraken ze liever van voorgestelde verbindingen dan van materialen [cheetham].
+
+Ze wezen de methode niet af. Ze noemden de voorgestelde samenstellingen geloofwaardig en vroegen om er meer chemische kennis in te bouwen [cheetham].
+
+## Vragen om een eigenschap
+
+GNoME filtert. MatterGen, van Microsoft, begint aan de andere kant: beschrijf de eigenschap die je wilt, en het tekent een structuur die erbij past. Het leerde van ongeveer 608.000 stabiele materialen. Het begint met willekeurig verspreide atomen en verplaatst die stap voor stap naar een kristal [msr].
+
+Eén ontwerp werd gemaakt in een laboratorium in Shenzhen. Het model was gevraagd om een materiaal dat samenpersen weerstaat met een waarde van 200 gigapascal. De gemeten waarde was 169, binnen 20 procent van het doel [mattergen] [msr]. In het echte monster hadden de tantaal- en chroomatomen willekeurig van plaats gewisseld, wat het ontwerp niet liet zien [msr].
+
+Die vermenging doet ertoe. In 2026 betoogde een artikel in Materials Horizons dat het model 'verbindingen uit de trainingsdataset voorspelt', zoals de titel zegt [juelsholt]. Als dat klopt, laat de proef zien dat het model een passend materiaal kan vinden. Ze laat niet zien dat het er een heeft uitgevonden. Hoe dan ook is één monster een begin en geen statistiek.
+
+## Het robotlaboratorium en zijn correctie
+
+In Berkeley liet het A-Lab software en robots 17 dagen samenwerken. De software had geleerd van meer dan 30.000 gepubliceerde recepten. Ze koos de poeders, robots mengden die en brachten ze naar de ovens, röntgenstralen lieten zien wat er was ontstaan, en als een recept mislukte, stelde de software een ander voor [alab]. Het eerste artikel telde 41 nieuwe verbindingen op 58 pogingen.
+
+Andere chemici lazen de röntgenpatronen opnieuw. In maart 2024 concludeerde een groep uit Princeton en Londen dat geen van de producten nieuw was. Ongeveer twee derde, schreven ze, was waarschijnlijk een bekende verbinding waarin de metalen willekeurig zijn gemengd [leeman].
+
+De auteurs namen daarna elk patroon met de hand door. Hun correctie, gepubliceerd in januari 2026, zegt dat 36 van de 40 gemelde successen standhielden, dat vier niet met röntgenstralen alleen konden worden bevestigd, en dat er nog één per ongeluk in de trainingsgegevens had gezeten. Ze maakten ook duidelijk dat 'nieuw' nieuw voor het systeem betekende, niet altijd nieuw voor de wetenschap [correction]. Het gecorrigeerde cijfer is 36 van 57 [alab].
+
+Wij vinden dit het beste deel van het verhaal. De bewering kromp, in het openbaar, omdat mensen haar controleerden.
+
+## Een kleinere bewering die standhield
+
+Een stillere soort voorspelling stelt één smalle vraag en toetst die dan. Een team onder leiding van Cornell bouwde een model op basis van gegevens over meer dan 4000 supergeleiders, materialen die stroom zonder verlies geleiden als ze koud genoeg zijn. Het leerde schatten bij welke temperatuur het verlies verdwijnt. Voor een verbinding van platina, lood en bismut zei het 2,93 graden boven het absolute nulpunt. Hun collega's in Princeton maakten die en maten 2,98 [lesser].
+
+Niemand zal er een stad mee bedraden, want het moet kouder blijven dan min 270 graden Celsius. Maar het getal zat er dichtbij, het model liet zien welke aanwijzing het had gebruikt, en het kristal was echt. Zo ziet een gecontroleerde voorspelling eruit.
+
+## Wat te verwachten
+
+Tussen een voorspelling en een product staan synthese, schaal, kosten en veiligheid. Voor de lithiumbatterij duurde die weg van de jaren zeventig tot 1991, en veel materialen halen het einde nooit.
+
+Wat veranderd is, is het begin van de rij. Wetenschappers kunnen nu beginnen met een lange lijst goede gissingen, en robots kunnen er dag en nacht een aantal uitproberen. Het trage deel is verschoven van het vinden van kandidaten naar het maken ervan, en naar het eerlijk lezen van wat er uit de oven kwam. Welke ervan ooit in een telefoon belandt, weet nog niemand.

@@ -1,0 +1,56 @@
+# 8ee706e146
+T Hvad ligger der på den ukortlagte havbund?
+D Mere end to tredjedele af havbunden er aldrig målt i detaljer. Det, vi har set af den med egne øjne, kunne være i en lille delstat.
+C 71 % af havbunden er stadig ikke kortlagt | Seabed 2030 opgjorde den kortlagte andel til 28,7 % i april 2026.
+C Vi har set omkring 0,001 % af dybhavsbunden | Det er et skøn ud fra registrerede dyk. Nogle dyk blev aldrig offentliggjort.
+C Noduler på havbunden laver ilt i mørket | Instrumenter registrerede en stigning. Senere artikler bestrider årsagen, og tidsskriftet overvejer indvendinger mod studiet.
+C En mineprøve fra 1979 kan stadig ses på havbunden | Forskere vendte tilbage i 2023 og fandt sporene på omkring 4.700 meters dybde.
+F Linket til studiet af Bell og kolleger førte til pressemeddelelsen. Det fører nu til selve studiet.
+===
+Vi hører ofte, at Månen er bedre kortlagt end havbunden. Det er sandt i én præcis forstand. Lys og radar krydser det tomme rum, men i havvand svinder de i bedste fald inden for nogle få snese meter [mayer]. For at kortlægge dybet må et skib sejle hen over det og sende lyd ned. Denne artikel går ned trin for trin: hvad der er målt, hvad der er anslået, hvad der er set, og hvad ingen har afgjort endnu.
+
+## At tegne en bund, man ikke kan se
+
+Et moderne opmålingsskib udsender en vifte af lydstråler og tager tid på hvert ekko [noaamap]. Jo dybere vandet er, jo bredere er den plet, som én stråle dækker. Derfor kræver Seabed 2030, projektet der samler verdens kort, færre detaljer, når vandet bliver dybere: felter på 100 meter i lavere vand og 800 meter i de dybeste grave [mayer]. Et felt tæller som kortlagt, når en enkelt dybdemåling falder i det.
+
+Efter det mål var 28,7 procent af verdens havbund kortlagt i april 2026 efter et år, der lagde næsten fem millioner kvadratkilometer til [iho]. Så mangler 71,3 procent. Den kortlagte del svarer til omkring 104 millioner kvadratkilometer, mere end to tredjedele af arealet af alt tørt land [iho].
+
+Resten er langsomt arbejde. I 2018 anslog forskerne bag projektet, at et enkelt skib ville skulle bruge omkring 350 år på at gøre vandet dybere end 200 meter færdigt og omkring 620 mere på de lave have [mayer]. Derfor regner de med mange skibe på én gang og med dybdemålinger, som firmaer og myndigheder allerede har, men aldrig har delt.
+
+## Hvad satellitter kan mærke
+
+Ukortlagt betyder ikke ukendt. Et undersøisk bjerg har ekstra masse. Dets tyngdekraft trækker vand til sig og hæver havoverfladen over det en lille smule, og satellitter kan måle den bule [swot]. Den amerikanske og franske satellit SWOT, som blev opsendt i december 2022, gør det så godt, at ét års data fra den viser flere detaljer end tredive års ældre målinger [yu]. Antallet af kendte undersøiske bjerge kan stige fra 44.000 til 100.000 [swot].
+
+Det er stadig et sløret billede med en opløsning på omkring otte kilometer [yu]. Eftersøgningen af det forsvundne passagerfly MH370 viser, hvad sløret betyder. Skibe kortlagde omkring 279.000 kvadratkilometer af Det Indiske Ocean mellem 2014 og 2016. På de tidligere kort over området stod ét punkt for mere end fem kvadratkilometer. Skibene kunne skelne former på størrelse med en fodboldbane. De kortlagde en undersøisk bjergside, der falder mere end fem kilometer, og mere end 150 undersøiske bjerge og mindre bakker [mh370].
+
+Hullerne kan skade mennesker. I 2005 sejlede den amerikanske ubåd San Francisco ind i et undersøisk bjerg, der ikke stod på dens kort [noaamap].
+
+## Kortlagt er ikke set
+
+Et kort viser et steds form, ikke hvad der lever der. Til det må nogen kigge efter, med et kamera eller gennem et vindue. I 2025 samlede et hold ledet af Katy Croff Bell 43.681 optegnelser over dybe dyk foretaget siden 1958. Tilsammen dækker de højst 3.823 kvadratkilometer, omkring 0,001 procent af dybhavsbunden [bell]. Forfatterne sammenligner det med Rhode Island, den mindste delstat i USA.
+
+Udvalget er også skævt. Fem lande stod for 97 procent af dykkene, og kløfter og skråninger blev besøgt langt oftere end de vide sletter [bell]. Nogle firmaer og regeringer holder deres dyk for sig selv, så det virkelige tal er højere. Selv hvis det var ti gange højere, ville det stadig kun være omkring 0,01 procent [bellnews].
+
+Ét blik kan ændre en videnskab. I februar 1977 sænkede geologer et kamera omkring 2.500 meter ned nær Galápagosøerne for at lede efter varme kilder. Der var ingen biolog om bord, for ingen forestillede sig, at der ville blive brug for en. De fandt kilderne og omkring dem muslinger, blåmuslinger, krabber og rørorme, der levede af vandets kemi og ikke af sollys [whoi].
+
+## Sletten med metalsten
+
+Mellem Hawaii og Mexico ligger Clarion-Clipperton-zonen, omkring seks millioner kvadratkilometer dyb slette, og meget af den er overstrøet med mørke klumper af metalrig sten, der kaldes noduler. Firmaer vil udvinde dem. Biologer, der samlede optegnelserne i 2023, talte 5.578 dyrearter fra zonen og anslog, at 88 til 92 procent af dem endnu ikke havde et videnskabeligt navn [rabone].
+
+Vi ved lidt om, hvad minedrift ville efterlade. I 1979 kørte en testmaskine hen over sletten på omkring 4.700 meters dybde. Forskere vendte tilbage i 2023. Sporene var der stadig. Små dyr i mudderet var stort set vendt tilbage, og nogle større encellede organismer var flyttet ind. Større dyr, der lever fast på ét sted, var stadig meget sjældne [track].
+
+## Iltgåden
+
+I 2024 berettede et hold om noget mærkeligt fra den samme zone. I lukkede kamre, der var sat på bunden i fuldstændigt mørke, burde ilten langsomt falde, efterhånden som dyr og mikrober brugte den. I stedet steg den, i nogle kamre til mere end tre gange det normale niveau inden for to dage. Forfatterne målte op til 0,95 volt mellem punkter på nodulernes overflade og foreslog, at stenene kan virke som batterier og spalte havvand [dark].
+
+Påstanden er omstridt. At spalte havvand på den måde kræver omkring 1,6 volt, som forfatterne selv siger [dark]. I december 2025 hævdede en gruppe kritikere, at luft fanget i kamrene kunne forklare stigningen, og bemærkede, at ingen havde målt den brint, der burde optræde sammen med ilten [downes]. I 2026 fandt en anden artikel ingen sammenhæng mellem nodulerne og ilten, som også steg i kamre uden noduler [webber]. Og siden april 2026 bærer det første studie en note fra sit tidsskrift: Redaktørerne overvejer indvendinger mod det og vil sige mere, når de er færdige [dark].
+
+Der står penge på begge sider af striden. The Metals Company, som vil udvinde nodulerne, var hovedfinansier af det første studie [dark]. Flere af kritikerne arbejder for firmaet, som de selv oplyser [downes] [webber]. Bedømmerne af artiklen fra 2026 var heller ikke enige med hinanden: I september havde to godkendt den, én havde forbehold, og to havde ikke godkendt den [webber]. Instrumenterne registrerede en stigning. Om havbunden lavede den ilt, er et åbent spørgsmål.
+
+## Hvem der bestemmer
+
+Den dybe slette ligger uden for alle landes farvande, så dens regler laves af Den Internationale Havbundsmyndighed. I juli 2026 afsluttede dens råd igen en samling uden at vedtage reglerne for minedrift og satte de næste drøftelser til marts 2027 [isa].
+
+Vi andre er mere afhængige af havbunden, end vi lægger mærke til. Kabler, der ligger på den, bærer over 99 procent af de data, der passerer mellem lande, og de beskadiges 150 til 200 gange om året, mest af fiskeredskaber og ankre [itu]. Tsunamivarsler og klimastudier har også brug for dens form [noaamap].
+
+Det, der kan siges med sikkerhed, er beskedent. Vi har målt lidt mere end en fjerdedel af havbunden og kigget på næsten intet af den. Det er svært at bedømme, hvad et sted er værd, når ingen har tegnet det.
