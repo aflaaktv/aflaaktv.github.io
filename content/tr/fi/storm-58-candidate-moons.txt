@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Kolme mahdollista kuuta kulkee nuoren planeetan editse Orionissa
+D Yhtäkään kuuta ei ole vielä vahvistettu aurinkokuntamme ulkopuolelta. Webb on ehkä nähnyt kolme kerralla, ja ryhmä itse pyytää kärsivällisyyttä.
+K Webb kirjasi neljä pientä himmenemistä STORM 58:n valossa
+K Artikkeli on julkaistu vertaisarvioinnin jälkeen
+K Tekijät eivät löytäneet laitteesta vikaa
+U Johtuvatko himmenemiset kuista vai pölystä
+U Ehdokkaiden todellinen massa
+U Leijuuko STORM 58 vapaana vai kiertääkö se tähteä
+===
+Keskellä Orionin sumua leijuu STORM 58 -niminen kohde, noin kahdeksan kertaa Jupiteria raskaampi ja suunnilleen miljoona vuotta vanha. James Webb -avaruusteleskooppi tarkkaili sen ympäristöä 36 tuntia ja otti noin 2 000 infrapunakuvaa. Sinä aikana kohde himmeni neljästi, aivan vähän [cfa].
+
+Andrew Vanderburg työtovereineen arvelee, että kuita on voinut kulkea sen editse. Heidän artikkelinsa The Astrophysical Journal Letters -lehdessä kuvaa kolme ehdokasta, joiden todennäköiset kiertoajat ovat alle vuorokaudesta muutamaan vuorokauteen [paper].
+
+## Suuria, mutta ehkä eivät raskaita
+
+Himmenemiset viittaavat kohteisiin, jotka ovat useita kertoja Maata leveämpiä. Se ei tee niistä jättiläisiä. Tässä iässä pienellä maailmalla voi vielä olla pullistunut vetyvaippa, joten niiden massa voi olla lähellä Maan massaa [cfa]. Jos ne ovat todellisia, STORM 58 voi muistuttaa Jupiteria sen ensi päivinä, kun sen neljä suurta kuuta syntyivät [paper].
+
+## Miksi ”ehdokas” on oikea sana
+
+Tähtitieteilijät haluavat nähdä saman kohteen ainakin kolme ylikulkua. Nopeimmalla ehdokkaalla niitä on kaksi. Kahdella muulla on yksi kummallakin. Editse kulkevat pölypaakut voivat jäljitellä ilmiötä, ja aiemmat väitteet kaukaisten planeettojen kuista ovat romahtaneet [cfa].
+
+Ryhmä etsi muuta selitystä viisi kuukautta eikä löytänyt sellaista. Eric Agol, tähtitieteilijä, joka ei ollut mukana, sanoo, että ylikulkuja tarvitaan lisää [cfa]. Tutkijat pyytävät lisää aikaa Webbille. Lähes 6 500 vahvistetusta planeetasta Auringon tuolla puolen yhdelläkään ei ole vielä vahvistettua kuuta.

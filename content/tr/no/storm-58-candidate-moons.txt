@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Tre mulige måner passerer foran en ung planet i Orion
+D Ingen måne er noen gang bekreftet utenfor vårt solsystem. Webb kan ha sett tre på én gang, og laget selv ber om tålmodighet.
+K Webb registrerte fire små fall i lyset fra STORM 58
+K Artikkelen er publisert etter fagfellevurdering
+K Forfatterne fant ingen feil ved instrumentet
+U Om lysfallene skyldes måner eller støv
+U Kandidatenes virkelige masse
+U Om STORM 58 svever fritt eller går i bane rundt en stjerne
+===
+Midt i Oriontåken svever et objekt som heter STORM 58, omtrent åtte ganger så tungt som Jupiter og rundt en million år gammelt. James Webb-romteleskopet fulgte nabolaget i 36 timer og tok rundt 2000 infrarøde bilder. I den tiden ble objektet svakere fire ganger, bare så vidt [cfa].
+
+Andrew Vanderburg og kollegene hans tror at måner kan ha passert foran det. Artikkelen deres i The Astrophysical Journal Letters beskriver tre kandidater, med sannsynlige omløpstider fra under et døgn til noen få døgn [paper].
+
+## Store, men kanskje ikke tunge
+
+Lysfallene tyder på objekter som er flere ganger bredere enn Jorden. Det gjør dem ikke til kjemper. Så tidlig i livet kan en liten verden fortsatt ha en oppblåst kappe av hydrogen, så massen kan ligge nær Jordens [cfa]. Hvis de er virkelige, kan STORM 58 ligne Jupiter i sine første dager, da de fire store månene ble dannet [paper].
+
+## Hvorfor «kandidat» er riktig ord
+
+Astronomer vil helst se minst tre passeringer av samme objekt. Den raskeste kandidaten har to. De to andre har én hver. Støvklumper som krysser foran, kan etterligne effekten, og tidligere påstander om måner rundt fjerne planeter har falt sammen [cfa].
+
+Laget brukte fem måneder på å lete etter en annen forklaring og fant ingen. Eric Agol, en astronom som ikke var med, sier at det trengs flere passeringer [cfa]. Forskerne ber om mer tid med Webb. Av nesten 6500 bekreftede planeter utenfor solsystemet har ikke én ennå en bekreftet måne.

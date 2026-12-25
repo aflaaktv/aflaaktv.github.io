@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Trois lunes possibles passent devant une jeune planète dans Orion
+D Aucune lune n’a jamais été confirmée hors de notre système solaire. Webb en a peut-être vu trois d’un coup, et sa propre équipe demande de la patience.
+K Webb a enregistré quatre petites baisses dans la lumière de STORM 58
+K L’article a été publié après évaluation par les pairs
+K Les auteurs n’ont trouvé aucun défaut dans l’instrument
+U Si les baisses viennent de lunes ou de poussière
+U La masse réelle des candidates
+U Si STORM 58 flotte librement ou tourne autour d’une étoile
+===
+Au milieu de la nébuleuse d’Orion flotte un objet nommé STORM 58, environ huit fois plus lourd que Jupiter et vieux d’à peu près un million d’années. Le télescope spatial James Webb a observé son voisinage pendant 36 heures et pris environ 2 000 images infrarouges. Pendant ce temps, l’objet a faibli quatre fois, très légèrement [cfa].
+
+Andrew Vanderburg et ses collègues pensent que des lunes ont pu passer devant lui. Leur article dans The Astrophysical Journal Letters décrit trois candidates, avec des périodes probables allant de moins d’un jour à quelques jours [paper].
+
+## Grandes, mais peut-être pas lourdes
+
+Les baisses suggèrent des objets plusieurs fois plus larges que la Terre. Cela n’en fait pas des géantes. À cet âge, un petit monde peut encore porter un manteau d’hydrogène gonflé, si bien que leur masse pourrait être proche de celle de la Terre [cfa]. Si elles sont réelles, STORM 58 pourrait ressembler à Jupiter à ses débuts, quand ses quatre grandes lunes se formaient [paper].
+
+## Pourquoi « candidate » est le mot juste
+
+Les astronomes aiment voir au moins trois passages du même objet. La candidate la plus rapide en a deux. Les deux autres en ont un chacune. Des amas de poussière passant devant pourraient imiter l’effet, et des annonces antérieures de lunes autour de planètes lointaines se sont effondrées [cfa].
+
+L’équipe a passé cinq mois à chercher une autre explication et n’en a pas trouvé. Eric Agol, un astronome qui n’a pas participé, dit qu’il faut davantage de passages [cfa]. Les chercheurs demandent plus de temps avec Webb. Sur près de 6 500 planètes confirmées au-delà du Soleil, pas une seule n’a encore de lune confirmée.

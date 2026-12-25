@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Tre möjliga månar passerar framför en ung planet i Orion
+D Ingen måne har någonsin bekräftats utanför vårt solsystem. Webb kan ha sett tre på en gång, och gruppen själv ber om tålamod.
+K Webb registrerade fyra små nedgångar i ljuset från STORM 58
+K Artikeln har publicerats efter sakkunniggranskning
+K Författarna hittade inget fel på instrumentet
+U Om nedgångarna beror på månar eller damm
+U Kandidaternas verkliga massa
+U Om STORM 58 svävar fritt eller kretsar kring en stjärna
+===
+Mitt i Orionnebulosan svävar ett objekt som heter STORM 58, omkring åtta gånger så tungt som Jupiter och ungefär en miljon år gammalt. Rymdteleskopet James Webb bevakade dess grannskap i 36 timmar och tog omkring 2 000 infraröda bilder. Under den tiden försvagades objektet fyra gånger, mycket lite [cfa].
+
+Andrew Vanderburg och hans kolleger tror att månar kan ha passerat framför det. Deras artikel i The Astrophysical Journal Letters beskriver tre kandidater, med troliga omloppstider från under ett dygn till några dygn [paper].
+
+## Stora, men kanske inte tunga
+
+Nedgångarna tyder på objekt som är flera gånger bredare än jorden. Det gör dem inte till jättar. Så tidigt i livet kan en liten värld fortfarande bära en uppblåst mantel av väte, så deras massa kan ligga nära jordens [cfa]. Om de är verkliga kan STORM 58 likna Jupiter under dess första dagar, när dess fyra stora månar bildades [paper].
+
+## Varför ”kandidat” är rätt ord
+
+Astronomer vill helst se minst tre passager av samma objekt. Den snabbaste kandidaten har två. De andra två har en var. Dammklumpar som korsar framför kan efterlikna effekten, och tidigare påståenden om månar kring avlägsna planeter har fallit samman [cfa].
+
+Gruppen ägnade fem månader åt att leta efter en annan förklaring och hittade ingen. Eric Agol, en astronom som inte var inblandad, säger att fler passager behövs [cfa]. Forskarna ber om mer tid med Webb. Av nästan 6 500 bekräftade planeter bortom solen har ännu ingen en bekräftad måne.

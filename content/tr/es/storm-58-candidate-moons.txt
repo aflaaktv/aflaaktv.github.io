@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Tres posibles lunas cruzan por delante de un planeta joven en Orión
+D Nunca se ha confirmado una luna fuera de nuestro sistema solar. Webb puede haber visto tres a la vez, y su propio equipo pide paciencia.
+K Webb registró cuatro pequeñas caídas en la luz de STORM 58
+K El artículo se ha publicado tras una revisión por pares
+K Los autores no encontraron ningún fallo en el instrumento
+U Si las caídas se deben a lunas o a polvo
+U La masa real de las candidatas
+U Si STORM 58 flota libre u orbita una estrella
+===
+En medio de la nebulosa de Orión flota un objeto llamado STORM 58, unas ocho veces más pesado que Júpiter y con cerca de un millón de años. El telescopio espacial James Webb vigiló sus alrededores durante 36 horas y tomó unas 2000 imágenes infrarrojas. En ese tiempo el objeto se atenuó cuatro veces, muy ligeramente [cfa].
+
+Andrew Vanderburg y sus colegas creen que pudieron pasar lunas por delante. Su artículo en The Astrophysical Journal Letters describe tres candidatas, con órbitas probables de entre menos de un día y unos pocos días [paper].
+
+## Grandes, pero quizá no pesadas
+
+Las caídas apuntan a objetos varias veces más anchos que la Tierra. Eso no las convierte en gigantes. A esta edad un mundo pequeño aún puede llevar un manto hinchado de hidrógeno, así que su masa puede ser cercana a la de la Tierra [cfa]. Si son reales, STORM 58 podría parecerse a Júpiter en sus primeros días, cuando se formaban sus cuatro lunas grandes [paper].
+
+## Por qué «candidata» es la palabra justa
+
+A los astrónomos les gusta ver al menos tres pasos del mismo objeto. La candidata más rápida tiene dos. Las otras dos tienen uno cada una. Cúmulos de polvo que cruzan por delante podrían imitar el efecto, y anuncios anteriores de lunas alrededor de planetas lejanos se han venido abajo [cfa].
+
+El equipo pasó cinco meses buscando otra explicación y no la encontró. Eric Agol, un astrónomo que no participó, dice que hacen falta más pasos [cfa]. Los investigadores piden más tiempo con Webb. De los casi 6500 planetas confirmados más allá del Sol, ni uno tiene todavía una luna confirmada.
