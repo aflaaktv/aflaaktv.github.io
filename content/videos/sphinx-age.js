@@ -94,5 +94,9 @@ Five theories, and none of them brings an object, a layer or a text from an earl
     dobecki: ['study', 'Dobecki T. L., Schoch R. M. (1992). Seismic investigations in the vicinity of the Great Sphinx of Giza, Egypt. Geoarchaeology 7(6).', 'https://doi.org/10.1002/gea.3340070603'],
     harrell: ['expert', 'Harrell J. A. Comments on the geological evidence for the Sphinx’s age. Hall of Maat.', 'https://hallofmaat.com/?p=435'],
     krupp: ['expert', 'Krupp E. C. Pyramid marketing schemes. Hall of Maat (from Sky & Telescope).', 'https://www.hallofmaat.com/orioncorrelation/pyramid-marketing-schemes'],
+    stadelmann: ['study', 'Stadelmann R. (2000). The Great Sphinx of Giza. In: Egyptology at the Dawn of the Twenty-first Century, vol. 1, 464–469. Giza Project, Harvard University.', 'https://giza.fas.harvard.edu/pubdocs/985/full/'],
+    dobrev: ['press', 'Novinite (13 December 2004). On Vassil Dobrev’s proposal that Djedefre made the Sphinx.', 'https://www.novinite.com/articles/42564/Bulgarian+Solves+the+Sphinx+Riddle'],
+    temple: ['book', 'Temple R., Temple O. (2009). The Sphinx Mystery: The Forgotten Origins of the Sanctuary of Anubis. Inner Traditions. The theory of the head, by its authors.', 'https://www.simonandschuster.com/books/The-Sphinx-Mystery/Robert-Temple/9781594772719'],
+    genesis: ['book', 'Bauval R., Hancock G. (1997). Keeper of Genesis. Arrow. The theory of the stars, by its authors.', 'https://www.penguin.co.uk/books/356538/keeper-of-genesis-by-bauval-and-hancock/9780099416364'],
   },
 };

@@ -137,5 +137,6 @@ What can be said with confidence is modest. We have measured a little more than 
     seabed: ['agency', 'The Nippon Foundation-GEBCO Seabed 2030 Project.', 'https://seabed2030.org'],
     noaa: ['agency', 'NOAA Ocean Exploration.', 'https://oceanexplorer.noaa.gov'],
     census: ['agency', 'Ocean Census.', 'https://oceancensus.org'],
+    press: ['agency', 'Ocean Census (19 May 2026). Press release: scientists discover over 1,100 new marine species in landmark Ocean Census.', 'https://oceancensus.org/press-release-scientists-discover-over-1100-new-marine-species-in-landmark-ocean-census/'],
   },
 };

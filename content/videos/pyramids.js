@@ -103,7 +103,11 @@ The idea that the blocks were cast like concrete has been studied and answered b
     void: ['study', 'Morishima K. et al. (2017). Discovery of a big void in Khufu’s Pyramid by observation of cosmic-ray muons. Nature.', 'https://doi.org/10.1038/nature24647'],
     corridor: ['study', 'Procureur S. et al. (2023). Precise characterization of a corridor-shaped structure in Khufu’s Pyramid. Nature Communications.', 'https://doi.org/10.1038/s41467-023-36351-0'],
     retraction: ['press', 'Retraction Watch (31 August 2026). Journal retracts paper claiming network of corridors inside the Great Pyramid.', 'https://retractionwatch.com/2026/08/31/retraction-corridors-inside-great-pyramid-giza/'],
-    concrete: ['study', 'Folk R. L., Campbell D. H. (1992) and Harrell J. A., Penrod B. E. (1993), Journal of Geological Education: replies to the cast-stone theory.', null],
+    concrete: ['study', 'Folk R. L., Campbell D. H. (1992). Are the pyramids of Egypt built of poured concrete blocks? Journal of Geological Education 40(1), 25–34.', 'https://doi.org/10.5408/0022-1368-40.1.25'],
     krupp: ['expert', 'Krupp E. C. Pyramid marketing schemes. Hall of Maat (from Sky & Telescope).', 'https://www.hallofmaat.com/orioncorrelation/pyramid-marketing-schemes'],
+    notice: ['study', 'Remote Sensing (10 August 2026). Retraction notice for Biondi F., Malanga C. (2022), Synthetic aperture radar Doppler tomography … of the Great Pyramid of Giza. Remote Sensing 18(16), 2679.', 'https://doi.org/10.3390/rs18162679'],
+    town: ['agency', 'Ancient Egypt Research Associates. The Lost City of the Pyramids (Heit el-Ghurab), the workers’ town at Giza.', 'https://www.aeraweb.org/lost-city/'],
+    lauer: ['study', 'Harrell J. A., Penrod B. E. (1993). The Great Pyramid debate: evidence from the Lauer sample. Journal of Geological Education 41(4), 358–363.', 'https://doi.org/10.5408/0022-1368-41.4.358'],
+    stocks: ['book', 'Stocks D. A. (2nd edition, 2023). Experiments in Egyptian Archaeology: Stoneworking Technology in Ancient Egypt. Routledge.', 'https://www.routledge.com/Experiments-in-Egyptian-Archaeology-Stoneworking-Technology-in-Ancient/Stocks/p/book/9781032217574'],
   },
 };
