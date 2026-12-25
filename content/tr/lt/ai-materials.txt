@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Dirbtinis intelektas numatė milijonus medžiagų. Ar galime jas pagaminti?
+D Kompiuteris gali pasiūlyti kristalą per kelias sekundes. Tikrasis išbandymas prasideda, kai jį reikia paversti milteliais lėkštelėje.
+C Dirbtinis intelektas numatė 2,2 mln. naujų kristalų struktūrų | Tai žurnalo „Nature“ straipsnyje paskelbtas rezultatas, o duomenys yra vieši.
+C Kiekvieną dirbtinio intelekto numatytą kristalą galima pagaminti | Apskaičiuotas stabilumas nėra receptas. Pagaminta tik nedidelė dalis.
+C Robotų laboratorija per 17 dienų pagamino 41 naują medžiagą | Toks skaičius pirmajame straipsnyje. Po pataisymo tai 36 iš 57 tikslų, nauji sistemai ir ne visada mokslui.
+C Dirbtinis intelektas gali suprojektuoti medžiagą pagal pasirinktą savybę | Laboratorijoje tai parodyta su viena medžiaga, nuo tikslo nutolus mažiau nei 20 %.
+F Rašėme, kad „GNoME“ mokėsi iš 48 000 stabilių kristalų. Tai skaičius, kuris buvo žinomas anksčiau; sistema mokėsi iš didesnės medžiagų duomenų bazės.
+===
+Kiekvienas technikos šuolis laukė medžiagos: bronzos, plieno, silicio, ličio junginių akumuliatoriuje. Naujų paieška anksčiau buvo lėta, viskas priklausė nuo bandymų, klaidų ir sėkmės. 2023 m. lapkritį žurnale „Nature“ greta pasirodė du straipsniai, leidę manyti, kad paieška gali labai paspartėti. Šis straipsnis seka tą pažadą nuo sąrašo kompiuteryje iki miltelių lėkštelėje ir pasako, kas iš jo liko, kai patikrino kiti.
+
+## Kodėl medžiagai reikia tiek laiko
+
+Akumuliatorius tavo telefone yra viena iš sėkmės istorijų, ir vis tiek prireikė dviejų dešimtmečių. Stanley Whittinghamas 1970-aisiais sukūrė ličio akumuliatorių, kuris veikė, bet buvo per daug sprogus, kad jį būtų galima parduoti. 1980 m. Johnas Goodenoughas parodė, kad kobalto oksidas gali duoti apie keturis voltus. 1985 m. Akira Yoshino pagamino pirmąjį rinkai tinkamą variantą, ir tokie akumuliatoriai parduotuves pasiekė 1991 m. [nobel]. Tinkamas junginys buvo tik vienas žingsnis. Jį reikėjo rasti, pagaminti, sutramdyti, pradėti gaminti dideliais kiekiais ir už viską sumokėti.
+
+Daugumos šių darbų kompiuteris negali atlikti. Užtat jis gali patarti, kur ieškoti.
+
+## Sąrašas
+
+Prieš „Google DeepMind“ darbą buvo žinoma apie 48 000 kristalų, kurie pagal skaičiavimus stabilūs. Jos sistema „GNoME“ pradėjo nuo viešos medžiagų duomenų bazės, o paskui mokė save ratais: siūlyti struktūras, tikrinti jas kvantinės fizikos lygtimis, mokytis iš klaidų, siūlyti vėl. Galiausiai ji turėjo 2,2 mln. struktūrų, kurios atrodė stabilesnės už anksčiau žinomas. Apie 380 000 iš jų sudaro galutinį stabiliausiųjų sąrašą [gnome].
+
+Tarp jų yra apie 52 000 sluoksninių kristalų, šeimos, kuriai priklauso grafitas ir jo giminaičiai. Kitos laboratorijos nepriklausomai buvo pagaminusios 736 iš šių struktūrų [gnome] [deepmind]. Metodui tai geras ženklas. Kartu tai ir nedidelė visumos dalis.
+
+Žodį „stabilus“ čia reikia vartoti atsargiai. Jis reiškia, kad pagal skaičiavimą esant absoliučiajam nuliui kristalas neturėtų suirti į ką nors kita. Jis nepasako, kaip jį iškepti, ar jis išsilaikys ore ir ar jis kam nors naudingas.
+
+## Ką sąraše rado chemikai
+
+2024 m. du patyrę medžiagų chemikai, Anthony Cheethamas ir Ramas Seshadri, peržiūrėjo paskelbtą sąrašą ir atidžiai perskaitė 250 įrašų imtį. Daugiau nei 18 000 įrašų turi promečio, aktinio arba protaktinio, radioaktyvių elementų, tokių retų, kad niekas iš jų nieko nestatytų. Kituose du panašūs metalai sudėlioti į tvarkingą raštą ten, kur gamta juos sumaišytų atsitiktinai. Stulbinamai naujo junginio jie dar nebuvo radę, o kadangi nė vienam įrašui nebuvo parodyta jokio panaudojimo, jie mieliau kalbėjo apie pasiūlytus junginius, o ne apie medžiagas [cheetham].
+
+Paties metodo jie neatmetė. Pasiūlytas sudėtis jie pavadino patikimomis ir paprašė įdėti į jį daugiau chemijos žinių [cheetham].
+
+## Paprašyti savybės
+
+„GNoME“ sijoja. „Microsoft“ sukurtas „MatterGen“ pradeda nuo kito galo: aprašai norimą savybę, ir jis nubraižo ją atitinkančią struktūrą. Jis mokėsi iš maždaug 608 000 stabilių medžiagų. Pradeda nuo atsitiktinai išbarstytų atomų ir žingsnis po žingsnio sustumia juos į kristalą [msr].
+
+Vienas projektas buvo įgyvendintas Šendženo laboratorijoje. Modelio buvo paprašyta medžiagos, kuri priešintųsi gniuždymui, kai vertė yra 200 gigapaskalių. Išmatuota vertė buvo 169, nuo tikslo nutolusi mažiau nei 20 procentų [mattergen] [msr]. Tikrame mėginyje tantalo ir chromo atomai buvo atsitiktinai susikeitę vietomis, o projektas to nerodė [msr].
+
+Tas susimaišymas svarbus. 2026 m. žurnalo „Materials Horizons“ straipsnyje teigta, kad modelis „numato junginius iš mokymo duomenų rinkinio“, kaip sakoma jo pavadinime [juelsholt]. Jei taip, bandymas rodo, kad modelis gali rasti tinkamą medžiagą. Jis nerodo, kad modelis ją išrado. Šiaip ar taip, vienas mėginys yra pradžia, o ne statistika.
+
+## Robotų laboratorija ir jos pataisymas
+
+Berklyje „A-Lab“ leido programinei įrangai ir robotams kartu dirbti 17 dienų. Programinė įranga buvo mokyta iš daugiau nei 30 000 paskelbtų receptų. Ji parinko miltelius, robotai juos sumaišė ir nunešė į krosnis, rentgeno spinduliai parodė, kas susidarė, o kai receptas nepavykdavo, programinė įranga pasiūlydavo kitą [alab]. Pirmajame straipsnyje iš 58 bandymų suskaičiuotas 41 naujas junginys.
+
+Kiti chemikai perskaitė rentgenogramas iš naujo. 2024 m. kovą Prinstono ir Londono grupė padarė išvadą, kad nė vienas produktas nebuvo naujas. Maždaug du trečdaliai, rašė jie, tikriausiai buvo žinomi junginiai, kuriuose metalai atsitiktinai sumišę [leeman].
+
+Tada autoriai kiekvieną rentgenogramą peržiūrėjo rankomis. Jų pataisyme, paskelbtame 2026 m. sausį, sakoma, kad pasitvirtino 36 iš 40 praneštų sėkmių, kad keturių vien rentgeno spinduliais patvirtinti nepavyko ir kad dar vienas per klaidą buvo mokymo duomenyse. Jie taip pat paaiškino, kad „naujas“ reiškė naują sistemai, ne visada naują mokslui [correction]. Pataisytas skaičius yra 36 iš 57 [alab].
+
+Manome, kad tai geriausia istorijos dalis. Teiginys sumažėjo viešai, nes žmonės patikrino.
+
+## Mažesnis teiginys, kuris pasitvirtino
+
+Tylesnis spėjimas užduoda vieną siaurą klausimą ir tada jį patikrina. Kornelio universiteto vadovaujama grupė sukūrė modelį iš daugiau nei 4000 superlaidininkų duomenų. Superlaidininkai yra medžiagos, kurios pakankamai šaltos praleidžia elektrą be nuostolių. Modelis išmoko įvertinti, kokioje temperatūroje nuostoliai išnyksta. Platinos, švino ir bismuto junginiui jis nurodė 2,93 laipsnio virš absoliučiojo nulio. Kolegos Prinstone jį pagamino ir išmatavo 2,98 [lesser].
+
+Niekas juo neves elektros po miestą, nes jį reikia laikyti šaltesnį nei minus 270 laipsnių Celsijaus. Bet skaičius buvo artimas, modelis parodė, kokia užuomina rėmėsi, o kristalas buvo tikras. Taip atrodo patikrintas spėjimas.
+
+## Ko tikėtis
+
+Tarp spėjimo ir gaminio stovi sintezė, mastas, kaina ir sauga. Ličio akumuliatoriui šis kelias truko nuo 1970-ųjų iki 1991 m., o daugelis medžiagų jo galo taip ir nepasiekia.
+
+Pasikeitė eilės pradžia. Dabar mokslininkai gali pradėti nuo ilgo gerų spėjimų sąrašo, o robotai kai kuriuos iš jų gali bandyti dieną ir naktį. Lėtoji dalis persikėlė nuo kandidatų paieškos prie jų gamybos ir prie to, kad sąžiningai perskaitytume, kas išėjo iš krosnies. Kuri medžiaga atsidurs tavo telefone, dar niekas nežino.

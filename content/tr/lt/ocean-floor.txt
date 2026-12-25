@@ -1,0 +1,56 @@
+# 8ee706e146
+T Kas yra nekartografuotame vandenyno dugne?
+D Daugiau nei du trečdaliai jūros dugno niekada nebuvo išsamiai išmatuoti. Tai, ką jame matėme savo akimis, tilptų mažoje valstijoje.
+C 71 % jūros dugno vis dar nekartografuota | „Seabed 2030“ 2026 m. balandį nurodė, kad kartografuota 28,7 %.
+C Matėme apie 0,001 % giliavandenio jūros dugno | Tai įvertis pagal užregistruotus nardymus. Kai kurie nardymai niekada nebuvo paviešinti.
+C Jūros dugno konkrecijos tamsoje gamina deguonį | Prietaisai užfiksavo padidėjimą. Vėlesni straipsniai ginčija priežastį, o žurnalas svarsto dėl tyrimo iškeltas abejones.
+C 1979 m. kasybos bandymas jūros dugne vis dar matomas | Mokslininkai grįžo 2023 m. ir pėdsakus rado maždaug 4700 metrų gylyje.
+F Nuoroda į Bell ir kolegų tyrimą vedė į pranešimą spaudai. Dabar ji veda į patį tyrimą.
+===
+Dažnai girdime, kad Mėnulis kartografuotas geriau nei jūros dugnas. Viena tikslia prasme tai tiesa. Šviesa ir radaras pereina tuščią erdvę, bet jūros vandenyje geriausiu atveju išblėsta per keliasdešimt metrų [mayer]. Norint kartografuoti gelmes, laivas turi virš jų plaukti ir siųsti žemyn garsą. Šis straipsnis leidžiasi pakopomis: kas išmatuota, kas įvertinta, kas pamatyta ir ko dar niekas neišsprendė.
+
+## Kaip nubraižyti dugną, kurio nematai
+
+Šiuolaikinis tyrimų laivas siunčia garso spindulių vėduoklę ir matuoja kiekvieno aido laiką [noaamap]. Kuo vanduo gilesnis, tuo platesnį plotą dengia vienas spindulys. Todėl „Seabed 2030“, pasaulio jūrlapius renkantis projektas, gilėjant vandeniui prašo mažiau detalių: 100 metrų pločio kvadratų seklesniame vandenyje ir 800 metrų pločio giliausiose įdubose [mayer]. Kvadratas laikomas kartografuotu, kai į jį patenka bent vienas gylio matavimas.
+
+Pagal šį matą 2026 m. balandį buvo kartografuota 28,7 procento pasaulio jūros dugno, per metus pridėjus beveik penkis milijonus kvadratinių kilometrų [iho]. Lieka 71,3 procento. Kartografuota dalis sudaro apie 104 mln. kvadratinių kilometrų, daugiau nei du trečdalius viso sausumos ploto [iho].
+
+Likusi dalis yra lėtas darbas. 2018 m. projekto mokslininkai apskaičiavo, kad vienam laivui baigti gilesnius nei 200 metrų vandenis reikėtų maždaug 350 metų, o seklioms jūroms dar apie 620 [mayer]. Todėl jie tikisi daugelio laivų vienu metu ir gylio matavimų, kuriuos įmonės ir įstaigos jau turi, bet niekada nepasidalijo.
+
+## Ką jaučia palydovai
+
+Nekartografuota nereiškia nežinoma. Povandeninis kalnas turi papildomos masės. Jo gravitacija traukia vandenį prie savęs ir labai nežymiai pakelia virš jo esantį jūros paviršių, o palydovai tą iškilumą gali išmatuoti [swot]. Amerikos ir Prancūzijos palydovas SWOT, paleistas 2022 m. gruodį, tai daro taip gerai, kad vienų metų jo duomenys rodo daugiau detalių nei trisdešimt metų senesnių matavimų [yu]. Žinomų povandeninių kalnų skaičius galėtų išaugti nuo 44 000 iki 100 000 [swot].
+
+Vis dėlto tai neryškus vaizdas, kurio skiriamoji geba maždaug aštuoni kilometrai [yu]. Ką reiškia neryškus, rodo dingusio keleivinio lėktuvo MH370 paieška. 2014–2016 m. laivai kartografavo apie 279 000 kvadratinių kilometrų Indijos vandenyno. Ankstesniuose šio rajono žemėlapiuose vienas taškas atitiko daugiau nei penkis kvadratinius kilometrus. Laivai galėjo įžiūrėti futbolo aikštės dydžio darinius. Jie kartografavo povandeninio kalno šlaitą, krentantį daugiau nei penkis kilometrus, ir daugiau nei 150 povandeninių kalnų ir mažesnių kalvų [mh370].
+
+Spragos gali sužeisti žmones. 2005 m. Amerikos povandeninis laivas „San Francisco“ atsitrenkė į povandeninį kalną, kurio jo žemėlapiuose nebuvo [noaamap].
+
+## Kartografuota nereiškia pamatyta
+
+Žemėlapis parodo vietos formą, o ne tai, kas ten gyvena. Tam kas nors turi pažiūrėti, su kamera arba pro langą. 2025 m. Katy Croff Bell vadovaujama grupė surinko 43 681 įrašą apie giluminius nardymus nuo 1958 m. Visi kartu jie apima daugiausia 3823 kvadratinius kilometrus, apie 0,001 procento giliavandenio jūros dugno [bell]. Autoriai tai lygina su Rod Ailandu, mažiausia Jungtinių Valstijų valstija.
+
+Imtis taip pat iškreipta. Penkios šalys atliko 97 procentus nardymų, o kanjonai ir šlaitai lankyti daug dažniau nei plačios lygumos [bell]. Kai kurios įmonės ir vyriausybės savo nardymų neskelbia, todėl tikrasis skaičius didesnis. Net jei jis būtų dešimt kartų didesnis, tai vis tiek būtų tik apie 0,01 procento [bellnews].
+
+Vienas žvilgsnis gali pakeisti mokslą. 1977 m. vasarį geologai prie Galapagų salų nuleido kamerą maždaug į 2500 metrų gylį ieškoti šiltų versmių. Laive nebuvo nė vieno biologo, nes niekas nepagalvojo, kad jo prireiks. Jie rado versmes, o aplink jas geldutes, midijas, krabus ir vamzdelinius kirminus, gyvenančius iš vandens chemijos, o ne iš saulės šviesos [whoi].
+
+## Metalo akmenų lyguma
+
+Tarp Havajų ir Meksikos plyti Klariono–Klipertono zona, apie šeši milijonai kvadratinių kilometrų giliavandenės lygumos, kurios didelė dalis nubarstyta tamsiais metalų turtingos uolienos gabalais, vadinamais konkrecijomis. Įmonės nori jas kasti. Biologai, 2023 m. sudėję įrašus, suskaičiavo 5578 zonos gyvūnų rūšis ir įvertino, kad 88–92 procentai iš jų dar neturi mokslinio vardo [rabone].
+
+Šiek tiek žinome apie tai, ką kasyba paliktų. 1979 m. bandomoji mašina pervažiavo lygumą maždaug 4700 metrų gylyje. Mokslininkai grįžo 2023 m. Vėžės vis dar buvo. Smulkūs dumblo gyvūnai daugiausia buvo sugrįžę, įsikūrė ir kai kurie stambesni vienaląsčiai. Stambesnių gyvūnų, gyvenančių prisitvirtinus vienoje vietoje, vis dar buvo labai mažai [track].
+
+## Deguonies mįslė
+
+2024 m. viena grupė toje pačioje zonoje pranešė apie keistą dalyką. Ant dugno pastatytose sandariose kamerose, visiškoje tamsoje, deguonies turėtų lėtai mažėti, nes jį naudoja gyvūnai ir mikrobai. Jo, priešingai, daugėjo, kai kuriose kamerose per dvi dienas daugiau nei tris kartus virš įprasto lygio. Autoriai tarp konkrecijų paviršiaus taškų išmatavo iki 0,95 volto ir pasiūlė, kad akmenys gali veikti kaip baterijos ir skaidyti jūros vandenį [dark].
+
+Dėl teiginio ginčijamasi. Taip skaidyti jūros vandenį reikia maždaug 1,6 volto, kaip sako patys autoriai [dark]. 2025 m. gruodį kritikų grupė teigė, kad padidėjimą galėtų paaiškinti kamerose įstrigęs oras, ir pažymėjo, kad niekas nematavo vandenilio, kuris turėtų atsirasti kartu su deguonimi [downes]. 2026 m. kitas straipsnis nerado ryšio tarp konkrecijų ir deguonies, kurio daugėjo ir kamerose be konkrecijų [webber]. O nuo 2026 m. balandžio prie pirmojo tyrimo pridėta žurnalo pastaba: redaktoriai svarsto dėl jo iškeltas abejones ir pasakys daugiau, kai baigs [dark].
+
+Abiejose šio ginčo pusėse yra pinigų. „The Metals Company“, norinti kasti konkrecijas, buvo pagrindinė pirmojo tyrimo finansuotoja [dark]. Keli kritikai jai dirba, kaip patys ir nurodo [downes] [webber]. 2026 m. straipsnio recenzentai taip pat nesutarė: iki rugsėjo du jam pritarė, vienas turėjo išlygų, o du nepritarė [webber]. Prietaisai užfiksavo padidėjimą. Ar tą deguonį pagamino jūros dugnas, lieka atviras klausimas.
+
+## Kas sprendžia
+
+Giliavandenė lyguma yra už visų šalių vandenų ribų, todėl jos taisykles nustato Tarptautinė jūros dugno institucija. 2026 m. liepą jos taryba vėl baigė sesiją nepriėmusi kasybos taisyklių ir kitas derybas paskyrė 2027 m. kovą [isa].
+
+Mes, visi kiti, nuo jūros dugno priklausome labiau, nei pastebime. Juo nutiesti kabeliai perduoda daugiau nei 99 procentus tarp šalių keliaujančių duomenų ir yra pažeidžiami 150–200 kartų per metus, daugiausia žvejybos įrankių ir inkarų [itu]. Jo formos reikia ir įspėjimams apie cunamius, ir klimato tyrimams [noaamap].
+
+Užtikrintai pasakyti galima nedaug. Išmatavome šiek tiek daugiau nei ketvirtadalį vandenyno dugno, o pažiūrėjome beveik į nieką. Sunku spręsti, ko vieta verta, kai niekas jos nenubraižė.

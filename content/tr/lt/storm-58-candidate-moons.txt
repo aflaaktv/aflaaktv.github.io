@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Trys galimi palydovai praslenka pro jauną planetą Orione
+D Už mūsų Saulės sistemos ribų dar niekada nepatvirtintas joks palydovas. „Webb“ galėjo iš karto pamatyti tris, o jo paties grupė prašo kantrybės.
+K „Webb“ užfiksavo keturis nedidelius STORM 58 šviesos pritemimus
+K Straipsnis paskelbtas po recenzavimo
+K Autoriai prietaise nerado gedimo
+U Ar pritemimus sukelia palydovai, ar dulkės
+U Tikroji kandidatų masė
+U Ar STORM 58 plūduriuoja laisvai, ar skrieja aplink žvaigždę
+===
+Oriono ūko viduryje plūduriuoja objektas, vadinamas STORM 58, maždaug aštuonis kartus sunkesnis už Jupiterį ir apytikriai milijono metų amžiaus. Jameso Webbo kosminis teleskopas jo aplinką stebėjo 36 valandas ir padarė apie 2000 infraraudonųjų nuotraukų. Per tą laiką objektas keturis kartus labai nežymiai pritemo [cfa].
+
+Andrew Vanderburgas ir jo kolegos mano, kad priešais jį galėjo praslinkti palydovai. Jų straipsnyje žurnale „The Astrophysical Journal Letters“ aprašyti trys kandidatai, kurių apskriejimo laikas tikriausiai nuo mažiau nei paros iki kelių parų [paper].
+
+## Dideli, bet galbūt nesunkūs
+
+Pritemimai leidžia manyti, kad objektai kelis kartus platesni už Žemę. Milžinais jų tai nepadaro. Tokio amžiaus mažas pasaulis dar gali vilkėti išsipūtusį vandenilio apsiaustą, todėl jų masė gali būti artima Žemės masei [cfa]. Jei jie tikri, STORM 58 galėtų atrodyti kaip Jupiteris pirmosiomis dienomis, kai formavosi keturi didieji jo palydovai [paper].
+
+## Kodėl „kandidatas“ yra tinkamas žodis
+
+Astronomai nori pamatyti bent tris to paties objekto praslinkimus. Greičiausias kandidatas turi du. Kiti du turi po vieną. Priešais slenkantys dulkių gumulai galėtų atkartoti tokį poveikį, o ankstesni teiginiai apie tolimų planetų palydovus subyrėjo [cfa].
+
+Grupė penkis mėnesius ieškojo kito paaiškinimo ir jo nerado. Tyrime nedalyvavęs astronomas Ericas Agolas sako, kad reikia daugiau praslinkimų [cfa]. Tyrėjai prašo daugiau „Webb“ laiko. Iš beveik 6500 patvirtintų planetų už Saulės sistemos ribų nė viena dar neturi patvirtinto palydovo.

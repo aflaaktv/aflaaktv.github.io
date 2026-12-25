@@ -1,0 +1,20 @@
+# 233c11715f
+T Kodėl vombato išmatos kubelių formos?
+D Tai vienintelis žinomas gyvūnas, kuris taip daro. Paslaptis slypi paskutinėje tamprios žarnos dalyje.
+C Vombatų išangė kvadratinė | Forma susidaro žarnos viduje.
+C Kubelių kampus padaro nevienodas vombato žarnos standumas | Skrodimas, tempimo bandymai ir modelis sutampa.
+C Kubelių formos išmatos padeda vombatams žymėti teritoriją | Tai tikėtina ir dažnai kartojama, bet gerai neišbandyta.
+===
+Paprastasis vombatas yra apvalus, mieguistas, žole mintantis sterblinis žinduolis iš Australijos. Jis palieka tvarkingus rudus kubelius. Jo kūne nėra jokios kvadratinės angos, tad iš kur atsiranda kampai?
+
+## Pažvelk į paskutinę atkarpą
+
+Patricios Yang ir Davido Hu vadovaujama grupė skrodė vombatus ir bandė žarnos sieneles. Kubeliai susidaro paskutiniuose 17 procentų žarnyno. Žarnos žiede kai kurios sritys maždaug dvigubai storesnės ir keturis kartus standesnės už kitas [yang].
+
+Standžios sritys susitraukia greitai, o minkštos seka lėtai. Pakartok tai tūkstančius kartų, kol turinys džiūsta, ir atsiras kampai. Matematinis žiedo su standžiomis ir minkštomis dalimis modelis davė tą patį rezultatą [yang].
+
+## Kas dar atvira
+
+Modelis paaiškina kampus. Kaip susidaro plokšti galai, ne taip aišku. Ir kam apskritai kubeliai? Įprasta mintis, kad jie nenurieda nuo akmenų, ant kurių vombatai juos palieka kaip žinutes. Tai geras spėjimas, kurio niekas kaip reikiant neišbandė.
+
+Ankstesnis darbo variantas 2019 m. pelnė Ig Nobelio fizikos premiją, skiriamą už tyrimus, kurie žmones pirma prajuokina, o paskui priverčia susimąstyti.

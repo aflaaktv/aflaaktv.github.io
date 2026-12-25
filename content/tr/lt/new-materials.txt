@@ -1,0 +1,15 @@
+# 84021078be
+T Ką reiškia „2,2 mln. naujų medžiagų“?
+D Antraštė teisinga, ir ją lengva suprasti klaidingai. Štai ką tas skaičius skaičiuoja.
+C Dirbtinis intelektas pagamino 2,2 mln. naujų medžiagų | Jis numatė struktūras. Pagaminti jas yra atskiras žingsnis.
+C Dirbtinis intelektas iš karto atliko 800 metų medžiagų atradimų | Tai pačios „DeepMind“ palyginimas, ir jis priklauso nuo to, kaip skaičiuosi.
+===
+2023 m. lapkritį žurnalo „Nature“ straipsnyje aprašytas „GNoME“, „Google DeepMind“ išmokytas dirbtinis intelektas. Jis rado 2,2 mln. kristalų struktūrų, kurios pagal fizikos skaičiavimus stabilesnės už žinomus tų pačių elementų derinius [gnome]. „DeepMind“ tai palygino su beveik 800 metų žinių ankstesniu tempu [deepmind].
+
+## Ką skaičius skaičiuoja
+
+Jis skaičiuoja spėjimus. Daugiausia žadanti dalis yra maždaug 380 000 sąrašas. Dėl 736 stabilių struktūrų yra nepriklausomas įrodymas, nes laboratorijos jas buvo pagaminusios [gnome].
+
+## Ko jis neskaičiuoja
+
+Jis neskaičiuoja naujų akumuliatorių ar greitesnių lustų. Stabilus kristalas gali būti trapus, nuodingas, gerokai per brangus arba tiesiog nuobodus. Kai kurie chemikai taip pat klausė, kiek įrašų iš tikrųjų nauji ir naudingi. Sąrašas yra vietų, kurias verta aplankyti, žemėlapis. Didžioji kelionės dalis dar priešakyje.

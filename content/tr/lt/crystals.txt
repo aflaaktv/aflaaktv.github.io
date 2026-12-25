@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 kristalų ir dar 380 000
+D Pirmajam skaičiui surinkti prireikė dešimtmečių. Antrąjį pasiūlė vienas kompiuterinis modelis.
+C Dirbtinio intelekto įrankis „GNoME“ rado 380 000 galimai stabilių kristalų | Tai paskelbtas rezultatas, o duomenys atviri.
+C 736 „GNoME“ kristalai jau buvo patvirtinti laboratorijose | Juos suskaičiuoja „Nature“ straipsnis.
+===
+Tyrėjai dešimtmečius pildė duomenų bazes stabiliais neorganiniais kristalais. Kai „Google DeepMind“ mokė savo sistemą „GNoME“, tame bendrame sąraše jų buvo apie 48 000 [gnome].
+
+„GNoME“ pasiūlė 2,2 mln. naujų struktūrų ir apie 380 000 pažymėjo kaip stabiliausias [deepmind]. Kitur esančios laboratorijos jau buvo nepriklausomai pagaminusios 736 stabilias jos struktūras, nežinodamos apie spėjimus. Tai stipriausias ženklas, kad metodas veikia [gnome].
+
+## Skaityk šį skaičių lėtai
+
+Numatytas kristalas yra adresas, o ne namas. Skaičiavimas sako, kad toks atomų išsidėstymas turėtų laikytis kartu. Jis nesako, kaip jį pastatyti. Kiekvienam kandidatui vis dar reikia recepto, krosnies ir ko nors kantraus.
+
+Visas filmas seka tolesnius žingsnius: mašinas, kurios projektuoja medžiagas pagal užsakymą, ir robotų laboratoriją, kurios pirmuosius rezultatus teko taisyti.
