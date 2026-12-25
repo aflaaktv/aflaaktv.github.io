@@ -1,0 +1,42 @@
+cleo|Cabeça de mármore no Altes Museum, em Berlim, geralmente identificada como Cleópatra VII
+cleo2|Cleópatra e seu filho Cesarião na parede do templo de Dendera
+tut|Uma réplica da máscara de ouro de Tutancâmon, de perto
+tutmask|A máscara que cobria o rosto da múmia. Exposições pelo mundo também mostram cópias exatas dela.
+tutwall|A câmara funerária pintada de Tutancâmon, tumba KV62
+tutdig|Multidão à beira da tumba, fevereiro de 1923
+valley|A tumba de Ramsés V e VI, bem ao lado da de Tutancâmon
+sphinx|A Grande Esfinge de Gizé
+sphinx2|A Esfinge diante da pirâmide de Quéfren
+nose|A Esfinge no século XIX, meio livre da areia. A Estela do Sonho fica entre as patas.
+roberts|A Esfinge como David Roberts a pintou em 1839
+sphinxnight|A Esfinge e uma pirâmide iluminadas à noite
+paws|A Esfinge por volta de 1875, enterrada até o peito
+giza|As pirâmides de Gizé vistas do sul, com as pequenas pirâmides das rainhas à frente
+gizasun|Pôr do sol em Gizé
+gallery|A Grande Galeria dentro da Grande Pirâmide, 1984
+vent|Uma chaminé negra, fonte quente no fundo do oceano
+bismuth|Um cristal de bismuto sob uma lente macro
+naica|A Caverna dos Cristais em Naica, México. A pessoa embaixo mostra a escala.
+fluorite|Fluorita azul no Museu de História Natural de Milão
+orion|A Nebulosa de Órion vista pelo telescópio Hubble
+dexter|A mansão de Dexter e suas estátuas em Newburyport, em uma gravura do século XIX
+wombat|Um vombate-comum na Ilha Maria, Tasmânia
+wombat2|Um vombate jovem na Ilha Maria, Tasmânia
+papyrus|O papiro médico Edwin Smith. Não é o diário de Merer, mas mostra o mesmo tipo de escrita rápida em tinta preta e vermelha.
+felucca|Barcos à vela no Nilo ao pôr do sol
+saqqara|A Pirâmide de Degraus de Djoser em Saqqara
+planet|Representação artística de outro planeta, 29 Cygni b
+incense|Incenso hoje. O hábito é bem mais antigo que a escrita.
+desert|Região de arenito perto de AlUla, Arábia Saudita
+lascaux|Os animais pintados de Lascaux. A caverna em si está fechada, e os visitantes veem cópias exatas.
+earth|A “Bolinha de Gude Azul” da NASA. Os satélites veem a terra em detalhe; o fundo do oceano fica escondido sob um azul uniforme.
+stars|A Via Láctea sobre o mar
+nodules|Uma esponja na planície da Zona Clarion-Clipperton em 2019. Os blocos escuros ao redor são nódulos.
+moai|As estátuas do Ahu Tongariki, Ilha de Páscoa
+moai2|Estátuas deixadas na encosta da pedreira, Rano Raraku
+dodeca|Um dodecaedro de bronze
+dodeca2|O dodecaedro de Aventicum, na atual Suíça
+whale|Uma baleia-jubarte. Ninguém jamais fotografou a baleia de 52 hertz.
+whale2|Uma baleia-jubarte saltando da água
+milky|Sob a Via Láctea durante as Perseidas
+scribe|O Escriba Sentado, estátua de calcário pintado de Saqqara, com mais de 4.500 anos. Museu do Louvre

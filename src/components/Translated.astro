@@ -1,0 +1,6 @@
+---
+// Stands on top of a translated page with weight (rules, terms, privacy) and leads to the English one, which decides.
+import { pages } from '../data/pages.js';
+const { lang, path } = Astro.props, [a, b, c] = lang === 'en' || lang === 'ar' ? [] : pages.law[lang][1].split(/[[\]]/);
+---
+{b && <p class="note">{a}<a href={`/${path}`} hreflang="en">{b}</a>{c}</p>}

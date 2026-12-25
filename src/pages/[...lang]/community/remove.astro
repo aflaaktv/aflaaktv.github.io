@@ -2,13 +2,13 @@
 // Anyone can ask for something to be removed here, without an account. The request goes to public.ask_removal (backend/community/supabase/migrations/20261225000016_removal_requests.sql).
 import Base from '../../../layouts/Base.astro';
 import '../../../styles/community.css';
-import { full, langPaths } from '../../../lib/content.js';
+import { langPaths } from '../../../lib/content.js';
 import { community } from '../../../community/config.js';
-import { removal } from '../../../community/removal.js';
-export const getStaticPaths = () => (community.url && community.removal ? langPaths(full) : []);
-const { lang } = Astro.props, t = removal[lang];
+import { pages, speaks } from '../../../data/pages.js';
+export const getStaticPaths = () => (community.url && community.removal ? langPaths(speaks('remove')) : []);
+const { lang } = Astro.props, t = pages.remove[lang];
 ---
-<Base lang={lang} path="community/remove/" title={t.title} desc={t.dek} alts={full} noindex={!community.open} tone="community inner">
+<Base lang={lang} path="community/remove/" title={t.title} desc={t.dek} alts={speaks('remove')} noindex={!community.open} tone="community inner">
   <div class="cbar" id="cbar"></div>
   <div class="cbody one"><div class="main">
     <h1>{t.title}</h1><p class="note">{t.dek}</p><p class="note">{t.danger}</p>

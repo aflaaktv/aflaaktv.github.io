@@ -1,0 +1,17 @@
+# 0b933a8709
+图片来源
+本站的每一张照片、它的作者，以及我们使用它所依据的许可。照片经过裁剪和缩小，以适应页面。
+许可
+原图
+地图
+地图上的地球图像由我们用开放的卫星数据制作，经过拼接并调整了颜色。
+陆地：包含经过修改的 2020 年 Copernicus Sentinel 数据，由 Sentinel Hub 处理（120 米拼图）
+近景：包含经过修改的 2023 至 2025 年 Copernicus Sentinel 数据
+Sentinel 数据条款
+海底与地形：NOAA ETOPO1、USGS GMTED2010 和 SRTM，经由 Terrain Tiles
+资料来源
+海岸线：Natural Earth
+公有领域
+地图软件：MapLibre GL JS
+猜文物
+游戏中文物的照片来自大都会艺术博物馆的开放获取藏品。每个答案都链接到博物馆自己的记录。

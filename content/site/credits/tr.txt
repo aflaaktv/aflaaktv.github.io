@@ -1,0 +1,17 @@
+# 0b933a8709
+Görsel kaynakları
+Bu sitedeki her fotoğraf, onu kimin çektiği ve hangi lisansla kullandığımız. Fotoğraflar sayfalara sığması için kırpıldı ve küçültüldü.
+Lisans
+Orijinal
+Harita
+Haritadaki Dünya görüntüsünü açık uydu verilerinden yaptık, verileri birleştirdik ve renklerini ayarladık.
+Kara: Sentinel Hub tarafından işlenmiş, değiştirilmiş 2020 Copernicus Sentinel verileri içerir (120 m mozaik)
+Yakın görüntüler: 2023 ile 2025 arası değiştirilmiş Copernicus Sentinel verileri içerir
+Sentinel veri koşulları
+Deniz tabanı ve yer şekilleri: Terrain Tiles aracılığıyla NOAA ETOPO1, USGS GMTED2010 ve SRTM
+Kaynaklar
+Kıyı çizgileri: Natural Earth
+Kamu malı
+Harita yazılımı: MapLibre GL JS
+Eseri tahmin et
+Oyundaki eserlerin fotoğrafları Metropolitan Sanat Müzesi'nin açık erişim koleksiyonundandır. Her yanıt, müzenin kendi kaydına bağlantı verir.

@@ -1,0 +1,17 @@
+# 0b933a8709
+Pildiallikad
+Kõik selle saidi fotod, nende autorid ja litsents, mille alusel me neid kasutame. Fotosid on lõigatud ja vähendatud, et need lehtedele mahuksid.
+Litsents
+Originaal
+Kaart
+Kaardil oleva Maa pildi tegime avatud satelliidiandmetest, ühendasime need ja kohandasime värve.
+Maismaa: sisaldab muudetud Copernicus Sentineli andmeid aastast 2020, töödelnud Sentinel Hub (120 m mosaiik)
+Lähivaated: sisaldab muudetud Copernicus Sentineli andmeid aastatest 2023 kuni 2025
+Sentineli andmete tingimused
+Merepõhi ja reljeef: NOAA ETOPO1, USGS GMTED2010 ja SRTM, Terrain Tilesi kaudu
+Allikad
+Rannajooned: Natural Earth
+Avalik omand
+Kaarditarkvara: MapLibre GL JS
+Arva ära ese
+Mängu esemete fotod pärinevad Metropolitani kunstimuuseumi avatud juurdepääsuga kogust. Iga vastus viib muuseumi enda kirjeni.

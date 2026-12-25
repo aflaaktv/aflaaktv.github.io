@@ -1,0 +1,42 @@
+cleo|Mramorna glava u Starom muzeju u Berlinu, obično se smatra Kleopatrom VII.
+cleo2|Kleopatra i njezin sin Cezarion na zidu hrama u Denderi
+tut|Replika zlatne Tutankamonove maske izbliza
+tutmask|Maska koja je prekrivala lice mumije. Izložbe diljem svijeta pokazuju i njezine točne kopije.
+tutwall|Oslikana Tutankamonova grobna komora, grobnica KV62
+tutdig|Mnoštvo na rubu grobnice, veljača 1923.
+valley|Grobnica Ramzesa V. i VI., odmah pokraj Tutankamonove
+sphinx|Velika sfinga u Gizi
+sphinx2|Sfinga ispred Kafrine piramide
+nose|Sfinga u 19. stoljeću, napola oslobođena pijeska. Između šapa stoji Stela sna.
+roberts|Sfinga kako ju je 1839. naslikao David Roberts
+sphinxnight|Sfinga i piramida osvijetljene noću
+paws|Sfinga oko 1875., zatrpana do prsa
+giza|Piramide u Gizi s juga, sprijeda male piramide kraljica
+gizasun|Zalazak sunca u Gizi
+gallery|Velika galerija unutar Velike piramide, 1984.
+vent|Crni pušač, vrući izvor na dnu dubokog oceana
+bismuth|Kristal bizmuta pod makroobjektivom
+naica|Špilja kristala u Naici, Meksiko. Osoba u dnu pokazuje razmjer.
+fluorite|Plavi fluorit u Prirodoslovnom muzeju u Milanu
+orion|Orionova maglica kako ju je vidio teleskop Hubble
+dexter|Dexterova vila i njezini kipovi u Newburyportu na grafici iz 19. stoljeća
+wombat|Obični vombat na otoku Maria, Tasmanija
+wombat2|Mladi vombat na otoku Maria, Tasmanija
+papyrus|Medicinski papirus Edwina Smitha. Nije Mererov dnevnik, ali pokazuje istu vrstu brzog rukopisa crnom i crvenom tintom.
+felucca|Jedrilice na Nilu u zalazak sunca
+saqqara|Džoserova stepenasta piramida u Sakari
+planet|Umjetnički prikaz drugog planeta, 29 Cygni b
+incense|Tamjan danas. Taj je običaj mnogo stariji od pisma.
+desert|Pješčenjački kraj kod Al-Ule, Saudijska Arabija
+lascaux|Naslikane životinje iz Lascauxa. Sama je špilja zatvorena, a posjetitelji vide točne kopije.
+earth|NASA-in „Plavi kliker”. Sateliti kopno vide u pojedinostima, a dno oceana ostaje skriveno pod jednoličnim plavetnilom.
+stars|Mliječna staza nad morem
+nodules|Spužva na ravnici zone Clarion-Clipperton 2019. Tamne grude oko nje su nodule.
+moai|Kipovi Ahu Tongarikija, Uskršnji otok
+moai2|Kipovi ostavljeni na padini kamenoloma, Rano Raraku
+dodeca|Brončani dodekaedar
+dodeca2|Dodekaedar iz Aventicuma u današnjoj Švicarskoj
+whale|Grbavi kit. Kita od 52 herca još nitko nikada nije fotografirao.
+whale2|Grbavi kit iskače iz vode
+milky|Pod Mliječnom stazom za vrijeme Perzeida
+scribe|Sjedeći pisar, oslikani kip od vapnenca iz Sakare, star više od 4500 godina. Louvre

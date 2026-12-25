@@ -1,0 +1,42 @@
+cleo|Đầu tượng cẩm thạch tại Altes Museum ở Berlin, thường được xác định là Cleopatra VII
+cleo2|Cleopatra và con trai Caesarion trên tường đền Dendera
+tut|Bản sao mặt nạ vàng của Tutankhamun, nhìn gần
+tutmask|Chiếc mặt nạ từng che khuôn mặt xác ướp. Các triển lãm khắp thế giới cũng trưng bày những bản sao chính xác của nó.
+tutwall|Phòng mai táng có tranh vẽ của Tutankhamun, lăng mộ KV62
+tutdig|Đám đông bên miệng lăng mộ, tháng 2 năm 1923
+valley|Lăng mộ của Ramses V và Ramses VI, ngay cạnh lăng mộ của Tutankhamun
+sphinx|Tượng Nhân sư lớn ở Giza
+sphinx2|Tượng Nhân sư trước kim tự tháp Khafre
+nose|Tượng Nhân sư vào thế kỷ 19, mới thoát khỏi cát một nửa. Bia Giấc mơ đứng giữa hai chân trước.
+roberts|Tượng Nhân sư theo nét vẽ của David Roberts năm 1839
+sphinxnight|Tượng Nhân sư và một kim tự tháp trong ánh đèn đêm
+paws|Tượng Nhân sư khoảng năm 1875, bị vùi đến ngực
+giza|Các kim tự tháp Giza nhìn từ phía nam, phía trước là những kim tự tháp nhỏ của các hoàng hậu
+gizasun|Hoàng hôn ở Giza
+gallery|Đại Hành lang bên trong Đại Kim tự tháp, 1984
+vent|Một ống khói đen, suối nóng dưới đáy đại dương sâu
+bismuth|Tinh thể bismuth dưới ống kính macro
+naica|Hang Pha lê ở Naica, Mexico. Người ở phía dưới cho thấy kích thước.
+fluorite|Fluorit xanh tại Bảo tàng Lịch sử Tự nhiên Milan
+orion|Tinh vân Lạp Hộ qua kính viễn vọng Hubble
+dexter|Dinh thự của Dexter và các pho tượng ở Newburyport, trong một bản in thế kỷ 19
+wombat|Một con gấu túi mũi trần trên đảo Maria, Tasmania
+wombat2|Một con gấu túi mũi trần non trên đảo Maria, Tasmania
+papyrus|Cuộn giấy cói y học Edwin Smith. Đây không phải nhật ký của Merer, nhưng cho thấy cùng kiểu chữ viết nhanh bằng mực đen và đỏ.
+felucca|Thuyền buồm trên sông Nin lúc hoàng hôn
+saqqara|Kim tự tháp bậc thang của Djoser ở Saqqara
+planet|Hình vẽ mô phỏng một hành tinh khác, 29 Cygni b
+incense|Hương trầm ngày nay. Thói quen này lâu đời hơn chữ viết rất nhiều.
+desert|Vùng đá sa thạch gần AlUla, Ả Rập Xê Út
+lascaux|Những con vật được vẽ ở Lascaux. Bản thân hang đã đóng cửa, và du khách xem các bản sao chính xác.
+earth|“Viên bi xanh” của NASA. Vệ tinh nhìn rõ đất liền từng chi tiết; đáy đại dương vẫn ẩn dưới một màu xanh phẳng.
+stars|Dải Ngân Hà trên biển
+nodules|Một con bọt biển trên đồng bằng của vùng Clarion-Clipperton năm 2019. Những cục sẫm màu xung quanh là kết hạch.
+moai|Các pho tượng ở Ahu Tongariki, đảo Phục Sinh
+moai2|Những pho tượng bị bỏ lại trên sườn mỏ đá, Rano Raraku
+dodeca|Một khối mười hai mặt bằng đồng
+dodeca2|Khối mười hai mặt từ Aventicum, thuộc Thụy Sĩ ngày nay
+whale|Một con cá voi lưng gù. Chưa ai từng chụp được con cá voi 52 hertz.
+whale2|Một con cá voi lưng gù phóng lên khỏi mặt nước
+milky|Dưới Dải Ngân Hà trong mưa sao băng Anh Tiên
+scribe|Viên thư lại ngồi, tượng đá vôi sơn màu từ Saqqara, hơn 4.500 năm tuổi. Bảo tàng Louvre

@@ -2,13 +2,13 @@
 import Base from '../layouts/Base.astro';
 import Photo from './Photo.astro';
 import '../styles/community.css';
-import { full } from '../lib/content.js';
 import { date } from '../data/ui.js';
 import { credit } from '../data/pictures.js';
 import { updated } from '../community/law.js';
 import { community } from '../community/config.js';
-import { removal } from '../community/removal.js';
+import { pages, pageIn } from '../data/pages.js';
+import Translated from './Translated.astro';
 import { href } from '../data/langs.js';
-const { lang, path, text: [title, dek, parts], photo } = Astro.props;
+const { lang, path, text: [title, dek, parts], photo, alts } = Astro.props, form = pageIn('remove', lang);
 ---
-<Base lang={lang} path={path} noindex={!community.open} title={title} desc={parts.map((p) => p[1]).join(' ').slice(0, 220)} alts={full}><section class="plain"><header class="hero slim" style={`--c:${credit(photo).c}`}><div class="cam"><Photo name={photo} alt="" eager /></div><div class="say"><h1>{title}</h1><p class="dek">{dek}</p></div></header><div class="body one"><div class="text prose">{parts.map(([h, p]) => <><h2>{h}</h2><p>{p}</p></>)}{community.removal && <p><a href={href(lang, 'community/remove/')}>{removal[lang].ask}</a></p>}<p class="note">{lang === 'ar' ? 'آخر تحديث' : 'Last updated'}: {date(lang, updated)}</p></div></div></section></Base>
+<Base lang={lang} path={path} noindex={!community.open} title={title} desc={parts.map((p) => p[1]).join(' ').slice(0, 220)} alts={alts}><section class="plain"><header class="hero slim" style={`--c:${credit(photo).c}`}><div class="cam"><Photo name={photo} alt="" eager /></div><div class="say"><h1>{title}</h1><p class="dek">{dek}</p></div></header><div class="body one"><div class="text prose"><Translated lang={lang} path={path} />{parts.map(([h, p]) => <><h2>{h}</h2><p>{p}</p></>)}{community.removal && <p><a href={href(form, 'community/remove/')} hreflang={form}>{pages.remove[form].ask}</a></p>}<p class="note">{pages.law[lang][0]}{lang === 'fr' && '\u00a0'}: {date(lang, updated)}</p></div></div></section></Base>

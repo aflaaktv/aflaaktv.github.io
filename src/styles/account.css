@@ -22,3 +22,5 @@ html{scroll-padding-top:86px}
 @media(min-width:1000px){.film aside{top:88px;max-height:calc(100vh - 116px)}body .side{top:88px}}
 body.inner:has(.top.stuck) #main{margin-top:var(--bar)}body.inner .top.stuck{position:fixed;padding-block:9px;border:0}
 @media print{.top{position:static}}
+/* Longer languages: between a phone and a wide screen the bar leaves the evidence page to the footer. */
+@media(min-width:861px) and (max-width:1200px){.top nav .ev{display:none}}

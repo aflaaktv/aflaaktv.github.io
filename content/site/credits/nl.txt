@@ -1,0 +1,17 @@
+# 0b933a8709
+Fotoverantwoording
+Elke foto op deze site, wie hem maakte en onder welke licentie we hem gebruiken. De foto's zijn bijgesneden en verkleind zodat ze op de pagina's passen.
+Licentie
+Origineel
+De kaart
+We maakten het beeld van de aarde op de kaart uit open satellietgegevens, voegden die samen en pasten de kleuren aan.
+Land: bevat gewijzigde Copernicus Sentinel-gegevens uit 2020, verwerkt door Sentinel Hub (mozaïek van 120 m)
+Close-ups: bevat gewijzigde Copernicus Sentinel-gegevens uit 2023 tot en met 2025
+Voorwaarden voor Sentinel-gegevens
+Zeebodem en reliëf: NOAA ETOPO1, USGS GMTED2010 en SRTM, via Terrain Tiles
+Bronnen
+Kustlijnen: Natural Earth
+Publiek domein
+Kaartsoftware: MapLibre GL JS
+Raad het voorwerp
+De foto's van de voorwerpen in het spel komen uit de Open Access-collectie van The Metropolitan Museum of Art. Elk antwoord linkt naar het record van het museum zelf.

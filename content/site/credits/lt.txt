@@ -1,0 +1,17 @@
+# 0b933a8709
+Vaizdų šaltiniai
+Visos šios svetainės nuotraukos, jų autoriai ir licencija, pagal kurią jas naudojame. Nuotraukos apkirptos ir sumažintos, kad tilptų puslapiuose.
+Licencija
+Originalas
+Žemėlapis
+Žemės vaizdą žemėlapyje sukūrėme iš atvirų palydovinių duomenų, juos sujungėme ir pakoregavome spalvas.
+Sausuma: yra pakeistų 2020 m. „Copernicus Sentinel“ duomenų, kuriuos apdorojo „Sentinel Hub“ (120 m mozaika)
+Artimi vaizdai: yra pakeistų 2023–2025 m. „Copernicus Sentinel“ duomenų
+„Sentinel“ duomenų sąlygos
+Jūros dugnas ir reljefas: NOAA ETOPO1, USGS GMTED2010 ir SRTM, per „Terrain Tiles“
+Šaltiniai
+Kranto linijos: Natural Earth
+Viešasis turtas
+Žemėlapio programinė įranga: MapLibre GL JS
+Atspėk radinį
+Žaidimo daiktų nuotraukos yra iš Metropoliteno meno muziejaus atvirosios prieigos kolekcijos. Kiekvienas atsakymas veda į paties muziejaus įrašą.

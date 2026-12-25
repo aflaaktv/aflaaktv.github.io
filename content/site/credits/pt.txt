@@ -1,0 +1,17 @@
+# 0b933a8709
+Créditos das imagens
+Todas as fotos deste site, quem as fez e com qual licença as usamos. As fotos foram cortadas e reduzidas para caber nas páginas.
+Licença
+Original
+O mapa
+Fizemos a imagem da Terra do mapa com dados abertos de satélite, juntamos esses dados e ajustamos as cores.
+Terra firme: contém dados modificados do Copernicus Sentinel de 2020, processados pelo Sentinel Hub (mosaico de 120 m)
+Imagens próximas: contém dados modificados do Copernicus Sentinel de 2023 a 2025
+Termos dos dados do Sentinel
+Fundo do mar e relevo: NOAA ETOPO1, USGS GMTED2010 e SRTM, por meio do Terrain Tiles
+Fontes
+Linhas costeiras: Natural Earth
+Domínio público
+Programa do mapa: MapLibre GL JS
+Adivinhe a peça
+As fotos dos objetos do jogo são da coleção de acesso aberto do Museu Metropolitano de Arte de Nova York. Cada resposta leva ao registro do próprio museu.

@@ -1,0 +1,17 @@
+# 0b933a8709
+Sumber gambar
+Setiap foto di laman ini, siapa pembuatnya dan di bawah lesen apa kami menggunakannya. Foto-foto dipotong dan dikecilkan supaya muat pada halaman.
+Lesen
+Asal
+Peta
+Kami membuat gambar Bumi pada peta daripada data satelit terbuka, mencantumkannya dan melaraskan warnanya.
+Daratan: mengandungi data Copernicus Sentinel 2020 yang diubah suai, diproses oleh Sentinel Hub (mozek 120 m)
+Paparan dekat: mengandungi data Copernicus Sentinel 2023 hingga 2025 yang diubah suai
+Terma data Sentinel
+Dasar laut dan bentuk muka bumi: NOAA ETOPO1, USGS GMTED2010 dan SRTM, melalui Terrain Tiles
+Sumber
+Garis pantai: Natural Earth
+Domain awam
+Perisian peta: MapLibre GL JS
+Teka artifak
+Foto objek dalam permainan ini daripada koleksi akses terbuka Metropolitan Museum of Art. Setiap jawapan memaut kepada rekod muzium itu sendiri.

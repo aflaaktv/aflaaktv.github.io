@@ -32,3 +32,11 @@ lascaux|Los animales pintados de Lascaux. La cueva está cerrada y los visitante
 earth|La «Blue Marble» de la NASA. Los satélites ven la tierra firme en detalle; el fondo del océano queda oculto bajo un azul uniforme.
 stars|La Vía Láctea sobre el mar
 nodules|Una esponja en la llanura de la zona Clarion-Clipperton en 2019. Los bultos oscuros que la rodean son nódulos.
+moai|Las estatuas de Ahu Tongariki, isla de Pascua
+moai2|Estatuas que quedaron en la ladera de la cantera, Rano Raraku
+dodeca|Un dodecaedro de bronce
+dodeca2|El dodecaedro de Aventicum, en la actual Suiza
+whale|Una ballena jorobada. Nadie ha fotografiado nunca a la ballena de 52 hercios.
+whale2|Una ballena jorobada saltando fuera del agua
+milky|Bajo la Vía Láctea durante las Perseidas
+scribe|El escriba sentado, estatua de caliza pintada de Saqqara, de más de 4500 años. Museo del Louvre

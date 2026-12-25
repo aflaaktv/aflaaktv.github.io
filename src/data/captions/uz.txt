@@ -1,0 +1,42 @@
+cleo|Berlindagi Altes Museumdagi marmar bosh, odatda Kleopatra VII deb hisoblanadi
+cleo2|Kleopatra va uning o‘g‘li Sezarion Dendera ibodatxonasi devorida
+tut|Tutanxamon oltin niqobining nusxasi yaqindan
+tutmask|Mumiyaning yuzini yopib turgan niqob. Dunyo bo‘ylab ko‘rgazmalarda uning aniq nusxalari ham namoyish etiladi.
+tutwall|Tutanxamonning bezakli dafn xonasi, KV62 qabri
+tutdig|Qabr chetidagi olomon, 1923-yil fevral
+valley|Ramses V va Ramses VI qabri, Tutanxamon qabrining shundoqqina yonida
+sphinx|Gizadagi Buyuk Sfinks
+sphinx2|Xafra piramidasi oldidagi Sfinks
+nose|Sfinks XIX asrda, qumdan yarim ochilgan. Panjalari orasida Tush stelasi turibdi.
+roberts|Sfinks Devid Roberts 1839-yilda chizgan holatda
+sphinxnight|Tunda yoritilgan Sfinks va piramida
+paws|Sfinks taxminan 1875-yilda, ko‘kragigacha qumga ko‘milgan
+giza|Giza piramidalari janubdan, oldinda malikalarning kichik piramidalari
+gizasun|Gizada quyosh botishi
+gallery|Buyuk Piramida ichidagi Katta galereya, 1984-yil
+vent|Qora chekuvchi, chuqur okean tubidagi issiq buloq
+bismuth|Makroobyektiv ostidagi vismut kristali
+naica|Naikadagi Kristallar g‘ori, Meksika. Pastdagi odam miqyosni ko‘rsatadi.
+fluorite|Milan tabiat tarixi muzeyidagi ko‘k flyuorit
+orion|Orion tumanligi Hubble teleskopi ko‘rganicha
+dexter|Deksterning Nyuberiportdagi qasri va haykallari, XIX asr gravyurasida
+wombat|Mariya orolidagi oddiy vombat, Tasmaniya
+wombat2|Mariya orolidagi yosh vombat, Tasmaniya
+papyrus|Edvin Smit tibbiy papirusi. U Mererning kundaligi emas, ammo qora va qizil siyohdagi xuddi shunday tez yozuvni ko‘rsatadi.
+felucca|Nilda quyosh botishidagi yelkanli qayiqlar
+saqqara|Joserning Saqqaradagi zinapoyali piramidasi
+planet|Boshqa sayyoraning badiiy tasviri, 29 Cygni b
+incense|Bugungi tutatqi. Bu odat yozuvdan ancha qadimiy.
+desert|Al-Ula yaqinidagi qumtosh o‘lkasi, Saudiya Arabistoni
+lascaux|Lasko g‘orining chizilgan hayvonlari. G‘orning o‘zi yopiq, tashrif buyuruvchilar aniq nusxalarni ko‘radi.
+earth|NASAning “Moviy sharchasi”. Sun’iy yo‘ldoshlar quruqlikni batafsil ko‘radi; okean tubi esa bir tekis moviylik ostida yashirin qoladi.
+stars|Dengiz ustidagi Somon yo‘li
+nodules|Klarion-Klipperton zonasi tekisligidagi g‘ovaktan, 2019-yil. Atrofidagi to‘q bo‘laklar nodullardir.
+moai|Ahu Tongariki haykallari, Pasxa oroli
+moai2|Karyer yonbag‘rida qolgan haykallar, Rano Raraku
+dodeca|Bronza dodekaedr
+dodeca2|Hozirgi Shveytsariyadagi Aventikumdan topilgan dodekaedr
+whale|Bukri kit. 52 gertsli kitni hali hech kim suratga olmagan.
+whale2|Suvdan sakrab chiqayotgan bukri kit
+milky|Perseidlar paytida Somon yo‘li ostida
+scribe|O‘tirgan mirza, Saqqaradan topilgan, yoshi 4500 yildan oshgan bo‘yalgan ohaktosh haykal. Luvr muzeyi

@@ -1,0 +1,42 @@
+cleo|Ulong marmol sa Altes Museum sa Berlin, na karaniwang kinikilalang si Cleopatra VII
+cleo2|Si Cleopatra at ang anak niyang si Caesarion sa dingding ng templo ng Dendera
+tut|Replika ng gintong maskara ni Tutankhamun, sa malapitan
+tutmask|Ang maskarang tumakip sa mukha ng mummy. Nagpapakita rin ang mga eksibisyon sa buong mundo ng mga eksaktong kopya nito.
+tutwall|Ang pininturahang silid-libingan ni Tutankhamun, libingang KV62
+tutdig|Mga tao sa gilid ng libingan, Pebrero 1923
+valley|Ang libingan nina Ramses V at VI, katabi mismo ng kay Tutankhamun
+sphinx|Ang Dakilang Sphinx ng Giza
+sphinx2|Ang Sphinx sa harap ng piramide ni Khafre
+nose|Ang Sphinx noong ika-19 na siglo, kalahating nakalabas sa buhangin. Nakatayo ang Dream Stele sa pagitan ng mga paa nito.
+roberts|Ang Sphinx ayon sa pinta ni David Roberts noong 1839
+sphinxnight|Ang Sphinx at isang piramideng may ilaw sa gabi
+paws|Ang Sphinx noong mga 1875, nakabaon hanggang dibdib
+giza|Ang mga piramide ng Giza mula sa timog, na may maliliit na piramide ng mga reyna sa harap
+gizasun|Paglubog ng araw sa Giza
+gallery|Ang Grand Gallery sa loob ng Dakilang Piramide, 1984
+vent|Isang black smoker, mainit na bukal sa sahig ng malalim na karagatan
+bismuth|Isang kristal na bismuth sa ilalim ng macro lens
+naica|Ang Kuweba ng mga Kristal sa Naica, Mexico. Ipinakikita ng taong nasa ibaba ang laki nito.
+fluorite|Asul na fluorite sa Museo ng Likas na Kasaysayan ng Milan
+orion|Ang Orion Nebula ayon sa nakita ng teleskopyong Hubble
+dexter|Ang mansiyon ni Dexter at ang mga estatwa nito sa Newburyport, sa isang limbag noong ika-19 na siglo
+wombat|Isang karaniwang wombat sa Maria Island, Tasmania
+wombat2|Isang batang wombat sa Maria Island, Tasmania
+papyrus|Ang papiro ng medisina na Edwin Smith. Hindi ito ang talaarawan ni Merer, pero ipinakikita nito ang gayunding mabilis na sulat-kamay sa itim at pulang tinta.
+felucca|Mga bangkang de-layag sa Nile sa paglubog ng araw
+saqqara|Ang Baitang-baitang na Piramide ni Djoser sa Saqqara
+planet|Guhit ng isang artista ng ibang planeta, 29 Cygni b
+incense|Insenso ngayon. Mas matanda pa nang husto sa pagsulat ang gawing ito.
+desert|Lupain ng sandstone malapit sa AlUla, Saudi Arabia
+lascaux|Ang mga pininturahang hayop ng Lascaux. Sarado ang mismong kuweba, at mga eksaktong kopya ang nakikita ng mga bisita.
+earth|Ang “Blue Marble” ng NASA. Detalyadong nakikita ng mga satellite ang lupa; nananatiling nakatago ang sahig ng karagatan sa ilalim ng pantay na asul.
+stars|Ang Milky Way sa ibabaw ng dagat
+nodules|Isang espongha sa kapatagan ng Clarion-Clipperton Zone noong 2019. Mga nodule ang maiitim na tipak sa paligid nito.
+moai|Ang mga estatwa ng Ahu Tongariki, Easter Island
+moai2|Mga estatwang naiwan sa dalisdis ng tibagan, Rano Raraku
+dodeca|Isang tansong dodecahedron
+dodeca2|Ang dodecahedron mula sa Aventicum, sa Switzerland ngayon
+whale|Isang humpback whale. Wala pang nakakuha ng litrato ng 52-hertz na balyena.
+whale2|Isang humpback whale na lumulundag mula sa tubig
+milky|Sa ilalim ng Milky Way sa panahon ng Perseids
+scribe|Ang Nakaupong Eskriba, pininturahang estatwang apog mula sa Saqqara, mahigit 4,500 taon na. Louvre Museum

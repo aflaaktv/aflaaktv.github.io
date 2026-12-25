@@ -1,0 +1,17 @@
+# 0b933a8709
+Viri slik
+Vse fotografije na tej strani, kdo jih je posnel in s katero licenco jih uporabljamo. Fotografije so obrezane in pomanjšane, da se prilegajo stranem.
+Licenca
+Izvirnik
+Zemljevid
+Sliko Zemlje na zemljevidu smo naredili iz odprtih satelitskih podatkov, jih združili in jim prilagodili barve.
+Kopno: vsebuje spremenjene podatke Copernicus Sentinel iz leta 2020, ki jih je obdelal Sentinel Hub (mozaik 120 m)
+Bližnji pogledi: vsebuje spremenjene podatke Copernicus Sentinel od leta 2023 do 2025
+Pogoji za podatke Sentinel
+Morsko dno in relief: NOAA ETOPO1, USGS GMTED2010 in SRTM, prek Terrain Tiles
+Viri
+Obalne črte: Natural Earth
+Javna last
+Programje zemljevida: MapLibre GL JS
+Uganite predmet
+Fotografije predmetov v igri so iz zbirke odprtega dostopa Metropolitanskega muzeja umetnosti. Vsak odgovor vodi do zapisa samega muzeja.

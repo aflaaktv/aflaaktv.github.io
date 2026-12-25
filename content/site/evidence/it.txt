@@ -1,0 +1,11 @@
+# c078c50b12
+Ogni affermazione dei nostri film, con il peso delle prove che la sostengono: quattro barre quando è accertata, nessuna quando è smentita.
+Le prove la confermano
+Ancora controverso
+Leggenda
+Prossima affermazione
+Il tuo punteggio
+Giusto.
+Non proprio.
+Tutte le affermazioni
+Tutte

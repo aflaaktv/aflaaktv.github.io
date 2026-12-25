@@ -12,7 +12,7 @@ import News from '../../components/News.astro';
 import Card from '../../components/Card.astro';
 import Photo from '../../components/Photo.astro';
 import { ui } from '../../data/ui.js';
-import { films, shorts, news, articles, text, langPaths, full } from '../../lib/content.js';
+import { films, shorts, news, articles, text, langPaths, claimLangs } from '../../lib/content.js';
 import { href } from '../../data/langs.js';
 export const getStaticPaths = () => langPaths();
 const { lang } = Astro.props;
@@ -31,7 +31,7 @@ const INTRO = { en: 'Documentaries on ancient mysteries, science and space, each
   <TimeWalk lang={lang} />
   <Latest lang={lang} />
   <section class="scene"><Photo name="stars" alt="" /><div><h2>{u.sky}</h2><p>{u.skyLead}</p><p class="acts"><a class="btn go" href={href(lang, 'sky/')}>{u.timeWalk}</a></p></div></section>
-  {full.includes(lang) && <Quiz lang={lang} />}
+  {claimLangs.includes(lang) && <Quiz lang={lang} />}
   <section class="band"><h2 style="margin-bottom:.45em">{u.shorts}</h2><div class="wall small">{shorts.slice(0, 8).map((v) => <Card v={v} lang={lang} sizes="(max-width:860px) 50vw, 25vw" />)}</div><p class="acts" style="margin-top:28px"><a class="btn" href={href(lang, 'films/')}>{u.allFilms}</a></p></section>
   <section class="worldwrap"><div class="band worldhead"><h2>{u.map}</h2><p class="lede">{u.mapLead}</p></div><World lang={lang} /></section>
 </Base>

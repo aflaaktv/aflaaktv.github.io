@@ -32,3 +32,11 @@ lascaux|Die gemalten Tiere von Lascaux. Die Höhle selbst ist geschlossen, Besuc
 earth|Die „Blue Marble“ der NASA. Satelliten sehen das Land im Detail, der Meeresboden bleibt unter gleichmäßigem Blau verborgen.
 stars|Die Milchstraße über dem Meer
 nodules|Ein Schwamm auf der Ebene der Clarion-Clipperton-Zone im Jahr 2019. Die dunklen Klumpen ringsum sind Knollen.
+moai|Die Statuen von Ahu Tongariki auf der Osterinsel
+moai2|Am Hang des Steinbruchs zurückgelassene Statuen, Rano Raraku
+dodeca|Ein bronzener Dodekaeder
+dodeca2|Der Dodekaeder aus Aventicum in der heutigen Schweiz
+whale|Ein Buckelwal. Niemand hat den 52-Hertz-Wal je fotografiert.
+whale2|Ein Buckelwal springt aus dem Wasser
+milky|Unter der Milchstraße während der Perseiden
+scribe|Der Sitzende Schreiber, eine bemalte Kalksteinstatue aus Sakkara, mehr als 4.500 Jahre alt. Louvre

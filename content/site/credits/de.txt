@@ -1,0 +1,17 @@
+# 0b933a8709
+Bildnachweis
+Jedes Foto auf dieser Website, wer es gemacht hat und unter welcher Lizenz wir es verwenden. Die Fotos sind zugeschnitten und verkleinert, damit sie auf die Seiten passen.
+Lizenz
+Original
+Die Karte
+Das Bild der Erde auf der Karte haben wir aus offenen Satellitendaten gemacht, zusammengefügt und farblich angepasst.
+Land: enthält veränderte Copernicus-Sentinel-Daten von 2020, verarbeitet von Sentinel Hub (Mosaik mit 120 m Auflösung)
+Nahansichten: enthält veränderte Copernicus-Sentinel-Daten von 2023 bis 2025
+Bedingungen der Sentinel-Daten
+Meeresboden und Relief: NOAA ETOPO1, USGS GMTED2010 und SRTM, über Terrain Tiles
+Quellen
+Küstenlinien: Natural Earth
+Gemeinfrei
+Kartensoftware: MapLibre GL JS
+Errate das Fundstück
+Die Fotos der Objekte im Spiel stammen aus der Open-Access-Sammlung des Metropolitan Museum of Art. Jede Antwort verlinkt auf den Eintrag des Museums.

@@ -1,0 +1,17 @@
+# 0b933a8709
+Nguồn ảnh
+Mọi bức ảnh trên trang web này, ai là tác giả và chúng tôi dùng theo giấy phép nào. Ảnh đã được cắt và thu nhỏ cho vừa trang.
+Giấy phép
+Bản gốc
+Bản đồ
+Chúng tôi tạo hình ảnh Trái Đất trên bản đồ từ dữ liệu vệ tinh mở, ghép lại và chỉnh màu.
+Đất liền: chứa dữ liệu Copernicus Sentinel năm 2020 đã chỉnh sửa, do Sentinel Hub xử lý (ảnh ghép 120 m)
+Cận cảnh: chứa dữ liệu Copernicus Sentinel từ 2023 đến 2025 đã chỉnh sửa
+Điều khoản dữ liệu Sentinel
+Đáy biển và địa hình: NOAA ETOPO1, USGS GMTED2010 và SRTM, qua Terrain Tiles
+Nguồn
+Đường bờ biển: Natural Earth
+Phạm vi công cộng
+Phần mềm bản đồ: MapLibre GL JS
+Đoán cổ vật
+Ảnh các hiện vật trong trò chơi lấy từ bộ sưu tập truy cập mở của Bảo tàng Nghệ thuật Metropolitan. Mỗi đáp án dẫn đến hồ sơ của chính bảo tàng.

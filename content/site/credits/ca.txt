@@ -1,0 +1,17 @@
+# 0b933a8709
+Crèdits de les imatges
+Totes les fotos d’aquest web, qui les va fer i amb quina llicència les fem servir. Les fotos s’han retallat i reduït perquè càpiguen a les pàgines.
+Llicència
+Original
+El mapa
+Hem fet la imatge de la Terra del mapa amb dades obertes de satèl·lit, les hem unides i n’hem ajustat els colors.
+Terra ferma: conté dades modificades de Copernicus Sentinel del 2020, processades per Sentinel Hub (mosaic de 120 m)
+Vistes properes: conté dades modificades de Copernicus Sentinel del 2023 al 2025
+Condicions de les dades de Sentinel
+Fons marí i relleu: NOAA ETOPO1, USGS GMTED2010 i SRTM, a través de Terrain Tiles
+Fonts
+Línies de costa: Natural Earth
+Domini públic
+Programari del mapa: MapLibre GL JS
+Endevina la peça
+Les fotos dels objectes del joc provenen de la col·lecció d’accés obert del Metropolitan Museum of Art. Cada resposta enllaça amb el registre del mateix museu.

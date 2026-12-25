@@ -1,0 +1,17 @@
+# 0b933a8709
+Pinagmulan ng mga larawan
+Bawat litrato sa site na ito, sino ang may-gawa at sa anong lisensiya namin ginagamit. Pinutol at pinaliit ang mga litrato para magkasya sa mga pahina.
+Lisensiya
+Orihinal
+Ang mapa
+Ginawa namin ang larawan ng Daigdig sa mapa mula sa bukas na datos ng satellite, pinagdugtong ito, at inayos ang mga kulay.
+Lupa: naglalaman ng binagong datos ng Copernicus Sentinel 2020, na pinroseso ng Sentinel Hub (120 m na mosaic)
+Malapitang kuha: naglalaman ng binagong datos ng Copernicus Sentinel 2023 hanggang 2025
+Mga kondisyon sa datos ng Sentinel
+Ilalim ng dagat at relyebe: NOAA ETOPO1, USGS GMTED2010 at SRTM, sa pamamagitan ng Terrain Tiles
+Mga pinagkunan
+Mga baybayin: Natural Earth
+Pampublikong dominyo
+Software ng mapa: MapLibre GL JS
+Hulaan ang artifact
+Galing ang mga litrato ng mga bagay sa laro sa koleksiyong bukas sa lahat ng Metropolitan Museum of Art. Bawat sagot ay may link sa sariling tala ng museo.

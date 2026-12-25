@@ -1,0 +1,42 @@
+cleo|Marmurinė galva Senajame muziejuje Berlyne, paprastai laikoma Kleopatros VII atvaizdu
+cleo2|Kleopatra ir jos sūnus Cezarionas ant Denderos šventyklos sienos
+tut|Tutanchamono auksinės kaukės kopija iš arti
+tutmask|Kaukė, dengusi mumijos veidą. Parodose visame pasaulyje rodomos ir tikslios jos kopijos.
+tutwall|Ištapyta Tutanchamono laidojimo kamera, kapas KV62
+tutdig|Minia prie kapo krašto, 1923 m. vasaris
+valley|Ramzio V ir Ramzio VI kapas, visai šalia Tutanchamono kapo
+sphinx|Didysis Gizos sfinksas
+sphinx2|Sfinksas priešais Chefreno piramidę
+nose|Sfinksas XIX amžiuje, pusiau atkastas iš smėlio. Tarp letenų stovi Sapno stela.
+roberts|Sfinksas, kokį 1839 m. nutapė Davidas Robertsas
+sphinxnight|Sfinksas ir piramidė, apšviesti naktį
+paws|Sfinksas apie 1875 m., užpustytas iki krūtinės
+giza|Gizos piramidės iš pietų, priekyje mažosios karalienių piramidės
+gizasun|Saulėlydis Gizoje
+gallery|Didžioji galerija Didžiosios piramidės viduje, 1984 m.
+vent|Juodasis rūkalius, karštoji versmė gilaus vandenyno dugne
+bismuth|Bismuto kristalas pro makroobjektyvą
+naica|Kristalų urvas Naikoje, Meksikoje. Apačioje esantis žmogus rodo mastelį.
+fluorite|Mėlynas fluoritas Milano gamtos istorijos muziejuje
+orion|Oriono ūkas, kokį jį matė Hablo teleskopas
+dexter|Deksterio dvaras su statulomis Niuberiporte, XIX amžiaus graviūroje
+wombat|Paprastasis vombatas Marijos saloje, Tasmanijoje
+wombat2|Jaunas vombatas Marijos saloje, Tasmanijoje
+papyrus|Edvino Smito medicinos papirusas. Tai ne Merero dienoraštis, bet jame matyti toks pat greitas raštas juodu ir raudonu rašalu.
+felucca|Burinės valtys Nile saulei leidžiantis
+saqqara|Džoserio laiptuotoji piramidė Sakaroje
+planet|Dailininko įsivaizduota kita planeta, 29 Cygni b
+incense|Smilkalai šiandien. Šis paprotys daug senesnis už raštą.
+desert|Smiltainio kraštas prie Al Ulos, Saudo Arabija
+lascaux|Nupiešti Lasko gyvūnai. Pats urvas uždarytas, o lankytojai mato tikslias kopijas.
+earth|NASA „Mėlynasis rutuliukas“. Palydovai sausumą mato išsamiai, o vandenyno dugnas lieka paslėptas po vientisa mėlyne.
+stars|Paukščių Takas virš jūros
+nodules|Pintis Klariono–Klipertono zonos lygumoje 2019 m. Tamsūs gabalai aplink ją yra konkrecijos.
+moai|Ahu Tongarikio statulos, Velykų sala
+moai2|Karjero šlaite paliktos statulos, Rano Raraku
+dodeca|Bronzinis dodekaedras
+dodeca2|Dodekaedras iš Aventiko, dabartinėje Šveicarijoje
+whale|Kuprotasis banginis. Niekas niekada nėra nufotografavęs 52 hercų banginio.
+whale2|Iš vandens iššokantis kuprotasis banginis
+milky|Po Paukščių Taku per Perseidus
+scribe|Sėdintis raštininkas, dažyta klintinė statula iš Sakaros, senesnė nei 4500 metų. Luvras

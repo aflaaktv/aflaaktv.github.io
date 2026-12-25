@@ -4,6 +4,8 @@
 //   node scripts/tr.mjs --stamp de/king-tut ...   puts it on these again, after a change in the English was carried over
 import fs from 'node:fs';
 import { mark, parse, files } from '../src/lib/tr.js';
+import { pages, lines, pageMark, read, DIR } from '../src/data/pages.js';
+import { langs } from '../src/data/langs.js';
 const load = async (d) => (fs.existsSync(`content/${d}`) ? Promise.all(fs.readdirSync(`content/${d}`).filter((f) => f.endsWith('.js')).map(async (f) => (await import(`${process.cwd()}/content/${d}/${f}`)).default)) : []);
 const items = [...(await load('videos')), ...(await load('news')), ...(await load('articles'))].filter((v) => !v.held), by = Object.fromEntries(items.map((x) => [x.slug, x]));
 const args = process.argv.slice(2), stamp = args[0] === '--stamp', named = args.slice(1), bad = [], old = [], have = {};
@@ -23,5 +25,16 @@ for (const { lang, slug, txt } of files()) {
   if (stamp && (named.length ? named.includes(id) : !t.from)) fs.writeFileSync(f, `# ${m}\n${txt.replace(/^# .*\n/, '')}`); else if (t.from !== m) old.push(id);
 }
 for (const [l, s] of Object.entries(have)) { const not = items.filter((x) => !s.has(x.slug)).map((x) => x.slug); console.log(`${l}: ${s.size} of ${items.length}${not.length ? `, waiting: ${not.join(' ')}` : ''}`); }
+// The pages about the site itself (content/site/<page>/<language>.txt): one line for each text of the English, in its order. They are named site/<page>/<language>.
+const kept = (s) => [...s.matchAll(/[\w.-]+@[\w.-]+\w|\{n\}|aflaak\.tv|Supabase|Resend|Cloudflare|GitHub|Google|MapLibre/g)].map((m) => m[0]).sort().join(' ');
+for (const page of Object.keys(pages)) {
+  const E = lines(page), m = pageMark(page), not = [];
+  for (const { code } of langs) {
+    if (code === 'en' || code === 'ar') continue; const t = read(page, code), id = `site/${page}/${code}`, say = (w) => t.from && t.from !== m ? null : bad.push([id, w]); if (!t) { not.push(code); continue; }
+    if (t.rows.length !== E.length) say(`${t.rows.length} lines for ${E.length}`); else E.forEach((e, i) => { if (!t.rows[i].trim()) say(`line ${i + 1} is empty`); if (kept(e) !== kept(t.rows[i])) say(`line ${i + 1}: ${kept(t.rows[i])} for ${kept(e)}`); if (args[0] === '--numbers' && nums(e) !== nums(t.rows[i])) console.log(`${id} line ${i + 1}: ${nums(e)}  |  ${nums(t.rows[i])}`); });
+    if (stamp && (named.length ? named.includes(id) : !t.from)) fs.writeFileSync(`${DIR}/${page}/${code}.txt`, `# ${m}\n${t.rows.join('\n')}\n`); else if (t.from !== m) old.push(id);
+  }
+  if (not.length) console.log(`page ${page}, waiting: ${not.length === langs.length - 2 ? 'all' : not.join(' ')}`);
+}
 console.log('changed in English since the translation, or without a mark:', old.length ? old.join(' ') : 'none'); console.log('wrong:', bad.length ? bad.map((b) => b.join(' ')).join('\n') : 'none');
 if (bad.length) process.exitCode = 1;

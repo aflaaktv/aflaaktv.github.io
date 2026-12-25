@@ -1,0 +1,17 @@
+# 0b933a8709
+圖片來源
+本站的每一張照片、它的作者，以及我們使用它所依據的授權。照片經過裁切和縮小，以配合頁面。
+授權
+原圖
+地圖
+地圖上的地球影像由我們用開放的衛星資料製作，經過拼接並調整了顏色。
+陸地：包含經過修改的 2020 年 Copernicus Sentinel 資料，由 Sentinel Hub 處理（120 公尺拼圖）
+近景：包含經過修改的 2023 至 2025 年 Copernicus Sentinel 資料
+Sentinel 資料條款
+海底與地形：NOAA ETOPO1、USGS GMTED2010 和 SRTM，經由 Terrain Tiles
+資料來源
+海岸線：Natural Earth
+公有領域
+地圖軟體：MapLibre GL JS
+猜文物
+遊戲中文物的照片來自大都會藝術博物館的開放取用藏品。每個答案都連結到博物館自己的紀錄。

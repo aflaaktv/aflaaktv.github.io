@@ -1,0 +1,42 @@
+cleo|Marmorpea Berliini Altes Museumis, mida peetakse tavaliselt Kleopatra VII-ks
+cleo2|Kleopatra ja tema poeg Caesarion Dendera templi seinal
+tut|Tutanhamoni kuldmaski koopia lähedalt
+tutmask|Mask, mis kattis muumia nägu. Näitustel üle maailma näidatakse ka selle täpseid koopiaid.
+tutwall|Tutanhamoni maalitud hauakamber, haud KV62
+tutdig|Rahvahulk haua serval, veebruar 1923
+valley|Ramses V ja Ramses VI haud, otse Tutanhamoni haua kõrval
+sphinx|Giza suur sfinks
+sphinx2|Sfinks Hafra püramiidi ees
+nose|Sfinks 19. sajandil, pooleldi liivast vaba. Käppade vahel seisab unenäosteel.
+roberts|Sfinks, nagu David Roberts selle 1839. aastal maalis
+sphinxnight|Sfinks ja püramiid öises valguses
+paws|Sfinks umbes 1875. aastal, rinnuni liiva all
+giza|Giza püramiidid lõunast, ees kuningannade väikesed püramiidid
+gizasun|Päikeseloojang Gizas
+gallery|Suur galerii Suure püramiidi sees, 1984
+vent|Must suitseja, kuumaveeallikas sügaval ookeani põhjas
+bismuth|Vismutikristall makroobjektiivi all
+naica|Kristallide koobas Naicas Mehhikos. Allpool olev inimene näitab mõõtu.
+fluorite|Sinine fluoriit Milano loodusloomuuseumis
+orion|Orioni udukogu, nagu Hubble’i teleskoop seda nägi
+dexter|Dexteri häärber ja selle kujud Newburyportis 19. sajandi trükipildil
+wombat|Vombat Maria saarel Tasmaanias
+wombat2|Noor vombat Maria saarel Tasmaanias
+papyrus|Edwin Smithi meditsiinipapüürus. See ei ole Mereri päevik, kuid näitab samasugust kiiret käekirja musta ja punase tindiga.
+felucca|Purjepaadid Niilusel päikeseloojangul
+saqqara|Džoseri astmikpüramiid Sakkaras
+planet|Kunstniku nägemus teisest planeedist, 29 Cygni b
+incense|Viiruk tänapäeval. See komme on kirjast palju vanem.
+desert|Liivakivimaastik Al-Ula lähedal Saudi Araabias
+lascaux|Lascaux’ maalitud loomad. Koobas ise on suletud ja külastajad näevad täpseid koopiaid.
+earth|NASA „Sinine marmorkuul“. Satelliidid näevad maismaad üksikasjalikult; ookeanipõhi jääb ühtlase sinise alla peitu.
+stars|Linnutee mere kohal
+nodules|Käsn Clarioni-Clippertoni vööndi tasandikul 2019. aastal. Tumedad kamakad selle ümber on noodulid.
+moai|Ahu Tongariki kujud Lihavõttesaarel
+moai2|Kivimurru nõlvale jäänud kujud, Rano Raraku
+dodeca|Pronksist dodekaeeder
+dodeca2|Dodekaeeder Aventicumist tänapäeva Šveitsis
+whale|Küürvaal. Keegi ei ole 52-hertsist vaala kunagi pildistanud.
+whale2|Veest välja hüppav küürvaal
+milky|Linnutee all perseiidide ajal
+scribe|Istuv kirjutaja, maalitud lubjakivist kuju Sakkarast, üle 4500 aasta vana. Louvre

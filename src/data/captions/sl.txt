@@ -1,0 +1,42 @@
+cleo|Marmorna glava v Starem muzeju v Berlinu, navadno prepoznana kot Kleopatra VII.
+cleo2|Kleopatra in njen sin Cezarion na steni templja v Denderi
+tut|Replika Tutankamonove zlate maske od blizu
+tutmask|Maska, ki je prekrivala obraz mumije. Razstave po svetu kažejo tudi njene natančne kopije.
+tutwall|Poslikana Tutankamonova grobna soba, grobnica KV62
+tutdig|Množica ob robu grobnice, februar 1923
+valley|Grobnica Ramzesa V. in VI., tik ob Tutankamonovi
+sphinx|Velika sfinga v Gizi
+sphinx2|Sfinga pred Kafrino piramido
+nose|Sfinga v 19. stoletju, napol osvobojena peska. Med tacama stoji Stela sanj.
+roberts|Sfinga, kot jo je leta 1839 naslikal David Roberts
+sphinxnight|Sfinga in piramida v nočni osvetlitvi
+paws|Sfinga okoli leta 1875, zasuta do prsi
+giza|Piramide v Gizi z juga, spredaj male piramide kraljic
+gizasun|Sončni zahod v Gizi
+gallery|Velika galerija v Veliki piramidi, 1984
+vent|Črni kadilec, vroč vrelec na dnu globokega oceana
+bismuth|Kristal bizmuta pod makro objektivom
+naica|Jama kristalov v Naici v Mehiki. Oseba spodaj kaže merilo.
+fluorite|Moder fluorit v Prirodoslovnem muzeju v Milanu
+orion|Orionova meglica, kot jo je videl teleskop Hubble
+dexter|Dexterjev dvorec s kipi v Newburyportu na grafiki iz 19. stoletja
+wombat|Navadni vombat na otoku Maria, Tasmanija
+wombat2|Mlad vombat na otoku Maria, Tasmanija
+papyrus|Medicinski papirus Edwina Smitha. Ni Mererjev dnevnik, kaže pa enako hitro pisavo s črnim in rdečim črnilom.
+felucca|Jadrnice na Nilu ob sončnem zahodu
+saqqara|Džoserjeva stopničasta piramida v Sakari
+planet|Umetniški prikaz drugega planeta, 29 Cygni b
+incense|Kadilo danes. Navada je precej starejša od pisave.
+desert|Pokrajina iz peščenjaka pri Al Uli v Savdski Arabiji
+lascaux|Naslikane živali iz Lascauxa. Jama sama je zaprta, obiskovalci vidijo natančne kopije.
+earth|Nasina »Modra frnikola«. Sateliti vidijo kopno do podrobnosti, dno oceana pa ostaja skrito pod enakomerno modrino.
+stars|Rimska cesta nad morjem
+nodules|Spužva na ravnini cone Clarion-Clipperton leta 2019. Temne grude okoli nje so noduli.
+moai|Kipi Ahu Tongariki, Velikonočni otok
+moai2|Kipi, ki so ostali na pobočju kamnoloma, Rano Raraku
+dodeca|Bronast dodekaeder
+dodeca2|Dodekaeder iz Aventikuma v današnji Švici
+whale|Kit grbavec. Kita z 52 herci ni še nihče nikoli fotografiral.
+whale2|Kit grbavec skače iz vode
+milky|Pod Rimsko cesto v času Perzeidov
+scribe|Sedeči pisar, poslikan apnenčast kip iz Sakare, star več kot 4500 let. Louvre

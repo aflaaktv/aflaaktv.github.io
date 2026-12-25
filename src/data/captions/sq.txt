@@ -1,0 +1,42 @@
+cleo|Kokë mermeri në Altes Museum të Berlinit, zakonisht e identifikuar si Kleopatra VII
+cleo2|Kleopatra dhe i biri i saj Cezarioni në murin e tempullit të Denderas
+tut|Një kopje e maskës së artë të Tutankamonit, nga afër
+tutmask|Maska që mbulonte fytyrën e mumjes. Ekspozitat nëpër botë tregojnë edhe kopje të sakta të saj.
+tutwall|Dhoma e pikturuar e varrimit të Tutankamonit, varri KV62
+tutdig|Një turmë në buzë të varrit, shkurt 1923
+valley|Varri i Ramsesit V dhe VI, pikërisht pranë atij të Tutankamonit
+sphinx|Sfinksi i Madh i Gizës
+sphinx2|Sfinksi përballë piramidës së Kefrenit
+nose|Sfinksi në shekullin XIX, gjysmë i çliruar nga rëra. Stela e Ëndrrës qëndron mes putrave.
+roberts|Sfinksi siç e pikturoi David Roberts në 1839
+sphinxnight|Sfinksi dhe një piramidë të ndriçuara natën
+paws|Sfinksi rreth vitit 1875, i mbuluar deri në gjoks
+giza|Piramidat e Gizës nga jugu, me piramidat e vogla të mbretëreshave përpara
+gizasun|Perëndim dielli në Gizë
+gallery|Galeria e Madhe brenda Piramidës së Madhe, 1984
+vent|Një tymosës i zi, burim i nxehtë në fundin e thellë të oqeanit
+bismuth|Një kristal bismuti nën një lente makro
+naica|Shpella e Kristaleve në Naika, Meksikë. Njeriu poshtë tregon përmasat.
+fluorite|Fluorit blu në Muzeun e Historisë Natyrore në Milano
+orion|Mjegullnaja e Orionit siç e pa teleskopi Hubble
+dexter|Pallati i Dexterit dhe statujat e tij në Newburyport, në një gravurë të shekullit XIX
+wombat|Një vombat i zakonshëm në ishullin Maria, Tasmani
+wombat2|Një vombat i ri në ishullin Maria, Tasmani
+papyrus|Papirusi mjekësor Edwin Smith. Nuk është ditari i Mererit, por tregon të njëjtin lloj shkrimi të shpejtë me bojë të zezë dhe të kuqe.
+felucca|Varka me vela në Nil në perëndim të diellit
+saqqara|Piramida me shkallë e Xhoserit në Sakara
+planet|Paraqitje artistike e një planeti tjetër, 29 Cygni b
+incense|Temjani sot. Zakoni është shumë më i vjetër se shkrimi.
+desert|Vend me gurë ranorë pranë AlUlës, Arabia Saudite
+lascaux|Kafshët e pikturuara të Laskosë. Vetë shpella është e mbyllur dhe vizitorët shohin kopje të sakta.
+earth|«Mermeri blu» i NASA-s. Satelitët e shohin tokën me hollësi; fundi i oqeanit mbetet i fshehur nën një blu të njëtrajtshme.
+stars|Rruga e Qumështit mbi det
+nodules|Një sfungjer në rrafshin e zonës Clarion-Clipperton në 2019. Copat e errëta përreth janë nodule.
+moai|Statujat e Ahu Tongarikit, Ishulli i Pashkëve
+moai2|Statuja të mbetura në shpatin e gurores, Rano Raraku
+dodeca|Një dodekaedër bronzi
+dodeca2|Dodekaedri nga Aventicumi, në Zvicrën e sotme
+whale|Një balenë me gungë. Askush nuk e ka fotografuar ndonjëherë balenën 52 herc.
+whale2|Një balenë me gungë duke kërcyer nga uji
+milky|Nën Rrugën e Qumështit gjatë Perseideve
+scribe|Shkruesi i Ulur, statujë gëlqerori e pikturuar nga Sakara, më shumë se 4.500 vjeçare. Muzeu i Luvrit

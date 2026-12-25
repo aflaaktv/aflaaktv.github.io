@@ -1,0 +1,17 @@
+# 0b933a8709
+Sursele imaginilor
+Toate fotografiile de pe acest site, cine le-a făcut și sub ce licență le folosim. Fotografiile sunt decupate și micșorate ca să încapă în pagini.
+Licență
+Original
+Harta
+Am făcut imaginea Pământului de pe hartă din date satelitare deschise, le-am îmbinat și le-am ajustat culorile.
+Uscat: conține date Copernicus Sentinel din 2020 modificate, prelucrate de Sentinel Hub (mozaic de 120 m)
+Prim-planuri: conține date Copernicus Sentinel din 2023 până în 2025 modificate
+Condițiile datelor Sentinel
+Fundul mării și relieful: NOAA ETOPO1, USGS GMTED2010 și SRTM, prin Terrain Tiles
+Surse
+Linii de coastă: Natural Earth
+Domeniu public
+Software-ul hărții: MapLibre GL JS
+Ghicește obiectul
+Fotografiile obiectelor din joc provin din colecția cu acces deschis a Metropolitan Museum of Art. Fiecare răspuns trimite la fișa muzeului.

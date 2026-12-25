@@ -1,0 +1,11 @@
+# c078c50b12
+Chaque affirmation de nos films, avec le poids des preuves qui l’appuient : quatre barres quand elle est établie, aucune quand elle est réfutée.
+Les preuves la confirment
+Encore contesté
+Légende
+Affirmation suivante
+Votre score
+Exact.
+Pas tout à fait.
+Toutes les affirmations
+Toutes

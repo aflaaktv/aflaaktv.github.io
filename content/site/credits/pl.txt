@@ -1,0 +1,17 @@
+# 0b933a8709
+Źródła zdjęć
+Każde zdjęcie na tej stronie, kto je zrobił i na jakiej licencji z niego korzystamy. Zdjęcia są przycięte i zmniejszone, żeby pasowały do stron.
+Licencja
+Oryginał
+Mapa
+Obraz Ziemi na mapie zrobiliśmy z otwartych danych satelitarnych, połączyliśmy je i dostosowaliśmy ich kolory.
+Ląd: zawiera zmodyfikowane dane Copernicus Sentinel z 2020 roku, przetworzone przez Sentinel Hub (mozaika 120 m)
+Zbliżenia: zawiera zmodyfikowane dane Copernicus Sentinel z lat od 2023 do 2025
+Warunki danych Sentinel
+Dno morskie i rzeźba terenu: NOAA ETOPO1, USGS GMTED2010 i SRTM, przez Terrain Tiles
+Źródła
+Linie brzegowe: Natural Earth
+Domena publiczna
+Oprogramowanie mapy: MapLibre GL JS
+Odgadnij zabytek
+Zdjęcia przedmiotów w grze pochodzą z kolekcji otwartego dostępu Metropolitan Museum of Art. Każda odpowiedź prowadzi do zapisu samego muzeum.

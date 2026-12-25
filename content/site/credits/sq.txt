@@ -1,0 +1,17 @@
+# 0b933a8709
+Burimet e figurave
+Të gjitha fotografitë e kësaj faqeje, kush i bëri dhe me cilën licencë i përdorim. Fotografitë janë prerë dhe zvogëluar që të hyjnë në faqe.
+Licenca
+Origjinali
+Harta
+Pamjen e Tokës në hartë e bëmë nga të dhëna satelitore të hapura, i bashkuam dhe ua rregulluam ngjyrat.
+Toka: përmban të dhëna të ndryshuara Copernicus Sentinel të vitit 2020, të përpunuara nga Sentinel Hub (mozaik 120 m)
+Pamje nga afër: përmban të dhëna të ndryshuara Copernicus Sentinel nga 2023 deri në 2025
+Kushtet e të dhënave Sentinel
+Fundi i detit dhe relievi: NOAA ETOPO1, USGS GMTED2010 dhe SRTM, përmes Terrain Tiles
+Burimet
+Vijat bregdetare: Natural Earth
+Pronë publike
+Programi i hartës: MapLibre GL JS
+Gjej objektin
+Fotografitë e objekteve në lojë janë nga koleksioni me qasje të hapur i Metropolitan Museum of Art. Çdo përgjigje çon te regjistri i vetë muzeut.

@@ -1,0 +1,17 @@
+# 0b933a8709
+Kuvien lähteet
+Kaikki tämän sivuston valokuvat, niiden tekijät ja lisenssi, jolla käytämme niitä. Kuvat on rajattu ja pienennetty sivuille sopiviksi.
+Lisenssi
+Alkuperäinen
+Kartta
+Teimme kartan kuvan Maasta avoimesta satelliittiaineistosta, yhdistimme sen ja säädimme sen värejä.
+Maa-alueet: sisältää muokattua Copernicus Sentinel -aineistoa vuodelta 2020, käsitellyt Sentinel Hub (120 m:n mosaiikki)
+Lähikuvat: sisältää muokattua Copernicus Sentinel -aineistoa vuosilta 2023–2025
+Sentinel-aineiston ehdot
+Merenpohja ja pinnanmuodot: NOAA ETOPO1, USGS GMTED2010 ja SRTM, Terrain Tiles -palvelun kautta
+Lähteet
+Rantaviivat: Natural Earth
+Vapaasti käytettävä
+Karttaohjelmisto: MapLibre GL JS
+Arvaa esine
+Pelin esineiden kuvat ovat Metropolitan Museum of Artin avoimesta kokoelmasta. Jokaisesta vastauksesta on linkki museon omaan tietueeseen.

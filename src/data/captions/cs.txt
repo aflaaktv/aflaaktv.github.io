@@ -32,3 +32,11 @@ lascaux|Malovaná zvířata v Lascaux. Jeskyně sama je uzavřená a návštěvn
 earth|Modrá skleněnka od NASA. Pevninu vidí družice do podrobností, dno oceánu zůstává skryté pod jednolitou modří.
 stars|Mléčná dráha nad mořem
 nodules|Houba na pláni zóny Clarion-Clipperton v roce 2019. Tmavé hroudy kolem ní jsou konkrece.
+moai|Sochy Ahu Tongariki na Velikonočním ostrově
+moai2|Sochy zanechané na svahu lomu, Rano Raraku
+dodeca|Bronzový dodekaedr
+dodeca2|Dodekaedr z Aventica v dnešním Švýcarsku
+whale|Keporkak. Velrybu s hlasem 52 hertzů ještě nikdo nikdy nevyfotografoval.
+whale2|Keporkak vyskakující z vody
+milky|Pod Mléčnou dráhou v době Perseid
+scribe|Sedící písař, malovaná vápencová socha ze Sakkáry stará přes 4500 let. Louvre

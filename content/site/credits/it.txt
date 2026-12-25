@@ -1,0 +1,17 @@
+# 0b933a8709
+Crediti delle immagini
+Tutte le foto di questo sito, chi le ha fatte e con quale licenza le usiamo. Le foto sono ritagliate e rimpicciolite per adattarle alle pagine.
+Licenza
+Originale
+La mappa
+Abbiamo ricavato l’immagine della Terra della mappa da dati satellitari aperti, li abbiamo uniti e ne abbiamo regolato i colori.
+Terre emerse: contiene dati Copernicus Sentinel 2020 modificati, elaborati da Sentinel Hub (mosaico a 120 m)
+Vedute ravvicinate: contiene dati Copernicus Sentinel dal 2023 al 2025 modificati
+Condizioni dei dati Sentinel
+Fondale marino e rilievo: NOAA ETOPO1, USGS GMTED2010 e SRTM, tramite Terrain Tiles
+Fonti
+Linee di costa: Natural Earth
+Pubblico dominio
+Software della mappa: MapLibre GL JS
+Indovina il reperto
+Le foto degli oggetti del gioco vengono dalla collezione ad accesso aperto del Metropolitan Museum of Art. Ogni risposta rimanda alla scheda del museo.

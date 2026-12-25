@@ -1,0 +1,42 @@
+cleo|Mramorová hlava v Altes Museum v Berlíne, zvyčajne určovaná ako Kleopatra VII.
+cleo2|Kleopatra a jej syn Kaisarion na stene chrámu v Dendere
+tut|Replika zlatej Tutanchamónovej masky zblízka
+tutmask|Maska, ktorá zakrývala tvár múmie. Výstavy po celom svete ukazujú aj jej presné kópie.
+tutwall|Maľovaná pohrebná komora Tutanchamóna, hrobka KV62
+tutdig|Dav na okraji hrobky, február 1923
+valley|Hrobka Ramesseho V. a VI., hneď vedľa Tutanchamónovej
+sphinx|Veľká sfinga v Gíze
+sphinx2|Sfinga pred Rachefovou pyramídou
+nose|Sfinga v 19. storočí, napoly oslobodená od piesku. Medzi labami stojí Snová stéla.
+roberts|Sfinga, ako ju v roku 1839 namaľoval David Roberts
+sphinxnight|Sfinga a pyramída v nočnom osvetlení
+paws|Sfinga okolo roku 1875, zasypaná po hruď
+giza|Pyramídy v Gíze z juhu, vpredu malé pyramídy kráľovien
+gizasun|Západ slnka v Gíze
+gallery|Veľká galéria vo vnútri Veľkej pyramídy, 1984
+vent|Čierny fajčiar, horúci prameň na dne hlbokého oceánu
+bismuth|Kryštál bizmutu pod makroobjektívom
+naica|Jaskyňa kryštálov v Naici v Mexiku. Osoba dole ukazuje mierku.
+fluorite|Modrý fluorit v Prírodovednom múzeu v Miláne
+orion|Hmlovina v Orióne, ako ju videl teleskop Hubble
+dexter|Dexterovo sídlo so sochami v Newburyporte na rytine z 19. storočia
+wombat|Vombat hladkosrstý na ostrove Maria, Tasmánia
+wombat2|Mladý vombat na ostrove Maria, Tasmánia
+papyrus|Lekársky papyrus Edwina Smitha. Nie je to Mererov denník, ale ukazuje rovnaký druh rýchleho písma čiernym a červeným atramentom.
+felucca|Plachetnice na Níle pri západe slnka
+saqqara|Džoserova stupňovitá pyramída v Sakkáre
+planet|Umelecká predstava inej planéty, 29 Cygni b
+incense|Kadidlo dnes. Tento zvyk je oveľa starší než písmo.
+desert|Pieskovcová krajina pri Al-Ule v Saudskej Arábii
+lascaux|Maľované zvieratá z Lascaux. Samotná jaskyňa je zatvorená a návštevníci vidia presné kópie.
+earth|„Modrá guľôčka“ od NASA. Družice vidia pevninu podrobne, dno oceánu zostáva skryté pod jednoliatou modrou.
+stars|Mliečna cesta nad morom
+nodules|Hubka na rovine zóny Clarion-Clipperton v roku 2019. Tmavé hrudky okolo nej sú konkrécie.
+moai|Sochy Ahu Tongariki, Veľkonočný ostrov
+moai2|Sochy ponechané na svahu lomu, Rano Raraku
+dodeca|Bronzový dodekaéder
+dodeca2|Dodekaéder z Aventica v dnešnom Švajčiarsku
+whale|Vráskavec dlhoplutvý. Veľrybu s hlasom 52 hertzov ešte nikto nikdy neodfotografoval.
+whale2|Vráskavec dlhoplutvý vyskakuje z vody
+milky|Pod Mliečnou cestou počas Perzeíd
+scribe|Sediaci pisár, maľovaná vápencová socha zo Sakkáry stará vyše 4500 rokov. Louvre

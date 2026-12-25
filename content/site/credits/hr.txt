@@ -1,0 +1,17 @@
+# 0b933a8709
+Izvori slika
+Sve fotografije na ovoj stranici, tko ih je snimio i pod kojom ih licencijom koristimo. Fotografije su izrezane i smanjene da stanu na stranice.
+Licencija
+Izvornik
+Karta
+Sliku Zemlje na karti napravili smo od otvorenih satelitskih podataka, spojili ih i prilagodili im boje.
+Kopno: sadrži izmijenjene podatke Copernicus Sentinel iz 2020., koje je obradio Sentinel Hub (mozaik od 120 m)
+Krupni planovi: sadrži izmijenjene podatke Copernicus Sentinel od 2023. do 2025.
+Uvjeti za podatke Sentinel
+Morsko dno i reljef: NOAA ETOPO1, USGS GMTED2010 i SRTM, putem Terrain Tilesa
+Izvori
+Obalne crte: Natural Earth
+Javno dobro
+Softver karte: MapLibre GL JS
+Pogodite predmet
+Fotografije predmeta u igri iz zbirke su otvorenog pristupa Muzeja Metropolitan. Svaki odgovor vodi na zapis samog muzeja.

@@ -32,3 +32,11 @@ lascaux|Lascaux’n maalatut eläimet. Itse luola on suljettu, ja kävijät näk
 earth|NASAn ”Blue Marble”. Satelliitit näkevät maan yksityiskohtaisesti, mutta merenpohja pysyy piilossa tasaisen sinen alla.
 stars|Linnunrata meren yllä
 nodules|Sieni Clarion-Clippertonin vyöhykkeen tasangolla vuonna 2019. Tummat möykyt sen ympärillä ovat noduuleja.
+moai|Ahu Tongarikin patsaat, Pääsiäissaari
+moai2|Louhoksen rinteeseen jääneitä patsaita, Rano Raraku
+dodeca|Pronssinen dodekaedri
+dodeca2|Aventicumin dodekaedri nykyisestä Sveitsistä
+whale|Ryhävalas. Kukaan ei ole koskaan valokuvannut 52 hertsin valasta.
+whale2|Vedestä hyppäävä ryhävalas
+milky|Linnunradan alla perseidien aikaan
+scribe|Istuva kirjuri, maalattu kalkkikiviveistos Sakkarasta, yli 4 500 vuotta vanha. Louvre

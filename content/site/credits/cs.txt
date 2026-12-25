@@ -1,0 +1,17 @@
+# 0b933a8709
+Zdroje obrázků
+Všechny fotografie na tomto webu, kdo je pořídil a pod jakou licencí je používáme. Fotografie jsou oříznuté a zmenšené, aby se vešly na stránky.
+Licence
+Originál
+Mapa
+Obraz Země na mapě jsme vytvořili z otevřených družicových dat, spojili je a upravili jejich barvy.
+Pevnina: obsahuje upravená data Copernicus Sentinel z roku 2020 zpracovaná službou Sentinel Hub (mozaika 120 m)
+Detailní záběry: obsahuje upravená data Copernicus Sentinel z let 2023 až 2025
+Podmínky dat Sentinel
+Mořské dno a reliéf: NOAA ETOPO1, USGS GMTED2010 a SRTM, přes Terrain Tiles
+Zdroje
+Pobřežní linie: Natural Earth
+Volné dílo
+Software mapy: MapLibre GL JS
+Uhodněte předmět
+Fotografie předmětů ve hře jsou ze sbírky s otevřeným přístupem Metropolitního muzea umění. Každá odpověď odkazuje na záznam samotného muzea.

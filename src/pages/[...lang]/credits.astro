@@ -1,16 +1,13 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Photo from '../../components/Photo.astro';
-import { full, langPaths } from '../../lib/content.js';
+import { langPaths } from '../../lib/content.js';
+import { pages, speaks } from '../../data/pages.js';
 import { names, credit, caption } from '../../data/pictures.js';
-export const getStaticPaths = () => langPaths(full);
-const { lang } = Astro.props;
-const T = { en: ['Picture credits', 'Every photo on this site, who made it and under which licence we use it. The photos are cropped and made smaller to fit the pages.', 'Licence', 'Original'], ar: ['حقوق الصور', 'كل صور الموقع ومن التقطها وبأي رخصة نستخدمها. وقد اقتُصّت الصور وصُغّرت لتناسب الصفحات.', 'الرخصة', 'الأصل'] }[lang];
-const by = 'https://creativecommons.org/licenses/by/4.0/', esa = 'https://sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice', ter = 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md', mit = '/licences/maplibre.txt';
-const M = { en: ['The map', 'We made the map’s picture of the Earth from open satellite data, joined it, and adjusted its colours.', [['Land: contains modified Copernicus Sentinel data 2020, processed by Sentinel Hub (120 m mosaic)', 'CC BY 4.0', by], ['Close-ups: contains modified Copernicus Sentinel data 2023 to 2025', 'Sentinel data terms', esa], ['Sea floor and relief: NOAA ETOPO1, USGS GMTED2010 and SRTM, through Terrain Tiles', 'Sources', ter], ['Coastlines: Natural Earth', 'Public domain', 'https://www.naturalearthdata.com/about/terms-of-use/'], ['Map software: MapLibre GL JS', 'BSD 3-Clause', mit]]], ar: ['الخريطة', 'صنعنا صورة الأرض في الخريطة من بيانات أقمار صناعية مفتوحة، وجمعناها وعدّلنا ألوانها.', [['اليابسة: تحتوي بيانات معدّلة من Copernicus Sentinel لعام 2020 عالجتها Sentinel Hub (فسيفساء بدقة 120 مترًا)', 'CC BY 4.0', by], ['الصور القريبة: تحتوي بيانات معدّلة من Copernicus Sentinel للأعوام 2023 إلى 2025', 'شروط بيانات Sentinel', esa], ['قاع البحر والتضاريس: NOAA ETOPO1 وUSGS GMTED2010 وSRTM عبر Terrain Tiles', 'المصادر', ter], ['السواحل: Natural Earth', 'ملكية عامة', 'https://www.naturalearthdata.com/about/terms-of-use/'], ['برنامج الخريطة: MapLibre GL JS', 'BSD 3-Clause', mit]]] }[lang];
-const G = { en: ['Guess the Artifact', 'The photos of the objects in the game are from the Open Access collection of The Metropolitan Museum of Art. Each answer links to the museum’s own record.'], ar: ['خمّن الأثر', 'صور القطع في اللعبة من مجموعة الصور المفتوحة لمتحف المتروبوليتان للفنون. وفي كل إجابة رابط إلى سجل القطعة عند المتحف.'] }[lang];
+export const getStaticPaths = () => langPaths(speaks('credits'));
+const { lang } = Astro.props, { text: T, map: M, game: G } = pages.credits[lang];
 ---
-<Base lang={lang} path="credits/" title={T[0]} desc={T[1]} alts={full}>
+<Base lang={lang} path="credits/" title={T[0]} desc={T[1]} alts={speaks('credits')}>
   <header class="hero slim" style="--c:#a8552c"><div class="cam"><Photo name="lascaux" alt="" eager /></div><div class="say"><h1>{T[0]}</h1><p class="dek">{T[1]}</p></div></header>
   <section class="band" id="map" style="padding-bottom:0"><h2>{M[0]}</h2><p>{M[1]}</p><ul>{M[2].map(([t, l, h]) => <li>{t}: <a href={h} rel="license noopener">{l}</a></li>)}</ul></section>
   <section class="band" id="guess" style="padding-bottom:0"><h2>{G[0]}</h2><p>{G[1]} <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0 1.0</a></p></section>

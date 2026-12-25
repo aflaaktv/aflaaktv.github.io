@@ -1,0 +1,42 @@
+cleo|Cap de marbre de l’Altes Museum de Berlín, generalment identificat com Cleòpatra VII
+cleo2|Cleòpatra i el seu fill Cesarió a la paret del temple de Dendera
+tut|Una rèplica de la màscara d’or de Tutankamon, de prop
+tutmask|La màscara que cobria el rostre de la mòmia. Exposicions d’arreu del món també en mostren còpies exactes.
+tutwall|La cambra funerària pintada de Tutankamon, tomba KV62
+tutdig|Una multitud a la vora de la tomba, febrer del 1923
+valley|La tomba de Ramsès V i VI, just al costat de la de Tutankamon
+sphinx|La Gran Esfinx de Gizeh
+sphinx2|L’Esfinx davant de la piràmide de Khefren
+nose|L’Esfinx al segle XIX, mig alliberada de la sorra. L’Estela del Somni és entre les potes.
+roberts|L’Esfinx tal com la va pintar David Roberts el 1839
+sphinxnight|L’Esfinx i una piràmide il·luminades de nit
+paws|L’Esfinx cap al 1875, enterrada fins al pit
+giza|Les piràmides de Gizeh des del sud, amb les petites piràmides de les reines al davant
+gizasun|Posta de sol a Gizeh
+gallery|La Gran Galeria dins de la Gran Piràmide, 1984
+vent|Una fumarola negra, una font calenta al fons de l’oceà
+bismuth|Un cristall de bismut sota una lent macro
+naica|La Cova dels Cristalls de Naica, Mèxic. La persona de baix en mostra l’escala.
+fluorite|Fluorita blava al Museu d’Història Natural de Milà
+orion|La nebulosa d’Orió vista pel telescopi Hubble
+dexter|La mansió de Dexter i les seves estàtues a Newburyport, en un gravat del segle XIX
+wombat|Un uombat comú a l’illa Maria, Tasmània
+wombat2|Un uombat jove a l’illa Maria, Tasmània
+papyrus|El papir mèdic Edwin Smith. No és el diari de Merer, però mostra el mateix tipus d’escriptura ràpida amb tinta negra i vermella.
+felucca|Barques de vela al Nil a la posta de sol
+saqqara|La piràmide esglaonada de Djoser a Saqqara
+planet|Representació artística d’un altre planeta, 29 Cygni b
+incense|Encens avui. El costum és molt més antic que l’escriptura.
+desert|Terra de gres prop d’Al-Ula, Aràbia Saudita
+lascaux|Els animals pintats de Lascaux. La cova mateixa és tancada, i els visitants en veuen còpies exactes.
+earth|La «Bala blava» de la NASA. Els satèl·lits veuen la terra amb detall; el fons de l’oceà queda amagat sota un blau uniforme.
+stars|La Via Làctia sobre el mar
+nodules|Una esponja a la plana de la zona Clarion-Clipperton el 2019. Els blocs foscos del voltant són nòduls.
+moai|Les estàtues de l’Ahu Tongariki, illa de Pasqua
+moai2|Estàtues que van quedar al vessant de la pedrera, Rano Raraku
+dodeca|Un dodecaedre de bronze
+dodeca2|El dodecaedre d’Aventicum, a l’actual Suïssa
+whale|Una balena geperuda. Ningú no ha fotografiat mai la balena de 52 hertz.
+whale2|Una balena geperuda saltant fora de l’aigua
+milky|Sota la Via Làctia durant els Perseids
+scribe|L’escriba assegut, estàtua de calcària pintada de Saqqara, de més de 4.500 anys. Museu del Louvre

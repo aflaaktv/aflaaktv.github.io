@@ -3,6 +3,7 @@ import raw from '../data/youtube.json';
 import { langs, byCode, href, site } from '../data/langs.js';
 import { ui } from '../data/ui.js';
 import { attach } from './tr.js';
+import { pages } from '../data/pages.js';
 const now = new Date();
 const mods = (g) => Object.values(g).map((m) => m.default);
 export const videos = mods(import.meta.glob('../../content/videos/*.js', { eager: true }))
@@ -22,10 +23,12 @@ export const SHOW = 40;
 export const newsMonths = news.length > SHOW ? [...new Set(news.map((n) => n.date.slice(0, 7)))] : [];
 export const films = videos.filter((v) => v.kind === 'film');
 export const shorts = videos.filter((v) => v.kind === 'short');
-// The pages about the site itself (how we work, evidence, privacy, rules) exist in these two.
+// The two languages that the team writes in. The pages about the site itself: src/data/pages.js.
 export const full = ['en', 'ar'];
 // The languages that a film article, story or article can be read in, and the one a reader of `lang` gets.
 export const tongues = (x) => langs.map((l) => l.code).filter((c) => x[c]?.body);
+// The languages with verdicts of their own: the evidence page and the quiz are made of them.
+export const claimLangs = langs.map((l) => l.code).filter((c) => pages.evidence[c] && videos.some((v) => v[c]?.body));
 export const best = (x, lang) => (x[lang]?.body ? lang : 'en');
 const some = (list) => langs.map((l) => l.code).filter((c) => list.some((x) => x[c]?.body));
 export const newsLangs = some(news), articleLangs = some(articles), readLangs = some([...videos, ...news, ...articles]);

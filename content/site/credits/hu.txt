@@ -1,0 +1,17 @@
+# 0b933a8709
+Képek forrása
+A webhely minden fényképe, a készítője és a licenc, amely alapján használjuk. A fényképeket levágtuk és kicsinyítettük, hogy elférjenek az oldalakon.
+Licenc
+Eredeti
+A térkép
+A térkép Föld-képét nyílt műholdas adatokból készítettük, összeillesztettük őket, és kiigazítottuk a színeiket.
+Szárazföld: módosított Copernicus Sentinel-adatokat tartalmaz 2020-ból, a Sentinel Hub feldolgozásában (120 m-es mozaik)
+Közeli képek: módosított Copernicus Sentinel-adatokat tartalmaz 2023 és 2025 közöttről
+A Sentinel-adatok feltételei
+Tengerfenék és domborzat: NOAA ETOPO1, USGS GMTED2010 és SRTM, a Terrain Tiles közvetítésével
+Források
+Partvonalak: Natural Earth
+Közkincs
+Térképszoftver: MapLibre GL JS
+Találd ki a leletet
+A játékban szereplő tárgyak fényképei a Metropolitan Museum of Art nyílt hozzáférésű gyűjteményéből valók. Minden válasz a múzeum saját nyilvántartására mutat.

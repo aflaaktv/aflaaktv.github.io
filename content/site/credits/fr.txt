@@ -1,0 +1,17 @@
+# 0b933a8709
+Crédits des images
+Toutes les photos de ce site, leurs auteurs et la licence sous laquelle nous les utilisons. Les photos sont recadrées et réduites pour tenir dans les pages.
+Licence
+Original
+La carte
+Nous avons fait l’image de la Terre de la carte à partir de données satellites ouvertes, que nous avons assemblées et dont nous avons ajusté les couleurs.
+Terres : contient des données Copernicus Sentinel 2020 modifiées, traitées par Sentinel Hub (mosaïque à 120 m)
+Vues rapprochées : contient des données Copernicus Sentinel 2023 à 2025 modifiées
+Conditions des données Sentinel
+Fond marin et relief : NOAA ETOPO1, USGS GMTED2010 et SRTM, par Terrain Tiles
+Sources
+Traits de côte : Natural Earth
+Domaine public
+Logiciel de la carte : MapLibre GL JS
+Devinez l’objet
+Les photos des objets du jeu viennent de la collection en accès libre du Metropolitan Museum of Art. Chaque réponse renvoie à la notice du musée.

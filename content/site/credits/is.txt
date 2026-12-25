@@ -1,0 +1,17 @@
+# 0b933a8709
+Uppruni mynda
+Hver ljósmynd á þessum vef, hver tók hana og með hvaða leyfi við notum hana. Myndirnar eru skornar og minnkaðar svo þær passi á síðurnar.
+Leyfi
+Frumgerð
+Kortið
+Við gerðum mynd kortsins af jörðinni úr opnum gervihnattagögnum, settum þau saman og löguðum litina.
+Land: inniheldur breytt Copernicus Sentinel-gögn frá 2020, unnin af Sentinel Hub (120 m mósaík)
+Nærmyndir: inniheldur breytt Copernicus Sentinel-gögn frá 2023 til 2025
+Skilmálar Sentinel-gagna
+Hafsbotn og landslag: NOAA ETOPO1, USGS GMTED2010 og SRTM, gegnum Terrain Tiles
+Heimildir
+Strandlínur: Natural Earth
+Almenningseign
+Kortahugbúnaður: MapLibre GL JS
+Giskaðu á gripinn
+Myndirnar af gripunum í leiknum eru úr opnu safni Metropolitan-safnsins í New York. Hvert svar tengir í skráningu safnsins sjálfs.

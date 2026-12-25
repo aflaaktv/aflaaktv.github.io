@@ -1,0 +1,42 @@
+cleo|Marmarahöfuð í Altes Museum í Berlín, yfirleitt talið vera Kleópatra VII.
+cleo2|Kleópatra og sonur hennar Sesaríon á vegg musterisins í Dendera
+tut|Eftirlíking af gullgrímu Tútankamons í návígi
+tutmask|Gríman sem huldi andlit múmíunnar. Sýningar víða um heim sýna líka nákvæmar eftirlíkingar af henni.
+tutwall|Málaða grafhýsi Tútankamons, gröf KV62
+tutdig|Mannfjöldi við brún grafarinnar, febrúar 1923
+valley|Gröf Ramsesar V. og VI., rétt við gröf Tútankamons
+sphinx|Sfinxinn mikli í Gísa
+sphinx2|Sfinxinn fyrir framan pýramída Kafre
+nose|Sfinxinn á 19. öld, hálfur upp úr sandinum. Draumasteinninn stendur milli loppanna.
+roberts|Sfinxinn eins og David Roberts málaði hann 1839
+sphinxnight|Sfinxinn og pýramídi upplýst að nóttu
+paws|Sfinxinn um 1875, grafinn upp að bringu
+giza|Pýramídarnir í Gísa úr suðri, með litlu drottningapýramídunum fyrir framan
+gizasun|Sólsetur í Gísa
+gallery|Gangurinn mikli inni í Pýramídanum mikla, 1984
+vent|Svartur strókur, heit uppspretta á botni djúphafsins
+bismuth|Bismútkristall undir makrólinsu
+naica|Kristallahellirinn í Naica í Mexíkó. Manneskjan neðst sýnir stærðina.
+fluorite|Blátt flúorít í náttúrugripasafninu í Mílanó
+orion|Sverðþokan í Óríon eins og Hubble-sjónaukinn sá hana
+dexter|Setur Dexters og styttur þess í Newburyport á prentmynd frá 19. öld
+wombat|Vambi á Maríueyju, Tasmaníu
+wombat2|Ungur vambi á Maríueyju, Tasmaníu
+papyrus|Edwin Smith-lækningapapírusinn. Hann er ekki dagbók Merers en sýnir sams konar hraðritaða skrift með svörtu og rauðu bleki.
+felucca|Seglbátar á Níl við sólsetur
+saqqara|Þrepapýramídi Djosers í Sakkara
+planet|Hugmynd listamanns um aðra reikistjörnu, 29 Cygni b
+incense|Reykelsi í dag. Siðurinn er miklu eldri en ritlistin.
+desert|Sandsteinsland nálægt AlUla í Sádi-Arabíu
+lascaux|Máluðu dýrin í Lascaux. Hellirinn sjálfur er lokaður og gestir sjá nákvæmar eftirlíkingar.
+earth|„Bláa marmarakúlan“ frá NASA. Gervitungl sjá landið í smáatriðum en hafsbotninn er hulinn undir jöfnum bláma.
+stars|Vetrarbrautin yfir hafinu
+nodules|Svampur á sléttu Clarion-Clipperton-svæðisins árið 2019. Dökku molarnir í kring eru hnyðlingar.
+moai|Stytturnar við Ahu Tongariki á Páskaeyju
+moai2|Styttur sem urðu eftir í hlíð grjótnámunnar, Rano Raraku
+dodeca|Tólfflötungur úr bronsi
+dodeca2|Tólfflötungurinn frá Aventicum í núverandi Sviss
+whale|Hnúfubakur. Enginn hefur nokkurn tíma ljósmyndað 52 herta hvalinn.
+whale2|Hnúfubakur stekkur upp úr sjónum
+milky|Undir Vetrarbrautinni á tíma Persíta
+scribe|Sitjandi skrifarinn, máluð kalksteinsstytta frá Sakkara, meira en 4.500 ára gömul. Louvre-safnið

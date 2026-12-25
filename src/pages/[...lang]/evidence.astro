@@ -3,16 +3,16 @@ import Base from '../../layouts/Base.astro';
 import Quiz from '../../components/Quiz.astro';
 import Level from '../../components/Level.astro';
 import { ui } from '../../data/ui.js';
-import { videos, full, langPaths, watch } from '../../lib/content.js';
+import { videos, claimLangs, langPaths } from '../../lib/content.js';
+import { pages } from '../../data/pages.js';
 import { href } from '../../data/langs.js';
-export const getStaticPaths = () => langPaths(full);
+export const getStaticPaths = () => langPaths(claimLangs);
 const { lang } = Astro.props;
-const u = ui[lang];
-const T = { en: { lead: 'Every claim in our films, with the weight of the evidence behind it: four bars when it is established, none when it is refuted.', q: 'Read the claim. What do you say?', a: ['The evidence backs it', 'Still disputed', 'Legend'], n: 'Next claim', s: 'Your score', r: ['Right.', 'Not quite.'], all: 'All claims', every: 'All' }, ar: { lead: 'كل ادعاء ورد في أفلامنا، ومعه وزن الدليل عليه: أربع خانات حين يكون ثابتًا، ولا خانة حين يكون منقوضًا.', q: 'اقرأ الادعاء. ما رأيك؟', a: ['تدعمه الأدلة', 'ما زال موضع خلاف', 'أسطورة'], n: 'الادعاء التالي', s: 'نقاطك', r: ['صحيح.', 'ليس تمامًا.'], all: 'كل الادعاءات', every: 'الكل' } }[lang];
-const all = videos.flatMap((v) => v[lang].claims.map(([c, n, w, at]) => ({ c, n, w, at, t: v[lang].title, u: href(lang, `films/${v.slug}/`) })));
+const u = ui[lang], T = pages.evidence[lang];
+const all = videos.filter((v) => v[lang]?.body).flatMap((v) => v[lang].claims.map(([c, n, w, at]) => ({ c, n, w, at, t: v[lang].title, u: href(lang, `films/${v.slug}/`) })));
 all.sort((a, b) => b.n - a.n);
 ---
-<Base lang={lang} path="evidence/" title={u.quiz} desc={T.lead} alts={full}>
+<Base lang={lang} path="evidence/" title={u.quiz} desc={T.lead} alts={claimLangs}>
   <Quiz lang={lang} head="h1" />
   <section class="band"><h2>{T.all}</h2><p class="lede" style="margin-top:14px">{T.lead}</p>
     <div class="filter" role="group"><button data-f="" aria-pressed="true">{T.every}</button>{[4, 3, 2, 1, 0].map((n) => <button data-f={n} aria-pressed="false"><Level n={n} lang={lang} /></button>)}</div>

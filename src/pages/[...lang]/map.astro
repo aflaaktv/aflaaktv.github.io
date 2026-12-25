@@ -10,9 +10,10 @@ import { credit } from '../../data/pictures.js';
 import { href } from '../../data/langs.js';
 import { full, langPaths } from '../../lib/content.js';
 import { places, stories } from '../../lib/places.js';
+import { pageIn } from '../../data/pages.js';
 export const getStaticPaths = () => langPaths();
 const { lang } = Astro.props;
-const u = ui[lang], own = full.includes(lang) ? lang : 'en', groups = places(lang), [zin, zout, all, globe, every, prev, next] = mapWords[lang];
+const u = ui[lang], own = full.includes(lang) ? lang : 'en', maker = pageIn('credits', lang), groups = places(lang), [zin, zout, all, globe, every, prev, next] = mapWords[lang];
 const list = stories(lang).sort((a, b) => a.y - b.y);
 const items = list.map((s) => { const c = credit(s.pic); return { id: s.id, p: s.p, t: s.t, u: s.u, y: year(lang, s.y), pic: s.pic, at: `${c.x}% ${c.y}%`, film: s.film ? 1 : 0, topic: s.topic, k: s.kind ? u[s.kind] : u[s.topic], v: s.kind ? u.read : u.watch, l: s.kind ? own : lang }; });
 const topics = ['egypt', 'arch', 'hist', 'sci', 'nature', 'space'].filter((t) => list.some((s) => s.topic === t));
@@ -26,7 +27,7 @@ const json = JSON.stringify({ lang, items, earth, lands, words: { map: u.map } }
       <div class="topics"><button type="button" data-topic="" aria-pressed="true">{every}</button>{topics.map((t) => <button type="button" data-topic={t} aria-pressed="false">{u[t]}</button>)}</div></div>
     <div class="mapkeys"><button type="button" data-act="in" aria-label={zin} title={zin}><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></svg></button><button type="button" data-act="out" aria-label={zout} title={zout}><svg viewBox="0 0 24 24"><path d="M5 12h14" /></svg></button><button type="button" data-act="world" aria-label={all} title={all}><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg></button><button type="button" data-act="globe" aria-label={globe} title={globe} aria-pressed="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500" /><path d="M3.500 12h17M12 3.500c3 3 4 5.500 4 8.500s-1 5.500-4 8.500c-3-3-4-5.500-4-8.500s1-5.500 4-8.500z" /></svg></button></div>
     <div class="story" hidden><button type="button" class="x" aria-label="×">×</button><a><img alt="" /><small></small><strong></strong><span></span></a></div>
-    <div class="mapfoot"><div class="tbar"><button type="button" class="play" aria-pressed="false"><svg viewBox="0 0 24 24"><path class="go" d="M7 4.500v15l12-7.500z" /><path class="halt" d="M7 5h4v14H7zM13 5h4v14h-4z" /></svg>{u.timeWalk}</button><button type="button" data-step="-1" aria-label={prev} title={prev}><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" /></svg></button><button type="button" data-step="1" aria-label={next} title={next}><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></svg></button><a class="mapby" href={href(own, 'credits/#map')} lang="en">Copernicus Sentinel · Sentinel Hub · NOAA · MapLibre</a></div>
+    <div class="mapfoot"><div class="tbar"><button type="button" class="play" aria-pressed="false"><svg viewBox="0 0 24 24"><path class="go" d="M7 4.500v15l12-7.500z" /><path class="halt" d="M7 5h4v14H7zM13 5h4v14h-4z" /></svg>{u.timeWalk}</button><button type="button" data-step="-1" aria-label={prev} title={prev}><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" /></svg></button><button type="button" data-step="1" aria-label={next} title={next}><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></svg></button><a class="mapby" href={href(maker, 'credits/#map')} lang="en">Copernicus Sentinel · Sentinel Hub · NOAA · MapLibre</a></div>
       <ol class="tline">{items.map((s) => <li><button type="button"><Photo name={s.pic} alt="" sizes="64px" small /><b>{s.y}</b><span lang={s.l === lang ? undefined : s.l}>{s.t}</span></button></li>)}</ol></div>
     <script type="application/json" id="mapdata" set:html={json} />
   </section>

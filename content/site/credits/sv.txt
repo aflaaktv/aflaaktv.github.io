@@ -1,0 +1,17 @@
+# 0b933a8709
+Bildkällor
+Varje foto på den här webbplatsen, vem som tog det och under vilken licens vi använder det. Fotona är beskurna och förminskade för att passa sidorna.
+Licens
+Original
+Kartan
+Vi gjorde kartans bild av jorden av öppna satellitdata, fogade samman dem och justerade färgerna.
+Land: innehåller ändrade Copernicus Sentinel-data från 2020, bearbetade av Sentinel Hub (mosaik på 120 m)
+Närbilder: innehåller ändrade Copernicus Sentinel-data från 2023 till 2025
+Villkor för Sentinel-data
+Havsbotten och relief: NOAA ETOPO1, USGS GMTED2010 och SRTM, genom Terrain Tiles
+Källor
+Kustlinjer: Natural Earth
+Allmän egendom
+Kartprogram: MapLibre GL JS
+Gissa föremålet
+Fotona av föremålen i spelet kommer från Metropolitan Museum of Arts samling med öppen tillgång. Varje svar länkar till museets egen post.

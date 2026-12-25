@@ -1,0 +1,17 @@
+# 0b933a8709
+Rasmlar manbalari
+Bu saytdagi har bir surat, uni kim olgani va qaysi litsenziya bilan ishlatishimiz. Suratlar sahifalarga sig‘ishi uchun qirqilgan va kichraytirilgan.
+Litsenziya
+Asl nusxa
+Xarita
+Xaritadagi Yer tasvirini ochiq sun’iy yo‘ldosh ma’lumotlaridan yasadik, ularni birlashtirdik va ranglarini moslashtirdik.
+Quruqlik: Sentinel Hub qayta ishlagan, o‘zgartirilgan 2020-yilgi Copernicus Sentinel ma’lumotlarini o‘z ichiga oladi (120 m mozaika)
+Yaqin ko‘rinishlar: 2023–2025-yillardagi o‘zgartirilgan Copernicus Sentinel ma’lumotlarini o‘z ichiga oladi
+Sentinel ma’lumotlari shartlari
+Dengiz tubi va relyef: NOAA ETOPO1, USGS GMTED2010 va SRTM, Terrain Tiles orqali
+Manbalar
+Qirg‘oq chiziqlari: Natural Earth
+Jamoat mulki
+Xarita dasturi: MapLibre GL JS
+Topilmani toping
+O‘yindagi buyumlar suratlari Metropoliten san’at muzeyining ochiq kolleksiyasidan. Har bir javobda muzeyning o‘z yozuviga havola bor.

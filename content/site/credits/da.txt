@@ -1,0 +1,17 @@
+# 0b933a8709
+Billedkilder
+Hvert foto på dette websted, hvem der har lavet det, og hvilken licens vi bruger det under. Fotoene er beskåret og formindsket, så de passer til siderne.
+Licens
+Original
+Kortet
+Vi lavede kortets billede af Jorden af åbne satellitdata, satte dem sammen og justerede farverne.
+Land: indeholder ændrede Copernicus Sentinel-data fra 2020, behandlet af Sentinel Hub (mosaik på 120 m)
+Nærbilleder: indeholder ændrede Copernicus Sentinel-data fra 2023 til 2025
+Vilkår for Sentinel-data
+Havbund og relief: NOAA ETOPO1, USGS GMTED2010 og SRTM, gennem Terrain Tiles
+Kilder
+Kystlinjer: Natural Earth
+Offentligt eje
+Kortprogram: MapLibre GL JS
+Gæt genstanden
+Fotoene af genstandene i spillet kommer fra Metropolitan Museum of Arts samling med åben adgang. Hvert svar linker til museets egen registrering.
