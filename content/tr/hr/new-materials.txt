@@ -1,0 +1,15 @@
+# 84021078be
+T Što znači „2,2 milijuna novih materijala”?
+D Naslov je točan i lako ga je krivo pročitati. Evo što taj broj broji.
+C Umjetna inteligencija napravila je 2,2 milijuna novih materijala | Predvidjela je strukture. Njihova je izrada zaseban korak.
+C Umjetna inteligencija odjednom je obavila 800 godina otkrivanja materijala | To je DeepMindova vlastita usporedba i ovisi o načinu brojenja.
+===
+U studenome 2023. u radu u časopisu Nature opisan je GNoME, umjetna inteligencija koju je izučio Google DeepMind. Pronašao je 2,2 milijuna kristalnih struktura koje su, prema fizikalnim izračunima, stabilnije od poznatih kombinacija istih elemenata [gnome]. DeepMind je to usporedio s gotovo 800 godina znanja prijašnjim tempom [deepmind].
+
+## Što broj broji
+
+Broji predviđanja. Najviše obećava popis od oko 380.000. Za 736 stabilnih struktura postoji neovisan dokaz, jer su ih laboratoriji napravili [gnome].
+
+## Što ne broji
+
+Ne broji nove baterije ni brže čipove. Stabilan kristal može biti krhak, otrovan, daleko preskup ili jednostavno dosadan. Neki su kemičari pitali i koliko je unosa doista novo i korisno. Popis je karta mjesta koja vrijedi posjetiti. Veći dio puta tek predstoji.

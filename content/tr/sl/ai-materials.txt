@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Umetna inteligenca je napovedala milijone materialov. Jih znamo izdelati?
+D Računalnik lahko predlaga kristal v nekaj sekundah. Pravi preizkus se začne, ko ga je treba spremeniti v prah v posodici.
+C Umetna inteligenca je napovedala 2,2 milijona novih kristalnih struktur | To je objavljeni rezultat članka v reviji Nature, podatki pa so javni.
+C Vsak kristal, ki ga je napovedala umetna inteligenca, je mogoče izdelati | Izračunana stabilnost ni recept. Izdelan je le majhen delež.
+C Robotski laboratorij je v 17 dneh izdelal 41 novih materialov | Toliko jih je naštel prvi članek. Po popravku jih je 36 od 57 ciljev, novih za sistem, ne pa vedno za znanost.
+C Umetna inteligenca lahko zasnuje material z izbrano lastnostjo | V laboratoriju so to pokazali za en material, znotraj 20 % od cilja.
+F Zapisali smo, da se je GNoME učil iz 48.000 stabilnih kristalov. Toliko jih je bilo znanih pred njim; sistem se je učil iz večje zbirke podatkov o materialih.
+===
+Vsak skok v tehnologiji je čakal na kak material: na bron, jeklo, silicij, litijeve spojine v bateriji. Iskanje novih je bilo nekdaj počasno, stvar poskusov, napak in sreče. Novembra 2023 sta v reviji Nature drug ob drugem izšla dva članka in nakazala, da bi se iskanje lahko močno pospešilo. Ta članek spremlja to obljubo od seznama v računalniku do prahu v posodici in pove, kaj je od nje ostalo, ko so jo preverili drugi.
+
+## Zakaj material potrebuje toliko časa
+
+Baterija v vašem telefonu je ena od zgodb o uspehu, pa je vseeno trajala dve desetletji. Stanley Whittingham je v 70. letih izdelal litijevo baterijo, ki je delovala, a je bila za prodajo preveč eksplozivna. Leta 1980 je John Goodenough pokazal, da lahko kobaltov oksid da približno štiri volte. Leta 1985 je Akira Yoshino izdelal prvo različico, primerno za trg, in take baterije so prišle v trgovine leta 1991 [nobel]. Prava spojina je bila le en korak. Treba jo je bilo najti, izdelati, ukrotiti, pripraviti za množično proizvodnjo in plačati.
+
+Računalnik večine tega ne zmore. Lahko pa predlaga, kje iskati.
+
+## Seznam
+
+Pred delom podjetja Google DeepMind je bilo znanih okoli 48.000 kristalov, ki so po izračunu stabilni. Njegov sistem GNoME je izhajal iz javne zbirke podatkov o materialih, nato pa se je učil sam v krogih: predlagaj strukture, preveri jih z enačbami kvantne fizike, uči se iz napak, predlagaj znova. Končal je z 2,2 milijona struktur, ki so bile videti stabilnejše od dotlej znanih. Približno 380.000 jih sestavlja končni seznam najstabilnejših [gnome].
+
+Med njimi je okoli 52.000 plastovitih kristalov, družina, v katero sodijo grafit in njegovi sorodniki. Drugi laboratoriji so neodvisno izdelali 736 teh struktur [gnome] [deepmind]. Za metodo je to dobro znamenje. Je pa tudi majhen delež celote.
+
+Beseda »stabilen« tu zahteva previdnost. Pomeni, da kristal po izračunu pri absolutni ničli ne bi smel razpasti v kaj drugega. Ne pove, kako ga skuhati, ali preživi na zraku in ali je za kaj uporaben.
+
+## Kaj so kemiki našli na seznamu
+
+Leta 2024 sta izkušena kemika materialov Anthony Cheetham in Ram Seshadri pregledala objavljeni seznam in vzorec 250 vnosov prebrala natančno. Več kot 18.000 vnosov vsebuje prometij, aktinij ali protaktinij, radioaktivne elemente, ki so tako redki, da iz njih nihče ne bi ničesar gradil. Drugi postavljajo dve podobni kovini v urejen vzorec tam, kjer bi ju narava naključno pomešala. Izrazito nove spojine še nista našla, in ker za noben vnos ni bila pokazana uporaba, sta raje govorila o predlaganih spojinah kot o materialih [cheetham].
+
+Metode nista zavrnila. Predlagane sestave sta označila za verjetne in prosila, naj se vanjo vgradi več kemijskega znanja [cheetham].
+
+## Prositi za lastnost
+
+GNoME preseja. MatterGen, Microsoftov sistem, začne na drugem koncu: opišite lastnost, ki jo želite, in nariše ustrezno strukturo. Učil se je iz približno 608.000 stabilnih materialov. Začne z naključno raztresenimi atomi in jih korak za korakom premakne v kristal [msr].
+
+Eno zasnovo so izdelali v laboratoriju v Šendženu. Od modela so zahtevali material, ki se stiskanju upira z vrednostjo 200 gigapaskalov. Izmerjena vrednost je bila 169, znotraj 20 odstotkov od cilja [mattergen] [msr]. V resničnem vzorcu so atomi tantala in kroma naključno zamenjali mesta, česar zasnova ni kazala [msr].
+
+To mešanje je pomembno. Leta 2026 je članek v reviji Materials Horizons trdil, da model »napoveduje spojine iz učne zbirke podatkov«, kot pravi njegov naslov [juelsholt]. Če je tako, preizkus kaže, da model zna najti ustrezen material. Ne kaže, da ga je izumil. V vsakem primeru je en vzorec začetek in ne statistika.
+
+## Robotski laboratorij in njegov popravek
+
+V Berkeleyju je A-Lab pustil programski opremi in robotom, da so 17 dni delali skupaj. Programska oprema se je učila iz več kot 30.000 objavljenih receptov. Izbirala je praške, roboti so jih mešali in nosili v peči, rentgenski žarki so pokazali, kaj je nastalo, in ko recept ni uspel, je programska oprema predlagala drugega [alab]. Prvi članek je naštel 41 novih spojin iz 58 poskusov.
+
+Drugi kemiki so rentgenske vzorce prebrali znova. Marca 2024 je skupina iz Princetona in Londona sklenila, da ni bil nov noben izdelek. Približno dve tretjini, so zapisali, so bile verjetno že znane spojine, v katerih so kovine naključno pomešane [leeman].
+
+Avtorji so nato vsak vzorec pregledali ročno. Njihov popravek, objavljen januarja 2026, pravi, da je 36 od 40 sporočenih uspehov zdržalo, da štirih samo z rentgenom ni bilo mogoče potrditi in da je bil še eden pomotoma v učnih podatkih. Pojasnili so tudi, da je »nov« pomenilo nov za sistem, ne vedno nov za znanost [correction]. Popravljeno število je 36 od 57 [alab].
+
+Menimo, da je to najboljši del zgodbe. Trditev se je skrčila, in to javno, ker so jo ljudje preverili.
+
+## Manjša trditev, ki je zdržala
+
+Tišja vrsta napovedi postavi eno ozko vprašanje in ga nato preveri. Skupina pod vodstvom univerze Cornell je zgradila model iz zapisov o več kot 4000 superprevodnikih, materialih, ki ob zadostnem mrazu prevajajo elektriko brez izgub. Naučil se je oceniti, pri kateri temperaturi izguba izgine. Za spojino platine, svinca in bizmuta je napovedal 2,93 stopinje nad absolutno ničlo. Kolegi na Princetonu so jo izdelali in izmerili 2,98 [lesser].
+
+Nihče z njo ne bo napeljal elektrike po mestu, ker jo je treba hraniti pri manj kot minus 270 stopinjah Celzija. A število je bilo blizu, model je pokazal, kateri namig je uporabil, in kristal je bil resničen. Taka je videti preverjena napoved.
+
+## Kaj lahko pričakujemo
+
+Med napovedjo in izdelkom stojijo sinteza, množična proizvodnja, stroški in varnost. Pri litijevi bateriji je ta pot trajala od 70. let do leta 1991, marsikateri material pa nikoli ne pride do njenega konca.
+
+Spremenil se je začetek vrste. Znanstveniki lahko zdaj začnejo z dolgim seznamom dobrih ugibanj, roboti pa jih nekaj lahko preizkušajo noč in dan. Počasni del se je z iskanja kandidatov preselil k njihovi izdelavi in k poštenemu branju tega, kar je prišlo iz peči. Kateri bo pristal v vašem telefonu, še nihče ne ve.

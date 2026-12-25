@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Umelá inteligencia predpovedala milióny materiálov. Dokážeme ich vyrobiť?
+D Počítač navrhne kryštál za pár sekúnd. Skutočná skúška sa začína až vtedy, keď sa má zmeniť na prášok v miske.
+C Umelá inteligencia predpovedala 2,2 milióna nových kryštálových štruktúr | Je to zverejnený výsledok práce v časopise Nature a údaje sú verejné.
+C Každý kryštál, ktorý predpovedala umelá inteligencia, sa dá vyrobiť | Vypočítaná stabilita nie je recept. Vyrobila sa len malá časť.
+C Robotické laboratórium vyrobilo 41 nových materiálov za 17 dní | Toľko ich napočítala prvá práca. Po oprave je to 36 z 57 cieľov, nových pre systém, no nie vždy pre vedu.
+C Umelá inteligencia vie navrhnúť materiál so zvolenou vlastnosťou | V laboratóriu sa to ukázalo na jednom materiáli, do 20 % od cieľa.
+F Napísali sme, že GNoME sa učil zo 48 000 stabilných kryštálov. Toľko ich bolo známych pred ním; systém sa učil z väčšej databázy materiálov.
+===
+Každý technický skok čakal na nejaký materiál: bronz, oceľ, kremík, zlúčeniny lítia v batérii. Hľadanie nových bolo kedysi pomalé, vec pokusov, omylov a šťastia. V novembri 2023 vyšli v časopise Nature vedľa seba dve práce, ktoré naznačili, že by sa hľadanie mohlo výrazne zrýchliť. Tento článok sleduje ten sľub od zoznamu v počítači po prášok v miske a hovorí, čo z neho zostalo, keď ho iní preverili.
+
+## Prečo materiál trvá tak dlho
+
+Batéria vo vašom telefóne patrí k príbehom úspechu, a aj tak trvala dve desaťročia. Stanley Whittingham zostrojil v 70. rokoch lítiovú batériu, ktorá fungovala, ale na predaj bola príliš výbušná. V roku 1980 John Goodenough ukázal, že oxid kobaltu môže dať asi štyri volty. V roku 1985 Akira Yoshino vyrobil prvú verziu vhodnú pre trh a takéto batérie sa do obchodov dostali v roku 1991 [nobel]. Správna zlúčenina bola len jedným krokom. Bolo ju treba nájsť, vyrobiť, skrotiť, zaviesť do veľkej výroby a zaplatiť.
+
+Väčšinu z toho počítač nedokáže. Dokáže navrhnúť, kde hľadať.
+
+## Zoznam
+
+Pred prácou firmy Google DeepMind bolo známych asi 48 000 kryštálov, ktoré sú podľa výpočtu stabilné. Jej systém GNoME vyšiel z verejnej databázy materiálov a potom sa učil sám v kolách: navrhnúť štruktúry, overiť ich rovnicami kvantovej fyziky, poučiť sa z chýb, navrhnúť znova. Skončil s 2,2 milióna štruktúr, ktoré vyzerali stabilnejšie než to, čo bolo známe predtým. Asi 380 000 z nich tvorí konečný zoznam najstabilnejších [gnome].
+
+Je medzi nimi okolo 52 000 vrstevnatých kryštálov, teda rodiny, do ktorej patrí grafit a jeho príbuzní. Iné laboratóriá nezávisle vyrobili 736 týchto štruktúr [gnome] [deepmind]. Pre metódu je to dobré znamenie. Zároveň je to malý podiel z celku.
+
+Slovo „stabilný“ si tu žiada opatrnosť. Znamená, že kryštál by sa podľa výpočtu pri absolútnej nule nemal rozpadnúť na niečo iné. Nehovorí, ako ho uvariť, či prežije na vzduchu ani či je na niečo dobrý.
+
+## Čo chemici v zozname našli
+
+V roku 2024 dvaja skúsení materiáloví chemici Anthony Cheetham a Ram Seshadri prezreli zverejnený zoznam a vzorku 250 položiek prečítali dôkladne. Vyše 18 000 položiek obsahuje prométium, aktínium alebo protaktínium, rádioaktívne prvky také vzácne, že by z nich nikto nič nestaval. Iné kladú dva podobné kovy do úhľadného vzoru tam, kde by ich príroda náhodne premiešala. Nápadne novú zlúčeninu zatiaľ nenašli, a keďže pri nijakej položke sa neukázalo využitie, radšej hovorili o navrhnutých zlúčeninách než o materiáloch [cheetham].
+
+Metódu nezavrhli. Navrhnuté zloženia označili za dôveryhodné a žiadali, aby sa do nej zabudovalo viac chemických poznatkov [cheetham].
+
+## Požiadať o vlastnosť
+
+GNoME triedi. MatterGen od Microsoftu ide z opačného konca: opíšte vlastnosť, ktorú chcete, a on nakreslí štruktúru, ktorá jej zodpovedá. Učil sa z asi 608 000 stabilných materiálov. Začína s náhodne rozhádzanými atómami a krok za krokom ich presúva do kryštálu [msr].
+
+Jeden návrh vyrobili v laboratóriu v Šen-čene. Od modelu sa žiadal materiál, ktorý odoláva stláčaniu hodnotou 200 gigapascalov. Nameraná hodnota bola 169, teda do 20 percent od cieľa [mattergen] [msr]. V skutočnej vzorke si atómy tantalu a chrómu náhodne vymenili miesta, čo návrh neukazoval [msr].
+
+Na tomto premiešaní záleží. V roku 2026 práca v časopise Materials Horizons tvrdila, že model „predpovedá zlúčeniny z tréningového súboru údajov“, ako stojí v jej názve [juelsholt]. Ak je to tak, skúška ukazuje, že model vie nájsť vhodný materiál. Neukazuje, že ho vynašiel. Tak či onak, jedna vzorka je začiatok, nie štatistika.
+
+## Robotické laboratórium a jeho oprava
+
+V Berkeley nechal A-Lab softvér a roboty spolupracovať 17 dní. Softvér sa učil z viac ako 30 000 publikovaných receptov. Vyberal prášky, roboty ich miešali a nosili do pecí, röntgenové lúče ukazovali, čo vzniklo, a keď recept zlyhal, softvér navrhol iný [alab]. Prvá práca napočítala 41 nových zlúčenín z 58 pokusov.
+
+Iní chemici prečítali röntgenové záznamy znova. V marci 2024 skupina z Princetonu a Londýna dospela k záveru, že ani jeden z produktov nebol nový. Asi dve tretiny, napísali, boli pravdepodobne známe zlúčeniny, v ktorých sú kovy náhodne premiešané [leeman].
+
+Autori potom prešli každý záznam ručne. Ich oprava, zverejnená v januári 2026, hovorí, že 36 zo 40 ohlásených úspechov obstálo, že štyri sa iba röntgenom potvrdiť nedali a že ďalší sa omylom nachádzal v tréningových údajoch. Objasnili aj to, že „nový“ znamenalo nový pre systém, nie vždy nový pre vedu [correction]. Opravený údaj je 36 z 57 [alab].
+
+Podľa nás je to najlepšia časť príbehu. Tvrdenie sa zmenšilo, a to verejne, pretože ho ľudia skontrolovali.
+
+## Menšie tvrdenie, ktoré obstálo
+
+Tichší druh predpovede položí jednu úzku otázku a potom ju overí. Tím vedený z Cornellovej univerzity zostavil model zo záznamov o viac ako 4 000 supravodičoch, materiáloch, ktoré pri dostatočnom chlade vedú elektrinu bez strát. Naučil sa odhadovať, pri akej teplote straty zmiznú. Pri zlúčenine platiny, olova a bizmutu uviedol 2,93 stupňa nad absolútnou nulou. Kolegovia z Princetonu ju vyrobili a namerali 2,98 [lesser].
+
+Nikto ňou nezapojí celé mesto, lebo sa musí udržiavať pod mínus 270 stupňami Celzia. Číslo však bolo blízko, model ukázal, ktorú stopu použil, a kryštál bol skutočný. Takto vyzerá overená predpoveď.
+
+## Čo možno čakať
+
+Medzi predpoveďou a výrobkom stojí syntéza, veľká výroba, náklady a bezpečnosť. Pri lítiovej batérii trvala táto cesta od 70. rokov do roku 1991 a mnohé materiály na jej koniec nikdy nedôjdu.
+
+Zmenil sa začiatok radu. Vedci teraz môžu vyjsť z dlhého zoznamu dobrých odhadov a roboty môžu niektoré z nich skúšať nepretržite. Pomalá časť sa presunula od hľadania kandidátov k ich výrobe a k poctivému čítaniu toho, čo vyšlo z pece. Ktorý z nich skončí vo vašom telefóne, zatiaľ nikto nevie.

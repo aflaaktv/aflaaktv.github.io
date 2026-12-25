@@ -1,0 +1,56 @@
+# 8ee706e146
+T Kaj leži na nekartiranem dnu oceana?
+D Več kot dve tretjini morskega dna nista bili nikoli podrobno izmerjeni. Kar smo ga videli na lastne oči, bi šlo v eno majhno zvezno državo.
+C 71 % morskega dna je še nekartiranega | Seabed 2030 je aprila 2026 navedel, da je kartiranega 28,7 %.
+C Videli smo približno 0,001 % dna globokega morja | To je ocena iz zabeleženih potopov. Nekaterih potopov niso nikoli objavili.
+C Noduli na morskem dnu v temi ustvarjajo kisik | Instrumenti so zabeležili porast. Poznejši članki izpodbijajo vzrok, revija pa presoja pomisleke o študiji.
+C Rudarski poskus iz leta 1979 je na morskem dnu še vedno viden | Znanstveniki so se vrnili leta 2023 in na približno 4700 metrih našli sledi.
+F Povezava do študije Katy Croff Bell in kolegov je vodila do sporočila za javnost. Zdaj vodi do same študije.
+===
+Pogosto slišimo, da je Luna bolje kartirana kot morsko dno. V enem natančnem smislu to drži. Svetloba in radar potujeta skozi prazen prostor, v morski vodi pa v najboljšem primeru zamreta po nekaj deset metrih [mayer]. Da bi globino vrisali, mora čeznjo zapluti ladja in navzdol poslati zvok. Ta članek se spušča po stopnjah: kaj je izmerjeno, kaj ocenjeno, kaj videno in česa še nihče ni razrešil.
+
+## Risanje dna, ki ga ne vidimo
+
+Sodobna raziskovalna ladja oddaja pahljačo zvočnih snopov in meri čas vsakega odmeva [noaamap]. Globlja ko je voda, širšo zaplato pokrije en snop. Zato Seabed 2030, projekt, ki zbira svetovne karte, z globino zahteva manj podrobnosti: kvadrate, široke 100 metrov v plitvejši vodi in 800 metrov v najglobljih jarkih [mayer]. Kvadrat velja za kartiranega, takoj ko vanj pade ena sama meritev globine.
+
+Po tem merilu je bilo aprila 2026 kartiranega 28,7 odstotka svetovnega morskega dna, po letu, ki je dodalo skoraj pet milijonov kvadratnih kilometrov [iho]. Ostane 71,3 odstotka. Kartirani del obsega približno 104 milijone kvadratnih kilometrov, več kot dve tretjini površine vsega kopnega [iho].
+
+Preostanek je počasno delo. Leta 2018 so znanstveniki, ki stojijo za projektom, ocenili, da bi ena sama ladja potrebovala približno 350 let, da bi dokončala vodo, globljo od 200 metrov, in še približno 620 let za plitva morja [mayer]. Zato računajo na veliko ladij hkrati in na meritve globine, ki jih podjetja in ustanove že imajo, a jih nikoli niso delile.
+
+## Kaj lahko začutijo sateliti
+
+Nekartirano ne pomeni neznano. Podvodna gora ima dodatno maso. Njena težnost privlači vodo in zelo rahlo dvigne morsko gladino nad njo, sateliti pa lahko to izboklino izmerijo [swot]. Ameriško-francoski satelit SWOT, izstreljen decembra 2022, to počne tako dobro, da eno leto njegovih podatkov kaže več podrobnosti kot trideset let starejših meritev [yu]. Število znanih podmorskih gora bi se lahko povečalo s 44.000 na 100.000 [swot].
+
+To je še vedno zabrisana slika z ločljivostjo približno osem kilometrov [yu]. Kaj pomeni zabrisana, kaže iskanje izgubljenega letala MH370. Ladje so med letoma 2014 in 2016 kartirale približno 279.000 kvadratnih kilometrov Indijskega oceana. Na prejšnjih kartah območja je ena točka predstavljala več kot pet kvadratnih kilometrov. Ladje so lahko razločile oblike velikosti nogometnega igrišča. Vrisale so podvodno gorsko pobočje, ki se spusti za več kot pet kilometrov, ter več kot 150 podmorskih gora in manjših gričev [mh370].
+
+Vrzeli lahko škodijo ljudem. Leta 2005 je ameriška podmornica San Francisco trčila v podmorsko goro, ki je na njenih kartah ni bilo [noaamap].
+
+## Kartirano ni videno
+
+Karta pokaže obliko kraja, ne tega, kar tam živi. Za to mora nekdo pogledati, s kamero ali skozi okno. Leta 2025 je skupina pod vodstvom Katy Croff Bell zbrala 43.681 zapisov o globokih potopih od leta 1958. Skupaj pokrivajo največ 3823 kvadratnih kilometrov, približno 0,001 odstotka dna globokega morja [bell]. Avtorji to primerjajo z Rhode Islandom, najmanjšo zvezno državo ZDA.
+
+Vzorec je tudi neuravnotežen. Pet držav je opravilo 97 odstotkov potopov, kanjone in pobočja pa so obiskovali veliko pogosteje kot široke ravnice [bell]. Nekatera podjetja in vlade svoje potope zadržijo zase, zato je pravo število višje. Tudi če bi bilo desetkrat višje, bi bilo še vedno le približno 0,01 odstotka [bellnews].
+
+En pogled lahko spremeni znanost. Februarja 1977 so geologi blizu otočja Galapagos spustili kamero približno 2500 metrov globoko, da bi poiskali tople izvire. Na krovu ni bilo biologa, ker si nihče ni predstavljal, da ga bodo potrebovali. Našli so izvire in okoli njih školjke, klapavice, rake in cevaste črve, ki živijo od kemije vode in ne od sončne svetlobe [whoi].
+
+## Ravnica kovinskih kamnov
+
+Med Havaji in Mehiko leži cona Clarion-Clipperton, približno šest milijonov kvadratnih kilometrov globoke ravnice, velik del posute s temnimi grudami kamnine, bogate s kovinami, imenovanimi noduli. Podjetja jih želijo izkopavati. Biologi, ki so leta 2023 združili zapise, so v coni našteli 5578 vrst živali in ocenili, da jih 88 do 92 odstotkov še nima znanstvenega imena [rabone].
+
+Nekaj malega vemo o tem, kaj bi rudarjenje pustilo za sabo. Leta 1979 je preizkusni stroj peljal čez ravnico v globini približno 4700 metrov. Znanstveniki so se vrnili leta 2023. Sledi so bile še vedno tam. Majhne živali v blatu so se večinoma vrnile in naselila so se nekatera večja enocelična bitja. Večje živali, ki živijo pritrjene na enem mestu, so bile še vedno zelo redke [track].
+
+## Uganka kisika
+
+Leta 2024 je skupina iz iste cone sporočila nekaj nenavadnega. V zaprtih komorah, postavljenih na dno, v popolni temi, bi se moral kisik počasi zmanjševati, ko ga živali in mikrobi porabljajo. Namesto tega je naraščal, v nekaterih komorah v dveh dneh na več kot trikratno običajno raven. Avtorji so med točkami na površini nodulov izmerili do 0,95 volta in predlagali, da kamni morda delujejo kot baterije in cepijo morsko vodo [dark].
+
+Trditev je sporna. Za tako cepitev morske vode je potrebnih približno 1,6 volta, kot pravijo avtorji sami [dark]. Decembra 2025 je skupina kritikov trdila, da lahko porast pojasni zrak, ujet v komorah, in opozorila, da nihče ni izmeril vodika, ki bi se moral pojaviti skupaj s kisikom [downes]. Leta 2026 drug članek ni našel povezave med noduli in kisikom, ki je naraščal tudi v komorah brez nodulov [webber]. Od aprila 2026 pa prva študija nosi opombo svoje revije: uredniki presojajo pomisleke o njej in bodo povedali več, ko končajo [dark].
+
+Denar stoji na obeh straneh tega spora. The Metals Company, ki želi nodule izkopavati, je bila glavna financerka prve študije [dark]. Več kritikov dela zanjo, kot navajajo sami [downes] [webber]. Tudi recenzenti članka iz leta 2026 se med seboj niso strinjali: do septembra sta ga dva odobrila, eden je imel zadržke, dva pa ga nista odobrila [webber]. Instrumenti so porast zabeležili. Ali je ta kisik ustvarilo morsko dno, je odprto vprašanje.
+
+## Kdo odloča
+
+Globoka ravnica leži zunaj voda vseh držav, zato pravila zanjo določa Mednarodna oblast za morsko dno. Julija 2026 je njen svet znova sklenil zasedanje, ne da bi sprejel pravila za rudarjenje, naslednje pogovore pa je določil za marec 2027 [isa].
+
+Drugi smo od morskega dna odvisni bolj, kot opazimo. Kabli, ki ležijo na njem, prenašajo več kot 99 odstotkov podatkov med državami in se poškodujejo 150- do 200-krat na leto, večinoma zaradi ribiškega orodja in sider [itu]. Njegovo obliko potrebujejo tudi opozorila pred cunamiji in podnebne raziskave [noaamap].
+
+Kar lahko povemo z gotovostjo, je skromno. Izmerili smo malo več kot četrtino oceanskega dna, pogledali pa skoraj nič. Težko je presoditi, koliko je kraj vreden, če ga ni še nihče narisal.

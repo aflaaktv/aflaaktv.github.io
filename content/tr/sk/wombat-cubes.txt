@@ -1,0 +1,20 @@
+# 233c11715f
+T Prečo vombat kaká kocky?
+D Je to jediné zviera, o ktorom sa to vie. Tajomstvo je v poslednej časti pružného čreva.
+C Vombaty majú štvorcový konečník | Tvar vzniká vo vnútri čreva.
+C Rohy kociek vytvára nerovnomerná tuhosť vombatovho čreva | Zhodujú sa pitva, skúšky naťahovania aj model.
+C Trus v tvare kocky pomáha vombatom značiť územie | Je to vierohodné a často sa to opakuje, no nie je to dobre overené.
+===
+Vombat hladkosrstý je guľatý, ospanlivý vačkovec z Austrálie, ktorý spása trávu. Zanecháva po sebe úhľadné hnedé kocky. Jeho telo nemá nijaký štvorcový otvor, odkiaľ sa teda berú rohy?
+
+## Pozrite sa na posledný úsek
+
+Tím vedený Patriciou Yangovou a Davidom Huom pitval vombaty a skúšal steny čreva. Kocky vznikajú v posledných 17 percentách čreva. Po obvode čreva sú niektoré pásma asi dvakrát hrubšie a štyrikrát tuhšie než ostatok [yang].
+
+Tuhé pásma sa sťahujú rýchlo a mäkké ich pomaly nasledujú. Zopakujte to tisíckrát, kým obsah vysychá, a objavia sa rohy. Matematický model prstenca s tuhými a mäkkými časťami dal rovnaký výsledok [yang].
+
+## Čo je ešte otvorené
+
+Model vysvetľuje rohy. Ako vznikajú ploché konce, je menej jasné. A prečo vôbec kocky? Častá myšlienka je, že sa neskotúľajú z kameňov, kde ich vombaty nechávajú ako odkazy. Je to dobrý odhad, ktorý nikto poriadne nepreveril.
+
+Skoršia verzia tejto práce získala v roku 2019 Ig Nobelovu cenu za fyziku, ktorá sa udeľuje za výskum, čo ľudí najprv rozosmeje a potom prinúti premýšľať.

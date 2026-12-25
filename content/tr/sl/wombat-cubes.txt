@@ -1,0 +1,20 @@
+# 233c11715f
+T Zakaj vombat kaka kocke?
+D Je edina žival, za katero se to ve. Skrivnost je v zadnjem delu raztegljivega črevesa.
+C Vombati imajo kvadratast zadnjik | Oblika nastane v črevesu.
+C Vogale kock ustvari neenakomerna togost vombatovega črevesa | Strinjajo se seciranje, preizkusi raztezanja in model.
+C Iztrebki v obliki kocke vombatom pomagajo označevati ozemlje | To je verjetno in se pogosto ponavlja, a ni dobro preverjeno.
+===
+Navadni vombat je okrogel, zaspan avstralski vrečar, ki se hrani s travo. Za sabo pušča urejene rjave kocke. Njegovo telo nima nobene kvadrataste odprtine, od kod torej vogali?
+
+## Poglejte zadnji del
+
+Skupina pod vodstvom Patricie Yang in Davida Huja je secirala vombate in preizkusila stene črevesa. Kocke nastanejo v zadnjih 17 odstotkih črevesa. Po obodu črevesa so nekatera območja približno dvakrat debelejša in štirikrat bolj toga od preostalih [yang].
+
+Toga območja se krčijo hitro, mehka jim sledijo počasi. Ponovite to tisočkrat, medtem ko se vsebina suši, in pokažejo se vogali. Matematični model obroča s togimi in mehkimi deli je dal enak rezultat [yang].
+
+## Kaj je še odprto
+
+Model pojasni vogale. Kako nastanejo ravni konci, je manj jasno. In zakaj sploh kocke? Pogosta zamisel je, da se ne odkotalijo s skal, kjer jih vombati puščajo kot sporočila. To je dobro ugibanje, ki ga nihče ni zares preveril.
+
+Zgodnejša različica tega dela je leta 2019 dobila Ig Nobelovo nagrado za fiziko, ki jo podeljujejo za raziskave, ob katerih se ljudje najprej nasmejijo, potem pa zamislijo.

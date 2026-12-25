@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Kako su piramide doista sagrađene?
+D Dnevnik rada, izgubljena rijeka i hrpa mokrog pijeska odgovaraju na veći dio pitanja nego ikakva izgubljena tehnologija. Jedan je dio još otvoren.
+C Veliku piramidu sagradile su organizirane posade koje su imale smještaj i hranu | Mererov dnevnik i radnički grad u Gizi pokazuju kako se radom upravljalo.
+C Kamen za piramidu došao je vodom | Dnevnik, pelud i jezgre tla upućuju na rukavac Nila kod Gize.
+C Uz mokri pijesak saonice je bilo lakše vući | Fizika je izmjerena. Slika u jednoj grobnici prikazuje izlijevanje tekućine.
+C Blokovi piramide podignuti su rampama | Rampe su jedina metoda s materijalnim tragovima. Točna je izvedba nepoznata.
+C U Velikoj piramidi postoji velika skrivena praznina | Slažu se tri mionske tehnike. Svrha joj nije poznata.
+C Sateliti su vidjeli skrivenu mrežu pod piramidama | Rad je povučen u kolovozu 2026.
+C Blokovi piramide izliveni su poput betona | Geolozi nalaze prirodan, slojevit vapnenac.
+C Velika piramida bila je elektrana | Ne podupiru to ni žice, ni gorivo, ni otpad, ni tekst.
+F Na popisu izvora ogledi stručnjaka bili su označeni kao istraživanja. Sada imaju vlastitu oznaku.
+===
+Nacrt nije sačuvan. Postoji nešto gotovo bolje: radni dnevnik čovjeka koji je brodom vozio kamen do Velike piramide. Oko njega su se skupili dokazi iz riječnog mulja, zidova kamenoloma i fizike čestica. Film ih razvrstava u četiri razine, od dokazanog do nepotkrijepljenog. Evo spisa.
+
+## Ljudi koji su je sagradili
+
+Francusko-egipatski tim koji je vodio Pierre Tallet pronašao je 2013. papiruse u Vadi el-Džarfu, luci na Crvenom moru. To su najstariji poznati ispisani papirusi. U njima nadzornik po imenu Merer iz poludneva u poludne bilježi kako je njegova posada prevozila vapnenac iz Ture u Gizu, a odgovarali su Ankhafu, kraljevu polubratu [smith]. Talletovo izdanje navodi posadu od oko 40 ljudi i datira dnevnik u 26. godinu Kufuove vladavine, posljednju poznatu [merer].
+
+Južno od Sfinge tim Marka Lehnera iskopao je grad u kojem su takvi ljudi živjeli: pekarnice, spavaonice i velike količine goveđih kostiju [smith]. Bio je to organiziran rad ljudi koji su imali smještaj i hranu.
+
+## Rijeka koje više nema
+
+Piramide stoje na rubu pustinje, daleko od današnjeg Nila. Dva istraživanja objašnjavaju zašto to nije bio problem. Pelud iz poplavne ravnice Gize pokazuje da je jedan riječni rukavac ostao visok tijekom vladavina Kufua, Kafre i Menkaure [sheisha]. Radarske snimke i jezgre tla otkrile su 2024. dugačak presahli rukavac, nazvan Ahramat, uz podnožje platoa na kojem stoji većina piramida, s kamenim prilazima koji završavaju na njegovoj obali [ahramat].
+
+## Premještanje kamena
+
+Slika u jednoj egipatskoj grobnici prikazuje čovjeka koji izlijeva tekućinu ispred saonica s golemim kipom. Fizičari u Amsterdamu ispitali su tu zamisao 2014. Malo vode učvršćuje pijesak i naglo smanjuje trenje. Previše vode to kvari [sand].
+
+U kamenolomu alabastera Hatnub arheolozi su otkrili strmu rampu iz Kufuova doba, sa stubama i rupama za stupove sa strana, građenu za vuču blokova uz nagibe od 20 posto i više [hatnub]. Ona dokazuje da su Kufuovi radnici znali vući teške terete uz strme rampe. Ne dokazuje da je isti sustav stajao u Gizi.
+
+## Podizanje
+
+To je otvoreni dio. Predložene su ravne, cik-cak, spiralne i unutarnje rampe. Računalni model iz 2026. pokazao je da bi se rampom ostavljenom uz bridove piramide i na kraju popunjenom kamenje moglo postaviti unutar Kufuove vladavine [edge]. Model koji radi mogućnost je, a ne nalaz. Nitko još nije otkopao rampu kojom je dovršena Velika piramida.
+
+## Praznine i radarska tvrdnja
+
+Kozmičke zrake prolaze kroz kamen i usput se prorjeđuju. Služeći se njima, tim ScanPyramids našao je 2017. iznad Velike galerije prazninu dugu najmanje 30 metara [void], a 2023. izmjerio hodnik dug oko devet metara iza sjeverne strane [corridor]. Oko prve su se složile tri metode detekcije. Čemu su prostori služili, nepoznato je.
+
+U zasebnom radu iz 2022. tvrdilo se da je satelitski radar u piramidi vidio mrežu struktura. Časopis ga je povukao 10. kolovoza 2026., navodeći ozbiljne metodološke nedostatke i statističke pogreške. Autori se ne slažu [retraction].
+
+## Beton, Orion i elektrana
+
+Zamisao da su blokovi izliveni poput betona geolozi su istražili i na nju odgovorili: nalaze prirodan vapnenac s fosilima i slojevima na svojem mjestu [concrete]. Za podudarnost s Orionom kartu treba okrenuti naopako [krupp]. Za elektranu nema ni žica, ni goriva, ni otpada, ni teksta. Zamisao bez traga jest priča.

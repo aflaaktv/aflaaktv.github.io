@@ -1,0 +1,56 @@
+# 8ee706e146
+T Što leži na nekartiranom dnu oceana?
+D Više od dvije trećine morskog dna nikad nije podrobno izmjereno. Ono što smo vidjeli vlastitim očima stalo bi u jednu malu saveznu državu.
+C 71 % morskog dna još je nekartirano | Seabed 2030 u travnju 2026. naveo je kartirani udio od 28,7 %.
+C Vidjeli smo oko 0,001 % dna dubokog mora | To je procjena iz zabilježenih zarona. Neki zaroni nikad nisu objavljeni.
+C Nodule na morskom dnu stvaraju kisik u mraku | Instrumenti su zabilježili porast. Kasniji radovi osporavaju uzrok, a časopis razmatra zabrinutosti u vezi s istraživanjem.
+C Rudarski pokus iz 1979. još se vidi na morskom dnu | Znanstvenici su se vratili 2023. i na oko 4700 metara našli tragove.
+F Poveznica na istraživanje Katy Croff Bell i suradnika vodila je na priopćenje za medije. Sada vodi na samo istraživanje.
+===
+Često čujemo da je Mjesec bolje kartiran od morskog dna. U jednom je preciznom smislu to točno. Svjetlost i radar prolaze kroz prazan prostor, ali u morskoj vodi iščezavaju u najboljem slučaju nakon nekoliko desetaka metara [mayer]. Da bi se dubina ucrtala, brod mora proći iznad nje i poslati zvuk dolje. Ovaj se članak spušta korak po korak: što je izmjereno, što je procijenjeno, što je viđeno i što još nitko nije riješio.
+
+## Crtanje dna koje se ne vidi
+
+Suvremeni istraživački brod šalje lepezu zvučnih snopova i mjeri vrijeme svakog odjeka [noaamap]. Što je voda dublja, to je veća površina koju jedan snop pokriva. Zato Seabed 2030, projekt koji prikuplja svjetske karte, traži manje pojedinosti kako voda postaje dublja: kvadrate široke 100 metara u plićoj vodi i 800 metara u najdubljim jarcima [mayer]. Kvadrat se smatra kartiranim čim u nj padne jedno jedino mjerenje dubine.
+
+Prema toj je mjeri u travnju 2026. bilo kartirano 28,7 posto svjetskog morskog dna, nakon godine u kojoj je dodano gotovo pet milijuna četvornih kilometara [iho]. Ostaje 71,3 posto. Kartirani dio iznosi oko 104 milijuna četvornih kilometara, više od dvije trećine površine svega kopna [iho].
+
+Ostatak je spor posao. Znanstvenici koji stoje iza projekta procijenili su 2018. da bi jednom brodu trebalo oko 350 godina da dovrši vodu dublju od 200 metara i još oko 620 za plitka mora [mayer]. Zato računaju na mnogo brodova odjednom i na mjerenja dubine koja tvrtke i agencije već imaju, ali ih nikad nisu podijelile.
+
+## Što sateliti mogu osjetiti
+
+Nekartirano ne znači nepoznato. Podvodna planina ima dodatnu masu. Njezina gravitacija privlači vodu i vrlo malo podiže morsku površinu iznad nje, a sateliti tu izbočinu mogu izmjeriti [swot]. Američko-francuski satelit SWOT, lansiran u prosincu 2022., čini to tako dobro da jedna godina njegovih podataka pokazuje više pojedinosti nego trideset godina starijih mjerenja [yu]. Broj poznatih podmorskih planina mogao bi porasti s 44.000 na 100.000 [swot].
+
+To je i dalje mutna slika, razlučivosti od oko osam kilometara [yu]. Što znači mutno, pokazuje potraga za nestalim zrakoplovom MH370. Brodovi su od 2014. do 2016. kartirali oko 279.000 četvornih kilometara Indijskog oceana. Na prijašnjim je kartama tog područja jedna točka predstavljala više od pet četvornih kilometara. Brodovi su mogli razabrati oblike veličine nogometnog igrališta. Ucrtali su podvodnu planinsku padinu koja se ruši više od pet kilometara te više od 150 podmorskih planina i manjih brežuljaka [mh370].
+
+Praznine mogu ozlijediti ljude. Američka podmornica San Francisco udarila je 2005. u podmorsku planinu koje nije bilo na njezinim kartama [noaamap].
+
+## Kartirano nije viđeno
+
+Karta daje oblik mjesta, a ne ono što ondje živi. Za to netko mora pogledati, kamerom ili kroz prozor. Tim koji je vodila Katy Croff Bell prikupio je 2025. 43.681 zapis o dubokim zaronima od 1958. naovamo. Zajedno pokrivaju najviše 3823 četvorna kilometra, oko 0,001 posto dna dubokog mora [bell]. Autori to uspoređuju s Rhode Islandom, najmanjom saveznom državom SAD-a.
+
+Uzorak je i neravnomjeran. Pet je zemalja obavilo 97 posto zarona, a kanjoni i padine posjećivani su mnogo češće nego široke ravnice [bell]. Neke tvrtke i vlade svoje zarone zadržavaju za sebe, pa je pravi broj veći. Čak i da je deset puta veći, i dalje bi bio samo oko 0,01 posto [bellnews].
+
+Jedan pogled može promijeniti znanost. U veljači 1977. geolozi su blizu otočja Galápagos spustili kameru na oko 2500 metara u potrazi za toplim izvorima. Na brodu nije bilo biologa, jer nitko nije zamišljao da će trebati. Pronašli su izvore, a oko njih školjkaše, dagnje, rakove i cjevaste crve, koji žive od kemije vode, a ne od sunčeve svjetlosti [whoi].
+
+## Ravnica metalnog kamenja
+
+Između Havaja i Meksika leži zona Clarion-Clipperton, oko šest milijuna četvornih kilometara duboke ravnice, velikim dijelom posute tamnim grudama kamena bogatog metalima, zvanima nodule. Tvrtke ih žele vaditi. Biolozi koji su 2023. objedinili zapise izbrojili su 5578 vrsta životinja iz te zone i procijenili da ih 88 do 92 posto još nema znanstveno ime [rabone].
+
+O tome što bi rudarenje ostavilo za sobom znamo ponešto. Godine 1979. pokusni je stroj prošao ravnicom na dubini od oko 4700 metara. Znanstvenici su se vratili 2023. Tragovi su još bili ondje. Male životinje u mulju uglavnom su se vratile, a naselila su se i neka veća jednostanična bića. Veće životinje koje žive pričvršćene na jednom mjestu i dalje su bile vrlo rijetke [track].
+
+## Zagonetka kisika
+
+Godine 2024. jedan je tim iz iste zone javio nešto neobično. U zatvorenim komorama postavljenima na dno, u potpunom mraku, kisika bi trebalo polako biti sve manje dok ga životinje i mikrobi troše. Umjesto toga rastao je, u nekim komorama na više od trostruke uobičajene razine u dva dana. Autori su između točaka na površini nodula izmjerili do 0,95 volta i predložili da kamenje možda djeluje poput baterija i razdvaja morsku vodu [dark].
+
+Tvrdnja je osporena. Za takvo razdvajanje morske vode treba oko 1,6 volta, kako kažu i sami autori [dark]. U prosincu 2025. skupina kritičara ustvrdila je da porast može objasniti zrak zarobljen u komorama i primijetila da nitko nije izmjerio vodik koji bi se trebao pojaviti s kisikom [downes]. Još jedan rad iz 2026. nije našao vezu između nodula i kisika, koji je rastao i u komorama bez nodula [webber]. A od travnja 2026. prvo istraživanje nosi napomenu svojega časopisa: urednici razmatraju zabrinutosti u vezi s njim i reći će više kad završe [dark].
+
+Novac stoji na objema stranama ove rasprave. The Metals Company, koja želi vaditi nodule, bila je glavni financijer prvog istraživanja [dark]. Nekoliko kritičara radi za nju, kako sami navode [downes] [webber]. Ni recenzenti rada iz 2026. nisu se međusobno slagali: do rujna su ga dvojica odobrila, jedan je imao zadršku, a dvojica ga nisu odobrila [webber]. Instrumenti su zabilježili porast. Je li taj kisik stvorilo morsko dno, otvoreno je pitanje.
+
+## Tko odlučuje
+
+Duboka ravnica leži izvan voda svih država, pa pravila za nju donosi Međunarodna vlast za morsko dno. U srpnju 2026. njezino je vijeće ponovno zaključilo zasjedanje bez usvajanja pravila za rudarenje i sljedeće razgovore zakazalo za ožujak 2027. [isa].
+
+Mi ostali ovisimo o morskom dnu više nego što primjećujemo. Kabeli koji leže na njemu prenose više od 99 posto podataka koji putuju između država, a oštete se 150 do 200 puta na godinu, uglavnom ribarskim alatom i sidrima [itu]. Njegov je oblik potreban i za upozorenja na tsunami i za istraživanja klime [noaamap].
+
+Ono što se može pouzdano reći skromno je. Izmjerili smo nešto više od četvrtine dna oceana, a pogledali gotovo ništa. Teško je prosuditi koliko neko mjesto vrijedi kad ga nitko nije nacrtao.

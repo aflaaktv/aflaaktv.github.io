@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Tri možné mesiace prechádzajú pred mladou planétou v Orióne
+D Mimo našej slnečnej sústavy sa nikdy nepotvrdil nijaký mesiac. Webb ich možno videl tri naraz a jeho vlastný tím žiada o trpezlivosť.
+K Webb zaznamenal štyri malé poklesy svetla objektu STORM 58
+K Práca vyšla po recenznom konaní
+K Autori nenašli nijakú chybu prístroja
+U Či poklesy spôsobujú mesiace, alebo prach
+U Skutočná hmotnosť kandidátov
+U Či sa STORM 58 vznáša voľne, alebo obieha hviezdu
+===
+Uprostred Hmloviny v Orióne sa vznáša objekt nazvaný STORM 58, asi osemkrát ťažší než Jupiter a starý zhruba milión rokov. Vesmírny teleskop Jamesa Webba sledoval jeho okolie 36 hodín a urobil asi 2 000 infračervených snímok. Za ten čas objekt štyrikrát veľmi mierne zoslabol [cfa].
+
+Andrew Vanderburg a jeho kolegovia si myslia, že pred ním mohli prejsť mesiace. Ich práca v časopise The Astrophysical Journal Letters opisuje troch kandidátov s pravdepodobnými obehmi od necelého dňa po niekoľko dní [paper].
+
+## Veľké, no možno nie ťažké
+
+Poklesy naznačujú objekty niekoľkokrát širšie než Zem. To z nich nerobí obrov. V takomto veku môže malý svet ešte nosiť nafúknutý vodíkový kabát, takže ich hmotnosť môže byť blízka hmotnosti Zeme [cfa]. Ak sú skutočné, STORM 58 by sa mohol podobať na Jupiter v jeho prvých dňoch, keď vznikali jeho štyri veľké mesiace [paper].
+
+## Prečo je „kandidát“ správne slovo
+
+Astronómovia radi vidia aspoň tri prechody toho istého objektu. Najrýchlejší kandidát má dva. Ostatní dvaja majú po jednom. Zhluky prachu prechádzajúce popredku by mohli účinok napodobniť a skoršie tvrdenia o mesiacoch pri vzdialených planétach sa rozpadli [cfa].
+
+Tím strávil päť mesiacov hľadaním iného vysvetlenia a nenašiel ho. Eric Agol, astronóm, ktorý sa na práci nepodieľal, hovorí, že treba viac prechodov [cfa]. Výskumníci žiadajú o ďalší čas na Webbe. Z takmer 6 500 potvrdených planét mimo slnečnej sústavy zatiaľ nemá potvrdený mesiac ani jedna.

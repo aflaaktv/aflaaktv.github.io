@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Umjetna inteligencija predvidjela je milijune materijala. Možemo li ih napraviti?
+D Računalo može predložiti kristal u nekoliko sekundi. Prava provjera počinje tek kad ga treba pretvoriti u prah u posudici.
+C Umjetna inteligencija predvidjela je 2,2 milijuna novih kristalnih struktura | To je objavljeni rezultat rada u časopisu Nature, a podaci su javni.
+C Svaki kristal koji je predvidjela umjetna inteligencija može se napraviti | Izračunana stabilnost nije recept. Napravljen je samo mali dio.
+C Robotski laboratorij napravio je 41 novi materijal u 17 dana | To je broj iz prvog rada. Nakon ispravka riječ je o 36 od 57 ciljeva, novih za sustav, ali ne uvijek i za znanost.
+C Umjetna inteligencija može osmisliti materijal sa željenim svojstvom | U laboratoriju je to pokazano za jedan materijal, unutar 20 % od cilja.
+F Napisali smo da je GNoME učio na 48.000 stabilnih kristala. To je broj koji je bio poznat prije njega; sustav je učio na većoj bazi podataka o materijalima.
+===
+Svaki skok u tehnologiji čekao je neki materijal: broncu, čelik, silicij, litijeve spojeve u bateriji. Pronalaženje novih nekoć je bilo sporo, stvar pokušaja, pogrešaka i sreće. U studenome 2023. u časopisu Nature pojavila su se dva rada jedan uz drugi i dala naslutiti da bi se potraga mogla znatno ubrzati. Ovaj članak prati to obećanje od popisa na računalu do praha u posudici i govori što je od njega ostalo nakon što su ga drugi provjerili.
+
+## Zašto za materijal treba toliko vremena
+
+Baterija u Vašem telefonu jedna je od priča o uspjehu, a ipak je trajala dva desetljeća. Stanley Whittingham izradio je 1970-ih litijevu bateriju koja je radila, ali je bila previše eksplozivna za prodaju. John Goodenough pokazao je 1980. da kobaltov oksid može dati oko četiri volta. Akira Yoshino napravio je 1985. prvu inačicu prikladnu za tržište, a takve su baterije stigle u trgovine 1991. [nobel]. Pravi spoj bio je samo jedan korak. Trebalo ga je pronaći, napraviti, ukrotiti, proizvesti u velikim količinama i platiti.
+
+Računalo većinu toga ne može. Može predložiti gdje tražiti.
+
+## Popis
+
+Prije rada tvrtke Google DeepMind bilo je poznato oko 48.000 kristala koji su stabilni prema izračunu. Njezin sustav GNoME krenuo je od javne baze podataka o materijalima, a zatim je učio sam u krugovima: predloži strukture, provjeri ih jednadžbama kvantne fizike, uči na pogreškama, predloži ponovno. Završio je s 2,2 milijuna struktura koje su izgledale stabilnije od dotad poznatih. Njih oko 380.000 čini konačni popis najstabilnijih [gnome].
+
+Među njima je oko 52.000 slojevitih kristala, obitelji kojoj pripadaju grafit i njegovi srodnici. Drugi su laboratoriji neovisno napravili 736 tih struktura [gnome] [deepmind]. To je dobar znak za metodu. Ujedno je to mali dio cjeline.
+
+Riječ „stabilan” ovdje traži oprez. Znači da se kristal, prema izračunu, na apsolutnoj nuli ne bi trebao raspasti u nešto drugo. Ne govori kako ga skuhati, hoće li preživjeti na zraku ni je li za išta koristan.
+
+## Što su kemičari našli na popisu
+
+Dvojica iskusnih kemičara materijala, Anthony Cheetham i Ram Seshadri, pregledala su 2024. objavljeni popis i pomno pročitala uzorak od 250 unosa. Više od 18.000 unosa sadržava prometij, aktinij ili protaktinij, radioaktivne elemente toliko rijetke da nitko od njih ne bi ništa gradio. Drugi stavljaju dva slična metala u uredan raspored ondje gdje bi ih priroda nasumično pomiješala. Izrazito nov spoj još nisu bili pronašli, a kako ni za jedan unos nije pokazana primjena, radije su govorili o predloženim spojevima nego o materijalima [cheetham].
+
+Metodu nisu odbacili. Predložene su sastave nazvali uvjerljivima i zatražili da se u nju ugradi više kemijskog znanja [cheetham].
+
+## Tražiti svojstvo
+
+GNoME filtrira. MatterGen, iz Microsofta, kreće s drugog kraja: opišite svojstvo koje želite, a on nacrta strukturu koja mu odgovara. Učio je na oko 608.000 stabilnih materijala. Počinje od nasumično raspršenih atoma i pomiče ih, korak po korak, u kristal [msr].
+
+Jedan je nacrt napravljen u laboratoriju u Shenzhenu. Od modela se tražio materijal koji se opire stiskanju s vrijednošću od 200 gigapaskala. Izmjerena vrijednost bila je 169, unutar 20 posto od cilja [mattergen] [msr]. U stvarnom uzorku atomi tantala i kroma nasumično su zamijenili mjesta, što nacrt nije pokazivao [msr].
+
+To je miješanje važno. U radu objavljenom 2026. u časopisu Materials Horizons tvrdi se da model „predviđa spojeve iz skupa podataka za učenje”, kako stoji u naslovu [juelsholt]. Ako je tako, pokus pokazuje da model može pronaći prikladan materijal. Ne pokazuje da ga je izumio. U svakom slučaju, jedan je uzorak početak, a ne statistika.
+
+## Robotski laboratorij i njegov ispravak
+
+U Berkeleyju je A-Lab pustio softver i robote da zajedno rade 17 dana. Softver je učio na više od 30.000 objavljenih recepata. Birao je prahove, roboti su ih miješali i nosili u peći, rendgenske su zrake pokazivale što je nastalo, a kad recept nije uspio, softver je predložio drugi [alab]. U prvom je radu nabrojen 41 novi spoj iz 58 pokušaja.
+
+Drugi su kemičari ponovno iščitali rendgenske zapise. U ožujku 2024. skupina iz Princetona i Londona zaključila je da nijedan od proizvoda nije nov. Oko dvije trećine, napisali su, vjerojatno su poznati spojevi u kojima su metali nasumično pomiješani [leeman].
+
+Autori su potom ručno prošli svaki zapis. Njihov ispravak, objavljen u siječnju 2026., kaže da je 36 od 40 prijavljenih uspjeha održalo provjeru, da se četiri ne mogu potvrditi samo rendgenskim zrakama i da je još jedan greškom bio u podacima za učenje. Razjasnili su i da „nov” znači nov za sustav, a ne uvijek nov za znanost [correction]. Ispravljeni je broj 36 od 57 [alab].
+
+Mislimo da je to najbolji dio priče. Tvrdnja se smanjila, javno, zato što su je ljudi provjerili.
+
+## Manja tvrdnja koja se održala
+
+Tiša vrsta predviđanja postavlja jedno usko pitanje i zatim ga provjerava. Tim predvođen sa Sveučilišta Cornell izradio je model iz zapisa o više od 4000 supravodiča, materijala koji bez gubitka provode struju kad su dovoljno hladni. Naučio je procjenjivati pri kojoj temperaturi gubitak nestaje. Za spoj platine, olova i bizmuta rekao je 2,93 stupnja iznad apsolutne nule. Kolege s Princetona napravili su ga i izmjerili 2,98 [lesser].
+
+Nitko njime neće ožičiti grad, jer ga treba držati na temperaturi nižoj od minus 270 stupnjeva Celzijevih. No broj je bio blizu, model je pokazao kojim se tragom poslužio, a kristal je bio stvaran. Tako izgleda provjereno predviđanje.
+
+## Što očekivati
+
+Između predviđanja i proizvoda stoje sinteza, proizvodnja u velikim količinama, trošak i sigurnost. Za litijevu bateriju taj je put trajao od 1970-ih do 1991., a mnogi materijali nikad ne dođu do njegova kraja.
+
+Promijenio se početak reda. Znanstvenici sada mogu krenuti od dugačkog popisa dobrih pretpostavki, a roboti neke od njih mogu isprobavati danonoćno. Spori se dio premjestio s pronalaženja kandidata na njihovu izradu i na pošteno čitanje onoga što je izašlo iz peći. Koji će od njih završiti u Vašem telefonu, još nitko ne zna.

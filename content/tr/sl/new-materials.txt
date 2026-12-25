@@ -1,0 +1,15 @@
+# 84021078be
+T Kaj pomeni »2,2 milijona novih materialov«?
+D Naslov je resničen in ga je lahko napačno razumeti. Tukaj je, kaj to število šteje.
+C Umetna inteligenca je izdelala 2,2 milijona novih materialov | Napovedala je strukture. Njihova izdelava je ločen korak.
+C Umetna inteligenca je naenkrat opravila 800 let odkrivanja materialov | To je primerjava samega podjetja DeepMind in je odvisna od načina štetja.
+===
+Novembra 2023 je članek v reviji Nature opisal GNoME, umetno inteligenco, ki jo je izuril Google DeepMind. Našla je 2,2 milijona kristalnih struktur, ki so po fizikalnih izračunih stabilnejše od znanih kombinacij istih elementov [gnome]. DeepMind je to primerjal s skoraj 800 leti znanja po dotedanjem tempu [deepmind].
+
+## Kaj število šteje
+
+Šteje napovedi. Najobetavnejši del je seznam približno 380.000 struktur. Za 736 stabilnih struktur obstaja neodvisen dokaz, ker so jih laboratoriji izdelali [gnome].
+
+## Česa ne šteje
+
+Ne šteje novih baterij ali hitrejših čipov. Stabilen kristal je lahko krhek, strupen, veliko predrag ali preprosto dolgočasen. Nekateri kemiki so se tudi vprašali, koliko vnosov je zares novih in uporabnih. Seznam je zemljevid krajev, ki jih je vredno obiskati. Večji del poti je še pred nami.

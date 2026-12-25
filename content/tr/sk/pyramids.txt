@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Ako naozaj postavili pyramídy?
+D Pracovný denník, stratená rieka a kopa mokrého piesku odpovedajú na väčšiu časť otázky než akákoľvek stratená technika. Jedna časť je stále otvorená.
+C Veľkú pyramídu postavili organizované posádky, ktoré mali ubytovanie a stravu | Mererov denník a mesto robotníkov v Gíze ukazujú, ako sa práca riadila.
+C Kameň na pyramídu prišiel po vode | Denník, peľ aj pôdne vrty ukazujú na rameno Nílu pri Gíze.
+C Na mokrom piesku sa sane ťahali ľahšie | Fyzika je zmeraná. Maľba v hrobke ukazuje liatie tekutiny.
+C Bloky pyramídy dvíhali pomocou rámp | Rampy sú jediná metóda s hmotnými stopami. Presné riešenie nie je známe.
+C Vo Veľkej pyramíde je veľká skrytá dutina | Zhodujú sa tri miónové techniky. Jej účel nie je známy.
+C Družice videli skrytú sieť pod pyramídami | Prácu stiahli v auguste 2026.
+C Bloky pyramídy odliali ako betón | Geológovia nachádzajú prirodzený, vrstevnatý vápenec.
+C Veľká pyramída bola elektráreň | Nepodporujú to nijaké vedenia, palivo, odpad ani text.
+F V zozname zdrojov boli eseje odborníkov označené ako štúdie. Teraz majú vlastné označenie.
+===
+Nijaký plán sa nezachoval. Existuje niečo takmer lepšie: pracovný denník muža, ktorý na Veľkú pyramídu vozil loďou kameň. Okolo neho sa nazbierali dôkazy z riečneho bahna, stien lomov a časticovej fyziky. Film ich triedi do štyroch stupňov, od dokázaného po nepodložené. Toto je spis.
+
+## Muži, ktorí ju postavili
+
+V roku 2013 našiel francúzsko-egyptský tím vedený Pierrom Talletom papyrusy vo Vádí al-Džarf, prístave pri Červenom mori. Sú to najstaršie známe popísané papyrusy. Dozorca menom Merer v nich po poldňoch zaznamenáva, ako jeho posádka prevážala vápenec z Tury do Gízy a zodpovedala sa Anchhafovi, kráľovmu nevlastnému bratovi [smith]. Talletovo vydanie udáva posádku asi 40 mužov a datuje denník do 26. roku Chufuovej vlády, posledného známeho [merer].
+
+Južne od Sfingy odkryl tím Marka Lehnera mesto, v ktorom takíto ľudia žili: pekárne, ubytovne a veľké množstvo hovädzích kostí [smith]. Bola to organizovaná práca ľudí, ktorí mali ubytovanie a stravu.
+
+## Rieka, ktorá zmizla
+
+Pyramídy stoja na okraji púšte, ďaleko od dnešného Nílu. Dve štúdie vysvetľujú, prečo to nebola prekážka. Peľ zo záplavovej nížiny v Gíze ukazuje, že jedno rameno rieky zostalo vysoké počas vlády Chufua, Rachefa a Menkaurea [sheisha]. V roku 2024 radarové snímky a pôdne vrty vystopovali dlhé zaniknuté rameno, pomenované Ahramat, popri úpätí plošiny, kde stojí väčšina pyramíd, so vzostupnými cestami, ktoré sa končia na jeho brehu [ahramat].
+
+## Presun kameňa
+
+Maľba v egyptskej hrobke ukazuje muža, ktorý leje tekutinu pred sane s obrovskou sochou. V roku 2014 fyzici v Amsterdame túto myšlienku overili. Trocha vody piesok spevní a výrazne zníži trenie. Príliš veľa vody to pokazí [sand].
+
+V alabastrovom lome Hatnub odkryli archeológovia strmú rampu z Chufuových čias, lemovanú schodmi a jamami po stĺpoch, postavenú na ťahanie blokov po svahoch so sklonom 20 percent a viac [hatnub]. Dokazuje, že Chufuovi robotníci vedeli vytiahnuť ťažké bremená po strmých rampách. Nedokazuje, že rovnaký systém stál v Gíze.
+
+## Dvíhanie
+
+Toto je otvorená časť. Navrhnuté boli rampy priame, kľukaté, špirálové aj vnútorné. V roku 2026 počítačový model ukázal, že rampou ponechanou pozdĺž hrán pyramídy a na konci vyplnenou by sa kamene dali osadiť za Chufuovej vlády [edge]. Model, ktorý funguje, je možnosť, nie nález. Nikto zatiaľ neodkryl rampu, ktorou Veľkú pyramídu dokončili.
+
+## Dutiny a radarové tvrdenie
+
+Kozmické žiarenie prechádza kameňom a cestou redne. Pomocou neho tím ScanPyramids v roku 2017 našiel nad Veľkou galériou dutinu dlhú najmenej 30 metrov [void] a v roku 2023 zmeral za severnou stranou chodbu dlhú asi deväť metrov [corridor]. Na prvej sa zhodli tri detekčné metódy. Načo tieto priestory slúžili, nie je známe.
+
+Samostatná práca z roku 2022 tvrdila, že družicový radar videl v pyramíde sieť štruktúr. Jej časopis ju 10. augusta 2026 stiahol a uviedol vážne metodologické nedostatky a štatistické chyby. Autori nesúhlasia [retraction].
+
+## Betón, Orión a elektráreň
+
+Myšlienku, že bloky odliali ako betón, geológovia preskúmali a odpovedali na ňu: nachádzajú prirodzený vápenec so skamenelinami a vrstvami na mieste [concrete]. Zhoda s Oriónom potrebuje mapu otočenú hore nohami [krupp]. Pri elektrárni niet vedení, paliva, odpadu ani textu. Myšlienka bez stopy je príbeh.

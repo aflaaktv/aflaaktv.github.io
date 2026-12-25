@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 kristalov, potem pa še 380.000
+D Za prvo število so bila potrebna desetletja. Drugega je predlagal en sam računalniški model.
+C Orodje umetne inteligence GNoME je našlo 380.000 kandidatov za stabilne kristale | To je objavljeni rezultat, podatki pa so odprti.
+C 736 GNoME-ovih kristalov so v laboratorijih že potrdili | Našteva jih članek v reviji Nature.
+===
+Raziskovalci že desetletja polnijo zbirke podatkov s stabilnimi anorganskimi kristali. Ko je Google DeepMind učil svoj sistem GNoME, jih je ta skupni seznam imel približno 48.000 [gnome].
+
+GNoME je predlagal 2,2 milijona novih struktur in jih približno 380.000 označil za najstabilnejše [deepmind]. Laboratoriji drugod so 736 njegovih stabilnih struktur že prej izdelali neodvisno, ne da bi vedeli za napovedi. To je najmočnejše znamenje, da metoda deluje [gnome].
+
+## Berite število počasi
+
+Napovedani kristal je naslov, ne hiša. Izračun pravi, da bi se taka razporeditev atomov morala držati skupaj. Ne pove, kako jo zgraditi. Vsak kandidat še vedno potrebuje recept, peč in nekoga potrpežljivega.
+
+Celotni film sledi naslednjim korakom: strojem, ki snujejo materiale po naročilu, in robotskemu laboratoriju, čigar prve rezultate je bilo treba popraviti.

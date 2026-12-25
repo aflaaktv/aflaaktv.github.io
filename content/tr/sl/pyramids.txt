@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Kako so piramide zares zgradili?
+D Delovni dnevnik, izgubljena reka in kup mokrega peska odgovorijo na več vprašanja kot katera koli izgubljena tehnologija. En del je še odprt.
+C Veliko piramido so zgradile organizirane posadke, ki so imele stanovanje in hrano | Mererjev dnevnik in delavsko mesto v Gizi kažeta, kako so delo vodili.
+C Kamen za piramido je prišel po vodi | Dnevnik, cvetni prah in vrtine v tleh kažejo na rokav Nila pri Gizi.
+C Po mokrem pesku je bilo sani laže vleči | Fizika je izmerjena. Poslikava v grobnici kaže zlivanje tekočine.
+C Bloke piramide so dvigali po klančinah | Klančine so edina metoda s snovnimi sledmi. Natančna zasnova ni znana.
+C V Veliki piramidi je velika skrita praznina | Strinjajo se tri mionske tehnike. Njen namen ni znan.
+C Sateliti so pod piramidami videli skrito omrežje | Članek so umaknili avgusta 2026.
+C Bloke piramide so ulili kot beton | Geologi najdejo naraven, plastovit apnenec.
+C Velika piramida je bila elektrarna | Ne podpirajo je ne napeljava, ne gorivo, ne odpadki, ne besedilo.
+F Na seznamu virov so bili eseji strokovnjakov označeni kot študije. Zdaj imajo svojo oznako.
+===
+Ohranjenega načrta ni. Obstaja nekaj skoraj boljšega: delovni dnevnik moža, ki je z ladjo vozil kamen do Velike piramide. Okoli njega so se nabrali dokazi iz rečnega blata, sten kamnolomov in fizike delcev. Film jih razvršča v štiri stopnje, od dokazanega do nepodprtega. Tukaj je spis.
+
+## Možje, ki so jo zgradili
+
+Leta 2013 je francosko-egiptovska skupina pod vodstvom Pierra Talleta našla papiruse v Vadi al Džarfu, pristanišču ob Rdečem morju. To so najstarejši znani popisani papirusi. V njih nadzornik po imenu Merer po poldnevih beleži, kako je njegova posadka vozila apnenec iz Ture v Gizo in poročala Ankhafu, kraljevemu polbratu [smith]. Talletova izdaja navaja posadko približno 40 mož in dnevnik datira v 26. leto Kufujeve vladavine, zadnje znano [merer].
+
+Južno od Sfinge je skupina Marka Lehnerja izkopala mesto, v katerem so taki ljudje živeli: pekarne, skupna bivališča in velike količine govejih kosti [smith]. To je bilo organizirano delo ljudi, ki so imeli stanovanje in hrano.
+
+## Reka, ki je ni več
+
+Piramide stojijo na robu puščave, daleč od današnjega Nila. Dve študiji pojasnjujeta, zakaj to ni bila težava. Cvetni prah iz poplavne ravnice v Gizi kaže, da je en rečni rokav ostal visok ves čas vladavin Kufuja, Kafreja in Menkaureja [sheisha]. Leta 2024 so radarski posnetki in vrtine razkrili dolg izumrli rokav, poimenovan Ahramat, ob vznožju planote, kjer stoji večina piramid, z dostopnimi potmi, ki se končajo na njegovem bregu [ahramat].
+
+## Premikanje kamna
+
+Poslikava v egipčanski grobnici kaže moža, ki zliva tekočino pred sani z velikanskim kipom. Leta 2014 so fiziki v Amsterdamu zamisel preizkusili. Malo vode pesek utrdi in močno zmanjša trenje. Preveč vode to pokvari [sand].
+
+V kamnolomu alabastra Hatnub so arheologi odkrili strmo klančino iz Kufujevega časa, ob straneh s stopnicami in luknjami za stebre, zgrajeno za vlečenje blokov po pobočjih z naklonom 20 odstotkov ali več [hatnub]. Dokazuje, da so Kufujevi delavci znali vleči težka bremena po strmih klančinah. Ne dokazuje, da je enak sistem stal v Gizi.
+
+## Dvigovanje
+
+To je odprti del. Predlagane so bile ravne, cikcakaste, spiralne in notranje klančine. Leta 2026 je računalniški model pokazal, da bi s klančino, puščeno ob robovih piramide in na koncu zapolnjeno, kamne lahko namestili v času Kufujeve vladavine [edge]. Model, ki deluje, je možnost in ne najdba. Klančine, s katero so Veliko piramido dokončali, ni odkril še nihče.
+
+## Praznine in radarska trditev
+
+Kozmični žarki prehajajo skozi kamen in se spotoma redčijo. Z njimi je skupina ScanPyramids leta 2017 nad Veliko galerijo našla vsaj 30 metrov dolgo praznino [void], leta 2023 pa za severno stranjo izmerila približno devet metrov dolg hodnik [corridor]. O prvi so se strinjale tri metode zaznavanja. Čemu so prostori služili, ni znano.
+
+Ločen članek iz leta 2022 je trdil, da je satelitski radar v piramidi videl omrežje struktur. Revija ga je 10. avgusta 2026 umaknila in navedla resne metodološke pomanjkljivosti in statistične napake. Avtorja se ne strinjata [retraction].
+
+## Beton, Orion in elektrarna
+
+Zamisel, da so bloke ulili kot beton, so geologi raziskali in nanjo odgovorili: najdejo naraven apnenec s fosili in plastmi na svojem mestu [concrete]. Za ujemanje z Orionom je treba zemljevid obrniti na glavo [krupp]. Za elektrarno ni napeljave, goriva, odpadkov in besedila. Zamisel brez sledi je zgodba.
