@@ -5,7 +5,7 @@ import credits from './photos.json';
 export const hero = {
   'cleopatra-tomb': 'cleo',
   'king-tut': 'tut', 'sphinx-age': 'sphinx', pyramids: 'giza', 'ocean-floor': 'vent', 'ai-materials': 'bismuth',
-  'walking-moai': 'moai', 'hall-of-records': 'sphinxnight', 'roman-dodecahedron': 'dodeca2', 'dream-stele': 'roberts', 'sphinx-nose': 'nose', 'orion-roman': 'orion',
+  derinkuyu: 'derinkuyu', 'walking-moai': 'moai', 'hall-of-records': 'sphinxnight', 'roman-dodecahedron': 'dodeca2', 'dream-stele': 'roberts', 'sphinx-nose': 'nose', 'orion-roman': 'orion',
   'timothy-dexter': 'dexter', 'wombat-cubes': 'wombat2', 'merer-diary': 'felucca', 'hidden-rooms': 'gallery', crystals: 'naica', 'new-materials': 'fluorite', 'whale-52': 'whale2',
   'storm-58-candidate-moons': 'planet', 'saqqara-khaemwaset-sarcophagi': 'saqqara', 'oldest-known-incense-arabia': 'incense', 'ice-age-genomes-france': 'lascaux',
 };
@@ -13,7 +13,7 @@ export const hero = {
 export const inside = {
   'cleopatra-tomb': [['cleo2', 3]],
   'king-tut': [['tutwall', 2], ['tutmask', 4], ['tutdig', 6], ['valley', 8]], 'sphinx-age': [['nose', 2], ['sphinx2', 5]], pyramids: [['felucca', 2], ['gallery', 5], ['gizasun', 7]],
-  'ocean-floor': [['earth', 2], ['nodules', 4]], 'walking-moai': [['moai2', 2]], 'hall-of-records': [['paws', 2]], 'roman-dodecahedron': [['dodeca', 2]],
+  'ocean-floor': [['earth', 2], ['nodules', 4]], 'walking-moai': [['moai2', 2]], derinkuyu: [['derinkuyu2', 4]], 'hall-of-records': [['paws', 2]], 'roman-dodecahedron': [['dodeca', 2]],
   'dream-stele': [['nose', 2]], 'wombat-cubes': [['wombat', 2]], 'merer-diary': [['papyrus', 1], ['giza', 2]], 'whale-52': [['whale', 2]], 'sphinx-nose': [['sphinx', 2]],
   'oldest-known-incense-arabia': [['desert', 2]], 'orion-roman': [['stars', 2]],
 };

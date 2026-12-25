@@ -513,5 +513,35 @@
    "The Hubble Space Telescope, photographed from the Space Shuttle Atlantis in 2009. It is not a picture of the planet or its star.",
    "تلسكوب هابل الفضائي، مصوّرًا من مكوك الفضاء أتلانتس عام 2009. ليست صورة للكوكب أو لنجمه."
   ]
+ },
+ "derinkuyu": {
+  "w": 1512,
+  "h": 1142,
+  "x": 40,
+  "y": 45,
+  "c": "#a8904a",
+  "by": "Nevit Dilmen",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9843_Nevit_Enhancer.jpg",
+  "cap": [
+   "A stone door in its recess beside a stairway, Derinkuyu",
+   "باب حجري في تجويفه بجانب درج، ديرينكويو"
+  ]
+ },
+ "derinkuyu2": {
+  "w": 1047,
+  "h": 789,
+  "x": 52,
+  "y": 65,
+  "c": "#c07a2c",
+  "by": "Nevit Dilmen",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
+  "cap": [
+   "Looking down a ventilation shaft at Derinkuyu",
+   "نظرة إلى أسفل بئر تهوية في ديرينكويو"
+  ]
  }
 }
