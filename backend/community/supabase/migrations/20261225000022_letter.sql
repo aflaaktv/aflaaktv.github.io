@@ -8,12 +8,15 @@ create table app.letter (
   net text,                                   -- scrambled network of the day, against floods; emptied after two days
   asked timestamptz not null default now()
 );
+alter table app.letter enable row level security;
+-- The switch of the form: false closes it for everyone at once, and the letters go on.
+alter table app.settings add column letter boolean not null default false;
 create index on app.letter (key); create index on app.letter (net, asked);
 
 create function public.letter_ask(p_email text, p_lang text) returns void language plpgsql security definer set search_path = '' as $$
 declare hd jsonb := nullif(current_setting('request.headers', true), '')::jsonb; m text := lower(btrim(coalesce(p_email, ''))); l text := case when p_lang = 'ar' then 'ar' else 'en' end; ip inet; n text; k text; x app.letter; o app.settings;
 begin
-  select * into o from app.settings; if not o.mailing then perform app.fail('closed'); end if;
+  select * into o from app.settings; if not o.mailing or not o.letter then perform app.fail('closed'); end if;
   if char_length(m) > 200 or m !~ '^[^@\s<>",;:]+@[^@\s<>",;:]+\.[^@\s<>",;:.]{2,}$' then perform app.fail('bad_email'); end if;
   begin ip := (hd ->> 'cf-connecting-ip')::inet; exception when others then ip := null; end;
   if ip is null then perform app.fail('try_again'); end if;
@@ -25,7 +28,7 @@ begin
   -- Whoever is on the list already, or was written to a moment ago, gets the same answer and no second letter: the page never tells a stranger who reads us.
   if x.state in ('yes', 'on', 'full') or x.asked > now() - interval '10 minutes' then return; end if;
   if exists (select 1 from public.accounts a join auth.users u on u.id = a.id where a.mail and lower(u.email) = m) then return; end if;
-  if (select count(*) from app.mails where address = m and at > now() - interval '1 day') >= 3 then return; end if;
+  if (select count(*) from app.mails where address = m and at > now() - interval '1 day') >= 2 then return; end if;
   -- Codes for signing in come first: the last twenty messages of the day are kept for them.
   if (select count(*) from app.mails where at > now() - interval '1 day') >= o.mails_day - 20 then perform app.fail('mail_full'); end if;
   k := encode(extensions.gen_random_bytes(24), 'hex');
@@ -55,7 +58,8 @@ create or replace function public.srv_mail_state() returns jsonb language sql st
         where t.state in ('yes', 'full') and not exists (select 1 from public.accounts a join auth.users u on u.id = a.id where a.mail and lower(u.email) = t.email)) y order by mail_at limit 60) x),
     'count', (select count(*) from public.accounts where mail_state = 'on') + (select count(*) from app.letter where state = 'on'),
     'waiting', (select count(*) from public.posts where status in ('held', 'hidden')) + (select count(*) from public.comments where status in ('held', 'hidden')) + (select count(*) from public.reports where open),
-    'mods', (select coalesce(jsonb_agg(u.email), '[]') from public.profiles p join auth.users u on u.id = p.id where p.role = 'mod')) from app.settings s
+    'mods', (select coalesce(jsonb_agg(u.email), '[]') from public.profiles p join auth.users u on u.id = p.id where p.role = 'mod'
+      and exists (select 1 from auth.mfa_factors f where f.user_id = u.id and f.status = 'verified'))) from app.settings s
 $$;
 create or replace function public.srv_mail_done(p_id uuid, p_state text, p_address text) returns void language plpgsql security definer set search_path = '' as $$
 begin
@@ -71,8 +75,9 @@ create or replace function public.srv_mail_strangers(p_emails text[]) returns se
 $$;
 
 create function app.tidy_letter() returns void language sql security definer set search_path = '' as $$
-  delete from app.letter where state = 'asked' and asked < now() - interval '2 days'; update app.letter set key = null, net = null where asked < now() - interval '2 days' and (key is not null or net is not null) $$;
-select cron.schedule('aflaak-tidy-letter', '27 3 * * *', 'select app.tidy_letter()');
+  delete from app.letter where state = 'asked' and asked < now() - interval '2 days'; update app.letter set key = null, net = null where asked < now() - interval '2 days' and (key is not null or net is not null);
+  delete from app.mails where at < now() - interval '2 days' $$;
+select cron.schedule('aflaak-tidy-letter', '41 * * * *', 'select app.tidy_letter()');
 
 revoke execute on function public.letter_ask(text, text), public.letter_yes(text), public.srv_letter_left(text[]), app.tidy_letter() from public, anon, authenticated;
 grant execute on function public.letter_ask(text, text), public.letter_yes(text) to anon, authenticated;

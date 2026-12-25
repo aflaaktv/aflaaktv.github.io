@@ -25,7 +25,7 @@ async function letters(m) {
   if (!fresh.length) return 'nothing new';
   if (!m.on || !known.size) { await db('srv_mail_claim', { p_items: fresh.map((x) => x.id), p_state: 'seen' }); return 'noted'; }   // the letter is off, or this is the first run: nothing old is ever sent
   // One letter a week: on Saturday from 14:00 UTC, when the week's film is out. Until then the new pages wait.
-  const now = new Date(env('AFLAAK_TEST_NOW') ?? Date.now()); if (now.getUTCDay() !== 6 || now.getUTCHours() < 14 || (m.last && now - new Date(m.last) < 5 * 864e5)) return 'waits for Saturday';
+  const now = new Date(env('AFLAAK_TEST_NOW') ?? Date.now()); if (now.getUTCDay() !== 6 || now.getUTCHours() < 14 || (m.last && now - new Date(m.last) < 864e5)) return 'waits for Saturday';
   // At most six pieces, films first; what does not fit is left out for good.
   const rank = { film: 0, article: 1, news: 2 }, pick = [...fresh].sort((a, b) => rank[a.kind] - rank[b.kind]), rest = pick.splice(6); if (rest.length) await db('srv_mail_claim', { p_items: rest.map((x) => x.id), p_state: 'seen' });
   const claimed = new Set(await db('srv_mail_claim', { p_items: pick.map((x) => x.id), p_state: 'sending' })), items = pick.filter((x) => claimed.has(x.id)), ids = items.map((x) => x.id);
@@ -34,6 +34,11 @@ async function letters(m) {
   for (const l of ['ar', 'en']) { const some = await resend(`/segments/${seg[l]}/contacts?limit=1`); if (some.ok && !some.body?.data?.length) { notes.push(`${l}:nobody`); continue; } const x = await resend('/broadcasts', 'POST', { segment_id: seg[l], from: FROM, name: `${ids[0]} ${l}`, ...newsLetter(items, l), send: true }); notes.push(`${l}:${x.ok ? 'sent' : `${x.status} ${x.body?.name ?? ''}`}`); }
   await db('srv_mail_mark', { p_items: ids, p_state: notes.every((x) => /:(sent|nobody)$/.test(x)) ? 'sent' : 'failed', p_note: notes.join(', ') });
   return notes.join(', ');
+}
+// Our own check of a letter: the newest page goes to a list that holds one reader, ours. With more readers nothing is sent.
+async function trial(l) {
+  if (!seg[l]) return 'no list'; const c = await resend(`/segments/${seg[l]}/contacts?limit=5`); if (!c.ok || c.body.data.length !== 1) return `readers: ${c.body?.data?.length ?? c.status}`;
+  const x = await resend('/broadcasts', 'POST', { segment_id: seg[l], from: FROM, name: `trial ${l}`, ...newsLetter((await (await fetch(`${SITE}/new.json`, { redirect: 'error' })).json()).slice(0, 2), l), send: true }); return x.ok ? 'sent' : `${x.status} ${x.body?.name ?? ''}`;
 }
 // One line a day to the moderators when something waits for them.
 async function remind(m) { if (!m.waiting) return; for (const to of m.mods.slice(0, 5)) if (await db('srv_mail_count', { p_address: `mod:${to}` })) await resend('/emails', 'POST', { from: FROM, to: [to], subject: `مجتمع أفلاك: ${m.waiting} بانتظار مراجعتك`, html: `<div dir="rtl" style="font:16px/1.7 Arial"><p>${esc(m.waiting)} من المنشورات والتعليقات والبلاغات تنتظر مراجعتك.</p><p><a href="https://aflaak.tv/ar/community/#/mod">افتح صفحة الإشراف</a></p></div>` }); }
@@ -53,7 +58,8 @@ Deno.serve(async (req) => {
   const out = {};
   try {
     if (req.method !== 'POST' || !(await internal(req))) return say(req, { error: 'no' }, 403);
-    out.photos = await settle(); const only = (await req.json().catch(() => null))?.only; if (only === 'photos') return say(req, out);
+    out.photos = await settle(); const { only, list } = (await req.json().catch(() => null)) ?? {}; if (only === 'photos') return say(req, out);
+    if (only === 'trial') { out.trial = await trial(list); return say(req, out); }
     if (env('RESEND_API_KEY')) out.removals = await removals(); if (only) return say(req, out);
     if (env('RESEND_API_KEY')) { const m = await db('srv_mail_state'); if (seg.ar && seg.en) out.readers = await readers(m); out.letters = await letters(m); await remind(m); }
     return say(req, out);
