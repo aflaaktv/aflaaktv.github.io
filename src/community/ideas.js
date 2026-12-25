@@ -1,5 +1,5 @@
 // Topics that members suggest for a coming film: the list, the vote and the form. On the server a suggestion is a discussion with a state (backend: posts.idea), and a like on it is a vote.
-import { T, h, nf, press, toast, err, lang } from './core.js';
+import { T, h, nf, press, toast, err, lang, root } from './core.js';
 import { link } from './parts.js';
 export const FILM = /^[a-z0-9-]{2,80}$/;
 export function voteButton(api, me, row, gate) {
@@ -7,7 +7,7 @@ export function voteButton(api, me, row, gate) {
   b.onclick = async () => { if (!me?.profile) return gate(); const on = !row.liked; row.liked = on; row.likes += on ? 1 : -1; draw(); try { await api.like({ post: row.id }, on); } catch (x) { row.liked = !on; row.likes += on ? -1 : 1; draw(); toast(err(x)); } }; return b;
 }
 export const stateMark = (row) => { const w = T().idea.state[row.idea]; return w && h('b', { class: `state s-${row.idea}` }, w); };
-export const filmLink = (row) => row.idea === 'out' && FILM.test(row.film ?? '') && h('p', { class: 'acts' }, h('a', { class: 'btn go', href: `${lang() === 'ar' ? '/ar' : ''}/films/${row.film}/` }, T().idea.watch));
+export const filmLink = (row) => row.idea === 'out' && FILM.test(row.film ?? '') && h('p', { class: 'acts' }, h('a', { class: 'btn go', href: `${root()}/films/${row.film}/` }, T().idea.watch));
 export const intro = () => { const t = T().idea; return h('div', { class: 'ideasay' }, h('p', {}, t.say), h('p', { class: 'acts' }, h('a', { class: 'btn go', href: link('/suggest') }, t.add))); };
 export const ideaNote = () => { const t = T().idea; return h('div', { class: 'rulesnote' }, h('h2', {}, t.h), h('p', {}, t.dek), h('a', { href: link('/ideas') }, t.add)); };
 // The form. While the title is being typed, suggestions that share its words show under it, to vote for instead of asking twice.

@@ -1,0 +1,52 @@
+community h1 dek
+metaDesc
+topics.arch topics.civ topics.sci topics.odd all
+topicSay.arch topicSay.civ topicSay.sci topicSay.odd
+tabs.new tabs.talk tabs.top tabs.articles tabs.ideas tabs.following tabs.saved
+search searchIn none noneCall
+noneFollow noneSaved
+topicOn topicOff topicSaid
+quote quotePh quoteGone keep kept unkept
+best bestOn bestOff mute unmute mutedSay mutedOne mutedH
+bellsH bellsSay bells.reply bells.comment bells.mention bells.quote bells.best bells.like bells.follow
+more join enter free enterSay
+signIn signOut write postKind talkKind me settings notices back
+handle handleHint name nameHint
+adult and andRead adultEnd rules terms privacy
+mailBox create
+google googleErase googleEraseSay
+finishH finishSay working whatTalk whatPost
+title titlePh body bodyPh postPh
+topic photos addPhoto photoHint
+publish save cancel retry remove edit del delSure edited pinned locked hidden
+comments views commentPh send reply gone toComment noComments
+newMember team like share copied menu report follow unfollow
+block unblock blockSay blocked blockedH
+followers followingN postsN joined noMember noPost
+reportH reasons.spam reasons.hate reasons.sexual reasons.child reasons.violence reasons.illegal reasons.copyright reasons.private reasons.false reasons.other
+reportNote reportSend reported
+art.kind art.team art.what art.say art.add art.tips art.none
+art.intro art.introPh art.titlePh art.text art.textPh art.heading
+art.sources art.srcPh art.noSources art.byMember art.need
+idea.kind idea.h idea.dek idea.say idea.add
+idea.top idea.fresh idea.all idea.none idea.title idea.titlePh idea.why idea.whyPh
+idea.src idea.srcPh idea.srcWord idea.near idea.send idea.thanks
+idea.vote idea.voted idea.votes idea.watch idea.state.study idea.state.chosen idea.state.out
+idea.n.study idea.n.chosen idea.n.out
+rec.mine rec.title rec.of rec.since rec.empty rec.topics rec.posts rec.sourced rec.comments rec.pages
+rec.best rec.asBest rec.asPick rec.likes rec.wrote rec.sources rec.sourcesSay
+rec.limits rec.read rec.check rec.pdf rec.none rec.noneSay
+rec.say rec.show rec.part.since rec.part.topics rec.part.posts rec.part.best rec.part.sources rec.choose
+rec.linkH rec.on rec.onSay rec.offSay rec.copy rec.fresh rec.newH rec.newSay
+bio bioHint avatar change saved
+mailH mailLang mailFull dataH dataSay download
+eraseH eraseSay erase
+n.mention n.quote n.best n.comment n.reply n.like n.follow
+n.approved n.removed n.suspended reason appeal noNotices
+rulesH rulesShort.0 rulesShort.1 rulesShort.2 rulesAll
+e.sign_in e.no_profile e.suspended e.slow_down e.twice e.closed e.too_long e.short
+e.title e.empty e.photo e.full e.gone e.locked e.blocked e.no_links
+e.name e.name_taken e.handle e.age e.terms e.already e.bad_proof
+e.google e.google_no e.google_lost e.wait e.offline e.bad_topic e.try_again
+count
+noscript writeH writeSay

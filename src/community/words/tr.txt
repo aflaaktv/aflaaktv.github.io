@@ -1,0 +1,52 @@
+Topluluk | Sor. Tartış. Bulduğunu göster. | Arkeolojiyi, eski uygarlıkları ve teorileri sevenler için bir yer: sağlam olanları da tuhaf olanları da.
+AFLAAK topluluğuna katıl: fotoğraf paylaş, tartışma aç ve arkeoloji, eski uygarlıklar ve tuhaf fikirler üzerine teorileri sına.
+Arkeoloji | Eski uygarlıklar | Bilimsel teoriler | Tuhaf teoriler | Tümü
+Kazılar, eserler, müzeler ve topraktan çıkan her şey. | Mısır, Mezopotamya, Mayalar, Roma ve artık var olmayan herkes. | Arkasında kanıt olan fikirler ve o kanıtlar üzerine tartışmalar. | Kayıp şehirler, ziyaretçiler, gizli odalar. Teorini getir ve sorulara hazır ol.
+En yeni | Tartışmalar | En beğenilen | Makaleler | Film önerileri | Takip | Kaydedilenler
+Toplulukta ara | Şunun için sonuçlar: | Burada henüz bir şey yok. | İlkini sen yaz
+Henüz kimseyi ya da hiçbir konuyu takip etmiyorsun. Bir üyenin sayfasını ya da bir konuyu aç ve Takip et’e bas. | Henüz bir şey kaydetmedin. Bir gönderinin altındaki yer imine bas, onu burada bulursun.
+Bu konuyu takip et | Bu konuyu takip ediyorsun | Bu konudaki yeni gönderiler artık Takip bölümünde görünür.
+Alıntıla | Ne düşündüğünü söyle. | Alıntılanan gönderi artık yok. | Kaydet | Kaydedildi. Kaydedilenler’de bulabilirsin. | Kaydedilenler’den çıkarıldı.
+En iyi yanıt, soruyu soran seçti | En iyi yanıt | Artık en iyi yanıt değil | Sessize al | Sesini aç | Bu üyenin gönderilerini listelerde görmezsin, bildirimlerini almazsın. Kendisine haber verilmez. | Sessize aldığın bir üyenin yorumu. | Sessize aldığın üyeler
+Bildirimler | Nelerden haberdar olmak istediğini seç. | Yorumlarıma gelen yanıtlar | Gönderilerime gelen yorumlar | Biri @adımı yazdığında | Biri gönderimi alıntıladığında | Yanıtım en iyi seçildiğinde | Beğeniler | Yeni takipçiler
+Daha fazla göster | Hesap aç | Katıl ya da giriş yap | Okumak herkese açık. Hesap yalnızca katılmak için gerekir. | Okumak herkese açık. Yazmak, yorum yapmak ya da fotoğraf paylaşmak için Google hesabınla devam et. Ücretsizdir. Aynı düğme yeni hesap açar ve var olan hesabına giriş yaptırır.
+Giriş yap | Çıkış yap | Yaz | Gönderi | Tartışma | Sayfam | Ayarlar | Bildirimler | Geri
+Kullanıcı adı | İngilizce harfler, rakamlar ve _ (3 ile 20 arası). Sayfanın adresidir. | İnsanların gördüğü ad | Gerçek adın olması gerekmez.
+16 yaşında ya da daha büyüğüm; | ve | kabul ediyorum, | okudum | topluluk kurallarını | koşulları | gizlilik sayfasını
+Yeni bir makale, keşif ya da tam film yayımlandığında bana e-posta gönderin. İstediğim zaman durdurabilirim. | Hesabımı aç
+Google ile devam et | Önce Google ile onayla | Bu hesabı Google ile açtın. Sen olduğunu onayla, sonra on dakika içinde hesabı buradan sil.
+Bir adım kaldı | Burada nasıl görüneceğini seç. | Bir dakika… | Tartışma aç | Gönderi paylaş
+Başlık | Ne sormak ya da ne iddia etmek istiyorsun? | Metin | Buraya yaz. Bir bilgi veriyorsan nerede okuduğunu söyle. | Ne gördün, ne okudun ya da ne buldun?
+Konu | Fotoğraflar | Fotoğraf ekle | En çok 4. Yalnızca kendi çektiğin ya da paylaşma hakkın olan fotoğrafları paylaş. Dosyada gizli yer ve kamera bilgilerini sileriz.
+Yayımla | Kaydet | Vazgeç | Yeniden dene | Çıkar | Düzenle | Sil | Kalıcı olarak silinsin mi? | düzenlendi | Sabitlendi | Yorumlara kapalı | Ekip incelerken gizli
+Yorumlar | Görüntüleme | Tartışmaya katıl | Gönder | Yanıtla | Bu yorum silindi. | Yorum için giriş yap | Henüz yorum yok. İlk yorumu sen yaz.
+Yeni üye | Ekip | Beğen | Paylaş | Bağlantı kopyalandı | Daha fazla | Şikâyet et | Takip et | Takiptesin
+Engelle | Engeli kaldır | Artık birbirinizin etkinliğini görmezsiniz: gönderilerine yorum yapamaz, seni takip edemez. Kendisine haber verilmez. | Bu üyeyi engelledin. | Engellediğin üyeler
+Takipçi | Takip | Gönderi | Katılım: | Bu üyeyi bulamadık. | Bu gönderi yok ya da kaldırıldı.
+Sorun ne? | Reklam ya da istenmeyen içerik | Hakaret ya da nefret | Cinsel içerik | Bir çocuğa zarar | Şiddet ya da tehdit | Yasa dışı bir şey, örneğin yağmalanmış eserler | Benim eserim, izinsiz kullanılmış | Birinin özel bilgileri | Kanıtlanmış gibi sunulan yanlış iddia | Başka bir şey
+Bize yardımcı olacak her şey (isteğe bağlı) | Şikâyeti gönder | Teşekkürler. Ekip bakacak.
+Üye makalesi | Makale | Makale yaz | Üyelerin kendi adlarıyla yazdığı tam makaleler. Hemen görünürler; AFLAAK ekibi önceden incelemez. | Makale yaz | İyi bir makaleyi iyi yapan nedir | Henüz hiçbir üye makale yazmadı. İlk sen yaz.
+Kısa giriş | Okura konuyu anlatan bir iki cümle. | Makalenin başlığı | Makale | Buraya yaz ya da metnini yapıştır. Boş satır yeni bir paragraf başlatır. | Ara başlık ekle
+Kaynaklar | Her satıra bir tane: bir bağlantı ya da kitap ve yazarı | Yazar kaynak belirtmedi. | Bu makaleyi topluluktan bir üye yazdı. AFLAAK ekibi yayımlanmadan önce incelemedi. | Bir makale uzunluğuna {n} karakter kaldı
+Film önerisi | Bir sonraki filmimiz ne hakkında olsun? | Bir AFLAAK belgeseli için konu öner ve izlemek istediğine oy ver. | Her üyenin her öneri için bir oyu vardır. Seçimi AFLAAK ekibi yapar; yani öneri, film sözü değildir. | Konu öner
+En çok istenen | En yeni | Tüm topluluk | Henüz kimse konu önermedi. İlk sen öner. | Konu | Ne hakkında bir film istersin? | Neden bir filmi hak ediyor? | Onu anlatmaya değer kılan ne, bize söyle.
+Varsa bir kaynak | Bir bağlantı ya da kitap adı | Kaynak | Burada benzer öneriler var. Demek istediğin buysa birine oy ver. | Öneriyi gönder | Teşekkürler. Üyeler artık önerine oy verebilir.
+Oy ver | Oy verdin | Oylar | Filmin sayfasını aç | İnceleniyor | Film için seçildi | Film yayında
+Ekip önerdiğin konuyu inceliyor. | Ekip önerdiğin konuyu bir film için seçti. | Önerdiğin konudaki film yayında.
+Katılımım | Katılım dökümü | Topluluğa katılım dökümü | Üyelik: | Henüz gösterilecek bir şey yok. | Konular | Gönderiler ve tartışmalar | Kaynaklı | Yorumlar | Makale ve filmlere yorumlar
+En iyi katkılar | Soruyu soran en iyi yanıt seçti | Üyenin seçimi | Beğeniler | Gönderiler ve tartışmalar | Eklenen kaynaklar | Üyenin gönderi ve yorumlarda verdiği bağlantılar.
+Bu döküm, üyenin AFLAAK topluluğunda yaptıklarını sayar ve listeler. AFLAAK üyenin becerilerini, eğitimini ya da kimliğini sınamamış ve onaylamamıştır. | aflaak.tv’den okunduğu gün: | Gerçek olduğunu doğrulamak ve bugünkü hâlini görmek için aç: | Yazdır ya da PDF olarak kaydet | Burada döküm yok | Üye bağlantıyı kapattı ya da değiştirdi.
+Burada yaptıkların, bir üniversiteye, kuruma ya da işverene gösterebileceğin tek bir sayfada. Bağlantısını açana kadar yalnızca sana görünür. | Ne gösterir | Katıldığım gün | Katıldığım konular | Gönderilerim ve tartışmalarım | En iyi katkılarım | Eklediğim kaynaklar | Başa koymak için en çok 5 gönderi seç
+Bağlantı | Bağlantıya sahip herkes görebilir | Her zaman güncel durumu gösterir. Sildiğin şey buradan da çıkar. İstediğin zaman kapat. | Kapalı: yalnızca sen görebilirsin. | Bağlantıyı kopyala | Bağlantıyı değiştir | Bağlantı değiştirilsin mi? | Eski bağlantı, verdiğin herkes için hemen çalışmaz olur.
+Hakkında | En çok 300 karakter, bağlantısız. | Profil fotoğrafı | Fotoğraf seç | Kaydedildi.
+AFLAAK’taki yenilikler, e-postayla | Mesajların dili | Liste şimdilik dolu. Sıradaki sensin, bir şey yapman gerekmez. | Verilerin | Hakkında tuttuğumuz her şeyi indir. | Verilerimi indir
+Hesabı sil | Sayfan, gönderilerin, yorumların ve fotoğrafların hemen silinir ve geri getirilemez. | Hesabımı sil
+senden bahsetti | gönderini alıntıladı | yanıtını en iyi seçti | gönderine yorum yaptı | yorumuna yanıt verdi | yazdığını beğendi | artık seni takip ediyor
+Katkın onaylandı, artık herkes görebiliyor. | Ekip yazdığın bir şeyi kaldırdı. | Hesabın askıya alındı. | Neden | Yanlışlık olduğunu mu düşünüyorsun? aflaak-community@googlegroups.com adresine yaz. | Henüz bildirim yok.
+Meraklı ve nazik ol | Fikri sorgula, kişiye asla hakaret etme. | Bilginin nereden geldiğini söyle. | Yalnızca paylaşma hakkın olan fotoğrafları paylaş. | Tüm kurallar
+Önce giriş yap. | Önce hesabını açmayı bitir. | Hesabın şimdilik askıda. | Bir seferde bu çok fazla. Daha sonra dene. | Bunu zaten yazdın. | Yazma kısa süreliğine durduruldu. Daha sonra dene. | Bu çok uzun. | Bir makale en az 600 karakter ister. Daha kısası için bir gönderi paylaş.
+En az 5 karakterlik bir başlık ver. | Önce bir şey yaz. | Bu fotoğraf kullanılamıyor. Başka birini dene. | Bugün başka fotoğraf eklenemez. | Bu artık yok. | Bu tartışma kapalı. | Bunu bu üyeyle yapamazsın. | Bağlantılara ve bazı sözcüklere burada izin verilmiyor.
+Ad en az 2 karakter olmalı. | Başka bir ad seç. | Bu kullanıcı adı alınmış ya da izin verilmiyor. | 16 yaşında ya da daha büyük olmalısın. | Kuralları ve koşulları kabul et. | Zaten bir hesabın var. | Düğmeye yeniden bas.
+Google bunu doğrulayamadı. Yeniden dene. | Google’da durdun. İstediğin zaman yeniden deneyebilirsin. | Google’dan dönüş yarıda kesildi. Düğmeye bir kez daha bas. Yine olursa aflaak.tv’yi doğrudan Chrome ya da Safari’de aç. | Bir dakika bekle ve yeniden dene. | Şu anda topluluğa ulaşamıyoruz. Bağlantını denetle ve yeniden dene. | Önce bir konu seç. | Bir şeyler ters gitti. Yeniden dene.
+one={n} yorum; other={n} yorum
+Topluluk için tarayıcında JavaScript gerekir. | Bizimle yaz | Aklında bütün bir makale mi var? Buraya yaz, hemen senin adınla görünsün.

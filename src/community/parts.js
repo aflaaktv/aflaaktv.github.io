@@ -1,5 +1,5 @@
 // Pieces used on several pages: comments, menus, reports.
-import { T, h, icon, text, time, face, base, nf, share, toast, press, ask, err, counted, lang, askText } from './core.js';
+import { T, h, icon, text, time, face, base, nf, share, toast, press, ask, err, counted, root, full, askText } from './core.js';
 import { translated } from './tr.js';
 export const link = (hash) => base() + '#' + hash;
 export const byline = (p, extra) => { const t = T(); return h('span', { class: 'by' }, p ? h('a', { href: link(`/u/${p.handle}`), class: 'who' }, face(p), h('b', { dir: 'auto' }, p.name), p.role === 'mod' && h('i', { class: 'teamtag' }, t.team)) : h('span', { class: 'who' }, face(null), h('b', {}, t.newMember)), extra); };
@@ -29,7 +29,7 @@ export async function comments(api, me, where, { locked = false, gate, best = nu
   };
   const one = (c) => {
     const kids = h('ol', {}), chosen = best && c.id === best, own = me?.profile && c.author?.id === me.profile.id, slot = h('div', {});
-    const li = h('li', { id: `c${c.id}`, class: chosen ? 'best' : c.status }, c.status === 'gone' ? h('p', { class: 'note' }, t.gone) : c.muted ? h('p', { class: 'note' }, t.mutedOne, ' ', h('button', { type: 'button', class: 'plain', onclick: () => { c.muted = false; const now = one(c), old = rows.get(c.id); li.replaceWith(now); [...kids.children].forEach((x) => old.append(x)); } }, t.show)) : [chosen && h('p', { class: 'best1' }, icon('check'), t.best), byline(c.author, time(c.created_at)), c.status !== 'live' && h('p', { class: 'wait' }, c.status === 'held' ? t.held : t.hidden), translated(c, (x, l) => h('p', { class: 'txt', dir: 'auto', lang: l }, text(x.body))),
+    const li = h('li', { id: `c${c.id}`, class: chosen ? 'best' : c.status }, c.status === 'gone' ? h('p', { class: 'note' }, t.gone) : c.muted ? h('p', { class: 'note' }, t.mutedOne, ' ', h('button', { type: 'button', class: 'plain', onclick: () => { c.muted = false; const now = one(c), old = rows.get(c.id); li.replaceWith(now); [...kids.children].forEach((x) => old.append(x)); } }, t.more)) : [chosen && h('p', { class: 'best1' }, icon('check'), t.best), byline(c.author, time(c.created_at)), c.status !== 'live' && h('p', { class: 'wait' }, c.status === 'held' ? t.held : t.hidden), translated(c, (x, l) => h('p', { class: 'txt', dir: 'auto', lang: l }, text(x.body))),
       h('p', { class: 'row' }, c.status === 'live' && likeButton(api, me, c, { comment: c.id }, gate), c.status === 'live' && !locked && h('button', { type: 'button', class: 'act', onclick: () => { if (!me?.profile) return gate(); slot.replaceChildren(form(c.id, () => slot.replaceChildren(), c.parent && !own ? c.author?.handle : null)); } }, icon('talk'), t.reply), menu([
         pick && c.status === 'live' && [chosen ? t.bestOff : t.bestOn, async () => { await api.best(where.post, chosen ? null : c.id); again?.(); }],
         own && [t.del, async () => { if (await ask(t.delSure, '', t.del)) { await api.delComment(c.id); if (kids.children.length) li.replaceChildren(h('p', { class: 'note' }, t.gone), kids); else li.remove(); count--; show(); } }, true],
@@ -41,7 +41,7 @@ export async function comments(api, me, where, { locked = false, gate, best = nu
   await load(); show(); if (best) { let top = document.createElement('i'); for (const x of list.children) if (x.id === `c${best}` || x.querySelector(`#c${+best}`)) top = x; if (top.id) list.prepend(top); } // the best answer, or the talk it stands in, comes first
   return h('section', { class: 'com' }, head, locked ? h('p', { class: 'note' }, t.locked) : me?.profile ? form(null) : h('p', { class: 'acts' }, h('button', { class: 'btn go', onclick: gate }, t.toComment)), empty, list, more);
 }
-export const rulesNote = () => { const t = T(), l = lang() === 'ar' ? '/ar' : ''; return h('div', { class: 'rulesnote' }, h('h2', {}, t.rulesH), h('ul', {}, t.rulesShort.map((r) => h('li', {}, r))), h('a', { href: `${l}/community/rules/` }, t.rulesAll)); };
+export const rulesNote = () => { const t = T(); return h('div', { class: 'rulesnote' }, h('h2', {}, t.rulesH), h('ul', {}, t.rulesShort.map((r) => h('li', {}, r))), h('a', { href: `${full()}/community/rules/` }, t.rulesAll)); };
 // The way to the page for whoever wants to write a whole article.
-export const writeNote = () => { const [title, line, l] = lang() === 'ar' ? ['اكتب معنا', 'عندك مقالة كاملة؟ اكتبها هنا، وتظهر فورًا باسمك.', '/ar'] : ['Write with us', 'Have a whole article in mind? Write it here, and it appears at once under your name.', '']; return h('div', { class: 'rulesnote' }, h('h2', {}, title), h('p', {}, line), h('p', { class: 'acts' }, h('a', { class: 'btn', href: link('/article') }, T().art.add)), h('a', { href: `${l}/write/` }, T().art.tips)); };
+export const writeNote = () => { const t = T(); return h('div', { class: 'rulesnote' }, h('h2', {}, t.writeH), h('p', {}, t.writeSay), h('p', { class: 'acts' }, h('a', { class: 'btn', href: link('/article') }, t.art.add)), h('a', { href: `${root()}/write/` }, t.art.tips)); };
 export { share };

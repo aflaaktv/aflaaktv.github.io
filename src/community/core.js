@@ -1,5 +1,5 @@
 // Small tools shared by the community pages and the comment box. Text from people only ever enters the page as text, never as HTML.
-import { say } from './strings.js';
+import { say, words } from './strings.js';
 export const lang = () => document.documentElement.lang || 'en';
 export const T = () => say(lang());
 export const err = (e) => T().e[e?.message] ?? T().e.try_again;
@@ -24,7 +24,7 @@ export function text(t) {
   out.push(...names(t.slice(at))); return out;
 }
 export const nf = (n) => new Intl.NumberFormat(lang() === 'ar' ? 'ar-u-nu-latn' : lang(), { notation: n > 9999 ? 'compact' : 'standard' }).format(n);
-export const counted = (n) => { const c = T().count, k = new Intl.PluralRules(c.few ? 'ar' : 'en').select(n); return (c[k] ?? c.other).replace('{n}', nf(n)); };
+export const counted = (n) => { const c = T().count, k = new Intl.PluralRules(words[lang()] ? lang() : 'en').select(n); return (c[k] ?? c.other).replace('{n}', nf(n)); };
 export function ago(d) { const s = (new Date(d) - Date.now()) / 1000, l = lang() === 'ar' ? 'ar-u-nu-latn' : lang(), f = new Intl.RelativeTimeFormat(l, { numeric: 'auto' }); for (const [u, n] of [['day', 86400], ['hour', 3600], ['minute', 60]]) if (Math.abs(s) >= n) return Math.abs(s) > 86400 * 20 ? new Date(d).toLocaleDateString(l, { day: 'numeric', month: 'short', year: 'numeric' }) : f.format(Math.round(s / n), u); return f.format(0, 'minute'); }
 export const time = (d) => h('time', { datetime: d, title: new Date(d).toLocaleString(lang()) }, ago(d));
 const HUES = ['#a9824a', '#7c8f6a', '#5f86a0', '#a5624a', '#8c6f9c', '#4f8f86', '#b08a35', '#94617a'];
@@ -34,7 +34,9 @@ export function face(p, size = '') {
 }
 // The private preview has no addresses of its own, so it takes over this step.
 export const leave = (u) => (globalThis.AFLAAK_GO ?? ((x) => { location.href = x; }))(u);
-export const base = () => `/${lang() === 'ar' ? 'ar/' : ''}community/`;
+// Films, the community and "Write with us" have pages in every language of the site; news, articles, rules, terms and privacy in English and Arabic.
+export const root = (l = lang()) => (l === 'en' ? '' : `/${l}`), full = () => root(lang() === 'ar' ? 'ar' : 'en');
+export const base = () => `${root()}/community/`;
 export function toast(t) { document.querySelector('.toast')?.remove(); const e = h('p', { class: 'toast', role: 'status' }, t); document.body.append(e); setTimeout(() => e.remove(), 4200); }
 export async function share(url, title) { try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); toast(T().copied); } catch {} }
 // Runs a press: the button rests while it works, and a failure is told in words next to it.

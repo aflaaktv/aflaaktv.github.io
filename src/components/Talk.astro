@@ -1,11 +1,11 @@
 ---
-// A film's own discussion in the community (src/data/talks.js), in the reader's language where the page of the post has it.
+// A film's own discussion in the community (src/data/talks.js). The post has its own page in English and Arabic; in the other languages it opens inside the community's page, which speaks them.
 import { talks } from '../data/talks.js';
 import { full } from '../lib/content.js';
 import { href } from '../data/langs.js';
 import { community } from '../community/config.js';
 import { posts } from '../community/pages.js';
 const { lang, slug } = Astro.props, talk = talks[slug], own = full.includes(lang) ? lang : 'en', all = talk ? await posts() : [], page = all.find((p) => p.id === talk?.post);
-const to = page ? `${href(page.langs.includes(own) ? own : page.langs[0], 'community/')}p/${page.id}/` : `${href(own, 'community/')}#/p/${talk?.post}`;
+const to = page && lang === own ? `${href(page.langs.includes(own) ? own : page.langs[0], 'community/')}p/${page.id}/` : `${href(lang, 'community/')}#/p/${talk?.post}`;
 ---
 {community.open && talk && (page || !all.length) && <p class="acts talk"><a class="btn go" href={to}>{talk.say[lang] ?? talk.say.en}</a></p>}

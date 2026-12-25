@@ -3,6 +3,7 @@ import { langs } from '../data/langs.js';
 import { paths } from '../data/paths.js';
 import { posts, thin } from '../community/pages.js';
 import { community } from '../community/config.js';
+import { clubs } from '../community/words.js';
 const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export async function GET() {
   const all = langs.map((l) => l.code), out = [];
@@ -10,7 +11,7 @@ export async function GET() {
   add('', all, [news[0].date, articles[0]?.date ?? ''].sort().pop()); add('films/', all, online(videos[0])); add('sky/', all); add('map/', all, news[0].date); add('write/', all); add('guess/', all);
   for (const p of paths) add(`topics/${p.slug}/`, all, [...p.films, ...p.shorts, ...p.news, ...p.articles].map((v) => online(v)).sort().pop());
   add('news/', full, news[0].date); add('evidence/', full); add('about/', full); add('privacy/', full); add('credits/', full);
-  if (community.open) { add('community/', full); add('community/rules/', full); add('community/terms/', full); for (const p of await posts()) if (!thin(p)) add(`community/p/${p.id}/`, [...new Set(p.langs)], (p.edited_at ?? p.created_at).slice(0, 10)); }
+  if (community.open) { add('community/', clubs); add('community/rules/', full); add('community/terms/', full); for (const p of await posts()) if (!thin(p)) add(`community/p/${p.id}/`, [...new Set(p.langs)], (p.edited_at ?? p.created_at).slice(0, 10)); }
   for (const v of videos) add(`films/${v.slug}/`, all.filter((c) => !text(v, c).untranslated), v.updated ?? posted(v), (c) => { if (!opened(v)) return ''; const t = text(v, c); return `<video:video><video:thumbnail_loc>${thumb(v)}</video:thumbnail_loc><video:title>${x(t.title)}</video:title><video:description>${x((t.dek || v.en.dek).slice(0, 900))}</video:description><video:player_loc>https://www.youtube.com/embed/${v.id}</video:player_loc><video:duration>${v.dur}</video:duration><video:publication_date>${v.date}</video:publication_date></video:video>`; });
   for (const n of news) add(`news/${n.slug}/`, full, n.updated ?? n.date);
   if (articles.length) add('articles/', full, articles[0].date);

@@ -2,14 +2,13 @@
 // The newest posts of the community. The page is built with quiet empty tiles; the posts themselves come when the reader gets near (src/scripts/latest.js).
 // Without an answer from the community the tiles go away and the heading with its button stays.
 import { ui } from '../data/ui.js';
-import { full } from '../lib/content.js';
 import { href } from '../data/langs.js';
 import { community } from '../community/config.js';
 const { lang } = Astro.props;
-const own = full.includes(lang) ? lang : 'en', u = ui[lang], url = href(own, 'community/');
+const u = ui[lang], url = href(lang, 'community/');
 const say = { en: 'The latest from members and from the AFLAAK team.', ar: 'آخر ما كتبه الأعضاء وفريق أفلاك.' }[lang];
 ---
 {community.open && <section class="band latest" id="latest" data-comments={u.comments}>
-  <div class="latesthead"><div><h2><a class="quiet" href={url} hreflang={own}>{u.community}</a></h2>{say && <p class="lede">{say}</p>}</div><a class="btn" href={url} hreflang={own}>{u.joinIn}</a></div>
+  <div class="latesthead"><div><h2><a class="quiet" href={url}>{u.community}</a></h2>{say && <p class="lede">{say}</p>}</div><a class="btn" href={url}>{u.joinIn}</a></div>
   <div class="mosaic n5" aria-busy="true">{[0, 1, 2, 3, 4].map(() => <span class="tile" />)}</div>
 </section>}
