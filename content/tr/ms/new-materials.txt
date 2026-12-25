@@ -1,0 +1,15 @@
+# 84021078be
+T Apakah maksud “2.2 juta bahan baharu”?
+D Tajuk berita itu benar, dan mudah disalah baca. Inilah yang dikira oleh angka itu.
+C AI membuat 2.2 juta bahan baharu | Ia meramalkan struktur. Membuatnya ialah langkah yang berasingan.
+C AI melakukan 800 tahun penemuan bahan sekali gus | Itu perbandingan DeepMind sendiri dan bergantung pada cara anda mengira.
+===
+Pada November 2023, sebuah kertas dalam Nature menghuraikan GNoME, AI yang dilatih oleh Google DeepMind. Ia menemui 2.2 juta struktur hablur yang, menurut pengiraan fizik, lebih stabil daripada gabungan yang diketahui bagi unsur yang sama [gnome]. DeepMind membandingkannya dengan hampir 800 tahun pengetahuan pada kadar sebelumnya [deepmind].
+
+## Apa yang dikira oleh angka itu
+
+Ia mengira ramalan. Bahagian yang paling menjanjikan ialah senarai kira-kira 380,000. Bagi 736 struktur stabil terdapat bukti bebas, kerana makmal telah membuatnya [gnome].
+
+## Apa yang tidak dikiranya
+
+Ia tidak mengira bateri baharu atau cip yang lebih pantas. Hablur yang stabil mungkin rapuh, beracun, terlalu mahal atau membosankan sahaja. Sesetengah ahli kimia juga bertanya berapa banyak entri yang benar-benar baharu dan berguna. Senarai itu ialah peta tempat yang patut dikunjungi. Sebahagian besar perjalanan masih di hadapan.

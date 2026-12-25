@@ -1,0 +1,60 @@
+# ddd4cb295f
+T AI meramalkan berjuta-juta bahan. Bolehkah kita membuatnya?
+D Komputer boleh mencadangkan hablur dalam beberapa saat. Ujian sebenar bermula apabila ia perlu dijadikan serbuk dalam piring.
+C AI meramalkan 2.2 juta struktur hablur baharu | Itulah hasil yang dilaporkan dalam kertas Nature, dan datanya terbuka kepada umum.
+C Setiap hablur yang diramalkan AI boleh dibuat | Kestabilan yang dikira bukan resipi. Hanya sebahagian kecil telah dibuat.
+C Sebuah makmal robot membuat 41 bahan baharu dalam 17 hari | Itulah kiraan kertas pertama. Selepas pembetulan, angkanya 36 daripada 57 sasaran, baharu bagi sistem itu dan tidak semestinya bagi sains.
+C AI boleh mereka bentuk bahan dengan sifat yang dipilih | Ini ditunjukkan di makmal bagi satu bahan, dalam lingkungan 20% daripada sasaran.
+F Kami menulis bahawa GNoME belajar daripada 48,000 hablur stabil. Itu ialah bilangan yang diketahui sebelumnya; sistem itu belajar daripada pangkalan data bahan yang lebih besar.
+===
+Setiap lonjakan teknologi menunggu suatu bahan: gangsa, keluli, silikon, sebatian litium dalam bateri. Mencari bahan baharu dahulunya kerja yang perlahan, bergantung pada cuba-cuba, kesilapan dan nasib. Pada November 2023, dua kertas terbit berdampingan dalam Nature dan membayangkan bahawa pencarian itu mungkin jauh lebih pantas. Artikel ini menyusuri janji itu daripada senarai dalam komputer hingga serbuk dalam piring, dan menyatakan apa yang tinggal selepas orang lain memeriksanya.
+
+## Mengapa satu bahan mengambil masa begitu lama
+
+Bateri dalam telefon anda ialah salah satu kisah kejayaan, dan itu pun mengambil masa dua dekad. Stanley Whittingham membina bateri litium pada 1970-an yang berfungsi tetapi terlalu mudah meletup untuk dijual. Pada 1980, John Goodenough menunjukkan bahawa sejenis oksida kobalt boleh memberikan kira-kira empat volt. Pada 1985, Akira Yoshino membuat versi pertama yang sesuai untuk pasaran, dan bateri sebegitu sampai ke kedai pada 1991 [nobel]. Sebatian yang betul hanyalah satu langkah. Ia perlu ditemui, dibuat, dijinakkan, dikeluarkan secara besar-besaran dan dibiayai.
+
+Komputer tidak mampu melakukan kebanyakan kerja itu. Yang boleh dilakukannya ialah mencadangkan tempat untuk mencari.
+
+## Senarai itu
+
+Sebelum kerja Google DeepMind, kira-kira 48,000 hablur diketahui stabil melalui pengiraan. Sistemnya, GNoME, bermula dengan pangkalan data bahan yang terbuka, kemudian mengajar dirinya sendiri pusingan demi pusingan: cadangkan struktur, periksa dengan persamaan fizik kuantum, belajar daripada kesilapan, cadangkan lagi. Akhirnya ia memperoleh 2.2 juta struktur yang kelihatan lebih stabil daripada yang diketahui sebelum itu. Kira-kira 380,000 daripadanya membentuk senarai akhir yang paling stabil [gnome].
+
+Antaranya ialah kira-kira 52,000 hablur berlapis, keluarga yang merangkumi grafit dan saudara-maranya. Makmal lain telah membuat 736 daripada struktur itu secara bebas [gnome] [deepmind]. Itu petanda baik bagi kaedah ini. Itu juga sebahagian kecil sahaja daripada keseluruhannya.
+
+Perkataan “stabil” perlu dibaca dengan berhati-hati di sini. Maksudnya, menurut pengiraan, hablur itu tidak sepatutnya terurai menjadi sesuatu yang lain pada sifar mutlak. Ia tidak menyatakan cara memasaknya, sama ada ia tahan dalam udara, atau sama ada ia berguna untuk apa-apa.
+
+## Apa yang ditemui ahli kimia dalam senarai itu
+
+Pada 2024, dua ahli kimia bahan yang berpengalaman, Anthony Cheetham dan Ram Seshadri, meneliti senarai yang diterbitkan dan membaca sampel 250 entri dengan teliti. Lebih 18,000 entri mengandungi prometium, aktinium atau protaktinium, unsur radioaktif yang begitu jarang sehingga tiada siapa akan membina apa-apa daripadanya. Entri lain menyusun dua logam yang serupa dalam corak yang kemas, sedangkan alam akan mencampurkannya secara rawak. Mereka belum menemui sebatian baharu yang benar-benar menonjol, dan kerana tiada kegunaan ditunjukkan bagi mana-mana entri, mereka lebih suka menyebutnya sebatian yang dicadangkan dan bukan bahan [cheetham].
+
+Mereka tidak menolak kaedah itu. Mereka menyifatkan komposisi yang dicadangkan sebagai munasabah, dan meminta lebih banyak pengetahuan kimia dimasukkan ke dalamnya [cheetham].
+
+## Meminta suatu sifat
+
+GNoME menapis. MatterGen, daripada Microsoft, bermula dari hujung yang satu lagi: terangkan sifat yang anda mahu dan ia melukis struktur yang sepadan. Ia belajar daripada kira-kira 608,000 bahan stabil. Ia bermula dengan atom yang berselerak secara rawak dan menggerakkannya, langkah demi langkah, menjadi hablur [msr].
+
+Satu reka bentuk telah dibuat di sebuah makmal di Shenzhen. Model itu diminta mencari bahan yang menahan mampatan dengan nilai 200 gigapascal. Nilai yang diukur ialah 169, dalam lingkungan 20 peratus daripada sasaran [mattergen] [msr]. Dalam sampel sebenar, atom tantalum dan kromium telah bertukar tempat secara rawak, sesuatu yang tidak ditunjukkan oleh reka bentuk itu [msr].
+
+Percampuran itu penting. Pada 2026, sebuah kertas dalam Materials Horizons berhujah bahawa model itu “meramalkan sebatian daripada set data latihan”, seperti yang dinyatakan oleh tajuknya [juelsholt]. Jika benar, ujian itu menunjukkan bahawa model tersebut boleh mencari bahan yang sesuai. Ia tidak menunjukkan bahawa model itu mencipta bahan baharu. Walau apa pun, satu sampel ialah permulaan dan bukan statistik.
+
+## Makmal robot, dan pembetulannya
+
+Di Berkeley, A-Lab membiarkan perisian dan robot bekerja bersama selama 17 hari. Perisian itu telah belajar daripada lebih 30,000 resipi yang diterbitkan. Ia memilih serbuk, robot mencampurkannya dan membawanya ke relau, sinar-X menunjukkan apa yang terbentuk, dan apabila sesuatu resipi gagal, perisian mencadangkan resipi lain [alab]. Kertas pertama mengira 41 sebatian baharu daripada 58 percubaan.
+
+Ahli kimia lain membaca semula corak sinar-X itu. Pada Mac 2024, sekumpulan dari Princeton dan London membuat kesimpulan bahawa tiada satu pun hasil itu baharu. Kira-kira dua pertiga, tulis mereka, mungkin sebatian yang sudah diketahui dengan logam yang bercampur secara rawak [leeman].
+
+Para pengarang kemudian menyemak setiap corak secara manual. Pembetulan mereka, yang diterbitkan pada Januari 2026, menyatakan bahawa 36 daripada 40 kejayaan yang dilaporkan masih sah, empat tidak dapat disahkan dengan sinar-X sahaja, dan satu lagi tersilap berada dalam data latihan. Mereka juga menjelaskan bahawa “baharu” bermaksud baharu bagi sistem itu, bukan selalunya baharu bagi sains [correction]. Angka yang dibetulkan ialah 36 daripada 57 [alab].
+
+Kami rasa inilah bahagian terbaik dalam kisah ini. Dakwaan itu mengecil di hadapan umum, kerana ada orang yang memeriksanya.
+
+## Dakwaan lebih kecil yang bertahan
+
+Sejenis ramalan yang lebih senyap mengemukakan satu soalan sempit, kemudian mengujinya. Satu pasukan yang diketuai Cornell membina model daripada rekod lebih 4,000 superkonduktor, iaitu bahan yang mengalirkan elektrik tanpa kehilangan apabila cukup sejuk. Model itu belajar menganggar pada suhu berapa kehilangan itu lenyap. Bagi satu sebatian platinum, plumbum dan bismut, ia menyebut 2.93 darjah di atas sifar mutlak. Rakan mereka di Princeton membuatnya dan mengukur 2.98 [lesser].
+
+Tiada siapa akan mendawaikan sebuah bandar dengannya, kerana ia perlu disimpan lebih sejuk daripada minus 270 darjah Celsius. Tetapi angkanya hampir tepat, model itu menunjukkan petunjuk yang digunakannya, dan hablurnya nyata. Begitulah rupa ramalan yang telah diperiksa.
+
+## Apa yang boleh dijangka
+
+Di antara ramalan dengan produk terletak sintesis, skala, kos dan keselamatan. Bagi bateri litium, jalan itu mengambil masa dari 1970-an hingga 1991, dan banyak bahan tidak pernah sampai ke penghujungnya.
+
+Yang berubah ialah bahagian hadapan barisan. Para saintis kini boleh bermula dengan senarai panjang tekaan yang baik, dan robot boleh mencuba sebahagiannya siang dan malam. Bahagian yang perlahan telah beralih daripada mencari calon kepada membuatnya, dan kepada membaca dengan jujur apa yang keluar dari relau. Yang mana akan berakhir dalam telefon anda, belum ada siapa yang tahu.
