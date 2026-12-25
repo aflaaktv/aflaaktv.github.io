@@ -1,4 +1,17 @@
-/* The account button in the header, once the community is open. */
-.top .acc{text-decoration:none;border:0;border-radius:4px;color:#fff;width:48px;height:48px}.top .acc:hover{background:#ffffff2e;color:#fff}.top .acc.in{position:relative;width:36px;height:36px;margin:6px;border-radius:50%;background:var(--gold);color:#171311;font:700 17px/1 var(--head)}.top .acc[data-new]::after{content:'';position:absolute;top:-1px;inset-inline-end:-1px;width:11px;height:11px;border-radius:50%;background:#e5462f;border:2px solid #0c0a09}
+/* The account button in the header, once the community is open: a golden button with words for a visitor, the member's own letter and name after signing in. */
+.top .acc{flex:none;position:relative;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;margin-inline-end:6px;border-radius:4px;background:var(--gold);color:#171311;font-weight:700;font-size:16px;line-height:1.2;white-space:nowrap;text-decoration:none;transition:background .2s}.top .acc:hover{background:#fff}.top .acc svg{width:21px;fill:none;stroke:currentColor;stroke-width:2.100;stroke-linecap:round}
+.top .acc.in{background:none;color:#fff;padding:0 6px 0 0;font-weight:600}[dir=rtl] .top .acc.in{padding:0 0 0 6px}.top .acc.in:hover{background:#ffffff2e}.acc b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#171311;font:700 17px/1 var(--head)}.acc.in span{max-width:9em;overflow:hidden;text-overflow:ellipsis}.top .acc[data-new]::after{content:'';position:absolute;top:2px;inset-inline-start:27px;width:11px;height:11px;border-radius:50%;background:#e5462f;border:2px solid #0c0a09}
 /* The menu has one more word and one more button once there is a community, so it may slide on narrow screens. */
-.top:has(.acc) nav{min-width:0;overflow-x:auto;scrollbar-width:none}.top:has(.acc) nav::-webkit-scrollbar{display:none}@media(min-width:861px) and (max-width:1240px){.top:has(.acc){gap:16px}.top:has(.acc) nav{gap:18px}.top:has(.acc) nav a{font-size:16px}}@media(max-width:480px){.acc~.lang span{display:none}.acc~.lang{width:44px;padding:0;justify-content:center}}
+.top:has(.acc) nav{min-width:0;overflow-x:auto;scrollbar-width:none}.top:has(.acc) nav::-webkit-scrollbar{display:none}@media(min-width:861px) and (max-width:1240px){.top:has(.acc){gap:16px}.top:has(.acc) nav{gap:18px}.top:has(.acc) nav a{font-size:16px}}
+@media(max-width:860px){.top .acc{height:40px;padding:0 13px;font-size:15px;margin-inline-end:4px}.top .acc.in{padding:0 2px}.acc.in span{display:none}}
+@media(max-width:480px){.acc svg{display:none}.acc~.lang span{display:none}.acc~.lang{width:42px;padding:0!important;justify-content:center}}
+@media(max-width:379px){.top:has(.acc) .brand{gap:7px;font-size:calc(var(--k)*26px)}.top:has(.acc) .brand svg{width:36px}.top .acc{padding:0 10px;font-size:14px}.top:has(.acc) .tools .ic{width:38px}.acc~.lang{width:38px}}
+
+/* The header stays in view while the page moves under it. */
+.topmark{position:absolute;top:0;left:0;width:1px;height:70px;pointer-events:none}
+.top{position:fixed}.top.stuck{padding-block:9px;background:#0c0a09;box-shadow:0 1px 0 #ffffff24}.top.stuck .brand svg{width:42px}
+@media(max-width:860px){.top.stuck nav{display:none}.top.stuck .brand svg{width:38px}}
+html{scroll-padding-top:86px}
+@media(min-width:1000px){.film aside{top:88px;max-height:calc(100vh - 116px)}body .side{top:88px}}
+body.inner:has(.top.stuck) #main{margin-top:var(--bar)}body.inner .top.stuck{position:fixed;padding-block:9px;border:0}
+@media print{.top{position:static}}

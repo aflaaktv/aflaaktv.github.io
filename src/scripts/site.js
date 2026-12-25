@@ -73,7 +73,19 @@ function search(lang) {
     const f = rows.map((r) => [w.every((k) => r[4].includes(k)) ? 3 : w.every((k) => r[4].includes(k) || r[5].includes(k)) ? 1 : 0, r]).filter((x) => x[0]).sort((a, b) => b[0] - a[0]).slice(0, 14);
     hits.innerHTML = f.map(([, r]) => { const at = Math.max(0, r[5].indexOf(w[0]) - 50); return `<li><a href="${r[1]}"><b>${esc(r[0])}</b><span>${esc(r[2])} · ${esc(r[3].slice(at, at + 130))}</span></a></li>`; }).join(''); };
 }
-function account() { const a = $('#acc'); if (!a) return; try { const m = JSON.parse(store.get('aflaak-me')); if (m?.n) { a.setAttribute('aria-label', a.dataset.in); a.classList.add('in'); a.textContent = [...m.n.trim()][0].toUpperCase(); if (m.u) a.dataset.new = m.u; } } catch {} }
+// The sign-in button of the header turns into the member's own letter and name, and back after signing out.
+function account(path) {
+  const a = $('#acc'); if (!a) return; const out = a.innerHTML; let was;
+  const show = () => { const raw = store.get('aflaak-me'); if (raw === was) return; was = raw; let m; try { m = JSON.parse(raw); } catch {}
+    const on = !!m?.n; a.classList.toggle('in', on); a.hash = on ? '#/me' : '#/in'; delete a.dataset.new; if (!on) { a.removeAttribute('aria-label'); a.innerHTML = out; return; }
+    const b = document.createElement('b'), n = document.createElement('span'); b.textContent = [...m.n.trim()][0].toUpperCase(); n.textContent = m.n; a.replaceChildren(b, n); a.setAttribute('aria-label', `${a.dataset.in}: ${m.n}`); if (m.u) a.dataset.new = m.u; };
+  show(); addEventListener('storage', show); addEventListener('pageshow', show); if (path.startsWith('community/')) new MutationObserver(show).observe($('#main'), { childList: true, subtree: true });
+}
+// The header stays in view: after the first few lines of a page it becomes a narrow dark bar.
+function bar() {
+  const t = $('.top'), m = document.createElement('i'); if (!t) return; m.className = 'topmark'; document.body.prepend(m); document.documentElement.style.setProperty('--bar', `${t.offsetHeight}px`);
+  new IntersectionObserver((e) => t.classList.toggle('stuck', !e[0].isIntersecting)).observe(m);
+}
 export function init() {
   const b = document.body, { lang, api = '', path = '' } = b.dataset;
   $$('[data-open]').forEach((x) => (x.onclick = () => $('#' + x.dataset.open).showModal())); $$('dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('a')) d.close(); }));
@@ -82,7 +94,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); $$('.sky').forEach(skyMachine); opening(); player(); quiz(); search(lang); account(); comments(); visits(api, lang, path);
+  stage(); halls(); $$('.sky').forEach(skyMachine); opening(); player(); quiz(); search(lang); account(path); bar(); comments(); visits(api, lang, path);
   const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); } }
   const nf = $('#nf'); if (nf) { const m = JSON.parse(nf.dataset.t), g = location.pathname.split('/')[1], k = m[g] ? g : store.get('lang') || wanted((x) => m[x]); if (m[k]) { nf.textContent = m[k][0]; $('#nfh').textContent = m[k][1]; $('#nfh').href = m[k][2]; }
     // The sources page of a film that came out this minute: say so, look again every 15 seconds for ten minutes, and open it as soon as it is there.

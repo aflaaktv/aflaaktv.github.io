@@ -58,7 +58,7 @@ const canon = abs(lang, to);
     </a>
     <nav aria-label="AFLAAK">{nav.map(([p, t]) => <a href={href(lang, p)} aria-current={path.startsWith(p) ? 'page' : undefined}>{t}</a>)}{full.includes(lang) && <a href={href(lang, 'evidence/')} aria-current={path === 'evidence/' ? 'page' : undefined}>{u.evidence}</a>}{club && <a href={href(own, 'community/')} hreflang={own} aria-current={path.startsWith('community/') ? 'page' : undefined}>{u.community ?? club.community}</a>}</nav>
     <div class="tools">
-      {club && <a class="ic acc" id="acc" href={href(own, 'community/') + '#/me'} data-in={club.me} aria-label={club.signIn}><svg viewBox="0 0 24 24"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6" /></svg></a>}
+      {club && <a class="acc" id="acc" href={href(own, 'community/') + '#/in'} data-in={club.me}><svg viewBox="0 0 24 24"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6" /></svg><span>{u.signIn}</span></a>}
       <button class="ic" data-open="search" aria-label={u.search}><svg viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500" /><path d="m15.500 15.500 5 5" /></svg></button>
       <button class="lang" data-open="langs" aria-label={u.language}><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z" /></svg><span>{L.own}</span></button>
     </div>
