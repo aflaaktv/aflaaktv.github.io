@@ -1,10 +1,10 @@
 import { skyMachine } from './skymachine.js';
+import { wanted } from './wanted.js';
+export { wanted };
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const store = { get: (k) => { try { const v = localStorage.getItem(k); return k !== 'lang' || /^[a-z]{2,3}(-Han[st])?$/.test(v) ? v : null; } catch { return null; } }, set: (k, v) => { try { localStorage[k] = v; } catch {} } };
 const esc = (s) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 if (location.protocol === 'http:' && location.hostname.endsWith('aflaak.tv')) location.protocol = 'https:';
-const NAV = { iw: 'he', nb: 'no', nn: 'no', tl: 'fil', in: 'id' };
-export function wanted(has) { for (let l of navigator.languages || []) { l = l.toLowerCase(); let b = l.split('-')[0]; b = b === 'zh' ? (/tw|hk|mo|hant/.test(l) ? 'zh-Hant' : 'zh-Hans') : NAV[b] || b; if (has(b)) return b; } }
 
 function player() {
   const h = $('.hero[data-id]'); if (!h || globalThis.AFLAAK_PREVIEW) return;

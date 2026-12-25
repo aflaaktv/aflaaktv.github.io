@@ -2,6 +2,7 @@
 import { T, h, icon, text, time, face, base, nf, counted, share, toast, press, ask, err, lang, leave, askText } from './core.js';
 import { link, byline, menu, reportBox, likeButton, comments, rulesNote } from './parts.js';
 import { shrink } from './image.js';
+import { translated } from './tr.js';
 const TOPICS = ['arch', 'civ', 'sci', 'odd'];
 const $ = (s, r = document) => r.querySelector(s);
 export async function start(api) {
@@ -22,27 +23,25 @@ export async function start(api) {
   function drawBar() {
     const p = me?.profile;
     bar.replaceChildren(...(p ? [h('a', { class: 'btn go', href: link('/new') }, icon('pen'), t.write), h('a', { class: 'ic', href: link('/notices'), 'aria-label': `${t.notices}${me.unseen ? ` (${me.unseen})` : ''}` }, icon('bell'), me.unseen > 0 && h('b', {}, nf(me.unseen))), me.step && h('a', { class: 'ic', href: link('/mod'), 'aria-label': t.mod }, icon('shield')), h('a', { class: 'ic', href: link('/settings'), 'aria-label': t.settings }, icon('gear')), h('a', { class: 'mine', href: link(`/u/${p.handle}`), 'aria-label': t.me }, face(p))].filter(Boolean)
-      : byMail() ? [h('a', { class: 'btn go', href: link('/join') }, t.join), h('a', { class: 'btn', href: link('/in') }, t.signIn)] : [h('a', { class: 'btn go', href: link('/in') }, t.enter)])); // by Google, joining and signing in are the same button
+      : byMail() ? [h('a', { class: 'btn go', href: link('/join') }, t.join), h('a', { class: 'btn', href: link('/in') }, t.signIn)] : [h('p', { class: 'free' }, t.free), h('a', { class: 'btn', href: link('/in') }, t.enter)])); // by Google, joining and signing in are the same button
   }
   // The opening photo follows the topic.
   const looks = JSON.parse($('#looks').textContent);
   function look(k, title, dek) { const v = looks[k] ?? looks.home, i = $('.ph', hero); if (i.dataset.n !== v.name) { i.dataset.n = v.name; i.srcset = v.srcset; i.src = v.src; i.style.objectPosition = v.at; } document.documentElement.style.setProperty('--c', v.c); hero.style.setProperty('--c', v.c); $('h1', hero).textContent = title; $('.dek', hero).textContent = dek; }
   const heroOff = (off) => document.body.classList.toggle('inner', off);
 
-  const lines = (s) => { const v = s.split(' | '); return v.length === 2 && /[\u0600-\u06ff]/.test(v[0]) !== /[\u0600-\u06ff]/.test(v[1]) ? v.map((w) => h('span', { class: 'tl', dir: 'auto' }, w)) : s; }; // a title in two languages: each on its own line
   const gallery = (ps) => { if (!ps?.length) return null; const g = h('div', { class: `pics n${Math.min(ps.length, 4)}` }, ps.map((f, i) => f.src && h('button', { type: 'button', 'aria-label': `${t.photos} ${i + 1}`, onclick: () => zoom(ps, i) }, h('img', { src: f.src, width: f.w, height: f.h, alt: '', loading: 'lazy', decoding: 'async' })))); return g; };
   function zoom(ps, i) { const img = h('img', { alt: '' }), d = h('dialog', { class: 'zoom' }, img, h('button', { class: 'ic', 'aria-label': '×', onclick: () => d.close() }, icon('x'))), at = (k) => { i = (k + ps.length) % ps.length; img.src = ps[i].src; }; at(i); img.onclick = () => (ps.length > 1 ? at(i + 1) : d.close()); d.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') at(i + 1); if (e.key === 'ArrowLeft') at(i - 1); }); d.addEventListener('close', () => d.remove()); document.body.append(d); d.showModal(); }
 
   function card(p, whole = false) {
-    const own = me?.profile && p.author?.id === me.profile.id, url = location.origin + link(`/p/${p.id}`), tag = whole ? 'h1' : 'h2', long = !whole && p.body.length > 420;
+    const own = me?.profile && p.author?.id === me.profile.id, url = location.origin + link(`/p/${p.id}`), tag = whole ? 'h1' : 'h2';
     const el = h('article', { class: `item ${p.kind} ${p.status}`, 'data-id': p.id }, h('header', {}, byline(p.author, h('span', { class: 'meta' }, !whole && [h('a', { href: link(`/t/${p.topic}`) }, t.topics[p.topic]), ' · '], whole ? time(p.created_at) : h('a', { href: link(`/p/${p.id}`) }, time(p.created_at)), p.edited_at && ` · ${t.edited}`, p.pinned && h('b', { class: 'pin1' }, t.pinned))), menu([
         own && p.status !== 'hidden' && [t.edit, () => go(`/edit/${p.id}`)], own && [t.del, async () => { if (!(await ask(t.delSure, '', t.del))) return; await api.delPost(p.id); if (whole) home(); else el.remove(); }, true],
         !own && [t.report, () => (me?.profile ? reportBox(api, { post: p.id }) : gate())],
         me?.mod && [p.pinned ? t.unpin : t.pin, async () => { await api.act(p.pinned ? 'unpin' : 'pin', 'post', p.id); p.pinned = !p.pinned; toast(t.saved); }], me?.mod && [p.locked ? t.unlock : t.lock, async () => { await api.act(p.locked ? 'unlock' : 'lock', 'post', p.id); p.locked = !p.locked; toast(t.saved); }],
         me?.mod && !own && [t.removeIt, async () => { const why = await askText(t.removeIt, t.why, t.removeIt); if (why === null) return; await api.act('remove', 'post', p.id, why); if (whole) home(); else el.remove(); }, true]])),
       p.status !== 'live' && h('p', { class: 'wait' }, p.status === 'held' ? t.held : t.hidden),
-      p.kind === 'talk' && h(tag, { dir: 'auto' }, whole ? lines(p.title) : h('a', { href: link(`/p/${p.id}`) }, lines(p.title))),
-      p.body && h('div', { class: 'txt', dir: 'auto' }, text(long ? p.body.slice(0, 380).replace(/\s+\S*$/, '') + '… ' : p.body), long && h('a', { href: link(`/p/${p.id}`) }, t.more)), gallery(p.photos),
+      translated(p, (x, l) => { const long = !whole && x.body.length > 420; return [p.kind === 'talk' && h(tag, { dir: 'auto', lang: l }, whole ? x.title : h('a', { href: link(`/p/${p.id}`) }, x.title)), x.body && h('div', { class: 'txt', dir: 'auto', lang: l }, text(long ? x.body.slice(0, 380).replace(/\s+\S*$/, '') + '… ' : x.body), long && h('a', { href: link(`/p/${p.id}`), lang: lang() }, t.more))]; }), gallery(p.photos),
       p.status === 'live' && h('div', { class: 'row' }, likeButton(api, me, p, { post: p.id }, gate), h('a', { class: 'act', href: link(`/p/${p.id}`), 'aria-label': counted(p.replies) }, icon('talk'), p.replies ? nf(p.replies) : ''), h('button', { type: 'button', class: 'act', 'aria-label': t.share, onclick: () => share(url, p.title || p.body.slice(0, 80)) }, icon('share'))));
     return el;
   }
@@ -64,7 +63,7 @@ export async function start(api) {
       h('aside', { class: 'side' }, !me?.profile && h('div', { class: 'joinbox' }, h('p', {}, t.joinSay), h('p', { class: 'acts' }, h('a', { class: 'btn go', href: link('/join') }, byMail() ? t.join : t.enter))), rulesNote()))];
     },
     async post(id) {
-      heroOff(true); const p = await api.post(id); if (!p) return [narrow(h('h1', {}, t.noPost), h('p', {}, h('a', { class: 'btn', href: base() + '#/' }, t.back)))]; document.title = `${p.title || p.body.slice(0, 60)} | ${t.community}`; document.documentElement.style.setProperty('--c', looks[p.topic].c);
+      heroOff(true); const p = await api.post(id); if (!p) return [narrow(h('h1', {}, t.noPost), h('p', {}, h('a', { class: 'btn', href: base() + '#/' }, t.back)))]; document.title = `${p.tr?.text.title || p.title || p.body.slice(0, 60)} | ${t.community}`; document.documentElement.style.setProperty('--c', looks[p.topic].c);
       return [narrow(h('p', { class: 'up' }, h('a', { href: link(`/t/${p.topic}`) }, icon('back'), t.topics[p.topic])), card(p, true), p.status === 'live' && (await comments(api, me, { post: p.id }, { locked: p.locked && !me?.mod, gate })))];
     },
     async member(handle) {

@@ -1,5 +1,6 @@
 // The page's side of the community service (Supabase). It holds no secret: what a visitor or a member may do is decided by the server rules in backend/community.
 import { community } from './config.js';
+import { reader } from './tr.js';
 const { url, key } = community, K = 'aflaak-session', G = 'aflaak-google';
 const fail = (m) => { throw new Error(m); };
 let s = null; try { s = JSON.parse(localStorage.getItem(K)); } catch {}
@@ -30,7 +31,10 @@ const person = (p) => p && { ...p, photo: p.avatar?.stored === 'photos' ? pub(p.
 const signed = async (paths) => { if (!paths.length) return {}; const r = await call('/storage/v1/object/sign/held', { body: { expiresIn: 1800, paths } }).catch(() => []); return Object.fromEntries((r ?? []).filter((x) => x.signedURL).map((x) => [x.path, `${url}/storage/v1${x.signedURL}`])); };
 async function photos(list) { const wait = await signed(list.filter((f) => f.stored === 'held').map((f) => f.path)); for (const f of list) f.src = f.stored === 'photos' ? pub(f) : wait[f.path]; return list; }
 async function dress(rows, what) {
+  // Translations into the reader's language. They are an extra: if they don't come, the originals show.
+  const l = reader(), ids = rows.filter((r) => r.status === 'live').map((r) => +r.id), tr = ids.length ? get(`translations?select=id:${what}_id,src,title,body&lang=eq.${enc(l)}&${what}_id=in.(${ids.join()})`).catch(() => []) : [];
   if (s && rows.length) { const col = what === 'post' ? 'post_id' : 'comment_id', mine = new Set((await get(`likes?select=${col}&${col}=in.(${rows.map((r) => +r.id).join()})`)).map((x) => x[col])); for (const r of rows) r.liked = mine.has(r.id); }
+  const said = new Map((await tr).map((x) => [x.id, x])); for (const r of rows) { const x = said.get(r.id); if (x) r.tr = { lang: l, src: x.src, text: { title: x.title, body: x.body } }; }
   for (const r of rows) r.author = person(r.author);
   if (what === 'post') { for (const r of rows) r.photos = r.photos.filter((f) => f.want !== 'gone').sort((a, b) => a.place - b.place); await photos(rows.flatMap((r) => r.photos)); }
   return rows;

@@ -1,5 +1,6 @@
 // Pieces used on several pages: comments, menus, reports.
 import { T, h, icon, text, time, face, base, nf, share, toast, press, ask, err, counted, lang, askText } from './core.js';
+import { translated } from './tr.js';
 export const link = (hash) => base() + '#' + hash;
 export const byline = (p, extra) => { const t = T(); return h('span', { class: 'by' }, p ? h('a', { href: link(`/u/${p.handle}`), class: 'who' }, face(p), h('b', { dir: 'auto' }, p.name), p.role === 'mod' && h('i', { class: 'teamtag' }, t.team)) : h('span', { class: 'who' }, face(null), h('b', {}, t.newMember)), extra); };
 export function menu(items) {
@@ -28,7 +29,7 @@ export async function comments(api, me, where, { locked = false, gate }) {
   };
   const one = (c) => {
     const kids = h('ol', {}), own = me?.profile && c.author?.id === me.profile.id, slot = h('div', {});
-    const li = h('li', { id: `c${c.id}`, class: c.status }, c.status === 'gone' ? h('p', { class: 'note' }, t.gone) : [byline(c.author, time(c.created_at)), c.status !== 'live' && h('p', { class: 'wait' }, c.status === 'held' ? t.held : t.hidden), h('p', { class: 'txt', dir: 'auto' }, text(c.body)),
+    const li = h('li', { id: `c${c.id}`, class: c.status }, c.status === 'gone' ? h('p', { class: 'note' }, t.gone) : [byline(c.author, time(c.created_at)), c.status !== 'live' && h('p', { class: 'wait' }, c.status === 'held' ? t.held : t.hidden), translated(c, (x, l) => h('p', { class: 'txt', dir: 'auto', lang: l }, text(x.body))),
       h('p', { class: 'row' }, c.status === 'live' && likeButton(api, me, c, { comment: c.id }, gate), c.status === 'live' && !locked && h('button', { type: 'button', class: 'act', onclick: () => { if (!me?.profile) return gate(); slot.replaceChildren(form(c.id, () => slot.replaceChildren())); } }, icon('talk'), t.reply), menu([
         own && [t.del, async () => { if (await ask(t.delSure, '', t.del)) { await api.delComment(c.id); if (kids.children.length) li.replaceChildren(h('p', { class: 'note' }, t.gone), kids); else li.remove(); count--; show(); } }, true],
         !own && me?.profile && [t.report, () => reportBox(api, { comment: c.id })], me?.mod && !own && [t.removeIt, async () => { const why = await askText(t.removeIt, t.why, t.removeIt); if (why === null) return; await api.act('remove', 'comment', c.id, why); li.remove(); count--; show(); }, true]])), slot], kids);
