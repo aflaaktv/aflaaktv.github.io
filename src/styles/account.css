@@ -6,6 +6,9 @@
 @media(max-width:860px){.top .acc{height:40px;padding:0 13px;font-size:15px;margin-inline-end:4px}.top .acc.in{padding:0 2px}.acc.in span{display:none}}
 @media(max-width:480px){.acc svg{display:none}.acc~.lang span{display:none}.acc~.lang{width:42px;padding:0!important;justify-content:center}}
 @media(max-width:379px){.top:has(.acc) .brand{gap:7px;font-size:calc(var(--k)*26px)}.top:has(.acc) .brand svg{width:36px}.top .acc{padding:0 10px;font-size:14px}.top:has(.acc) .tools .ic{width:38px}.acc~.lang{width:38px}}
+@media(max-width:430px){html:is([lang=vi],[lang=ja]) .top:has(.acc) .brand{gap:6px;font-size:18px}html:is([lang=vi],[lang=ja]) .top .acc{padding:0 10px;font-size:14px}}
+/* The narrowest phones keep the sign alone; the name of the site is read out all the same. */
+@media(max-width:349px){.top:has(.acc) .brand span{display:none}}
 
 /* The header stays in view while the page moves under it. */
 .topmark{position:absolute;top:0;left:0;width:1px;height:70px;pointer-events:none}
