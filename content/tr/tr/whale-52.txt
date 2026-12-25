@@ -1,0 +1,41 @@
+# e4a22190a7
+T En yalnız balina gerçekten yalnız mı?
+D 52 hertzde sesleniyor; bilinen başka hiçbir balina bu perdeyi kullanmıyor. Onu kimse görmedi ve belki de bir arkadaşı var.
+C Bir balina 52 hertzde sesleniyor | Yıllarca kaydedildi ve çalışma 2004'te yayımlandı.
+C Öteki balinalar 52 hertzlik balinayı duyamıyor | Uzmanlar duyabildiklerini düşünüyor.
+C Birden fazla 52 hertzlik balina var | 2010 kayıtları bunu düşündürüyor. Hiçbir hayvan görülmedi.
+F Christopher Clark'a göre bu balinanın sağır olmadığını yazmıştık. O bunu, onu duyabilen öteki balinalar için söyledi.
+===
+1989'da Büyük Okyanus'un dibindeki donanma mikrofonları, Sovyet denizaltılarını dinlemek için yapılmışken, hiçbir şeye uymayan bir çağrı yakaladı [whoi]. Ritmi bir balinanınkiydi, perdesi ise yanlıştı.
+
+## Aralığın dışında bir ses
+
+Mavi balinalar ve uzun balinalar genellikle 15 ile 25 hertz dolayında seslenir; bu, insanın duyabildiğinin alt sınırına yakındır. Bu ise 52'de sesleniyordu [whoi]. Her çağrı 3 ile 10 saniye sürüyordu. Çağrılar ikiden yirmiye, hatta daha çoğuna varan gruplar hâlinde geliyor, bir dizi saatlerce sürebiliyordu [report].
+
+Woods Hole Oşinografi Enstitüsü'nden Bill Watkins ve meslektaşları onu 1992'den 2004'e kadar izledi. Sesini ağustostan şubata kadar, en sık da aralık ve ocakta duydular. Böyle iki sesi aynı anda hiç duymadılar; bu yüzden bütün çağrıların arkasında tek bir hayvan olduğu sonucuna vardılar [watkins].
+
+## Uzun bir yüzüş
+
+Rotalar her yıl farklıydı. Balina ilk mevsimde 708 kilometre yol aldı. 2002 kışında 11.062 kilometre gitti ve 176 günün 129'unda seslendi [report]. Günde ortalama 47 kilometre kadar yüzüyordu. Rotalarının, ekibin aynı dönemde izlediği mavi, uzun ve kambur balinaların rotalarıyla görünür bir bağı yoktu [watkins] [report].
+
+Onu ünlü yapan bu son cümle oldu. Watkins, çalışmanın çıktığı yıl, Eylül 2004'te öldü [whoi]. Gazeteler çalışmayı okudu ve hayvan dünyanın en yalnız balinası oldu.
+
+## Ne tür bir balina?
+
+Yazarlar türünü bilmediklerini yazdı. Bir melezi ya da alışılmadık tek bir hayvanı düşündüler [report]. Balina sesleri uzmanı Kate Stafford, mevsimlerinin mavi balinalarınkiyle örtüştüğüne dikkat çekiyor. En azından kısmen mavi balina olduğundan oldukça emin [smith].
+
+Mavi balina ile uzun balina melezleri gerçekten var. Kuzey Atlantik'teki mavi balinalar üzerine 2024'te yayımlanan bir genetik çalışma, DNA'larının yaklaşık yüzde 3,5'inin uzun balinalardan geldiğini buldu. Demek ki bu tür melezlerin kendi yavruları olmuş [gen]. O çalışma başka bir okyanusla ilgili ve bu hayvan hakkında bir şey söylemiyor. Fikrin zorlama olmadığını gösteriyor.
+
+## Ses alçalıyor
+
+Çağrı artık 52 hertzde değil. Ekip on beş yılda yaklaşık 2 hertzlik yavaş bir düşüş ölçtü [report]. 2015'e gelindiğinde Scripps Oşinografi Enstitüsü'nden John Hildebrand onu 47 dolayında gösteriyordu [red]. 2009'da yayımladığı bir çalışma, mavi balinaların da 1960'lardan beri giderek daha pes söylediğini buldu. Nedenini kimse kesin olarak bilmiyor [red].
+
+## İkinci bir ses
+
+2010'da Kaliforniya açıklarındaki aletler, birbirinden uzak algılayıcılarda bu tür çağrılar kaydetti. Hildebrand bunun birden fazla hayvanı düşündürdüğünü söyledi [smith]. 2021'de gösterime giren bir belgesel balinayı aramaya çıktı. Scientific American'ın aktardığına göre o da iki balinayla, belki de daha fazlasıyla bitiyor [sciam]. Film bir çalışma değildir ve bu çağrıyı yapan hayvanı henüz kimse görmedi.
+
+## Peki yalnız mı?
+
+Çağrıyı 1993'te kendisi de kaydeden Christopher Clark, mavi, uzun ve kambur balinaların onu duyabildiğini düşünüyor. Sağır değiller, diyor; bu ise sadece tuhaf [smith].
+
+Demek ki bir perde, bir mevsim ve binlerce kilometre rota biliyoruz. Türünü, cinsiyetini ve arkadaşı olup olmadığını bilmiyoruz. En az on iki yıl boyunca seslenmeyi ve yol almayı sürdürdü. Stafford'a göre bu, onda bir sorun olmadığını gösteriyor [smith]. Hikâyedeki hüzün bizim.

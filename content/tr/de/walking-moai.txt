@@ -1,0 +1,43 @@
+# 77468bc02b
+T Sind die Statuen der Osterinsel gelaufen?
+D Die Inselbewohner haben es immer gesagt. Achtzehn Menschen mit drei Seilen zeigten, wie es gegangen sein könnte.
+C Ein tonnenschwerer Moai lässt sich mit Seilen zum Laufen bringen | Das gelang 2012 mit einer 4,35 Tonnen schweren Nachbildung und 18 Menschen.
+C Die Menschen von Rapa Nui ließen die Moai an ihren Platz laufen | Basis, Neigung und Wege passen dazu. Manche Archäologen widersprechen.
+===
+Die Moai von Rapa Nui wurden an einem Vulkan gehauen und Kilometer entfernt aufgestellt, auf einer Insel ohne Räder und ohne große Tiere. Wie kamen sie dorthin? Die Überlieferung der Insel hat eine kurze Antwort: Sie sind gelaufen [wiki].
+
+## Das Problem
+
+Auf der Insel stehen und liegen fast tausend Statuen [nature]. Beinahe alle wurden aus dem weichen Vulkangestein eines einzigen Steinbruchs geschlagen, Rano Raraku. Eine durchschnittliche ist etwa 4 Meter hoch und wiegt rund 12,5 Tonnen. Die größte, die je auf eine Plattform gestellt wurde, wiegt etwa 82 [wiki].
+
+Lange stellte die Forschung sie sich liegend vor, auf Schlitten gezogen oder auf Baumstämmen gerollt. Der Autor Jared Diamond baute auf diesem Bild eine Warnung auf: Die Inselbewohner fällten ihre Bäume, um ihre Statuen zu bewegen, und ihre Gesellschaft brach zusammen [nature].
+
+## Der Versuch
+
+2012 probierte ein Team unter Leitung von Carl Lipo und Terry Hunt den anderen Weg. Es baute eine 4,35 Tonnen schwere Nachbildung aus Beton nach dem Vorbild einer bestimmten Statue, die neben einem alten Weg liegt, mit derselben Neigung nach vorn [lipo25]. Man stellte sie aufrecht hin und band drei Seile daran. An jeder Seite zogen abwechselnd vier Menschen, und zehn hielten das Seil hinten.
+
+Es klappte nicht sofort. Mehrmals fiel sie ihnen um. Dann begann die Statue zu schaukeln, trat nach vorn und legte in 40 Minuten 100 Meter zurück [lipo25].
+
+Sie waren nicht die Ersten. 1986 hatten der tschechische Ingenieur Pavel Pavel und Thor Heyerdahl zwei echte Moai auf diese Weise geschaukelt, mit 8 und mit 16 Menschen. Sie hörten auf, weil die Standflächen Schaden nahmen [nova].
+
+## Was die alten Wege zeigen
+
+2025 veröffentlichten Lipo und Hunt eine Studie, die 962 Moai umfasst. Die wichtigste Gruppe sind 62 Statuen, die nie ankamen und noch immer an den alten Wegen liegen [lipo25].
+
+- **Die Basis:** Sie ist breit, etwa so breit wie die Schultern. Bei den Statuen auf Plattformen wurde sie später zugehauen.
+- **Die Neigung:** Sie lehnen etwa 6 bis 15 Grad nach vorn. So konnten sie nicht allein stehen, aber gut schaukeln.
+- **Die Augen:** Keine der 62 hat ausgehauene Augenhöhlen. Die kamen erst am Ende der Reise.
+- **Die Stürze:** Statuen, die auf dem Gesicht liegen, finden sich häufiger auf Strecken bergab, Statuen auf dem Rücken häufiger auf Strecken bergauf.
+- **Die Wege:** Sie sind etwa 4,5 Meter breit und leicht ausgehöhlt. Das würde einer schaukelnden Statue Halt geben.
+
+## Was die Kritiker sagen
+
+Jo Anne Van Tilburg, die das Easter Island Statue Project leitet, nannte den Versuch von 2012 „ein Kunststück und kein Experiment“. Sie sagt, dass die Nachbildung die falsche Form hat und dass ihr eigenes Team gezeigt hat, dass sich Statuen liegend auf Stämmen bewegen lassen [nature]. Der Archäologe Nicolas Cauwe liest die umgestürzten Statuen anders. Für ihn bekamen viele ihre Risse, während sie am Boden lagen, und einige hatten jahrzehntelang neben den Wegen gestanden [star].
+
+Lipo und Hunt antworten in ihrer Arbeit auf jeden Punkt. Sie sagen, dass die Nachbildung einer vermessenen Statue folgt und dass die Spuren der Verwitterung sich nach den Schichten im Stein richten [lipo25]. Die andere Seite ist nicht überzeugt.
+
+## Was nicht geklärt ist
+
+Die größten Statuen wiegen ein Vielfaches der Nachbildung. Bei ihnen stützen sich die Autoren auf Berechnungen: zwischen 15 und 60 Menschen, um die Bewegung in Gang zu bringen, und weniger, um sie in Gang zu halten [lipo25]. Niemand hat eine Statue dieser Größe laufen lassen. Die neun längsten Statuen an den Wegen, jede mehr als 8 Meter, liegen alle höchstens etwa 4,3 Kilometer vom Steinbruch entfernt. Die Autoren sehen darin ein Zeichen, dass solche Riesen oft unterwegs scheiterten [lipo25].
+
+Van Tilburg fasst die Vorsicht in einen Satz: Nur weil etwas möglich war, heißt das nicht, dass es so geschah [star]. Der Versuch zeigt, dass das Laufen mit wenigen Menschen möglich ist. Die Wege und die Standflächen machen es wahrscheinlich. Und die Inselbewohner sagten es, bevor irgendjemand etwas maß.

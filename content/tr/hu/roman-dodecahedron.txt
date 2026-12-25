@@ -1,0 +1,42 @@
+# 6426b9069c
+T Mire való volt a római dodekaéder?
+D Több mint száz ilyen üreges, tizenkét lapú bronztárgy került elő a földből. Egyetlen római sem írta le, mi volt az.
+C Tudjuk, mire való volt a római dodekaéder | Egyetlen ókori szöveg vagy kép sem említi.
+C A római dodekaéder kesztyűkötő eszköz volt | Ma meg lehet csinálni. Ezt a fajta kötést azonban csak jóval később ismerjük.
+C A római dodekaédert szertartáshoz használták | Az ásatók munkahipotézise, közvetlen bizonyíték nélkül.
+F A források listáján a Wikipédia tudósításként szerepelt. Most enciklopédiaként szerepel.
+===
+Elfér egy kézben. Tizenkét ötszögű lap, mindegyiken egy kerek lyuk, minden csúcson egy kis gömb, belül pedig semmi. Mintegy 130 ilyen tárgyat ismerünk, és egyetlen római szöveg sem magyarázza meg őket [ca].
+
+## Ami a kezünkben van
+
+Rézötvözetből készültek, üregesre öntötték őket, és a legtöbbet körök és pontok díszítik a lyukak körül. A legkisebbek nagyjából 4 centiméteresek, a legnagyobbak körülbelül 11. A legkönnyebb 35 grammot nyom, a legnehezebb egy kilogrammot. Egy-egy darabon a lyukak mérete általában eltérő. Se betű, se szám nincs rajtuk [wiki].
+
+A második és a negyedik század közötti időből valók. A térkép éppolyan különös, mint a forma. Az északnyugati provinciákból kerültek elő, a legtöbb Galliából, de Britanniából, Németországból és keleten egészen Magyarországig is. Itáliából egyet sem ismerünk, és a római Afrikából sem [ca] [wiki].
+
+## Az utóbbi idők legjobbja
+
+2023 júniusában az angliai Lincolnshire-ben, Norton Disneyben egy helyi önkéntesekkel végzett ásatás az utolsó napjainál tartott. Az utolsó árokban egy önkéntes egy teljesen ép darabot emelt ki. 8 centiméter magas, 245 grammot nyom, és a Nagy-Britanniában talált legnagyobbak közé tartozik [ca] [aru].
+
+Más okból is fontos. Az első feljegyzett példány 1739-ben bukkant fel Angliában, és attól fogva a gyűjtők keresték őket. A legtöbb darab tehát jóval azelőtt került ki a földből, hogy bárki feljegyezte volna, hol feküdt [ca] [npr]. Ezt a helyén találták meg. Egy régi homokbányagödörbe tették, negyedik századi római kerámiával együtt [ndg]. A csoport titkára szerint semmiféle kopásnyom nem látszik rajta [aru].
+
+## Ötven elmélet
+
+Több mint ötven magyarázat jelent meg nyomtatásban [wiki]. A legtöbbjük ugyanabba a néhány ellenvetésbe ütközik.
+
+- **Mérőeszköz:** a méretek semmilyen szabványt nem követnek, és semmi sincs rájuk jelölve [ca].
+- **Gyertyatartó vagy játék:** agyagból vagy fából sokkal kevesebb munkával is megtette volna [ca].
+- **Kesztyűkötő eszköz:** ma lehet vele kötni, de ennek a kötésfajtának az első ismert említése 1535-ből való [wiki].
+- **Mesterremek:** az öntés nehéz, tehát lehetséges. Semmi sem bizonyítja [ca].
+
+Lorena Hitchens, aki a doktori munkájához vizsgálja ezeket a tárgyakat, azt mondja, hogy a szokásos javaslatok egyikét sem támasztják alá bizonyítékok [npr].
+
+## A gondolat, amely megmarad
+
+A Norton Disney-i csoport más gondolattal dolgozik. Olyan sok ügyesség van a tárgyban, és olyan kevés használat látszik rajta, hogy talán a valláshoz vagy a szertartáshoz tartozott. A csoport ezt munkahipotézisnek nevezi, és azt mondja, hogy további kutatásra van szükség [ndg].
+
+2025-ben Michael Guggenberger és Stephen Leach a The Antiquaries Journalban vitte tovább a gondolatot. Platón és Püthagorasz követői számára a tizenkét lapú testnek különleges helye volt a világ rendjében. Római szerzők azt írták, hogy Gallia druidái vonzódtak Püthagoraszhoz. A két szerző szerint a tárgyak innen kaphatták a jelentésüket. Azt is világosan kimondják, hogy abból a korból egyetlen leírás sem maradt fenn [gl].
+
+## Miért válasz az, hogy „nem tudjuk”
+
+Jó érv, de továbbra is csak érv. A kérdést valami egészen hétköznapi dolog döntené el: egy dodekaéder egy sírban vagy szentélyben, amelyen még látszik, mire használták, egy kép vagy egyetlen sor szöveg. A Norton Disney-i gödör megmutatja, miért számít a gondos ásatás. A 130 darab többségénél elveszett a lelőhely pontos helye, és vele a legjobb nyom, amely a kezünkben lehetett volna.

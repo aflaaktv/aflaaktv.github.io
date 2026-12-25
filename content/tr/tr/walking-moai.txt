@@ -1,0 +1,43 @@
+# 77468bc02b
+T Paskalya Adası'nın heykelleri yürüdü mü?
+D Adalılar hep böyle söyledi. Üç ipli on sekiz kişi bunun nasıl olmuş olabileceğini gösterdi.
+C Tonlarca ağırlıktaki bir moai iplerle yürütülebilir | 2012'de 4,35 tonluk bir kopya ve 18 kişiyle yapıldı.
+C Rapa Nui halkı moaileri yerlerine yürüterek götürdü | Taban, eğim ve yollar buna uyuyor. Bazı arkeologlar aynı görüşte değil.
+===
+Rapa Nui'nin moaileri bir yanardağda yontuldu ve kilometrelerce ötede dikildi; üstelik tekerleğin ve büyük hayvanların olmadığı bir adada. Nasıl gittiler? Ada geleneğinin kısa bir yanıtı var: yürüdüler [wiki].
+
+## Sorun
+
+Adada bine yakın heykel var [nature]. Neredeyse hepsi tek bir ocağın, Rano Raraku'nun yumuşak volkanik taşından kesildi. Ortalama bir heykel yaklaşık 4 metre boyunda ve 12,5 ton kadar. Bir platforma dikilmiş en büyüğü yaklaşık 82 ton [wiki].
+
+Bilim insanları uzun süre onları yatık hâlde, kızaklarla çekilirken ya da kütükler üzerinde yuvarlanırken düşündü. Yazar Jared Diamond bu görüntünün üzerine bir uyarı kurdu: adalılar heykellerini taşımak için ağaçlarını kesti ve toplumları çöktü [nature].
+
+## Deneme
+
+2012'de Carl Lipo ve Terry Hunt'ın yönettiği bir ekip öteki yolu denedi. Eski bir yolun kenarında yatan belirli bir heykeli örnek alarak, aynı öne eğimle 4,35 tonluk beton bir kopya yaptılar [lipo25]. Onu dik koyup üç ip bağladılar. Her yanda dört kişi sırayla çekti, on kişi de arkadaki ipi tuttu.
+
+Hemen olmadı. Birkaç kez devirdiler. Sonra heykel sallanmaya başladı, öne adım attı ve 40 dakikada 100 metre gitti [lipo25].
+
+İlk onlar değildi. 1986'da Çek mühendis Pavel Pavel ile Thor Heyerdahl iki gerçek moaiyi 8 ve 16 kişiyle bu şekilde sallamıştı. Tabanlar zarar gördüğü için durdular [nova].
+
+## Eski yollar ne gösteriyor?
+
+2025'te Lipo ile Hunt 962 moaiyi kapsayan bir çalışma yayımladı. Asıl önemli grup, yerine hiç ulaşmamış ve hâlâ eski yollar boyunca yatan 62 heykel [lipo25].
+
+- **Taban:** geniş, aşağı yukarı omuzlar kadar. Platformlardaki heykellerin tabanı sonradan yontulmuş.
+- **Eğim:** yaklaşık 6 ile 15 derece arasında öne eğikler; yani kendi başlarına duramazlar ama iyi sallanırlar.
+- **Gözler:** 62 heykelin hiçbirinde oyulmuş göz çukuru yok. Bunlar yolculuğun sonunda yapılıyordu.
+- **Düşüşler:** yüzüstü yatan heykeller daha çok inişlerde, sırtüstü yatanlar daha çok yokuşlarda bulunuyor.
+- **Yollar:** yaklaşık 4,5 metre genişliğinde ve hafif çukurlar; bu, sallanan bir heykeli dengede tutardı.
+
+## Eleştirenler ne diyor?
+
+Easter Island Statue Project'i yöneten Jo Anne Van Tilburg, 2012 denemesine “bir gösteri, deney değil” dedi. Kopyanın biçiminin yanlış olduğunu ve kendi ekibinin heykellerin yatık hâlde, kütükler üzerinde taşınabildiğini gösterdiğini söylüyor [nature]. Arkeolog Nicolas Cauwe devrilmiş heykelleri farklı okuyor. Ona göre birçoğu yerde yatarken çatladı, bazıları da onlarca yıl yolların kenarında dikili durdu [star].
+
+Lipo ile Hunt makalelerinde her noktaya yanıt veriyor. Kopyanın ölçülmüş bir heykeli izlediğini, aşınma izlerinin de taştaki katmanlara uyduğunu söylüyorlar [lipo25]. Öteki taraf ikna olmadı.
+
+## Çözülmemiş olan
+
+En büyük heykeller kopyadan kat kat ağır. Bunlar için yazarlar hesaba dayanıyor: hareketi başlatmak için 15 ile 60 arasında kişi, sürdürmek için daha azı [lipo25]. Bu büyüklükte bir heykeli kimse yürütmedi. Yollardaki en uzun dokuz heykelin her biri 8 metreden uzun ve hepsi ocağa en çok yaklaşık 4,3 kilometre uzaklıkta yatıyor. Yazarlar bunu, böyle devlerin çoğu zaman yolda kaldığının işareti sayıyor [lipo25].
+
+Van Tilburg ihtiyatı tek cümleye sığdırıyor: bir şeyin yapılabilmesi, yapıldığı anlamına gelmez [star]. Deney, az kişiyle yürütmenin mümkün olduğunu gösteriyor. Yollar ve tabanlar bunu olası kılıyor. Adalılar ise bunu, kimse bir şey ölçmeden önce söylüyordu.

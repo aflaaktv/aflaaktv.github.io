@@ -1,0 +1,43 @@
+# 77468bc02b
+T Jártak a Húsvét-sziget szobrai?
+D A szigetlakók mindig is ezt mondták. Tizennyolc ember három kötéllel megmutatta, hogyan történhetett.
+C Egy többtonnás moai kötelekkel „járásra” bírható | 2012-ben egy 4,35 tonnás másolattal és 18 emberrel sikerült.
+C Rapa Nui népe járatva vitte a helyükre a moaikat | A talp, a dőlés és az utak ezzel összhangban vannak. Egyes régészek nem értenek egyet.
+===
+Rapa Nui moait egy vulkánnál faragták ki, és kilométerekkel odébb állították fel, egy olyan szigeten, ahol nem volt kerék és nem voltak nagy testű állatok. Hogyan jutottak oda? A sziget hagyományának rövid a válasza: odajártak [wiki].
+
+## A feladvány
+
+Közel ezer szobor van a szigeten [nature]. Majdnem mindet egyetlen kőbánya, a Rano Raraku puha vulkáni kövéből vágták ki. Egy átlagos szobor nagyjából 4 méter magas, és körülbelül 12,5 tonnát nyom. A legnagyobb, amelyet valaha emelvényre állítottak, mintegy 82 tonnás [wiki].
+
+A kutatók sokáig fekve képzelték el őket, amint szánkón húzzák vagy rönkökön görgetik őket. Jared Diamond író erre a képre épített egy figyelmeztetést: a szigetlakók kivágták a fáikat, hogy mozgatni tudják a szobraikat, és a társadalmuk összeomlott [nature].
+
+## A próba
+
+2012-ben egy Carl Lipo és Terry Hunt vezette csapat a másik módot próbálta ki. 4,35 tonnás betonmásolatot készítettek egy bizonyos szoborról, amely egy ősi út mellett fekszik, ugyanazzal az előredőléssel [lipo25]. Felállították, és három kötelet kötöttek rá. Oldalanként négy ember húzta felváltva, tíz pedig hátul tartotta a kötelet.
+
+Nem sikerült rögtön. Többször is eldöntötték. Aztán a szobor billegni kezdett, előrelépett, és 40 perc alatt 100 métert tett meg [lipo25].
+
+Nem ők voltak az elsők. 1986-ban Pavel Pavel cseh mérnök és Thor Heyerdahl két valódi moait billegtetett így 8, illetve 16 emberrel. Azért hagyták abba, mert a talpak megsérültek [nova].
+
+## Amit a régi utak mutatnak
+
+2025-ben Lipo és Hunt olyan tanulmányt közölt, amely 962 moaira terjed ki. A legfontosabb csoport az a 62 szobor, amely sosem ért célba, és ma is a régi utak mentén fekszik [lipo25].
+
+- **A talp:** széles, nagyjából akkora, mint a váll. Az emelvényeken álló szobrokét később visszafaragták.
+- **A dőlés:** körülbelül 6–15 fokban előredőlnek, így maguktól nem állnának meg, de jól billegnének.
+- **A szemek:** a 62 közül egyiknek sincs kifaragott szemürege. Az az út végén készült el.
+- **Az esések:** az arccal lefelé fekvő szobrok gyakoribbak a lejtős szakaszokon, a hanyatt fekvők az emelkedőkön.
+- **Az utak:** nagyjából 4,5 méter szélesek és enyhén homorúak, ami megtámasztana egy billegő szobrot.
+
+## Mit mondanak a bírálók
+
+Jo Anne Van Tilburg, az Easter Island Statue Project vezetője a 2012-es próbát „mutatványnak, nem kísérletnek” nevezte. Azt mondja, hogy a másolatnak rossz az alakja, és hogy a saját csapata megmutatta: a szobrok fekve, rönkökön is mozgathatók [nature]. Nicolas Cauwe régész másként olvassa a feldőlt szobrokat. Szerinte sok akkor repedt meg, amikor már a földön feküdt, és némelyik évtizedekig állt az utak mellett [star].
+
+Lipo és Hunt a tanulmányban minden pontra válaszol. Azt mondják, hogy a másolat egy felmért szobrot követ, és hogy a mállás nyomai a kő rétegeihez igazodnak [lipo25]. A másik felet ez nem győzte meg.
+
+## Ami nincs eldöntve
+
+A legnagyobb szobrok sokszor annyit nyomnak, mint a másolat. Ezeknél a szerzők számításra támaszkodnak: 15 és 60 közötti ember kell az elindításhoz, a mozgásban tartáshoz kevesebb [lipo25]. Ekkora szobrot még senki sem járatott. Az utak menti kilenc leghosszabb szobor, amelyek mindegyike több mint 8 méteres, a kőbányától legfeljebb mintegy 4,3 kilométerre fekszik. A szerzők ezt annak jeleként értelmezik, hogy az ilyen óriások gyakran elakadtak útközben [lipo25].
+
+Van Tilburg egy mondatba sűríti az óvatosságot: attól, hogy valamit meg lehetett tenni, még nem biztos, hogy meg is tették [star]. A kísérlet azt mutatja, hogy a járatás kevés emberrel lehetséges. Az utak és a talpak valószínűvé teszik. A szigetlakók pedig már azelőtt mondták, hogy bárki bármit megmért volna.

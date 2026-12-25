@@ -1,0 +1,43 @@
+# 77468bc02b
+T Czy posągi z Wyspy Wielkanocnej chodziły?
+D Mieszkańcy wyspy zawsze tak mówili. Osiemnaście osób z trzema linami pokazało, jak mogło to wyglądać.
+C Wielotonowy moai może iść dzięki linom | Udało się to w 2012 roku z repliką ważącą 4,35 tony i 18 osobami.
+C Mieszkańcy Rapa Nui sprawili, że moai same doszły na miejsce | Podstawa, pochylenie i drogi do tego pasują. Część archeologów się nie zgadza.
+===
+Moai z Rapa Nui rzeźbiono przy wulkanie, a stawiano wiele kilometrów dalej, na wyspie bez kół i dużych zwierząt. Jak tam dotarły? Tradycja wyspy ma krótką odpowiedź: doszły [wiki].
+
+## Zagadka
+
+Na wyspie jest prawie tysiąc posągów [nature]. Niemal wszystkie wycięto z miękkiej skały wulkanicznej w jednym kamieniołomie, Rano Raraku. Przeciętny ma około 4 metrów wysokości i waży mniej więcej 12,5 tony. Największy, jaki kiedykolwiek stanął na platformie, waży około 82 [wiki].
+
+Badacze długo wyobrażali je sobie na leżąco, ciągnięte na saniach albo toczone na balach. Pisarz Jared Diamond zbudował na tym obrazie przestrogę: wyspiarze wycięli drzewa, żeby przenosić posągi, i ich społeczeństwo się załamało [nature].
+
+## Próba
+
+W 2012 roku zespół kierowany przez Carla Lipo i Terry'ego Hunta spróbował innego sposobu. Zbudował betonową replikę o wadze 4,35 tony na wzór jednego konkretnego posągu, który leży przy dawnej drodze, z takim samym pochyleniem do przodu [lipo25]. Postawiono ją pionowo i przywiązano trzy liny. Po każdej stronie ciągnęły na przemian cztery osoby, a dziesięć trzymało linę z tyłu.
+
+Nie udało się od razu. Kilka razy ją upuścili. Potem posąg zaczął się kołysać, zrobił krok naprzód i w 40 minut pokonał 100 metrów [lipo25].
+
+Nie byli pierwsi. W 1986 roku czeski inżynier Pavel Pavel i Thor Heyerdahl rozkołysali w ten sposób dwa prawdziwe moai, z pomocą 8 i 16 osób. Przerwali, bo podstawy ulegały uszkodzeniu [nova].
+
+## Co pokazują stare drogi
+
+W 2025 roku Lipo i Hunt opublikowali badanie obejmujące 962 moai. Kluczowa grupa to 62 posągi, które nigdy nie dotarły na miejsce i wciąż leżą przy dawnych drogach [lipo25].
+
+- **Podstawa:** jest szeroka, mniej więcej jak ramiona. Posągom na platformach później ją przycięto.
+- **Pochylenie:** są pochylone do przodu o jakieś 6–15 stopni, więc same by nie ustały, ale dobrze by się kołysały.
+- **Oczy:** żaden z tych 62 nie ma wyrzeźbionych oczodołów. Powstawały na końcu podróży.
+- **Upadki:** posągi leżące na twarzy częściej znajdują się na odcinkach w dół, a leżące na plecach częściej na odcinkach pod górę.
+- **Drogi:** mają około 4,5 metra szerokości i są lekko wklęsłe, co podtrzymywałoby kołyszący się posąg.
+
+## Co mówią krytycy
+
+Jo Anne Van Tilburg, która kieruje Easter Island Statue Project, nazwała próbę z 2012 roku „popisem, a nie eksperymentem”. Mówi, że replika ma zły kształt i że jej własny zespół pokazał, że posągi można przesuwać na leżąco, na balach [nature]. Archeolog Nicolas Cauwe inaczej odczytuje przewrócone posągi. Według niego wiele pękło, kiedy już leżały na ziemi, a niektóre dziesiątki lat stały przy drogach [star].
+
+Lipo i Hunt odpowiadają w swoim artykule na każdy punkt. Mówią, że replika odwzorowuje zmierzony posąg, a ślady wietrzenia idą za warstwami skały [lipo25]. Drugiej strony to nie przekonało.
+
+## Co nie jest rozstrzygnięte
+
+Największe posągi ważą wielokrotnie więcej niż replika. W ich przypadku autorzy opierają się na obliczeniach: od 15 do 60 osób, żeby zacząć ruch, i mniej, żeby go utrzymać [lipo25]. Nikt nie sprawił, by posąg tej wielkości szedł. Dziewięć najdłuższych posągów przy drogach, każdy ponad 8 metrów, leży nie dalej niż około 4,3 kilometra od kamieniołomu. Autorzy widzą w tym znak, że takie olbrzymy często nie dawały rady po drodze [lipo25].
+
+Van Tilburg ujmuje ostrożność w jednym zdaniu: to, że coś dało się zrobić, nie znaczy, że tak zrobiono [star]. Eksperyment pokazuje, że chodzenie jest możliwe przy niewielu ludziach. Drogi i podstawy czynią je prawdopodobnym. A wyspiarze mówili o tym, zanim ktokolwiek cokolwiek zmierzył.
