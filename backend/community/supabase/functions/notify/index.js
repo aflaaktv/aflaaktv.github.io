@@ -28,8 +28,8 @@ async function letters(m) {
   if (!items.length) return 'taken';
   if (items.length > 6) { await db('srv_mail_mark', { p_items: ids, p_state: 'stopped', p_note: 'More than six new pages at once: not sent.' }); return 'stopped'; }
   const notes = [];
-  for (const l of ['ar', 'en']) { const x = await resend('/broadcasts', 'POST', { segment_id: seg[l], from: FROM, name: `${ids[0]} ${l}`, ...newsLetter(items, l), send: true }); notes.push(`${l}:${x.ok ? 'sent' : `${x.status} ${x.body?.name ?? ''}`}`); }
-  await db('srv_mail_mark', { p_items: ids, p_state: notes.every((x) => x.endsWith(':sent')) ? 'sent' : 'failed', p_note: notes.join(', ') });
+  for (const l of ['ar', 'en']) { const some = await resend(`/segments/${seg[l]}/contacts?limit=1`); if (some.ok && !some.body?.data?.length) { notes.push(`${l}:nobody`); continue; } const x = await resend('/broadcasts', 'POST', { segment_id: seg[l], from: FROM, name: `${ids[0]} ${l}`, ...newsLetter(items, l), send: true }); notes.push(`${l}:${x.ok ? 'sent' : `${x.status} ${x.body?.name ?? ''}`}`); }
+  await db('srv_mail_mark', { p_items: ids, p_state: notes.every((x) => /:(sent|nobody)$/.test(x)) ? 'sent' : 'failed', p_note: notes.join(', ') });
   return notes.join(', ');
 }
 // One line a day to the moderators when something waits for them.
