@@ -10,7 +10,7 @@ const load = async (d) => (fs.existsSync(`content/${d}`) ? Promise.all(fs.readdi
 const items = [...(await load('videos')), ...(await load('news')), ...(await load('articles'))].filter((v) => !v.held), by = Object.fromEntries(items.map((x) => [x.slug, x]));
 const args = process.argv.slice(2), stamp = args[0] === '--stamp', named = args.slice(1), bad = [], old = [], have = {};
 const cites = (s) => [...s.matchAll(/\[([a-z0-9]+)\]/g)].map((m) => m[1]).sort().join(' ');
-const nums = (s) => [...s.replace(/\[[a-z0-9]+\]/g, '').replace(/(\d)[.,\u00a0\u202f ](?=\d{3}(?!\d))/g, '$1').replace(/[०-९۰-۹]/g, (c) => (c.charCodeAt(0) & 15) % 16).matchAll(/\d+(?:[.,]\d+)?/g)].map((m) => m[0].replace(',', '.')).sort().join(' ');
+const nums = (s) => [...s.replace(/\[[a-z0-9]+\]/g, '').replace(/\u066c/g, '').replace(/\u066b/g, '.').replace(/(\d)[.,\u00a0\u202f ](?=\d{3}(?!\d))/g, '$1').replace(/[०-९۰-۹]/g, (c) => c.charCodeAt(0) - (c < '\u0900' ? 0x6f0 : 0x966)).matchAll(/\d+(?:[.,]\d+)?/g)].map((m) => m[0].replace(',', '.')).sort().join(' ');
 for (const { lang, slug, txt } of files()) {
   const x = by[slug], id = `${lang}/${slug}`, f = `content/tr/${id}.txt`; if (!x) { bad.push([id, 'no such text']); continue; }
   const t = parse(txt), e = x.en, say = (w) => t.from && t.from !== mark(x) ? null : bad.push([id, w]);
