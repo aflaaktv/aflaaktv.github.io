@@ -1,5 +1,5 @@
 export default {
-  id: '773xpMCzNvw', slug: 'ocean-floor', code: 'ocean', kind: 'film', topic: 'nature', date: '2026-12-01', dur: 1562, year: 2026, place: [11.35, 142.2],
+  id: '773xpMCzNvw', slug: 'ocean-floor', code: 'ocean', kind: 'film', topic: 'nature', date: '2026-12-01', updated: '2026-12-25', dur: 1562, year: 2026, place: [11.35, 142.2],
   shape: '3,24,0 18,18,1 34,25,0 50,18,1 66,25,0 82,18,1 97,24,0 3,60,1 22,56,0 36,70,1 47,95,3 57,72,1 76,58,0 97,64,1 50,48,2 44,44,0 56,44,0|0-1 1-2 2-3 3-4 4-5 5-6 7-8 8-9 9-10 10-11 11-12 12-13 3-14 14-15 14-16 15-16',
   en: {
     title: 'What lies on the unmapped ocean floor?',
@@ -61,9 +61,10 @@ Cables, tsunami warnings, fisheries and climate models all depend on the shape o
       ['عقد المعادن في القاع تنتج الأكسجين في الظلام', 2, 'ارتفاع الأكسجين مقيس، لكن إعادة تحليل لاحقة تخالف سببه.', null, 'dark'],
     ],
   },
+  fixes: [{ d: '2026-12-25', en: 'The link to the study by Bell and colleagues led to its press release. It now leads to the study itself.', ar: 'كان رابط دراسة بيل وآخرين يقود إلى بيانها الصحفي، وصار يقود إلى الدراسة نفسها.' }],
   sources: {
     iho: ['agency', 'International Hydrographic Organization (28 April 2026). Global seabed mapping reaches new milestone.', 'https://iho.int/en/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year'],
-    bell: ['study', 'Bell K. L. C. et al. (2025). How little we’ve seen: a visual coverage estimate of the deep seafloor. Science Advances. News release.', 'https://www.eurekalert.org/news-releases/1082535'],
+    bell: ['study', 'Bell K. L. C. et al. (2025). How little we’ve seen: a visual coverage estimate of the deep seafloor. Science Advances. News release.', 'https://doi.org/10.1126/sciadv.adp8602'],
     dark: ['study', 'Sweetman A. K. et al. (2024). Evidence of dark oxygen production at the abyssal seafloor. Nature Geoscience.', 'https://doi.org/10.1038/s41561-024-01480-8'],
     webber: ['study', 'Webber A. P. et al. (2026). No link between polymetallic nodules and anomalous oxygen concentration increases. F1000Research 15:729.', 'https://f1000research.com/articles/15-729/v2'],
     gebco: ['agency', 'GEBCO. The GEBCO_2026 grid.', 'https://www.gebco.net/news/release-gebco2026-grid'],

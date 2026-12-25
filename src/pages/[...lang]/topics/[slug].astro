@@ -1,0 +1,25 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Card from '../../../components/Card.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
+import News from '../../../components/News.astro';
+import Photo from '../../../components/Photo.astro';
+import Doors from '../../../components/Doors.astro';
+import { ui } from '../../../data/ui.js';
+import { paths } from '../../../data/paths.js';
+import { text, langPaths, abs } from '../../../lib/content.js';
+import { href } from '../../../data/langs.js';
+import { credit } from '../../../data/pictures.js';
+export const getStaticPaths = () => langPaths().flatMap((p) => paths.map((x) => ({ params: { ...p.params, slug: x.slug }, props: { ...p.props, slug: x.slug } })));
+const { lang, slug } = Astro.props;
+const u = ui[lang], p = paths.find((x) => x.slug === slug), name = p.name(lang), all = [...p.films, ...p.shorts], path = `topics/${slug}/`;
+const ld = [{ '@type': 'CollectionPage', name, url: abs(lang, path), inLanguage: lang, mainEntity: { '@type': 'ItemList', itemListElement: all.map((v, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(lang, `films/${v.slug}/`), name: text(v, lang).title })) } }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [name, path]].map(([n, x], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: abs(lang, x) })) }];
+---
+<Base lang={lang} path={path} title={name} desc={all.map((v) => text(v, lang).title).join(' · ')} ld={ld} image={`https://aflaak.tv/photo/og-${p.pic}.jpg`}>
+  <header class="hero slim" style={`--c:${credit(p.pic).c}`}><div class="cam"><Photo name={p.pic} alt="" eager /></div><div class="say"><h1>{name}</h1><p class="acts" style="margin-top:22px"><a class="btn" href={href(lang, `${p.also}/`)}>{u[p.also]}</a></p></div></header>
+  <section class="band" style="padding-top:10px"><div class="wall films">{p.films.map((v, i) => <Card v={v} lang={lang} sizes={p.films.length === 1 ? '100vw' : i < 2 ? '(max-width:860px) 100vw, 56vw' : '(max-width:860px) 100vw, 33vw'} />)}</div>
+  {p.articles.length > 0 && <><h2>{u.articles}</h2><div class="wall small">{p.articles.slice(0, 12).map((a) => <ArticleCard a={a} lang={lang} sizes="(max-width:860px) 50vw, 25vw" />)}</div></>}
+  <h2>{u.shorts}</h2><div class="wall small">{p.shorts.map((v) => <Card v={v} lang={lang} sizes="(max-width:860px) 50vw, 33vw" />)}</div></section>
+  {p.news.length > 0 && <section class="band papers" style="padding-top:0"><h2>{u.news}</h2><News list={p.news.slice(0, 12)} lang={lang} lead={false} /></section>}
+  <Doors lang={lang} not={slug} />
+</Base>

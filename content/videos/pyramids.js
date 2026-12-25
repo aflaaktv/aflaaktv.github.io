@@ -1,5 +1,5 @@
 export default {
-  id: '_sPnK-My5TY', slug: 'pyramids', code: 'pyramids', kind: 'film', topic: 'egypt', date: '2026-12-05', dur: 1715, year: -2560, place: [29.9792, 31.1342],
+  id: '_sPnK-My5TY', slug: 'pyramids', code: 'pyramids', kind: 'film', topic: 'egypt', date: '2026-12-05', updated: '2026-12-25', dur: 1715, year: -2560, place: [29.9792, 31.1342],
   shape: '36,14,3 3,82,1 52,88,2 68,80,1 74,42,2 97,80,1 86,60,1 44,51,1 19,48,0|0-1 0-2 0-3 1-2 2-3 4-3 4-5 3-5 4-6 7-8',
   en: {
     title: 'How were the pyramids really built?',
@@ -91,9 +91,10 @@ The idea that the blocks were cast like concrete has been studied and answered b
       ['كان الهرم الأكبر محطة طاقة', 0, 'لا أسلاك ولا وقود ولا مخلفات ولا نص يدعم ذلك.', 1332, null],
     ],
   },
+  fixes: [{ d: '2026-12-25', en: 'In the list of sources, essays by specialists were marked as studies. They now have a label of their own.', ar: 'وُصفت مقالات لمختصين في قائمة المصادر بأنها دراسات، وصار لها الآن وصف خاص بها.' }],
   sources: {
     smith: ['press', 'Stille A. (2015). The world’s oldest papyrus and what it can tell us about the Great Pyramids. Smithsonian Magazine.', 'https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/'],
-    merer: ['study', 'Tallet P. (2017). Les papyrus de la mer Rouge I, MIFAO 136, annex with translation.', 'https://www.ifao.egnet.net/uploads/publications/divers/MIFAO136_ann_01.pdf'],
+    merer: ['book', 'Tallet P. (2017). Les papyrus de la mer Rouge I, MIFAO 136, annex with translation.', 'https://www.ifao.egnet.net/uploads/publications/divers/MIFAO136_ann_01.pdf'],
     sheisha: ['study', 'Sheisha H. et al. (2022). Nile waterscapes facilitated the construction of the Giza pyramids. PNAS.', 'https://doi.org/10.1073/pnas.2202530119'],
     ahramat: ['study', 'Ghoneim E. et al. (2024). The Egyptian pyramid chain was built along the now abandoned Ahramat Nile Branch. Communications Earth & Environment.', 'https://doi.org/10.1038/s43247-024-01379-7'],
     sand: ['study', 'Fall A. et al. (2014). Sliding friction on wet and dry sand. Physical Review Letters 112.', 'https://doi.org/10.1103/PhysRevLett.112.175502'],
@@ -103,6 +104,6 @@ The idea that the blocks were cast like concrete has been studied and answered b
     corridor: ['study', 'Procureur S. et al. (2023). Precise characterization of a corridor-shaped structure in Khufu’s Pyramid. Nature Communications.', 'https://doi.org/10.1038/s41467-023-36351-0'],
     retraction: ['press', 'Retraction Watch (31 August 2026). Journal retracts paper claiming network of corridors inside the Great Pyramid.', 'https://retractionwatch.com/2026/08/31/retraction-corridors-inside-great-pyramid-giza/'],
     concrete: ['study', 'Folk R. L., Campbell D. H. (1992) and Harrell J. A., Penrod B. E. (1993), Journal of Geological Education: replies to the cast-stone theory.', null],
-    krupp: ['study', 'Krupp E. C. Pyramid marketing schemes. Hall of Maat (from Sky & Telescope).', 'https://www.hallofmaat.com/orioncorrelation/pyramid-marketing-schemes'],
+    krupp: ['expert', 'Krupp E. C. Pyramid marketing schemes. Hall of Maat (from Sky & Telescope).', 'https://www.hallofmaat.com/orioncorrelation/pyramid-marketing-schemes'],
   },
 };

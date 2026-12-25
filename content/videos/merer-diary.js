@@ -44,7 +44,7 @@ What the diary does not give us is the answer everyone wants. Merer delivers his
     ],
   },
   sources: {
-    tallet: ['study', 'Tallet P. (2017). Les papyrus de la mer Rouge I: le journal de Merer. MIFAO 136, annex with translation.', 'https://www.ifao.egnet.net/uploads/publications/divers/MIFAO136_ann_01.pdf'],
+    tallet: ['book', 'Tallet P. (2017). Les papyrus de la mer Rouge I: le journal de Merer. MIFAO 136, annex with translation.', 'https://www.ifao.egnet.net/uploads/publications/divers/MIFAO136_ann_01.pdf'],
     smith: ['press', 'Stille A. (2015). The world’s oldest papyrus and what it can tell us about the Great Pyramids. Smithsonian Magazine.', 'https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/'],
     sheisha: ['study', 'Sheisha H. et al. (2022). Nile waterscapes facilitated the construction of the Giza pyramids. PNAS.', 'https://doi.org/10.1073/pnas.2202530119'],
   },

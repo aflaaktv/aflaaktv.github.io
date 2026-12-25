@@ -47,6 +47,6 @@ An earlier version of the work won the 2019 Ig Nobel Prize in physics, given for
   },
   sources: {
     yang: ['study', 'Yang P. J. et al. (2021). Intestines of non-uniform stiffness mold the corners of wombat feces. Soft Matter 17:475.', 'https://doi.org/10.1039/D0SM01230K'],
-    ig: ['press', 'Improbable Research. Ig Nobel Prize winners, 2019 (physics).', 'https://improbable.com/ig/winners/'],
+    ig: ['agency', 'Improbable Research. Ig Nobel Prize winners, 2019 (physics).', 'https://improbable.com/ig/winners/'],
   },
 };

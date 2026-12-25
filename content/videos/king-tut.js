@@ -1,5 +1,5 @@
 export default {
-  id: 'tvra3wcPnXA', slug: 'king-tut', code: 'tut', kind: 'film', topic: 'egypt', date: '2026-12-19', dur: 3360, year: -1323, place: [25.7402, 32.6014],
+  id: 'tvra3wcPnXA', slug: 'king-tut', code: 'tut', kind: 'film', topic: 'egypt', date: '2026-12-19', updated: '2026-12-25', dur: 3360, year: -1323, place: [25.7402, 32.6014],
   shape: '50,5,2 28,16,1 14,52,1 20,84,2 80,84,2 86,52,1 72,16,1 36,30,0 64,30,0 38,58,0 62,58,0 50,70,1 50,94,2 42,43,2 58,43,2 50,18,3|0-1 1-2 2-3 3-9 0-6 6-5 5-4 4-10 7-9 8-10 9-11 10-11 11-12 7-15 8-15 0-15 7-13 8-14',
   en: {
     title: "Tutankhamun's tomb: what is still unsolved",
@@ -93,6 +93,7 @@ Nefertiti's burial has not been identified. It is simply not behind that wall, a
       ['احتفظ هوارد كارتر بقطع من المقبرة', 3, 'تشير إلى ذلك رسالة من عام 1934 وإعادة المتروبوليتان 19 قطعة.', 2635, 'gardiner'],
     ],
   },
+  fixes: [{ d: '2026-12-25', en: 'In the list of sources, Factum Foundation was marked as a museum. It is a foundation, and is now marked as an institution.', ar: 'وُصفت مؤسسة فاكتوم في قائمة المصادر بأنها متحف، وقد صُحح وصفها.' }],
   sources: {
     jama: ['study', 'Hawass Z. et al. (2010). Ancestry and pathology in King Tutankhamun’s family. JAMA 303(7).', 'https://doi.org/10.1001/jama.2010.121'],
     timmann: ['study', 'Timmann C., Meyer C. G. (2010). King Tutankhamun’s family and demise. JAMA 303(24).', 'https://doi.org/10.1001/jama.2010.822'],
@@ -112,7 +113,7 @@ Nefertiti's burial has not been identified. It is simply not behind that wall, a
     npr: ['press', 'NPR (2018). Hope for hidden chambers in King Tut’s tomb crushed by science.', 'https://www.npr.org/sections/thetwo-way/2018/05/07/609246163/hope-for-hidden-chambers-in-king-tuts-tomb-crushed-by-science'],
     griffith: ['archive', 'Griffith Institute, Oxford. Tutankhamun: anatomy of an excavation (Carter’s records).', 'http://www.griffith.ox.ac.uk/discoveringTut/'],
     carter: ['book', 'Carter H., Mace A. C. (1923). The Tomb of Tut.ankh.Amen, vol. I.', 'https://archive.org/details/tomboftutankhame01cart'],
-    factum: ['museum', 'Factum Foundation. High-resolution recording of the tomb.', 'https://highres.factum-arte.org/Tutankhamun/'],
+    factum: ['agency', 'Factum Foundation. High-resolution recording of the tomb.', 'https://highres.factum-arte.org/Tutankhamun/'],
     ng16: ['press', 'National Geographic (2016). On the second radar survey of the tomb.', 'https://www.nationalgeographic.com/history/article/160509-king-tut-tomb-chambers-radar-archaeology'],
     stela: ['archive', 'Amarna letter EA 22, inventory of gifts from Tushratta (CDLI).', 'https://cdli.earth/artifacts/271213'],
   },

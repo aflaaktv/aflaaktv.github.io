@@ -65,9 +65,9 @@ Between a prediction and a product stand synthesis, scale, cost and safety. That
   },
   sources: {
     gnome: ['study', 'Merchant A. et al. (2023). Scaling deep learning for materials discovery. Nature.', 'https://www.nature.com/articles/s41586-023-06735-9'],
-    deepmind: ['agency', 'Google DeepMind (2023). Millions of new materials discovered with deep learning.', 'https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/'],
+    deepmind: ['firm', 'Google DeepMind (2023). Millions of new materials discovered with deep learning.', 'https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/'],
     mattergen: ['study', 'Zeni C. et al. (2025). A generative model for inorganic materials design. Nature.', 'https://www.nature.com/articles/s41586-025-08628-5'],
-    msr: ['agency', 'Microsoft Research (2025). MatterGen: a new paradigm of materials design with generative AI.', 'https://www.microsoft.com/en-us/research/blog/mattergen-a-new-paradigm-of-materials-design-with-generative-ai/'],
+    msr: ['firm', 'Microsoft Research (2025). MatterGen: a new paradigm of materials design with generative AI.', 'https://www.microsoft.com/en-us/research/blog/mattergen-a-new-paradigm-of-materials-design-with-generative-ai/'],
     alab: ['study', 'Szymanski N. J. et al. (2023). An autonomous laboratory for the accelerated synthesis of novel materials. Nature.', 'https://www.nature.com/articles/s41586-023-06734-w'],
     correction: ['study', 'Author correction to Szymanski et al. (PubMed Central).', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12872444/'],
   },

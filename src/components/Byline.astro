@@ -1,0 +1,7 @@
+---
+// Who wrote a page and when. The dates come from the content files: `written` is the day the article went online, `updated` the day its text or sources were last checked and changed.
+import { date } from '../data/ui.js';
+const { lang, written, updated } = Astro.props;
+const T = { en: ['AFLAAK Team', 'Published', 'Last reviewed'], ar: ['فريق أفلاك', 'نُشرت في', 'آخر مراجعة'] }[lang];
+---
+<p class="byline"><b>{T[0]}</b><span>{T[1]} <time datetime={written}>{date(lang, written)}</time></span><span>{T[2]} <time datetime={updated}>{date(lang, updated)}</time></span></p>

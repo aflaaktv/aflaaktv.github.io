@@ -37,6 +37,6 @@ It does not count new batteries or faster chips. A stable crystal may be brittle
   },
   sources: {
     gnome: ['study', 'Merchant A. et al. (2023). Scaling deep learning for materials discovery. Nature.', 'https://www.nature.com/articles/s41586-023-06735-9'],
-    deepmind: ['agency', 'Google DeepMind (2023). Millions of new materials discovered with deep learning.', 'https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/'],
+    deepmind: ['firm', 'Google DeepMind (2023). Millions of new materials discovered with deep learning.', 'https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/'],
   },
 };

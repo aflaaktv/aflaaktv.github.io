@@ -1,5 +1,5 @@
 export default {
-  id: 'i-GwtPlFvLw', slug: 'roman-dodecahedron', code: 'dodecahedron', kind: 'short', topic: 'arch', date: '2026-12-17', dur: 55, year: 200, place: [53.1167, -0.6667],
+  id: 'i-GwtPlFvLw', slug: 'roman-dodecahedron', code: 'dodecahedron', kind: 'short', topic: 'arch', date: '2026-12-17', updated: '2026-12-25', dur: 55, year: 200, place: [53.1167, -0.6667],
   shape: '50,28,2 71,43,2 63,68,2 37,68,2 29,43,2 50,6,1 77,13,1 92,36,1 92,64,1 77,87,1 50,94,1 23,87,1 8,64,1 8,36,1 23,13,1 50,50,0|0-1 1-2 2-3 3-4 4-0 5-6 6-7 7-8 8-9 9-10 10-11 11-12 12-13 13-14 14-5 0-5 1-7 2-9 3-11 4-13',
   en: {
     title: 'What was the Roman dodecahedron for?',
@@ -41,8 +41,9 @@ The group that found the Norton Disney piece thinks of ritual or religion, and s
       ['كان للمجسم الروماني استخدام طقسي', 2, 'فكرة عمل لدى المنقبين بلا دليل مباشر.', null, 'npr'],
     ],
   },
+  fixes: [{ d: '2026-12-25', en: 'In the list of sources, Wikipedia was marked as a report. It is now marked as an encyclopedia.', ar: 'وُصفت ويكيبيديا في قائمة المصادر بأنها تقرير، وهي موسوعة، وقد صُحح وصفها.' }],
   sources: {
     npr: ['press', 'NPR (24 January 2024). Amateur archaeologists uncover a mysterious ancient Roman artifact in England.', 'https://www.npr.org/2024/01/24/1226575715/archaeologists-roman-empire-dodecahedron-england'],
-    wiki: ['press', 'Wikipedia. Roman dodecahedron, with references to Guggenberger (2013) and Hill (1994).', 'https://en.wikipedia.org/wiki/Roman_dodecahedron'],
+    wiki: ['ref', 'Wikipedia. Roman dodecahedron, with references to Guggenberger (2013) and Hill (1994).', 'https://en.wikipedia.org/wiki/Roman_dodecahedron'],
   },
 };

@@ -1,5 +1,5 @@
 export default {
-  slug: 'saqqara-khaemwaset-sarcophagi', date: '2026-12-24', event: '2026-12-21', topic: 'egypt', year: -1250, place: [29.84, 31.22],
+  slug: 'saqqara-khaemwaset-sarcophagi', date: '2026-12-24', updated: '2026-12-25', event: '2026-12-21', topic: 'egypt', year: -1250, place: [29.84, 31.22],
   shape: '30,8,1 70,8,1 70,40,0 30,40,0 40,40,1 60,40,1 60,56,0 40,56,0 6,60,2 46,60,2 46,80,2 6,80,2 54,60,2 94,60,2 94,80,2 54,80,2 26,70,3 74,70,3|0-4 1-5 4-7 5-6 7-6 8-9 9-10 10-11 11-8 12-13 13-14 14-15 15-12',
   en: {
     title: 'Three granite sarcophagi at Saqqara carry the names of a queen and a prince of Ramses II',
@@ -43,8 +43,9 @@ So the find is real, large and rare. The name on the last door still needs a sec
     known: ['ثلاثة توابيت جرانيتية من الأسرة التاسعة عشرة في بئر واحدة', 'أحدها منقوش باسم الملكة إيزيت نفرت', 'عُثر على حجرة واحدة مغلقة'],
     unknown: ['هل دُفن خع إم واست هناك أصلًا', 'لمن التابوت المجاور للملكة', 'هل في داخلها رفات'],
   },
+  fixes: [{ d: '2026-12-25', en: 'In the list of sources, Ahram Online was marked as an institution. It is a news site, and is now marked as press.', ar: 'وُصفت أهرام أونلاين في قائمة المصادر بأنها مؤسسة، وهي موقع إخباري، وقد صُحح وصفها.' }],
   sources: {
-    ahram: ['agency', 'Ahram Online (21 December 2026). Report of the announcement by the Ministry of Tourism and Antiquities, with statements by Sherif Fathy and Hesham El-Leithy.', 'https://english.ahram.org.eg/News/586390.aspx'],
+    ahram: ['press', 'Ahram Online (21 December 2026). Report of the announcement by the Ministry of Tourism and Antiquities, with statements by Sherif Fathy and Hesham El-Leithy.', 'https://english.ahram.org.eg/News/586390.aspx'],
     streets: ['press', 'Egyptian Streets (24 December 2026). Three sarcophagi linked to Ramses II’s wife and son unearthed in Saqqara.', 'https://egyptianstreets.com/2026/12/24/three-sarcophagi-ramses-ii-wife-son-khaemwaset-saqqara/'],
   },
 };

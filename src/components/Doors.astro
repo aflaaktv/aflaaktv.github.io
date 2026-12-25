@@ -1,0 +1,9 @@
+---
+// Three ways in: a photo and a name for each path.
+import Photo from './Photo.astro';
+import { paths } from '../data/paths.js';
+import { href } from '../data/langs.js';
+import { credit } from '../data/pictures.js';
+const { lang, not } = Astro.props;
+---
+<nav class="doors" aria-label={{ ar: 'ابدأ من هنا', en: 'Start here' }[lang] ?? 'AFLAAK'}>{paths.filter((p) => p.slug !== not).map((p) => <a href={href(lang, `topics/${p.slug}/`)} style={`--c:${credit(p.pic).c}`}><Photo name={p.pic} alt="" sizes="(max-width:860px) 100vw, 34vw" /><h2>{p.name(lang)}</h2></a>)}</nav>

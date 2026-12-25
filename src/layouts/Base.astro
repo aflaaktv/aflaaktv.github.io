@@ -15,7 +15,7 @@ import laText from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin
 import cyHead from '@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-cyrillic-wght-normal.woff2?url';
 import cyText from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-cyrillic-wght-normal.woff2?url';
 const fonts = { arabic: [arHead, arText], latin: Astro.props.lang === 'vi' ? [laText] : [laHead, laText], cyrillic: [cyHead, cyText] };
-const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code), image = `${site}/photo/og-share.jpg`, ld = [], type = 'website', noindex = false, tone = '', video, published, seo = alts } = Astro.props;
+const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code), image = `${site}/photo/og-share.jpg`, ld = [], type = 'website', noindex = false, tone = '', video, published, modified, seo = alts } = Astro.props;
 const to = path === "404/" ? "" : path;
 const L = byCode[lang], u = ui[lang], home = path === '' && !noindex;
 const nav = [['films/', u.films], ['news/', u.news], ...(articles.length ? [['articles/', u.articles]] : []), ['sky/', u.sky], ['map/', u.map]];
@@ -40,7 +40,7 @@ const canon = abs(lang, to);
   <meta property="og:site_name" content="AFLAAK" /><meta property="og:type" content={type} />
   <meta property="og:title" content={title} /><meta property="og:description" content={desc.slice(0, 200)} />
   <meta property="og:url" content={canon} /><meta property="og:image" content={image} /><meta property="og:locale" content={lang.replace('-', '_')} />
-  {published && <meta property="article:published_time" content={published} />}
+  {published && <meta property="article:published_time" content={published} />}{modified && <meta property="article:modified_time" content={modified} />}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="color-scheme" content="light dark" /><meta name="theme-color" content="#0c0a09" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="apple-touch-icon" href="/media/logo.png" /><link rel="manifest" href="/manifest.webmanifest" />

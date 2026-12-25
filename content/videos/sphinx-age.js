@@ -1,5 +1,5 @@
 export default {
-  id: 'y-wSgkiMtnU', slug: 'sphinx-age', code: 'sphinx', kind: 'film', topic: 'egypt', date: '2026-12-12', dur: 1363, year: -2500, place: [29.9753, 31.1376],
+  id: 'y-wSgkiMtnU', slug: 'sphinx-age', code: 'sphinx', kind: 'film', topic: 'egypt', date: '2026-12-12', updated: '2026-12-25', dur: 1363, year: -2500, place: [29.9753, 31.1376],
   shape: '97,80,2 70,79,0 67,60,1 72,45,1 76,34,2 73,21,1 60,14,3 47,25,1 43,50,1 28,46,0 9,52,2 3,74,1 12,81,1 44,81,0 69,31,2|0-1 1-2 2-3 3-4 4-5 5-6 6-7 7-8 8-9 9-10 10-11 11-12 12-13 13-1 8-2 4-14',
   en: {
     title: 'Is the Sphinx older than Egypt?',
@@ -87,11 +87,12 @@ Five theories, and none of them brings an object, a layer or a text from an earl
       ['كان رأس أبي الهول رأس أسد', 1, 'صغر الرأس لافت، لكن لا أحد أظهر آثار إعادة نحت.', 964, 'aera'],
     ],
   },
+  fixes: [{ d: '2026-12-25', en: 'In the list of sources, essays by specialists were marked as studies. They now have a label of their own.', ar: 'وُصفت مقالات لمختصين في قائمة المصادر بأنها دراسات، وصار لها الآن وصف خاص بها.' }],
   sources: {
     aera: ['agency', 'Ancient Egypt Research Associates. Who built the Sphinx?', 'https://aeraweb.org/projects/who-built-the-sphinx/'],
     smith: ['press', 'Hadingham E. (2010). Uncovering secrets of the Sphinx. Smithsonian Magazine.', 'https://www.smithsonianmag.com/history/uncovering-secrets-of-the-sphinx-5053442/'],
     dobecki: ['study', 'Dobecki T. L., Schoch R. M. (1992). Seismic investigations in the vicinity of the Great Sphinx of Giza, Egypt. Geoarchaeology 7(6).', 'https://doi.org/10.1002/gea.3340070603'],
-    harrell: ['study', 'Harrell J. A. Comments on the geological evidence for the Sphinx’s age. Hall of Maat.', 'https://hallofmaat.com/?p=435'],
-    krupp: ['study', 'Krupp E. C. Pyramid marketing schemes. Hall of Maat (from Sky & Telescope).', 'https://www.hallofmaat.com/orioncorrelation/pyramid-marketing-schemes'],
+    harrell: ['expert', 'Harrell J. A. Comments on the geological evidence for the Sphinx’s age. Hall of Maat.', 'https://hallofmaat.com/?p=435'],
+    krupp: ['expert', 'Krupp E. C. Pyramid marketing schemes. Hall of Maat (from Sky & Telescope).', 'https://www.hallofmaat.com/orioncorrelation/pyramid-marketing-schemes'],
   },
 };
