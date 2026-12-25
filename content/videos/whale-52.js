@@ -14,7 +14,7 @@ Bill Watkins and his colleagues at the Woods Hole Oceanographic Institution foll
 
 In 2010 instruments off California recorded calls of the same pattern on sensors far apart. John Hildebrand of the Scripps Institution of Oceanography said that this suggests more than one animal [smith]. It may be a hybrid of a blue and a fin whale. If so, there could be others.
 
-And lonely? The biologist Christopher Clark points out that blue, fin and humpback whales can very likely hear it. It is odd, he says, not deaf [smith]. The sadness of the story is ours. The whale has only told us its pitch.`,
+And lonely? The biologist Christopher Clark points out that blue, fin and humpback whales can very likely hear it. They are not deaf, he says, and this one is just odd [smith]. The sadness of the story is ours. The whale has only told us its pitch.`,
     claims: [
       ['A whale calls at 52 hertz', 4, 'It was recorded over many years and published in 2004.', null, 'watkins'],
       ['Other whales cannot hear the 52-hertz whale', 1, 'Specialists think that they can.', null, 'smith'],
@@ -34,13 +34,14 @@ And lonely? The biologist Christopher Clark points out that blue, fin and humpba
 
 في 2010 سجّلت أجهزة قبالة كاليفورنيا نداءات بالنمط نفسه على حساسات متباعدة. قال جون هيلدبراند من معهد سكريبس لعلوم المحيطات إن هذا يوحي بأكثر من حيوان واحد [smith]. ربما كان هجينًا من حوت أزرق وحوت زعنفي، وإن صح ذلك فقد يوجد غيره.
 
-وهل هو وحيد؟ يلفت عالم الأحياء كريستوفر كلارك إلى أن الحيتان الزرقاء والزعنفية والحدباء تسمعه على الأرجح. إنه غريب، كما يقول، لا أصم [smith]. الحزن في القصة حزننا نحن. أما الحوت فلم يخبرنا إلا بطبقة صوته.`,
+وهل هو وحيد؟ يلفت عالم الأحياء كريستوفر كلارك إلى أن الحيتان الزرقاء والزعنفية والحدباء تسمعه على الأرجح. فهي ليست صمّاء، كما يقول، وهذا الحوت غريب فقط [smith]. الحزن في القصة حزننا نحن. أما الحوت فلم يخبرنا إلا بطبقة صوته.`,
     claims: [
       ['ينادي حوت عند 52 هرتز', 4, 'سُجل على مدى سنوات ونُشر عام 2004.', null, 'watkins'],
       ['لا تستطيع الحيتان الأخرى سماع حوت 52 هرتز', 1, 'يرى المختصون أنها تستطيع.', null, 'smith'],
       ['يوجد أكثر من حوت واحد عند 52 هرتز', 2, 'توحي بذلك تسجيلات 2010، ولم يُشاهد أي حيوان.', null, 'smith'],
     ],
   },
+  fixes: [{ d: '2026-12-25', en: 'We wrote that, according to Christopher Clark, the whale is not deaf. He said this of the other whales, which can hear it.', ar: 'كتبنا أن كريستوفر كلارك قال عن هذا الحوت إنه ليس أصم. وهو قال ذلك عن الحيتان الأخرى التي تستطيع سماعه.' }],
   sources: {
     watkins: ['study', 'Watkins W. A. et al. (2004). Twelve years of tracking 52-Hz whale calls from a unique source in the North Pacific. Deep Sea Research Part I.', 'https://doi.org/10.1016/j.dsr.2004.08.006'],
     whoi: ['agency', 'Woods Hole Oceanographic Institution, Oceanus. A lone voice crying in the watery wilderness.', 'https://www.whoi.edu/oceanus/feature/a-lone-voice-crying-in-the-watery-wilderness/'],

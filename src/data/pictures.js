@@ -42,7 +42,7 @@ const cap = {
   orion: ['The Orion Nebula as the Hubble telescope saw it', 'سديم الجبار كما رآه تلسكوب هابل'], dexter: ['Dexter’s mansion and its statues in Newburyport, in a 19th-century print', 'قصر دكستر وتماثيله في نيوبريبورت، في طبعة من القرن التاسع عشر'],
   wombat: ['A common wombat on Maria Island, Tasmania', 'ومبات شائع في جزيرة ماريا، تسمانيا'], wombat2: ['A young wombat on Maria Island, Tasmania', 'صغير ومبات في جزيرة ماريا، تسمانيا'],
   whale: ['A humpback whale. Nobody has ever photographed the 52-hertz whale.', 'حوت أحدب. ولم يصوّر أحد حوت الـ52 هرتز قط.'], whale2: ['A humpback whale leaping from the water', 'حوت أحدب يقفز من الماء'],
-  papyrus: ['The Edwin Smith medical papyrus. It is not Merer’s diary, but it shows the same kind of quick handwriting in black and red ink.', 'بردية إدوين سميث الطبية. ليست يوميات ميرر، لكنها تُظهر الكتابة السريعة نفسها بالحبر الأسود والأحمر.'],
+  papyrus: ['The Edwin Smith medical papyrus. It is not Merer’s diary, but it shows the same kind of quick handwriting in black and red ink.', 'بردية إدوين سميث الطبية. ليست يوميات مرر، لكنها تُظهر الكتابة السريعة نفسها بالحبر الأسود والأحمر.'],
   felucca: ['Sailing boats on the Nile at sunset', 'مراكب شراعية على النيل عند الغروب'],
   saqqara: ['The Step Pyramid of Djoser at Saqqara', 'هرم زوسر المدرّج في سقارة'], planet: ['An artist’s impression of another planet, 29 Cygni b', 'تصوّر فني لكوكب آخر هو 29 Cygni b'],
   incense: ['Incense today. The habit is far older than writing.', 'البخور اليوم. وهي عادة أقدم من الكتابة بكثير.'], desert: ['Sandstone country near AlUla, Saudi Arabia', 'جبال الحجر الرملي قرب العُلا، السعودية'],
