@@ -1,0 +1,43 @@
+# 77468bc02b
+T Kas Lihavõttesaare kujud kõndisid?
+D Saareelanikud on seda alati öelnud. Kaheksateist inimest kolme köiega näitasid, kuidas see võis käia.
+C Mitmetonnise moai saab köitega kõndima panna | Seda tehti 2012. aastal 4,35-tonnise koopia ja 18 inimesega.
+C Rapa Nui elanikud viisid moaid kohale neid kõnnitades | Alus, kalle ja teed sobivad sellega. Osa arheolooge ei nõustu.
+===
+Rapa Nui moaid raiuti vulkaani juures ja püstitati kilomeetrite kaugusel, saarel, kus ei olnud rattaid ega suuri loomi. Kui küsid, kuidas nad liikusid, on saare pärimusel lühike vastus: nad kõndisid [wiki].
+
+## Probleem
+
+Saarel on ligi tuhat kuju [nature]. Peaaegu kõik raiuti ühe kivimurru, Rano Raraku pehmest vulkaanilisest kivist. Keskmine kuju on umbes 4 meetrit kõrge ja kaalub ligikaudu 12,5 tonni. Suurim, mis kunagi platvormile püstitati, kaalub umbes 82 tonni [wiki].
+
+Kaua kujutasid uurijad neid ette lamamas, kelkudel veetuna või palkidel veeretatuna. Kirjanik Jared Diamond ehitas sellele pildile hoiatuse: saareelanikud raiusid kujude liigutamiseks oma puud maha ja nende ühiskond varises kokku [nature].
+
+## Katse
+
+2012. aastal proovis Carl Lipo ja Terry Hunti juhitud rühm teist viisi. Nad valmistasid 4,35-tonnise betoonkoopia ühe kindla kuju järgi, mis lebab iidse tee ääres, sama kaldega ettepoole [lipo25]. Nad seadsid selle püsti ja sidusid külge kolm köit. Kummalgi küljel tõmbas vaheldumisi neli inimest ja kümme hoidsid tagumist köit.
+
+Kohe see ei õnnestunud. Mitu korda kukkus see neil ümber. Siis hakkas kuju kiikuma, astus edasi ja läbis 40 minutiga 100 meetrit [lipo25].
+
+Nad ei olnud esimesed. 1986. aastal olid Tšehhi insener Pavel Pavel ja Thor Heyerdahl kiigutanud samal viisil kahte päris moaid 8 ja 16 inimesega. Nad jätsid pooleli, sest alused said kahjustada [nova].
+
+## Mida näitavad vanad teed
+
+2025. aastal avaldasid Lipo ja Hunt uuringu, mis hõlmab 962 moaid. Võtmerühm on 62 kuju, mis ei jõudnudki kohale ja lebavad ikka veel vanade teede ääres [lipo25].
+
+- **Alus:** see on lai, umbes sama lai kui õlad. Platvormidel seisvate kujude alust raiuti hiljem väiksemaks.
+- **Kalle:** need on umbes 6 kuni 15 kraadi ette kaldu, nii et üksi ei saanud need seista, aga kiikusid hästi.
+- **Silmad:** ühelgi 62-st ei ole välja raiutud silmakoopaid. Need tehti teekonna lõpus.
+- **Kukkumised:** näoli lebavaid kujusid leidub sagedamini allamäge lõikudel ja selili lebavaid sagedamini ülesmäge lõikudel.
+- **Teed:** need on umbes 4,5 meetrit laiad ja kergelt nõgusad, mis annaks kiikuvale kujule tuge.
+
+## Mida ütlevad kriitikud
+
+Jo Anne Van Tilburg, kes juhib projekti Easter Island Statue Project, nimetas 2012. aasta katset „trikiks, mitte eksperimendiks“. Ta ütleb, et koopia on vale kujuga ja et tema enda rühm on näidanud, et kujusid saab liigutada lamavas asendis, palkidel [nature]. Arheoloog Nicolas Cauwe tõlgendab ümberkukkunud kujusid teisiti. Tema meelest pragunesid paljud maas lebades ja mõned olid teede ääres seisnud aastakümneid [star].
+
+Lipo ja Hunt vastavad oma artiklis igale punktile. Nad ütlevad, et koopia järgib mõõdetud kuju ja et murenemisjäljed järgivad kivi kihte [lipo25]. Teine pool ei ole veendunud.
+
+## Mis on lahtine
+
+Suurimad kujud kaaluvad koopiast mitu korda rohkem. Nende puhul toetuvad autorid arvutustele: 15 kuni 60 inimest liikumise alustamiseks ja vähem selle hoidmiseks [lipo25]. Keegi ei ole nii suurt kuju kõndima pannud. Üheksa pikimat kuju teede ääres, igaüks üle 8 meetri, lebavad kõik kuni umbes 4,3 kilomeetri kaugusel kivimurrust. Autorid näevad selles märki, et sellised hiiglased jäid sageli poolele teele [lipo25].
+
+Van Tilburg võtab ettevaatuse kokku ühe lausega: see, et midagi sai teha, ei tähenda, et seda tehti [star]. Katse näitab, et kõndimine on võimalik väheste inimestega. Teed ja alused teevad selle tõenäoliseks. Ja saareelanikud ütlesid seda enne, kui keegi midagi mõõtis.

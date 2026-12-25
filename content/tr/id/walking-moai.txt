@@ -1,0 +1,43 @@
+# 77468bc02b
+T Apakah patung-patung Pulau Paskah berjalan?
+D Penduduk pulau selalu berkata begitu. Delapan belas orang dengan tiga tali menunjukkan bagaimana hal itu mungkin terjadi.
+C Moai seberat beberapa ton bisa dibuat berjalan dengan tali | Itu dilakukan pada 2012 dengan replika 4,35 ton dan 18 orang.
+C Orang Rapa Nui membawa moai ke tempatnya dengan membuatnya berjalan | Alas, kemiringan, dan jalannya cocok. Sebagian arkeolog tidak setuju.
+===
+Moai Rapa Nui dipahat di dekat gunung api dan didirikan berkilo-kilometer jauhnya, di pulau tanpa roda dan tanpa hewan besar. Bagaimana patung-patung itu sampai ke sana? Tradisi pulau punya jawaban singkat: mereka berjalan [wiki].
+
+## Masalahnya
+
+Ada hampir seribu patung di pulau itu [nature]. Hampir semuanya dipotong dari batu vulkanik lunak di satu tambang batu, Rano Raraku. Patung rata-rata tingginya sekitar 4 meter dan beratnya sekitar 12,5 ton. Yang terbesar yang pernah didirikan di atas pelataran beratnya sekitar 82 [wiki].
+
+Lama sekali para ahli membayangkannya terbaring, diseret dengan kereta luncur atau digelindingkan di atas batang kayu. Penulis Jared Diamond membangun sebuah peringatan di atas gambaran itu: penduduk menebang pohon untuk memindahkan patung, dan masyarakatnya runtuh [nature].
+
+## Percobaannya
+
+Pada 2012 sebuah tim yang dipimpin Carl Lipo dan Terry Hunt mencoba cara yang lain. Mereka membuat replika beton seberat 4,35 ton menurut bentuk satu patung tertentu yang tergeletak di tepi jalan kuno, dengan kemiringan ke depan yang sama [lipo25]. Mereka menegakkannya dan mengikatkan tiga tali. Empat orang menarik bergantian di tiap sisi, dan sepuluh orang menahan tali di belakang.
+
+Tidak langsung berhasil. Beberapa kali mereka menjatuhkannya. Lalu patung itu mulai bergoyang, melangkah maju, dan menempuh 100 meter dalam 40 menit [lipo25].
+
+Mereka bukan yang pertama. Pada 1986 insinyur Ceko Pavel Pavel dan Thor Heyerdahl telah menggoyangkan dua moai asli dengan cara ini, dengan 8 dan 16 orang. Mereka berhenti karena alasnya mulai rusak [nova].
+
+## Apa yang ditunjukkan jalan-jalan kuno
+
+Pada 2025 Lipo dan Hunt menerbitkan penelitian yang mencakup 962 moai. Kelompok kuncinya adalah 62 patung yang tak pernah sampai dan masih tergeletak di sepanjang jalan kuno [lipo25].
+
+- **Alas:** lebar, kira-kira selebar bahu. Alas patung yang berdiri di pelataran dipangkas kemudian.
+- **Kemiringan:** condong ke depan sekitar 6 sampai 15 derajat, sehingga tidak bisa berdiri sendiri tetapi akan bergoyang dengan baik.
+- **Mata:** tak satu pun dari 62 patung itu memiliki rongga mata yang dipahat. Rongga mata dibuat di akhir perjalanan.
+- **Jatuhnya:** patung yang tertelungkup lebih sering ditemukan di jalan menurun, dan patung yang telentang lebih sering di jalan menanjak.
+- **Jalan:** lebarnya sekitar 4,5 meter dan agak cekung, yang akan menstabilkan patung yang bergoyang.
+
+## Apa kata para pengkritik
+
+Jo Anne Van Tilburg, yang memimpin Easter Island Statue Project, menyebut percobaan 2012 itu “aksi pertunjukan, bukan eksperimen”. Ia mengatakan bahwa bentuk replikanya salah dan bahwa timnya sendiri telah menunjukkan patung bisa dipindahkan dalam keadaan terbaring, di atas batang kayu [nature]. Arkeolog Nicolas Cauwe membaca patung-patung yang jatuh dengan cara lain. Menurutnya banyak yang retak ketika sudah tergeletak di tanah, dan sebagian telah berdiri di tepi jalan selama puluhan tahun [star].
+
+Lipo dan Hunt menjawab setiap pokok dalam makalah mereka. Mereka mengatakan bahwa replika itu mengikuti patung yang telah diukur, dan bahwa bekas pelapukan mengikuti lapisan-lapisan batunya [lipo25]. Pihak lain belum teryakinkan.
+
+## Yang belum tuntas
+
+Patung-patung terbesar beratnya berkali-kali lipat replika itu. Untuk patung-patung itu para penulis mengandalkan perhitungan: antara 15 dan 60 orang untuk memulai gerakan, dan lebih sedikit untuk menjaganya [lipo25]. Belum ada yang membuat patung sebesar itu berjalan. Sembilan patung terpanjang di tepi jalan, masing-masing lebih dari 8 meter, semuanya tergeletak dalam jarak sekitar 4,3 kilometer dari tambang batu. Para penulis menganggapnya tanda bahwa raksasa seperti itu sering gagal di perjalanan [lipo25].
+
+Van Tilburg merangkum kehati-hatian itu dalam satu kalimat: sesuatu yang bisa dilakukan belum tentu memang dilakukan [star]. Percobaan itu menunjukkan bahwa berjalan mungkin dilakukan dengan sedikit orang. Jalan dan alasnya membuat hal itu besar kemungkinannya. Dan penduduk pulau sudah mengatakannya sebelum ada yang mengukur apa pun.

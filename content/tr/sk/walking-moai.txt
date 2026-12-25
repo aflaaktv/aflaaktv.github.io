@@ -1,0 +1,43 @@
+# 77468bc02b
+T Kráčali sochy z Veľkonočného ostrova?
+D Ostrovania to vždy hovorili. Osemnásť ľudí s tromi lanami ukázalo, ako to mohlo fungovať.
+C Niekoľkotonovú sochu moai možno lanami prinútiť kráčať | Podarilo sa to v roku 2012 s replikou s hmotnosťou 4,35 tony a 18 ľuďmi.
+C Obyvatelia Rapa Nui dostali moai na miesto kráčaním | Základňa, sklon a cesty tomu zodpovedajú. Niektorí archeológovia nesúhlasia.
+===
+Sochy moai z Rapa Nui vytesali pri sopke a postavili o kilometre ďalej, na ostrove bez kolies a veľkých zvierat. Ak sa spýtate, ako cestovali, ostrovná tradícia má krátku odpoveď: kráčali [wiki].
+
+## Problém
+
+Na ostrove je takmer tisíc sôch [nature]. Takmer všetky vytesali z mäkkého sopečného kameňa v jedinom lome, Rano Raraku. Priemerná socha je vysoká asi 4 metre a váži okolo 12,5 tony. Najväčšia, akú kedy postavili na plošinu, váži asi 82 ton [wiki].
+
+Bádatelia si ich dlho predstavovali poležiačky, ako ich ťahajú na saniach alebo kotúľajú na kmeňoch. Spisovateľ Jared Diamond postavil na tomto obraze varovanie: ostrovania vyrúbali stromy, aby presúvali sochy, a ich spoločnosť sa zrútila [nature].
+
+## Pokus
+
+V roku 2012 skúsil tím Carla Lipa a Terryho Hunta inú cestu. Postavil betónovú repliku s hmotnosťou 4,35 tony podľa jednej konkrétnej sochy, ktorá leží pri dávnej ceste, s rovnakým sklonom dopredu [lipo25]. Vztýčili ju a priviazali k nej tri laná. Na každej strane striedavo ťahali štyria ľudia a desiati držali lano vzadu.
+
+Nepodarilo sa to hneď. Niekoľko ráz im spadla. Potom sa socha rozkývala, vykročila dopredu a za 40 minút prešla 100 metrov [lipo25].
+
+Neboli prví. V roku 1986 rozkývali český inžinier Pavel Pavel a Thor Heyerdahl týmto spôsobom dve skutočné moai s 8 a 16 ľuďmi. Prestali, lebo sa poškodzovali základne [nova].
+
+## Čo ukazujú staré cesty
+
+V roku 2025 uverejnili Lipo a Hunt štúdiu, ktorá zahŕňa 962 moai. Kľúčovou skupinou je 62 sôch, ktoré nikdy nedošli a dodnes ležia pri starých cestách [lipo25].
+
+- **Základňa:** je široká, približne ako ramená. Sochám na plošinách ju neskôr otesali.
+- **Sklon:** nakláňajú sa dopredu asi o 6 až 15 stupňov, takže nemohli stáť samy, ale dobre by sa kývali.
+- **Oči:** ani jedna zo 62 nemá vytesané očné jamky. Tie prišli na rad až na konci cesty.
+- **Pády:** sochy ležiace na tvári sa častejšie nachádzajú na úsekoch z kopca, sochy na chrbte častejšie na úsekoch do kopca.
+- **Cesty:** sú široké asi 4,5 metra a mierne vyhĺbené, čo by kývajúcu sa sochu stabilizovalo.
+
+## Čo hovoria kritici
+
+Jo Anne Van Tilburgová, ktorá vedie Easter Island Statue Project, nazvala skúšku z roku 2012 „kúskom, a nie experimentom“. Hovorí, že replika má nesprávny tvar a že jej vlastný tím ukázal, že sochy sa dajú premiestňovať poležiačky, na kmeňoch [nature]. Archeológ Nicolas Cauwe číta spadnuté sochy inak. Podľa neho mnohé popraskali, keď ležali na zemi, a niektoré stáli pri cestách celé desaťročia [star].
+
+Lipo a Hunt odpovedajú vo svojej práci na každý bod. Hovoria, že replika kopíruje odmeranú sochu a že stopy zvetrávania sledujú vrstvy v kameni [lipo25]. Druhú stranu to nepresvedčilo.
+
+## Čo nie je vyriešené
+
+Najväčšie sochy vážia mnohonásobne viac než replika. Pri nich sa autori opierajú o výpočet: 15 až 60 ľudí na rozbehnutie pohybu a menej na jeho udržanie [lipo25]. Nikto ešte sochu takej veľkosti neprinútil kráčať. Deväť najdlhších sôch pri cestách, každá dlhšia než 8 metrov, leží najviac asi 4,3 kilometra od lomu. Autori v tom vidia znak, že takéto obry často zlyhali cestou [lipo25].
+
+Van Tilburgová zhŕňa opatrnosť do jednej vety: to, že sa niečo dalo urobiť, ešte neznamená, že sa to urobilo [star]. Pokus ukazuje, že kráčanie je možné s malým počtom ľudí. Cesty a základne ho robia pravdepodobným. A ostrovania to povedali skôr, než niekto čokoľvek zmeral.

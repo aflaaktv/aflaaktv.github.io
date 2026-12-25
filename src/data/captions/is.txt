@@ -36,7 +36,7 @@ moai|Stytturnar við Ahu Tongariki á Páskaeyju
 moai2|Styttur sem urðu eftir í hlíð grjótnámunnar, Rano Raraku
 dodeca|Tólfflötungur úr bronsi
 dodeca2|Tólfflötungurinn frá Aventicum í núverandi Sviss
-whale|Hnúfubakur. Enginn hefur nokkurn tíma ljósmyndað 52 herta hvalinn.
+whale|Hnúfubakur. Enginn hefur nokkurn tíma ljósmyndað 52-hertsa hvalinn.
 whale2|Hnúfubakur stekkur upp úr sjónum
 milky|Undir Vetrarbrautinni á tíma Persíta
 scribe|Sitjandi skrifarinn, máluð kalksteinsstytta frá Sakkara, meira en 4.500 ára gömul. Louvre-safnið

@@ -1,0 +1,43 @@
+# 77468bc02b
+T Adakah patung-patung Pulau Easter berjalan?
+D Penduduk pulau sentiasa berkata begitu. Lapan belas orang dengan tiga tali menunjukkan bagaimana ia mungkin berlaku.
+C Moai seberat beberapa tan boleh dibuat berjalan dengan tali | Ia dilakukan pada 2012 dengan replika 4.35 tan dan 18 orang.
+C Orang Rapa Nui membawa moai ke tempatnya dengan membuatnya berjalan | Tapak, kecondongan dan jalannya sepadan. Sesetengah ahli arkeologi tidak bersetuju.
+===
+Moai Rapa Nui diukir di tepi gunung berapi dan didirikan berkilometer jauhnya, di sebuah pulau tanpa roda dan tanpa haiwan besar. Bagaimanakah ia sampai ke sana? Tradisi pulau itu mempunyai jawapan yang ringkas: ia berjalan [wiki].
+
+## Masalahnya
+
+Terdapat hampir seribu patung di pulau itu [nature]. Hampir kesemuanya dipotong daripada batu gunung berapi yang lembut di satu kuari, Rano Raraku. Patung purata tingginya kira-kira 4 meter dan beratnya sekitar 12.5 tan. Yang terbesar pernah didirikan di atas pelantar beratnya kira-kira 82 [wiki].
+
+Sekian lama para sarjana membayangkannya terbaring, ditarik dengan kereta luncur atau digolekkan di atas batang kayu. Penulis Jared Diamond membina satu amaran di atas gambaran itu: penduduk menebang pokok untuk mengalihkan patung, dan masyarakat mereka runtuh [nature].
+
+## Percubaannya
+
+Pada 2012 sebuah pasukan yang diketuai Carl Lipo dan Terry Hunt mencuba cara yang satu lagi. Mereka membina replika konkrit seberat 4.35 tan mengikut bentuk sebuah patung tertentu yang terbaring di tepi jalan purba, dengan kecondongan ke hadapan yang sama [lipo25]. Mereka menegakkannya dan mengikat tiga tali. Empat orang menarik bergilir-gilir pada setiap sisi, dan sepuluh orang memegang tali di belakang.
+
+Ia tidak terus berjaya. Beberapa kali mereka menjatuhkannya. Kemudian patung itu mula bergoyang, melangkah ke hadapan dan bergerak sejauh 100 meter dalam 40 minit [lipo25].
+
+Mereka bukan yang pertama. Pada 1986 jurutera Czech Pavel Pavel dan Thor Heyerdahl telah menggoyangkan dua moai sebenar dengan cara ini bersama 8 dan 16 orang. Mereka berhenti kerana tapaknya mula rosak [nova].
+
+## Apa yang ditunjukkan jalan-jalan lama
+
+Pada 2025 Lipo dan Hunt menerbitkan kajian yang merangkumi 962 moai. Kumpulan utamanya ialah 62 patung yang tidak pernah sampai dan masih terbaring di sepanjang jalan purba [lipo25].
+
+- **Tapak:** lebar, kira-kira selebar bahu. Tapak patung yang berdiri di pelantar dipangkas kemudian.
+- **Kecondongan:** ia condong ke hadapan kira-kira 6 hingga 15 darjah, jadi ia tidak boleh berdiri sendiri tetapi akan bergoyang dengan baik.
+- **Mata:** tiada satu pun daripada 62 itu mempunyai rongga mata yang diukir. Rongga itu dibuat di akhir perjalanan.
+- **Kejatuhan:** patung yang tertiarap lebih kerap ditemui di jalan menurun, dan patung yang terlentang lebih kerap di jalan mendaki.
+- **Jalan:** lebarnya kira-kira 4.5 meter dan sedikit lekuk, yang akan menstabilkan patung yang bergoyang.
+
+## Apa kata pengkritik
+
+Jo Anne Van Tilburg, yang mengetuai Easter Island Statue Project, menyifatkan percubaan 2012 itu sebagai “aksi pertunjukan dan bukan eksperimen”. Beliau berkata bentuk replika itu salah dan pasukannya sendiri telah menunjukkan bahawa patung boleh dialihkan dalam keadaan terbaring, di atas batang kayu [nature]. Ahli arkeologi Nicolas Cauwe membaca patung-patung yang jatuh dengan cara lain. Baginya banyak yang retak ketika sudah terbaring di tanah, dan ada yang telah berdiri di tepi jalan selama berpuluh tahun [star].
+
+Lipo dan Hunt menjawab setiap perkara dalam kertas mereka. Mereka berkata replika itu mengikut patung yang telah diukur, dan kesan luluhawa mengikut lapisan pada batu [lipo25]. Pihak yang satu lagi belum yakin.
+
+## Apa yang belum selesai
+
+Patung-patung terbesar beratnya berkali ganda replika itu. Untuk patung-patung itu para penulis bergantung pada pengiraan: antara 15 dan 60 orang untuk memulakan gerakan, dan lebih sedikit untuk mengekalkannya [lipo25]. Belum ada sesiapa membuat patung sebesar itu berjalan. Sembilan patung terpanjang di tepi jalan, setiap satu lebih 8 meter, semuanya terbaring dalam lingkungan kira-kira 4.3 kilometer dari kuari. Para penulis menganggapnya tanda bahawa gergasi sebegitu sering gagal di pertengahan jalan [lipo25].
+
+Van Tilburg merumuskan sikap berhati-hati itu dalam satu ayat: sesuatu yang boleh dilakukan tidak bermakna ia telah dilakukan [star]. Eksperimen itu menunjukkan bahawa berjalan boleh dilakukan dengan sedikit orang. Jalan dan tapaknya menjadikannya besar kemungkinan. Dan penduduk pulau telah berkata begitu sebelum sesiapa mengukur apa-apa.
