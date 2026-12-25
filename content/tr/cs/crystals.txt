@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 krystalů a pak dalších 380 000
+D Nashromáždit první číslo trvalo desetiletí. Druhé navrhl jediný počítačový model.
+C AI nástroj GNoME našel 380 000 kandidátů na stabilní krystaly | Je to zveřejněný výsledek a data jsou otevřená.
+C 736 krystalů z GNoME už bylo potvrzeno v laboratořích | Počítá je článek v časopise Nature.
+===
+Vědci desítky let plnili databáze stabilními anorganickými krystaly. Když Google DeepMind trénoval svůj systém GNoME, měl tento společný seznam asi 48 000 položek [gnome].
+
+GNoME navrhl 2,2 milionu nových struktur a asi 380 000 označil za nejstabilnější [deepmind]. Jiné laboratoře už mezitím nezávisle vyrobily 736 z jeho stabilních struktur, aniž o předpovědích věděly. To je nejsilnější známka, že metoda funguje [gnome].
+
+## Čtěte to číslo pomalu
+
+Předpovězený krystal je adresa, ne dům. Výpočet říká, že by uspořádání atomů mělo držet pohromadě. Neříká, jak ho postavit. Každý kandidát stále potřebuje recept, pec a někoho trpělivého.
+
+Celý film sleduje další kroky: stroje, které navrhují materiály na objednávku, a robotickou laboratoř, jejíž první výsledky se musely opravit.

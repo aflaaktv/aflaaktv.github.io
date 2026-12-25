@@ -1,0 +1,15 @@
+# 84021078be
+T Che cosa significa «2,2 milioni di nuovi materiali»?
+D Il titolo è vero, ed è facile fraintenderlo. Ecco che cosa conta quel numero.
+C L'IA ha prodotto 2,2 milioni di nuovi materiali | Ha previsto delle strutture. Produrle è un passo a parte.
+C L'IA ha compiuto in un colpo solo 800 anni di scoperte di materiali | È il paragone di DeepMind stessa e dipende da come si conta.
+===
+Nel novembre 2023 un articolo su Nature descrisse GNoME, un'IA addestrata da Google DeepMind. Ha trovato 2,2 milioni di strutture cristalline che, secondo i calcoli della fisica, sono più stabili delle combinazioni note degli stessi elementi [gnome]. DeepMind lo ha paragonato a quasi 800 anni di conoscenze al ritmo precedente [deepmind].
+
+## Che cosa conta il numero
+
+Conta previsioni. La parte più promettente è un elenco di circa 380.000. Per 736 delle strutture stabili c'è una prova indipendente, perché dei laboratori le avevano prodotte [gnome].
+
+## Che cosa non conta
+
+Non conta nuove batterie né chip più veloci. Un cristallo stabile può essere fragile, velenoso, troppo costoso o semplicemente noioso. Alcuni chimici hanno anche chiesto quante delle voci siano davvero nuove e utili. L'elenco è una mappa di luoghi che vale la pena visitare. La maggior parte del viaggio è ancora davanti a noi.

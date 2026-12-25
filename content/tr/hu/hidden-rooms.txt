@@ -1,0 +1,40 @@
+# 0fcb6d7f7f
+T A rejtett termek, amelyeket visszavontak
+D Visszavontak egy híres radaros állítást a nagy piramisról. A valódi üregeket más módon találták meg.
+C Műholdas radar termeket térképezett fel a nagy piramisban | A tanulmányt 2026. augusztus 10-én visszavonták.
+C 30 méteres üreg van a nagy piramis nagy galériája fölött | Három müonos eljárás egymástól függetlenül megtalálta.
+C Tudjuk, mire szolgált a nagy piramis nagy ürege | A rendeltetése ismeretlen.
+===
+Két csapat mondta, hogy bele tud látni a nagy piramisba anélkül, hogy felnyitná. Az egyik állítást visszavonták. A másik egy folyosóhoz vezetett, amelybe azóta egy kamera is bejutott.
+
+## Az űrből jövő állítás
+
+2022 októberében a Remote Sensing folyóirat közölte Filippo Biondi és Corrado Malanga tanulmányát. Azt mondták, hogy a műholdakkal készített radarképek érzékelni tudják a piramis parányi rezgéseit. Ezekből mintegy húsz ismeretlen belső szerkezet térképét rajzolták meg [ahram].
+
+Maga a tanulmány is tartalmazott figyelmeztetést. A szerzők azt írták, hogy módszerük még nem tudja megkülönböztetni a tömör részeket az üresektől, és hogy csak helyszíni ellenőrzés erősítheti meg. Az egyik lektor is azt mondta, hogy hiányzik a bizonyíték [ahram].
+
+2025 márciusában a csapat továbbment. Egy olaszországi sajtótájékoztatón körülbelül 648 méter mély aknákról beszéltek Hafré piramisa alatt. Ez az állítás bejárta a világot. Tudományos folyóiratban nem jelent meg, és senki sem ellenőrizte függetlenül [ahram].
+
+## A visszavonás
+
+2026. augusztus 10-én a folyóirat visszavonta az első tanulmányt. Egy olvasó aggályokat vetett fel a módszereivel kapcsolatban. A szerkesztők megvizsgálták ezeket, és súlyos módszertani hibákat és statisztikai tévedéseket találtak, amelyek szerintük érvénytelenítik a következtetéseket. A szerzők nem értenek egyet [notice].
+
+Lawrence Conyers, radarral dolgozó régész mondja a kétely legegyszerűbb okát. Egy műhold radarja nem tud áthatolni egy piramis kövén, és visszahozni egy terem képét [retraction].
+
+A visszavonás egy tanulmányról szóló kijelentés. Nem mutatja azt, hogy a piramisnak nincs több titka. Azt mondja, hogy ez a módszer nem találta meg őket.
+
+## A valódi üregek
+
+Egy másik projekt müonokat használ, az égből záporozó részecskéket, amelyeket a kő részben megállít. Ahol a vártnál több érkezik belőlük, ott kevesebb kő van az útjukban.
+
+2017-ben a ScanPyramids csapata legalább 30 méter hosszú üregről számolt be a nagy galéria fölött. Ez volt az első nagyobb belső szerkezet, amelyet a tizenkilencedik század óta a piramisban találtak. Három csoport látta háromféle érzékelővel: filmekkel és szcintillátorokkal a királyné kamrájában, és gázérzékelőkkel a piramison kívül [void]. A rendeltetése ismeretlen.
+
+2023-ban a projekt megmért egy második teret, az északi oldal nagy, fordított V alakban rakott kövei mögött. Két csapat külön-külön számolta ki. Az egyik 9,06 méteres hosszt kapott, a másik 9,23-at, átfedő hibahatárokkal. A folyosó körülbelül két méter széles és két méter magas. Kevesebb mint egy méterrel a kövek mögött kezdődik [corridor].
+
+## Aztán valaki megnézte
+
+Itt válik el végleg a két történet. 2023. február 24-én a kutatók vékony kamerát toltak a folyosóba. Ott volt, és üresnek látszott [live].
+
+Hogy mire szolgált, nyitott kérdés. A tanulmány megjegyzi, hogy az építők azért raktak ilyen köveket a belső szerkezetek fölé, hogy azok ne omoljanak be. Annak sem találja jelét, hogy a folyosó a nagy üregbe vezetne, bár egy nagyon szűk kapcsolat nem zárható ki [corridor].
+
+Mindkét állítás izgalmas volt. Csak az egyiket ellenőrizték külön csapatok, külön műszerekkel, majd szemmel is. Az megállt.

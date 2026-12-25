@@ -1,0 +1,20 @@
+# 233c11715f
+T Warum macht der Wombat würfelförmige Haufen?
+D Er ist das einzige bekannte Tier, das es tut. Das Geheimnis liegt im letzten Abschnitt eines dehnbaren Darms.
+C Wombats haben einen quadratischen After | Die Form entsteht im Darm.
+C Die ungleiche Steifheit des Wombatdarms formt die Ecken der Würfel | Sektion, Dehnversuche und ein Modell stimmen überein.
+C Würfelförmiger Kot hilft Wombats beim Markieren ihres Reviers | Das ist plausibel und wird oft wiederholt, aber kaum geprüft.
+===
+Der Nacktnasenwombat ist ein rundliches, schläfriges, grasfressendes Beuteltier aus Australien. Er hinterlässt ordentliche braune Würfel. Sein Körper hat keine quadratische Öffnung, woher also kommen die Ecken?
+
+## Der letzte Abschnitt
+
+Ein Team unter Leitung von Patricia Yang und David Hu sezierte Wombats und prüfte die Darmwände. Die Würfel entstehen in den letzten 17 Prozent des Darms. Rund um den Darm sind manche Zonen etwa doppelt so dick und viermal so steif wie der Rest [yang].
+
+Steife Zonen ziehen sich schnell zusammen, weiche folgen langsam. Wiederholt sich das tausendfach, während der Inhalt austrocknet, bilden sich Ecken. Ein mathematisches Modell eines Rings mit steifen und weichen Teilen ergab dasselbe [yang].
+
+## Was noch offen ist
+
+Das Modell erklärt die Ecken. Wie die flachen Enden entstehen, ist weniger klar. Und warum überhaupt Würfel? Oft heißt es, sie rollten nicht von den Steinen, auf denen Wombats sie als Botschaften hinterlassen. Das ist eine gute Vermutung, die niemand richtig geprüft hat.
+
+Eine frühere Fassung der Arbeit gewann 2019 den Ig-Nobelpreis für Physik, der für Forschung vergeben wird, die Menschen erst zum Lachen und dann zum Nachdenken bringt.

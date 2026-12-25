@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 kristály, aztán még 380 000
+D Az első számot évtizedekig tartott összegyűjteni. A másodikat egyetlen számítógépes modell javasolta.
+C A GNoME nevű MI 380 000 stabil kristályjelöltet talált | Ez a közzétett eredmény, és az adatok nyíltak.
+C A GNoME kristályai közül 736-ot már laboratóriumban is igazoltak | A Nature-ben megjelent tanulmány számolta össze őket.
+===
+A kutatók évtizedeken át töltötték fel az adatbázisokat stabil szervetlen kristályokkal. Amikor a Google DeepMind betanította a GNoME rendszert, ezen a közös listán körülbelül 48 000 szerepelt [gnome].
+
+A GNoME 2,2 millió új szerkezetet javasolt, és mintegy 380 000-et jelölt meg a legstabilabbként [deepmind]. Más laboratóriumok ekkorra már egymástól függetlenül előállították stabil szerkezetei közül 736-ot, anélkül hogy tudtak volna a jóslatokról. Ez a legerősebb jele annak, hogy a módszer működik [gnome].
+
+## Olvassuk lassan a számot
+
+Egy megjósolt kristály cím, nem ház. A számítás azt mondja, hogy az atomoknak ez az elrendezése össze kell hogy tartson. Azt nem mondja meg, hogyan kell felépíteni. Minden jelölthöz kell még egy recept, egy kemence és valaki, akinek van türelme.
+
+A teljes film a további lépéseket követi: gépeket, amelyek rendelésre terveznek anyagokat, és egy robotlaboratóriumot, amelynek első eredményeit helyesbíteni kellett.

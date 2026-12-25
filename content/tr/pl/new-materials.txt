@@ -1,0 +1,15 @@
+# 84021078be
+T Co znaczy „2,2 miliona nowych materiałów”?
+D Nagłówek jest prawdziwy i łatwo go źle odczytać. Oto, co liczy ta liczba.
+C SI stworzyła 2,2 miliona nowych materiałów | Przewidziała struktury. Ich wytworzenie to osobny krok.
+C SI wykonała naraz 800 lat odkrywania materiałów | To porównanie samej firmy DeepMind i zależy od sposobu liczenia.
+===
+W listopadzie 2023 roku artykuł w Nature opisał GNoME, sztuczną inteligencję wyszkoloną przez Google DeepMind. Znalazła ona 2,2 miliona struktur krystalicznych, które według obliczeń fizycznych są stabilniejsze od znanych połączeń tych samych pierwiastków [gnome]. DeepMind porównał to do prawie 800 lat wiedzy w dawnym tempie [deepmind].
+
+## Co liczba liczy
+
+Liczy przewidywania. Najbardziej obiecująca część to lista około 380 000 pozycji. Dla 736 stabilnych struktur istnieje niezależny dowód, bo wytworzyły je laboratoria [gnome].
+
+## Czego nie liczy
+
+Nie liczy nowych baterii ani szybszych układów scalonych. Stabilny kryształ może być kruchy, trujący, o wiele za drogi albo po prostu nudny. Niektórzy chemicy pytali też, ile pozycji jest naprawdę nowych i użytecznych. Lista jest mapą miejsc wartych odwiedzenia. Większość podróży wciąż przed nami.

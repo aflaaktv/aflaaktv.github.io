@@ -1,0 +1,20 @@
+# 233c11715f
+T Miért kakál kockát a vombat?
+D Ez az egyetlen ismert állat, amely ilyet tesz. A titok egy nyúlékony bél utolsó szakaszában van.
+C A vombatoknak szögletes végbélnyílásuk van | Az alak a bélben jön létre.
+C A vombat belének egyenetlen merevsége adja a kockák sarkait | Boncolás, nyújtási próbák és egy modell egybevág.
+C A kocka alakú ürülék segíti a vombatokat a terület megjelölésében | Hihető, és gyakran ismétlik, de nincs jól megvizsgálva.
+===
+A csupaszorrú vombat gömbölyded, álmos, fűevő erszényes Ausztráliából. Takaros barna kockákat hagy maga után. Testén nincs szögletes nyílás, akkor honnan jönnek a sarkok?
+
+## Nézzük az utolsó szakaszt
+
+A Patricia Yang és David Hu vezette csapat vombatokat boncolt, és megvizsgálta a bélfalat. A kockák a bél utolsó 17 százalékában alakulnak ki. A bél kerülete mentén egyes zónák körülbelül kétszer olyan vastagok és négyszer olyan merevek, mint a többi [yang].
+
+A merev zónák gyorsan húzódnak össze, a puhák lassan követik őket. Ismételjük ezt több ezerszer, miközben a tartalom kiszárad, és megjelennek a sarkok. Egy merev és puha részekből álló gyűrű matematikai modellje ugyanezt adta [yang].
+
+## Ami még nyitott
+
+A modell a sarkokat megmagyarázza. Hogy a lapos végek hogyan jönnek létre, az kevésbé világos. És egyáltalán miért kockák? Elterjedt gondolat, hogy nem gurulnak le a kövekről, amelyeken a vombatok üzenetként hagyják őket. Jó sejtés, amelyet senki sem ellenőrzött rendesen.
+
+A munka egy korábbi változata nyerte a 2019-es fizikai Ig Nobel-díjat, amelyet olyan kutatásért adnak, amely előbb megnevettet, aztán elgondolkodtat.

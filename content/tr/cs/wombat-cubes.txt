@@ -1,0 +1,20 @@
+# 233c11715f
+T Proč vombat kálí kostky?
+D Je to jediné známé zvíře, které to dělá. Tajemství je v poslední části pružného střeva.
+C Vombati mají hranatý řitní otvor | Tvar vzniká uvnitř střeva.
+C Rohy kostek vytváří nestejná tuhost vombatího střeva | Shodují se pitva, tahové zkoušky i model.
+C Trus ve tvaru kostek pomáhá vombatům značkovat území | Je to věrohodné a často opakované, ale není to dobře ověřené.
+===
+Vombat obecný je kulatý, ospalý, trávu spásající vačnatec z Austrálie. Zanechává po sobě úhledné hnědé kostky. Jeho tělo nemá žádný hranatý otvor, tak odkud se berou rohy?
+
+## Podívejte se na poslední úsek
+
+Tým vedený Patricií Yangovou a Davidem Huem pitval vombaty a zkoušel stěny střeva. Kostky se tvoří v posledních 17 procentech střeva. Po obvodu střeva jsou některé zóny asi dvakrát tlustší a čtyřikrát tužší než ostatní [yang].
+
+Tuhé zóny se stahují rychle a měkké je následují pomalu. Opakujte to tisíckrát, zatímco obsah vysychá, a objeví se rohy. Matematický model prstence s tuhými a měkkými částmi dal stejný výsledek [yang].
+
+## Co je stále otevřené
+
+Model vysvětluje rohy. Jak vznikají ploché konce, je méně jasné. A proč vůbec kostky? Rozšířená představa říká, že se neskutálejí z kamenů, na nichž je vombati nechávají jako vzkazy. Je to dobrý odhad, který nikdo pořádně neověřil.
+
+Dřívější verze práce získala v roce 2019 Ig Nobelovu cenu za fyziku, udělovanou za výzkum, který lidi nejdřív rozesměje a pak přiměje přemýšlet.

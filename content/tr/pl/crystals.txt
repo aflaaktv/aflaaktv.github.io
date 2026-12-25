@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 kryształów, a potem jeszcze 380 000
+D Zebranie pierwszej liczby zajęło dziesięciolecia. Drugą zaproponował jeden model komputerowy.
+C Narzędzie SI GNoME znalazło 380 000 kandydatów na stabilne kryształy | To opublikowany wynik, a dane są otwarte.
+C 736 kryształów z GNoME potwierdzono już w laboratoriach | Policzono je w artykule w Nature.
+===
+Badacze przez dziesięciolecia wypełniali bazy danych stabilnymi kryształami nieorganicznymi. Gdy Google DeepMind szkolił swój system GNoME, na tej wspólnej liście było ich około 48 000 [gnome].
+
+GNoME zaproponował 2,2 miliona nowych struktur i około 380 000 oznaczył jako najstabilniejsze [deepmind]. Inne laboratoria zdążyły już niezależnie wytworzyć 736 jego stabilnych struktur, nie wiedząc o przewidywaniach. To najmocniejszy znak, że metoda działa [gnome].
+
+## Czytaj tę liczbę powoli
+
+Przewidziany kryształ to adres, a nie dom. Obliczenie mówi, że układ atomów powinien się trzymać. Nie mówi, jak go zbudować. Każdy kandydat wciąż potrzebuje przepisu, pieca i kogoś cierpliwego.
+
+Pełny film śledzi dalsze kroki: maszyny projektujące materiały na zamówienie i zrobotyzowane laboratorium, którego pierwsze wyniki trzeba było sprostować.

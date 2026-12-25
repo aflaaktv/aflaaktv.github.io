@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 kristal, ardından 380.000 daha
+D İlk sayıyı toplamak onlarca yıl sürdü. İkincisini tek bir bilgisayar modeli önerdi.
+C Yapay zekâ aracı GNoME 380.000 kararlı kristal adayı buldu | Yayımlanmış sonuç bu ve veriler açık.
+C GNoME'un kristallerinden 736'sı laboratuvarlarda zaten doğrulanmıştı | Nature'daki makale bunları sayıyor.
+===
+Araştırmacılar onlarca yıldır veri tabanlarını kararlı inorganik kristallerle dolduruyor. Google DeepMind, GNoME sistemini eğittiğinde bu ortak listede yaklaşık 48.000 kristal vardı [gnome].
+
+GNoME 2,2 milyon yeni yapı önerdi ve yaklaşık 380.000'ini en kararlılar olarak işaretledi [deepmind]. Başka laboratuvarlar, öngörülerden habersiz, onun kararlı yapılarının 736'sını bağımsız olarak zaten yapmıştı. Yöntemin işe yaradığının en güçlü işareti bu [gnome].
+
+## Sayıyı yavaş okuyun
+
+Öngörülen bir kristal ev değil, adrestir. Hesaplama, atomların bu dizilişinin bir arada durması gerektiğini söyler. Nasıl kurulacağını söylemez. Her aday için hâlâ bir tarif, bir fırın ve sabırlı biri gerekir.
+
+Filmin tamamı sonraki adımları izliyor: sipariş üzerine malzeme tasarlayan makineler ve ilk sonuçlarının düzeltilmesi gereken bir robot laboratuvar.

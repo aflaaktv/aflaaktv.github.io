@@ -1,0 +1,20 @@
+# 233c11715f
+T Vombat neden küp şeklinde kaka yapar?
+D Bunu yaptığı bilinen tek hayvan. Sırrı, esnek bir bağırsağın son bölümünde.
+C Vombatların anüsü karedir | Biçim bağırsağın içinde oluşur.
+C Küplerin köşelerini vombat bağırsağının eşit olmayan sertliği yapar | Diseksiyon, germe testleri ve bir model örtüşüyor.
+C Küp biçimli dışkı vombatların bölge işaretlemesine yardım eder | Akla yatkın ve sık yineleniyor, ama iyi sınanmış değil.
+===
+Çıplak burunlu vombat, Avustralya'da yaşayan yuvarlak, uykucu, ot yiyen bir keselidir. Geride düzgün kahverengi küpler bırakır. Gövdesinde kare bir açıklık yok, öyleyse köşeler nereden geliyor?
+
+## Son bölüme bakın
+
+Patricia Yang ve David Hu yönetimindeki bir ekip vombatları diseke etti ve bağırsak duvarlarını sınadı. Küpler bağırsağın son yüzde 17'sinde oluşuyor. Bağırsağın çevresi boyunca bazı bölgeler ötekilerden yaklaşık iki kat kalın ve dört kat sert [yang].
+
+Sert bölgeler hızla kasılır, yumuşak bölgeler yavaşça izler. İçerik kururken bunu binlerce kez yineleyin, köşeler ortaya çıkar. Sert ve yumuşak parçaları olan bir halkanın matematiksel modeli aynı sonucu verdi [yang].
+
+## Hâlâ açık olan ne
+
+Model köşeleri açıklıyor. Düz uçların nasıl oluştuğu daha az açık. Peki neden küp? Yaygın bir düşünceye göre küpler, vombatların ileti olarak bıraktığı kayalardan yuvarlanmıyor. Bu, kimsenin gerektiği gibi sınamadığı iyi bir tahmin.
+
+Çalışmanın daha önceki bir sürümü, insanları önce güldüren sonra düşündüren araştırmalara verilen Ig Nobel Fizik Ödülü'nü 2019'da kazandı.

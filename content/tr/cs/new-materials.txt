@@ -1,0 +1,15 @@
+# 84021078be
+T Co znamená „2,2 milionu nových materiálů“?
+D Titulek je pravdivý a snadno se špatně pochopí. Tady je, co to číslo počítá.
+C AI vyrobila 2,2 milionu nových materiálů | Předpověděla struktury. Jejich výroba je samostatný krok.
+C AI zvládla najednou 800 let objevování materiálů | Je to vlastní přirovnání DeepMindu a záleží na tom, jak se počítá.
+===
+V listopadu 2023 popsal článek v časopise Nature GNoME, umělou inteligenci, kterou vytrénoval Google DeepMind. Našla 2,2 milionu krystalových struktur, které jsou podle fyzikálních výpočtů stabilnější než známé kombinace týchž prvků [gnome]. DeepMind to přirovnal k téměř 800 letům poznatků při dřívějším tempu [deepmind].
+
+## Co číslo počítá
+
+Počítá předpovědi. Nejslibnější částí je seznam asi 380 000 položek. U 736 stabilních struktur existuje nezávislý důkaz, protože je laboratoře vyrobily [gnome].
+
+## Co nepočítá
+
+Nepočítá nové baterie ani rychlejší čipy. Stabilní krystal může být křehký, jedovatý, příliš drahý nebo prostě nudný. Někteří chemici se také ptali, kolik položek je opravdu nových a užitečných. Seznam je mapa míst, která stojí za návštěvu. Většina cesty je teprve před námi.

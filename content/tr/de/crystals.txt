@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 Kristalle, und dann noch 380.000
+D Die erste Zahl zusammenzutragen dauerte Jahrzehnte. Die zweite schlug ein einziges Computermodell vor.
+C Das KI-Werkzeug GNoME fand 380.000 Kandidaten für stabile Kristalle | Das ist das veröffentlichte Ergebnis, und die Daten sind offen.
+C 736 der Kristalle von GNoME waren bereits in Laboren bestätigt | Die Arbeit in Nature zählt sie.
+===
+Jahrzehntelang haben Forschende Datenbanken mit stabilen anorganischen Kristallen gefüllt. Als Google DeepMind sein System GNoME trainierte, enthielt diese gemeinsame Liste etwa 48.000 davon [gnome].
+
+GNoME schlug 2,2 Millionen neue Strukturen vor und kennzeichnete rund 380.000 als die stabilsten [deepmind]. Andere Labore hatten 736 seiner stabilen Strukturen bereits unabhängig hergestellt, ohne von den Vorhersagen zu wissen. Das ist das stärkste Zeichen, dass die Methode funktioniert [gnome].
+
+## Lesen Sie die Zahl langsam
+
+Ein vorhergesagter Kristall ist eine Adresse, kein Haus. Die Berechnung sagt, dass die Anordnung der Atome zusammenhalten sollte. Wie man sie baut, sagt sie nicht. Jeder Kandidat braucht noch ein Rezept, einen Ofen und jemanden mit Geduld.
+
+Der ganze Film verfolgt die nächsten Schritte: Maschinen, die Materialien auf Bestellung entwerfen, und ein Roboterlabor, dessen erste Ergebnisse korrigiert werden mussten.

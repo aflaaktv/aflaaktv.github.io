@@ -1,0 +1,20 @@
+# 233c11715f
+T Dlaczego wombat robi kupy w kształcie sześcianów?
+D To jedyne znane zwierzę, które to potrafi. Sekret tkwi w ostatnim odcinku rozciągliwego jelita.
+C Wombaty mają kwadratowy odbyt | Kształt powstaje wewnątrz jelita.
+C Narożniki kostek tworzy nierówna sztywność jelita wombata | Sekcja, próby rozciągania i model są zgodne.
+C Odchody w kształcie sześcianów pomagają wombatom znaczyć teren | To prawdopodobne i często powtarzane, ale słabo sprawdzone.
+===
+Wombat tasmański to okrągły, senny, jedzący trawę torbacz z Australii. Zostawia po sobie schludne brązowe sześciany. Jego ciało nie ma kwadratowego otworu, skąd więc biorą się narożniki?
+
+## Spójrz na ostatni odcinek
+
+Zespół kierowany przez Patricię Yang i Davida Hu wykonał sekcje wombatów i zbadał ściany jelita. Sześciany powstają w ostatnich 17 procentach jelita. Na obwodzie jelita niektóre strefy są około dwa razy grubsze i cztery razy sztywniejsze od reszty [yang].
+
+Sztywne strefy kurczą się szybko, a miękkie podążają za nimi powoli. Wystarczy powtórzyć to tysiące razy, gdy zawartość wysycha, a pojawiają się narożniki. Matematyczny model pierścienia ze sztywnymi i miękkimi częściami dał ten sam wynik [yang].
+
+## Co jest wciąż otwarte
+
+Model wyjaśnia narożniki. Mniej jasne jest, jak powstają płaskie końce. I dlaczego w ogóle sześciany? Często mówi się, że nie staczają się z kamieni, na których wombaty zostawiają je jako wiadomości. To dobre przypuszczenie, którego nikt porządnie nie sprawdził.
+
+Wcześniejsza wersja pracy zdobyła w 2019 roku Ig Nobla z fizyki, przyznawanego za badania, które najpierw śmieszą, a potem skłaniają do myślenia.

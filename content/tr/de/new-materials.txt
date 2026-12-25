@@ -1,0 +1,15 @@
+# 84021078be
+T Was bedeuten „2,2 Millionen neue Materialien“?
+D Die Schlagzeile stimmt, und man liest sie leicht falsch. Das zählt die Zahl.
+C KI hat 2,2 Millionen neue Materialien hergestellt | Sie hat Strukturen vorhergesagt. Sie herzustellen ist ein eigener Schritt.
+C KI leistete 800 Jahre Materialforschung auf einmal | Das ist DeepMinds eigener Vergleich, und er hängt davon ab, wie man zählt.
+===
+Im November 2023 beschrieb eine Arbeit in Nature GNoME, eine von Google DeepMind trainierte KI. Sie fand 2,2 Millionen Kristallstrukturen, die nach physikalischen Berechnungen stabiler sind als die bekannten Kombinationen derselben Elemente [gnome]. DeepMind verglich das mit fast 800 Jahren Wissen im früheren Tempo [deepmind].
+
+## Was die Zahl zählt
+
+Sie zählt Vorhersagen. Der vielversprechendste Teil ist eine Liste von etwa 380.000. Für 736 der stabilen Strukturen gibt es einen unabhängigen Beleg, denn Labore hatten sie hergestellt [gnome].
+
+## Was sie nicht zählt
+
+Sie zählt keine neuen Batterien und keine schnelleren Chips. Ein stabiler Kristall kann spröde sein, giftig, viel zu teuer oder schlicht langweilig. Einige Chemiker haben auch gefragt, wie viele der Einträge wirklich neu und nützlich sind. Die Liste ist eine Karte lohnender Orte. Der größte Teil der Reise liegt noch vor uns.

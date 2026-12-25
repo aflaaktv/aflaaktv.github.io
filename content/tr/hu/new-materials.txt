@@ -1,0 +1,15 @@
+# 84021078be
+T Mit jelent a „2,2 millió új anyag”?
+D A cím igaz, és könnyű félreérteni. Íme, mit számol ez a szám.
+C Az MI 2,2 millió új anyagot készített | Szerkezeteket jósolt meg. Az előállításuk külön lépés.
+C Az MI egyszerre végzett el 800 évnyi anyagfelfedezést | Ez a DeepMind saját összehasonlítása, és attól függ, hogyan számolunk.
+===
+2023 novemberében egy Nature-tanulmány leírta a GNoME-ot, a Google DeepMind által betanított MI-t. 2,2 millió olyan kristályszerkezetet talált, amelyek a fizikai számítások szerint stabilabbak ugyanazon elemek ismert kombinációinál [gnome]. A DeepMind ezt a korábbi ütem szerinti csaknem 800 évnyi tudáshoz hasonlította [deepmind].
+
+## Amit a szám számol
+
+Jóslatokat számol. A legígéretesebb rész egy körülbelül 380 000 tételes lista. A stabil szerkezetek közül 736-ra független bizonyíték van, mert laboratóriumok előállították őket [gnome].
+
+## Amit nem számol
+
+Nem számol új akkumulátorokat vagy gyorsabb chipeket. Egy stabil kristály lehet törékeny, mérgező, túlságosan drága vagy egyszerűen unalmas. Néhány vegyész azt is megkérdezte, hány tétel valóban új és hasznos. A lista olyan helyek térképe, amelyeket érdemes meglátogatni. Az út nagy része még előttünk áll.

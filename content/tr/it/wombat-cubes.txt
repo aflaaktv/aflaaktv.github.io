@@ -1,0 +1,20 @@
+# 233c11715f
+T Perché il vombato fa la cacca a cubetti?
+D È l'unico animale di cui si sappia che lo fa. Il segreto è nell'ultimo tratto di un intestino elastico.
+C I vombati hanno l'ano quadrato | La forma nasce dentro l'intestino.
+C Gli angoli dei cubi nascono dalla rigidità disuguale dell'intestino del vombato | Dissezione, prove di trazione e un modello concordano.
+C Le feci cubiche aiutano i vombati a marcare il territorio | È plausibile e spesso ripetuto, ma poco verificato.
+===
+Il vombato comune è un marsupiale australiano tondo, assonnato e mangiatore d'erba. Lascia dietro di sé ordinati cubetti marroni. Il suo corpo non ha aperture quadrate, quindi da dove vengono gli angoli?
+
+## Guardate l'ultimo tratto
+
+Una squadra guidata da Patricia Yang e David Hu ha dissezionato dei vombati e messo alla prova le pareti dell'intestino. I cubi si formano nell'ultimo 17 per cento dell'intestino. Lungo la circonferenza alcune zone sono circa due volte più spesse e quattro volte più rigide delle altre [yang].
+
+Le zone rigide si contraggono in fretta e quelle morbide seguono lentamente. Ripetete il tutto migliaia di volte mentre il contenuto si asciuga, e compaiono gli angoli. Un modello matematico di un anello con parti rigide e morbide ha dato lo stesso risultato [yang].
+
+## Che cosa resta aperto
+
+Il modello spiega gli angoli. Come si formino le estremità piatte è meno chiaro. E perché proprio cubi? Un'idea diffusa è che non rotolino via dalle pietre su cui i vombati li lasciano come messaggi. È una buona ipotesi che nessuno ha verificato a dovere.
+
+Una versione precedente del lavoro ha vinto l'Ig Nobel 2019 per la fisica, assegnato a ricerche che fanno prima ridere e poi pensare.
