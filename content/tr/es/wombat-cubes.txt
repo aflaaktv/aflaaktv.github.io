@@ -1,0 +1,20 @@
+# 233c11715f
+T ¿Por qué el wómbat hace cacas en forma de cubo?
+D Es el único animal conocido que lo hace. El secreto está en el último tramo de un intestino elástico.
+C Los wómbats tienen el ano cuadrado | La forma nace dentro del intestino.
+C La rigidez desigual del intestino del wómbat forma las esquinas de los cubos | La disección, las pruebas de estiramiento y un modelo coinciden.
+C Los excrementos cúbicos ayudan a los wómbats a marcar territorio | Es verosímil y se repite a menudo, pero está poco comprobado.
+===
+El wómbat común es un marsupial de Australia, redondo, dormilón y comedor de hierba. Deja tras de sí pulcros cubos marrones. Su cuerpo no tiene ninguna abertura cuadrada, así que ¿de dónde salen las esquinas?
+
+## Mirar el último tramo
+
+Un equipo dirigido por Patricia Yang y David Hu diseccionó wómbats y probó las paredes del intestino. Los cubos se forman en el último 17 por ciento del intestino. En su contorno, algunas zonas son aproximadamente el doble de gruesas y cuatro veces más rígidas que el resto [yang].
+
+Las zonas rígidas se contraen deprisa y las blandas las siguen despacio. Si eso se repite miles de veces mientras el contenido se seca, aparecen esquinas. Un modelo matemático de un anillo con partes rígidas y blandas dio el mismo resultado [yang].
+
+## Lo que sigue abierto
+
+El modelo explica las esquinas. Cómo se forman los extremos planos está menos claro. ¿Y por qué cubos? Una idea común es que no ruedan desde las rocas donde los wómbats los dejan como mensajes. Es una buena conjetura que nadie ha comprobado como es debido.
+
+Una versión anterior del trabajo ganó en 2019 el premio Ig Nobel de Física, que se concede a investigaciones que primero hacen reír y luego pensar.

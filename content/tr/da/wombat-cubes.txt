@@ -1,0 +1,20 @@
+# 233c11715f
+T Hvorfor laver wombatten afføring i terninger?
+D Den er det eneste dyr, man ved gør det. Hemmeligheden ligger i den sidste del af en strækbar tarm.
+C Wombatter har en firkantet endetarmsåbning | Formen opstår inde i tarmen.
+C Ujævn stivhed i wombattens tarm laver terningernes hjørner | Dissektion, strækprøver og en model stemmer overens.
+C Terningformet afføring hjælper wombatter med at markere territorium | Det er sandsynligt og gentages ofte, men er ikke godt undersøgt.
+===
+Den almindelige wombat er et rundt, søvnigt, græsædende pungdyr fra Australien. Den efterlader pæne brune terninger. Dens krop har ingen firkantet åbning, så hvor kommer hjørnerne fra?
+
+## Se på den sidste strækning
+
+Et hold ledet af Patricia Yang og David Hu dissekerede wombatter og testede tarmens vægge. Terningerne dannes i de sidste 17 procent af tarmen. Hele vejen rundt om tarmen er nogle zoner omkring dobbelt så tykke og fire gange så stive som resten [yang].
+
+Stive zoner trækker sig hurtigt sammen, og bløde zoner følger langsomt efter. Gentag det tusindvis af gange, mens indholdet tørrer ud, og der opstår hjørner. En matematisk model af en ring med stive og bløde dele gav samme resultat [yang].
+
+## Hvad der stadig er åbent
+
+Modellen forklarer hjørnerne. Hvordan de flade ender dannes, er mindre klart. Og hvorfor overhovedet terninger? En udbredt idé er, at de ikke triller ned fra de sten, hvor wombatterne efterlader dem som beskeder. Det er et godt gæt, som ingen har afprøvet ordentligt.
+
+En tidligere udgave af arbejdet vandt Ig Nobelprisen i fysik i 2019, der gives til forskning, som får folk til at le og derefter tænke.

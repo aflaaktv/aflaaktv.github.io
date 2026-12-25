@@ -1,0 +1,15 @@
+# 84021078be
+T Mitä tarkoittaa ”2,2 miljoonaa uutta materiaalia”?
+D Otsikko on tosi, ja se on helppo lukea väärin. Tämän verran luku kertoo.
+C Tekoäly valmisti 2,2 miljoonaa uutta materiaalia | Se ennusti rakenteita. Niiden valmistaminen on erillinen askel.
+C Tekoäly teki 800 vuoden materiaalilöydöt kerralla | Se on DeepMindin oma vertaus ja riippuu laskutavasta.
+===
+Marraskuussa 2023 Nature-lehden artikkelissa kuvattiin GNoME, Google DeepMindin kouluttama tekoäly. Se löysi 2,2 miljoonaa kiderakennetta, jotka ovat fysiikan laskelmien mukaan vakaampia kuin samojen alkuaineiden tunnetut yhdistelmät [gnome]. DeepMind vertasi tätä lähes 800 vuoden tietomäärään aiemmalla tahdilla [deepmind].
+
+## Mitä luku laskee
+
+Se laskee ennusteita. Lupaavin osa on noin 380 000 rakenteen luettelo. Vakaista rakenteista 736:lle on riippumaton todiste, sillä laboratoriot olivat valmistaneet ne [gnome].
+
+## Mitä se ei laske
+
+Se ei laske uusia akkuja tai nopeampia siruja. Vakaa kide voi olla hauras, myrkyllinen, aivan liian kallis tai yksinkertaisesti tylsä. Jotkut kemistit ovat myös kysyneet, kuinka moni luettelon kohdista on todella uusi ja hyödyllinen. Luettelo on kartta paikoista, joissa kannattaa käydä. Suurin osa matkasta on vielä edessä.

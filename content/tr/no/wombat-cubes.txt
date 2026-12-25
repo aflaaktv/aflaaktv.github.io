@@ -1,0 +1,20 @@
+# 233c11715f
+T Hvorfor bæsjer vombaten terninger?
+D Den er det eneste dyret man vet gjør det. Hemmeligheten ligger i siste del av en tøyelig tarm.
+C Vombater har en firkantet endetarmsåpning | Formen blir til inne i tarmen.
+C Ujevn stivhet i vombatens tarm lager hjørnene på terningene | Disseksjon, strekkprøver og en modell stemmer overens.
+C Terningformet avføring hjelper vombater å markere revir | Det er rimelig og ofte gjentatt, men lite undersøkt.
+===
+Vanlig vombat er et rundt, søvnig, gressetende pungdyr fra Australia. Den legger igjen pene brune terninger. Kroppen har ingen firkantet åpning, så hvor kommer hjørnene fra?
+
+## Se på den siste strekningen
+
+Et lag ledet av Patricia Yang og David Hu dissekerte vombater og testet tarmveggene. Terningene dannes i de siste 17 prosentene av tarmen. Rundt tarmen er noen soner omtrent dobbelt så tykke og fire ganger så stive som resten [yang].
+
+Stive soner trekker seg raskt sammen, og myke soner følger langsomt etter. Gjenta det tusenvis av ganger mens innholdet tørker ut, og det oppstår hjørner. En matematisk modell av en ring med stive og myke deler ga samme resultat [yang].
+
+## Hva som fortsatt er åpent
+
+Modellen forklarer hjørnene. Hvordan de flate endene dannes, er mindre klart. Og hvorfor terninger i det hele tatt? En vanlig idé er at de ikke triller ned fra steinene der vombatene legger dem igjen som beskjeder. Det er en god gjetning som ingen har prøvd ordentlig.
+
+En tidligere versjon av arbeidet vant Ig Nobelprisen i fysikk i 2019, som gis til forskning som får folk til å le og så til å tenke.

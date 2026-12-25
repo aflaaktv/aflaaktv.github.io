@@ -1,0 +1,20 @@
+# 233c11715f
+T Miksi vompatti kakkaa kuutioita?
+D Se on ainoa eläin, jonka tiedetään tekevän niin. Salaisuus on venyvän suolen viimeisessä osassa.
+C Vompateilla on neliön muotoinen peräaukko | Muoto syntyy suolen sisällä.
+C Vompatin suolen epätasainen jäykkyys tekee kuutioiden kulmat | Leikkely, venytyskokeet ja malli ovat yhtäpitäviä.
+C Kuutiomaiset ulosteet auttavat vompatteja merkitsemään reviirinsä | Se on uskottavaa ja usein toistettua, mutta huonosti testattua.
+===
+Vompatti on pyöreä, uninen, ruohoa syövä pussieläin Australiasta. Se jättää jälkeensä siistejä ruskeita kuutioita. Sen ruumiissa ei ole neliön muotoista aukkoa, joten mistä kulmat tulevat?
+
+## Katse viimeiseen osuuteen
+
+Patricia Yangin ja David Hun johtama ryhmä leikkeli vompatteja ja testasi suolen seinämiä. Kuutiot muodostuvat suolen viimeisillä 17 prosentilla. Suolen kehällä jotkin alueet ovat noin kaksi kertaa paksumpia ja neljä kertaa jäykempiä kuin muut [yang].
+
+Jäykät alueet supistuvat nopeasti ja pehmeät seuraavat hitaasti. Kun tämä toistuu tuhansia kertoja sisällön kuivuessa, syntyy kulmia. Matemaattinen malli renkaasta, jossa on jäykkiä ja pehmeitä osia, antoi saman tuloksen [yang].
+
+## Mikä on yhä avoinna
+
+Malli selittää kulmat. Se, miten tasaiset päät muodostuvat, on epäselvempää. Ja miksi ylipäätään kuutioita? Yleinen ajatus on, etteivät ne vieri pois kiviltä, joille vompatit jättävät ne viesteiksi. Se on hyvä arvaus, jota kukaan ei ole kunnolla testannut.
+
+Työn aiempi versio voitti vuonna 2019 fysiikan Ig Nobel -palkinnon, joka annetaan tutkimukselle, joka saa ihmiset ensin nauramaan ja sitten ajattelemaan.

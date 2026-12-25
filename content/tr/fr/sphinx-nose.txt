@@ -1,0 +1,39 @@
+# eb1fadf992
+T Napoléon a-t-il cassé le nez du Sphinx ?
+D Non. Le nez manquait déjà sur le papier soixante ans avant que son armée n’atteigne l’Égypte.
+C Les soldats de Napoléon ont fait sauter le nez du Sphinx | Norden dessina le Sphinx sans nez en 1737.
+C Le nez du Sphinx a été brisé volontairement | Des marques d’outils à la racine du nez et à la narine montrent que l’on a fait levier.
+C Sa’im al-Dahr a brisé le nez du Sphinx en 1378 | Al-Maqrizi dit qu’il abîma le visage. Il ne nomme pas le nez.
+F Nous avions donné les offrandes des paysans comme la raison de l’attaque du Sphinx selon al-Maqrizi, d’après un récit moderne. Son propre chapitre ne les mentionne pas, et parle du visage, non du nez.
+===
+L’histoire est partout : des soldats français auraient pris le Sphinx pour cible en 1798 et fait sauter son nez. Un seul dessin y met fin.
+
+## Le témoin
+
+Le capitaine danois Frederic Louis Norden dessina le Sphinx à Gizeh en 1737 [smithj]. Mark Tuscher grava ses dessins [nypl], qui furent publiés en 1755. La planche montre un visage sans nez [hit]. Napoléon est né en 1769.
+
+Une vieille image semble dire le contraire. Richard Pococke était en Égypte la même année que Norden, et sa gravure montre un nez. On la tient en général pour la copie d’un dessin plus ancien de Cornelis de Bruijn, faite d’après le papier et non d’après la pierre [nap].
+
+## Une cassure faite avec des outils
+
+Le Sphinx mesure 20 mètres de haut et plus de 72 mètres de long, taillé dans la roche en place. Son corps se trouve dans des couches tour à tour tendres et dures, et il s’est fortement dégradé. Sa tête se trouve dans un banc plus dur, et c’est pourquoi les traits du visage restent si nets [lehner].
+
+Le nez ne s’est pas usé. Mark Lehner, qui a cartographié le monument, a étudié le visage et conclu qu’il avait été brisé volontairement, avec des instruments, entre le IIIe et le Xe siècle [hit]. Les dégâts vont au-delà du nez. Les yeux ont été piquetés, une oreille est cassée et la barbe a disparu du menton [lehner].
+
+## L’homme qui a un nom
+
+L’historien al-Maqrizi, qui écrivait au Caire au XVe siècle, donne un nom et une date plus tardive. De notre temps, dit-il, il y avait un homme appelé cheikh Muhammad Sa’im al-Dahr, un soufi. Vers l’an 780 du calendrier islamique, qui commença en 1378, il entreprit de corriger ce qu’il tenait pour des fautes. Il alla aux pyramides et défigura le visage du Sphinx. Ensuite, le sable recouvrit une grande partie des terres cultivées de Gizeh, et les gens du lieu en accusèrent les dégâts faits au visage [maqrizi].
+
+Al-Maqrizi n’est pas seul. L’historien Ulrich Haarmann a retrouvé la même attaque chez al-Rashidi et d’autres auteurs médiévaux. Dans une version, les voisins tuèrent l’homme et l’enterrèrent près du monument qu’il avait abîmé [nap].
+
+On ajoute souvent aujourd’hui deux détails. L’un est que l’homme était en colère contre des paysans qui apportaient des offrandes au Sphinx. L’autre est qu’al-Maqrizi parle du nez. Son chapitre sur le Sphinx ne contient ni l’un ni l’autre. Il parle du visage [maqrizi].
+
+## Pourquoi la date reste ouverte
+
+Vers 1200, le savant Abd al-Latif al-Baghdadi se tint devant le Sphinx et trouva son visage beau. Il en admira les proportions et choisit le nez comme exemple [baghdadi]. Al-Maqrizi reprend une remarque du même genre : le nez, les yeux et les oreilles sont proportionnés [maqrizi].
+
+Si le nez était encore en place alors, il fut brisé après 1200. Ce serait plus tard que la fourchette de Lehner, et plus proche du récit de 1378. Mais les deux passages louent le sens de l’échelle du sculpteur. Aucun ne dit en toutes lettres que le nez était entier. Nous pouvons dire que quelqu’un l’a brisé, et qu’il a fallu des outils. Nous ne pouvons pas nommer le siècle avec certitude.
+
+## Ce qui est certain
+
+Quand les savants de Napoléon mesurèrent le Sphinx en 1798, le sable le couvrait jusqu’au sommet du dos [lehner]. Le visage qu’ils virent était celui que Norden avait dessiné soixante ans plus tôt. Le nez, large d’environ un mètre, n’a jamais été retrouvé [hit].

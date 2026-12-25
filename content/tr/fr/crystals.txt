@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 cristaux, puis 380 000 de plus
+D Il a fallu des décennies pour réunir le premier nombre. Un seul modèle informatique a proposé le second.
+C L’outil d’IA GNoME a trouvé 380 000 candidats au titre de cristal stable | C’est le résultat publié, et les données sont ouvertes.
+C 736 des cristaux de GNoME étaient déjà confirmés en laboratoire | L’article de Nature les compte.
+===
+Des chercheurs ont passé des décennies à remplir des bases de données de cristaux inorganiques stables. Quand Google DeepMind entraîna son système GNoME, cette liste commune en comptait environ 48 000 [gnome].
+
+GNoME proposa 2,2 millions de structures nouvelles et en signala environ 380 000 comme les plus stables [deepmind]. Ailleurs, des laboratoires avaient déjà fabriqué 736 de ses structures stables de façon indépendante, sans connaître les prédictions. C’est le signe le plus fort que la méthode fonctionne [gnome].
+
+## Lire ce nombre lentement
+
+Un cristal prédit est une adresse, pas une maison. Le calcul dit que cet arrangement d’atomes devrait tenir. Il ne dit pas comment le construire. À chaque candidat, il faut encore une recette, un four et quelqu’un de patient.
+
+Le film complet suit les étapes d’après : des machines qui conçoivent des matériaux sur commande, et un laboratoire robotisé dont il a fallu corriger les premiers résultats.

@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 kristallen, en daarna nog 380.000
+D Het eerste getal bijeenbrengen kostte tientallen jaren. Het tweede werd voorgesteld door één computermodel.
+C De AI-tool GNoME vond 380.000 kandidaten voor stabiele kristallen | Dat is het gepubliceerde resultaat, en de gegevens zijn openbaar.
+C 736 van de kristallen van GNoME waren al in laboratoria bevestigd | Het artikel in Nature telt ze.
+===
+Onderzoekers hebben tientallen jaren lang databanken gevuld met stabiele anorganische kristallen. Toen Google DeepMind zijn systeem GNoME trainde, stonden er op die gedeelde lijst ongeveer 48.000 [gnome].
+
+GNoME stelde 2,2 miljoen nieuwe structuren voor en merkte er zo'n 380.000 aan als de stabielste [deepmind]. Laboratoria elders hadden 736 van zijn stabiele structuren al onafhankelijk gemaakt, zonder van de voorspellingen te weten. Dat is het sterkste teken dat de methode werkt [gnome].
+
+## Lees het getal langzaam
+
+Een voorspeld kristal is een adres, geen huis. De berekening zegt dat de rangschikking van de atomen bij elkaar zou moeten blijven. Ze zegt niet hoe je die maakt. Elke kandidaat heeft nog een recept nodig, een oven en iemand met geduld.
+
+De volledige film volgt de stappen daarna: machines die materialen op bestelling ontwerpen, en een robotlaboratorium waarvan de eerste resultaten gecorrigeerd moesten worden.

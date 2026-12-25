@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 krystaller, og så 380 000 til
+D Det tok flere tiår å samle det første tallet. Det andre foreslo én eneste datamodell.
+C KI-verktøyet GNoME fant 380 000 kandidater til stabile krystaller | Det er det publiserte resultatet, og dataene er åpne.
+C 736 av GNoMEs krystaller var allerede bekreftet i laboratorier | Artikkelen i Nature teller dem.
+===
+Forskere har brukt flere tiår på å fylle databaser med stabile uorganiske krystaller. Da Google DeepMind trente systemet GNoME, inneholdt den felles listen rundt 48 000 av dem [gnome].
+
+GNoME foreslo 2,2 millioner nye strukturer og merket omkring 380 000 som de mest stabile [deepmind]. Laboratorier andre steder hadde allerede laget 736 av de stabile strukturene uavhengig, uten å kjenne til forutsigelsene. Det er det sterkeste tegnet på at metoden virker [gnome].
+
+## Les tallet langsomt
+
+En forutsagt krystall er en adresse, ikke et hus. Beregningen sier at atomene i dette mønsteret bør holde sammen. Den sier ikke hvordan man bygger det. Hver kandidat trenger fortsatt en oppskrift, en ovn og noen med tålmodighet.
+
+Hele filmen følger de neste stegene: maskiner som utformer materialer på bestilling, og et robotlaboratorium som måtte få de første resultatene sine rettet.

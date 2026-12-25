@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 kidettä, ja sitten vielä 380 000
+D Ensimmäisen luvun kerääminen kesti vuosikymmeniä. Toisen ehdotti yksi ainoa tietokonemalli.
+C Tekoälytyökalu GNoME löysi 380 000 ehdokasta vakaiksi kiteiksi | Se on julkaistu tulos, ja aineisto on avoin.
+C 736 GNoMEn kiteistä oli jo vahvistettu laboratorioissa | Nature-lehden artikkeli laskee ne.
+===
+Tutkijat ovat vuosikymmenien ajan täyttäneet tietokantoja vakailla epäorgaanisilla kiteillä. Kun Google DeepMind koulutti GNoME-järjestelmänsä, tässä yhteisessä luettelossa oli niitä noin 48 000 [gnome].
+
+GNoME ehdotti 2,2 miljoonaa uutta rakennetta ja merkitsi noin 380 000 niistä vakaimmiksi [deepmind]. Laboratoriot muualla olivat jo valmistaneet 736 sen vakaista rakenteista itsenäisesti, tietämättä ennusteista. Se on vahvin merkki siitä, että menetelmä toimii [gnome].
+
+## Lue luku hitaasti
+
+Ennustettu kide on osoite, ei talo. Laskelma sanoo, että atomien järjestyksen pitäisi pysyä koossa. Se ei kerro, miten se rakennetaan. Jokainen ehdokas tarvitsee yhä reseptin, uunin ja jonkun kärsivällisen.
+
+Koko elokuva seuraa seuraavia askelia: koneita, jotka suunnittelevat materiaaleja tilauksesta, ja robottilaboratoriota, jonka ensimmäisiä tuloksia piti korjata.

@@ -1,0 +1,15 @@
+# 84021078be
+T Wat betekent '2,2 miljoen nieuwe materialen'?
+D De kop klopt, en hij is makkelijk verkeerd te lezen. Dit is wat het getal telt.
+C AI maakte 2,2 miljoen nieuwe materialen | Ze voorspelde structuren. Die maken is een aparte stap.
+C AI deed 800 jaar aan materiaalontdekkingen in één keer | Dat is DeepMinds eigen vergelijking en hangt af van hoe je telt.
+===
+In november 2023 beschreef een artikel in Nature GNoME, een AI die door Google DeepMind is getraind. Ze vond 2,2 miljoen kristalstructuren die volgens natuurkundige berekeningen stabieler zijn dan de bekende combinaties van dezelfde elementen [gnome]. DeepMind vergeleek dit met bijna 800 jaar aan kennis in het vroegere tempo [deepmind].
+
+## Wat het getal telt
+
+Het telt voorspellingen. Het veelbelovendste deel is een lijst van ongeveer 380.000. Voor 736 van de stabiele structuren is er onafhankelijk bewijs, omdat laboratoria ze hadden gemaakt [gnome].
+
+## Wat het niet telt
+
+Het telt geen nieuwe batterijen of snellere chips. Een stabiel kristal kan bros zijn, giftig, veel te duur of gewoon saai. Sommige chemici hebben ook gevraagd hoeveel van de vermeldingen echt nieuw en nuttig zijn. De lijst is een kaart van plaatsen die een bezoek waard zijn. Het grootste deel van de reis moet nog komen.

@@ -1,0 +1,20 @@
+# 233c11715f
+T Pourquoi le wombat fait-il des crottes en cube ?
+D C’est le seul animal connu qui le fasse. Le secret tient à la dernière partie d’un intestin extensible.
+C Les wombats ont un anus carré | La forme naît à l’intérieur de l’intestin.
+C La raideur inégale de l’intestin du wombat forme les coins des cubes | La dissection, les essais d’étirement et un modèle concordent.
+C Les crottes cubiques aident les wombats à marquer leur territoire | C’est plausible et souvent répété, mais mal vérifié.
+===
+Le wombat commun est un marsupial d’Australie, rond, somnolent et mangeur d’herbe. Il laisse derrière lui des cubes bruns bien nets. Son corps n’a pas d’ouverture carrée, alors d’où viennent les coins ?
+
+## Regarder la dernière portion
+
+Une équipe dirigée par Patricia Yang et David Hu a disséqué des wombats et testé les parois de l’intestin. Les cubes se forment dans les 17 derniers pour cent de l’intestin. Sur le pourtour, certaines zones sont environ deux fois plus épaisses et quatre fois plus raides que le reste [yang].
+
+Les zones raides se contractent vite, les zones souples suivent lentement. Répétez cela des milliers de fois pendant que le contenu se dessèche, et des coins apparaissent. Un modèle mathématique d’un anneau fait de parties raides et souples a donné le même résultat [yang].
+
+## Ce qui reste ouvert
+
+Le modèle explique les coins. La formation des bouts plats est moins claire. Et pourquoi des cubes, au fond ? Selon une idée répandue, ils ne roulent pas en bas des rochers où les wombats les laissent comme messages. C’est une bonne supposition, que personne n’a vraiment vérifiée.
+
+Une version antérieure de ce travail a reçu en 2019 le prix Ig Nobel de physique, décerné à des recherches qui font rire, puis réfléchir.

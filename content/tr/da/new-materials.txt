@@ -1,0 +1,15 @@
+# 84021078be
+T Hvad betyder »2,2 millioner nye materialer«?
+D Overskriften er sand, og den er let at misforstå. Her er, hvad tallet tæller.
+C AI lavede 2,2 millioner nye materialer | Den forudsagde strukturer. At fremstille dem er et særskilt skridt.
+C AI klarede 800 års opdagelser af materialer på én gang | Det er DeepMinds egen sammenligning og afhænger af, hvordan man tæller.
+===
+I november 2023 beskrev en artikel i Nature GNoME, en AI trænet af Google DeepMind. Den fandt 2,2 millioner krystalstrukturer, som ifølge fysiske beregninger er mere stabile end de kendte kombinationer af de samme grundstoffer [gnome]. DeepMind sammenlignede det med næsten 800 års viden i det tidligere tempo [deepmind].
+
+## Hvad tallet tæller
+
+Det tæller forudsigelser. Den mest lovende del er en liste på omkring 380.000. For 736 af de stabile strukturer findes der uafhængigt bevis, fordi laboratorier havde fremstillet dem [gnome].
+
+## Hvad det ikke tæller
+
+Det tæller ikke nye batterier eller hurtigere chips. En stabil krystal kan være skør, giftig, alt for dyr eller simpelthen kedelig. Nogle kemikere har også spurgt, hvor mange af posterne der virkelig er nye og nyttige. Listen er et kort over steder, der er værd at besøge. Det meste af rejsen ligger stadig forude.

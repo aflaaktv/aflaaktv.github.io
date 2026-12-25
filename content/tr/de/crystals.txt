@@ -8,7 +8,7 @@ Jahrzehntelang haben Forschende Datenbanken mit stabilen anorganischen Kristalle
 
 GNoME schlug 2,2 Millionen neue Strukturen vor und kennzeichnete rund 380.000 als die stabilsten [deepmind]. Andere Labore hatten 736 seiner stabilen Strukturen bereits unabhängig hergestellt, ohne von den Vorhersagen zu wissen. Das ist das stärkste Zeichen, dass die Methode funktioniert [gnome].
 
-## Lesen Sie die Zahl langsam
+## Lies die Zahl langsam
 
 Ein vorhergesagter Kristall ist eine Adresse, kein Haus. Die Berechnung sagt, dass die Anordnung der Atome zusammenhalten sollte. Wie man sie baut, sagt sie nicht. Jeder Kandidat braucht noch ein Rezept, einen Ofen und jemanden mit Geduld.
 

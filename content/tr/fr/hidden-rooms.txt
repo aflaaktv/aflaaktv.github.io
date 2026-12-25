@@ -1,0 +1,40 @@
+# 0fcb6d7f7f
+T Les chambres cachées qui ont été retirées
+D Une célèbre affirmation radar sur la Grande Pyramide a été rétractée. Les vrais vides ont été trouvés autrement.
+C Un radar satellitaire a cartographié des chambres dans la Grande Pyramide | L’article a été rétracté le 10 août 2026.
+C Il y a un vide de 30 mètres au-dessus de la Grande Galerie de la Grande Pyramide | Trois techniques à muons l’ont trouvé indépendamment.
+C Nous savons à quoi servait le grand vide de la Grande Pyramide | Sa fonction est inconnue.
+===
+Deux équipes ont dit qu’elles pouvaient voir à l’intérieur de la Grande Pyramide sans l’ouvrir. L’une des affirmations a été retirée. L’autre a mené à un couloir où une caméra est désormais entrée.
+
+## L’affirmation venue de l’espace
+
+En octobre 2022, la revue Remote Sensing publia un article de Filippo Biondi et Corrado Malanga. Selon eux, des images radar prises par satellite pouvaient capter d’infimes vibrations de la pyramide. Ils en tirèrent une carte d’une vingtaine de structures inconnues à l’intérieur [ahram].
+
+L’article portait lui-même un avertissement. Les auteurs écrivaient que leur méthode ne savait pas encore distinguer les parties pleines des parties vides, et que seule une vérification sur place pourrait le confirmer. L’un des évaluateurs avait dit aussi que la preuve manquait [ahram].
+
+En mars 2025, l’équipe alla plus loin. Lors d’une conférence de presse en Italie, elle décrivit des puits d’environ 648 mètres de profondeur sous la pyramide de Khéphren. Cette affirmation fit le tour du monde. Elle n’a paru dans aucune revue scientifique, et personne ne l’a vérifiée de façon indépendante [ahram].
+
+## La rétractation
+
+Le 10 août 2026, la revue a rétracté le premier article. Un lecteur avait émis des réserves sur ses méthodes. La rédaction les a examinées et a trouvé de graves défauts de méthode et des erreurs statistiques qui, à ses yeux, invalident les conclusions. Les auteurs ne sont pas d’accord [notice].
+
+Lawrence Conyers, un archéologue qui travaille avec le radar, donne la raison la plus simple de douter. Le radar d’un satellite ne peut pas traverser la pierre d’une pyramide et rapporter l’image d’une chambre [retraction].
+
+Une rétractation est une déclaration sur un article. Elle ne montre pas que la pyramide n’a plus de secrets. Elle dit que cette méthode ne les a pas trouvés.
+
+## Les vides qui sont réels
+
+Un autre projet utilise des muons, des particules qui pleuvent du ciel et que la pierre arrête en partie. Là où il en arrive plus que prévu, il y a moins de pierre sur leur chemin.
+
+En 2017, l’équipe ScanPyramids a annoncé un vide d’au moins 30 mètres de long au-dessus de la Grande Galerie. C’était la première grande structure interne trouvée dans la pyramide depuis le XIXe siècle. Trois groupes l’ont vue avec trois types de détecteurs : des films et des scintillateurs dans la Chambre de la reine, et des détecteurs à gaz à l’extérieur de la pyramide [void]. Sa fonction est inconnue.
+
+En 2023, le projet a mesuré un second espace, derrière les grands chevrons de pierre de la face nord. Deux équipes l’ont calculé séparément. L’une a trouvé une longueur de 9,06 mètres et l’autre de 9,23, avec des marges d’erreur qui se recoupent. Le couloir fait environ deux mètres de large et deux mètres de haut. Il commence à moins d’un mètre derrière les chevrons [corridor].
+
+## Puis quelqu’un a regardé
+
+C’est là que les deux histoires se séparent pour de bon. Le 24 février 2023, les chercheurs ont glissé une fine caméra dans le couloir. Il était bien là, et il semblait vide [live].
+
+À quoi il servait reste une question ouverte. L’étude rappelle que les bâtisseurs plaçaient des chevrons au-dessus des structures internes pour les empêcher de s’effondrer. Elle ne trouve pas non plus de signe que le couloir mène au grand vide, même si un lien très étroit ne peut être exclu [corridor].
+
+Les deux affirmations étaient passionnantes. Une seule a été mise à l’épreuve par des équipes distinctes, avec des instruments distincts, puis avec un œil. Celle-là a tenu.

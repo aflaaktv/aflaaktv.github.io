@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 kristaller, och sedan 380 000 till
+D Det tog årtionden att samla den första siffran. Den andra föreslogs av en enda datormodell.
+C AI-verktyget GNoME hittade 380 000 kandidater till stabila kristaller | Det är det publicerade resultatet, och data är öppna.
+C 736 av GNoME:s kristaller var redan bekräftade i laboratorier | Artikeln i Nature räknar dem.
+===
+Forskare har ägnat årtionden åt att fylla databaser med stabila oorganiska kristaller. När Google DeepMind tränade sitt system GNoME innehöll den gemensamma listan omkring 48 000 av dem [gnome].
+
+GNoME föreslog 2,2 miljoner nya strukturer och märkte ut omkring 380 000 som de mest stabila [deepmind]. Laboratorier på andra håll hade redan framställt 736 av dess stabila strukturer oberoende, utan att känna till förutsägelserna. Det är det starkaste tecknet på att metoden fungerar [gnome].
+
+## Läs siffran långsamt
+
+En förutsagd kristall är en adress, inte ett hus. Beräkningen säger att atomerna i det här mönstret borde hålla ihop. Den säger inte hur man bygger det. Varje kandidat behöver fortfarande ett recept, en ugn och någon med tålamod.
+
+Hela filmen följer nästa steg: maskiner som utformar material på beställning, och ett robotlaboratorium vars första resultat måste rättas.

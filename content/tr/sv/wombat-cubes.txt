@@ -1,0 +1,20 @@
+# 233c11715f
+T Varför bajsar vombaten kuber?
+D Den är det enda djur som man vet gör det. Hemligheten finns i den sista delen av en tänjbar tarm.
+C Vombater har en fyrkantig analöppning | Formen uppstår inne i tarmen.
+C Ojämn styvhet i vombatens tarm ger kuberna deras hörn | Dissektion, sträckprov och en modell stämmer överens.
+C Kubformad spillning hjälper vombater att markera revir | Det är rimligt och upprepas ofta, men är inte väl prövat.
+===
+Nakennosvombaten är ett runt, sömnigt, gräsätande pungdjur från Australien. Den lämnar prydliga bruna kuber efter sig. Dess kropp har ingen fyrkantig öppning, så var kommer hörnen ifrån?
+
+## Titta på sista sträckan
+
+En grupp ledd av Patricia Yang och David Hu dissekerade vombater och testade tarmens väggar. Kuberna bildas i tarmens sista 17 procent. Runt tarmens omkrets är vissa zoner ungefär dubbelt så tjocka och fyra gånger så styva som resten [yang].
+
+Styva zoner drar ihop sig snabbt och mjuka zoner följer långsamt efter. Upprepa det tusentals gånger medan innehållet torkar ut, så uppstår hörn. En matematisk modell av en ring med styva och mjuka delar gav samma resultat [yang].
+
+## Vad som fortfarande är öppet
+
+Modellen förklarar hörnen. Hur de platta ändarna bildas är mindre klart. Och varför över huvud taget kuber? En vanlig tanke är att de inte rullar ned från stenarna där vombaterna lämnar dem som meddelanden. Det är en bra gissning som ingen har prövat ordentligt.
+
+En tidigare version av arbetet vann Ig Nobelpriset i fysik 2019, som ges till forskning som får människor att först skratta och sedan tänka.

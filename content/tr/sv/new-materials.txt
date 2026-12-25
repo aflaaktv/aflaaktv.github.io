@@ -1,0 +1,15 @@
+# 84021078be
+T Vad betyder ”2,2 miljoner nya material”?
+D Rubriken är sann, och den är lätt att missförstå. Här är vad siffran räknar.
+C AI gjorde 2,2 miljoner nya material | Den förutsade strukturer. Att framställa dem är ett eget steg.
+C AI gjorde 800 års materialupptäckter på en gång | Det är DeepMinds egen jämförelse och beror på hur man räknar.
+===
+I november 2023 beskrev en artikel i Nature GNoME, en AI tränad av Google DeepMind. Den fann 2,2 miljoner kristallstrukturer som enligt fysikaliska beräkningar är stabilare än de kända kombinationerna av samma grundämnen [gnome]. DeepMind jämförde detta med nästan 800 års kunskap i den tidigare takten [deepmind].
+
+## Vad siffran räknar
+
+Den räknar förutsägelser. Den mest lovande delen är en lista på omkring 380 000. För 736 av de stabila strukturerna finns oberoende bevis, eftersom laboratorier hade framställt dem [gnome].
+
+## Vad den inte räknar
+
+Den räknar inte nya batterier eller snabbare chip. En stabil kristall kan vara spröd, giftig, alldeles för dyr eller helt enkelt tråkig. Vissa kemister har också frågat hur många av posterna som verkligen är nya och användbara. Listan är en karta över platser som är värda ett besök. Det mesta av resan återstår.
