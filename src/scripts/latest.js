@@ -1,0 +1,22 @@
+// The newest community posts on the home page, read with the same tools and under the same server rules as the community's own pages.
+// Only posts that everyone may see are shown, and what people write enters the page as text only (h() in core.js).
+import { community } from '../community/config.js';
+import { h, icon, nf, time, face, base } from '../community/core.js';
+const SHOWN = 5;
+const first = (p) => p.photos?.find((f) => f.stored === 'photos' && f.src)?.src;
+const cut = (t, n = 150) => { t = t.replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim(); return t.length > n ? `${t.slice(0, n).replace(/\s+\S*$/, '')}…` : t; };
+function tile(p, word) {
+  const src = first(p), img = src && h('img', { class: 'ph', src, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' }); if (img) img.onerror = () => img.remove();
+  return h('a', { class: `tile t-${p.topic}`, href: `${base()}#/p/${+p.id}` }, img, h('span', { class: 'over' }, h('strong', { dir: 'auto' }, cut(p.title || p.body || '')),
+    h('span', { class: 'who1' }, face(p.author), h('bdi', {}, p.author?.name ?? 'AFLAAK'), h('i', {}, time(p.created_at)), p.replies > 0 && h('i', { class: 'n1', 'aria-label': `${word}: ${nf(p.replies)}` }, icon('talk'), nf(p.replies)))));
+}
+export async function latest(el) {
+  const box = el.querySelector('.mosaic');
+  try {
+    const { api } = community.demo ? await import('../community/demo.js') : await import('../community/api.js');
+    // Translation of posts belongs to the community's own code: whatever api.feed answers in p.title and p.body is what shows here.
+    const posts = (await api.feed({ tab: 'new' })).filter((p) => p.status === 'live' && (p.title || p.body)).sort((a, b) => (a.created_at < b.created_at ? 1 : -1)).slice(0, SHOWN);
+    if (!posts.length) return box.remove();
+    box.className = `mosaic n${posts.length}`; box.replaceChildren(...posts.map((p) => tile(p, el.dataset.comments))); box.removeAttribute('aria-busy');
+  } catch { box.remove(); }
+}
