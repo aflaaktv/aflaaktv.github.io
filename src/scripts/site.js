@@ -18,7 +18,7 @@ function player() {
 function stage() {
   const s = $('.stage'); if (!s) return; const slides = $$('.slide', s), tabs = $$('.tab', s), hold = $('.hold', s); let i = 0, t, held = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const mark = () => { hold.setAttribute('aria-pressed', held); s.classList.toggle('run', !held); clearTimeout(t); if (!held && s.isConnected) t = setTimeout(() => (document.hidden || scrollY > innerHeight * 0.7 ? mark() : go(i + 1)), 8000); };
-  const go = (n) => { i = (n + slides.length) % slides.length; slides.forEach((x, k) => { x.classList.toggle('on', k === i); x.inert = k !== i; x.setAttribute('aria-hidden', k !== i); }); tabs.forEach((x, k) => x.setAttribute('aria-current', k === i)); mark(); };
+  const go = (n) => { s.classList.add('moved'); i = (n + slides.length) % slides.length; slides.forEach((x, k) => { x.classList.toggle('on', k === i); x.inert = k !== i; x.setAttribute('aria-hidden', k !== i); }); tabs.forEach((x, k) => x.setAttribute('aria-current', k === i)); mark(); };
   tabs.forEach((b, k) => (b.onclick = () => go(k))); hold.onclick = () => { held = !held; mark(); };
   let x0 = null; const rtl = document.documentElement.dir === 'rtl' ? -1 : 1;
   s.addEventListener('touchstart', (e) => (x0 = e.touches[0].clientX), { passive: true }); s.addEventListener('touchend', (e) => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 50) go(i + (d < 0 ? 1 : -1) * rtl); }, { passive: true });
