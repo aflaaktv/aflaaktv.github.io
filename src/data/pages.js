@@ -27,7 +27,7 @@ if (!api) for (const [l, a, b] of [['en', 'We do not count or follow visitors.',
 // With the community open, the page also says what an account holds.
 const privacy = Object.fromEntries(['en', 'ar'].map((l) => { const [t, d, parts] = visits[l], [open, more] = account[l]; return [l, community.open ? [t, open, [parts[0], ...more, ...parts.slice(2)]] : visits[l]]; }));
 // The words around the texts with weight: when they last changed, and what stands on top of a translation.
-const law = { en: ['Last updated', ''], ar: ['آخر تحديث', ''] };
+const law = { en: ['Last updated', 'This page is a translation. If it differs from the [English text], the English text applies.'], ar: ['آخر تحديث', 'هذه الصفحة ترجمة. وإن اختلفت عن [النص الإنجليزي] فالنص الإنجليزي هو المعتمد.'] };
 export const pages = { evidence, about, credits: Object.fromEntries(['en', 'ar'].map((l) => [l, { text: credits.text[l], map: credits.map[l], game: credits.game[l] }])), rules, terms, privacy, remove: removal, law };
 // The texts of a page in a fixed order; what is no text (addresses, names of licences, empty places) stays out.
 const isText = (s) => s && !/^(https?:|\/)/.test(s) && !/^(CC BY 4\.0|BSD 3-Clause)$/.test(s);

@@ -49,7 +49,7 @@ export async function comments(api, me, where, { locked = false, gate, best = nu
   await load(); show(); if (best) { let top = document.createElement('i'); for (const x of list.children) if (x.id === `c${best}` || x.querySelector(`#c${+best}`)) top = x; if (top.id) list.prepend(top); } // the best answer, or the talk it stands in, comes first
   return h('section', { class: 'com' }, head, locked ? h('p', { class: 'note' }, t.locked) : me?.profile ? form(null) : h('p', { class: 'acts' }, h('button', { class: 'btn go', onclick: gate }, t.toComment)), empty, list, more);
 }
-export const rulesNote = () => { const t = T(); return h('div', { class: 'rulesnote' }, h('h2', {}, t.rulesH), h('ul', {}, t.rulesShort.map((r) => h('li', {}, r))), h('a', { href: `${full()}/community/rules/` }, t.rulesAll)); };
+export const rulesNote = () => { const t = T(); return h('div', { class: 'rulesnote' }, h('h2', {}, t.rulesH), h('ul', {}, t.rulesShort.map((r) => h('li', {}, r))), h('a', { href: `${root()}/community/rules/` }, t.rulesAll)); };
 // The way to the page for whoever wants to write a whole article.
 export const writeNote = () => { const t = T(); return h('div', { class: 'rulesnote' }, h('h2', {}, t.writeH), h('p', {}, t.writeSay), h('p', { class: 'acts' }, h('a', { class: 'btn', href: link('/article') }, t.art.add)), h('a', { href: `${root()}/write/` }, t.art.tips)); };
 export { share };
