@@ -5,6 +5,6 @@
 .motto p{margin:8px 0 0;font-size:clamp(15px,1.250vw,20px);line-height:1.4;font-weight:500;color:#fff}.motto p span+span::before{content:'·';margin-inline:.35em .55em}
 .stage .say h2{font-size:calc(var(--k)*clamp(48px,7.400vw,120px))}
 body:has(.stage) .hint{margin-inline:auto 0}
-@media(max-width:860px){.motto{top:110px}.motto::before{inset-block:-6px -30px;background:linear-gradient(#0000,#0000008c 30%,#0000008c 60%,#0000)!important}.motto h1{font-size:calc(var(--k)*clamp(30px,8.600vw,44px))}.motto p{margin-top:5px;font-size:14.500px}
-.stage .say h2{font-size:calc(var(--k)*var(--fit,1)*clamp(40px,12.400vw,76px))}
+@media(max-width:860px){.motto{top:110px}.motto::before{inset-block:-6px -30px;background:linear-gradient(#0000,#0000008c 30%,#0000008c 60%,#0000)!important}.motto h1{font-size:calc(var(--k)*var(--fit)*clamp(30px,8.600vw,44px))}.motto p{margin-top:4px;font-size:14px}
+.stage .say h2{font-size:calc(var(--k)*var(--fit,1)*clamp(38px,11.600vw,76px))}
 .hint,body:has(.stage) .hint{position:fixed;inset:auto 12px calc(var(--dock) + 10px);margin-inline:auto;font-size:15px;gap:4px;padding:0 0 0 14px}.hint a{padding:11px 0}.hint button{font-size:22px;width:44px;height:44px}}
