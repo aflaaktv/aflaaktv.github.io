@@ -14,7 +14,7 @@ import Suggest from '../../../components/Suggest.astro';
 import Comments from '../../../components/Comments.astro';
 import { pathOf } from '../../../data/paths.js';
 import { ui, year, date, fill, num, ago, moment, locale } from '../../../data/ui.js';
-import { videos, text, langPaths, abs, thumb, watch, yearsAgo, topicName, opened } from '../../../lib/content.js';
+import { videos, text, langPaths, abs, thumb, watch, yearsAgo, topicName, opened, posted } from '../../../lib/content.js';
 import { href, langs, site, subscribe } from '../../../data/langs.js';
 import { render } from '../../../lib/markup.js';
 import { hero, inside, credit, caption } from '../../../data/pictures.js';
@@ -28,8 +28,7 @@ const desc = t.dek || v.en.dek;
 const T = { en: { says: 'What the evidence says', on: 'On this page', jump: 'Watch from', short: 'Link to this page’s sources', wrong: 'Found a mistake? Write to', upd: 'Published', eds: 'Written by the AFLAAK team and checked against the sources above.', pic: 'Opening photo' }, ar: { says: 'ماذا تقول الأدلة', on: 'في هذه الصفحة', jump: 'شاهد من', short: 'رابط صفحة المصادر', wrong: 'وجدت خطأ؟ اكتب إلى', upd: 'نُشر في', eds: 'كتبها فريق أفلاك وراجعها على المصادر أعلاه.', pic: 'صورة الافتتاح' } }[lang];
 const soon = !opened(v), wait = soon ? v.opens : undefined; // the film itself is not out yet
 const mm = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-// The articles of the first films went online with the site on 24 December 2026; a later film's article goes online with the film.
-const written = v.written ?? (v.date > '2026-12-24' ? v.date : '2026-12-24'), updated = v.updated ?? written;
+const written = posted(v), updated = v.updated ?? written;
 const ld = [
   ...(soon ? [] : [{ '@type': 'VideoObject', '@id': url + '#video', name: t.title, description: desc, thumbnailUrl: [thumb(v)], uploadDate: v.date + 'T18:00:00+03:00', duration: iso, embedUrl: `https://www.youtube.com/embed/${v.id}`, url: watch(v), inLanguage: 'en', publisher: { '@id': site + '/#org' }, ...(t.chapters.length ? { hasPart: t.chapters.map((c, i) => ({ '@type': 'Clip', name: c.label, startOffset: c.at, endOffset: t.chapters[i + 1]?.at ?? v.dur, url: watch(v, c.at) })) } : {}) }]),
   ...(art ? [{ '@type': 'Article', headline: t.title.slice(0, 110), description: desc, image: [`${site}/photo/${hero[slug]}-1500.webp`, ...(soon ? [] : [thumb(v)])], datePublished: written, dateModified: updated, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: url, inLanguage: lang, ...(soon ? {} : { video: { '@id': url + '#video' } }), citation: Object.values(v.sources).map((s) => s[2] ?? s[1]) }] : []),
@@ -38,7 +37,7 @@ const ld = [
 const near = videos.filter((x) => x !== v).sort((a, b) => (b.topic === v.topic) - (a.topic === v.topic) || Math.abs(yearsAgo(a) - yearsAgo(v)) - Math.abs(yearsAgo(b) - yearsAgo(v))).slice(0, 4);
 const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
 ---
-<Base lang={lang} path={path} title={t.title} desc={desc} alts={alts} image={soon ? `${site}/photo/og-${pic}.jpg` : thumb(v)} type="article" ld={ld} published={v.opens ? written : v.date} modified={v.updated} noindex={t.untranslated && !t.full}>
+<Base lang={lang} path={path} title={t.title} desc={desc} alts={alts} image={soon ? `${site}/photo/og-${pic}.jpg` : thumb(v)} type="article" ld={ld} published={written} modified={updated} noindex={t.untranslated && !t.full}>
   <article class="film" style={`--c:${pc.c}`}>
     <header class="hero" class:list={v.kind} data-id={v.id}>
       <div class="cam"><Photo name={pic} lang={lang} eager /></div>
@@ -57,7 +56,7 @@ const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
         {art ? <div class="prose">{art.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([n]) => <Fig name={n} lang={lang} />)}<Fragment set:html={h} /></>)}</div> : <div class="prose">{t.paras.map((p) => <p>{p}</p>)}<p class="note">{u.fullNote} <a href={href('en', path)} hreflang="en" lang="en">English</a> · <a href={href('ar', path)} hreflang="ar" lang="ar">العربية</a></p></div>}
         <Talk lang={lang} slug={slug} />
         <Share lang={lang} url={url} title={t.title} />
-        <section id="sources"><h2>{u.sources}</h2><Sources sources={v.sources} lang={lang} />{T && <Fixes lang={lang} fixes={v.fixes} />}{T && <p class="note">{T.eds} {T.wrong} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p>}<p class="note">{T && `${T.pic}: ${caption(pic, lang).replace(/\.$/, '')}. `}{pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section>
+        <section id="sources"><h2>{u.sources}</h2><Sources sources={v.sources} lang={lang} more={art ? v.more : []} />{T && <Fixes lang={lang} fixes={v.fixes} />}{T && <p class="note">{T.eds} {T.wrong} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p>}<p class="note">{T && `${T.pic}: ${caption(pic, lang).replace(/\.$/, '')}. `}{pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section>
         <Suggest lang={lang} />
         <Comments lang={lang} path={`films/${slug}`} v={v} />
       </div>

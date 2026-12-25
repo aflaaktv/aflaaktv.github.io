@@ -7,6 +7,8 @@ const mods = (g) => Object.values(g).map((m) => m.default);
 export const videos = mods(import.meta.glob('../../content/videos/*.js', { eager: true }))
   .filter((v) => !v.held || process.env.AFLAAK_HELD)
   .sort((a, b) => (a.date < b.date ? 1 : -1));
+// Sources that neither the article nor its verdicts cite come last and are named in `more`, so the page can set them apart.
+for (const v of videos) { const body = (v.en?.body ?? '') + (v.ar?.body ?? ''), said = new Set([...(v.en?.claims ?? []), ...(v.ar?.claims ?? [])].map((c) => c[4])), all = Object.entries(v.sources ?? {}); v.more = body ? all.map(([k]) => k).filter((k) => !body.includes(`[${k}]`) && !said.has(k)) : []; if (v.more.length) v.sources = Object.fromEntries([...all.filter(([k]) => !v.more.includes(k)), ...all.filter(([k]) => v.more.includes(k))]); }
 // Newest day first; inside a day the story with the smallest `rank` leads (1 = the main story of that day).
 const newest = (a, b) => (a.date !== b.date ? (a.date < b.date ? 1 : -1) : (a.rank ?? 5) - (b.rank ?? 5) || ((a.event ?? '') < (b.event ?? '') ? 1 : -1));
 export const minutes = (body) => Math.max(1, Math.round(body.split(/\s+/).length / 200));
@@ -23,6 +25,8 @@ const thisYear = now.getFullYear();
 // A film page may go online before its film (`opens`: the moment the film is out, `written`: the day the page went online). Until then the page shows the date in place of the player.
 export const opened = (v) => !v.opens || now >= new Date(v.opens);
 export const online = (v) => (v.opens && v.written) || v.date;
+// The day the article went online. Those of the first films came with the site on 24 December 2026; a later film's article comes with the film.
+export const posted = (v) => v.written ?? (v.date > '2026-12-24' ? v.date : '2026-12-24');
 export const yearsAgo = (v) => (v.year < 0 ? thisYear - v.year - 1 : thisYear - v.year);
 const clean = (t) => t.replace(/\s*#[\p{L}\p{N}_]+/gu, '').replace(/^["“«„](.*)["”»“]$/u, '$1').trim();
 // Which paragraphs of the YouTube description hold the story (the rest is credits, links and calls to subscribe).

@@ -58,7 +58,7 @@ What has changed is the front of the queue. Scientists can now start from a long
     claims: [
       ['AI predicted 2.2 million new crystal structures', 4, 'It is the reported result of the Nature paper, and the data are public.', 230, 'gnome'],
       ['Every crystal that AI predicted can be made', 0, 'Calculated stability is not a recipe. Only a small share has been made.', 717, 'gnome'],
-      ['A robot lab made 41 new materials in 17 days', 2, 'After a correction, 36 of the reported successes were confirmed.', 472, 'correction'],
+      ['A robot lab made 41 new materials in 17 days', 2, 'That is the count of the first paper. After the correction it is 36 of 57 targets, new to the system and not always to science.', 472, 'correction'],
       ['AI can design a material for a chosen property', 3, 'It was shown in the lab for one material, within 20% of the target.', 355, 'mattergen'],
     ],
   },
@@ -119,7 +119,7 @@ What has changed is the front of the queue. Scientists can now start from a long
     claims: [
       ['تنبأ الذكاء الاصطناعي بـ2.2 مليون بنية بلورية جديدة', 4, 'هذه نتيجة ورقة Nature، وبياناتها متاحة للجميع.', 230, 'gnome'],
       ['يمكن صنع كل بلورة تنبأ بها الذكاء الاصطناعي', 0, 'الثبات المحسوب ليس وصفة. ولم يُصنع منها إلا جزء صغير.', 717, 'gnome'],
-      ['صنع مختبر آلي 41 مادة جديدة في 17 يومًا', 2, 'بعد التصحيح تأكد 36 من النجاحات المعلنة.', 472, 'correction'],
+      ['صنع مختبر آلي 41 مادة جديدة في 17 يومًا', 2, 'هذا عدد الورقة الأولى. وبعد التصحيح صار 36 من 57 هدفًا، جديدة على النظام لا على العلم دائمًا.', 472, 'correction'],
       ['يستطيع الذكاء الاصطناعي تصميم مادة بخاصية محددة', 3, 'ثبت ذلك في المختبر لمادة واحدة، ضمن 20% من الهدف.', 355, 'mattergen'],
     ],
   },
