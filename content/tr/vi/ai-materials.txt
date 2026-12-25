@@ -1,0 +1,60 @@
+# ddd4cb295f
+T AI đã dự đoán hàng triệu vật liệu. Chúng ta có làm ra được chúng không?
+D Máy tính có thể đề xuất một tinh thể trong vài giây. Biến nó thành một nhúm bột trong đĩa mới là lúc phép thử thật sự bắt đầu.
+C AI đã dự đoán 2,2 triệu cấu trúc tinh thể mới | Đó là kết quả được báo cáo trong bài trên Nature, và dữ liệu được công khai.
+C Mọi tinh thể do AI dự đoán đều làm ra được | Độ bền tính toán không phải là công thức chế tạo. Mới chỉ một phần nhỏ được làm ra.
+C Một phòng thí nghiệm robot làm ra 41 vật liệu mới trong 17 ngày | Đó là con số trong bài đầu tiên. Sau khi đính chính là 36 trên 57 mục tiêu, mới đối với hệ thống chứ không phải lúc nào cũng mới đối với khoa học.
+C AI có thể thiết kế vật liệu theo một tính chất chọn trước | Điều này đã được chứng minh trong phòng thí nghiệm cho một vật liệu, sai lệch trong vòng 20% so với mục tiêu.
+F Chúng tôi đã viết rằng GNoME học từ 48.000 tinh thể bền. Đó là con số được biết trước khi có nó; hệ thống học từ một cơ sở dữ liệu vật liệu lớn hơn.
+===
+Mỗi bước nhảy của công nghệ đều từng phải chờ một vật liệu: đồng thanh, thép, silic, các hợp chất liti trong viên pin. Việc tìm ra vật liệu mới trước đây rất chậm, dựa vào thử, sai và may mắn. Tháng 11 năm 2023, hai bài báo xuất hiện cạnh nhau trên Nature và gợi ý rằng cuộc tìm kiếm có thể nhanh hơn rất nhiều. Bài viết này theo lời hứa ấy từ một danh sách trên máy tính đến nhúm bột trong đĩa, và cho biết điều gì còn lại sau khi người khác đã kiểm tra.
+
+## Vì sao một vật liệu mất nhiều thời gian đến thế
+
+Viên pin trong điện thoại của bạn là một trong những câu chuyện thành công, vậy mà vẫn mất hai thập niên. Stanley Whittingham chế tạo một viên pin liti vào thập niên 1970; nó hoạt động nhưng quá dễ nổ để có thể bán. Năm 1980, John Goodenough cho thấy một oxit coban có thể cho khoảng bốn vôn. Năm 1985, Akira Yoshino làm ra phiên bản đầu tiên phù hợp với thị trường, và những viên pin như vậy có mặt ở cửa hàng năm 1991 [nobel]. Hợp chất đúng chỉ là một bước. Nó phải được tìm ra, làm ra, thuần hóa, sản xuất ở quy mô lớn và được chi trả.
+
+Máy tính không làm được phần lớn những việc đó. Điều nó có thể làm là gợi ý nên tìm ở đâu.
+
+## Danh sách
+
+Trước công trình của Google DeepMind, khoảng 48.000 tinh thể được biết là bền theo tính toán. Hệ thống của họ, GNoME, bắt đầu từ một cơ sở dữ liệu vật liệu công khai rồi tự dạy mình qua nhiều vòng: đề xuất cấu trúc, kiểm tra bằng các phương trình vật lý lượng tử, học từ sai sót, lại đề xuất. Cuối cùng nó có 2,2 triệu cấu trúc trông bền hơn những gì đã biết trước đó. Khoảng 380.000 trong số đó tạo thành danh sách cuối cùng gồm những cấu trúc bền nhất [gnome].
+
+Trong đó có khoảng 52.000 tinh thể dạng lớp, họ vật liệu gồm than chì và những chất cùng loại. Các phòng thí nghiệm khác đã độc lập làm ra 736 cấu trúc [gnome] [deepmind]. Đó là dấu hiệu tốt cho phương pháp. Đó cũng chỉ là phần nhỏ của toàn bộ.
+
+Từ “bền” ở đây cần được hiểu cẩn thận. Nó có nghĩa là, theo tính toán, tinh thể không nên phân rã thành thứ khác ở độ không tuyệt đối. Nó không nói cách nấu ra tinh thể ấy, nó có chịu được không khí hay không, hay có ích cho việc gì không.
+
+## Các nhà hóa học tìm thấy gì trong danh sách
+
+Năm 2024, hai nhà hóa học vật liệu giàu kinh nghiệm, Anthony Cheetham và Ram Seshadri, xem qua danh sách đã công bố và đọc kỹ một mẫu gồm 250 mục. Hơn 18.000 mục chứa promethi, actini hoặc protactini, những nguyên tố phóng xạ hiếm đến mức không ai làm bất cứ thứ gì từ chúng. Những mục khác đặt hai kim loại giống nhau vào một trật tự ngay ngắn trong khi tự nhiên sẽ trộn chúng ngẫu nhiên. Họ chưa tìm thấy hợp chất mới nào thật sự nổi bật, và vì chưa có công dụng nào được chứng minh cho bất kỳ mục nào, họ thích gọi là hợp chất được đề xuất chứ không phải vật liệu [cheetham].
+
+Họ không bác bỏ phương pháp. Họ gọi các thành phần được đề xuất là đáng tin, và đề nghị đưa thêm kiến thức hóa học vào đó [cheetham].
+
+## Yêu cầu một tính chất
+
+GNoME sàng lọc. MatterGen, của Microsoft, bắt đầu từ đầu kia: hãy mô tả tính chất bạn muốn và nó vẽ ra một cấu trúc phù hợp. Nó học từ khoảng 608.000 vật liệu bền. Nó bắt đầu với các nguyên tử nằm rải rác ngẫu nhiên rồi di chuyển chúng, từng bước một, thành một tinh thể [msr].
+
+Một thiết kế đã được làm ra ở một phòng thí nghiệm tại Thâm Quyến. Mô hình được yêu cầu một vật liệu chống nén với giá trị 200 gigapascal. Giá trị đo được là 169, trong vòng 20 phần trăm so với mục tiêu [mattergen] [msr]. Trong mẫu thật, các nguyên tử tantal và crom đã đổi chỗ ngẫu nhiên, điều mà bản thiết kế không cho thấy [msr].
+
+Sự trộn lẫn ấy có ý nghĩa. Năm 2026, một bài báo trên Materials Horizons lập luận rằng mô hình “dự đoán các hợp chất từ tập dữ liệu huấn luyện”, như tựa bài viết [juelsholt]. Nếu vậy, phép thử cho thấy mô hình có thể tìm ra một vật liệu phù hợp. Nó không cho thấy mô hình đã phát minh ra vật liệu. Dù thế nào, một mẫu là sự khởi đầu chứ không phải thống kê.
+
+## Phòng thí nghiệm robot và lời đính chính
+
+Ở Berkeley, A-Lab để phần mềm và robot làm việc cùng nhau trong 17 ngày. Phần mềm đã học từ hơn 30.000 công thức đã công bố. Nó chọn bột, robot trộn và đưa vào lò, tia X cho biết thứ gì đã hình thành, và khi một công thức thất bại, phần mềm đề xuất công thức khác [alab]. Bài đầu tiên đếm được 41 hợp chất mới trong 58 lần thử.
+
+Các nhà hóa học khác đọc lại các mẫu nhiễu xạ tia X. Tháng 3 năm 2024, một nhóm ở Princeton và London kết luận rằng không sản phẩm nào là mới. Họ viết rằng khoảng hai phần ba có lẽ là những hợp chất đã biết, trong đó các kim loại trộn lẫn ngẫu nhiên [leeman].
+
+Sau đó các tác giả xem lại từng mẫu bằng tay. Bản đính chính của họ, công bố tháng 1 năm 2026, nói rằng 36 trong 40 thành công đã báo cáo vẫn đứng vững, bốn không thể xác nhận chỉ bằng tia X, và một nữa đã nằm trong dữ liệu huấn luyện do nhầm lẫn. Họ cũng nói rõ rằng “mới” nghĩa là mới đối với hệ thống, không phải lúc nào cũng mới đối với khoa học [correction]. Con số sau đính chính là 36 trên 57 [alab].
+
+Chúng tôi nghĩ đây là phần hay nhất của câu chuyện. Lời khẳng định đã nhỏ lại, công khai, vì có người kiểm tra.
+
+## Một khẳng định nhỏ hơn đã đứng vững
+
+Có một kiểu dự đoán lặng lẽ hơn: đặt một câu hỏi hẹp rồi kiểm tra nó. Một nhóm do Cornell dẫn dắt xây dựng mô hình từ hồ sơ của hơn 4.000 chất siêu dẫn, những vật liệu dẫn điện không hao tổn khi đủ lạnh. Mô hình học cách ước tính ở nhiệt độ nào thì hao tổn biến mất. Với một hợp chất của bạch kim, chì và bismut, nó nói 2,93 độ trên độ không tuyệt đối. Các đồng nghiệp ở Princeton làm ra hợp chất ấy và đo được 2,98 [lesser].
+
+Sẽ không ai mắc điện cho cả thành phố bằng nó, vì nó phải được giữ lạnh hơn âm 270 độ C. Nhưng con số rất gần, mô hình cho thấy nó đã dùng manh mối nào, và tinh thể là thật. Một dự đoán đã được kiểm tra trông như thế.
+
+## Có thể chờ đợi gì
+
+Giữa một dự đoán và một sản phẩm là khâu tổng hợp, quy mô, chi phí và an toàn. Với pin liti, con đường ấy kéo dài từ thập niên 1970 đến năm 1991, và nhiều vật liệu không bao giờ đi đến cuối.
+
+Điều đã thay đổi là đầu hàng đợi. Giờ đây các nhà khoa học có thể bắt đầu từ một danh sách dài những phỏng đoán tốt, và robot có thể thử một số trong đó suốt ngày đêm. Phần chậm chạp đã chuyển từ việc tìm ứng viên sang việc làm ra chúng, và đọc một cách trung thực thứ lấy ra từ lò. Thứ nào sẽ nằm trong điện thoại của bạn, chưa ai biết.

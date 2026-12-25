@@ -1,0 +1,56 @@
+# 8ee706e146
+T Apa yang ada di dasar samudra yang belum dipetakan?
+D Lebih dari dua pertiga dasar laut belum pernah diukur secara rinci. Yang pernah kita lihat dengan mata sendiri akan muat di dalam sebuah negara bagian kecil.
+C 71% dasar laut masih belum dipetakan | Seabed 2030 menetapkan bagian yang terpetakan 28,7% pada April 2026.
+C Kita telah melihat sekitar 0,001% dasar laut dalam | Itu perkiraan dari penyelaman yang tercatat. Sebagian penyelaman tidak pernah diumumkan.
+C Nodul di dasar laut menghasilkan oksigen dalam gelap | Alat-alat mencatat kenaikan. Makalah-makalah kemudian membantah penyebabnya, dan jurnalnya sedang menimbang keberatan atas penelitian itu.
+C Uji penambangan tahun 1979 masih terlihat di dasar laut | Para ilmuwan kembali pada 2023 dan menemukan jejaknya pada kedalaman sekitar 4.700 meter.
+F Tautan ke penelitian Bell dan rekan-rekannya mengarah ke siaran persnya. Kini tautan itu mengarah ke penelitiannya sendiri.
+===
+Kita sering mendengar bahwa Bulan dipetakan lebih baik daripada dasar laut. Itu benar dalam satu arti yang tepat. Cahaya dan radar melintasi ruang hampa, tetapi di air laut keduanya memudar paling jauh dalam puluhan meter [mayer]. Untuk memetakan laut dalam, sebuah kapal harus berlayar di atasnya dan mengirim suara ke bawah. Artikel ini turun setahap demi setahap: apa yang telah diukur, apa yang diperkirakan, apa yang telah dilihat, dan apa yang belum diputuskan siapa pun.
+
+## Menggambar dasar yang tak terlihat
+
+Kapal survei modern memancarkan kipas berkas suara dan mengukur waktu setiap gema [noaamap]. Makin dalam airnya, makin lebar petak yang dicakup satu berkas. Karena itu Seabed 2030, proyek yang mengumpulkan peta-peta dunia, meminta rincian yang lebih sedikit seiring bertambahnya kedalaman: kotak selebar 100 meter di air yang lebih dangkal dan selebar 800 meter di palung terdalam [mayer]. Sebuah kotak dihitung sudah terpetakan begitu satu pengukuran kedalaman jatuh di dalamnya.
+
+Menurut ukuran itu, 28,7 persen dasar laut dunia telah dipetakan pada April 2026, setelah setahun yang menambahkan hampir lima juta kilometer persegi [iho]. Tersisa 71,3 persen. Bagian yang terpetakan berjumlah sekitar 104 juta kilometer persegi, lebih dari dua pertiga luas seluruh daratan [iho].
+
+Selebihnya pekerjaan lambat. Pada 2018 para ilmuwan di balik proyek itu memperkirakan bahwa satu kapal akan membutuhkan sekitar 350 tahun untuk menyelesaikan perairan yang lebih dalam dari 200 meter, dan sekitar 620 tahun lagi untuk laut dangkal [mayer]. Maka mereka mengandalkan banyak kapal sekaligus, dan data kedalaman yang sudah dimiliki perusahaan dan lembaga tetapi belum pernah dibagikan.
+
+## Yang dapat dirasakan satelit
+
+Belum dipetakan tidak berarti tidak dikenal. Gunung bawah laut memiliki massa lebih. Gravitasinya menarik air ke arahnya dan sedikit sekali menaikkan permukaan laut di atasnya, dan satelit dapat mengukur tonjolan itu [swot]. Satelit Amerika dan Prancis SWOT, yang diluncurkan pada Desember 2022, melakukannya begitu baik sehingga data setahunnya memperlihatkan rincian lebih banyak daripada pengukuran lama selama tiga puluh tahun [yu]. Jumlah gunung laut yang dikenal dapat naik dari 44.000 menjadi 100.000 [swot].
+
+Gambarnya tetap kabur, dengan resolusi sekitar delapan kilometer [yu]. Pencarian pesawat MH370 yang hilang memperlihatkan apa artinya kabur. Kapal-kapal memetakan sekitar 279.000 kilometer persegi Samudra Hindia antara 2014 dan 2016. Pada peta-peta sebelumnya, satu titik mewakili lebih dari lima kilometer persegi. Kapal-kapal itu dapat mengenali bentuk seukuran lapangan sepak bola. Mereka memetakan lereng bawah laut yang menurun lebih dari lima kilometer, serta lebih dari 150 gunung laut dan bukit yang lebih kecil [mh370].
+
+Kekosongan peta dapat mencelakai orang. Pada 2005 kapal selam Amerika San Francisco menabrak gunung laut yang tidak ada di petanya [noaamap].
+
+## Terpetakan bukan berarti terlihat
+
+Peta memberi bentuk sebuah tempat, bukan apa yang hidup di sana. Untuk itu seseorang harus melihat, dengan kamera atau melalui jendela. Pada 2025 tim yang dipimpin Katy Croff Bell mengumpulkan 43.681 catatan penyelaman laut dalam sejak 1958. Semuanya mencakup paling banyak 3.823 kilometer persegi, sekitar 0,001 persen dasar laut dalam [bell]. Para penulisnya membandingkannya dengan Rhode Island, negara bagian terkecil di Amerika Serikat.
+
+Sampelnya juga timpang. Lima negara melakukan 97 persen penyelaman, dan ngarai serta lereng jauh lebih sering dikunjungi daripada dataran luas [bell]. Sebagian perusahaan dan pemerintah menyimpan penyelamannya sendiri, sehingga angka sebenarnya lebih tinggi. Sekalipun sepuluh kali lebih tinggi, tetap hanya sekitar 0,01 persen [bellnews].
+
+Sekali melihat dapat mengubah sebuah ilmu. Pada Februari 1977 para geolog menurunkan kamera sekitar 2.500 meter di dekat Kepulauan Galapagos untuk mencari mata air hangat. Tidak ada ahli biologi di kapal, karena tak seorang pun membayangkan akan diperlukan. Mereka menemukan mata air itu, dan di sekelilingnya kerang, remis, kepiting, dan cacing tabung, yang hidup dari kimia air dan bukan dari sinar matahari [whoi].
+
+## Dataran batu logam
+
+Di antara Hawaii dan Meksiko terbentang Zona Clarion-Clipperton, sekitar enam juta kilometer persegi dataran dalam, sebagian besar bertabur bongkahan gelap batuan kaya logam yang disebut nodul. Perusahaan-perusahaan ingin menambangnya. Para ahli biologi yang memadukan catatan pada 2023 menghitung 5.578 jenis hewan dari zona itu, dan memperkirakan bahwa 88 sampai 92 persennya belum punya nama ilmiah [rabone].
+
+Kita tahu sedikit tentang apa yang akan ditinggalkan penambangan. Pada 1979 sebuah mesin uji melintasi dataran itu pada kedalaman sekitar 4.700 meter. Para ilmuwan kembali pada 2023. Jejaknya masih ada. Hewan-hewan kecil di lumpur sebagian besar sudah kembali, dan beberapa makhluk bersel tunggal yang lebih besar telah menetap. Hewan lebih besar yang hidup melekat di satu tempat masih sangat jarang [track].
+
+## Teka-teki oksigen
+
+Pada 2024 sebuah tim melaporkan sesuatu yang ganjil dari zona yang sama. Di dalam ruang kedap yang dipasang di dasar, dalam gelap gulita, oksigen semestinya turun perlahan karena dipakai hewan dan mikrob. Oksigen itu malah naik, di beberapa ruang sampai lebih dari tiga kali kadar normal dalam dua hari. Para penulisnya mengukur hingga 0,95 volt antara titik-titik di permukaan nodul, dan mengusulkan bahwa batu-batu itu mungkin bekerja seperti baterai dan memecah air laut [dark].
+
+Klaim itu dipersoalkan. Memecah air laut dengan cara itu memerlukan sekitar 1,6 volt, seperti dikatakan para penulisnya sendiri [dark]. Pada Desember 2025 sekelompok pengkritik berpendapat bahwa udara yang terperangkap di ruang-ruang itu dapat menjelaskan kenaikan tersebut, dan mencatat bahwa tak seorang pun mengukur hidrogen yang semestinya muncul bersama oksigen [downes]. Pada 2026 makalah lain tidak menemukan kaitan antara nodul dan oksigen, yang juga naik di ruang tanpa nodul [webber]. Dan sejak April 2026 penelitian pertama membawa catatan dari jurnalnya: para editor sedang menimbang keberatan terhadapnya, dan akan menjelaskan lebih banyak setelah selesai [dark].
+
+Uang ada di kedua sisi perdebatan ini. The Metals Company, yang ingin menambang nodul, adalah penyandang dana utama penelitian pertama [dark]. Beberapa pengkritik bekerja untuk perusahaan itu, seperti yang mereka nyatakan sendiri [downes] [webber]. Para penelaah makalah 2026 pun tidak sepakat satu sama lain: sampai September dua orang menyetujuinya, satu memiliki keberatan, dan dua tidak menyetujuinya [webber]. Alat-alat mencatat kenaikan. Apakah dasar laut yang membuat oksigen itu masih menjadi pertanyaan terbuka.
+
+## Siapa yang memutuskan
+
+Dataran dalam itu berada di luar perairan negara mana pun, sehingga aturannya dibuat oleh Otoritas Dasar Laut Internasional. Pada Juli 2026 dewannya kembali menutup sidang tanpa mengesahkan aturan penambangan, dan menetapkan pembicaraan berikutnya pada Maret 2027 [isa].
+
+Kita yang lain bergantung pada dasar laut lebih dari yang kita sadari. Kabel yang terhampar di atasnya membawa lebih dari 99 persen data yang berpindah antarnegara, dan kabel itu rusak 150 sampai 200 kali setahun, kebanyakan oleh alat tangkap ikan dan jangkar [itu]. Peringatan tsunami dan penelitian iklim juga memerlukan bentuknya [noaamap].
+
+Yang dapat dikatakan dengan yakin tidak banyak. Kita telah mengukur sedikit lebih dari seperempat dasar samudra dan hampir tidak melihat apa pun darinya. Sulit menilai harga sebuah tempat bila belum ada yang menggambarnya.

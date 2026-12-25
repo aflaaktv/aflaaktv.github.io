@@ -1,0 +1,15 @@
+# 84021078be
+T Apa arti “2,2 juta material baru”?
+D Judul berita itu benar, dan mudah disalahpahami. Inilah yang dihitung angka itu.
+C AI membuat 2,2 juta material baru | AI meramalkan strukturnya. Membuatnya adalah langkah terpisah.
+C AI sekaligus mengerjakan 800 tahun penemuan material | Itu perbandingan DeepMind sendiri dan bergantung pada cara Anda menghitung.
+===
+Pada November 2023 sebuah makalah di Nature menggambarkan GNoME, AI yang dilatih oleh Google DeepMind. AI itu menemukan 2,2 juta struktur kristal yang, menurut perhitungan fisika, lebih stabil daripada kombinasi yang sudah dikenal dari unsur-unsur yang sama [gnome]. DeepMind membandingkannya dengan pengetahuan selama hampir 800 tahun pada laju sebelumnya [deepmind].
+
+## Yang dihitung angka itu
+
+Angka itu menghitung ramalan. Bagian yang paling menjanjikan adalah daftar berisi sekitar 380.000. Untuk 736 struktur stabil ada bukti independen, karena laboratorium telah membuatnya [gnome].
+
+## Yang tidak dihitungnya
+
+Angka itu tidak menghitung baterai baru atau cip yang lebih cepat. Kristal yang stabil bisa saja rapuh, beracun, terlalu mahal, atau sekadar membosankan. Sebagian ahli kimia juga bertanya berapa banyak entri yang benar-benar baru dan berguna. Daftar itu adalah peta tempat-tempat yang layak dikunjungi. Sebagian besar perjalanannya masih di depan.

@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Bagaimana piramida sebenarnya dibangun?
+D Sebuah buku catatan, sungai yang hilang, dan setumpuk pasir basah menjawab lebih banyak dari pertanyaan ini daripada teknologi hilang mana pun. Satu bagian masih terbuka.
+C Regu-regu teratur yang diberi tempat tinggal dan makan membangun Piramida Agung | Buku catatan Merer dan kota pekerja di Giza memperlihatkan bagaimana tenaga kerja dijalankan.
+C Batu piramida datang lewat air | Buku catatan, serbuk sari, dan inti tanah semuanya menunjuk ke cabang Sungai Nil di Giza.
+C Pasir basah membuat kereta luncur lebih mudah ditarik | Fisikanya telah diukur. Sebuah lukisan makam memperlihatkan cairan dituangkan.
+C Jalur landai menaikkan balok-balok piramida | Jalur landai satu-satunya cara yang meninggalkan jejak fisik. Rancangan tepatnya tidak diketahui.
+C Ada rongga besar tersembunyi di dalam Piramida Agung | Tiga teknik muon sepakat. Kegunaannya tidak diketahui.
+C Satelit melihat jaringan tersembunyi di bawah piramida | Makalahnya ditarik pada Agustus 2026.
+C Balok-balok piramida dicor seperti beton | Para geolog menemukan batu kapur alami yang berlapis.
+C Piramida Agung adalah pembangkit listrik | Tidak ada kabel, bahan bakar, limbah, atau teks yang mendukungnya.
+F Dalam daftar sumber, esai para ahli ditandai sebagai penelitian. Kini esai itu punya label sendiri.
+===
+Tidak ada gambar rancangan yang masih ada. Ada sesuatu yang nyaris lebih baik: buku harian kerja seorang lelaki yang mengangkut batu dengan perahu ke Piramida Agung. Di sekelilingnya terkumpul bukti dari lumpur sungai, dinding tambang batu, dan fisika partikel. Film ini memilahnya ke dalam empat tingkat, dari terbukti sampai tak berdasar. Inilah berkasnya.
+
+## Orang-orang yang membangunnya
+
+Pada 2013 tim Prancis dan Mesir yang dipimpin Pierre Tallet menemukan papirus di Wadi al-Jarf, sebuah pelabuhan di Laut Merah. Itulah papirus bertulisan tertua yang dikenal. Di dalamnya seorang pengawas bernama Merer mencatat, setengah hari demi setengah hari, bagaimana regunya mengangkut batu kapur dengan perahu dari Tura ke Giza, dan melapor kepada Ankhhaf, saudara tiri raja [smith]. Edisi Tallet memperkirakan regu itu sekitar 40 orang dan menanggali buku catatan itu pada tahun ke-26 pemerintahan Khufu, tahun terakhir yang diketahui [merer].
+
+Di selatan Sphinx, tim Mark Lehner menggali kota tempat orang-orang semacam itu tinggal: tempat pembuatan roti, barak, dan tulang sapi dalam jumlah besar [smith]. Ini tenaga kerja teratur yang diberi tempat tinggal dan makan.
+
+## Sungai yang telah tiada
+
+Piramida-piramida itu berdiri di tepi gurun, jauh dari Sungai Nil masa kini. Dua penelitian menjelaskan mengapa itu bukan masalah. Serbuk sari dari dataran banjir Giza menunjukkan bahwa sebuah cabang sungai tetap tinggi selama pemerintahan Khufu, Khafre, dan Menkaure [sheisha]. Pada 2024 citra radar dan inti tanah menelusuri cabang panjang yang telah mati, dinamai Ahramat, di sepanjang kaki dataran tinggi tempat sebagian besar piramida berdiri, dengan jalan prosesi yang berakhir di tepinya [ahramat].
+
+## Memindahkan batu
+
+Sebuah lukisan makam Mesir memperlihatkan seorang lelaki menuangkan cairan di depan kereta luncur yang membawa patung raksasa. Pada 2014 para fisikawan di Amsterdam menguji gagasan itu. Sedikit air mengeraskan pasir dan sangat mengurangi gesekan. Terlalu banyak air merusaknya [sand].
+
+Di tambang pualam Hatnub, para arkeolog menyingkap jalur landai curam dari zaman Khufu, diapit tangga dan lubang tiang, yang dibangun untuk menarik balok di lereng berkemiringan 20 persen atau lebih [hatnub]. Itu membuktikan bahwa pekerja Khufu tahu cara menarik beban berat di jalur curam. Itu tidak membuktikan bahwa sistem yang sama ada di Giza.
+
+## Mengangkatnya
+
+Inilah bagian yang terbuka. Jalur landai lurus, zigzag, spiral, dan di dalam semuanya pernah diusulkan. Pada 2026 sebuah model komputer menunjukkan bahwa jalur yang dibiarkan di sepanjang tepi piramida dan ditutup pada akhirnya dapat menempatkan batu-batu itu dalam masa pemerintahan Khufu [edge]. Model yang berhasil adalah kemungkinan, bukan temuan. Belum ada yang menyingkap jalur landai yang merampungkan Piramida Agung.
+
+## Rongga dan klaim radar
+
+Sinar kosmik menembus batu dan menipis di sepanjang jalannya. Dengan sinar itu tim ScanPyramids menemukan rongga yang panjangnya sedikitnya 30 meter di atas Galeri Agung pada 2017 [void], dan pada 2023 mengukur koridor sepanjang sekitar sembilan meter di belakang sisi utara [corridor]. Tiga metode deteksi sepakat tentang yang pertama. Untuk apa ruang-ruang itu tidak diketahui.
+
+Sebuah makalah lain dari 2022 mengklaim bahwa radar satelit telah melihat jaringan struktur di dalam piramida. Jurnalnya menariknya pada 10 Agustus 2026, dengan menyebut cacat metodologis yang serius dan kesalahan statistik. Para penulisnya tidak setuju [retraction].
+
+## Beton, Orion, dan pembangkit listrik
+
+Gagasan bahwa balok-balok itu dicor seperti beton telah diteliti dan dijawab para geolog, yang menemukan batu kapur alami dengan fosil dan lapisan di tempatnya [concrete]. Kecocokan dengan Orion memerlukan peta yang dibalik atas-bawah [krupp]. Untuk pembangkit listrik tidak ada kabel, tidak ada bahan bakar, tidak ada limbah, dan tidak ada teks. Gagasan tanpa jejak adalah cerita.

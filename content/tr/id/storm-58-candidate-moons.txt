@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Tiga kemungkinan bulan melintas di depan planet muda di Orion
+D Belum pernah ada bulan yang dipastikan di luar tata surya kita. Webb mungkin melihat tiga sekaligus, dan timnya sendiri meminta kesabaran.
+K Webb merekam empat penurunan kecil pada cahaya STORM 58
+K Makalahnya telah terbit setelah penelaahan sejawat
+K Para penulis tidak menemukan kerusakan pada instrumennya
+U Apakah penurunan itu berasal dari bulan atau dari debu
+U Massa sebenarnya dari para calon
+U Apakah STORM 58 melayang bebas atau mengorbit bintang
+===
+Di tengah Nebula Orion melayang benda bernama STORM 58, kira-kira delapan kali lebih berat daripada Jupiter dan berumur sekitar satu juta tahun. Teleskop Antariksa James Webb mengamati sekitarnya selama 36 jam dan mengambil sekitar 2.000 gambar inframerah. Dalam waktu itu benda tersebut meredup empat kali, sangat sedikit [cfa].
+
+Andrew Vanderburg dan rekan-rekannya berpendapat bahwa beberapa bulan mungkin telah lewat di depannya. Makalah mereka di The Astrophysical Journal Letters menggambarkan tiga calon, dengan orbit yang mungkin dari kurang sehari sampai beberapa hari [paper].
+
+## Besar, tetapi mungkin tidak berat
+
+Penurunan itu mengisyaratkan benda yang beberapa kali lebih lebar daripada Bumi. Itu tidak menjadikannya raksasa. Pada umur ini dunia yang kecil masih dapat mengenakan mantel hidrogen yang mengembang, sehingga massanya mungkin mendekati massa Bumi [cfa]. Jika benda-benda itu nyata, STORM 58 bisa mirip Jupiter pada hari-hari pertamanya, ketika keempat bulan besarnya sedang terbentuk [paper].
+
+## Mengapa “calon” adalah kata yang tepat
+
+Para astronom suka melihat sedikitnya tiga lintasan benda yang sama. Calon tercepat punya dua. Dua yang lain masing-masing satu. Gumpalan debu yang melintas di depan dapat meniru efeknya, dan klaim terdahulu tentang bulan di sekitar planet jauh telah runtuh [cfa].
+
+Tim itu menghabiskan lima bulan mencari penjelasan lain dan tidak menemukannya. Eric Agol, astronom yang tidak terlibat, berkata bahwa diperlukan lebih banyak lintasan [cfa]. Para peneliti meminta waktu tambahan dengan Webb. Dari hampir 6.500 planet yang telah dipastikan di luar Matahari, belum satu pun memiliki bulan yang dipastikan.

@@ -8,6 +8,8 @@ const now = new Date();
 const mods = (g) => Object.values(g).map((m) => m.default);
 export const videos = mods(import.meta.glob('../../content/videos/*.js', { eager: true }))
   .filter((v) => !v.held || process.env.AFLAAK_HELD)
+  // A video's own number is called `id` in its file. Here it is `yid`, because `id` is the Indonesian text.
+  .map(({ id, ...v }) => ({ ...v, yid: id }))
   .sort((a, b) => (a.date < b.date ? 1 : -1));
 // Sources that neither the article nor its verdicts cite come last and are named in `more`, so the page can set them apart.
 for (const v of videos) { const body = (v.en?.body ?? '') + (v.ar?.body ?? ''), said = new Set([...(v.en?.claims ?? []), ...(v.ar?.claims ?? [])].map((c) => c[4])), all = Object.entries(v.sources ?? {}); v.more = body ? all.map(([k]) => k).filter((k) => !body.includes(`[${k}]`) && !said.has(k)) : []; if (v.more.length) v.sources = Object.fromEntries([...all.filter(([k]) => !v.more.includes(k)), ...all.filter(([k]) => v.more.includes(k))]); }
@@ -48,11 +50,11 @@ const extra = {};
 for (const r of fs.readFileSync('src/data/extra.txt', 'utf8').split('\n')) { const [v, l, t, d, c] = r.split('|'); if (d) (extra[v] ??= {})[l] = { t, d, c: c?.split(';') }; }
 // Localised title, text and chapters. YouTube's own translations are the source for the languages without a full article.
 export function text(v, lang) {
-  const y = raw[v.id]?.[byCode[lang].yt] ?? {}, en = raw[v.id]?.en ?? {};
-  const add = extra[v.id]?.[lang];
+  const y = raw[v.yid]?.[byCode[lang].yt] ?? {}, en = raw[v.yid]?.en ?? {};
+  const add = extra[v.yid]?.[lang];
   const own = v[lang]?.body ? v[lang] : undefined;
   const same = lang !== 'en' && y.p && y.p.slice(0, 60) === en.p?.slice(0, 60);
-  const paras = (y.p ?? '').split('\n').slice(...(pick[v.id] ?? [0])).filter((p) => p.length > 24 && !credit.test(p));
+  const paras = (y.p ?? '').split('\n').slice(...(pick[v.yid] ?? [0])).filter((p) => p.length > 24 && !credit.test(p));
   const chapters = (y.c || '').split('\n').filter(Boolean).map((c) => { const [, t, l] = c.match(/^(\d+:\d\d)\s+(.*)$/) ?? []; return t && { at: t.split(':').reduce((a, b) => a * 60 + +b, 0), t: t.replace(/^0(\d)/, '$1'), label: l }; }).filter(Boolean).map((c, i) => (add?.c ? { ...c, label: add.c[i] } : c));
   const fr = (t) => (lang === 'fr' ? t?.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : t);
   const title = own?.title ?? (add?.t || clean(same && y.t === en.t ? v.en.title : y.t || v.en.title));
@@ -60,8 +62,8 @@ export function text(v, lang) {
   return { title: fr(title), dek: fr(dek), paras: same || add ? [] : paras.map(fr), chapters, full: !!own, untranslated: !own && !add && (same || !y.p) };
 }
 export const abs = (lang, path) => site + href(lang, path);
-export const thumb = (v, q = 'maxresdefault') => `https://i.ytimg.com/vi/${v.id}/${v.kind === 'film' ? q : 'hq720'}.jpg`;
-export const watch = (v, at) => (v.kind === 'film' ? `https://www.youtube.com/watch?v=${v.id}${at ? `&t=${at}s` : ''}` : `https://www.youtube.com/shorts/${v.id}`);
+export const thumb = (v, q = 'maxresdefault') => `https://i.ytimg.com/vi/${v.yid}/${v.kind === 'film' ? q : 'hq720'}.jpg`;
+export const watch = (v, at) => (v.kind === 'film' ? `https://www.youtube.com/watch?v=${v.yid}${at ? `&t=${at}s` : ''}` : `https://www.youtube.com/shorts/${v.yid}`);
 export const langPaths = (list = langs.map((l) => l.code)) => list.map((c) => ({ params: { lang: c === 'en' ? undefined : c }, props: { lang: c } }));
 // A discovery and the films that go with it: the ones its file names in `films`, else the nearest of the same subject. A film page shows the same pairs from the other side.
 const near = (list, x) => list.filter((y) => y !== x && y.topic === x.topic).slice(0, 2);

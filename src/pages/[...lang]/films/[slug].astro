@@ -35,7 +35,7 @@ const soon = !opened(v), wait = soon ? v.opens : undefined; // the film itself i
 const mm = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const written = posted(v), updated = v.updated ?? written;
 const ld = [
-  ...(soon ? [] : [{ '@type': 'VideoObject', '@id': url + '#video', name: t.title, description: desc, thumbnailUrl: [thumb(v)], uploadDate: v.date + 'T18:00:00+03:00', duration: iso, embedUrl: `https://www.youtube.com/embed/${v.id}`, url: watch(v), inLanguage: 'en', publisher: { '@id': site + '/#org' }, ...(t.chapters.length ? { hasPart: t.chapters.map((c, i) => ({ '@type': 'Clip', name: c.label, startOffset: c.at, endOffset: t.chapters[i + 1]?.at ?? v.dur, url: watch(v, c.at) })) } : {}) }]),
+  ...(soon ? [] : [{ '@type': 'VideoObject', '@id': url + '#video', name: t.title, description: desc, thumbnailUrl: [thumb(v)], uploadDate: v.date + 'T18:00:00+03:00', duration: iso, embedUrl: `https://www.youtube.com/embed/${v.yid}`, url: watch(v), inLanguage: 'en', publisher: { '@id': site + '/#org' }, ...(t.chapters.length ? { hasPart: t.chapters.map((c, i) => ({ '@type': 'Clip', name: c.label, startOffset: c.at, endOffset: t.chapters[i + 1]?.at ?? v.dur, url: watch(v, c.at) })) } : {}) }]),
   ...(page ? [{ '@type': 'Article', headline: t.title.slice(0, 110), description: desc, image: [`${site}/photo/${hero[slug]}-1500.webp`, ...(soon ? [] : [thumb(v)])], datePublished: written, dateModified: updated, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: url, inLanguage: lang, ...(soon ? {} : { video: { '@id': url + '#video' } }), citation: Object.values(v.sources).map((s) => s[2] ?? s[1]) }] : []),
   { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [u.films, 'films/'], [t.title, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) },
 ];
@@ -44,7 +44,7 @@ const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
 ---
 <Base lang={lang} path={path} title={t.title} desc={desc} alts={alts} image={soon ? `${site}/photo/og-${pic}.jpg` : thumb(v)} type="article" ld={ld} published={written} modified={updated} noindex={t.untranslated && !t.full}>
   <article class="film" style={`--c:${pc.c}`}>
-    <header class="hero" class:list={v.kind} data-id={v.id}>
+    <header class="hero" class:list={v.kind} data-id={v.yid}>
       <div class="cam"><Photo name={pic} lang={lang} eager /></div>
       <div class="say"><h1>{t.title}</h1>{t.dek && <p class="dek">{t.dek}</p>}
         <p class="acts">{soon && <><span class="btn go due" data-until={wait}><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.500a9.500 9.500 0 1 0 0 19 9.500 9.500 0 0 0 0-19zm1 4.500v4.600l3.400 2-1 1.700L11 12.700V7z" /></svg><span>{u.watch} · <time datetime={wait} data-loc={locale(lang)}>{moment(lang, wait)}</time></span></span><a class="btn" data-until={wait} href={subscribe}>{u.subscribe}</a></>}<a class="btn go play" href={watch(v)} aria-label={u.play} data-from={wait} hidden={soon}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z" /></svg>{u.watch} {mm(v.dur)}</a><a class="btn" href="#sources">{u.sources}</a><span class="sub"><a href={href(lang, `topics/${pathOf(v.topic).slug}/`)}>{topicName(lang, v.topic)}</a> · {v.year >= 2015 ? date(lang, v.date) : year(lang, v.year)}<Views lang={lang} page={`films/${slug}`} /></span></p></div>

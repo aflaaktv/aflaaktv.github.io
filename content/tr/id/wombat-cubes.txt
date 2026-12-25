@@ -1,0 +1,20 @@
+# 233c11715f
+T Mengapa kotoran wombat berbentuk kubus?
+D Ia satu-satunya hewan yang diketahui begitu. Rahasianya ada di bagian akhir usus yang elastis.
+C Wombat memiliki anus persegi | Bentuk itu terjadi di dalam usus.
+C Kekakuan usus wombat yang tidak merata membentuk sudut kubusnya | Pembedahan, uji regang, dan sebuah model sepakat.
+C Kotoran berbentuk kubus membantu wombat menandai wilayah | Itu masuk akal dan sering diulang, tetapi belum diuji dengan baik.
+===
+Wombat biasa adalah hewan berkantung dari Australia yang bulat, pengantuk, dan pemakan rumput. Ia meninggalkan kubus-kubus cokelat yang rapi. Tubuhnya tidak punya lubang persegi, jadi dari mana datangnya sudut-sudut itu?
+
+## Lihat ruas terakhirnya
+
+Tim yang dipimpin Patricia Yang dan David Hu membedah wombat dan menguji dinding ususnya. Kubus itu terbentuk di 17 persen terakhir usus. Di sekeliling lingkaran usus, beberapa daerah kira-kira dua kali lebih tebal dan empat kali lebih kaku daripada yang lain [yang].
+
+Daerah kaku meremas dengan cepat dan daerah lunak menyusul perlahan. Ulangi itu ribuan kali sementara isinya mengering, dan muncullah sudut-sudut. Model matematika sebuah cincin dengan bagian kaku dan lunak memberi hasil yang sama [yang].
+
+## Yang masih terbuka
+
+Model itu menjelaskan sudutnya. Bagaimana ujung datarnya terbentuk kurang jelas. Dan mengapa harus kubus? Gagasan yang umum adalah bahwa kubus tidak menggelinding dari batu tempat wombat meninggalkannya sebagai pesan. Itu tebakan bagus yang belum diuji dengan benar oleh siapa pun.
+
+Versi awal penelitian itu memenangi Hadiah Ig Nobel Fisika 2019, yang diberikan untuk penelitian yang membuat orang tertawa lalu berpikir.

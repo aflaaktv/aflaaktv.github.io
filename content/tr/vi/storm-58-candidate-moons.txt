@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Ba vệ tinh khả dĩ đi ngang một hành tinh trẻ trong Orion
+D Chưa có vệ tinh nào của hành tinh ngoài hệ Mặt Trời được xác nhận. Webb có thể đã thấy ba cái cùng lúc, và chính nhóm nghiên cứu xin mọi người kiên nhẫn.
+K Webb ghi nhận bốn lần giảm nhỏ trong ánh sáng của STORM 58
+K Bài báo đã được công bố sau khi bình duyệt
+K Các tác giả không tìm thấy lỗi nào ở thiết bị
+U Những lần giảm sáng là do vệ tinh hay do bụi
+U Khối lượng thật của các ứng viên
+U STORM 58 trôi tự do hay quay quanh một ngôi sao
+===
+Giữa Tinh vân Orion có một thiên thể trôi nổi tên là STORM 58, nặng gấp khoảng tám lần Sao Mộc và khoảng một triệu năm tuổi. Kính viễn vọng Không gian James Webb theo dõi vùng lân cận của nó trong 36 giờ và chụp khoảng 2.000 ảnh hồng ngoại. Trong thời gian đó, thiên thể mờ đi bốn lần, rất nhẹ [cfa].
+
+Andrew Vanderburg và các đồng nghiệp cho rằng có thể các vệ tinh đã đi qua phía trước nó. Bài báo của họ trên The Astrophysical Journal Letters mô tả ba ứng viên, với quỹ đạo có khả năng kéo dài từ chưa đến một ngày tới vài ngày [paper].
+
+## Lớn, nhưng có lẽ không nặng
+
+Những lần giảm sáng gợi ý các vật thể rộng gấp vài lần Trái Đất. Điều đó không biến chúng thành những khối khổng lồ. Ở tuổi này, một thế giới nhỏ vẫn có thể khoác tấm áo hydro phồng to, nên khối lượng của chúng có thể gần với Trái Đất [cfa]. Nếu chúng là thật, STORM 58 có thể trông giống Sao Mộc trong những ngày đầu, khi bốn vệ tinh lớn của nó đang hình thành [paper].
+
+## Vì sao “ứng viên” là từ đúng
+
+Các nhà thiên văn muốn thấy ít nhất ba lần đi qua của cùng một vật thể. Ứng viên nhanh nhất có hai. Hai ứng viên còn lại mỗi cái một lần. Những đám bụi đi ngang phía trước có thể tạo ra hiệu ứng giống vậy, và những khẳng định trước đây về vệ tinh quanh các hành tinh xa xôi đã sụp đổ [cfa].
+
+Nhóm nghiên cứu dành năm tháng tìm một lời giải thích khác và không tìm được. Eric Agol, một nhà thiên văn không tham gia, nói rằng cần thêm nhiều lần đi qua [cfa]. Các nhà nghiên cứu đang xin thêm thời gian với Webb. Trong gần 6.500 hành tinh đã được xác nhận ngoài Mặt Trời, chưa hành tinh nào có vệ tinh được xác nhận.

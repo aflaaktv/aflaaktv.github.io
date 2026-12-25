@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 tinh thể, rồi thêm 380.000
+D Phải mất hàng thập niên để gom được con số đầu tiên. Một mô hình máy tính đã đề xuất con số thứ hai.
+C Công cụ AI GNoME tìm ra 380.000 ứng viên tinh thể bền | Đó là kết quả đã công bố, và dữ liệu được mở.
+C 736 tinh thể của GNoME đã được xác nhận trong phòng thí nghiệm | Bài trên Nature đếm chúng.
+===
+Các nhà nghiên cứu đã dành hàng thập niên lấp đầy các cơ sở dữ liệu bằng những tinh thể vô cơ bền. Khi Google DeepMind huấn luyện hệ thống GNoME, danh sách chung ấy có khoảng 48.000 tinh thể [gnome].
+
+GNoME đề xuất 2,2 triệu cấu trúc mới và đánh dấu khoảng 380.000 là bền nhất [deepmind]. Các phòng thí nghiệm ở nơi khác đã độc lập làm ra 736 cấu trúc bền của nó mà không biết đến các dự đoán. Đó là dấu hiệu mạnh nhất cho thấy phương pháp có hiệu quả [gnome].
+
+## Hãy đọc con số thật chậm
+
+Một tinh thể được dự đoán là một địa chỉ, không phải một ngôi nhà. Phép tính nói rằng cách sắp xếp nguyên tử ấy hẳn sẽ giữ được với nhau. Nó không nói cách xây. Mỗi ứng viên vẫn cần một công thức, một lò nung và một người kiên nhẫn.
+
+Bộ phim đầy đủ theo dõi những bước tiếp theo: những cỗ máy thiết kế vật liệu theo yêu cầu, và một phòng thí nghiệm robot mà kết quả đầu tiên đã phải đính chính.

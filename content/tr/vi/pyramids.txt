@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Các kim tự tháp thật sự được xây như thế nào?
+D Một cuốn nhật trình, một dòng sông đã mất và một đống cát ướt trả lời được nhiều phần của câu hỏi hơn bất kỳ công nghệ thất lạc nào. Một phần vẫn còn để ngỏ.
+C Những đội có tổ chức, được cấp chỗ ở và lương thực, đã xây Đại kim tự tháp | Nhật trình của Merer và thị trấn công nhân ở Giza cho thấy lao động được điều hành ra sao.
+C Đá của kim tự tháp đến bằng đường thủy | Nhật trình, phấn hoa và lõi đất đều chỉ về một nhánh sông Nile ở Giza.
+C Cát ướt làm xe trượt dễ kéo hơn | Hiện tượng vật lý đã được đo. Một bức tranh trong mộ cho thấy chất lỏng được rót ra.
+C Đường dốc đã nâng các khối đá kim tự tháp | Đường dốc là phương pháp duy nhất để lại dấu vết vật chất. Thiết kế chính xác chưa rõ.
+C Có một khoảng rỗng lớn ẩn bên trong Đại kim tự tháp | Ba kỹ thuật muon đều đồng ý. Công dụng của nó chưa biết.
+C Vệ tinh nhìn thấy một mạng lưới ẩn dưới các kim tự tháp | Bài báo đã bị rút lại vào tháng 8 năm 2026.
+C Các khối đá kim tự tháp được đổ như bê tông | Các nhà địa chất tìm thấy đá vôi tự nhiên, có phân lớp.
+C Đại kim tự tháp là một nhà máy điện | Không có dây dẫn, nhiên liệu, chất thải hay văn bản nào ủng hộ điều đó.
+F Trong danh sách nguồn, bài viết của các chuyên gia được ghi là nghiên cứu. Nay chúng có nhãn riêng.
+===
+Không còn bản vẽ nào sót lại. Có một thứ gần như tốt hơn: nhật ký làm việc của một người chở đá bằng thuyền đến Đại kim tự tháp. Quanh nó, bằng chứng đã tụ lại từ bùn sông, vách mỏ đá và vật lý hạt. Bộ phim xếp chúng thành bốn mức, từ đã được chứng minh đến không có cơ sở. Đây là hồ sơ.
+
+## Những người đã xây nên nó
+
+Năm 2013, một nhóm Pháp và Ai Cập do Pierre Tallet dẫn dắt tìm thấy giấy cói ở Wadi al-Jarf, một bến cảng trên Biển Đỏ. Đó là những cuộn giấy cói có chữ cổ nhất được biết. Trong đó, một viên giám sát tên Merer ghi lại, từng nửa ngày một, cách đội của ông chở đá vôi bằng thuyền từ Tura đến Giza, báo cáo cho Ankhhaf, người anh em khác cha hoặc khác mẹ của nhà vua [smith]. Ấn bản của Tallet cho rằng đội có khoảng 40 người và đặt cuốn nhật trình vào năm 26 của triều Khufu, năm cuối cùng được biết [merer].
+
+Phía nam Nhân sư, nhóm của Mark Lehner đã khai quật thị trấn nơi những người như vậy sinh sống: lò bánh, nhà ở tập thể và rất nhiều xương bò [smith]. Đây là lao động có tổ chức, được cấp chỗ ở và lương thực.
+
+## Dòng sông đã biến mất
+
+Các kim tự tháp đứng ở rìa sa mạc, xa sông Nile ngày nay. Hai nghiên cứu giải thích vì sao điều đó không phải là vấn đề. Phấn hoa từ vùng ngập lũ Giza cho thấy một nhánh sông vẫn giữ mực nước cao suốt các triều Khufu, Khafre và Menkaure [sheisha]. Năm 2024, ảnh radar và lõi đất lần ra một nhánh dài đã chết, được đặt tên là Ahramat, dọc theo chân cao nguyên nơi phần lớn các kim tự tháp đứng, với những con đường nghi lễ kết thúc ở bờ của nó [ahramat].
+
+## Di chuyển đá
+
+Một bức tranh trong mộ Ai Cập cho thấy một người đàn ông rót chất lỏng trước một chiếc xe trượt chở bức tượng khổng lồ. Năm 2014, các nhà vật lý ở Amsterdam kiểm tra ý tưởng này. Một ít nước làm cát cứng lại và giảm mạnh ma sát. Quá nhiều nước thì hỏng [sand].
+
+Ở mỏ thạch cao tuyết hoa Hatnub, các nhà khảo cổ phát lộ một đường dốc đứng từ thời Khufu, hai bên có bậc thang và hố cột, được xây để kéo các khối đá lên những dốc nghiêng từ 20 phần trăm trở lên [hatnub]. Nó chứng minh rằng thợ của Khufu biết cách kéo vật nặng lên những đường dốc đứng. Nó không chứng minh rằng hệ thống tương tự từng có ở Giza.
+
+## Nâng đá lên
+
+Đây là phần còn để ngỏ. Đường dốc thẳng, chữ chi, xoắn ốc và bên trong đều đã được đề xuất. Năm 2026, một mô hình máy tính cho thấy một đường dốc chừa lại dọc các cạnh kim tự tháp và được lấp vào cuối cùng có thể đặt các khối đá trong thời gian trị vì của Khufu [edge]. Một mô hình chạy được là một khả năng, không phải một phát hiện. Chưa ai phát lộ được đường dốc đã hoàn thành Đại kim tự tháp.
+
+## Các khoảng rỗng và khẳng định radar
+
+Tia vũ trụ xuyên qua đá và thưa dần trên đường đi. Dùng chúng, nhóm ScanPyramids tìm thấy năm 2017 một khoảng rỗng dài ít nhất 30 mét phía trên Đại hành lang [void], và năm 2023 đo được một hành lang dài khoảng chín mét phía sau mặt bắc [corridor]. Ba phương pháp dò đều đồng ý về khoảng rỗng đầu tiên. Những không gian ấy dùng để làm gì thì chưa rõ.
+
+Một bài báo khác năm 2022 khẳng định radar vệ tinh đã nhìn thấy một mạng lưới cấu trúc bên trong kim tự tháp. Tạp chí của nó đã rút lại bài vào ngày 10 tháng 8 năm 2026, nêu những sai sót nghiêm trọng về phương pháp và lỗi thống kê. Các tác giả không đồng ý [retraction].
+
+## Bê tông, Orion và nhà máy điện
+
+Ý tưởng rằng các khối đá được đúc như bê tông đã được các nhà địa chất nghiên cứu và trả lời: họ tìm thấy đá vôi tự nhiên với hóa thạch và các lớp còn nguyên chỗ [concrete]. Sự trùng khớp với Orion cần một tấm bản đồ lật ngược [krupp]. Với nhà máy điện thì không có dây dẫn, không nhiên liệu, không chất thải và không văn bản. Một ý tưởng không để lại dấu vết là một câu chuyện.

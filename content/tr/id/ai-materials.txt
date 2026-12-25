@@ -1,0 +1,60 @@
+# ddd4cb295f
+T AI meramalkan jutaan material. Bisakah kita membuatnya?
+D Komputer dapat mengusulkan sebuah kristal dalam hitungan detik. Ujian sebenarnya dimulai saat kristal itu harus menjadi bubuk di dalam wadah.
+C AI meramalkan 2,2 juta struktur kristal baru | Itulah hasil yang dilaporkan makalah di Nature, dan datanya terbuka.
+C Setiap kristal yang diramalkan AI dapat dibuat | Kestabilan hasil perhitungan bukanlah resep. Baru sebagian kecil yang sudah dibuat.
+C Laboratorium robot membuat 41 material baru dalam 17 hari | Itu jumlah dalam makalah pertama. Setelah dikoreksi menjadi 36 dari 57 target, baru bagi sistemnya dan tidak selalu bagi ilmu pengetahuan.
+C AI dapat merancang material dengan sifat yang dipilih | Hal itu ditunjukkan di laboratorium untuk satu material, dengan selisih dalam 20% dari target.
+F Kami menulis bahwa GNoME belajar dari 48.000 kristal stabil. Itu jumlah yang diketahui sebelum GNoME; sistemnya belajar dari basis data material yang lebih besar.
+===
+Setiap lompatan teknologi menunggu sebuah material: perunggu, baja, silikon, senyawa litium dalam baterai. Menemukan yang baru dahulu berjalan lambat, soal coba-coba, kekeliruan, dan keberuntungan. Pada November 2023, dua makalah terbit berdampingan di Nature dan memberi kesan bahwa pencarian itu bisa jauh lebih cepat. Artikel ini mengikuti janji tersebut dari daftar di komputer sampai bubuk dalam wadah, dan menjelaskan apa yang tersisa setelah orang lain memeriksanya.
+
+## Mengapa sebuah material butuh waktu begitu lama
+
+Baterai di ponsel Anda adalah salah satu kisah sukses, dan itu pun memakan dua dasawarsa. Stanley Whittingham membuat baterai litium pada 1970-an yang berfungsi, tetapi terlalu mudah meledak untuk dijual. Pada 1980 John Goodenough menunjukkan bahwa suatu oksida kobalt dapat memberi sekitar empat volt. Pada 1985 Akira Yoshino membuat versi pertama yang layak jual, dan baterai semacam itu masuk toko pada 1991 [nobel]. Senyawa yang tepat hanyalah satu langkah. Senyawa itu harus ditemukan, dibuat, dijinakkan, diproduksi dalam skala besar, dan dibiayai.
+
+Komputer tidak dapat melakukan sebagian besar dari semua itu. Yang dapat dilakukannya adalah menyarankan tempat mencari.
+
+## Daftarnya
+
+Sebelum karya Google DeepMind, sekitar 48.000 kristal diketahui stabil menurut perhitungan. Sistemnya, GNoME, berangkat dari basis data material yang terbuka, lalu mengajari dirinya sendiri dalam beberapa putaran: mengusulkan struktur, memeriksanya dengan persamaan fisika kuantum, belajar dari kesalahan, mengusulkan lagi. Hasil akhirnya 2,2 juta struktur yang tampak lebih stabil daripada yang diketahui sebelumnya. Sekitar 380.000 di antaranya menjadi daftar akhir yang paling stabil [gnome].
+
+Di antaranya ada sekitar 52.000 kristal berlapis, keluarga yang mencakup grafit dan kerabatnya. Laboratorium lain telah membuat 736 struktur itu secara independen [gnome] [deepmind]. Itu pertanda baik bagi metodenya. Itu juga bagian kecil dari keseluruhan.
+
+Kata “stabil” perlu dibaca hati-hati di sini. Artinya, dalam perhitungan, sebuah kristal semestinya tidak terurai menjadi zat lain pada nol mutlak. Kata itu tidak menjelaskan cara meraciknya, apakah ia tahan di udara, atau apakah ia berguna untuk sesuatu.
+
+## Yang ditemukan ahli kimia dalam daftar itu
+
+Pada 2024, dua ahli kimia material yang berpengalaman, Anthony Cheetham dan Ram Seshadri, menelusuri daftar yang diterbitkan dan membaca dengan saksama sampel 250 entri. Lebih dari 18.000 entri mengandung prometium, aktinium, atau protaktinium, unsur radioaktif yang begitu langka sehingga tak seorang pun akan membangun apa pun darinya. Entri lain menempatkan dua logam yang mirip dalam pola rapi, padahal alam akan mencampurnya secara acak. Mereka belum menemukan senyawa baru yang benar-benar mencolok, dan karena belum ada kegunaan yang ditunjukkan untuk entri mana pun, mereka lebih suka menyebutnya senyawa usulan dan bukan material [cheetham].
+
+Mereka tidak menolak metodenya. Mereka menyebut susunan yang diusulkan itu masuk akal, dan meminta agar lebih banyak pengetahuan kimia dimasukkan ke dalamnya [cheetham].
+
+## Meminta suatu sifat
+
+GNoME menyaring. MatterGen, dari Microsoft, mulai dari ujung yang lain: jelaskan sifat yang Anda inginkan, dan ia menggambar struktur yang cocok. Ia belajar dari sekitar 608.000 material stabil. Ia mulai dengan atom yang tersebar acak lalu menggerakkannya, selangkah demi selangkah, menjadi kristal [msr].
+
+Satu rancangan dibuat di laboratorium di Shenzhen. Model itu diminta merancang material yang tahan tekanan dengan nilai 200 gigapascal. Nilai yang terukur adalah 169, dalam 20 persen dari target [mattergen] [msr]. Pada sampel sebenarnya, atom tantalum dan kromium bertukar tempat secara acak, sesuatu yang tidak ditunjukkan oleh rancangan [msr].
+
+Pencampuran itu penting. Pada 2026 sebuah makalah di Materials Horizons berpendapat bahwa model tersebut “meramalkan senyawa dari himpunan data pelatihan”, seperti kata judulnya [juelsholt]. Jika demikian, uji itu menunjukkan bahwa model dapat menemukan material yang sesuai. Uji itu tidak menunjukkan bahwa model menciptakannya. Bagaimanapun, satu sampel adalah permulaan dan bukan statistik.
+
+## Laboratorium robot dan koreksinya
+
+Di Berkeley, A-Lab membiarkan perangkat lunak dan robot bekerja bersama selama 17 hari. Perangkat lunak itu telah belajar dari lebih dari 30.000 resep yang diterbitkan. Ia memilih bubuknya, robot mencampur dan membawanya ke tungku, sinar-X menunjukkan apa yang terbentuk, dan bila sebuah resep gagal perangkat lunak mengusulkan yang lain [alab]. Makalah pertama menghitung 41 senyawa baru dari 58 percobaan.
+
+Ahli kimia lain membaca ulang pola sinar-X itu. Pada Maret 2024 sebuah kelompok dari Princeton dan London menyimpulkan bahwa tidak satu pun produknya baru. Sekitar dua pertiganya, tulis mereka, mungkin senyawa yang sudah dikenal dengan logam yang tercampur acak [leeman].
+
+Para penulis kemudian memeriksa setiap pola dengan tangan. Koreksi mereka, yang terbit pada Januari 2026, menyatakan bahwa 36 dari 40 keberhasilan yang dilaporkan tetap berlaku, bahwa empat tidak dapat dipastikan hanya dengan sinar-X, dan bahwa satu lagi ternyata ada dalam data pelatihan karena kekeliruan. Mereka juga menegaskan bahwa “baru” berarti baru bagi sistem itu, tidak selalu baru bagi ilmu pengetahuan [correction]. Angka setelah koreksi adalah 36 dari 57 [alab].
+
+Menurut kami, inilah bagian terbaik dari kisah ini. Klaim itu menyusut, di depan umum, karena ada yang memeriksa.
+
+## Klaim lebih kecil yang bertahan
+
+Jenis ramalan yang lebih tenang mengajukan satu pertanyaan sempit lalu mengujinya. Sebuah tim yang dipimpin dari Cornell membangun model dari catatan lebih dari 4.000 superkonduktor, material yang menghantarkan listrik tanpa kehilangan bila cukup dingin. Model itu belajar memperkirakan pada suhu berapa kehilangan itu lenyap. Untuk senyawa platina, timbal, dan bismut, model itu menyebut 2,93 derajat di atas nol mutlak. Rekan mereka di Princeton membuatnya dan mengukur 2,98 [lesser].
+
+Tak seorang pun akan memasang kabel kota dengan senyawa itu, karena harus dijaga lebih dingin daripada minus 270 derajat Celsius. Namun, angkanya dekat, model itu menunjukkan petunjuk mana yang dipakainya, dan kristalnya nyata. Begitulah wujud ramalan yang sudah diperiksa.
+
+## Yang bisa diharapkan
+
+Antara ramalan dan produk ada sintesis, skala, biaya, dan keamanan. Untuk baterai litium, jalan itu terbentang dari 1970-an sampai 1991, dan banyak material tak pernah sampai ke ujungnya.
+
+Yang berubah adalah bagian depan antrean. Ilmuwan kini dapat berangkat dari daftar panjang tebakan yang baik, dan robot dapat mencoba sebagian di antaranya siang dan malam. Bagian yang lambat bergeser dari menemukan calon menjadi membuatnya, dan membaca dengan jujur apa yang keluar dari tungku. Yang mana yang akan berakhir di ponsel Anda, belum ada yang tahu.

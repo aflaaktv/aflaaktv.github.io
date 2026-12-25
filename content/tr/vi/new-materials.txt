@@ -1,0 +1,15 @@
+# 84021078be
+T “2,2 triệu vật liệu mới” nghĩa là gì?
+D Dòng tít đúng, và rất dễ hiểu sai. Đây là những gì con số ấy đếm.
+C AI đã làm ra 2,2 triệu vật liệu mới | Nó dự đoán các cấu trúc. Làm ra chúng là một bước riêng.
+C AI đã làm một lúc 800 năm khám phá vật liệu | Đó là so sánh của chính DeepMind và phụ thuộc vào cách bạn đếm.
+===
+Tháng 11 năm 2023, một bài báo trên Nature mô tả GNoME, một AI do Google DeepMind huấn luyện. Nó tìm ra 2,2 triệu cấu trúc tinh thể mà theo các phép tính vật lý là bền hơn những tổ hợp đã biết của cùng các nguyên tố [gnome]. DeepMind so sánh điều này với gần 800 năm kiến thức theo nhịp độ trước đó [deepmind].
+
+## Con số đếm gì
+
+Nó đếm các dự đoán. Phần hứa hẹn nhất là một danh sách khoảng 380.000. Với 736 cấu trúc bền đã có bằng chứng độc lập, vì các phòng thí nghiệm đã làm ra chúng [gnome].
+
+## Con số không đếm gì
+
+Nó không đếm những viên pin mới hay những con chip nhanh hơn. Một tinh thể bền có thể giòn, độc, quá đắt hoặc đơn giản là tẻ nhạt. Một số nhà hóa học cũng đã hỏi bao nhiêu mục trong đó thật sự mới và hữu ích. Danh sách là tấm bản đồ những nơi đáng đến. Phần lớn chuyến đi vẫn còn ở phía trước.

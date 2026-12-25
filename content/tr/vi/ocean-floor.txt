@@ -1,0 +1,56 @@
+# 8ee706e146
+T Có gì dưới đáy đại dương chưa được lập bản đồ?
+D Hơn hai phần ba đáy biển chưa bao giờ được đo chi tiết. Phần chúng ta từng tận mắt thấy có thể nằm gọn trong một bang nhỏ.
+C 71% đáy biển vẫn chưa được lập bản đồ | Seabed 2030 cho biết tỷ lệ đã lập bản đồ là 28,7% vào tháng 4 năm 2026.
+C Chúng ta đã nhìn thấy khoảng 0,001% đáy biển sâu | Đó là ước tính từ những lần lặn được ghi lại. Một số lần lặn chưa bao giờ được công bố.
+C Các khối kết hạch dưới đáy biển tạo ra oxy trong bóng tối | Thiết bị ghi nhận mức tăng. Các bài báo sau đó tranh cãi về nguyên nhân, và tạp chí đang xem xét những lo ngại về nghiên cứu.
+C Một cuộc thử khai khoáng năm 1979 vẫn còn thấy được dưới đáy biển | Các nhà khoa học trở lại năm 2023 và tìm thấy vết bánh ở độ sâu khoảng 4.700 mét.
+F Liên kết đến nghiên cứu của Bell và đồng nghiệp trước đây dẫn đến thông cáo báo chí. Nay nó dẫn đến chính nghiên cứu đó.
+===
+Ta thường nghe rằng Mặt Trăng được lập bản đồ tốt hơn đáy biển. Điều đó đúng theo một nghĩa chính xác. Ánh sáng và radar băng qua khoảng không, nhưng trong nước biển chúng tắt dần trong tối đa vài chục mét [mayer]. Để vẽ bản đồ vùng sâu, một con tàu phải đi qua phía trên và gửi âm thanh xuống. Bài viết này đi xuống từng bậc: điều gì đã được đo, điều gì là ước tính, điều gì đã được nhìn thấy, và điều gì chưa ai giải đáp.
+
+## Vẽ một đáy biển không nhìn thấy được
+
+Tàu khảo sát hiện đại phát ra một chùm tia âm thanh hình quạt và đo thời gian của từng tiếng vọng [noaamap]. Nước càng sâu, mảng mà một tia bao phủ càng rộng. Vì vậy Seabed 2030, dự án tập hợp các hải đồ của thế giới, yêu cầu ít chi tiết hơn khi nước sâu hơn: các ô vuông rộng 100 mét ở vùng nông hơn và rộng 800 mét ở những rãnh sâu nhất [mayer]. Một ô được tính là đã lập bản đồ ngay khi có một lần đo sâu rơi vào đó.
+
+Theo thước đo ấy, 28,7 phần trăm đáy biển thế giới đã được lập bản đồ vào tháng 4 năm 2026, sau một năm thêm được gần năm triệu kilômét vuông [iho]. Còn lại 71,3 phần trăm. Phần đã lập bản đồ rộng khoảng 104 triệu kilômét vuông, hơn hai phần ba diện tích toàn bộ đất liền [iho].
+
+Phần còn lại là công việc chậm chạp. Năm 2018, các nhà khoa học đứng sau dự án ước tính rằng một con tàu duy nhất sẽ cần khoảng 350 năm để hoàn tất vùng nước sâu hơn 200 mét, và thêm khoảng 620 năm cho các vùng biển nông [mayer]. Vì vậy họ trông vào nhiều con tàu cùng lúc, và vào những số đo sâu mà các công ty và cơ quan đã có nhưng chưa bao giờ chia sẻ.
+
+## Vệ tinh có thể cảm nhận gì
+
+Chưa lập bản đồ không có nghĩa là chưa biết. Một ngọn núi dưới nước có khối lượng dư ra. Lực hấp dẫn của nó kéo nước về phía mình và nâng mặt biển bên trên lên rất nhẹ, và vệ tinh có thể đo chỗ gồ ấy [swot]. Vệ tinh SWOT của Mỹ và Pháp, phóng tháng 12 năm 2022, làm việc này tốt đến mức một năm dữ liệu của nó cho thấy nhiều chi tiết hơn ba mươi năm đo đạc cũ [yu]. Số núi ngầm đã biết có thể tăng từ 44.000 lên 100.000 [swot].
+
+Đó vẫn là một bức tranh mờ, với độ phân giải khoảng tám kilômét [yu]. Cuộc tìm kiếm chiếc máy bay mất tích MH370 cho thấy mờ nghĩa là gì. Các con tàu đã vẽ bản đồ khoảng 279.000 kilômét vuông của Ấn Độ Dương từ năm 2014 đến 2016. Trên các bản đồ trước đó của khu vực, một điểm đại diện cho hơn năm kilômét vuông. Các con tàu có thể nhận ra những hình khối cỡ một sân bóng đá. Chúng vẽ được một sườn núi ngầm đổ xuống hơn năm kilômét, cùng hơn 150 núi ngầm và đồi nhỏ hơn [mh370].
+
+Những khoảng trống có thể gây hại cho con người. Năm 2005, tàu ngầm San Francisco của Mỹ đâm vào một ngọn núi ngầm không có trên hải đồ của nó [noaamap].
+
+## Đã lập bản đồ không phải là đã nhìn thấy
+
+Bản đồ cho hình dạng của một nơi, không cho biết thứ gì sống ở đó. Muốn vậy phải có người nhìn, bằng máy quay hoặc qua cửa sổ. Năm 2025, một nhóm do Katy Croff Bell dẫn dắt tập hợp 43.681 bản ghi các lần lặn sâu thực hiện từ năm 1958. Gộp lại, chúng bao phủ nhiều nhất 3.823 kilômét vuông, khoảng 0,001 phần trăm đáy biển sâu [bell]. Các tác giả so sánh con số đó với Rhode Island, bang nhỏ nhất của Hoa Kỳ.
+
+Mẫu này cũng lệch. Năm quốc gia thực hiện 97 phần trăm số lần lặn, và các hẻm vực cùng sườn dốc được ghé thăm nhiều hơn hẳn các đồng bằng rộng lớn [bell]. Một số công ty và chính phủ giữ riêng các lần lặn của mình, nên con số thật cao hơn. Ngay cả khi cao gấp mười lần, nó vẫn chỉ khoảng 0,01 phần trăm [bellnews].
+
+Một cái nhìn có thể thay đổi cả một ngành khoa học. Tháng 2 năm 1977, các nhà địa chất thả một máy quay xuống khoảng 2.500 mét gần quần đảo Galápagos để tìm suối ấm. Không có nhà sinh học nào trên tàu, vì không ai hình dung rằng sẽ cần đến. Họ tìm thấy các suối, và quanh chúng là trai, vẹm, cua và giun ống, sống nhờ hóa chất trong nước chứ không phải ánh sáng mặt trời [whoi].
+
+## Đồng bằng đá kim loại
+
+Giữa Hawaii và Mexico là Vùng Clarion-Clipperton, khoảng sáu triệu kilômét vuông đồng bằng biển sâu, phần lớn rải rác những cục đá sẫm màu giàu kim loại gọi là kết hạch. Các công ty muốn khai thác chúng. Các nhà sinh học tổng hợp các ghi chép năm 2023 đã đếm được 5.578 loại động vật từ vùng này, và ước tính 88 đến 92 phần trăm trong số đó chưa có tên khoa học [rabone].
+
+Chúng ta biết đôi chút về những gì việc khai thác sẽ để lại. Năm 1979, một cỗ máy thử nghiệm chạy qua đồng bằng ở độ sâu khoảng 4.700 mét. Các nhà khoa học trở lại năm 2023. Các vết bánh vẫn còn đó. Động vật nhỏ trong bùn phần lớn đã quay về, và một số sinh vật đơn bào lớn hơn đã đến cư ngụ. Những động vật lớn hơn sống cố định một chỗ vẫn còn rất hiếm [track].
+
+## Câu đố oxy
+
+Năm 2024, một nhóm báo cáo một điều lạ từ cùng vùng này. Trong các buồng kín đặt dưới đáy, trong bóng tối hoàn toàn, oxy đáng lẽ phải giảm từ từ khi động vật và vi sinh vật sử dụng nó. Thay vào đó nó tăng, ở một số buồng lên hơn ba lần mức bình thường trong vòng hai ngày. Các tác giả đo được tới 0,95 vôn giữa các điểm trên bề mặt kết hạch, và đề xuất rằng những viên đá có thể hoạt động như pin và tách nước biển [dark].
+
+Khẳng định này bị phản bác. Tách nước biển theo cách đó cần khoảng 1,6 vôn, như chính các tác giả nói [dark]. Tháng 12 năm 2025, một nhóm phê bình lập luận rằng không khí kẹt trong các buồng có thể giải thích mức tăng, và lưu ý rằng chưa ai đo lượng hydro đáng lẽ phải xuất hiện cùng oxy [downes]. Năm 2026, một bài báo khác không tìm thấy mối liên hệ giữa kết hạch và oxy, vốn cũng tăng trong các buồng không có kết hạch [webber]. Và từ tháng 4 năm 2026, nghiên cứu đầu tiên mang một ghi chú của tạp chí: các biên tập viên đang xem xét những lo ngại về nó, và sẽ nói thêm khi xong việc [dark].
+
+Tiền bạc đứng ở cả hai phía của cuộc tranh luận này. The Metals Company, công ty muốn khai thác kết hạch, là nhà tài trợ chính của nghiên cứu đầu tiên [dark]. Một số người phê bình làm việc cho công ty đó, như chính họ nêu rõ [downes] [webber]. Các phản biện của bài báo năm 2026 cũng không đồng ý với nhau: đến tháng 9, hai người đã chấp thuận, một người còn dè dặt và hai người không chấp thuận [webber]. Thiết bị đã ghi nhận mức tăng. Liệu đáy biển có tạo ra lượng oxy đó hay không vẫn là câu hỏi để ngỏ.
+
+## Ai quyết định
+
+Đồng bằng sâu nằm ngoài vùng nước của mọi quốc gia, nên quy tắc cho nó do Cơ quan Quyền lực Đáy đại dương Quốc tế đặt ra. Tháng 7 năm 2026, hội đồng của cơ quan này lại kết thúc một kỳ họp mà không thông qua quy tắc khai khoáng, và ấn định vòng thảo luận tiếp theo vào tháng 3 năm 2027 [isa].
+
+Phần còn lại của chúng ta phụ thuộc vào đáy biển nhiều hơn ta để ý. Các tuyến cáp nằm trên đó mang hơn 99 phần trăm dữ liệu truyền giữa các quốc gia, và chúng bị hư hại 150 đến 200 lần mỗi năm, chủ yếu do ngư cụ và mỏ neo [itu]. Cảnh báo sóng thần và nghiên cứu khí hậu cũng cần đến hình dạng của nó [noaamap].
+
+Điều có thể nói một cách tự tin thì khiêm tốn. Chúng ta đã đo hơn một phần tư đáy đại dương một chút và gần như chưa nhìn vào phần nào của nó. Thật khó đánh giá một nơi đáng giá bao nhiêu khi chưa ai vẽ nó ra.

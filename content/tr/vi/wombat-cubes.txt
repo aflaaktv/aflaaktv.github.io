@@ -1,0 +1,20 @@
+# 233c11715f
+T Vì sao gấu túi mũi trần thải phân hình khối?
+D Đây là loài vật duy nhất được biết làm như vậy. Bí mật nằm ở đoạn cuối của một khúc ruột co giãn.
+C Gấu túi mũi trần có hậu môn hình vuông | Hình dạng ấy hình thành bên trong ruột.
+C Độ cứng không đều của ruột tạo nên các góc của khối | Giải phẫu, thử nghiệm kéo giãn và một mô hình đều đồng ý.
+C Phân hình khối giúp gấu túi mũi trần đánh dấu lãnh thổ | Điều này hợp lý và thường được nhắc lại, nhưng chưa được kiểm tra kỹ.
+===
+Gấu túi mũi trần là một loài thú có túi ở Úc, tròn trịa, hay ngủ và ăn cỏ. Nó để lại phía sau những khối nâu gọn gàng. Cơ thể nó không có lỗ mở hình vuông nào, vậy các góc từ đâu ra?
+
+## Hãy nhìn vào đoạn cuối
+
+Một nhóm do Patricia Yang và David Hu dẫn dắt đã giải phẫu gấu túi mũi trần và thử nghiệm thành ruột. Các khối hình thành ở 17 phần trăm cuối của ruột. Quanh vòng ruột, một số vùng dày gấp khoảng hai lần và cứng gấp bốn lần phần còn lại [yang].
+
+Vùng cứng siết nhanh còn vùng mềm theo sau chậm chạp. Lặp lại điều đó hàng nghìn lần trong khi chất bên trong khô dần, và các góc xuất hiện. Một mô hình toán học về chiếc vòng có phần cứng và phần mềm cho cùng kết quả [yang].
+
+## Điều gì còn để ngỏ
+
+Mô hình giải thích được các góc. Các đầu phẳng hình thành ra sao thì ít rõ hơn. Và rốt cuộc vì sao lại là hình khối? Một ý kiến phổ biến là chúng không lăn khỏi những tảng đá nơi gấu túi để lại chúng làm thông điệp. Đó là một phỏng đoán hay mà chưa ai kiểm tra đúng cách.
+
+Một phiên bản trước của công trình này đã giành giải Ig Nobel Vật lý năm 2019, trao cho những nghiên cứu khiến người ta cười rồi suy nghĩ.

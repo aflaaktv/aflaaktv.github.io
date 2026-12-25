@@ -24,8 +24,6 @@ export const files = () => (fs.existsSync(DIR) ? fs.readdirSync(DIR).filter((l) 
 export function attach(items) {
   const by = Object.fromEntries(items.map((x) => [x.slug, x]));
   for (const { lang, slug, txt } of files()) {
-    // A video's own number is called `id`, like Indonesian. Before the first Indonesian article, give one of the two another name.
-    if (lang === 'id') throw new Error('content/tr/id: the language code is also the name of the video number, see src/lib/tr.js');
     const x = by[slug]; if (!x) continue; const t = parse(lang === 'fr' ? french(txt) : txt);
     // The English got more or fewer claims since: the page shows its summary until the translation follows.
     if ((x.en.claims?.length ?? 0) !== t.claims.length) continue;

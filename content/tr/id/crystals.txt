@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 kristal, lalu 380.000 lagi
+D Perlu puluhan tahun untuk mengumpulkan angka pertama. Satu model komputer mengusulkan yang kedua.
+C Alat AI GNoME menemukan 380.000 calon kristal stabil | Itu hasil yang diterbitkan, dan datanya terbuka.
+C 736 kristal GNoME sudah dipastikan di laboratorium | Makalah di Nature menghitungnya.
+===
+Selama puluhan tahun para peneliti mengisi basis data dengan kristal anorganik yang stabil. Ketika Google DeepMind melatih sistem GNoME, daftar bersama itu memuat sekitar 48.000 kristal [gnome].
+
+GNoME mengusulkan 2,2 juta struktur baru dan menandai sekitar 380.000 sebagai yang paling stabil [deepmind]. Laboratorium di tempat lain sudah membuat 736 struktur stabilnya secara independen, tanpa mengetahui ramalan itu. Itulah tanda terkuat bahwa metodenya bekerja [gnome].
+
+## Baca angkanya pelan-pelan
+
+Kristal yang diramalkan adalah alamat, bukan rumah. Perhitungan mengatakan bahwa susunan atom itu semestinya bertahan. Perhitungan tidak mengatakan cara membangunnya. Setiap calon masih memerlukan resep, tungku, dan seseorang yang sabar.
+
+Film lengkapnya mengikuti langkah-langkah berikutnya: mesin yang merancang material sesuai pesanan, dan laboratorium robot yang hasil pertamanya harus dikoreksi.
