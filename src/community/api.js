@@ -25,11 +25,12 @@ async function token() {
   return navigator.locks ? navigator.locks.request('aflaak-renew', renew) : renew();
 }
 const rpc = (f, body = {}, q = '') => call(`/rest/v1/rpc/${f}${q}`, { body }), get = (q) => call(`/rest/v1/${q}`, { method: 'GET' });
+const little = (p) => p.replace(/\.jpg$/, '-s.jpg'); // the small copy for lists lies beside the picture
 const pub = (p) => `${url}/storage/v1/object/public/photos/${p.path}`;
-const PERSON = 'id,handle,name,role,avatar:photos!profiles_avatar_fkey(path,stored,want)', POST = `id,kind,topic,title,body,lang,status,pinned,locked,likes,replies,created_at,edited_at,quote,best,idea,film,author:profiles(${PERSON}),photos!photos_post_id_fkey(id,path,w,h,place,stored,want),size`; // size: the length of a whole article, empty for everything else
+const PERSON = 'id,handle,name,role,avatar:photos!profiles_avatar_fkey(path,stored,want)', POST = `id,kind,topic,title,body,lang,status,pinned,locked,likes,replies,created_at,edited_at,quote,best,idea,film,author:profiles(${PERSON}),photos!photos_post_id_fkey(id,path,w,h,place,stored,want,small,alt,credit),size`; // size: the length of a whole article, empty for everything else
 const person = (p) => p && { ...p, photo: p.avatar?.stored === 'photos' ? pub(p.avatar) : null };
 const signed = async (paths) => { if (!paths.length) return {}; const r = await call('/storage/v1/object/sign/held', { body: { expiresIn: 1800, paths } }).catch(() => []); return Object.fromEntries((r ?? []).filter((x) => x.signedURL).map((x) => [x.path, `${url}/storage/v1${x.signedURL}`])); };
-async function photos(list) { const wait = await signed(list.filter((f) => f.stored === 'held').map((f) => f.path)); for (const f of list) f.src = f.stored === 'photos' ? pub(f) : wait[f.path]; return list; }
+async function photos(list) { const wait = await signed(list.filter((f) => f.stored === 'held').map((f) => f.path)); for (const f of list) { f.src = f.stored === 'photos' ? pub(f) : wait[f.path]; f.thumb = f.small && f.stored === 'photos' ? pub({ path: little(f.path) }) : f.src; } return list; }
 // Translations into the reader's language. They are an extra: if they don't come, the originals show.
 const spoken = (l, what, ids, long) => get(`translations?select=id:${what}_id,src,title,body${long ? ',article' : ''}&lang=eq.${enc(l)}&${what}_id=in.(${ids.join()})`).catch(() => []);
 const tell = (r, x, l) => { if (x.src === l) r.same = true; else r.tr = { lang: l, src: x.src, text: { title: x.title, body: x.body }, ...(x.article ? { article: { article: x.article } } : {}) }; };
@@ -122,7 +123,10 @@ export const api = {
   notices: async () => (await get(`notices?select=id,kind,post_id,comment_id,note,seen,created_at,comment:comments(page),actor:profiles!notices_actor_fkey(${PERSON})&order=created_at.desc&limit=60`)).map((n) => ({ ...n, actor: person(n.actor) })), readNotices: () => rpc('read_notices'),
   blocks: async () => (await get('blocks?select=who:profiles!blocks_blocked_fkey(id,handle,name)&limit=100')).map((b) => b.who).filter(Boolean),
   saveProfile: (name, bio) => rpc('save_profile', { p_name: name, p_bio: bio }), setMail: (on, lang) => rpc('set_mail', { p_on: on, p_lang: lang }),
-  upload: (blob, kind) => call('/functions/v1/photo', { raw: blob, headers: { 'Content-Type': 'image/jpeg', 'X-Kind': kind } }), setAvatar: async (id) => { const r = await rpc('set_avatar', { p_photo: id }); await call('/functions/v1/photo', { body: {} }).catch(() => {}); return r; },
+  async upload(blob, kind, small) { const r = await call('/functions/v1/photo', { raw: blob, headers: { 'Content-Type': 'image/jpeg', 'X-Kind': kind } }); if (small) await call('/functions/v1/photo', { raw: small, headers: { 'Content-Type': 'image/jpeg', 'X-Small-Of': r.id } }).catch(() => {}); return r; }, // without its small copy a picture still works
+  pushKey: () => rpc('push_key'), setPush: (endpoint, key, auth, lang) => rpc('set_push', { p_endpoint: endpoint, p_key: key, p_auth: auth, p_lang: lang }), dropPush: (endpoint) => rpc('drop_push', { p_endpoint: endpoint }),
+  photoWords: (id, alt, credit) => rpc('photo_words', { p_id: id, p_alt: alt, p_credit: credit }), editComment: (id, body) => rpc('edit_comment', { p_id: id, p_body: body }),
+  setAvatar: async (id) => { const r = await rpc('set_avatar', { p_photo: id }); await call('/functions/v1/photo', { body: {} }).catch(() => {}); return r; },
   data: () => rpc('my_data'), async erase(password) { if (password || !this.fresh()) { const { email } = claims(); await this.signIn(email, password); } await call('/functions/v1/account', { body: {} }); keep(null); },
   steps: async () => ((await call('/auth/v1/user', { method: 'GET' })).factors ?? []).filter((f) => f.status === 'verified'),
   async stepStart() { for (const f of (await call('/auth/v1/user', { method: 'GET' })).factors ?? []) if (f.status !== 'verified') await call(`/auth/v1/factors/${f.id}`, { method: 'DELETE' }); const f = await call('/auth/v1/factors', { body: { factor_type: 'totp', friendly_name: 'app', issuer: 'AFLAAK' } }); return { id: f.id, qr: f.totp.qr_code.startsWith('data:') ? f.totp.qr_code : `data:image/svg+xml;utf8,${enc(f.totp.qr_code)}`, secret: f.totp.secret }; },

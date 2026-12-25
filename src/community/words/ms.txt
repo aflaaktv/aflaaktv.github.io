@@ -50,3 +50,5 @@ Nama memerlukan sekurang-kurangnya 2 aksara. | Sila pilih nama lain. | Nama peng
 Google tidak dapat mengesahkannya. Cuba lagi. | Anda berhenti di Google. Anda boleh cuba lagi pada bila-bila masa. | Laluan balik dari Google terputus. Tekan butang sekali lagi. Jika berulang, buka aflaak.tv terus dalam Chrome atau Safari. | Tunggu seminit dan cuba lagi. | Kami tidak dapat menghubungi komuniti sekarang. Semak sambungan anda dan cuba lagi. | Pilih topik dahulu. | Ada masalah. Cuba lagi.
 other={n} komen
 Komuniti memerlukan JavaScript dalam pelayar anda. | Menulis bersama kami | Ada artikel penuh dalam fikiran? Tulis di sini, dan ia terus muncul dengan nama anda.
+Belum dijawab | Apa yang kelihatan dalam foto ini? | Siapa yang mengambilnya? | Foto
+Beritahu saya apabila ada yang membalas | Selesai. Peranti ini akan memberitahu anda. | Jangan beritahu saya lagi pada peranti ini | Pelayar anda menyekat pemberitahuan daripada aflaak.tv. Benarkannya dalam tetapan untuk laman ini, kemudian tekan lagi. | Pada iPhone atau iPad, tambah AFLAAK ke Skrin Utama dahulu: tekan Kongsi, kemudian Tambah ke Skrin Utama. Buka dari situ dan tekan butang dalam tetapan.

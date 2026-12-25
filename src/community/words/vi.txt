@@ -50,3 +50,5 @@ Tên cần ít nhất 2 ký tự. | Vui lòng chọn tên khác. | Tên người
 Google không xác nhận được. Vui lòng thử lại. | Bạn đã dừng ở trang Google. Bạn có thể thử lại bất cứ lúc nào. | Đường về từ Google bị ngắt. Hãy nhấn nút một lần nữa. Nếu lặp lại, hãy mở aflaak.tv trực tiếp trong Chrome hoặc Safari. | Vui lòng chờ một phút rồi thử lại. | Hiện không kết nối được với cộng đồng. Hãy kiểm tra kết nối rồi thử lại. | Hãy chọn chủ đề trước. | Đã có lỗi. Vui lòng thử lại.
 other={n} bình luận
 Cộng đồng cần JavaScript trong trình duyệt của bạn. | Viết cùng chúng tôi | Bạn đang có ý một bài viết trọn vẹn? Hãy viết ở đây, bài sẽ hiện ngay dưới tên bạn.
+Chưa có trả lời | Ảnh cho thấy gì? | Ai đã chụp? | Ảnh
+Báo cho tôi khi có người trả lời | Xong. Thiết bị này sẽ báo cho bạn. | Đừng báo cho tôi trên thiết bị này nữa | Trình duyệt của bạn đang chặn thông báo từ aflaak.tv. Hãy cho phép trong phần cài đặt cho trang này, rồi nhấn lại. | Trên iPhone hoặc iPad, trước hết hãy thêm AFLAAK vào Màn hình chính: nhấn Chia sẻ, rồi Thêm vào MH chính. Mở từ đó và nhấn nút trong phần cài đặt.

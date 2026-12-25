@@ -7,6 +7,8 @@ import { date } from '../data/ui.js';
 import { credit } from '../data/pictures.js';
 import { updated } from '../community/law.js';
 import { community } from '../community/config.js';
+import { removal } from '../community/removal.js';
+import { href } from '../data/langs.js';
 const { lang, path, text: [title, dek, parts], photo } = Astro.props;
 ---
-<Base lang={lang} path={path} noindex={!community.open} title={title} desc={parts.map((p) => p[1]).join(' ').slice(0, 220)} alts={full}><section class="plain"><header class="hero slim" style={`--c:${credit(photo).c}`}><div class="cam"><Photo name={photo} alt="" eager /></div><div class="say"><h1>{title}</h1><p class="dek">{dek}</p></div></header><div class="body one"><div class="text prose">{parts.map(([h, p]) => <><h2>{h}</h2><p>{p}</p></>)}<p class="note">{lang === 'ar' ? 'آخر تحديث' : 'Last updated'}: {date(lang, updated)}</p></div></div></section></Base>
+<Base lang={lang} path={path} noindex={!community.open} title={title} desc={parts.map((p) => p[1]).join(' ').slice(0, 220)} alts={full}><section class="plain"><header class="hero slim" style={`--c:${credit(photo).c}`}><div class="cam"><Photo name={photo} alt="" eager /></div><div class="say"><h1>{title}</h1><p class="dek">{dek}</p></div></header><div class="body one"><div class="text prose">{parts.map(([h, p]) => <><h2>{h}</h2><p>{p}</p></>)}{community.removal && <p><a href={href(lang, 'community/remove/')}>{removal[lang].ask}</a></p>}<p class="note">{lang === 'ar' ? 'آخر تحديث' : 'Last updated'}: {date(lang, updated)}</p></div></div></section></Base>

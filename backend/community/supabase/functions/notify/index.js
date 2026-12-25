@@ -34,11 +34,24 @@ async function letters(m) {
 }
 // One line a day to the moderators when something waits for them.
 async function remind(m) { if (!m.waiting) return; for (const to of m.mods.slice(0, 5)) if (await db('srv_mail_count', { p_address: `mod:${to}` })) await resend('/emails', 'POST', { from: FROM, to: [to], subject: `مجتمع أفلاك: ${m.waiting} بانتظار مراجعتك`, html: `<div dir="rtl" style="font:16px/1.7 Arial"><p>${esc(m.waiting)} من المنشورات والتعليقات والبلاغات تنتظر مراجعتك.</p><p><a href="https://aflaak.tv/ar/community/#/mod">افتح صفحة الإشراف</a></p></div>` }); }
+// A request to remove something (the page /community/remove/): the moderators get it at once, and once more after a day if it is still open.
+const WHY = { intimate: 'صورة حميمة نُشرت بلا إذن', private: 'معلومات خاصة', copyright: 'حقوق نشر', other: 'سبب آخر' };
+async function removals() {
+  const q = await db('srv_removals'); let n = 0;
+  for (const x of q.list) {
+    const rows = [['السبب', WHY[x.reason]], ['الرابط', x.link], ['ما كتبه', x.said || '-'], ['الاسم', x.name], ['بريده', x.email]].map(([k, v]) => `<p style="margin:0 0 8px"><b>${k}:</b> <bdi>${esc(v)}</bdi></p>`).join('');
+    const line = x.reason === 'intimate' ? (x.hid ? 'أخفيناها فورًا حتى تقرر. والقرار مطلوب خلال 48 ساعة.' : 'لم تُخفَ تلقائيًا. والقرار مطلوب خلال 48 ساعة.') : 'ما زال ظاهرًا حتى تقرر.';
+    let sent = !q.to.length; for (const to of q.to.slice(0, 5)) sent = (await resend('/emails', 'POST', { from: FROM, to: [to], subject: `${x.again ? 'تذكير: ' : ''}طلب إزالة رقم ${+x.id}`, html: `<div dir="rtl" style="font:16px/1.7 Arial"><p>${line}</p>${rows}<p>لا يصل ردك على هذه الرسالة إلى صاحب الطلب.</p></div>` })).ok || sent;
+    if (sent) { await db('srv_removal_told', { p_id: x.id }); n++; }
+  }
+  return n;
+}
 Deno.serve(async (req) => {
   const out = {};
   try {
     if (req.method !== 'POST' || !(await internal(req))) return say(req, { error: 'no' }, 403);
-    out.photos = await settle(); if ((await req.json().catch(() => null))?.only === 'photos') return say(req, out);
+    out.photos = await settle(); const only = (await req.json().catch(() => null))?.only; if (only === 'photos') return say(req, out);
+    if (env('RESEND_API_KEY')) out.removals = await removals(); if (only) return say(req, out);
     if (env('RESEND_API_KEY')) { const m = await db('srv_mail_state'); if (seg.ar && seg.en) out.readers = await readers(m); out.letters = await letters(m); await remind(m); }
     return say(req, out);
   } catch (e) { console.error(e.message); return say(req, { ...out, error: 'try_again' }, 500); }

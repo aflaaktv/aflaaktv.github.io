@@ -5,7 +5,7 @@ const first = (j) => { try { return Object.values(JSON.parse(j))[0]; } catch { r
 const SECRET = env('SUPABASE_SERVICE_ROLE_KEY') ?? first(env('SUPABASE_SECRET_KEYS'));
 const PUBLIC = env('SUPABASE_ANON_KEY') ?? first(env('SUPABASE_PUBLISHABLE_KEYS'));
 const ORIGINS = ['https://aflaak.tv', ...(env('AFLAAK_TEST_ORIGIN') ? [env('AFLAAK_TEST_ORIGIN')] : [])];
-export const cors = (req) => { const o = req.headers.get('origin'); return { 'Access-Control-Allow-Origin': ORIGINS.includes(o) ? o : ORIGINS[0], Vary: 'Origin', 'Access-Control-Allow-Headers': 'authorization, apikey, content-type, x-kind', 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Max-Age': '86400' }; };
+export const cors = (req) => { const o = req.headers.get('origin'); return { 'Access-Control-Allow-Origin': ORIGINS.includes(o) ? o : ORIGINS[0], Vary: 'Origin', 'Access-Control-Allow-Headers': 'authorization, apikey, content-type, x-kind, x-small-of', 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Max-Age': '86400' }; };
 export const say = (req, body, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...cors(req), 'Content-Type': 'application/json', 'X-Content-Type-Options': 'nosniff' } });
 const auth = { apikey: SECRET, Authorization: `Bearer ${SECRET}` };
 // Runs one of the srv_ functions of the database with the server key.
@@ -29,8 +29,11 @@ export const files = {
 export async function settle(owner = null) {
   let n = 0;
   for (const f of await db('srv_photo_work', { p_owner: owner })) {
-    const ok = f.act === 'delete' ? await files.remove(f.stored, [f.path]) : f.act === 'publish' ? await files.move('held', 'photos', f.path) : await files.move('photos', 'held', f.path);
-    if (ok) { await db('srv_photo_done', { p_id: f.id, p_act: f.act }); n++; }
+    // The small copy (f.small) goes out with its picture; when that fails the picture serves alone. Taken back or deleted, it leaves the public place before the picture is reported as moved.
+    let small = false, ok;
+    if (f.act === 'publish') { small = !!f.small && await files.move('held', 'photos', f.small); ok = await files.move('held', 'photos', f.path); if (!ok && small) await files.move('photos', 'held', f.small); }
+    else ok = (!f.small || ((await files.remove('photos', [f.small])) && (await files.remove('held', [f.small])))) && (f.act === 'delete' ? await files.remove(f.stored, [f.path]) : await files.move('photos', 'held', f.path));
+    if (ok) { await db('srv_photo_done', { p_id: f.id, p_act: f.act, p_small: small }); n++; }
   }
   return n;
 }

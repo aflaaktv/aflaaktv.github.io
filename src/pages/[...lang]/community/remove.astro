@@ -1,0 +1,31 @@
+---
+// Anyone can ask for something to be removed here, without an account. The request goes to public.ask_removal (backend/community/supabase/migrations/20261225000016_removal_requests.sql).
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/community.css';
+import { full, langPaths } from '../../../lib/content.js';
+import { community } from '../../../community/config.js';
+import { removal } from '../../../community/removal.js';
+export const getStaticPaths = () => (community.url && community.removal ? langPaths(full) : []);
+const { lang } = Astro.props, t = removal[lang];
+---
+<Base lang={lang} path="community/remove/" title={t.title} desc={t.dek} alts={full} noindex={!community.open} tone="community inner">
+  <div class="cbar" id="cbar"></div>
+  <div class="cbody one"><div class="main">
+    <h1>{t.title}</h1><p class="note">{t.dek}</p><p class="note">{t.danger}</p>
+    <form class="sheet" id="removal" data-url={community.url} data-key={community.key}>
+      <label>{t.link}<input name="link" type="text" inputmode="url" dir="ltr" required maxlength="400" placeholder="https://aflaak.tv/community/p/…" aria-describedby="h1" /><small id="h1">{t.linkHint}</small></label>
+      <fieldset><legend>{t.why}</legend>{Object.entries(t.reasons).map(([k, w]) => <label class="pick"><input type="radio" name="reason" value={k} required /><span>{w}</span></label>)}</fieldset>
+      <p class="note" id="soon" hidden>{t.soon}</p>
+      <label>{t.said}<textarea name="said" rows="4" maxlength="2000" dir="auto" aria-describedby="h2"></textarea><small id="h2">{t.saidHint}</small></label>
+      <label>{t.name}<input name="name" type="text" autocomplete="name" required minlength="2" maxlength="100" dir="auto" aria-describedby="h3" /><small id="h3">{t.nameHint}</small></label>
+      <label>{t.email}<input name="email" type="email" autocomplete="email" required maxlength="200" dir="ltr" aria-describedby="h4" /><small id="h4">{t.emailHint}</small></label>
+      <label class="pick"><input type="checkbox" name="sure" required /><span>{t.sure}</span></label>
+      <p class="problem" role="alert"></p>
+      <p class="acts"><button class="btn go">{t.send}</button></p>
+      <p class="note">{t.keep}</p>
+    </form>
+    <p class="done" id="done" role="status" tabindex="-1" hidden></p>
+  </div></div>
+  <script type="application/json" id="rwords" set:html={JSON.stringify({ done: t.done, e: t.e })} />
+  <script>import '../../../scripts/removal.js';</script>
+</Base>

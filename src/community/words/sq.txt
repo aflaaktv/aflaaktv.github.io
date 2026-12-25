@@ -50,3 +50,5 @@ Emrit i duhen të paktën 2 shenja. | Zgjidh një emër tjetër. | Ky emër për
 Google nuk mundi ta konfirmojë. Provo përsëri. | U ndale te Google. Mund të provosh përsëri kur të duash. | Kthimi nga Google u ndërpre. Shtype butonin edhe një herë. Nëse ndodh sërish, hape aflaak.tv drejtpërdrejt në Chrome ose Safari. | Prit një minutë dhe provo përsëri. | Nuk e arrijmë dot komunitetin tani. Kontrollo lidhjen dhe provo përsëri. | Së pari zgjidh një temë. | Diçka shkoi keq. Provo përsëri.
 one={n} koment; other={n} komente
 Komuniteti ka nevojë për JavaScript në shfletuesin tënd. | Shkruaj me ne | Ke në mendje një artikull të plotë? Shkruaje këtu, dhe shfaqet menjëherë me emrin tënd.
+Pa përgjigje | Çfarë shihet në foto? | Kush e bëri? | Foto
+Më njofto kur dikush përgjigjet | U bë. Kjo pajisje do të të njoftojë. | Mos më njofto më në këtë pajisje | Shfletuesi yt bllokon njoftimet nga aflaak.tv. Lejoji te cilësimet e tij për këtë sajt, pastaj shtyp përsëri. | Në një iPhone ose iPad, shtoje më parë AFLAAK në ekranin bazë: shtyp Ndaj, pastaj Shto në ekranin bazë. Hape prej andej dhe shtyp butonin te cilësimet.

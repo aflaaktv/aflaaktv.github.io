@@ -50,3 +50,5 @@ Jméno musí mít aspoň 2 znaky. | Vyberte si jiné jméno. | Toto uživatelsk�
 Google to nemohl potvrdit. Zkuste to znovu. | Zastavili jste se u Googlu. Můžete to zkusit znovu, kdykoli chcete. | Návrat z Googlu se přerušil. Stiskněte tlačítko ještě jednou. Pokud se to zopakuje, otevřete aflaak.tv přímo v Chromu nebo Safari. | Počkejte minutu a zkuste to znovu. | Komunita je teď nedostupná. Zkontrolujte připojení a zkuste to znovu. | Nejdřív vyberte téma. | Něco se pokazilo. Zkuste to znovu.
 one={n} komentář; few={n} komentáře; many={n} komentáře; other={n} komentářů
 Komunita potřebuje ve vašem prohlížeči JavaScript. | Pište s námi | Máte v hlavě celý článek? Napište ho sem a hned se zobrazí pod vaším jménem.
+Bez odpovědi | Co je na fotce? | Kdo ji vyfotil? | Foto
+Dejte mi vědět, když někdo odpoví | Hotovo. Toto zařízení vám dá vědět. | Na tomto zařízení mi už nedávejte vědět | Váš prohlížeč blokuje oznámení z aflaak.tv. Povolte je v jeho nastavení pro tento web a stiskněte znovu. | Na iPhonu nebo iPadu nejdřív přidejte AFLAAK na plochu: klepněte na Sdílet a pak na Přidat na plochu. Otevřete ho odtamtud a stiskněte tlačítko v nastavení.

@@ -50,3 +50,5 @@ Nama perlu setidaknya 2 karakter. | Pilih nama lain. | Nama pengguna ini sudah d
 Google tidak bisa mengonfirmasi ini. Coba lagi. | Anda berhenti di Google. Anda bisa mencoba lagi kapan saja. | Jalan kembali dari Google terputus. Tekan tombolnya sekali lagi. Jika terulang, buka aflaak.tv langsung di Chrome atau Safari. | Tunggu satu menit lalu coba lagi. | Komunitas sedang tidak terjangkau. Periksa koneksi Anda lalu coba lagi. | Pilih topik dulu. | Ada yang tidak beres. Coba lagi.
 other={n} komentar
 Komunitas memerlukan JavaScript di peramban Anda. | Menulis bersama kami | Punya gagasan artikel utuh? Tulis di sini, dan artikel itu langsung tampil dengan nama Anda.
+Belum dijawab | Apa yang terlihat di foto ini? | Siapa yang memotretnya? | Foto
+Kabari saya saat ada yang menjawab | Selesai. Perangkat ini akan mengabari Anda. | Jangan kabari saya lagi di perangkat ini | Peramban Anda memblokir notifikasi dari aflaak.tv. Izinkan di setelannya untuk situs ini, lalu tekan lagi. | Di iPhone atau iPad, tambahkan dulu AFLAAK ke Layar Utama: ketuk Bagikan, lalu Tambah ke Layar Utama. Buka dari sana dan tekan tombolnya di setelan.

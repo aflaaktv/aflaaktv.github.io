@@ -50,3 +50,5 @@ Navnet trenger minst 2 tegn. | Velg et annet navn. | Brukernavnet er opptatt ell
 Google kunne ikke bekrefte dette. Prøv igjen. | Du stoppet hos Google. Du kan prøve igjen når du vil. | Veien tilbake fra Google ble brutt. Trykk på knappen én gang til. Skjer det igjen, åpne aflaak.tv direkte i Chrome eller Safari. | Vent et minutt og prøv igjen. | Vi får ikke kontakt med fellesskapet akkurat nå. Sjekk tilkoblingen og prøv igjen. | Velg et tema først. | Noe gikk galt. Prøv igjen.
 one={n} kommentar; other={n} kommentarer
 Fellesskapet trenger JavaScript i nettleseren din. | Skriv sammen med oss | Har du en hel artikkel i tankene? Skriv den her, så vises den med en gang under navnet ditt.
+Ingen svar ennå | Hva viser bildet? | Hvem tok det? | Foto
+Si fra når noen svarer | Ferdig. Denne enheten sier fra. | Slutt å si fra på denne enheten | Nettleseren din blokkerer varsler fra aflaak.tv. Tillat dem i innstillingene for dette nettstedet, og trykk igjen. | På en iPhone eller iPad legger du først AFLAAK til på Hjem-skjermen: trykk på Del og så på Legg til på Hjem-skjerm. Åpne derfra, og trykk på knappen i innstillingene.

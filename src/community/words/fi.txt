@@ -50,3 +50,5 @@ Nimessä on oltava vähintään 2 merkkiä. | Valitse toinen nimi. | Käyttäjä
 Google ei pystynyt vahvistamaan tätä. Yritä uudelleen. | Keskeytit Googlen sivulla. Voit yrittää uudelleen milloin vain. | Paluu Googlesta katkesi. Paina painiketta vielä kerran. Jos näin käy taas, avaa aflaak.tv suoraan Chromessa tai Safarissa. | Odota minuutti ja yritä uudelleen. | Yhteisöön ei saada nyt yhteyttä. Tarkista yhteytesi ja yritä uudelleen. | Valitse ensin aihe. | Jokin meni vikaan. Yritä uudelleen.
 one={n} kommentti; other={n} kommenttia
 Yhteisö tarvitsee selaimessasi JavaScriptin. | Kirjoita kanssamme | Onko mielessäsi kokonainen artikkeli? Kirjoita se tähän, niin se näkyy heti omalla nimelläsi.
+Vailla vastausta | Mitä kuvassa näkyy? | Kuka sen otti? | Kuva
+Kerro, kun joku vastaa | Valmista. Tämä laite kertoo sinulle. | Lopeta kertominen tällä laitteella | Selaimesi estää aflaak.tv:n ilmoitukset. Salli ne sen asetuksissa tälle sivustolle ja paina uudelleen. | Lisää AFLAAK iPhonessa tai iPadissa ensin Koti-valikkoon: napauta Jaa ja sitten Lisää Koti-valikkoon. Avaa se sieltä ja paina painiketta asetuksissa.

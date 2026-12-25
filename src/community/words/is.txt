@@ -50,3 +50,5 @@ Nafnið þarf minnst 2 stafi. | Veldu annað nafn. | Þetta notandanafn er frát
 Google gat ekki staðfest þetta. Reyndu aftur. | Þú hættir hjá Google. Þú getur reynt aftur hvenær sem er. | Leiðin til baka frá Google rofnaði. Ýttu einu sinni enn á hnappinn. Ef þetta gerist aftur skaltu opna aflaak.tv beint í Chrome eða Safari. | Bíddu í mínútu og reyndu aftur. | Við náum ekki sambandi við samfélagið núna. Athugaðu tenginguna og reyndu aftur. | Veldu fyrst efni. | Eitthvað fór úrskeiðis. Reyndu aftur.
 one={n} athugasemd; other={n} athugasemdir
 Samfélagið þarf JavaScript í vafranum þínum. | Skrifaðu með okkur | Ertu með heila grein í huga? Skrifaðu hana hér og hún birtist strax undir þínu nafni.
+Ekkert svar enn | Hvað sést á myndinni? | Hver tók hana? | Mynd
+Láttu mig vita þegar einhver svarar | Búið. Þetta tæki lætur þig vita. | Hætta að láta mig vita í þessu tæki | Vafrinn þinn lokar á tilkynningar frá aflaak.tv. Leyfðu þær í stillingum hans fyrir þennan vef og ýttu aftur. | Í iPhone eða iPad skaltu fyrst bæta AFLAAK við heimaskjáinn: ýttu á Deila og svo á Bæta á heimaskjá. Opnaðu þaðan og ýttu á hnappinn í stillingunum.

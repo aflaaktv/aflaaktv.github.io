@@ -50,3 +50,5 @@ e.name e.name_taken e.handle e.age e.terms e.already e.bad_proof
 e.google e.google_no e.google_lost e.wait e.offline e.bad_topic e.try_again
 count
 noscript writeH writeSay
+tabs.open photoAlt photoBy photoCredit
+tellMe tellOn tellOff tellNo tellPhone

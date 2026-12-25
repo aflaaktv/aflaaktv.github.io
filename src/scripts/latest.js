@@ -3,10 +3,10 @@
 import { built, pageOf } from '../community/built.js';
 import { h, icon, nf, time, face, base } from '../community/core.js';
 const SHOWN = 5;
-const first = (p) => p.photos?.find((f) => f.stored === 'photos' && f.src)?.src;
+const first = (p) => p.photos?.find((f) => f.stored === 'photos' && f.src);
 const cut = (t, n = 150) => { t = t.replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim(); return t.length > n ? `${t.slice(0, n).replace(/\s+\S*$/, '')}…` : t; };
 function tile(p, word) {
-  const said = p.tr?.text ?? p, src = first(p), img = src && h('img', { class: 'ph', src, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' }); if (img) img.onerror = () => img.remove();
+  const said = p.tr?.text ?? p, f = first(p), img = f && h('img', { class: 'ph', src: f.thumb ?? f.src, alt: f.alt ?? '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' }); if (img) img.onerror = () => img.remove();
   return h('a', { class: `tile t-${p.topic}`, href: pageOf(p.id) ?? `${base()}#/p/${+p.id}` }, img, h('span', { class: 'over' }, h('strong', { dir: 'auto', lang: p.tr?.lang }, cut(said.title || said.body || '')),
     h('span', { class: 'who1' }, face(p.author), h('bdi', {}, p.author?.name ?? 'AFLAAK'), h('i', {}, time(p.created_at)), p.replies > 0 && h('i', { class: 'n1', 'aria-label': `${word}: ${nf(p.replies)}` }, icon('talk'), nf(p.replies)), p.views > 0 && h('i', { class: 'n1' }, icon('eye'), nf(p.views)))));
 }

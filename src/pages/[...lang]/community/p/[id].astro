@@ -32,7 +32,8 @@ const ld = [{ '@type': p.size ? 'Article' : 'DiscussionForumPosting', headline: 
       <header><span class="by"><a class="who" href={`${home}#/u/${p.author.handle}`} rel="ugc"><b dir="auto">{p.author.name}</b></a><span class="meta"><time datetime={p.created_at}>{when(p.created_at)}</time> · {label}</span></span></header>
       {x.title && <h1 dir="auto" lang={x.lang}>{x.title}</h1>}
       <div class="txt" dir="auto" lang={x.lang}>{pieces(x.body).map((s) => (s.u ? <a href={s.u} rel="nofollow ugc noopener noreferrer" target="_blank" dir="ltr">{s.s}</a> : s.s))}</div>
-      {p.photos.length > 0 && <div class={`pics n${Math.min(p.photos.length, 4)}`}>{p.photos.map((f, i) => <img src={f.src} width={f.w} height={f.h} alt="" loading={i ? 'lazy' : 'eager'} decoding="async" />)}</div>}
+      {p.photos.length > 0 && <div class={`pics n${Math.min(p.photos.length, 4)}`}>{p.photos.map((f, i) => <img src={p.photos.length > 1 ? f.thumb : f.src} width={f.w} height={f.h} alt={f.alt} loading={i ? 'lazy' : 'eager'} decoding="async" />)}</div>}
+      {p.photos.some((f) => f.credit) && <p class="credit">{t.photoCredit}: <bdi>{[...new Set(p.photos.map((f) => f.credit).filter(Boolean))].join(', ')}</bdi></p>}
       {p.size && <div class="art" lang={p.lang}>{paragraphs(p.article).map((b) => (b.startsWith('## ') ? <h2 dir="auto">{b.slice(3)}</h2> : <p dir="auto">{pieces(b).map((s) => (s.u ? <a href={s.u} rel="nofollow ugc noopener noreferrer" target="_blank" dir="ltr">{s.s}</a> : s.s))}</p>))}</div>
         <section class="artend"><h2>{t.art.sources}</h2>{p.sources ? <ol>{p.sources.split('\n').filter((s) => s.trim()).map((l) => <li dir="auto">{pieces(l).map((s) => (s.u ? <a href={s.u} rel="nofollow ugc noopener noreferrer" target="_blank" dir="ltr">{s.s}</a> : s.s))}</li>)}</ol> : <p class="note">{t.art.noSources}</p>}{p.author.role !== 'mod' && <p class="note">{t.art.byMember}</p>}</section>}
     </article>

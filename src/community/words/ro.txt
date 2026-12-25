@@ -50,3 +50,5 @@ Numele are nevoie de cel puțin 2 caractere. | Alege alt nume. | Acest nume de u
 Google nu a putut confirma. Încearcă din nou. | Te-ai oprit la Google. Poți încerca din nou oricând. | Întoarcerea de la Google s-a întrerupt. Apasă încă o dată butonul. Dacă se repetă, deschide aflaak.tv direct în Chrome sau Safari. | Așteaptă un minut și încearcă din nou. | Nu putem ajunge acum la comunitate. Verifică-ți conexiunea și încearcă din nou. | Alege mai întâi o temă. | Ceva nu a mers. Încearcă din nou.
 one={n} comentariu; few={n} comentarii; other={n} de comentarii
 Comunitatea are nevoie de JavaScript în browserul tău. | Scrie cu noi | Ai în minte un articol întreg? Scrie-l aici și apare imediat sub numele tău.
+Fără răspuns | Ce se vede în fotografie? | Cine a făcut-o? | Foto
+Anunță-mă când răspunde cineva | Gata. Acest dispozitiv te va anunța. | Nu mă mai anunța pe acest dispozitiv | Browserul tău blochează notificările de la aflaak.tv. Permite-le în setările lui pentru acest site, apoi apasă din nou. | Pe un iPhone sau iPad, adaugă întâi AFLAAK pe ecranul principal: apasă Partajează, apoi Adaugă pe ecranul principal. Deschide-l de acolo și apasă butonul din setări.

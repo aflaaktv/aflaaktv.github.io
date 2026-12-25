@@ -50,3 +50,5 @@ Ad en az 2 karakter olmalı. | Başka bir ad seç. | Bu kullanıcı adı alınm�
 Google bunu doğrulayamadı. Yeniden dene. | Google’da durdun. İstediğin zaman yeniden deneyebilirsin. | Google’dan dönüş yarıda kesildi. Düğmeye bir kez daha bas. Yine olursa aflaak.tv’yi doğrudan Chrome ya da Safari’de aç. | Bir dakika bekle ve yeniden dene. | Şu anda topluluğa ulaşamıyoruz. Bağlantını denetle ve yeniden dene. | Önce bir konu seç. | Bir şeyler ters gitti. Yeniden dene.
 one={n} yorum; other={n} yorum
 Topluluk için tarayıcında JavaScript gerekir. | Bizimle yaz | Aklında bütün bir makale mi var? Buraya yaz, hemen senin adınla görünsün.
+Yanıtsız | Fotoğrafta ne görülüyor? | Kim çekti? | Fotoğraf
+Biri yanıtlayınca bana haber ver | Tamam. Bu cihaz sana haber verecek. | Bu cihazda artık haber verme | Tarayıcın aflaak.tv bildirimlerini engelliyor. Ayarlarından bu site için izin ver, sonra yeniden bas. | iPhone veya iPad’de önce AFLAAK’ı ana ekrana ekle: Paylaş’a, sonra Ana Ekrana Ekle’ye dokun. Oradan aç ve ayarlardaki düğmeye bas.

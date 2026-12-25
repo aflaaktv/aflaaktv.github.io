@@ -25,6 +25,7 @@
   "functions": {
     // Each function checks the caller itself (a member's session, or our own database's key).
     "photo": { "verify_jwt": false, "entrypoint": "./functions/photo/index.js" }, "account": { "verify_jwt": false, "entrypoint": "./functions/account/index.js" },
-    "mail": { "verify_jwt": false, "entrypoint": "./functions/mail/index.js" }, "notify": { "verify_jwt": false, "entrypoint": "./functions/notify/index.js" }
+    "mail": { "verify_jwt": false, "entrypoint": "./functions/mail/index.js" }, "notify": { "verify_jwt": false, "entrypoint": "./functions/notify/index.js" },
+    "translate": { "verify_jwt": false, "entrypoint": "./functions/translate/index.js" }, "push": { "verify_jwt": false, "entrypoint": "./functions/push/index.js" }
   }
 }

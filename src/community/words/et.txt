@@ -50,3 +50,5 @@ Nimes peab olema vähemalt 2 tähemärki. | Vali mõni muu nimi. | See kasutajan
 Google ei saanud seda kinnitada. Proovi uuesti. | Katkestasid Google’i lehel. Võid igal ajal uuesti proovida. | Tagasitee Google’ist katkes. Vajuta nuppu veel kord. Kui see kordub, ava aflaak.tv otse Chrome’is või Safaris. | Oota minut ja proovi uuesti. | Me ei saa praegu kogukonnaga ühendust. Kontrolli ühendust ja proovi uuesti. | Vali esmalt teema. | Midagi läks valesti. Proovi uuesti.
 one={n} kommentaar; other={n} kommentaari
 Kogukond vajab sinu brauseris JavaScripti. | Kirjuta koos meiega | Kas sul on mõttes terve artikkel? Kirjuta see siia ja see ilmub kohe sinu nime all.
+Vastuseta | Mida fotol näha on? | Kes selle tegi? | Foto
+Anna teada, kui keegi vastab | Valmis. See seade annab sulle teada. | Ära anna selles seadmes enam teada | Sinu brauser blokeerib saidi aflaak.tv teavitusi. Luba need selle saidi jaoks brauseri seadetes ja vajuta uuesti. | iPhone’is või iPadis lisa AFLAAK esmalt avakuvale: vajuta Jaga ja siis Lisa avakuvale. Ava see sealt ja vajuta seadetes olevat nuppu.

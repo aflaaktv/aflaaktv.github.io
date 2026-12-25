@@ -1,4 +1,4 @@
-// POST a JPEG: it is checked, rebuilt without hidden data and kept in the private bucket. POST {} : puts the caller's own approved photos in their public place.
+// POST a JPEG: it is checked, rebuilt without hidden data and kept in the private bucket. With X-Small-Of: ID it is the small copy of the caller's own picture that was sent a moment ago. POST {} : puts the caller's own approved photos in their public place.
 import { cleanJpeg } from '../_shared/jpeg.js';
 import { cors, say, member, db, files, settle } from '../_shared/server.js';
 Deno.serve(async (req) => {
@@ -8,6 +8,12 @@ Deno.serve(async (req) => {
     const u = await member(req); if (!u) return say(req, { error: 'sign_in' }, 401);
     if ((req.headers.get('content-type') ?? '').startsWith('application/json')) { await req.body?.cancel(); return say(req, { moved: await settle(u.id) }); }
     if (req.headers.get('content-type') !== 'image/jpeg' || +(req.headers.get('content-length') ?? 1e9) > 600000) { await req.body?.cancel(); return say(req, { error: 'photo' }, 400); }
+    const of = req.headers.get('x-small-of'); if (of !== null) {
+      if (!/^[0-9a-f-]{36}$/.test(of)) { await req.body?.cancel(); return say(req, { error: 'photo' }, 400); }
+      let c; try { c = cleanJpeg(new Uint8Array(await req.arrayBuffer()), { maxSide: 700, maxBytes: 200000 }); } catch { return say(req, { error: 'photo' }, 400); }
+      const path = await db('srv_photo_small', { p_owner: u.id, p_id: of, p_bytes: c.bytes.length }); await files.put('held', path, c.bytes); await db('srv_photo_small', { p_owner: u.id, p_id: of, p_bytes: c.bytes.length, p_done: true });
+      return say(req, { small: true });
+    }
     const kind = req.headers.get('x-kind') === 'avatar' ? 'avatar' : 'post';
     let p; try { p = cleanJpeg(new Uint8Array(await req.arrayBuffer()), kind === 'avatar' ? { maxSide: 512, maxBytes: 150000 } : {}); } catch { return say(req, { error: 'photo' }, 400); }
     const row = await db('srv_photo_add', { p_owner: u.id, p_kind: kind, p_w: p.w, p_h: p.h, p_bytes: p.bytes.length });
