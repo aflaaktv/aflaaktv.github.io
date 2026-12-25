@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Stage from '../../components/Stage.astro';
 import Doors from '../../components/Doors.astro';
 import TimeWalk from '../../components/TimeWalk.astro';
+import GuessDoor from '../../components/GuessDoor.astro';
 import World from '../../components/World.astro';
 import Latest from '../../components/Latest.astro';
 import Quiz from '../../components/Quiz.astro';
@@ -26,6 +27,7 @@ const INTRO = { en: 'Documentaries on ancient mysteries, science and space, each
   <Doors lang={lang} />
   <section class="papers band"><h2><a href={href(lang, 'news/')}>{u.news}</a></h2><News list={news.slice(0, 4)} lang={lang} /></section>
   {fresh.length > 0 && <section class="band" style="padding-top:0"><h2 style="margin-bottom:.45em"><a class="quiet" href={href(lang, 'articles/')}>{u.articles}</a></h2><div class="wall films">{fresh.map((a) => <ArticleCard a={a} lang={lang} />)}</div></section>}
+  <GuessDoor lang={lang} />
   <TimeWalk lang={lang} />
   <Latest lang={lang} />
   <section class="scene"><Photo name="stars" alt="" /><div><h2>{u.sky}</h2><p>{u.skyLead}</p><p class="acts"><a class="btn go" href={href(lang, 'sky/')}>{u.timeWalk}</a></p></div></section>
