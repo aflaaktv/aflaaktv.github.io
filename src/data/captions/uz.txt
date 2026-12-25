@@ -43,3 +43,5 @@ scribe|O‘tirgan mirza, Saqqaradan topilgan, yoshi 4500 yildan oshgan bo‘yalg
 houadmosaic|Idlib viloyatidagi boshqa bir Vizantiya cherkovi polidan parcha: Houaddagi Avliyo Georgiy cherkovining milodiy 568-yilga oid mozaikasi, hozir Maarrat an-Numon muzeyida. Bu yangi topilma emas.
 hubblesm4|Hubble kosmik teleskopi, 2009-yilda Atlantis kosmik kemasidan suratga olingan. Bu sayyora yoki uning yulduzi surati emas.
 haruna|Shibukavadan koʻrinadigan Haruna togʻi. Uning VI asrdagi pemzasi qabrlarni koʻmib yuborgan; qabrlarning oʻzi suratda yoʻq.
+derinkuyu|Zina yonidagi tokchasida turgan tosh eshik, Derinkuyu
+derinkuyu2|Derinkuyudagi shamollatish qudug‘iga yuqoridan nazar

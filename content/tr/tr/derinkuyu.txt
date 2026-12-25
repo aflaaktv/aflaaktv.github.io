@@ -1,0 +1,51 @@
+# cc82bc718c
+T Derinkuyu 1963'ten önce gerçekten bilinmiyor muydu?
+D Bir adam bir duvarı yıktı ve kasabasının altında bir şehirle karşılaştı. 1916'da basılan bir kitap onu çoktan anlatmıştı.
+C 1963'ten önce Derinkuyu yeraltı şehrini kimse bilmiyordu | Cambridge'de 1916'da basılan bir kitap, galerilerine yapılan bir ziyareti anlatır.
+C İnsanlar Derinkuyu'nun yeraltı odalarını sığınak olarak kullandı | İçeriden kapanan taş kapılar onları korur; bölgenin köylüleri de böyle yerlere sığınak derdi.
+C Derinkuyu yeraltı şehri 20.000 kişiyi barındırabiliyordu | Yayımlanan sayılar 3.000 ile 50.000 arasında değişir. Hiçbirinin arkasında bir hesap bulamadık.
+C Derinkuyu yeraltı şehrini Hititler kazdı | Bazı yazarlar böyle söyler. Bunu kanıtlayan, oradan çıkmış tarihlendirilmiş bir buluntuya rastlamadık.
+C İşçiler 1995'te Sfenks'e giden tüneller ortaya çıkardı | İddia 2011 tarihli kısa bir bölüme dayanır. Bir kazı raporu bulamadık.
+===
+Hikâye tek cümleye sığar. 1963'te Derinkuyu kasabasında bir adam evinin bir duvarını yıktı ve bir yeraltı şehrine inen bir yol buldu. Şehir gerçek. “Buldu” sözcüğüne ise bir daha bakmak gerekir.
+
+## Adı bilinmeyen adam
+
+Türk araştırmacılar yerin 1963'te tesadüfen bulunduğunu yazar [okuyucu] [kocalar]. Kültür ve Turizm Bakanlığı 1965'te ziyarete açıldığını belirtir [museum]. Ayrıntılar daha belirsizdir. Bir anlatıya göre adam evini onarıyordu. Bir başkasına göre duvardaki bir aralıkta sürekli kaybolan tavuklarını arıyordu [snopes]. Yazar Frank Jacobs, hiçbir anlatının onun adını vermediğine dikkat çeker [bigthink]. Biz de 1963'ten kalma bir belge bulamadık.
+
+## 1916 tarihli kitap
+
+1923'e kadar kasabada, buraya Malakopi diyen, Rumca konuşan kalabalık bir Hristiyan topluluğu yaşıyordu. Cambridge'li araştırmacı R. M. Dawkins, lehçelerini kaydetmek için 1909-1911 yıllarındaki gezilerinde buraya uğradı. Duvarın yıkılmasından 47 yıl önce basılan kitabında, Malakopi'nin yeraltı galerilerinin “büyük derinlikleriyle ünlü” olduğunu yazar [dawkins].
+
+Bunlardan birini gezdi. Kilisenin kör ilahicisi Khristos'un evinin altında, beş taş kapıyla korunan çok sayıda oda vardı. Kapıların ardında dik basamaklar, bir kuyunun bacasına açılan bir deliği bulunan küçük bir odaya iniyordu [dawkins].
+
+Böyle yerlerin ne işe yaradığını da açıklar. Bölgenin köylerinde üstteki odalar kiler olarak kullanılıyor, halk galerilere sığınak diyordu. 1909'da Adana'daki katliamların haberi gelince yakındaki Axo'nun halkından birçoğu kendi galerilerine indi ve birkaç gece yerin üstünde uyumaya cesaret edemedi [dawkins].
+
+1923'te Yunanistan ile Türkiye azınlıklarını mübadele etmekte anlaştı ve kasabanın Rumları ayrıldı. Yeraltı şehrine dair bildikleri de onlarla birlikte gitti, diye yazar Jacobs [bigthink]. Bu yüzden 1963 için yeniden keşif demek daha doğrudur.
+
+## 20.000 kişi sığar mıydı?
+
+Bu sayı her yerde karşına çıkar. Mühendislerin yazdığı bir makale onu nasıl hesaplandığını söylemeden yineler [nyvlt]. Tek sayı da bu değil. Bir Türk turizm ansiklopedisi 3.000 ila 5.000 kişiden söz eden kaynakları anar [okuyucu]. 2018 tarihli bir Türk araştırması yaklaşık 50.000 sayısını söylenegelen bir şey olarak aktarır [kocalar]. Üçünün de arkasında yayımlanmış bir hesap bulamadık.
+
+Bir başka sayı bunları tartmaya yardım eder. Dawkins oradayken bütün kasabayı yaklaşık 2.000 Hristiyan ve 800 Türk olarak tahmin etmişti [dawkins]. Yirmi bin bunun yedi katıdır. Kasaba başka yüzyıllarda daha büyük olabilir, başka köylerden insanlar da oraya sığınmış olabilir. Ama kaç kişi olduklarını kimse göstermedi.
+
+## Neler ölçüldü
+
+- **Derinlik:** bakanlık yaklaşık 85 metre verir [museum]. Bölgenin yeraltı yerleşimlerini inceleyen araştırmacılar, bildikleri katların derinliğini yaklaşık 45-50 metre olarak belirtir [bixio] [survey].
+- **Uzunluk:** iki bölümünde kaydedilen geçitler toplam 2,5 kilometreyi aşar ve bütünü kesinlikle daha uzundur [bixio]. Şehrin yaklaşık onda biri ziyarete açıktır [museum].
+- **Hava:** 50'den fazla havalandırma bacası sayılmıştır [nyvlt].
+- **Kapılar:** çapları 1 ila 1,6 metre olan taş disklerdir [survey]; bir oyuktan yuvarlanıp geçidi içeriden kapatırlar [dawkins]. Kısa video her katın kapatılabildiğini söyler. Araştırmacılar ilk katta böyle kapılar görmedi; bunun nedeni büyük olasılıkla girişlerin evlerin içinde gizlenmiş olmasıdır [survey].
+
+## Kim kazdı, ne zaman?
+
+Oyulmuş kaya yaşını söylemez. Bölgenin yeraltı yerleşimleri neredeyse boş bulundu; içlerinde birkaç Bizans çömleği parçasıyla birkaç küpten fazlası yoktu [survey]. Bazı yazarlar İsa'dan çok önceki Hititleri ya da Frigleri anar [bigthink]. Derinkuyu'dan bunu kanıtlayan tarihlendirilmiş bir buluntuya rastlamadık.
+
+Roberto Bixio ile Ali Yamaç, bölgenin sığınaklarını en çok yedinci yüzyılın ortasından on birinci yüzyılın başına uzanan döneme, Arap ordularının Kapadokya'ya akınlar düzenlediği yıllara bağlar [bixio]. O dönemin metinleri de buna uyar. Leo Diakonos onuncu yüzyılda, oradaki insanlara oyuklara, yarıklara ve labirentlere girdikleri için mağara insanları dendiğini yazar [survey]. Dokuzuncu yüzyılda ise Arapça yazan coğrafyacı İbn Hurdâzbih, aynı kasaba olan Malakûbiye'yi el-Metâmîr dediği yerler, yani yeraltı ambarları arasında sayar. Adını da değirmen taşlarının kesildiği yer olarak açıklar [khurdad].
+
+## Ya Sfenks'in yanındaki tüneller?
+
+Kısa video Gize'de biter. 1995'te Sfenks yakınındaki işçilerin ona doğru inen iki tünel ortaya çıkardığını söyler. Bunu ancak yazar Brian Haughton'ın 2011'de yayımlanan kısa bir bölümüne kadar izleyebiliyoruz [haughton]. Bir kazı raporu bulamadık. Böyle bir rapor olmadıkça bu bir iddia olarak kalır.
+
+## Çözülmemiş olanlar
+
+Derinkuyu'nun eksiksiz bir incelemesi henüz yok [survey]. İlk odayı kimin oyduğu, şehrin kaç kişi alabildiği ve insanların orada ne kadar kalabildiği açık sorulardır. Eksiksiz bir plan ve derin katlardan çıkacak tarihlendirilmiş buluntular bize herhangi bir yuvarlak sayıdan daha çok şey söylerdi.
