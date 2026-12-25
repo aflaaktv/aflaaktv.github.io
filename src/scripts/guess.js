@@ -2,8 +2,8 @@
 import { Map as Flat, Marker } from './flatmap.js';
 import { score, squares } from '../lib/score.js';
 import { today, dateOf, pick, midnight } from '../lib/day.js';
-// Remembering a visitor's answers on their own device. It stays off until the privacy page says so.
-const KEEP = false;
+// Remembering a visitor's answers, points and days in a row, on their own device only: the privacy page says so ("On your device"). Nothing of it is sent.
+const KEEP = true;
 const app = document.querySelector('.gz'), $ = (s, r = app) => r.querySelector(s), D = JSON.parse($('#gz').textContent), T = D.t;
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, small = matchMedia('(max-width:860px)').matches, rtl = document.documentElement.dir === 'rtl';
 const plain = (n) => new Intl.NumberFormat(D.lang === 'fa' ? 'fa' : 'en', { useGrouping: false }).format(n), nums = D.lang === 'ar' ? 'ar-u-nu-latn' : D.lang;
@@ -75,7 +75,8 @@ function reveal(fresh) {
   const cy = y0 + dy / 2, lat = (Math.atan(Math.sinh(Math.PI * (1 - 2 * cy))) * 180) / Math.PI; map.flyTo({ center: [(x0 + dx / 2) * 360 - 180, lat], zoom: z, duration: 1400, curve: 1.2 });
   const url = D.url + (n === today() ? '' : `#${n}`), text = `${T.title} #${plain(n)}\n📍 ${squares(s.place)}\n⏳ ${squares(s.time)}\n${plain(s.all)}/100\n${url}`;
   const share = $('.gz-share'); share.onclick = async () => { try { if (navigator.share && matchMedia('(pointer:coarse)').matches) return await navigator.share({ text }); } catch (e) { if (e.name === 'AbortError') return; } try { await navigator.clipboard.writeText(text); const l = $('span', share), was = l.textContent; if (was === D.copied) return; l.textContent = D.copied; setTimeout(() => (l.textContent = was), 1800); } catch {} };
-  if (n === today()) { const k = kept.get(); if (fresh) { k.run = k.last === n - 1 ? (k.run || 0) + 1 : 1; k.last = n; k.was = [guess, year, s.all]; kept.set(k); } if (KEEP) { const e = $('.gz-streak'); e.hidden = false; $('b', e).textContent = plain(k.run || 1); } }
+  if (fresh) { const k = kept.get(); (k.pts ??= {})[n] ??= s.all; if (n === today() && !(k.last >= n)) { k.run = k.last === n - 1 ? (k.run || 0) + 1 : 1; k.last = n; k.was = [guess, year, s.all]; } kept.set(k); }
+  if (n === today()) { const k = kept.get(); if (KEEP) { const e = $('.gz-streak'); e.hidden = false; $('b', e).textContent = plain(k.run || 1); } }
   if (fresh) $('.gz-map').scrollIntoView({ block: small ? 'start' : 'nearest', behavior: calm ? 'auto' : 'smooth' });
 }
 
@@ -86,8 +87,9 @@ function start() {
   guess = year = answer = pending = null; done = false; app.classList.remove('gz-told', 'dated'); range.disabled = false; range.value = 620; out.textContent = small ? '····' : '?'; band.hidden = end.hidden = true; $('.gz-go').hidden = false; $('.gz-tap').hidden = false; mine.el.hidden = real.el.hidden = true; line.setAttribute('d', ''); map.jumpTo(HOME); ready();
   app.style.setProperty('--c', col); const im = $('.gz-pic img'); im.width = w; im.height = h; im.style.setProperty('--r', w / h); im.srcset = `/guess/${id}-s.webp ${Math.round(w * Math.min(1, 620 / Math.max(w, h)))}w, /guess/${id}-l.webp ${Math.round(w * Math.min(1, 1300 / Math.max(w, h)))}w`; im.sizes = '(max-width:860px) 100vw, 48vw'; im.src = `/guess/${id}-l.webp`;
   $('.gz-no b').textContent = `#${plain(n)}`; $('.gz-no time').textContent = new Intl.DateTimeFormat(D.loc, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(dateOf(n));
+  const had = kept.get(), pts = had.pts || {}; $('.gz-no span').textContent = n === now && had.last === now - 1 && had.run ? `${T.streak}: ${plain(had.run)}` : '';
   const past = []; for (let k = now; k > Math.max(0, now - 30); k--) if (k !== n) past.push(k); old.hidden = !past.length;
-  old.querySelector('ol').innerHTML = past.map((k) => `<li><a href="#${k}"><img src="/guess/${pick(D.list, k)[0]}-s.webp" alt="" loading="lazy" decoding="async"><b>#${plain(k)}</b></a></li>`).join('');
+  old.querySelector('ol').innerHTML = past.map((k) => `<li><a href="#${k}"><img src="/guess/${pick(D.list, k)[0]}-s.webp" alt="" loading="lazy" decoding="async"><b>#${plain(k)}${pts[k] === undefined ? '' : `<i>${plain(pts[k])}</i>`}</b></a></li>`).join('');
   clearInterval(timer); const next = $('.gz-next'); next.hidden = n !== now;
   if (n === now) { const clock = () => { if (today() !== now) { clearInterval(timer); return location.hash || done ? (next.innerHTML = `<a class="btn go" href="${D.url}">${T.play}</a>`) : start(); } const s = Math.floor(midnight() / 1000); $('b', next).textContent = [s / 3600, (s / 60) % 60, s % 60].map((v) => plain(Math.floor(v)).padStart(2, plain(0))).join(':'); }; clock(); timer = setInterval(clock, 1000); }
   const k = kept.get(); if (n === now && k.last === n && k.was) { [guess, year] = k.was; range.value = Math.round(spotOf(year) * 1000); out.textContent = yearText(year); app.classList.add('dated'); place(mine, guess); $('.gz-tap').hidden = true; load().then((a) => { answer = a; reveal(false); }, () => {}); }
