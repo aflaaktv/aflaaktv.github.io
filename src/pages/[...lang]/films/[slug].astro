@@ -22,7 +22,7 @@ import { href, langs, site, subscribe } from '../../../data/langs.js';
 import { render } from '../../../lib/markup.js';
 import { art, readIn } from '../../../data/art.js';
 import Tongues from '../../../components/Tongues.astro';
-import { hero, inside, credit, caption } from '../../../data/pictures.js';
+import { hero, inside, credit, caption, licence } from '../../../data/pictures.js';
 export const getStaticPaths = () => langPaths().flatMap((p) => videos.map((v) => ({ params: { ...p.params, slug: v.slug }, props: { ...p.props, slug: v.slug } })));
 const { lang, slug } = Astro.props;
 const v = videos.find((x) => x.slug === slug), u = ui[lang], t = text(v, lang), path = `films/${slug}/`;
@@ -64,7 +64,7 @@ const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
         <Talk lang={lang} slug={slug} />
         {newsOf(v).length > 0 && <section class="pair"><h2>{u.news}</h2><News list={newsOf(v)} lang={lang} lead={false} /></section>}
         <Share lang={lang} url={url} title={t.title} />
-        <section id="sources"><h2>{u.sources}</h2><Sources sources={v.sources} lang={lang} more={page ? v.more : []} />{T && <Fixes lang={lang} fixes={v.fixes} />}{T && <p class="note">{T.eds} {T.wrong} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p>}<p class="note">{T && `${T.pic}${lang === 'fr' ? '\u00a0' : ''}: ${caption(pic, lang).replace(/\.$/, '')}. `}{pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section>
+        <section id="sources"><h2>{u.sources}</h2><Sources sources={v.sources} lang={lang} more={page ? v.more : []} />{T && <Fixes lang={lang} fixes={v.fixes} />}{T && <p class="note">{T.eds} {T.wrong} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p>}<p class="note">{T && `${T.pic}${lang === 'fr' ? '\u00a0' : ''}: ${caption(pic, lang).replace(/\.$/, '')}. `}{pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{licence(pc, lang)}</a> : licence(pc, lang)}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section>
         <Suggest lang={lang} />
         <Comments lang={lang} path={`films/${slug}`} v={v} />
       </div>

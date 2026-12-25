@@ -57,3 +57,7 @@ export const captionIn = (name, lang) => (lang === 'en' || lang === 'ar' ? (cap[
 export const caption = (name, lang) => captionIn(name, lang) ?? (more[lang] ? captionIn(name, 'en') : '');
 export const credit = (name) => credits[name];
 export const names = Object.keys(credits).filter((n) => cap[n] ?? credits[n].cap);
+
+// "Public domain" in the language of the page. The names of other licences stay as they are.
+const free = {"es": "Dominio público", "pt": "Domínio público", "fr": "Domaine public", "de": "Gemeinfrei", "it": "Pubblico dominio", "nl": "Publiek domein", "ca": "Domini públic", "ru": "Общественное достояние", "uk": "Суспільне надбання", "bg": "Обществено достояние", "sr": "Јавно власништво", "hr": "Javno dobro", "sl": "Javna last", "sk": "Voľné dielo", "cs": "Volné dílo", "pl": "Domena publiczna", "hu": "Közkincs", "ro": "Domeniu public", "sq": "Domen publik", "el": "Κοινό κτήμα", "tr": "Kamu malı", "uz": "Jamoat mulki", "ka": "საზოგადოებრივი დომენი", "he": "נחלת הכלל", "fa": "مالکیت عمومی", "hi": "सार्वजनिक डोमेन", "th": "สาธารณสมบัติ", "vi": "Phạm vi công cộng", "id": "Domain publik", "ms": "Domain awam", "fil": "Pampublikong dominyo", "zh-Hans": "公有领域", "zh-Hant": "公有領域", "ja": "パブリックドメイン", "ko": "퍼블릭 도메인", "sv": "Public domain", "no": "Falt i det fri", "da": "Offentligt domæne", "fi": "Public domain", "is": "Almenningseign", "et": "Avalik omand", "lt": "Viešoji nuosavybė", "ar": "ملكية عامة"};
+export const licence = (p, lang) => (p.lic === 'Public domain' && free[lang]) || p.lic;

@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Photo from '../../components/Photo.astro';
 import { langPaths } from '../../lib/content.js';
 import { pages, speaks } from '../../data/pages.js';
-import { names, credit, caption } from '../../data/pictures.js';
+import { names, credit, caption, licence } from '../../data/pictures.js';
 export const getStaticPaths = () => langPaths(speaks('credits'));
 const { lang } = Astro.props, { text: T, map: M, game: G } = pages.credits[lang];
 ---
@@ -11,5 +11,5 @@ const { lang } = Astro.props, { text: T, map: M, game: G } = pages.credits[lang]
   <header class="hero slim" style="--c:#a8552c"><div class="cam"><Photo name="lascaux" alt="" eager /></div><div class="say"><h1>{T[0]}</h1><p class="dek">{T[1]}</p></div></header>
   <section class="band" id="map" style="padding-bottom:0"><h2>{M[0]}</h2><p>{M[1]}</p><ul>{M[2].map(([t, l, h]) => <li>{t}: <a href={h} rel="license noopener">{l}</a></li>)}</ul></section>
   <section class="band" id="guess" style="padding-bottom:0"><h2>{G[0]}</h2><p>{G[1]} <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0 1.0</a></p></section>
-  <section class="band"><ul class="shots">{names.map((n) => { const p = credit(n); return <li><Photo name={n} alt="" sizes="300px" /><p>{caption(n, lang)}</p><span class="sub"><bdi>{p.by}</bdi> · {p.licUrl ? <a href={p.licUrl} rel="license noopener">{p.lic}</a> : p.lic} · <a href={p.src} rel="noopener">{T[3]}</a></span></li>; })}</ul></section>
+  <section class="band"><ul class="shots">{names.map((n) => { const p = credit(n); return <li><Photo name={n} alt="" sizes="300px" /><p>{caption(n, lang)}</p><span class="sub"><bdi>{p.by}</bdi> · {p.licUrl ? <a href={p.licUrl} rel="license noopener">{licence(p, lang)}</a> : licence(p, lang)} · <a href={p.src} rel="noopener">{T[3]}</a></span></li>; })}</ul></section>
 </Base>
