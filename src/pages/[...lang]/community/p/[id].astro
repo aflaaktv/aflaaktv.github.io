@@ -8,7 +8,7 @@ import { href, site } from '../../../../data/langs.js';
 import { credit } from '../../../../data/pictures.js';
 import { say } from '../../../../community/strings.js';
 import { pics } from '../../../../community/looks.js';
-import { posts, textIn, headline, summary, thin } from '../../../../community/pages.js';
+import { posts, textIn, headline, summary, thin, talk } from '../../../../community/pages.js';
 export const getStaticPaths = async () => (await posts()).flatMap((p) => langPaths(full).filter((x) => p.langs.includes(x.props.lang)).map((x) => ({ params: { ...x.params, id: String(p.id) }, props: { ...x.props, p } })));
 const { lang, p } = Astro.props, t = say(lang), x = textIn(p, lang), path = `community/p/${p.id}/`, title = headline(x), desc = summary(x) || title, home = href(lang, 'community/');
 const looks = Object.fromEntries(Object.entries(pics).map(([k, n]) => [k, { c: credit(n).c }]));
@@ -18,7 +18,10 @@ const paragraphs = (s) => s.split(/\n\s*\n|\n(?=## )/).map((b) => b.trim()).filt
 const pieces = (s) => s.split(/(https?:\/\/[^\s<>"'«»]+[^\s<>"'«».,;:!?؟،)\]])/g).map((s, i) => { if (i % 2 === 0) return { s }; try { const u = new URL(s); return /^https?:$/.test(u.protocol) && !u.username ? { s: u.hostname + u.pathname.slice(0, 28), u: u.href } : { s }; } catch { return { s }; } });
 const label = p.size ? (p.author.role === 'mod' ? t.art.team : t.art.kind) : p.idea ? t.idea.kind : p.kind === 'talk' ? t.talkKind : t.postKind;
 const when = (d) => new Date(d).toLocaleDateString(lang === 'ar' ? 'ar-u-nu-latn' : 'en', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-const ld = [{ '@type': p.size ? 'Article' : 'DiscussionForumPosting', headline: title, ...(p.size ? { description: desc } : { text: x.body }), url: abs(lang, path), mainEntityOfPage: abs(lang, path), inLanguage: x.lang, datePublished: p.created_at, ...(p.edited_at ? { dateModified: p.edited_at } : {}), author, ...(p.photos.length ? { image: p.photos.map((f) => f.src) } : {}), publisher: { '@id': site + '/#org' }, ...(p.size ? {} : { commentCount: p.replies, interactionStatistic: { '@type': 'InteractionCounter', interactionType: 'https://schema.org/LikeAction', userInteractionCount: p.likes } }) },
+// Comments stand in the page too, each answer under the one it answers. A comment whose parent is gone moves up.
+const said = talk(p), ids = new Set(said.map((c) => c.id)), under = (id) => said.filter((c) => (ids.has(c.parent) ? c.parent : null) === id), deep = (id = null, d = 0) => under(id).flatMap((c) => [{ ...c, d }, ...deep(c.id, d + 1)]);
+const answer = (c) => ({ '@type': 'Comment', '@id': `${abs(lang, path)}#c${c.id}`, text: c.body, datePublished: c.created_at, ...(c.edited_at ? { dateModified: c.edited_at } : {}), author: { '@type': c.author.role === 'mod' ? 'Organization' : 'Person', name: c.author.name, url: `${site}${home}#/u/${c.author.handle}` }, ...(under(c.id).length ? { comment: under(c.id).map(answer) } : {}) });
+const ld = [{ '@type': p.size ? 'Article' : 'DiscussionForumPosting', headline: title, ...(p.size ? { description: desc } : { text: x.body }), url: abs(lang, path), mainEntityOfPage: abs(lang, path), inLanguage: x.lang, datePublished: p.created_at, ...(p.edited_at ? { dateModified: p.edited_at } : {}), author, ...(p.photos.length ? { image: p.photos.map((f) => f.src) } : {}), publisher: { '@id': site + '/#org' }, ...(said.length ? { comment: under(null).map(answer) } : {}), ...(p.size ? {} : { commentCount: p.replies, interactionStatistic: { '@type': 'InteractionCounter', interactionType: 'https://schema.org/LikeAction', userInteractionCount: p.likes } }) },
   { '@type': 'BreadcrumbList', itemListElement: [[t.community, 'community/'], [title, path]].map(([name, to], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, to) })) }];
 ---
 <Base lang={lang} path={path} title={title.length < 8 ? `${title} · ${t.community}` : title} desc={desc} alts={p.langs} image={image} type="article" ld={ld} published={p.created_at} modified={p.edited_at ?? undefined} noindex={thin(p)} tone="community inner">
@@ -33,6 +36,7 @@ const ld = [{ '@type': p.size ? 'Article' : 'DiscussionForumPosting', headline: 
       {p.size && <div class="art" lang={p.lang}>{paragraphs(p.article).map((b) => (b.startsWith('## ') ? <h2 dir="auto">{b.slice(3)}</h2> : <p dir="auto">{pieces(b).map((s) => (s.u ? <a href={s.u} rel="nofollow ugc noopener noreferrer" target="_blank" dir="ltr">{s.s}</a> : s.s))}</p>))}</div>
         <section class="artend"><h2>{t.art.sources}</h2>{p.sources ? <ol>{p.sources.split('\n').filter((s) => s.trim()).map((l) => <li dir="auto">{pieces(l).map((s) => (s.u ? <a href={s.u} rel="nofollow ugc noopener noreferrer" target="_blank" dir="ltr">{s.s}</a> : s.s))}</li>)}</ol> : <p class="note">{t.art.noSources}</p>}{p.author.role !== 'mod' && <p class="note">{t.art.byMember}</p>}</section>}
     </article>
+    {said.length > 0 && <section class="com"><h2>{t.comments}</h2><ol>{deep().map((c) => <li id={`c${c.id}`} style={c.d ? `margin-inline-start:${Math.min(c.d, 3) * 24}px` : undefined}><header><span class="by"><a class="who" href={`${home}#/u/${c.author.handle}`} rel="ugc"><b dir="auto">{c.author.name}</b></a><span class="meta"><time datetime={c.created_at}>{when(c.created_at)}</time></span></span></header><p class="txt" dir="auto">{pieces(c.body).map((s) => (s.u ? <a href={s.u} rel="nofollow ugc noopener noreferrer" target="_blank" dir="ltr">{s.s}</a> : s.s))}</p></li>)}</ol></section>}
     <p class="acts"><a class="btn" href={home}>{t.community}</a></p>
   </div></div></div>
   <script type="application/json" id="looks" set:html={JSON.stringify(looks)} />
