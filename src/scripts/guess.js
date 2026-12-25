@@ -16,7 +16,7 @@ const OLD = 4000, NEW = 1900, bend = 1.6;
 const yearAt = (v) => { const y = NEW - (NEW + OLD) * (1 - v / 1000) ** bend, s = y < -1000 ? 50 : y < 1000 ? 20 : 10; return Math.round(y / s) * s || 1; };
 const spotOf = (y) => 1 - ((NEW - Math.min(NEW, Math.max(-OLD, y))) / (NEW + OLD)) ** (1 / bend);
 const range = $('input'), out = $('.gz-year'), band = $('.gz-band'), go = $('.gz-go .btn'), end = $('.gz-end');
-$('.gz-ticks').innerHTML = (small ? [-3000, -1000, 1, 1000, 1900] : [-3000, -1000, 1, 1000, 1500, 1900]).map((y) => `<li style="--t:${spotOf(y).toFixed(4)}"><bdi dir="ltr">${y < 0 ? `−${plain(-y)}` : plain(y)}</bdi></li>`).join('');
+$('.gz-ticks').innerHTML = (small ? [-3000, 1, 1000, 1900] : [-3000, -1000, 1, 1000, 1500, 1900]).map((y) => `<li style="--t:${spotOf(y).toFixed(4)}"><bdi dir="ltr">${y < 0 ? `−${plain(-y)}` : plain(y)}</bdi></li>`).join('');
 
 /* the map */
 const W = 512, mx = (lng) => (lng + 180) / 360, my = (lat) => { const s = Math.sin((lat * Math.PI) / 180); return 0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI); };
@@ -83,7 +83,7 @@ function reveal(fresh) {
 const old = document.querySelector('.gz-old');
 function start() {
   const now = today(), asked = +location.hash.slice(1); n = asked >= 1 && asked <= now && Number.isInteger(asked) ? asked : now; piece = pick(D.list, n); const [id, w, h, col] = piece;
-  guess = year = answer = pending = null; done = false; app.classList.remove('gz-told', 'dated'); range.disabled = false; range.value = 620; out.textContent = '?'; band.hidden = end.hidden = true; $('.gz-go').hidden = false; $('.gz-tap').hidden = false; mine.el.hidden = real.el.hidden = true; line.setAttribute('d', ''); map.jumpTo(HOME); ready();
+  guess = year = answer = pending = null; done = false; app.classList.remove('gz-told', 'dated'); range.disabled = false; range.value = 620; out.textContent = small ? '····' : '?'; band.hidden = end.hidden = true; $('.gz-go').hidden = false; $('.gz-tap').hidden = false; mine.el.hidden = real.el.hidden = true; line.setAttribute('d', ''); map.jumpTo(HOME); ready();
   app.style.setProperty('--c', col); const im = $('.gz-pic img'); im.width = w; im.height = h; im.style.setProperty('--r', w / h); im.srcset = `/guess/${id}-s.webp ${Math.round(w * Math.min(1, 620 / Math.max(w, h)))}w, /guess/${id}-l.webp ${Math.round(w * Math.min(1, 1300 / Math.max(w, h)))}w`; im.sizes = '(max-width:860px) 100vw, 48vw'; im.src = `/guess/${id}-l.webp`;
   $('.gz-no b').textContent = `#${plain(n)}`; $('.gz-no time').textContent = new Intl.DateTimeFormat(D.loc, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(dateOf(n));
   const past = []; for (let k = now; k > Math.max(0, now - 30); k--) if (k !== n) past.push(k); old.hidden = !past.length;
