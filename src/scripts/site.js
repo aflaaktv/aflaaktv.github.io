@@ -104,7 +104,7 @@ function dock(path) { const d = $$('.dock a'); if (d.length < 5 || !path.startsW
 // The letter's form and page (src/scripts/letter.js) load their code with the first press.
 function mailme(path) { $$('.mailme').forEach((f) => f.addEventListener('submit', (e) => { e.preventDefault(); import('./letter.js').then((m) => m.ask(f)); })); if (path === 'letter/' && location.hash) import('./letter.js').then((m) => m.confirm()); }
 export function init() {
-  const b = document.body, { lang, api = '', path = '' } = b.dataset;
+  const b = document.body, { api = '', path = '' } = b.dataset, sl = $('#sloc'), m = sl && JSON.parse(sl.textContent), pick = m && (store.get('lang') || wanted((x) => m[x])), k = m?.[pick] && pick !== 'en' ? pick : null, lang = k ?? b.dataset.lang;
   $$('[data-open]').forEach((x) => (x.onclick = () => $('#' + x.dataset.open).showModal())); $$('dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('a')) d.close(); }));
   $$('[data-setlang]').forEach((a) => a.addEventListener('click', () => store.set('lang', a.dataset.setlang)));
   $$('.copy').forEach((x) => (x.onclick = async () => { try { await navigator.clipboard.writeText(x.dataset.copy); const t = x.textContent; x.textContent = x.dataset.done; setTimeout(() => (x.textContent = t), 1600); } catch {} }));
@@ -112,9 +112,18 @@ export function init() {
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
   stage(); halls(); opening(); player(); quiz(); search(lang); account(path); bar(); dock(path); mailme(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
-  const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); $$('[data-k]').forEach((e) => { e.textContent = v[10][e.dataset.k]; }); document.title = `${v[0]} · AFLAAK`;
-    // The menus around it come from a page in the reader's language.
-    fetch(`/${k}/lost/`).then((r) => r.text()).then((x) => { const d = new DOMParser().parseFromString(x, 'text/html'); document.documentElement.dataset.script = d.documentElement.dataset.script; for (const q of ['header nav', '.brand', '#acc span', '.lang span', '.fnav nav', '.sign', '.scene .sub', '.scene .btn', '.dock']) { const a = $(q), b = d.querySelector(q); if (a && b && !(q === '#acc span' && a.textContent !== 'Sign in')) { a.innerHTML = b.innerHTML; if (b.href) a.href = b.href; } } }).catch(() => {}); } }
+  if (k) {
+    // The sources address of a film (/s/): the page is built in English and turns into the reader's language here. What it says about the film stands in the page itself.
+    const v = m[k], text = (q, d) => { const a = $(q), b = d.querySelector(q); if (a && b) a.innerHTML = b.innerHTML; }, attrs = (q, names, d) => { const a = $(q), b = d.querySelector(q); if (a && b) for (const n of names) b.hasAttribute(n) ? a.setAttribute(n, b.getAttribute(n)) : a.removeAttribute(n); };
+    document.documentElement.lang = k; document.documentElement.dir = v[7]; document.title = `${v[0]} · AFLAAK`;
+    $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); $$('[data-k]').forEach((e) => { e.textContent = v[10][e.dataset.k]; });
+    $$('[data-setlang]').forEach((a) => (a.dataset.setlang === k ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'))); $$('.mailme').forEach((f) => (f.dataset.letter = k));
+    // The menus, the letter's form and the names of the buttons come from a page in the reader's language.
+    fetch(`/${k}/lost/`).then((r) => (r.ok ? r.text() : Promise.reject())).then((x) => { const d = new DOMParser().parseFromString(x, 'text/html'), acc = $('#acc'), mine = d.querySelector('#acc'), sent = $('.mailme.foot.sent'); document.documentElement.dataset.script = d.documentElement.dataset.script;
+      for (const q of ['.skip', 'header nav', '.brand', '.lang span', '.fnav nav', '.sign', '.scene .sub', '.scene .btn', '.dock', '#langs h2', ...(sent ? [] : ['h3', 'div > p', 'label', 'button', '.mailnote'].map((y) => `.mailme.foot ${y}`))]) text(q, d);
+      for (const [q, ...n] of [['.brand', 'href'], ['.tools .ic', 'aria-label'], ['.tools .lang', 'aria-label'], ['#q', 'placeholder', 'aria-label'], ['.fnav nav', 'aria-label'], ['.flangs', 'aria-label'], ['.dock', 'aria-label'], ['.scene .btn', 'href'], ['.mailme.foot', 'data-letter', 'data-sent', 'data-again', 'lang'], ['.mailme.foot input', 'placeholder']]) attrs(q, n, d);
+      if (acc && mine) { const h = acc.hash; if (!acc.classList.contains('in')) acc.innerHTML = mine.innerHTML; else acc.setAttribute('aria-label', `${mine.dataset.in}: ${$('span', acc).textContent}`); acc.dataset.in = mine.dataset.in; acc.href = mine.getAttribute('href'); acc.hash = h; }
+    }).catch(() => {}); }
   const nf = $('#nf'); if (nf) {
     // The sources page of a film that came out this minute: say so, look again every 15 seconds for ten minutes, and open it as soon as it is there.
     if (/^\/s\/[a-z0-9-]+\/?$/.test(location.pathname)) { const w = nf.textContent, u = location.pathname.replace(/\/?$/, '/'); let n = 0; nf.textContent = nf.dataset.soon; const t = setInterval(async () => { const r = await fetch(`${u}?n=${Date.now()}`, { cache: 'no-store' }).catch(() => null); if (r?.ok) { clearInterval(t); location.replace(`${u}?n=${Date.now()}`); } else if (++n > 40) { clearInterval(t); nf.textContent = w; } }, 15000); } }
