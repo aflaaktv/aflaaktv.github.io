@@ -3,7 +3,7 @@ import { Map as Flat, Marker } from './flatmap.js';
 import { score, squares } from '../lib/score.js';
 import { today, dateOf, pick, midnight } from '../lib/day.js';
 import { placeOf } from './place.js';
-// Remembering a visitor's answers, points and days in a row, on their own device only: the privacy page says so ("On your device"). Nothing of it is sent.
+// Remembering a visitor's answers, points and days in a row, on their own device only: the privacy page says so ("On your device"). Only the points of a finished day are sent, without a name, to show the place among that day's players (place.js).
 const KEEP = true;
 const app = document.querySelector('.gz'), $ = (s, r = app) => r.querySelector(s), D = JSON.parse($('#gz').textContent), T = D.t;
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, small = matchMedia('(max-width:860px)').matches, rtl = document.documentElement.dir === 'rtl';
