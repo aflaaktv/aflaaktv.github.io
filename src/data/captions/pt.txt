@@ -43,3 +43,5 @@ scribe|O Escriba Sentado, estátua de calcário pintado de Saqqara, com mais de 
 houadmosaic|Detalhe de outro piso de igreja bizantina da província de Idlib: o mosaico da igreja de São Jorge em Houad, datado de 568 d.C., hoje no museu de Maarat al-Numan. Não é a nova descoberta.
 hubblesm4|O Telescópio Espacial Hubble fotografado do ônibus espacial Atlantis em 2009. Não é uma imagem do planeta nem da sua estrela.
 haruna|O monte Haruna visto de Shibukawa. Sua pedra-pomes do século VI soterrou os túmulos; os túmulos não aparecem na foto.
+derinkuyu|Uma porta de pedra em seu nicho, ao lado de uma escada, Derinkuyu
+derinkuyu2|Um poço de ventilação de Derinkuyu visto de cima

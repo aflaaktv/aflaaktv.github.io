@@ -43,3 +43,5 @@ scribe|Lo Scriba seduto, statua di calcare dipinto proveniente da Saqqara, vecch
 houadmosaic|Particolare di un altro pavimento di chiesa bizantina della provincia di Idlib: il mosaico della chiesa di San Giorgio a Houad, datato al 568 d.C., oggi nel museo di Maarat al-Numan. Non è la nuova scoperta.
 hubblesm4|Il telescopio spaziale Hubble fotografato dallo Space Shuttle Atlantis nel 2009. Non è un’immagine del pianeta né della sua stella.
 haruna|Il monte Haruna visto da Shibukawa. Le sue pomici del VI secolo seppellirono le tombe; le tombe non compaiono nella foto.
+derinkuyu|Una porta di pietra nella sua nicchia accanto a una scala, Derinkuyu
+derinkuyu2|Un pozzo di ventilazione di Derinkuyu visto dall'alto
