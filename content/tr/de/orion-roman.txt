@@ -1,5 +1,5 @@
 # 5c30bd13ef
-T Das Roman-Teleskop der NASA öffnet die Augen für den Orion
+T Das Roman-Teleskop der NASA richtet den Blick auf den Orion
 D Eines der ersten Bilder des neuen Weltraumteleskops erfasst auf einmal eine ganze Kinderstube von Sternen.
 C Für das Orion-Bild des Roman-Teleskops hätten ältere Teleskope Wochen gebraucht | Das ist die eigene Schätzung der NASA für dieselbe Fläche und Tiefe.
 C Das Roman-Bild zeigt den Orionnebel, wie er jetzt ist | Es zeigt Licht, das sich vor etwa 1500 Jahren auf den Weg machte.
