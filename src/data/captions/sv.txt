@@ -1,0 +1,34 @@
+cleo|Marmorhuvud i Altes Museum i Berlin, vanligen identifierat som Kleopatra VII
+cleo2|Kleopatra och hennes son Caesarion på väggen i templet i Dendera
+tut|En kopia av Tutankhamons guldmask, på nära håll
+tutmask|Masken som täckte mumiens ansikte. Utställningar runt om i världen visar även exakta kopior av den.
+tutwall|Tutankhamons målade gravkammare, grav KV62
+tutdig|En folksamling vid gravens kant, februari 1923
+valley|Ramses V:s och Ramses VI:s grav, alldeles intill Tutankhamons
+sphinx|Den stora sfinxen i Giza
+sphinx2|Sfinxen framför Chefrens pyramid
+nose|Sfinxen på 1800-talet, till hälften befriad från sanden. Drömstelen står mellan tassarna.
+roberts|Sfinxen som David Roberts målade den 1839
+sphinxnight|Sfinxen och en pyramid upplysta på natten
+paws|Sfinxen omkring 1875, begravd upp till bröstet
+giza|Pyramiderna i Giza från söder, med drottningarnas små pyramider framför
+gizasun|Solnedgång i Giza
+gallery|Stora galleriet inne i Cheopspyramiden, 1984
+vent|En svart rykare, en het källa på djuphavets botten
+bismuth|En vismutkristall under ett makroobjektiv
+naica|Kristallgrottan i Naica i Mexiko. Personen längst ner visar skalan.
+fluorite|Blå fluorit i Naturhistoriska museet i Milano
+orion|Orionnebulosan som Hubbleteleskopet såg den
+dexter|Dexters herrgård med statyerna i Newburyport, på ett tryck från 1800-talet
+wombat|En vombat på Maria Island, Tasmanien
+wombat2|En ung vombat på Maria Island, Tasmanien
+papyrus|Den medicinska papyrusen Edwin Smith. Den är inte Merers dagbok, men visar samma slags snabba handstil i svart och rött bläck.
+felucca|Segelbåtar på Nilen i solnedgången
+saqqara|Djosers trappstegspyramid i Sakkara
+planet|En konstnärs föreställning om en annan planet, 29 Cygni b
+incense|Rökelse i dag. Seden är långt äldre än skriften.
+desert|Sandstenslandskap nära al-Ula i Saudiarabien
+lascaux|De målade djuren i Lascaux. Själva grottan är stängd och besökarna ser exakta kopior.
+earth|NASA:s ”Blue Marble”. Satelliter ser land i detalj, medan havsbottnen förblir dold under en jämn blå färg.
+stars|Vintergatan över havet
+nodules|En svamp på slätten i Clarion-Clipperton-zonen 2019. De mörka klumparna runt den är noduler.

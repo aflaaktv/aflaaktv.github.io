@@ -1,0 +1,34 @@
+cleo|Marmeren hoofd in het Altes Museum in Berlijn, meestal geïdentificeerd als Cleopatra VII
+cleo2|Cleopatra en haar zoon Caesarion op de muur van de tempel van Dendera
+tut|Een replica van het gouden masker van Toetanchamon, van dichtbij
+tutmask|Het masker dat het gezicht van de mummie bedekte. Tentoonstellingen over de hele wereld tonen ook exacte kopieën.
+tutwall|De beschilderde grafkamer van Toetanchamon, graf KV62
+tutdig|Een menigte aan de rand van het graf, februari 1923
+valley|Het graf van Ramses V en Ramses VI, vlak naast dat van Toetanchamon
+sphinx|De Grote Sfinx van Gizeh
+sphinx2|De Sfinx voor de piramide van Chefren
+nose|De Sfinx in de 19e eeuw, half vrijgemaakt van het zand. Tussen de poten staat de Droomstèle.
+roberts|De Sfinx zoals David Roberts hem in 1839 schilderde
+sphinxnight|De Sfinx en een piramide, ’s nachts verlicht
+paws|De Sfinx rond 1875, tot aan de borst bedolven
+giza|De piramiden van Gizeh vanuit het zuiden, met de kleine koninginnenpiramiden ervoor
+gizasun|Zonsondergang in Gizeh
+gallery|De Grote Galerij in de Piramide van Cheops, 1984
+vent|Een black smoker, een hete bron op de bodem van de diepzee
+bismuth|Een bismutkristal onder een macrolens
+naica|De Kristalgrot in Naica, Mexico. De persoon onderaan geeft de schaal aan.
+fluorite|Blauw fluoriet in het Natuurhistorisch Museum van Milaan
+orion|De Orionnevel zoals de Hubbletelescoop hem zag
+dexter|Het landhuis van Dexter met de beelden in Newburyport, op een prent uit de 19e eeuw
+wombat|Een wombat op Maria Island, Tasmanië
+wombat2|Een jonge wombat op Maria Island, Tasmanië
+papyrus|De medische papyrus Edwin Smith. Het is niet het dagboek van Merer, maar toont hetzelfde soort snelle handschrift in zwarte en rode inkt.
+felucca|Zeilboten op de Nijl bij zonsondergang
+saqqara|De trappenpiramide van Djoser in Saqqara
+planet|Een artistieke impressie van een andere planeet, 29 Cygni b
+incense|Wierook vandaag. De gewoonte is veel ouder dan het schrift.
+desert|Zandsteenlandschap bij Al-Ula, Saoedi-Arabië
+lascaux|De geschilderde dieren van Lascaux. De grot zelf is gesloten, bezoekers zien exacte kopieën.
+earth|NASA’s ‘Blue Marble’. Satellieten zien het land in detail, de oceaanbodem blijft verborgen onder egaal blauw.
+stars|De Melkweg boven zee
+nodules|Een spons op de vlakte van de Clarion-Clippertonzone in 2019. De donkere brokken eromheen zijn knollen.

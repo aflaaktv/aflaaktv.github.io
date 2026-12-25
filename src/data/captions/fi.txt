@@ -1,0 +1,34 @@
+cleo|Marmoripää Berliinin Altes Museumissa. Se tunnistetaan yleensä Kleopatra VII:ksi.
+cleo2|Kleopatra ja hänen poikansa Caesarion Denderan temppelin seinässä
+tut|Tutankhamonin kultaisen naamion jäljennös läheltä
+tutmask|Naamio, joka peitti muumion kasvot. Näyttelyissä eri puolilla maailmaa esitetään myös sen tarkkoja jäljennöksiä.
+tutwall|Tutankhamonin maalattu hautakammio, hauta KV62
+tutdig|Väkijoukko haudan reunalla helmikuussa 1923
+valley|Ramses V:n ja Ramses VI:n hauta aivan Tutankhamonin haudan vieressä
+sphinx|Gizan suuri sfinksi
+sphinx2|Sfinksi Khefrenin pyramidin edessä
+nose|Sfinksi 1800-luvulla, puoliksi hiekasta vapautettuna. Unisteele seisoo sen käpälien välissä.
+roberts|Sfinksi sellaisena kuin David Roberts sen maalasi vuonna 1839
+sphinxnight|Sfinksi ja pyramidi yövalaistuksessa
+paws|Sfinksi noin vuonna 1875, rintaa myöten hautautuneena
+giza|Gizan pyramidit etelästä, edessä kuningattarien pienet pyramidit
+gizasun|Auringonlasku Gizassa
+gallery|Suuri galleria Kheopsin pyramidin sisällä, 1984
+vent|Musta savuttaja, kuuma lähde syvänmeren pohjassa
+bismuth|Vismuttikide makro-objektiivin alla
+naica|Naican kristalliluola Meksikossa. Alhaalla oleva ihminen näyttää mittakaavan.
+fluorite|Sinistä fluoriittia Milanon luonnonhistoriallisessa museossa
+orion|Orionin sumu Hubble-teleskoopin näkemänä
+dexter|Dexterin kartano patsaineen Newburyportissa 1800-luvun painokuvassa
+wombat|Vompatti Marian saarella Tasmaniassa
+wombat2|Nuori vompatti Marian saarella Tasmaniassa
+papyrus|Edwin Smithin lääketieteellinen papyrus. Se ei ole Mererin päiväkirja, mutta siinä näkyy samanlaista nopeaa käsialaa mustalla ja punaisella musteella.
+felucca|Purjeveneitä Niilillä auringonlaskun aikaan
+saqqara|Djoserin porraspyramidi Sakkarassa
+planet|Taiteilijan näkemys toisesta planeetasta, 29 Cygni b:stä
+incense|Suitsuketta nykyään. Tapa on paljon vanhempi kuin kirjoitus.
+desert|Hiekkakivimaisemaa lähellä al-Ulaa Saudi-Arabiassa
+lascaux|Lascaux’n maalatut eläimet. Itse luola on suljettu, ja kävijät näkevät tarkkoja jäljennöksiä.
+earth|NASAn ”Blue Marble”. Satelliitit näkevät maan yksityiskohtaisesti, mutta merenpohja pysyy piilossa tasaisen sinen alla.
+stars|Linnunrata meren yllä
+nodules|Sieni Clarion-Clippertonin vyöhykkeen tasangolla vuonna 2019. Tummat möykyt sen ympärillä ovat noduuleja.

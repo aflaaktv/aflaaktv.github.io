@@ -1,0 +1,34 @@
+cleo|Tête en marbre de l’Altes Museum de Berlin, généralement identifiée à Cléopâtre VII
+cleo2|Cléopâtre et son fils Césarion sur le mur du temple de Dendérah
+tut|Une réplique du masque d’or de Toutânkhamon, vue de près
+tutmask|Le masque qui couvrait le visage de la momie. Des expositions dans le monde entier en montrent aussi des copies exactes.
+tutwall|La chambre funéraire peinte de Toutânkhamon, tombe KV62
+tutdig|Une foule au bord de la tombe, février 1923
+valley|La tombe de Ramsès V et de Ramsès VI, juste à côté de celle de Toutânkhamon
+sphinx|Le Grand Sphinx de Gizeh
+sphinx2|Le Sphinx devant la pyramide de Khéphren
+nose|Le Sphinx au XIXe siècle, à moitié dégagé du sable. La Stèle du rêve se dresse entre ses pattes.
+roberts|Le Sphinx tel que David Roberts l’a peint en 1839
+sphinxnight|Le Sphinx et une pyramide éclairés la nuit
+paws|Le Sphinx vers 1875, enseveli jusqu’à la poitrine
+giza|Les pyramides de Gizeh vues du sud, avec les petites pyramides des reines au premier plan
+gizasun|Coucher de soleil à Gizeh
+gallery|La Grande Galerie à l’intérieur de la Grande Pyramide, 1984
+vent|Un fumeur noir, une source chaude au fond de l’océan
+bismuth|Un cristal de bismuth vu au macro-objectif
+naica|La grotte des Cristaux à Naica, au Mexique. La personne en bas donne l’échelle.
+fluorite|Fluorite bleue au musée d’histoire naturelle de Milan
+orion|La nébuleuse d’Orion vue par le télescope Hubble
+dexter|La demeure de Dexter et ses statues à Newburyport, sur une estampe du XIXe siècle
+wombat|Un wombat commun sur Maria Island, en Tasmanie
+wombat2|Un jeune wombat sur Maria Island, en Tasmanie
+papyrus|Le papyrus médical Edwin Smith. Ce n’est pas le journal de Merer, mais il montre le même genre d’écriture rapide à l’encre noire et rouge.
+felucca|Des voiliers sur le Nil au coucher du soleil
+saqqara|La pyramide à degrés de Djéser à Saqqarah
+planet|Vue d’artiste d’une autre planète, 29 Cygni b
+incense|L’encens aujourd’hui. L’habitude est bien plus ancienne que l’écriture.
+desert|Paysage de grès près d’Al-Ula, en Arabie saoudite
+lascaux|Les animaux peints de Lascaux. La grotte elle-même est fermée, et les visiteurs voient des copies exactes.
+earth|La « Blue Marble » de la NASA. Les satellites voient les terres en détail ; le fond de l’océan reste caché sous un bleu uniforme.
+stars|La Voie lactée au-dessus de la mer
+nodules|Une éponge sur la plaine de la zone de Clarion-Clipperton en 2019. Les masses sombres autour d’elle sont des nodules.

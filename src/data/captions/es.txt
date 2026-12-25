@@ -1,0 +1,34 @@
+cleo|Cabeza de mármol del Altes Museum de Berlín, identificada normalmente como Cleopatra VII
+cleo2|Cleopatra y su hijo Cesarión en el muro del templo de Dendera
+tut|Una réplica de la máscara de oro de Tutankamón, de cerca
+tutmask|La máscara que cubría el rostro de la momia. Exposiciones de todo el mundo muestran también copias exactas.
+tutwall|La cámara funeraria pintada de Tutankamón, tumba KV62
+tutdig|Una multitud al borde de la tumba, febrero de 1923
+valley|La tumba de Ramsés V y Ramsés VI, justo al lado de la de Tutankamón
+sphinx|La Gran Esfinge de Guiza
+sphinx2|La Esfinge ante la pirámide de Kefrén
+nose|La Esfinge en el siglo XIX, medio liberada de la arena. La Estela del Sueño se alza entre sus garras.
+roberts|La Esfinge tal como la pintó David Roberts en 1839
+sphinxnight|La Esfinge y una pirámide iluminadas de noche
+paws|La Esfinge hacia 1875, enterrada hasta el pecho
+giza|Las pirámides de Guiza desde el sur, con las pequeñas pirámides de las reinas delante
+gizasun|Atardecer en Guiza
+gallery|La Gran Galería en el interior de la Gran Pirámide, 1984
+vent|Una fumarola negra, una fuente termal del fondo oceánico profundo
+bismuth|Un cristal de bismuto visto con un objetivo macro
+naica|La Cueva de los Cristales de Naica, en México. La persona de abajo indica la escala.
+fluorite|Fluorita azul en el Museo de Historia Natural de Milán
+orion|La nebulosa de Orión vista por el telescopio Hubble
+dexter|La mansión de Dexter y sus estatuas en Newburyport, en una estampa del siglo XIX
+wombat|Un wombat común en Maria Island, Tasmania
+wombat2|Un wombat joven en Maria Island, Tasmania
+papyrus|El papiro médico Edwin Smith. No es el diario de Merer, pero muestra el mismo tipo de letra rápida en tinta negra y roja.
+felucca|Veleros en el Nilo al atardecer
+saqqara|La pirámide escalonada de Zoser en Saqqara
+planet|Representación artística de otro planeta, 29 Cygni b
+incense|El incienso hoy. La costumbre es mucho más antigua que la escritura.
+desert|Paisaje de arenisca cerca de Al-Ula, Arabia Saudí
+lascaux|Los animales pintados de Lascaux. La cueva está cerrada y los visitantes ven copias exactas.
+earth|La «Blue Marble» de la NASA. Los satélites ven la tierra firme en detalle; el fondo del océano queda oculto bajo un azul uniforme.
+stars|La Vía Láctea sobre el mar
+nodules|Una esponja en la llanura de la zona Clarion-Clipperton en 2019. Los bultos oscuros que la rodean son nódulos.

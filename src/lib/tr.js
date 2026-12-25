@@ -7,6 +7,8 @@ const DIR = 'content/tr';
 // The mark of the English text that a translation was made from. scripts/tr.mjs compares it with the English of today.
 export const mark = (x) => createHash('sha1').update(JSON.stringify([x.en.title, x.en.dek, x.en.body, x.en.claims?.map((c) => [c[0], c[2]]), x.en.short, x.en.known, x.en.unknown, x.fixes?.map((f) => f.en)])).digest('hex').slice(0, 10);
 const quotes = (s) => s.replace(/(?<=[\p{L}\p{N}])'|'(?=\p{L})/gu, '’').replace(/(^|[\s([])"([^"\n]*)"/gm, '$1“$2”');
+// French keeps a space that never breaks before : ; ? ! and inside « ».
+export const french = (s) => s.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 export function parse(txt) {
   txt = quotes(txt);
   const [head, ...rest] = txt.split(/^===[ \t]*$/m), o = { body: rest.join('===').trim(), claims: [], short: [], known: [], unknown: [], fixes: [] };
@@ -24,7 +26,7 @@ export function attach(items) {
   for (const { lang, slug, txt } of files()) {
     // A video's own number is called `id`, like Indonesian. Before the first Indonesian article, give one of the two another name.
     if (lang === 'id') throw new Error('content/tr/id: the language code is also the name of the video number, see src/lib/tr.js');
-    const x = by[slug]; if (!x) continue; const t = parse(txt);
+    const x = by[slug]; if (!x) continue; const t = parse(lang === 'fr' ? french(txt) : txt);
     // The English got more or fewer claims since: the page shows its summary until the translation follows.
     if ((x.en.claims?.length ?? 0) !== t.claims.length) continue;
     t.body = t.body.replace(/\s?\[([a-z0-9]+)\]/g, (m, k) => (x.sources[k] ? m : ''));

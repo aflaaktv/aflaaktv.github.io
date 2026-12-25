@@ -1,0 +1,34 @@
+cleo|Marmorhode i Altes Museum i Berlin, vanligvis identifisert som Kleopatra VII
+cleo2|Kleopatra og sønnen Cæsarion på veggen i tempelet i Dendera
+tut|En kopi av Tutankhamons gullmaske, på nært hold
+tutmask|Masken som dekket mumiens ansikt. Utstillinger over hele verden viser også nøyaktige kopier av den.
+tutwall|Tutankhamons malte gravkammer, grav KV62
+tutdig|En folkemengde ved kanten av graven, februar 1923
+valley|Graven til Ramses V og Ramses VI, rett ved siden av Tutankhamons
+sphinx|Den store sfinksen i Giza
+sphinx2|Sfinksen foran Khefrens pyramide
+nose|Sfinksen på 1800-tallet, halvveis frigjort fra sanden. Drømmestelen står mellom potene.
+roberts|Sfinksen slik David Roberts malte den i 1839
+sphinxnight|Sfinksen og en pyramide opplyst om natten
+paws|Sfinksen rundt 1875, begravd til brystet
+giza|Pyramidene i Giza sett fra sør, med dronningenes små pyramider foran
+gizasun|Solnedgang i Giza
+gallery|Det store galleriet inne i Kheopspyramiden, 1984
+vent|En svart skorstein, en varm kilde på bunnen av dyphavet
+bismuth|En vismutkrystall under en makrolinse
+naica|Krystallhulen i Naica i Mexico. Personen nederst viser målestokken.
+fluorite|Blå fluoritt i Naturhistorisk museum i Milano
+orion|Oriontåken slik Hubble-teleskopet så den
+dexter|Dexters herskapshus med statuene i Newburyport, på et trykk fra 1800-tallet
+wombat|En vombat på Maria Island, Tasmania
+wombat2|En ung vombat på Maria Island, Tasmania
+papyrus|Den medisinske papyrusen Edwin Smith. Den er ikke Merers dagbok, men viser samme slags raske håndskrift i svart og rødt blekk.
+felucca|Seilbåter på Nilen ved solnedgang
+saqqara|Djosers trinnpyramide i Sakkara
+planet|En kunstners fremstilling av en annen planet, 29 Cygni b
+incense|Røkelse i dag. Skikken er langt eldre enn skriften.
+desert|Sandsteinslandskap nær al-Ula i Saudi-Arabia
+lascaux|De malte dyrene i Lascaux. Selve hulen er stengt, og de besøkende ser nøyaktige kopier.
+earth|NASAs «Blue Marble». Satellitter ser landjorden i detalj, mens havbunnen forblir skjult under en jevn blåfarge.
+stars|Melkeveien over havet
+nodules|En svamp på sletten i Clarion-Clipperton-sonen i 2019. De mørke klumpene rundt den er noduler.

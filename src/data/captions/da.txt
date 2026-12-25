@@ -1,0 +1,34 @@
+cleo|Marmorhoved i Altes Museum i Berlin, som regel identificeret som Kleopatra VII
+cleo2|Kleopatra og hendes søn Cæsarion på væggen i templet i Dendera
+tut|En kopi af Tutankhamons guldmaske, set på nært hold
+tutmask|Masken, der dækkede mumiens ansigt. Udstillinger verden over viser også nøjagtige kopier af den.
+tutwall|Tutankhamons malede gravkammer, grav KV62
+tutdig|En menneskemængde ved kanten af graven, februar 1923
+valley|Ramses V’s og Ramses VI’s grav, lige ved siden af Tutankhamons
+sphinx|Den store sfinks i Giza
+sphinx2|Sfinksen foran Khefrens pyramide
+nose|Sfinksen i 1800-tallet, halvt befriet for sandet. Drømmestelen står mellem dens poter.
+roberts|Sfinksen, som David Roberts malede den i 1839
+sphinxnight|Sfinksen og en pyramide oplyst om natten
+paws|Sfinksen omkring 1875, begravet til brystet
+giza|Pyramiderne i Giza set fra syd med dronningernes små pyramider foran
+gizasun|Solnedgang i Giza
+gallery|Det store galleri inde i Kheopspyramiden, 1984
+vent|En sort ryger, en varm kilde på dybhavets bund
+bismuth|En bismutkrystal under en makrolinse
+naica|Krystalhulen i Naica i Mexico. Personen nederst viser størrelsen.
+fluorite|Blå fluorit i Naturhistorisk Museum i Milano
+orion|Oriontågen, som Hubble-teleskopet så den
+dexter|Dexters palæ med statuerne i Newburyport på et tryk fra 1800-tallet
+wombat|En vombat på Maria Island, Tasmanien
+wombat2|En ung vombat på Maria Island, Tasmanien
+papyrus|Den medicinske papyrus Edwin Smith. Den er ikke Merers dagbog, men viser samme slags hurtige håndskrift med sort og rødt blæk.
+felucca|Sejlbåde på Nilen ved solnedgang
+saqqara|Djosers trinpyramide i Sakkara
+planet|En kunstners fremstilling af en anden planet, 29 Cygni b
+incense|Røgelse i dag. Skikken er langt ældre end skriften.
+desert|Sandstenslandskab nær al-Ula i Saudi-Arabien
+lascaux|De malede dyr i Lascaux. Selve hulen er lukket, og de besøgende ser nøjagtige kopier.
+earth|NASA’s »Blue Marble«. Satellitter ser landjorden i detaljer, mens havbunden forbliver skjult under en ensartet blå farve.
+stars|Mælkevejen over havet
+nodules|En svamp på sletten i Clarion-Clipperton-zonen i 2019. De mørke klumper omkring den er noduler.
