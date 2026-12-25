@@ -40,3 +40,6 @@ whale|Küürvaal. Keegi ei ole 52-hertsist vaala kunagi pildistanud.
 whale2|Veest välja hüppav küürvaal
 milky|Linnutee all perseiidide ajal
 scribe|Istuv kirjutaja, maalitud lubjakivist kuju Sakkarast, üle 4500 aasta vana. Louvre
+houadmosaic|Osa teise Bütsantsi kiriku põrandast Idlibi provintsis: Houadi Püha Jüri kiriku mosaiik, dateeritud aastasse 568 pKr, praegu Maarat al-Numani muuseumis. See pole uus leid.
+hubblesm4|Hubble'i kosmoseteleskoop, pildistatud kosmosesüstikult Atlantis 2009. aastal. See pole pilt planeedist ega selle tähest.
+haruna|Haruna mägi Shibukawast vaadatuna. Selle 6. sajandi pimss mattis hauad; haudu endid pildil pole.

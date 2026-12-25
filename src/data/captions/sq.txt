@@ -40,3 +40,6 @@ whale|Një balenë me gungë. Askush nuk e ka fotografuar ndonjëherë balenën 
 whale2|Një balenë me gungë duke kërcyer nga uji
 milky|Nën Rrugën e Qumështit gjatë Perseideve
 scribe|Shkruesi i Ulur, statujë gëlqerori e pikturuar nga Sakara, më shumë se 4.500 vjeçare. Muzeu i Luvrit
+houadmosaic|Pjesë e dyshemesë së një tjetër kishe bizantine në provincën e Idlibit: mozaiku i Kishës së Shën Gjergjit në Houad, i datuar në vitin 568 pas Krishtit, sot në muzeun e Maarat al-Numanit. Nuk është zbulimi i ri.
+hubblesm4|Teleskopi Hapësinor Hubble, i fotografuar nga anija hapësinore Atlantis në vitin 2009. Nuk është fotografi e planetit apo e yllit të tij.
+haruna|Mali Haruna i parë nga Shibukawa. Shtufi i tij i shekullit të 6-të i varrosi varret; vetë varret nuk janë në fotografi.

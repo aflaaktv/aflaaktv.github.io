@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Jauna žvaigždė traukia savo planetos atmosferą į save
+D Hablas pamatė, kaip planetos DS Tucanae A b vandenilis, vedamas žvaigždės magnetinio lauko, krinta į žvaigždę.
+K Planetos vandenilis juda link žvaigždės 100–400 km/s greičiu
+K Neptūno dydžio planeta apskrieja savo žvaigždę kas aštuonias dienas ir yra maždaug už 140 šviesmečių
+K Tyrimas paskelbtas žurnale Nature Astronomy
+U Ar planeta neteks visos savo atmosferos
+U Kiek dažnas magnetinis siurbimas aplink kitas žvaigždes
+===
+Daugelis planetų, skriejančių arti savo žvaigždžių, netenka dujų. Žvaigždės šviesa įkaitina jų viršutinius atmosferos sluoksnius, o žvaigždės vėjas paprastai nupučia ištrūkstančias dujas į kosmosą. Tačiau aplink jauną žvaigždę DS Tucanae A Hablo kosminis teleskopas pamatė priešingą reiškinį: planetos vandenilis juda link žvaigždės 100–400 kilometrų per sekundę greičiu [nasa].
+
+Planeta DS Tucanae A b yra maždaug Neptūno dydžio. Ji apskrieja savo žvaigždę kas aštuonias dienas mažesniu nei 13 milijonų kilometrų atstumu. Žvaigždė panaši į Saulę, bet jauna, ir yra maždaug už 140 šviesmečių. NASA teleskopas TESS planetą atrado 2019 metais [nasa].
+
+## Pagautos magnetinių linijų
+
+Komandai vadovauja Leonardo dos Santosas iš Space Telescope Science Institute, o jos modelius sukūrė Andresas Presa iš Leideno universiteto. Srautą jie aiškina taip: iš planetos išeinančias dujas pagauna žvaigždės magnetinio lauko linijos ir neša jomis iki žvaigždės magnetinių polių, kur žvaigždė jas praryja. Jie tai vadina magnetiniu siurbimu, tokiu žvaigždės ir jos planetos sąlyčiu, kokio dar niekada nebuvo stebėta [nasa] [paper]. Hablas vandenilio rado ir prieš planetą, ir už jos [nasa].
+
+Tokia jauna žvaigždė labai aktyvi, o jos magnetinis laukas painus: vienos linijos jungia jos polius, kitos sudaro mažas kilpas, dar kitos driekiasi toli į kosmosą [nasa].
+
+## Mažėjanti planeta
+
+Planetos masė mažesnė nei 15 Žemės masių, ir per kiekvieną milijardą metų ji gali netekti daugiau nei keturių Žemės masių dujų. Tokiu tempu ji gali netekti visos atmosferos ir likti tankiu uoliniu branduoliu. Tikimasi, kad nuostoliai sulėtės, kai žvaigždė sens ir nurims [nasa].
+
+Komandos narys Parke'as Loydas iš Eureka Scientific sakė, kad tebevykstančios apžvalgos pirmieji rezultatai rodo, jog daug planetų turi taip ištrūkstančias atmosferas [nasa].

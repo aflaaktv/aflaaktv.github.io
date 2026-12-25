@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Noor täht tõmbab oma planeedi atmosfääri enda poole
+D Hubble nägi, kuidas planeedi DS Tucanae A b vesinik langeb tähe magnetvälja juhitult tähe poole.
+K Planeedi vesinik liigub tähe poole kiirusega 100 kuni 400 km/s
+K Neptuni-suurune planeet tiirleb ümber oma tähe iga kaheksa päeva järel ja asub umbes 140 valgusaasta kaugusel
+K Uuring avaldati ajakirjas Nature Astronomy
+U Kas planeet kaotab kogu oma atmosfääri
+U Kui tavaline on magnetiline imemine teiste tähtede ümber
+===
+Paljud planeedid, mis tiirlevad oma tähele lähedal, kaotavad gaasi. Tähevalgus soojendab nende ülemist atmosfääri ja tähetuul puhub põgeneva gaasi tavaliselt kosmosesse. Kuid noore tähe DS Tucanae A ümber nägi Hubble'i kosmoseteleskoop vastupidist: planeedi vesinik liigub tähe poole kiirusega 100 kuni 400 kilomeetrit sekundis [nasa].
+
+Planeet DS Tucanae A b on umbes Neptuni suurune. See tiirleb ümber oma tähe iga kaheksa päeva järel vähem kui 13 miljoni kilomeetri kaugusel. Täht sarnaneb Päikesega, kuid on noor ja asub umbes 140 valgusaasta kaugusel. NASA teleskoop TESS avastas planeedi 2019. aastal [nasa].
+
+## Magnetjoonte lõksus
+
+Meeskonda juhib Leonardo dos Santos Space Telescope Science Institute'ist ning selle mudelid ehitas Andres Presa Leideni ülikoolist. Nad selgitavad voogu nii: planeedilt lahkuva gaasi püüavad kinni tähe magnetvälja jõujooned ja kannavad seda mööda neid tähe magnetpoolusteni, kus täht selle alla neelab. Nad nimetavad seda magnetiliseks imemiseks, tähe ja tema planeedi kokkupuute liigiks, mida pole kunagi varem täheldatud [nasa] [paper]. Hubble leidis vesinikku ka planeedi eest ja tagant [nasa].
+
+Selline noor täht on väga aktiivne ja tema magnetväli on sassis: mõned jooned ühendavad tema poolusi, mõned moodustavad väikesi silmuseid ja teised ulatuvad kaugele kosmosesse [nasa].
+
+## Kahanev planeet
+
+Planeedi mass on alla 15 Maa massi ja see võib kaotada iga miljardi aasta jooksul üle nelja Maa massi gaasi. Sellise kiirusega võib see kaotada kogu oma atmosfääri ja jääda tihedaks kivituumaks. Kadu peaks aeglustuma, kui täht vananeb ja rahuneb [nasa].
+
+Meeskonnaliige Parke Loyd Eureka Scientificust ütles, et alles käiva vaatlusprogrammi esimesed tulemused viitavad sellele, et paljudel planeetidel on sel moel põgenev atmosfäär [nasa].

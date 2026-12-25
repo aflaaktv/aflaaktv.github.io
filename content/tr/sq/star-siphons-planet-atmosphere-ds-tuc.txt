@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Një yll i ri e tërheq atmosferën e planetit të tij drejt vetes
+D Hubble pa hidrogjen nga planeti DS Tucanae A b duke rënë drejt yllit të tij, i drejtuar nga fusha magnetike e yllit.
+K Hidrogjeni i planetit lëviz drejt yllit me 100 deri 400 km/s
+K Planeti, me madhësi si Neptuni, e rrotullon yllin e tij çdo tetë ditë dhe ndodhet rreth 140 vite drite larg
+K Studimi u botua në Nature Astronomy
+U Nëse planeti do ta humbasë gjithë atmosferën e tij
+U Sa i zakonshëm është thithja magnetike rreth yjeve të tjerë
+===
+Shumë planetë që rrotullohen afër yjeve të tyre humbasin gaz. Drita e yllit ngroh atmosferën e tyre të sipërme, dhe era yjore zakonisht e fryn gazin që ikën drejt hapësirës. Por rreth yllit të ri DS Tucanae A, Teleskopi Hapësinor Hubble pa të kundërtën: hidrogjen nga planeti që lëviz drejt yllit me 100 deri 400 kilometra në sekondë [nasa].
+
+Planeti, DS Tucanae A b, është afërsisht sa Neptuni. Ai e rrotullon yllin e tij çdo tetë ditë, në një distancë më të vogël se 13 milionë kilometra. Ylli i ngjan Diellit, por është i ri, dhe ndodhet rreth 140 vite drite larg. Teleskopi TESS i NASA-s e zbuloi planetin në vitin 2019 [nasa].
+
+## I kapur nga vijat magnetike
+
+Ekipi drejtohet nga Leonardo dos Santos i Space Telescope Science Institute, dhe modelet e tij i ndërtoi Andres Presa nga Universiteti i Leidenit. Ata e shpjegojnë rrjedhën kështu: gazi që largohet nga planeti kapet nga vijat e fushës magnetike të yllit dhe çohet përgjatë tyre te polet magnetike të yllit, ku ylli e gëlltit. Ata e quajnë thithje magnetike, një lloj kontakti mes yllit dhe planetit të tij që nuk ishte vëzhguar kurrë më parë [nasa] [paper]. Hubble gjeti hidrogjen edhe para dhe pas planetit [nasa].
+
+Një yll i ri si ky është shumë aktiv, dhe fusha e tij magnetike është e ngatërruar: disa vija lidhin polet e tij, disa formojnë laqe të vogla dhe të tjera shtrihen larg në hapësirë [nasa].
+
+## Një planet që zvogëlohet
+
+Masa e planetit është më pak se 15 herë masa e Tokës, dhe ai mund të humbasë më shumë se katër masa Toke gaz çdo miliard vjet. Me këtë ritëm, ai mund ta humbasë gjithë atmosferën e tij dhe të përfundojë si një bërthamë shkëmbore e dendur. Humbja pritet të ngadalësohet ndërsa ylli plaket dhe qetësohet [nasa].
+
+Parke Loyd nga Eureka Scientific, një anëtar i ekipit, tha se rezultatet e para të një vrojtimi që vazhdon ende tregojnë se shumë planetë kanë atmosfera që ikin në këtë mënyrë [nasa].
