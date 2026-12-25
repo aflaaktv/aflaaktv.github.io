@@ -468,5 +468,50 @@
    "A sponge on the plain of the Clarion-Clipperton Zone in 2019. The dark lumps around it are nodules.",
    "إسفنجة على سهل منطقة كلاريون كليبرتون عام 2019. الكتل الداكنة حولها هي العقد المعدنية."
   ]
+ },
+ "houadmosaic": {
+  "w": 1512,
+  "h": 775,
+  "x": 50,
+  "y": 50,
+  "c": "#a5703a",
+  "by": "Simone Moni / GAR",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Maarat_An_Numan_-_GAR_-_11-006.JPG",
+  "cap": [
+   "Detail of another Byzantine church floor from Idlib province: the mosaic from the church of St George at Houad, dated 568 AD, now in the Maarat al-Numan museum. It is not the new find.",
+   "جزء من أرضية كنيسة بيزنطية أخرى من محافظة إدلب: فسيفساء كنيسة القديس جاورجيوس في Houad، المؤرخة بعام 568م، وهي اليوم في متحف معرة النعمان. ليست الاكتشاف الجديد."
+  ]
+ },
+ "haruna": {
+  "w": 1512,
+  "h": 775,
+  "x": 58,
+  "y": 45,
+  "c": "#4f6f9a",
+  "by": "Qurren",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Mount_Haruna_view_from_Hokkitsu_Onsen_Tachibana_no_sato_Shiroyama.jpg",
+  "cap": [
+   "Mount Haruna seen from Shibukawa. Its sixth-century pumice buried the tombs; the tombs themselves are not in the picture.",
+   "جبل هارونا كما يُرى من شيبوكاوا. دفن خفافه القبور في القرن السادس، والقبور نفسها ليست في الصورة."
+  ]
+ },
+ "hubblesm4": {
+  "w": 1050,
+  "h": 789,
+  "x": 50,
+  "y": 50,
+  "c": "#8a9bb0",
+  "by": "NASA, crew of STS-125",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg",
+  "cap": [
+   "The Hubble Space Telescope, photographed from the Space Shuttle Atlantis in 2009. It is not a picture of the planet or its star.",
+   "تلسكوب هابل الفضائي، مصوّرًا من مكوك الفضاء أتلانتس عام 2009. ليست صورة للكوكب أو لنجمه."
+  ]
  }
 }
