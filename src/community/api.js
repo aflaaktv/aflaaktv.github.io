@@ -92,6 +92,7 @@ export const api = {
   editPost: (id, title, body) => rpc('edit_post', { p_id: id, p_title: title, p_body: body }), delPost: async (id) => { await rpc('delete_post', { p_id: id }); call('/functions/v1/photo', { body: {} }).catch(() => {}); },
   addComment: (o) => rpc('add_comment', { p_post: o.post ?? null, p_page: o.page ?? null, p_parent: o.parent ?? null, p_body: o.body }), delComment: (id) => rpc('delete_comment', { p_id: id }),
   save: (id, on) => rpc('set_save', { p_post: id, p_on: on }), best: (post, comment) => rpc('set_best', { p_post: post, p_comment: comment }), topics: async () => (s ? (await get('topics?select=topic')).map((x) => x.topic) : []), topic: (k, on) => rpc('set_topic', { p_topic: k, p_on: on }),
+  record: (token) => rpc('record', { p_token: token }), myRecord: () => rpc('my_record'), setRecord: (o) => rpc('set_record', { p_on: o.on, p_parts: o.parts, p_picks: o.picks, p_new: !!o.fresh }),
   mute: (id, on) => rpc('set_mute', { p_who: id, p_on: on }), quiet: (kinds) => rpc('set_quiet', { p_kinds: kinds }), mutes: async () => (await get('mutes?select=who:profiles!mutes_muted_fkey(id,handle,name)&limit=100')).map((b) => b.who).filter(Boolean),
   like: (o, on) => rpc('set_like', { p_post: o.post ?? null, p_comment: o.comment ?? null, p_on: on }), follow: (id, on) => rpc('set_follow', { p_who: id, p_on: on }), block: (id, on) => rpc('set_block', { p_who: id, p_on: on }),
   report: (o) => rpc('report', { p_post: o.post ?? null, p_comment: o.comment ?? null, p_profile: o.member ?? null, p_reason: o.reason, p_note: o.note }),
