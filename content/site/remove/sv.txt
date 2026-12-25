@@ -1,0 +1,31 @@
+# 7b582099a4
+Begär borttagning
+Du behöver inget konto. En människa läser varje begäran.
+Innehållets adress
+Öppna det och kopiera adressen från din webbläsare. Det kan vara ett inlägg, en kommentar eller en medlems sida.
+Vad är orsaken?
+En intim bild av mig, eller av någon jag talar för, som delats utan samtycke
+Mina privata uppgifter, till exempel en adress eller ett telefonnummer
+Mitt eget verk, använt utan mitt tillstånd
+En annan orsak
+Vi döljer vanligtvis en sådan bild så snart begäran kommer in, och vi beslutar inom 48 timmar. Skicka inte själva bilden till oss.
+Vad bör vi veta?
+Var på sidan det finns och vad det har med dig att göra. För ditt eget verk: var du först publicerade det.
+Ditt fullständiga namn
+Det gäller som din underskrift.
+Din e-postadress
+Så att vi kan svara dig. Varken upphovspersonen eller medlemmarna ser den.
+Jag bekräftar att det jag har skrivit är sant så vitt jag vet och att jag har rätt att begära detta.
+Skicka begäran
+Vi har fått din begäran. Den har nummer {n}. Vi skriver till dig när vi har beslutat.
+Vi använder ditt namn och din e-postadress bara för den här begäran och raderar dem 180 dagar efter att den har avslutats.
+Om ett barn far illa eller någon är i fara ska du först ringa polisen i ditt land.
+Inget konto? Begär borttagning
+Det här ser inte ut som en adress på aflaak.tv.
+Skriv ditt namn.
+E-postadressen ser inte ut att stämma.
+Berätta lite mer.
+Vi har fått många förfrågningar från det här nätverket i dag. Skriv till oss på aflaak-community@googlegroups.com.
+Vi har redan den här begäran.
+Begäran skickades inte. Kontrollera anslutningen och försök igen.
+Något gick fel. Försök igen eller skriv till aflaak-community@googlegroups.com.

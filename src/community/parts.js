@@ -11,7 +11,7 @@ export function menu(items) {
 }
 document.addEventListener('click', () => document.querySelectorAll('.pop').forEach((x) => (x.hidden = true)));
 // Whoever has no account uses the page for removals instead, with the address of the text filled in.
-export const removalLink = (url) => `${full()}/community/remove/?link=${encodeURIComponent(url)}`;
+export const removalLink = (url) => `${root()}/community/remove/?link=${encodeURIComponent(url)}`;
 export function reportBox(api, target) {
   const t = T(), d = h('dialog', { class: 'ask' }), note = h('textarea', { rows: 2, maxlength: 500, dir: 'auto', 'aria-label': t.reportNote, placeholder: t.reportNote }), go = h('button', { class: 'btn go' }, t.reportSend);
   const form = h('form', { onsubmit: press(go, async () => { const reason = new FormData(form).get('why'); await api.report({ ...target, reason, note: note.value }); d.close(); toast(t.reported); }) }, h('h2', {}, t.reportH), Object.entries(t.reasons).map(([k, w], i) => h('label', { class: 'pick' }, h('input', { type: 'radio', name: 'why', value: k, required: true, checked: i === 0 }), h('span', {}, w))), note, h('p', { class: 'problem', role: 'alert' }), h('p', { class: 'acts' }, go, h('button', { type: 'button', class: 'btn', onclick: () => d.close() }, t.cancel)));

@@ -1,0 +1,31 @@
+# 7b582099a4
+Palu eemaldamist
+Kontot pole vaja. Iga taotlust loeb inimene.
+Sisu aadress
+Ava see ja kopeeri aadress oma brauserist. See võib olla postitus, kommentaar või liikme leht.
+Mis on põhjus?
+Intiimne pilt minust või inimesest, kelle eest ma räägin, jagatud nõusolekuta
+Minu isikuandmed, näiteks aadress või telefoninumber
+Minu enda teos, mida on kasutatud minu loata
+Muu põhjus
+Tavaliselt peidame sellise pildi kohe, kui taotlus saabub, ja otsustame 48 tunni jooksul. Ära saada meile pilti ennast.
+Mida me peaksime teadma?
+Kus see lehel on ja kuidas see on sinuga seotud. Oma teose puhul: kus sa selle esimest korda avaldasid.
+Sinu täisnimi
+See asendab sinu allkirja.
+Sinu e-post
+Et saaksime sulle vastata. Seda ei näe ei autor ega liikmed.
+Kinnitan, et minu kirjutatu on minu teada tõsi ja et mul on õigus seda paluda.
+Saada taotlus
+Saime sinu taotluse kätte. Selle number on {n}. Kirjutame sulle, kui oleme otsustanud.
+Kasutame sinu nime ja e-posti ainult selle taotluse jaoks ning kustutame need 180 päeva pärast selle sulgemist.
+Kui last kahjustatakse või keegi on ohus, helista kõigepealt oma riigi politseisse.
+Pole kontot? Palu eemaldamist
+See ei näe välja nagu aflaak.tv aadress.
+Palun kirjuta oma nimi.
+See e-posti aadress ei tundu õige.
+Palun räägi meile natuke rohkem.
+Saime täna sellest võrgust palju taotlusi. Kirjuta meile aadressil aflaak-community@googlegroups.com.
+See taotlus on meil juba olemas.
+Taotlust ei saadetud. Kontrolli ühendust ja proovi uuesti.
+Midagi läks valesti. Proovi uuesti või kirjuta aadressil aflaak-community@googlegroups.com.

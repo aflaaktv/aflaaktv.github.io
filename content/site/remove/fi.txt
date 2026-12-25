@@ -1,0 +1,31 @@
+# 7b582099a4
+Pyydä poistoa
+Et tarvitse tiliä. Ihminen lukee jokaisen pyynnön.
+Sisällön osoite
+Avaa sisältö ja kopioi osoite selaimestasi. Se voi olla julkaisu, kommentti tai jäsenen sivu.
+Mikä on syy?
+Intiimi kuva minusta tai henkilöstä, jonka puolesta puhun, jaettu ilman suostumusta
+Yksityiset tietoni, kuten osoite tai puhelinnumero
+Oma teokseni, jota on käytetty ilman lupaani
+Muu syy
+Piilotamme tällaisen kuvan yleensä heti, kun pyyntö saapuu, ja teemme päätöksen 48 tunnin kuluessa. Älä lähetä meille itse kuvaa.
+Mitä meidän pitäisi tietää?
+Missä kohtaa sivua se on ja miten se liittyy sinuun. Jos kyse on omasta teoksestasi: missä julkaisit sen ensimmäisen kerran.
+Koko nimesi
+Se vastaa allekirjoitustasi.
+Sähköpostiosoitteesi
+Jotta voimme vastata sinulle. Kirjoittaja ja jäsenet eivät näe sitä.
+Vahvistan, että kirjoittamani on tietääkseni totta ja että minulla on oikeus pyytää tätä.
+Lähetä pyyntö
+Saimme pyyntösi. Sen numero on {n}. Kirjoitamme sinulle, kun olemme tehneet päätöksen.
+Käytämme nimeäsi ja sähköpostiosoitettasi vain tähän pyyntöön ja poistamme ne 180 päivän kuluttua pyynnön sulkemisesta.
+Jos lasta vahingoitetaan tai joku on vaarassa, soita ensin maasi poliisille.
+Eikö sinulla ole tiliä? Pyydä poistoa
+Tämä ei näytä aflaak.tv-sivuston osoitteelta.
+Kirjoita nimesi.
+Sähköpostiosoite ei näytä oikealta.
+Kerro meille hieman lisää.
+Saimme tänään monta pyyntöä tästä verkosta. Kirjoita meille osoitteeseen aflaak-community@googlegroups.com.
+Meillä on jo tämä pyyntö.
+Pyyntö ei lähtenyt. Tarkista yhteytesi ja yritä uudelleen.
+Jokin meni vikaan. Yritä uudelleen tai kirjoita osoitteeseen aflaak-community@googlegroups.com.
