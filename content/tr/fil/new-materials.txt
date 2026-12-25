@@ -1,0 +1,15 @@
+# 84021078be
+T Ano ang ibig sabihin ng “2.2 milyong bagong materyales”?
+D Totoo ang pamagat, at madaling mali ang basa rito. Ito ang binibilang ng numero.
+C Gumawa ang AI ng 2.2 milyong bagong materyales | Humula ito ng mga istruktura. Hiwalay na hakbang ang paggawa ng mga ito.
+C Nagawa ng AI nang minsanan ang 800 taon ng pagtuklas ng materyales | Sariling paghahambing ito ng DeepMind at nakabatay sa paraan ng pagbilang.
+===
+Noong Nobyembre 2023, inilarawan ng isang papel sa Nature ang GNoME, isang AI na sinanay ng Google DeepMind. Nakakita ito ng 2.2 milyong istrukturang kristal na, ayon sa mga kalkulasyon sa pisika, mas matatag kaysa sa mga kilalang kombinasyon ng mga elementong iyon [gnome]. Inihambing ito ng DeepMind sa halos 800 taon ng kaalaman sa dating bilis [deepmind].
+
+## Ang binibilang ng numero
+
+Mga hula ang binibilang nito. Listahan ng mga 380,000 ang pinakamay-pangakong bahagi. Para sa 736 sa matatag na istruktura, may hiwalay na patunay, dahil nagawa na sila ng mga laboratoryo [gnome].
+
+## Ang hindi nito binibilang
+
+Hindi nito binibilang ang mga bagong baterya o mas mabilis na chip. Maaaring marupok, nakalalason, napakamahal o sadyang nakababagot ang isang matatag na kristal. Itinanong din ng ilang kimiko kung ilan sa mga entry ang talagang bago at kapaki-pakinabang. Mapa ang listahan ng mga lugar na sulit puntahan. Nasa unahan pa ang karamihan ng paglalakbay.

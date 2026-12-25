@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48,000 kristal, at saka 380,000 pa
+D Ilang dekada bago natipon ang unang bilang. Isang modelo ng kompyuter ang nagmungkahi ng ikalawa.
+C Nakakita ang kasangkapang AI na GNoME ng 380,000 kandidatong matatag na kristal | Ito ang nailathalang resulta, at bukas ang datos.
+C 736 sa mga kristal ng GNoME ang nakumpirma na sa mga laboratoryo | Binibilang sila ng papel sa Nature.
+===
+Ilang dekada nang pinupuno ng mga mananaliksik ang mga database ng matatag na inorganikong kristal. Nang sanayin ng Google DeepMind ang sistemang GNoME, mga 48,000 ang laman ng pinagsasaluhang listahang iyon [gnome].
+
+Nagmungkahi ang GNoME ng 2.2 milyong bagong istruktura at minarkahan ang mga 380,000 bilang pinakamatatag [deepmind]. Nagawa na ng ibang mga laboratoryo nang hiwalay ang 736 sa matatag na istruktura nito, nang hindi alam ang mga hula. Iyan ang pinakamalakas na palatandaang gumagana ang paraan [gnome].
+
+## Dahan-dahang basahin ang bilang
+
+Tirahan sa mapa ang hinulaang kristal, hindi bahay. Sinasabi ng kalkulasyon na dapat manatiling magkakasama ang ayos ng mga atom. Hindi nito sinasabi kung paano ito itatayo. Kailangan pa rin ng bawat kandidato ang resipe, pugon at isang taong matiyaga.
+
+Sinusundan ng buong pelikula ang mga susunod na hakbang: mga makinang nagdidisenyo ng materyales ayon sa hiling, at isang laboratoryong may robot na kinailangang iwasto ang mga unang resulta.

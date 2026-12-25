@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Hinulaan ng AI ang milyon-milyong materyales. Magagawa ba natin ang mga ito?
+D Makapagmumungkahi ang kompyuter ng kristal sa loob ng ilang segundo. Nagsisimula ang tunay na pagsubok kapag kailangan na itong gawing pulbos sa isang platito.
+C Hinulaan ng AI ang 2.2 milyong bagong istrukturang kristal | Ito ang iniulat na resulta ng papel sa Nature, at bukas sa publiko ang datos.
+C Magagawa ang bawat kristal na hinulaan ng AI | Hindi resipe ang kinalkulang katatagan. Maliit na bahagi pa lamang ang nagawa.
+C Gumawa ang isang laboratoryong may robot ng 41 bagong materyales sa loob ng 17 araw | Iyan ang bilang ng unang papel. Pagkatapos ng pagwawasto, 36 ito sa 57 target, bago sa sistema at hindi laging bago sa agham.
+C Kayang magdisenyo ng AI ng materyales na may piniling katangian | Naipakita ito sa laboratoryo para sa isang materyales, sa loob ng 20% ng target.
+F Isinulat namin na natuto ang GNoME mula sa 48,000 matatag na kristal. Iyan ang bilang na kilala bago nito; natuto ang sistema mula sa mas malaking database ng mga materyales.
+===
+Bawat paglundag ng teknolohiya ay naghintay ng materyales: bronse, asero, silikon, ang mga compound ng lithium sa baterya. Dati, mabagal ang paghahanap ng bago, bagay na nakasalalay sa pagsubok, pagkakamali at suwerte. Noong Nobyembre 2023, magkasabay na lumabas sa Nature ang dalawang papel at ipinahiwatig na maaaring bumilis nang husto ang paghahanap. Sinusundan ng artikulong ito ang pangakong iyon mula sa listahan sa kompyuter hanggang sa pulbos sa platito, at sinasabi kung ano ang natira matapos magsuri ang iba.
+
+## Bakit napakatagal ng isang materyales
+
+Isa sa mga kuwento ng tagumpay ang baterya ng telepono mo, at inabot pa rin ito ng dalawang dekada. Noong dekada 1970, gumawa si Stanley Whittingham ng bateryang lithium na gumagana pero masyadong madaling sumabog para maibenta. Noong 1980, ipinakita ni John Goodenough na makapagbibigay ng mga apat na volt ang isang cobalt oxide. Noong 1985, ginawa ni Akira Yoshino ang unang bersyong akma sa merkado, at nakarating sa mga tindahan ang ganitong mga baterya noong 1991 [nobel]. Isang hakbang lamang ang tamang compound. Kailangan itong mahanap, magawa, mapaamo, maparami at mapondohan.
+
+Hindi kaya ng kompyuter ang karamihan niyan. Ang kaya nito ay magmungkahi kung saan titingin.
+
+## Ang listahan
+
+Bago ang gawain ng Google DeepMind, mga 48,000 kristal ang kilalang matatag ayon sa kalkulasyon. Nagsimula ang sistema nito, ang GNoME, sa isang pampublikong database ng mga materyales, saka tinuruan ang sarili nang paikot-ikot: magmungkahi ng mga istruktura, suriin ang mga ito gamit ang mga ekwasyon ng quantum physics, matuto sa mga mali, magmungkahi muli. Nagtapos ito sa 2.2 milyong istrukturang mukhang mas matatag kaysa sa dating kilala. Mga 380,000 sa mga ito ang bumubuo sa huling listahan ng pinakamatatag [gnome].
+
+Kabilang sa mga ito ang mga 52,000 kristal na patong-patong, isang pamilyang kinabibilangan ng graphite at ng mga kamag-anak nito. Nagawa na ng ibang laboratoryo nang hiwalay ang 736 sa mga istruktura [gnome] [deepmind]. Magandang palatandaan iyan para sa paraan. Maliit na bahagi rin iyan ng kabuuan.
+
+Kailangan ng pag-iingat ang salitang “matatag” dito. Ibig sabihin nito, ayon sa kalkulasyon, hindi dapat maghiwa-hiwalay ang kristal tungo sa ibang bagay sa absolute zero. Hindi nito sinasabi kung paano ito lulutuin, kung tatagal ito sa hangin, o kung may silbi ito sa anuman.
+
+## Ang nakita ng mga kimiko sa listahan
+
+Noong 2024, sinuri ng dalawang bihasang kimiko ng materyales, sina Anthony Cheetham at Ram Seshadri, ang inilathalang listahan at binasa nang mabuti ang sampol na 250 entry. Mahigit 18,000 entry ang may promethium, actinium o protactinium, mga elementong radyoaktibo na napakadalang kaya walang magtatayo ng anuman mula rito. Inaayos naman ng iba ang dalawang magkahawig na metal sa malinis na padron kung saan paghahaluin sila ng kalikasan nang sapalaran. Wala pa silang nakikitang talagang kapansin-pansing bagong compound, at dahil walang ipinakitang gamit ang alinmang entry, mas pinili nilang tawagin ang mga ito na iminungkahing compound at hindi materyales [cheetham].
+
+Hindi nila ibinasura ang paraan. Tinawag nilang kapani-paniwala ang mga iminungkahing komposisyon, at hiniling na mas maraming kaalaman sa kimika ang ipasok dito [cheetham].
+
+## Paghingi ng isang katangian
+
+Nagsasala ang GNoME. Sa kabilang dulo nagsisimula ang MatterGen ng Microsoft: ilarawan mo ang katangiang gusto mo at iguguhit nito ang tugmang istruktura. Natuto ito mula sa mga 608,000 matatag na materyales. Nagsisimula ito sa mga atom na nakakalat nang sapalaran at hakbang-hakbang na inaayos ang mga ito hanggang maging kristal [msr].
+
+Isang disenyo ang ginawa sa laboratoryo sa Shenzhen. Hiningan ang modelo ng materyales na lumalaban sa pag-ipit na may halagang 200 gigapascal. Ang nasukat na halaga ay 169, sa loob ng 20 porsiyento ng target [mattergen] [msr]. Sa totoong sampol, nagpalitan ng puwesto nang sapalaran ang mga atom ng tantalum at chromium, na hindi ipinakita ng disenyo [msr].
+
+Mahalaga ang paghahalong iyon. Noong 2026, ikinatwiran ng isang papel sa Materials Horizons na ang modelo ay “humuhula ng mga compound mula sa dataset ng pagsasanay”, ayon sa pamagat nito [juelsholt]. Kung gayon, ipinapakita ng pagsubok na kayang humanap ng modelo ng angkop na materyales. Hindi nito ipinapakita na nakaimbento ito ng isa. Alinman ang totoo, simula ang isang sampol at hindi estadistika.
+
+## Ang laboratoryong may robot, at ang pagwawasto nito
+
+Sa Berkeley, pinagtrabaho ng A-Lab nang magkasama ang software at mga robot sa loob ng 17 araw. Natuto ang software mula sa mahigit 30,000 nailathalang resipe. Ito ang pumili ng mga pulbos, pinaghalo ng mga robot ang mga ito at dinala sa mga pugon, ipinakita ng X-ray kung ano ang nabuo, at kapag pumalya ang isang resipe, nagmungkahi ng iba ang software [alab]. Nakabilang ang unang papel ng 41 bagong compound sa 58 pagtatangka.
+
+Muling binasa ng ibang kimiko ang mga padron ng X-ray. Noong Marso 2024, nagpasya ang isang grupo mula sa Princeton at London na walang bago sa mga produkto. Mga dalawang-katlo, isinulat nila, ang malamang na kilala nang mga compound na sapalarang naghalo ang mga metal [leeman].
+
+Pagkatapos ay mano-manong binalikan ng mga may-akda ang bawat padron. Sinasabi ng kanilang pagwawasto, na inilathala noong Enero 2026, na 36 sa 40 iniulat na tagumpay ang napanindigan, na apat ang hindi makumpirma sa X-ray lamang, at na isa pa ang nasa datos ng pagsasanay nang hindi sinasadya. Nilinaw din nila na ang “bago” ay nangangahulugang bago sa sistema, hindi laging bago sa agham [correction]. Ang naiwastong bilang ay 36 sa 57 [alab].
+
+Sa tingin namin, ito ang pinakamagandang bahagi ng kuwento. Lumiit ang pahayag, sa harap ng publiko, dahil may mga taong nagsuri.
+
+## Mas maliit na pahayag na nanindigan
+
+May mas tahimik na uri ng hula na nagtatanong ng isang makitid na tanong at saka ito sinusubok. Isang pangkat na pinamunuan ng Cornell ang bumuo ng modelo mula sa tala ng mahigit 4,000 superconductor, mga materyales na nagdadala ng kuryente nang walang nasasayang kapag sapat ang lamig. Natuto itong tantiyahin kung sa anong temperatura naglalaho ang pagkasayang. Para sa isang compound ng platinum, tingga at bismuth, 2.93 digri sa itaas ng absolute zero ang sinabi nito. Ginawa ito ng mga kasamahan nila sa Princeton at 2.98 ang nasukat [lesser].
+
+Walang gagamit nito para lagyan ng kable ang isang lungsod, dahil kailangan itong panatilihing mas malamig kaysa minus 270 digri Celsius. Pero malapit ang bilang, ipinakita ng modelo kung aling palatandaan ang ginamit nito, at totoo ang kristal. Ganyan ang hitsura ng hulang nasuri.
+
+## Ano ang aasahan
+
+Sa pagitan ng hula at ng produkto ay naroon ang sintesis, pagpaparami, gastos at kaligtasan. Para sa bateryang lithium, inabot ang landas na iyon mula dekada 1970 hanggang 1991, at maraming materyales ang hindi kailanman nakararating sa dulo nito.
+
+Ang nagbago ay ang unahan ng pila. Makapagsisimula na ngayon ang mga siyentipiko sa mahabang listahan ng magagandang hula, at masusubok ng mga robot ang ilan sa mga ito araw at gabi. Lumipat ang mabagal na bahagi mula sa paghahanap ng mga kandidato tungo sa paggawa ng mga ito, at sa tapat na pagbasa sa lumabas sa pugon. Alin ang mapupunta sa telepono mo, wala pang nakaaalam.

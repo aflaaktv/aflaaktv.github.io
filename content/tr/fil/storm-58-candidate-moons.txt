@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Tatlong posibleng buwan ang tumatawid sa isang batang planeta sa Orion
+D Wala pang buwan ang nakumpirma sa labas ng ating sistemang solar. Maaaring tatlo ang nakita ng Webb nang sabay, at ang sarili nitong pangkat ang humihingi ng pasensiya.
+K Nakapagtala ang Webb ng apat na maliliit na pagdilim sa liwanag ng STORM 58
+K Nailathala ang papel matapos ang peer review
+K Walang nakitang sira sa instrumento ang mga may-akda
+U Kung galing sa mga buwan o sa alikabok ang mga pagdilim
+U Ang totoong masa ng mga kandidato
+U Kung malayang lumulutang ang STORM 58 o umiikot sa isang bituin
+===
+Sa gitna ng Orion Nebula ay lumulutang ang isang bagay na tinatawag na STORM 58, mga walong beses na mas mabigat kaysa Jupiter at humigit-kumulang isang milyong taon ang tanda. Pinagmasdan ng James Webb Space Telescope ang paligid nito sa loob ng 36 na oras at kumuha ng mga 2,000 larawang infrared. Sa panahong iyon, apat na beses na dumilim ang bagay, nang bahagyang-bahagya [cfa].
+
+Iniisip ni Andrew Vanderburg at ng kaniyang mga kasamahan na maaaring may mga buwang dumaan sa harap nito. Inilalarawan ng papel nila sa The Astrophysical Journal Letters ang tatlong kandidato, na malamang na may orbitang wala pang isang araw hanggang ilang araw [paper].
+
+## Malaki, pero marahil hindi mabigat
+
+Ipinahihiwatig ng mga pagdilim ang mga bagay na ilang beses na mas malapad kaysa sa Daigdig. Hindi sila nagiging higante dahil diyan. Sa edad na ito, maaaring nakasuot pa ng makapal at namamagang balot ng hidroheno ang isang maliit na mundo, kaya maaaring malapit sa Daigdig ang masa nila [cfa]. Kung totoo sila, maaaring kamukha ng STORM 58 ang Jupiter sa mga unang araw nito, noong nabubuo pa ang apat na malalaking buwan nito [paper].
+
+## Bakit “kandidato” ang tamang salita
+
+Gusto ng mga astronomo na makakita ng hindi bababa sa tatlong pagdaan ng iisang bagay. Dalawa ang sa pinakamabilis na kandidato. Tig-isa ang dalawa pa. Kayang gayahin ng mga kumpol ng alikabok na dumaraan sa harap ang epekto, at gumuho na ang mga naunang pahayag tungkol sa mga buwan ng malalayong planeta [cfa].
+
+Limang buwang naghanap ang pangkat ng ibang paliwanag at walang nakita. Sinasabi ni Eric Agol, isang astronomong hindi kasali, na kailangan pa ng mas maraming pagdaan [cfa]. Humihingi ang mga mananaliksik ng dagdag na oras sa Webb. Sa halos 6,500 nakumpirmang planeta sa labas ng sistema ng Araw, wala pang isa man ang may nakumpirmang buwan.

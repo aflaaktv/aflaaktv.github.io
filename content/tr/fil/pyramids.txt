@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Paano ba talaga itinayo ang mga piramide?
+D Mas malaking bahagi ng tanong ang sinasagot ng isang talaan ng gawain, isang nawalang ilog at isang tumpok ng basang buhangin kaysa sa anumang nawalang teknolohiya. May isang bahaging bukas pa.
+C Mga organisadong pangkat, may tirahan at pagkain, ang nagtayo ng Dakilang Piramide | Ipinapakita ng talaan ni Merer at ng bayan ng mga manggagawa sa Giza kung paano pinatakbo ang paggawa.
+C Dumating sa tubig ang bato ng piramide | Tumuturo sa isang sanga ng Nile sa Giza ang talaan, ang polen at ang mga core ng lupa.
+C Pinadali ng basang buhangin ang paghila sa mga kareta | Nasukat na ang pisika. May larawan sa libingan na nagpapakita ng pagbuhos ng likido.
+C Iniakyat ng mga rampa ang mga bloke ng piramide | Rampa ang tanging paraang may pisikal na bakas. Hindi alam ang eksaktong disenyo.
+C May malaking nakatagong guwang sa loob ng Dakilang Piramide | Nagkakasundo ang tatlong teknik ng muon. Hindi alam ang layunin nito.
+C Nakakita ang mga satellite ng lihim na network sa ilalim ng mga piramide | Binawi ang papel noong Agosto 2026.
+C Ibinuhos na parang kongkreto ang mga bloke ng piramide | Likas at patong-patong na apog ang nakikita ng mga heologo.
+C Planta ng kuryente ang Dakilang Piramide | Walang kable, gatong, basura o tekstong sumusuporta rito.
+F Sa listahan ng mga sanggunian, minarkahan bilang mga pag-aaral ang mga sanaysay ng mga espesyalista. May sarili na silang tatak ngayon.
+===
+Walang natitirang plano. May halos mas mahusay pa: ang talaan ng gawain ng isang lalaking nagdala ng bato sa Dakilang Piramide sakay ng bangka. Sa paligid nito, natipon ang ebidensiya mula sa putik ng ilog, mga dingding ng tibagan at pisika ng partikulo. Inaayos ito ng pelikula sa apat na antas, mula napatunayan hanggang walang batayan. Narito ang talaksan.
+
+## Ang mga nagtayo nito
+
+Noong 2013, nakakita ang isang pangkat ng mga Pranses at Ehipsiyo na pinamunuan ni Pierre Tallet ng mga papiro sa Wadi al-Jarf, isang daungan sa Dagat na Pula. Ito ang pinakamatatandang papirong may sulat na kilala. Dito, itinatala ng isang inspektor na nagngangalang Merer, kalahating araw bawat kalahating araw, kung paano inihatid ng kaniyang pangkat ang apog mula Tura patungong Giza, at nag-uulat siya kay Ankhhaf, kapatid sa ama ng hari [smith]. Tinataya ng edisyon ni Tallet na mga 40 lalaki ang pangkat at pinepetsahan ang talaan sa taong 26 ng paghahari ni Khufu, ang huling kilalang taon [merer].
+
+Sa timog ng Sphinx, hinukay ng pangkat ni Mark Lehner ang bayang tinirhan ng ganitong mga tao: mga panaderya, mga kuwartel, at napakaraming buto ng baka [smith]. Organisadong paggawa ito na may tirahan at pagkain.
+
+## Ang ilog na wala na
+
+Nakatayo sa gilid ng disyerto ang mga piramide, malayo sa Nile ngayon. Ipinaliliwanag ng dalawang pag-aaral kung bakit hindi ito naging problema. Ipinapakita ng polen mula sa kapatagang binabaha ng Giza na nanatiling mataas ang isang sanga ng ilog sa buong paghahari nina Khufu, Khafre at Menkaure [sheisha]. Noong 2024, tinunton ng mga larawang radar at mga core ng lupa ang isang mahabang sangang matagal nang natuyo, na pinangalanang Ahramat, sa paanan ng talampas na kinatatayuan ng karamihan ng mga piramide, na may mga kalsadang bato na nagtatapos sa pampang nito [ahramat].
+
+## Paggalaw ng bato
+
+Ipinapakita ng isang larawan sa libingang Ehipsiyo ang isang lalaking nagbubuhos ng likido sa harap ng karetang may dalang dambuhalang estatwa. Noong 2014, sinubok ng mga pisiko sa Amsterdam ang ideya. Pinatitigas ng kaunting tubig ang buhangin at malaki ang nababawas nito sa kiskisan. Sinisira ito ng sobrang tubig [sand].
+
+Sa tibagan ng alabastro sa Hatnub, nakatuklas ang mga arkeologo ng matarik na rampa mula sa panahon ni Khufu, na may mga hagdan at butas ng poste sa magkabilang gilid, itinayo para hatakin ang mga bloke paakyat sa dalisdis na 20 porsiyento o higit pa [hatnub]. Pinatutunayan nitong marunong ang mga manggagawa ni Khufu na humila ng mabibigat na karga sa matatarik na rampa. Hindi nito pinatutunayang nasa Giza ang kaparehong sistema.
+
+## Pag-aangat nito
+
+Ito ang bukas na bahagi. Naimungkahi na ang tuwid, siksak, paikid at panloob na mga rampa. Noong 2026, ipinakita ng isang modelo ng kompyuter na mailalagay ng isang rampang iniwan sa mga gilid ng piramide at tinabunan sa huli ang mga bato sa loob ng paghahari ni Khufu [edge]. Posibilidad ang modelong gumagana, hindi tuklas. Wala pang nakakahanap ng rampang tumapos sa Dakilang Piramide.
+
+## Ang mga guwang at ang pahayag ng radar
+
+Tumatagos sa bato ang mga cosmic ray at nababawasan habang dumaraan. Gamit ang mga ito, nakakita ang pangkat na ScanPyramids ng guwang na hindi bababa sa 30 metro ang haba sa ibabaw ng Grand Gallery noong 2017 [void], at noong 2023 ay sumukat ng pasilyong mga siyam na metro ang haba sa likod ng hilagang mukha [corridor]. Nagkasundo ang tatlong paraan ng pagtukoy tungkol sa una. Hindi alam kung para saan ang mga espasyo.
+
+Inangkin ng isang hiwalay na papel noong 2022 na nakakita ang radar ng satellite ng network ng mga istruktura sa loob ng piramide. Binawi ito ng journal noong 10 Agosto 2026, at binanggit ang malulubhang kapintasan sa metodolohiya at mga pagkakamali sa estadistika. Hindi sumasang-ayon ang mga may-akda [retraction].
+
+## Kongkreto, Orion at planta ng kuryente
+
+Napag-aralan at nasagot na ng mga heologo ang ideyang hinulma na parang kongkreto ang mga bloke: likas na apog ang nakikita nila, na nasa lugar pa ang mga fossil at patong [concrete]. Kailangang baligtarin ang mapa para tumugma ang Orion [krupp]. Para sa planta ng kuryente, walang kable, walang gatong, walang basura at walang teksto. Kuwento ang ideyang walang bakas.
