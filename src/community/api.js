@@ -26,16 +26,27 @@ async function token() {
 }
 const rpc = (f, body = {}, q = '') => call(`/rest/v1/rpc/${f}${q}`, { body }), get = (q) => call(`/rest/v1/${q}`, { method: 'GET' });
 const pub = (p) => `${url}/storage/v1/object/public/photos/${p.path}`;
-const PERSON = 'id,handle,name,role,avatar:photos!profiles_avatar_fkey(path,stored,want)', POST = `id,kind,topic,title,body,lang,status,pinned,locked,likes,replies,created_at,edited_at,author:profiles(${PERSON}),photos!photos_post_id_fkey(id,path,w,h,place,stored,want)`;
+const PERSON = 'id,handle,name,role,avatar:photos!profiles_avatar_fkey(path,stored,want)', POST = `id,kind,topic,title,body,lang,status,pinned,locked,likes,replies,created_at,edited_at,quote,best,author:profiles(${PERSON}),photos!photos_post_id_fkey(id,path,w,h,place,stored,want)`;
 const person = (p) => p && { ...p, photo: p.avatar?.stored === 'photos' ? pub(p.avatar) : null };
 const signed = async (paths) => { if (!paths.length) return {}; const r = await call('/storage/v1/object/sign/held', { body: { expiresIn: 1800, paths } }).catch(() => []); return Object.fromEntries((r ?? []).filter((x) => x.signedURL).map((x) => [x.path, `${url}/storage/v1${x.signedURL}`])); };
 async function photos(list) { const wait = await signed(list.filter((f) => f.stored === 'held').map((f) => f.path)); for (const f of list) f.src = f.stored === 'photos' ? pub(f) : wait[f.path]; return list; }
+// Translations into the reader's language. They are an extra: if they don't come, the originals show.
+async function speak(rows, what) {
+  const l = reader(), ids = rows.filter((r) => r.status === 'live').map((r) => +r.id); if (!ids.length) return;
+  const said = new Map((await get(`translations?select=id:${what}_id,src,title,body&lang=eq.${enc(l)}&${what}_id=in.(${ids.join()})`).catch(() => [])).map((x) => [x.id, x])); for (const r of rows) { const x = said.get(r.id); if (x) r.tr = { lang: l, src: x.src, text: { title: x.title, body: x.body } }; }
+}
+// The posts that other posts quote. One that is gone, hidden or blocked does not come, and the page says so.
+async function quoted(rows) {
+  const ids = [...new Set(rows.map((r) => r.quote).filter(Boolean))]; if (!ids.length) return;
+  const qs = await get(`posts?select=id,title,body,status,author:profiles(handle,name)&status=eq.live&id=in.(${ids.join()})`).catch(() => []); await speak(qs, 'post'); for (const r of rows) if (r.quote) r.quoted = qs.find((q) => q.id === r.quote) ?? null;
+}
 async function dress(rows, what) {
-  // Translations into the reader's language. They are an extra: if they don't come, the originals show.
-  const l = reader(), ids = rows.filter((r) => r.status === 'live').map((r) => +r.id), num = what === 'post' && ids.length ? get(`views?select=post_id,n&post_id=in.(${ids.join()})`).catch(() => []) : [], tr = ids.length ? get(`translations?select=id:${what}_id,src,title,body&lang=eq.${enc(l)}&${what}_id=in.(${ids.join()})`).catch(() => []) : [];
-  if (s && rows.length) { const col = what === 'post' ? 'post_id' : 'comment_id', mine = new Set((await get(`likes?select=${col}&${col}=in.(${rows.map((r) => +r.id).join()})`)).map((x) => x[col])); for (const r of rows) r.liked = mine.has(r.id); }
+  const ids = rows.filter((r) => r.status === 'live').map((r) => +r.id), num = what === 'post' && ids.length ? get(`views?select=post_id,n&post_id=in.(${ids.join()})`).catch(() => []) : [], more = [speak(rows, what), what === 'post' && quoted(rows)];
+  if (s && rows.length) { const col = what === 'post' ? 'post_id' : 'comment_id', mine = new Set((await get(`likes?select=${col}&${col}=in.(${rows.map((r) => +r.id).join()})`)).map((x) => x[col])); for (const r of rows) r.liked = mine.has(r.id);
+    if (what === 'post') { const kept = new Set((await get(`saves?select=post_id&post_id=in.(${rows.map((r) => +r.id).join()})`).catch(() => [])).map((x) => x.post_id)); for (const r of rows) r.saved = kept.has(r.id); }
+    else { const off = new Set((await get('mutes?select=muted').catch(() => [])).map((x) => x.muted)); for (const r of rows) r.muted = off.has(r.author?.id); } }
   const seen = new Map((await num).map((x) => [x.post_id, x.n])); if (what === 'post') for (const r of rows) r.views = seen.get(r.id) ?? 0;
-  const said = new Map((await tr).map((x) => [x.id, x])); for (const r of rows) { const x = said.get(r.id); if (x) r.tr = { lang: l, src: x.src, text: { title: x.title, body: x.body } }; }
+  await Promise.all(more);
   for (const r of rows) r.author = person(r.author);
   if (what === 'post') { for (const r of rows) r.photos = r.photos.filter((f) => f.want !== 'gone').sort((a, b) => a.place - b.place); await photos(rows.flatMap((r) => r.photos)); }
   return rows;
@@ -77,13 +88,15 @@ export const api = {
   feed: async (o) => dress(await rpc('feed', { p_tab: o.tab ?? 'new', p_topic: o.topic ?? null, p_kind: o.kind ?? null, p_author: o.author ?? null, p_words: o.words ?? null, p_skip: o.skip ?? 0 }, `?select=${POST}`), 'post'),
   post: async (id) => (await dress(await get(`posts?select=${POST}&id=eq.${+id}`), 'post'))[0],
   comments: async (o) => dress(await get(`comments?select=id,parent,body,status,likes,created_at,edited_at,author:profiles(${PERSON})&${o.post ? `post_id=eq.${+o.post}` : `page=eq.${enc(o.page)}`}&order=created_at.asc&limit=100&offset=${o.skip ?? 0}`), 'comment'),
-  addPost: async (o) => { const r = await rpc('add_post', { p_kind: o.kind, p_topic: o.topic, p_title: o.title, p_body: o.body, p_photos: o.photos, p_lang: o.lang }); if (o.photos.length) await call('/functions/v1/photo', { body: {} }).catch(() => {}); return r; },
+  addPost: async (o) => { const r = await rpc('add_post', { p_kind: o.kind, p_topic: o.topic, p_title: o.title, p_body: o.body, p_photos: o.photos, p_lang: o.lang, ...(o.quote ? { p_quote: o.quote } : {}) }); if (o.photos.length) await call('/functions/v1/photo', { body: {} }).catch(() => {}); return r; },
   editPost: (id, title, body) => rpc('edit_post', { p_id: id, p_title: title, p_body: body }), delPost: async (id) => { await rpc('delete_post', { p_id: id }); call('/functions/v1/photo', { body: {} }).catch(() => {}); },
   addComment: (o) => rpc('add_comment', { p_post: o.post ?? null, p_page: o.page ?? null, p_parent: o.parent ?? null, p_body: o.body }), delComment: (id) => rpc('delete_comment', { p_id: id }),
+  save: (id, on) => rpc('set_save', { p_post: id, p_on: on }), best: (post, comment) => rpc('set_best', { p_post: post, p_comment: comment }), topics: async () => (s ? (await get('topics?select=topic')).map((x) => x.topic) : []), topic: (k, on) => rpc('set_topic', { p_topic: k, p_on: on }),
+  mute: (id, on) => rpc('set_mute', { p_who: id, p_on: on }), quiet: (kinds) => rpc('set_quiet', { p_kinds: kinds }), mutes: async () => (await get('mutes?select=who:profiles!mutes_muted_fkey(id,handle,name)&limit=100')).map((b) => b.who).filter(Boolean),
   like: (o, on) => rpc('set_like', { p_post: o.post ?? null, p_comment: o.comment ?? null, p_on: on }), follow: (id, on) => rpc('set_follow', { p_who: id, p_on: on }), block: (id, on) => rpc('set_block', { p_who: id, p_on: on }),
   report: (o) => rpc('report', { p_post: o.post ?? null, p_comment: o.comment ?? null, p_profile: o.member ?? null, p_reason: o.reason, p_note: o.note }),
-  async member(handle) { const [p] = await get(`profiles?select=${PERSON},bio,followers,following,posts,created_at&handle=eq.${enc(handle.toLowerCase())}`); if (!p) return null; if (s) [p.followed, p.blocked] = (await Promise.all([get(`follows?select=followed&followed=eq.${p.id}`), get(`blocks?select=blocked&blocked=eq.${p.id}`)])).map((x) => x.length > 0); return person(p); },
-  notices: async () => (await get(`notices?select=id,kind,post_id,comment_id,note,seen,created_at,actor:profiles!notices_actor_fkey(${PERSON})&order=created_at.desc&limit=60`)).map((n) => ({ ...n, actor: person(n.actor) })), readNotices: () => rpc('read_notices'),
+  async member(handle) { const [p] = await get(`profiles?select=${PERSON},bio,followers,following,posts,created_at&handle=eq.${enc(handle.toLowerCase())}`); if (!p) return null; if (s) [p.followed, p.blocked, p.muted] = (await Promise.all([get(`follows?select=followed&followed=eq.${p.id}`), get(`blocks?select=blocked&blocked=eq.${p.id}`), get(`mutes?select=muted&muted=eq.${p.id}`)])).map((x) => x.length > 0); return person(p); },
+  notices: async () => (await get(`notices?select=id,kind,post_id,comment_id,note,seen,created_at,comment:comments(page),actor:profiles!notices_actor_fkey(${PERSON})&order=created_at.desc&limit=60`)).map((n) => ({ ...n, actor: person(n.actor) })), readNotices: () => rpc('read_notices'),
   blocks: async () => (await get('blocks?select=who:profiles!blocks_blocked_fkey(id,handle,name)&limit=100')).map((b) => b.who).filter(Boolean),
   saveProfile: (name, bio) => rpc('save_profile', { p_name: name, p_bio: bio }), setMail: (on, lang) => rpc('set_mail', { p_on: on, p_lang: lang }),
   upload: (blob, kind) => call('/functions/v1/photo', { raw: blob, headers: { 'Content-Type': 'image/jpeg', 'X-Kind': kind } }), setAvatar: async (id) => { const r = await rpc('set_avatar', { p_photo: id }); await call('/functions/v1/photo', { body: {} }).catch(() => {}); return r; },
