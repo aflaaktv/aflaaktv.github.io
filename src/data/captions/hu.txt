@@ -40,3 +40,6 @@ whale|Egy hosszúszárnyú bálna. Az 52 hertzes bálnát még soha senki nem f�
 whale2|Vízből kiugró hosszúszárnyú bálna
 milky|A Tejút alatt a Perseidák idején
 scribe|Az ülő írnok, festett mészkőszobor Szakkarából, több mint 4500 éves. Louvre
+houadmosaic|Részlet egy másik bizánci templompadlóról Idlib tartományból: a houadi Szent György-templom mozaikja, i. sz. 568-ra keltezve, ma a Maarrat an-Numán-i múzeumban. Nem ez az új lelet.
+hubblesm4|A Hubble-űrteleszkóp, az Atlantis űrrepülőgépről fényképezve 2009-ben. Nem a bolygó és nem a csillaga képe.
+haruna|A Haruna-hegy Sibukavából nézve. 6. századi horzsaköve temette be a sírokat; maguk a sírok nincsenek a képen.

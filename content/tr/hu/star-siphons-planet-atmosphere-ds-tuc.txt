@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Egy fiatal csillag magához szívja bolygója légkörét
+D A Hubble látta, ahogy a DS Tucanae A b bolygó hidrogénje a csillag felé hullik, a csillag mágneses terétől vezetve.
+K A bolygó hidrogénje 100–400 km/s sebességgel halad a csillag felé
+K A Neptunusz méretű bolygó nyolc nap alatt kerüli meg csillagát, körülbelül 140 fényévre tőlünk
+K A tanulmány a Nature Astronomy folyóiratban jelent meg
+U Elveszíti-e a bolygó a teljes légkörét
+U Mennyire gyakori a mágneses elszívás más csillagoknál
+===
+Sok bolygó, amely közel kering a csillagához, gázt veszít. A csillag fénye felmelegíti a felső légkörüket, a csillagszél pedig általában kifújja a szökő gázt az űrbe. A fiatal DS Tucanae A csillag körül a Hubble-űrteleszkóp az ellenkezőjét látta: a bolygó hidrogénje másodpercenként 100–400 kilométeres sebességgel halad a csillag felé [nasa].
+
+A DS Tucanae A b bolygó nagyjából akkora, mint a Neptunusz. Nyolcnaponta kerüli meg csillagát, kevesebb mint 13 millió kilométer távolságban. A csillag a Naphoz hasonlít, de fiatal, és körülbelül 140 fényévre van. A NASA TESS távcsöve 2019-ben fedezte fel a bolygót [nasa].
+
+## Mágneses vonalakon fogva
+
+A csapatot Leonardo dos Santos vezeti a Space Telescope Science Institute-ból, a modelleket Andres Presa, a Leideni Egyetem kutatója készítette. Így magyarázzák az áramlást: a bolygót elhagyó gázt befogják a csillag mágneses terének vonalai, és végigvezetik a csillag mágneses pólusaihoz, ahol a csillag elnyeli. Mágneses elszívásnak nevezik ezt, a csillag és bolygója közötti kapcsolat olyan fajtájának, amelyet korábban még nem figyeltek meg [nasa] [paper]. A Hubble hidrogént talált a bolygó előtt és mögött is [nasa].
+
+Egy ilyen fiatal csillag nagyon aktív, mágneses tere pedig kusza: egyes vonalai a pólusait kötik össze, mások kis hurkokat alkotnak, megint mások messze kinyúlnak az űrbe [nasa].
+
+## Egy zsugorodó bolygó
+
+A bolygó tömege kevesebb a Föld tömegének 15-szörösénél, és talán több mint négy földtömegnyi gázt veszít évmilliárdonként. Ilyen ütemben elveszítheti teljes légkörét, és sűrű, kőzetes magként végezheti. A veszteség várhatóan lassul, ahogy a csillag öregszik és lecsendesedik [nasa].
+
+Parke Loyd, az Eureka Scientific munkatársa és a csapat tagja szerint egy még folyó felmérés első eredményei arra utalnak, hogy sok bolygónak van ilyen szökő légköre [nasa].

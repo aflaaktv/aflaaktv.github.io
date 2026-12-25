@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Ein junger Stern zieht die Atmosphäre seines Planeten zu sich
+D Hubble sah Wasserstoff des Planeten DS Tucanae A b auf seinen Stern zufallen, geleitet vom Magnetfeld des Sterns.
+K Wasserstoff des Planeten bewegt sich mit 100 bis 400 km/s auf den Stern zu
+K Der Planet ist etwa so groß wie Neptun, umkreist seinen Stern alle acht Tage und ist rund 140 Lichtjahre entfernt
+K Die Studie ist in Nature Astronomy erschienen
+U Ob der Planet seine ganze Atmosphäre verlieren wird
+U Wie häufig magnetisches Absaugen bei anderen Sternen ist
+===
+Viele Planeten, die nahe um ihre Sterne kreisen, verlieren Gas. Das Sternlicht heizt ihre obere Atmosphäre auf, und der Sternwind bläst das entweichende Gas meist hinaus ins All. Um den jungen Stern DS Tucanae A sah das Hubble-Weltraumteleskop das Gegenteil: Wasserstoff des Planeten, der sich mit 100 bis 400 Kilometern pro Sekunde auf den Stern zubewegt [nasa].
+
+Der Planet, DS Tucanae A b, ist etwa so groß wie Neptun. Er umrundet seinen Stern alle acht Tage, in weniger als 13 Millionen Kilometern Abstand. Der Stern gleicht der Sonne, ist aber jung und rund 140 Lichtjahre entfernt. Das NASA-Teleskop TESS entdeckte den Planeten 2019 [nasa].
+
+## Gefangen auf magnetischen Linien
+
+Das Team wird von Leonardo dos Santos vom Space Telescope Science Institute geleitet, die Modelle schuf Andres Presa von der Universität Leiden. Sie erklären den Strom so: Gas, das den Planeten verlässt, wird von Linien des stellaren Magnetfelds eingefangen und an ihnen entlang zu den magnetischen Polen des Sterns geführt, wo der Stern es verschluckt. Sie nennen es magnetisches Absaugen, eine Art von Kontakt zwischen einem Stern und seinem Planeten, die noch nie beobachtet worden war [nasa] [paper]. Hubble fand außerdem Wasserstoff vor und hinter dem Planeten [nasa].
+
+Ein junger Stern wie dieser ist sehr aktiv, und sein Magnetfeld ist verworren: Manche Linien verbinden seine Pole, manche bilden kleine Schleifen, andere reichen weit hinaus ins All [nasa].
+
+## Ein Planet, der schrumpft
+
+Der Planet hat weniger als die 15-fache Masse der Erde und verliert vielleicht mehr als vier Erdmassen Gas pro Milliarde Jahre. In diesem Tempo könnte er seine ganze Atmosphäre verlieren und als dichter, felsiger Kern enden. Der Verlust dürfte sich verlangsamen, wenn der Stern altert und ruhiger wird [nasa].
+
+Parke Loyd von Eureka Scientific, ein Mitglied des Teams, sagt, erste Ergebnisse einer noch laufenden Durchmusterung deuteten darauf hin, dass viele Planeten solche entweichenden Atmosphären haben [nasa].

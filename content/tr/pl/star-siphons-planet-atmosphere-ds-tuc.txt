@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Młoda gwiazda przyciąga do siebie atmosferę swojej planety
+D Hubble zobaczył wodór z planety DS Tucanae A b opadający na gwiazdę, prowadzony przez jej pole magnetyczne.
+K Wodór z planety porusza się w stronę gwiazdy z prędkością 100–400 km/s
+K Planeta wielkości Neptuna okrąża gwiazdę co osiem dni, około 140 lat świetlnych od nas
+K Badanie opublikowano w Nature Astronomy
+U Czy planeta straci całą atmosferę
+U Jak częste jest magnetyczne zasysanie wokół innych gwiazd
+===
+Wiele planet krążących blisko swoich gwiazd traci gaz. Światło gwiazdy ogrzewa ich górną atmosferę, a wiatr gwiazdowy zwykle wywiewa uciekający gaz w przestrzeń. Wokół młodej gwiazdy DS Tucanae A Kosmiczny Teleskop Hubble’a zobaczył coś odwrotnego: wodór z planety poruszający się w stronę gwiazdy z prędkością od 100 do 400 kilometrów na sekundę [nasa].
+
+Planeta DS Tucanae A b ma mniej więcej wielkość Neptuna. Okrąża swoją gwiazdę co osiem dni w odległości mniejszej niż 13 milionów kilometrów. Gwiazda przypomina Słońce, ale jest młoda i leży około 140 lat świetlnych od nas. Teleskop TESS należący do NASA odkrył planetę w 2019 roku [nasa].
+
+## Schwytany na liniach magnetycznych
+
+Zespołem kieruje Leonardo dos Santos ze Space Telescope Science Institute, a modele opracował Andres Presa z Uniwersytetu w Lejdzie. Wyjaśniają przepływ tak: gaz opuszczający planetę zostaje pochwycony przez linie pola magnetycznego gwiazdy i poprowadzony wzdłuż nich do jej biegunów magnetycznych, gdzie gwiazda go pochłania. Nazywają to magnetycznym zasysaniem – rodzajem kontaktu między gwiazdą a planetą, którego wcześniej nie obserwowano [nasa] [paper]. Hubble znalazł też wodór przed planetą i za nią [nasa].
+
+Młoda gwiazda taka jak ta jest bardzo aktywna, a jej pole magnetyczne jest splątane: niektóre linie łączą jej bieguny, inne tworzą małe pętle, a jeszcze inne sięgają daleko w przestrzeń [nasa].
+
+## Planeta, która maleje
+
+Planeta ma mniej niż 15 mas Ziemi i może tracić ponad cztery masy Ziemi gazu na miliard lat. W tym tempie mogłaby stracić całą atmosferę i skończyć jako gęste, skaliste jądro. Utrata powinna zwolnić, gdy gwiazda będzie się starzeć i uspokajać [nasa].
+
+Parke Loyd z Eureka Scientific, członek zespołu, mówi, że pierwsze wyniki wciąż trwającego przeglądu wskazują, iż wiele planet ma takie uciekające atmosfery [nasa].

@@ -40,3 +40,6 @@ whale|Bir kambur balina. 52 hertzlik balinayı şimdiye kadar kimse fotoğraflam
 whale2|Sudan sıçrayan bir kambur balina
 milky|Perseidler sırasında Samanyolu'nun altında
 scribe|Oturan Kâtip, Sakkara'dan 4.500 yıldan eski, boyalı kireçtaşı bir heykel. Louvre Müzesi
+houadmosaic|İdlib ilinden başka bir Bizans kilisesi zemininden bir ayrıntı: Houad’daki Aziz Georgios Kilisesi’nin MS 568’e tarihlenen mozaiği, bugün Maarret en-Numan müzesinde. Yeni buluntu değildir.
+hubblesm4|Hubble Uzay Teleskobu, 2009’da Atlantis uzay mekiğinden fotoğraflanmış. Gezegenin ya da yıldızının fotoğrafı değildir.
+haruna|Shibukawa’dan görünen Haruna Dağı. 6. yüzyıldaki pomzası mezarları gömdü; mezarların kendisi fotoğrafta yok.

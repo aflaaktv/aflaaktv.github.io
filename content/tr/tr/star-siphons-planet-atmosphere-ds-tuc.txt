@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Genç bir yıldız, gezegeninin atmosferini kendine çekiyor
+D Hubble, DS Tucanae A b gezegeninden gelen hidrojenin, yıldızın manyetik alanı tarafından yönlendirilerek yıldıza düştüğünü gördü.
+K Gezegenin hidrojeni yıldıza doğru saniyede 100 ila 400 km hızla ilerliyor
+K Neptün büyüklüğündeki gezegen yıldızının çevresini sekiz günde dolanıyor ve yaklaşık 140 ışık yılı uzakta
+K Çalışma Nature Astronomy’de yayımlandı
+U Gezegenin tüm atmosferini kaybedip kaybetmeyeceği
+U Manyetik emmenin başka yıldızlarda ne kadar yaygın olduğu
+===
+Yıldızlarına yakın yörüngede dönen birçok gezegen gaz kaybeder. Yıldızın ışığı üst atmosferlerini ısıtır ve yıldız rüzgârı kaçan gazı genellikle uzaya savurur. Genç yıldız DS Tucanae A’nın çevresinde ise Hubble Uzay Teleskobu bunun tersini gördü: gezegenden gelen hidrojen, saniyede 100 ila 400 kilometre hızla yıldıza doğru ilerliyordu [nasa].
+
+DS Tucanae A b adlı gezegen yaklaşık Neptün büyüklüğünde. Yıldızının çevresini her sekiz günde bir, 13 milyon kilometreden daha yakın bir uzaklıkta dolanıyor. Yıldız Güneş’e benziyor ama genç ve yaklaşık 140 ışık yılı uzakta. NASA’nın TESS teleskobu gezegeni 2019’da keşfetti [nasa].
+
+## Manyetik çizgilere yakalanmış
+
+Ekibe Space Telescope Science Institute’tan Leonardo dos Santos önderlik ediyor; modelleri Leiden Üniversitesi’nden Andres Presa hazırladı. Akışı şöyle açıklıyorlar: gezegenden ayrılan gaz, yıldızın manyetik alan çizgilerine yakalanıyor ve bu çizgiler boyunca yıldızın manyetik kutuplarına taşınıyor; yıldız da onu orada yutuyor. Buna manyetik emme diyorlar; bir yıldızla gezegeni arasında daha önce hiç görülmemiş bir etkileşim türü [nasa] [paper]. Hubble, gezegenin önünde ve arkasında da hidrojen buldu [nasa].
+
+Bunun gibi genç bir yıldız çok etkindir ve manyetik alanı karmaşıktır: bazı çizgiler kutuplarını birbirine bağlar, bazıları küçük halkalar oluşturur, bazıları da uzayın derinliklerine uzanır [nasa].
+
+## Küçülen bir gezegen
+
+Gezegenin kütlesi Dünya’nınkinin 15 katından az ve her milyar yılda dört Dünya kütlesinden fazla gaz kaybediyor olabilir. Bu hızla tüm atmosferini yitirip yoğun, kayalık bir çekirdeğe dönüşebilir. Yıldız yaşlanıp sakinleştikçe kaybın yavaşlaması bekleniyor [nasa].
+
+Ekip üyesi, Eureka Scientific’ten Parke Loyd, hâlâ sürmekte olan bir taramanın ilk sonuçlarının, birçok gezegenin bunun gibi kaçan atmosferlere sahip olduğunu düşündürdüğünü söylüyor [nasa].

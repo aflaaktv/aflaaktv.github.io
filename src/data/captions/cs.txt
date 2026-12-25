@@ -40,3 +40,6 @@ whale|Keporkak. Velrybu s hlasem 52 hertzů ještě nikdo nikdy nevyfotografoval
 whale2|Keporkak vyskakující z vody
 milky|Pod Mléčnou dráhou v době Perseid
 scribe|Sedící písař, malovaná vápencová socha ze Sakkáry stará přes 4500 let. Louvre
+houadmosaic|Výřez z jiné byzantské kostelní podlahy z provincie Idlib: mozaika z kostela sv. Jiří v Houadu, datovaná do roku 568 n. l., dnes v muzeu v Maarrat an-Numánu. Není to nový nález.
+hubblesm4|Hubbleův vesmírný dalekohled vyfotografovaný z raketoplánu Atlantis v roce 2009. Není to snímek planety ani její hvězdy.
+haruna|Sopka Haruna při pohledu ze Šibukawy. Její pemza ze 6. století zasypala hrobky; samotné hrobky na snímku nejsou.

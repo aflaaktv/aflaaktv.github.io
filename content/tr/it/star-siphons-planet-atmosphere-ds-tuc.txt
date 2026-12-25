@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Una giovane stella attira a sé l’atmosfera del suo pianeta
+D Hubble ha visto l’idrogeno del pianeta DS Tucanae A b cadere verso la sua stella, guidato dal campo magnetico della stella.
+K L’idrogeno del pianeta si muove verso la stella a 100-400 km/s
+K Il pianeta ha le dimensioni di Nettuno, gira intorno alla sua stella ogni otto giorni e si trova a circa 140 anni luce
+K Lo studio è pubblicato su Nature Astronomy
+U Se il pianeta perderà tutta la sua atmosfera
+U Quanto sia comune il risucchio magnetico attorno ad altre stelle
+===
+Molti pianeti che orbitano vicino alle loro stelle perdono gas. La luce della stella riscalda la loro atmosfera superiore e il vento stellare di solito spinge il gas in fuga verso lo spazio. Attorno alla giovane stella DS Tucanae A, il telescopio spaziale Hubble ha visto il contrario: idrogeno del pianeta che si muove verso la stella, a una velocità tra 100 e 400 chilometri al secondo [nasa].
+
+Il pianeta, DS Tucanae A b, ha all’incirca le dimensioni di Nettuno. Compie un giro attorno alla sua stella ogni otto giorni, a meno di 13 milioni di chilometri. La stella è simile al Sole ma giovane, e si trova a circa 140 anni luce. Il telescopio TESS della NASA ha scoperto il pianeta nel 2019 [nasa].
+
+## Catturato lungo le linee magnetiche
+
+Il gruppo è guidato da Leonardo dos Santos dello Space Telescope Science Institute, e i suoi modelli sono stati realizzati da Andres Presa dell’Università di Leida. Spiegano il flusso così: il gas che lascia il pianeta viene catturato dalle linee del campo magnetico della stella e condotto lungo di esse fino ai poli magnetici della stella, che lo inghiotte. Lo chiamano risucchio magnetico, un tipo di contatto tra una stella e il suo pianeta mai osservato prima [nasa] [paper]. Hubble ha trovato idrogeno anche davanti e dietro al pianeta [nasa].
+
+Una stella giovane come questa è molto attiva, e il suo campo magnetico è intricato: alcune linee uniscono i suoi poli, altre formano piccoli anelli, altre ancora si spingono lontano nello spazio [nasa].
+
+## Un pianeta che si rimpicciolisce
+
+Il pianeta ha meno di 15 volte la massa della Terra e potrebbe perdere più di quattro masse terrestri di gas ogni miliardo di anni. A questo ritmo potrebbe perdere tutta la sua atmosfera e ridursi a un nucleo roccioso e denso. La perdita dovrebbe rallentare man mano che la stella invecchia e si calma [nasa].
+
+Parke Loyd di Eureka Scientific, membro del gruppo, afferma che i primi risultati di una rassegna ancora in corso fanno pensare che molti pianeti abbiano atmosfere in fuga come questa [nasa].

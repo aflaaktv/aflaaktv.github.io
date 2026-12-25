@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Mladá hvězda si přitahuje atmosféru své planety
+D Hubble viděl vodík z planety DS Tucanae A b padat ke hvězdě, vedený jejím magnetickým polem.
+K Vodík z planety se pohybuje ke hvězdě rychlostí 100 až 400 km/s
+K Planeta velikosti Neptunu oběhne hvězdu za osm dní a je asi 140 světelných let daleko
+K Studie vyšla v časopise Nature Astronomy
+U Zda planeta přijde o celou atmosféru
+U Jak běžné je magnetické odsávání u jiných hvězd
+===
+Mnohé planety, které obíhají blízko svých hvězd, ztrácejí plyn. Světlo hvězdy ohřívá jejich horní atmosféru a hvězdný vítr obvykle odfoukne unikající plyn do vesmíru. U mladé hvězdy DS Tucanae A spatřil Hubbleův vesmírný dalekohled opak: vodík z planety, který se pohybuje ke hvězdě rychlostí 100 až 400 kilometrů za sekundu [nasa].
+
+Planeta DS Tucanae A b je zhruba velká jako Neptun. Hvězdu oběhne každých osm dní ve vzdálenosti menší než 13 milionů kilometrů. Hvězda se podobá Slunci, ale je mladá a leží asi 140 světelných let daleko. Planetu objevil v roce 2019 dalekohled TESS agentury NASA [nasa].
+
+## Chycen na magnetických siločarách
+
+Tým vede Leonardo dos Santos ze Space Telescope Science Institute a modely vytvořil Andres Presa z Leidenské univerzity. Tok vysvětlují takto: plyn, který opouští planetu, zachytí siločáry magnetického pole hvězdy a vedou ho podél sebe k jejím magnetickým pólům, kde ho hvězda pohltí. Nazývají to magnetické odsávání, druh kontaktu mezi hvězdou a planetou, který dosud nikdo nepozoroval [nasa] [paper]. Hubble našel vodík také před planetou a za ní [nasa].
+
+Mladá hvězda jako tato je velmi aktivní a její magnetické pole je spletité: některé siločáry spojují její póly, jiné tvoří malé smyčky a další sahají daleko do vesmíru [nasa].
+
+## Planeta, která se zmenšuje
+
+Planeta má méně než 15násobek hmotnosti Země a možná ztrácí více než čtyři hmotnosti Země plynu za miliardu let. Tímto tempem by mohla přijít o celou atmosféru a skončit jako husté kamenné jádro. Ztráta by se měla zpomalit, až hvězda zestárne a zklidní se [nasa].
+
+Parke Loyd z Eureka Scientific, člen týmu, říká, že první výsledky dosud probíhající přehlídky naznačují, že mnoho planet má podobně unikající atmosféry [nasa].
