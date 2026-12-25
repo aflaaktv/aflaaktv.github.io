@@ -1,0 +1,34 @@
+cleo|Marmurowa głowa z Altes Museum w Berlinie, zwykle uznawana za portret Kleopatry VII
+cleo2|Kleopatra i jej syn Cezarion na ścianie świątyni w Denderze
+tut|Kopia złotej maski Tutanchamona z bliska
+tutmask|Maska, która zakrywała twarz mumii. Na wystawach na całym świecie pokazuje się też jej wierne kopie.
+tutwall|Malowana komora grobowa Tutanchamona, grobowiec KV62
+tutdig|Tłum na skraju grobowca, luty 1923
+valley|Grobowiec Ramzesa V i Ramzesa VI, tuż obok grobowca Tutanchamona
+sphinx|Wielki Sfinks w Gizie
+sphinx2|Sfinks przed piramidą Chefrena
+nose|Sfinks w XIX wieku, do połowy uwolniony od piasku. Między jego łapami stoi Stela Snu.
+roberts|Sfinks na obrazie Davida Robertsa z 1839 roku
+sphinxnight|Sfinks i piramida w nocnym oświetleniu
+paws|Sfinks około 1875 roku, zasypany po pierś
+giza|Piramidy w Gizie od południa, z przodu małe piramidy królowych
+gizasun|Zachód słońca w Gizie
+gallery|Wielka Galeria we wnętrzu Wielkiej Piramidy, 1984
+vent|Czarny komin, gorące źródło na dnie głębokiego oceanu
+bismuth|Kryształ bizmutu w obiektywie makro
+naica|Jaskinia Kryształów w Naica w Meksyku. Skalę pokazuje człowiek na dole.
+fluorite|Niebieski fluoryt w Muzeum Historii Naturalnej w Mediolanie
+orion|Mgławica Oriona widziana przez teleskop Hubble’a
+dexter|Rezydencja Dextera z posągami w Newburyport na XIX-wiecznej rycinie
+wombat|Wombat tasmański na wyspie Maria, Tasmania
+wombat2|Młody wombat na wyspie Maria, Tasmania
+papyrus|Papirus medyczny Edwina Smitha. To nie dziennik Merera, ale pokazuje ten sam rodzaj szybkiego pisma czarnym i czerwonym atramentem.
+felucca|Żaglówki na Nilu o zachodzie słońca
+saqqara|Piramida schodkowa Dżesera w Sakkarze
+planet|Inna planeta, 29 Cygni b, w wizji artysty
+incense|Kadzidło dzisiaj. Ten zwyczaj jest o wiele starszy niż pismo.
+desert|Kraina piaskowców koło Al-Ula w Arabii Saudyjskiej
+lascaux|Malowane zwierzęta z Lascaux. Sama jaskinia jest zamknięta, a zwiedzający oglądają wierne kopie.
+earth|„Błękitny Marmur” NASA. Satelity widzą ląd ze szczegółami, a dno oceanu pozostaje ukryte pod jednolitym błękitem.
+stars|Droga Mleczna nad morzem
+nodules|Gąbka na równinie strefy Clarion-Clipperton w 2019 roku. Ciemne bryły wokół niej to konkrecje.

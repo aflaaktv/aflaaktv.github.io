@@ -1,0 +1,34 @@
+cleo|Mramorová hlava v berlínském Altes Museum, obvykle určovaná jako Kleopatra VII.
+cleo2|Kleopatra a její syn Kaisarion na stěně chrámu v Dendeře
+tut|Kopie zlaté masky Tutanchamona zblízka
+tutmask|Maska, která zakrývala tvář mumie. Výstavy po celém světě ukazují i její přesné kopie.
+tutwall|Malovaná pohřební komora Tutanchamona, hrobka KV62
+tutdig|Dav na okraji hrobky, únor 1923
+valley|Hrobka Ramesse V. a Ramesse VI., hned vedle Tutanchamonovy
+sphinx|Velká sfinga v Gíze
+sphinx2|Sfinga před Rachefovou pyramidou
+nose|Sfinga v 19. století, zpola zbavená písku. Mezi jejími tlapami stojí Stéla snu.
+roberts|Sfinga na obraze Davida Robertse z roku 1839
+sphinxnight|Sfinga a pyramida v nočním osvětlení
+paws|Sfinga kolem roku 1875, zasypaná po prsa
+giza|Pyramidy v Gíze od jihu, vpředu malé pyramidy královen
+gizasun|Západ slunce v Gíze
+gallery|Velká galerie uvnitř Velké pyramidy, 1984
+vent|Černý kuřák, horký pramen na dně hlubokého oceánu
+bismuth|Krystal bismutu pod makroobjektivem
+naica|Jeskyně krystalů v mexické Naice. Velikost ukazuje člověk dole.
+fluorite|Modrý fluorit v Přírodovědném muzeu v Miláně
+orion|Mlhovina v Orionu na snímku Hubbleova teleskopu
+dexter|Dexterovo sídlo se sochami v Newburyportu na tisku z 19. století
+wombat|Vombat obecný na ostrově Maria v Tasmánii
+wombat2|Mladý vombat na ostrově Maria v Tasmánii
+papyrus|Lékařský papyrus Edwina Smithe. Není to Mererův deník, ale ukazuje stejný druh rychlého písma černým a červeným inkoustem.
+felucca|Plachetnice na Nilu při západu slunce
+saqqara|Džoserova stupňovitá pyramida v Sakkáře
+planet|Jiná planeta, 29 Cygni b, v představě výtvarníka
+incense|Kadidlo dnes. Ten zvyk je mnohem starší než písmo.
+desert|Pískovcová krajina u Al-Uly v Saúdské Arábii
+lascaux|Malovaná zvířata v Lascaux. Jeskyně sama je uzavřená a návštěvníci vidí přesné kopie.
+earth|Modrá skleněnka od NASA. Pevninu vidí družice do podrobností, dno oceánu zůstává skryté pod jednolitou modří.
+stars|Mléčná dráha nad mořem
+nodules|Houba na pláni zóny Clarion-Clipperton v roce 2019. Tmavé hroudy kolem ní jsou konkrece.

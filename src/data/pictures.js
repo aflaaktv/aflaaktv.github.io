@@ -1,5 +1,6 @@
 // Which photo opens each page, which photos stand inside its article, and what they show.
 // A new video or story needs one line in `hero`; add its photo with scripts/photos.py (author and licence are required).
+import fs from 'node:fs';
 import credits from './photos.json';
 export const hero = {
   'cleopatra-tomb': 'cleo',
@@ -50,6 +51,9 @@ const cap = {
   earth: ['NASA’s Blue Marble. Satellites see the land in detail; the ocean floor stays hidden under a flat blue.', 'صورة «الرخامة الزرقاء» من ناسا. ترى الأقمار اليابسة بالتفصيل، ويبقى قاع المحيط مخفيًا تحت أزرق واحد.'],
   milky: ['Under the Milky Way during the Perseids', 'تحت درب التبانة ليلة شهب البرشاويات'], stars: ['The Milky Way over the sea', 'درب التبانة فوق البحر'],
 };
-export const caption = (name, lang) => ((c) => (lang === 'ar' ? c[1] : lang === 'en' ? c[0] : ''))(cap[name] ?? credits[name].cap);
+// The other languages: src/data/captions/<language>.txt, one line for a photo: name|what it shows. Without a line the English stands there.
+const DIR = 'src/data/captions', more = Object.fromEntries((fs.existsSync(DIR) ? fs.readdirSync(DIR) : []).map((f) => [f.replace('.txt', ''), Object.fromEntries(fs.readFileSync(`${DIR}/${f}`, 'utf8').trim().split('\n').map((r) => r.replace(/(?<=[\p{L}\p{N}])'|'(?=\p{L})/gu, '’').split('|')))]));
+export const captionIn = (name, lang) => (lang === 'en' || lang === 'ar' ? (cap[name] ?? credits[name].cap)[lang === 'ar' ? 1 : 0] : more[lang]?.[name]);
+export const caption = (name, lang) => captionIn(name, lang) ?? (more[lang] ? captionIn(name, 'en') : '');
 export const credit = (name) => credits[name];
 export const names = Object.keys(credits).filter((n) => cap[n] ?? credits[n].cap);

@@ -1,0 +1,34 @@
+cleo|Testa di marmo nell'Altes Museum di Berlino, di solito identificata con Cleopatra VII
+cleo2|Cleopatra e il figlio Cesarione sulla parete del tempio di Dendera
+tut|Una replica della maschera d'oro di Tutankhamon da vicino
+tutmask|La maschera che copriva il volto della mummia. Le mostre nel mondo ne espongono anche copie esatte.
+tutwall|La camera funeraria dipinta di Tutankhamon, tomba KV62
+tutdig|Folla sul bordo della tomba, febbraio 1923
+valley|La tomba di Ramses V e Ramses VI, proprio accanto a quella di Tutankhamon
+sphinx|La Grande Sfinge di Giza
+sphinx2|La Sfinge davanti alla piramide di Chefren
+nose|La Sfinge nel XIX secolo, liberata a metà dalla sabbia. Tra le zampe si trova la Stele del Sogno.
+roberts|La Sfinge come la dipinse David Roberts nel 1839
+sphinxnight|La Sfinge e una piramide illuminate di notte
+paws|La Sfinge intorno al 1875, sepolta fino al petto
+giza|Le piramidi di Giza da sud, con davanti le piccole piramidi delle regine
+gizasun|Tramonto a Giza
+gallery|La Grande Galleria all'interno della Grande Piramide, 1984
+vent|Una fumarola nera, sorgente calda sul fondo dell'oceano profondo
+bismuth|Un cristallo di bismuto sotto un obiettivo macro
+naica|La Grotta dei Cristalli a Naica, in Messico. La persona in basso dà la scala.
+fluorite|Fluorite azzurra nel Museo di storia naturale di Milano
+orion|La Nebulosa di Orione vista dal telescopio Hubble
+dexter|La villa di Dexter con le sue statue a Newburyport, in una stampa del XIX secolo
+wombat|Un vombato comune a Maria Island, Tasmania
+wombat2|Un giovane vombato a Maria Island, Tasmania
+papyrus|Il papiro medico Edwin Smith. Non è il diario di Merer, ma mostra lo stesso tipo di scrittura rapida in inchiostro nero e rosso.
+felucca|Barche a vela sul Nilo al tramonto
+saqqara|La piramide a gradoni di Djoser a Saqqara
+planet|Rappresentazione artistica di un altro pianeta, 29 Cygni b
+incense|Incenso oggi. L'usanza è molto più antica della scrittura.
+desert|Paesaggio di arenaria vicino ad AlUla, Arabia Saudita
+lascaux|Gli animali dipinti di Lascaux. La grotta è chiusa e i visitatori ne vedono copie esatte.
+earth|La «Biglia blu» della NASA. I satelliti vedono la terraferma nei dettagli, mentre il fondale oceanico resta nascosto sotto un blu uniforme.
+stars|La Via Lattea sopra il mare
+nodules|Una spugna sulla piana della zona Clarion-Clipperton nel 2019. I grumi scuri intorno sono noduli.

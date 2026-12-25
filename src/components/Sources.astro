@@ -1,8 +1,9 @@
 ---
+import { art } from '../data/art.js';
 // `more`: the ids that the article does not cite. They come last, under a line of their own.
 const { sources, lang, more = [] } = Astro.props;
 const groups = [Object.entries(sources).filter(([k]) => !more.includes(k)), Object.entries(sources).filter(([k]) => more.includes(k))];
 // An unknown kind stops the build, so a wrong label cannot slip through.
-const kind = { en: { study: 'Study', agency: 'Institution', firm: 'Company', museum: 'Museum', book: 'Book', press: 'Press', expert: 'Essay by a specialist', ref: 'Encyclopedia', archive: 'Archive' }, ar: { study: 'دراسة', agency: 'مؤسسة', firm: 'شركة', museum: 'متحف', book: 'كتاب', press: 'صحافة', expert: 'مقالة مختص', ref: 'موسوعة', archive: 'أرشيف' } }[lang === 'ar' ? 'ar' : 'en'];
+const A = art(lang), kind = Object.fromEntries(['study', 'agency', 'firm', 'museum', 'book', 'press', 'expert', 'ref', 'archive'].map((k, i) => [k, A.kinds[i]]));
 ---
-{groups.map((g, i) => g.length > 0 && <>{i > 0 && <h3 class="srcmore">{lang === 'ar' ? 'مصادر أخرى عن الموضوع' : 'More sources on the subject'}</h3>}<ol class="srcs" start={i ? groups[0].length + 1 : undefined} style={i ? `counter-reset:s ${groups[0].length}` : undefined}>{g.map(([k, [type, ref, url]]) => <li id={`src-${k}`}><span class="kind">{kind[type] ?? (() => { throw new Error(`Unknown kind of source: ${type} (${k})`); })()}</span><span lang="en" dir="ltr">{ref} {url && <a href={url} rel="noopener">{new URL(url).hostname.replace(/^www\./, '')}</a>}</span></li>)}</ol></>)}
+{groups.map((g, i) => g.length > 0 && <>{i > 0 && <h3 class="srcmore">{A.more}</h3>}<ol class="srcs" start={i ? groups[0].length + 1 : undefined} style={i ? `counter-reset:s ${groups[0].length}` : undefined}>{g.map(([k, [type, ref, url]]) => <li id={`src-${k}`}><span class="kind">{kind[type] ?? (() => { throw new Error(`Unknown kind of source: ${type} (${k})`); })()}</span><span lang="en" dir="ltr">{ref} {url && <a href={url} rel="noopener">{new URL(url).hostname.replace(/^www\./, '')}</a>}</span></li>)}</ol></>)}

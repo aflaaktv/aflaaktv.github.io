@@ -5,7 +5,7 @@
   "scripts": {
     "build": "astro build && node scripts/old-links.mjs && node scripts/protect.mjs",
     "dev": "astro dev",
-    "check": "python3 scripts/check.py"
+    "check": "python3 scripts/check.py && node scripts/tr.mjs"
   },
   "dependencies": {
     "@fontsource-variable/alexandria": "^5.3.1",

@@ -1,0 +1,45 @@
+# "Read the full article in:", for the languages without one. A list of languages follows.
+en|Read it in full in:
+ar|اقرأ النص الكامل بـ:
+es|Lee el texto completo en:
+pt|Leia o texto completo em:
+fr|Lire le texte complet en :
+de|Den vollständigen Text lesen auf:
+it|Leggi il testo completo in:
+nl|Lees de volledige tekst in het:
+ca|Llegeix el text complet en:
+ru|Полный текст можно прочитать на языках:
+uk|Повний текст можна прочитати мовами:
+bg|Прочетете целия текст на:
+sr|Прочитајте цео текст на језицима:
+hr|Pročitajte cijeli tekst na jezicima:
+sl|Celotno besedilo preberite v jezikih:
+sk|Celý text si prečítajte v jazykoch:
+cs|Celý text si přečtěte v jazycích:
+pl|Przeczytaj cały tekst w językach:
+hu|A teljes szöveg ezeken a nyelveken olvasható:
+ro|Citiți textul complet în:
+sq|Lexojeni tekstin e plotë në:
+el|Διαβάστε ολόκληρο το κείμενο στα:
+tr|Metnin tamamını şu dillerde okuyun:
+uz|To‘liq matnni quyidagi tillarda o‘qing:
+ka|სრული ტექსტი ხელმისაწვდომია ენებზე:
+he|לקריאת הטקסט המלא בשפות:
+fa|متن کامل را به این زبان‌ها بخوانید:
+hi|पूरा लेख इन भाषाओं में पढ़ें:
+th|อ่านฉบับเต็มได้ในภาษา:
+vi|Đọc toàn văn bằng:
+id|Baca teks lengkapnya dalam:
+ms|Baca teks penuh dalam:
+fil|Basahin ang buong teksto sa:
+zh-Hans|阅读全文，可选语言：
+zh-Hant|閱讀全文，可選語言：
+ja|全文は次の言語で読めます：
+ko|전문을 읽을 수 있는 언어:
+sv|Läs hela texten på:
+no|Les hele teksten på:
+da|Læs hele teksten på:
+fi|Lue koko teksti näillä kielillä:
+is|Lestu allan textann á:
+et|Loe kogu teksti neis keeltes:
+lt|Visą tekstą skaitykite šiomis kalbomis:

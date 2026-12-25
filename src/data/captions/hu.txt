@@ -1,0 +1,34 @@
+cleo|Márványfej a berlini Altes Museumban, amelyet általában VII. Kleopátrával azonosítanak
+cleo2|Kleopátra és fia, Kaiszarión a denderai templom falán
+tut|Tutanhamon aranymaszkjának másolata közelről
+tutmask|A múmia arcát fedő maszk. A világ kiállításain pontos másolatait is bemutatják.
+tutwall|Tutanhamon festett sírkamrája, a KV62-es sír
+tutdig|Tömeg a sír szélén, 1923 februárja
+valley|V. és VI. Ramszesz sírja, közvetlenül Tutanhamoné mellett
+sphinx|A gízai nagy szfinx
+sphinx2|A szfinx Hafré piramisa előtt
+nose|A szfinx a 19. században, félig kiszabadítva a homokból. Mancsai között az Álomsztélé áll.
+roberts|A szfinx David Roberts 1839-es festményén
+sphinxnight|A szfinx és egy piramis éjszakai kivilágításban
+paws|A szfinx 1875 körül, mellkasáig betemetve
+giza|A gízai piramisok délről, előttük a királynék kis piramisai
+gizasun|Naplemente Gízában
+gallery|A nagy galéria a nagy piramis belsejében, 1984
+vent|Fekete füstölgő, egy hőforrás a mélytenger fenekén
+bismuth|Bizmutkristály makroobjektívvel
+naica|A naicai kristálybarlang Mexikóban. A lent álló ember mutatja a méreteket.
+fluorite|Kék fluorit a milánói Természettudományi Múzeumban
+orion|Az Orion-köd a Hubble űrtávcső felvételén
+dexter|Dexter kúriája és szobrai Newburyportban egy 19. századi metszeten
+wombat|Csupaszorrú vombat a tasmaniai Maria-szigeten
+wombat2|Fiatal vombat a tasmaniai Maria-szigeten
+papyrus|Az Edwin Smith-féle orvosi papirusz. Nem Merer naplója, de ugyanazt a gyors kézírást mutatja fekete és vörös tintával.
+felucca|Vitorláshajók a Níluson naplementekor
+saqqara|Dzsószer lépcsős piramisa Szakkarában
+planet|Egy másik bolygó, a 29 Cygni b művészi ábrázolása
+incense|Füstölő ma. A szokás jóval régebbi az írásnál.
+desert|Homokkővidék Al-Ula közelében, Szaúd-Arábiában
+lascaux|Lascaux festett állatai. Maga a barlang zárva van, a látogatók pontos másolatokat látnak.
+earth|A NASA „Kék Üveggolyó” képe. A műholdak részletesen látják a szárazföldet, az óceánfenék viszont rejtve marad az egyforma kék alatt.
+stars|A Tejútrendszer a tenger fölött
+nodules|Szivacs a Clarion–Clipperton-zóna síkságán 2019-ben. A körülötte lévő sötét csomók a gumók.

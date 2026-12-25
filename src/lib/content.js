@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import raw from '../data/youtube.json';
 import { langs, byCode, href, site } from '../data/langs.js';
 import { ui } from '../data/ui.js';
+import { attach } from './tr.js';
 const now = new Date();
 const mods = (g) => Object.values(g).map((m) => m.default);
 export const videos = mods(import.meta.glob('../../content/videos/*.js', { eager: true }))
@@ -15,12 +16,19 @@ export const minutes = (body) => Math.max(1, Math.round(body.split(/\s+/).length
 export const news = mods(import.meta.glob('../../content/news/*.js', { eager: true })).sort(newest);
 // Longer science articles (content/articles). The section stays out of the menu, the home page and the sitemap until the first one exists.
 export const articles = mods(import.meta.glob('../../content/articles/*.js', { eager: true })).sort(newest);
+attach([...videos, ...news, ...articles]);
 // The news page holds the newest stories; once there are more, every month gets a page of its own.
 export const SHOW = 40;
 export const newsMonths = news.length > SHOW ? [...new Set(news.map((n) => n.date.slice(0, 7)))] : [];
 export const films = videos.filter((v) => v.kind === 'film');
 export const shorts = videos.filter((v) => v.kind === 'short');
+// The pages about the site itself (how we work, evidence, privacy, rules) exist in these two.
 export const full = ['en', 'ar'];
+// The languages that a film article, story or article can be read in, and the one a reader of `lang` gets.
+export const tongues = (x) => langs.map((l) => l.code).filter((c) => x[c]?.body);
+export const best = (x, lang) => (x[lang]?.body ? lang : 'en');
+const some = (list) => langs.map((l) => l.code).filter((c) => list.some((x) => x[c]?.body));
+export const newsLangs = some(news), articleLangs = some(articles), readLangs = some([...videos, ...news, ...articles]);
 const thisYear = now.getFullYear();
 // A film page may go online before its film (`opens`: the moment the film is out, `written`: the day the page went online). Until then the page shows the date in place of the player.
 export const opened = (v) => !v.opens || now >= new Date(v.opens);
@@ -39,7 +47,7 @@ for (const r of fs.readFileSync('src/data/extra.txt', 'utf8').split('\n')) { con
 export function text(v, lang) {
   const y = raw[v.id]?.[byCode[lang].yt] ?? {}, en = raw[v.id]?.en ?? {};
   const add = extra[v.id]?.[lang];
-  const own = full.includes(lang) ? v[lang] : undefined;
+  const own = v[lang]?.body ? v[lang] : undefined;
   const same = lang !== 'en' && y.p && y.p.slice(0, 60) === en.p?.slice(0, 60);
   const paras = (y.p ?? '').split('\n').slice(...(pick[v.id] ?? [0])).filter((p) => p.length > 24 && !credit.test(p));
   const chapters = (y.c || '').split('\n').filter(Boolean).map((c) => { const [, t, l] = c.match(/^(\d+:\d\d)\s+(.*)$/) ?? []; return t && { at: t.split(':').reduce((a, b) => a * 60 + +b, 0), t: t.replace(/^0(\d)/, '$1'), label: l }; }).filter(Boolean).map((c, i) => (add?.c ? { ...c, label: add.c[i] } : c));

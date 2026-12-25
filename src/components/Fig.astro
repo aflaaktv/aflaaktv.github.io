@@ -1,7 +1,8 @@
 ---
 import Photo from './Photo.astro';
 import { credit, caption } from '../data/pictures.js';
+import { art } from '../data/art.js';
 const { name, lang } = Astro.props;
-const p = credit(name), w = lang === 'ar' ? 'تصوير' : 'Photo';
+const p = credit(name), w = art(lang).photo;
 ---
 <figure class="fig"><Photo name={name} lang={lang} alt={caption(name, lang).split(/(?<=[.؟?])\s/)[0]} sizes="(max-width:999px) 100vw, 900px" /><figcaption>{caption(name, lang)} <span>{w}: {p.by}, {p.licUrl ? <a href={p.licUrl} rel="license noopener">{p.lic}</a> : p.lic}</span></figcaption></figure>

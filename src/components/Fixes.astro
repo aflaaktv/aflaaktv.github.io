@@ -1,6 +1,7 @@
 ---
 // Corrections made to a page after it went online. Shown only when there are any.
 import { date } from '../data/ui.js';
+import { art } from '../data/art.js';
 const { lang, fixes = [] } = Astro.props;
 ---
-{fixes.length > 0 && <div class="fixes"><h3>{{ en: 'Corrections', ar: 'تصحيحات' }[lang]}</h3><ul>{fixes.map((f) => <li><time datetime={f.d}>{date(lang, f.d)}</time>: {f[lang]}</li>)}</ul></div>}
+{fixes.length > 0 && <div class="fixes"><h3>{art(lang).corr}</h3><ul>{fixes.map((f) => <li><time datetime={f.d}>{date(lang, f.d)}</time>: {f[lang] ?? <span lang="en" dir="ltr">{f.en}</span>}</li>)}</ul></div>}

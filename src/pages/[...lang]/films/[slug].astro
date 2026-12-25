@@ -14,24 +14,26 @@ import Suggest from '../../../components/Suggest.astro';
 import Comments from '../../../components/Comments.astro';
 import { pathOf } from '../../../data/paths.js';
 import { ui, year, date, fill, num, ago, moment, locale } from '../../../data/ui.js';
-import { videos, text, langPaths, abs, thumb, watch, yearsAgo, topicName, opened, posted } from '../../../lib/content.js';
+import { videos, text, langPaths, abs, thumb, watch, yearsAgo, topicName, opened, posted, tongues } from '../../../lib/content.js';
 import { href, langs, site, subscribe } from '../../../data/langs.js';
 import { render } from '../../../lib/markup.js';
+import { art, readIn } from '../../../data/art.js';
+import Tongues from '../../../components/Tongues.astro';
 import { hero, inside, credit, caption } from '../../../data/pictures.js';
 export const getStaticPaths = () => langPaths().flatMap((p) => videos.map((v) => ({ params: { ...p.params, slug: v.slug }, props: { ...p.props, slug: v.slug } })));
 const { lang, slug } = Astro.props;
 const v = videos.find((x) => x.slug === slug), u = ui[lang], t = text(v, lang), path = `films/${slug}/`;
-const art = t.full ? render(v[lang].body, v.sources) : null;
+const page = t.full ? render(v[lang].body, v.sources) : null;
 const alts = langs.map((l) => l.code).filter((c) => !text(v, c).untranslated);
 const url = abs(lang, path), iso = `PT${Math.floor(v.dur / 60)}M${v.dur % 60}S`;
 const desc = t.dek || v.en.dek;
-const T = { en: { says: 'What the evidence says', on: 'On this page', jump: 'Watch from', short: 'Link to this page’s sources', wrong: 'Found a mistake? Write to', upd: 'Published', eds: 'Written by the AFLAAK team and checked against the sources above.', pic: 'Opening photo' }, ar: { says: 'ماذا تقول الأدلة', on: 'في هذه الصفحة', jump: 'شاهد من', short: 'رابط صفحة المصادر', wrong: 'وجدت خطأ؟ اكتب إلى', upd: 'نُشر في', eds: 'كتبها فريق أفلاك وراجعها على المصادر أعلاه.', pic: 'صورة الافتتاح' } }[lang];
+const T = t.full ? art(lang) : null;
 const soon = !opened(v), wait = soon ? v.opens : undefined; // the film itself is not out yet
 const mm = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const written = posted(v), updated = v.updated ?? written;
 const ld = [
   ...(soon ? [] : [{ '@type': 'VideoObject', '@id': url + '#video', name: t.title, description: desc, thumbnailUrl: [thumb(v)], uploadDate: v.date + 'T18:00:00+03:00', duration: iso, embedUrl: `https://www.youtube.com/embed/${v.id}`, url: watch(v), inLanguage: 'en', publisher: { '@id': site + '/#org' }, ...(t.chapters.length ? { hasPart: t.chapters.map((c, i) => ({ '@type': 'Clip', name: c.label, startOffset: c.at, endOffset: t.chapters[i + 1]?.at ?? v.dur, url: watch(v, c.at) })) } : {}) }]),
-  ...(art ? [{ '@type': 'Article', headline: t.title.slice(0, 110), description: desc, image: [`${site}/photo/${hero[slug]}-1500.webp`, ...(soon ? [] : [thumb(v)])], datePublished: written, dateModified: updated, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: url, inLanguage: lang, ...(soon ? {} : { video: { '@id': url + '#video' } }), citation: Object.values(v.sources).map((s) => s[2] ?? s[1]) }] : []),
+  ...(page ? [{ '@type': 'Article', headline: t.title.slice(0, 110), description: desc, image: [`${site}/photo/${hero[slug]}-1500.webp`, ...(soon ? [] : [thumb(v)])], datePublished: written, dateModified: updated, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: url, inLanguage: lang, ...(soon ? {} : { video: { '@id': url + '#video' } }), citation: Object.values(v.sources).map((s) => s[2] ?? s[1]) }] : []),
   { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [u.films, 'films/'], [t.title, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) },
 ];
 const near = videos.filter((x) => x !== v).sort((a, b) => (b.topic === v.topic) - (a.topic === v.topic) || Math.abs(yearsAgo(a) - yearsAgo(v)) - Math.abs(yearsAgo(b) - yearsAgo(v))).slice(0, 4);
@@ -47,16 +49,16 @@ const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
     <div class="body">
       <aside>
         {t.chapters.length > 0 && <details open><summary>{u.chapters}</summary><ol class="chap">{t.chapters.map((c) => <li><a href={soon ? undefined : watch(v, c.at)} data-href={soon ? watch(v, c.at) : undefined} data-on={wait} data-at={c.at}><b>{c.t}</b> {c.label}</a></li>)}</ol></details>}
-        {art && art.toc.length > 2 && <details open><summary>{T.on}</summary><ol class="toc">{art.toc.map((h) => <li><a href={`#${h.id}`}>{h.t}</a></li>)}</ol></details>}
+        {page && page.toc.length > 2 && <details open><summary>{T.on}</summary><ol class="toc">{page.toc.map((h) => <li><a href={`#${h.id}`}>{h.t}</a></li>)}</ol></details>}
         <p><button class="btn copy" data-copy={`${site}/s/${v.code}/`} data-done={u.copied}>{u.share}</button></p>
       </aside>
       <div class="text">
         {t.full && <section class="verdicts" aria-labelledby="says"><h2 id="says">{T.says}</h2><ul class="claims">{v[lang].claims.map(([c, n, why, at]) => <li><Level n={n} lang={lang} /><strong>{c}</strong><p>{why}{at != null && at > 0 && <> <a href={watch(v, at)} data-at={at} data-from={wait} hidden={soon}>{T.jump} {mm(at)}</a></>}</p></li>)}</ul></section>}
-        {art && <Byline lang={lang} written={written} updated={updated} />}
-        {art ? <div class="prose">{art.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([n]) => <Fig name={n} lang={lang} />)}<Fragment set:html={h} /></>)}</div> : <div class="prose">{t.paras.map((p) => <p>{p}</p>)}<p class="note">{u.fullNote} <a href={href('en', path)} hreflang="en" lang="en">English</a> · <a href={href('ar', path)} hreflang="ar" lang="ar">العربية</a></p></div>}
+        {page && <Byline lang={lang} written={written} updated={updated} />}
+        {page ? <div class="prose">{page.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([n]) => <Fig name={n} lang={lang} />)}<Fragment set:html={h} /></>)}</div> : <div class="prose">{t.paras.map((p) => <p>{p}</p>)}<p class="note">{readIn[lang]} <Tongues codes={tongues(v)} path={path} /></p></div>}
         <Talk lang={lang} slug={slug} />
         <Share lang={lang} url={url} title={t.title} />
-        <section id="sources"><h2>{u.sources}</h2><Sources sources={v.sources} lang={lang} more={art ? v.more : []} />{T && <Fixes lang={lang} fixes={v.fixes} />}{T && <p class="note">{T.eds} {T.wrong} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p>}<p class="note">{T && `${T.pic}: ${caption(pic, lang).replace(/\.$/, '')}. `}{pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section>
+        <section id="sources"><h2>{u.sources}</h2><Sources sources={v.sources} lang={lang} more={page ? v.more : []} />{T && <Fixes lang={lang} fixes={v.fixes} />}{T && <p class="note">{T.eds} {T.wrong} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p>}<p class="note">{T && `${T.pic}: ${caption(pic, lang).replace(/\.$/, '')}. `}{pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section>
         <Suggest lang={lang} />
         <Comments lang={lang} path={`films/${slug}`} v={v} />
       </div>

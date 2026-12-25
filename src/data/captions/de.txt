@@ -1,0 +1,34 @@
+cleo|Marmorkopf im Alten Museum in Berlin, meist als Kleopatra VII. gedeutet
+cleo2|Kleopatra und ihr Sohn Kaisarion an der Wand des Tempels von Dendera
+tut|Eine Nachbildung der Goldmaske Tutanchamuns aus der Nähe
+tutmask|Die Maske, die das Gesicht der Mumie bedeckte. Ausstellungen in aller Welt zeigen auch genaue Nachbildungen.
+tutwall|Die bemalte Grabkammer Tutanchamuns, Grab KV62
+tutdig|Menschenmenge am Rand des Grabes, Februar 1923
+valley|Das Grab von Ramses V. und Ramses VI., direkt neben dem Tutanchamuns
+sphinx|Die Große Sphinx von Gizeh
+sphinx2|Die Sphinx vor der Chephren-Pyramide
+nose|Die Sphinx im 19. Jahrhundert, halb vom Sand befreit. Zwischen ihren Pranken steht die Traumstele.
+roberts|Die Sphinx, wie David Roberts sie 1839 malte
+sphinxnight|Die Sphinx und eine Pyramide in nächtlicher Beleuchtung
+paws|Die Sphinx um 1875, bis zur Brust verschüttet
+giza|Die Pyramiden von Gizeh von Süden, davor die kleinen Pyramiden der Königinnen
+gizasun|Sonnenuntergang in Gizeh
+gallery|Die Große Galerie im Inneren der Cheops-Pyramide, 1984
+vent|Ein Schwarzer Raucher, eine heiße Quelle am Grund der Tiefsee
+bismuth|Ein Bismutkristall unter dem Makroobjektiv
+naica|Die Höhle der Kristalle in Naica, Mexiko. Die Person unten zeigt den Maßstab.
+fluorite|Blauer Fluorit im Naturhistorischen Museum in Mailand
+orion|Der Orionnebel, aufgenommen vom Hubble-Teleskop
+dexter|Dexters Villa mit ihren Statuen in Newburyport auf einem Druck des 19. Jahrhunderts
+wombat|Ein Nacktnasenwombat auf Maria Island, Tasmanien
+wombat2|Ein junger Wombat auf Maria Island, Tasmanien
+papyrus|Der medizinische Papyrus Edwin Smith. Er ist nicht Merers Tagebuch, zeigt aber dieselbe Art flüchtiger Handschrift in schwarzer und roter Tinte.
+felucca|Segelboote auf dem Nil bei Sonnenuntergang
+saqqara|Die Stufenpyramide des Djoser in Sakkara
+planet|Künstlerische Darstellung eines anderen Planeten, 29 Cygni b
+incense|Räucherwerk heute. Der Brauch ist weit älter als die Schrift.
+desert|Sandsteinlandschaft bei al-ʿUla in Saudi-Arabien
+lascaux|Die gemalten Tiere von Lascaux. Die Höhle selbst ist geschlossen, Besucher sehen genaue Nachbildungen.
+earth|Die „Blue Marble“ der NASA. Satelliten sehen das Land im Detail, der Meeresboden bleibt unter gleichmäßigem Blau verborgen.
+stars|Die Milchstraße über dem Meer
+nodules|Ein Schwamm auf der Ebene der Clarion-Clipperton-Zone im Jahr 2019. Die dunklen Klumpen ringsum sind Knollen.

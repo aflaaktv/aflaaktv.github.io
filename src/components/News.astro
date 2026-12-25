@@ -1,12 +1,11 @@
 ---
 import Photo from './Photo.astro';
 import { date } from '../data/ui.js';
-import { full, topicName } from '../lib/content.js';
+import { best, topicName } from '../lib/content.js';
 import { href } from '../data/langs.js';
 import { picOf } from '../data/pictures.js';
 const { list, lang, lead = true } = Astro.props;
-const own = full.includes(lang) ? lang : 'en';
 ---
-<ol class:list={['stories', !lead && 'even']}>{list.map((n, i) => <li><a href={href(own, `news/${n.slug}/`)} lang={own} hreflang={own}>
+<ol class:list={['stories', !lead && 'even']}>{list.map((n) => [n, best(n, lang)]).map(([n, own], i) => <li><a href={href(own, `news/${n.slug}/`)} lang={own} hreflang={own}>
   <span class="frame"><Photo name={picOf(n)} alt="" sizes={lead && !i ? '(max-width:860px) 100vw, 60vw' : '(max-width:860px) 40vw, 30vw'} /></span>
   <span class="words"><strong>{n[own].title}</strong><span class="dek">{n[own].dek}</span><span class="sub">{topicName(own, n.topic)} · {date(own, n.date)}</span></span></a></li>)}</ol>

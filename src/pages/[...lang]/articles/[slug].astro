@@ -12,21 +12,22 @@ import Fixes from '../../../components/Fixes.astro';
 import Comments from '../../../components/Comments.astro';
 import { pathOf } from '../../../data/paths.js';
 import { ui, date, mins } from '../../../data/ui.js';
-import { articles, videos, full, langPaths, abs, topicName, minutes } from '../../../lib/content.js';
+import { articles, videos, tongues, langPaths, abs, topicName, minutes } from '../../../lib/content.js';
 import { href, site } from '../../../data/langs.js';
 import { render } from '../../../lib/markup.js';
+import { art as artWords } from '../../../data/art.js';
 import { picOf, figsOf, credit, caption } from '../../../data/pictures.js';
-export const getStaticPaths = () => langPaths(full).flatMap((p) => articles.map((n) => ({ params: { ...p.params, slug: n.slug }, props: { ...p.props, slug: n.slug } })));
+export const getStaticPaths = () => articles.flatMap((n) => langPaths(tongues(n)).map((p) => ({ params: { ...p.params, slug: n.slug }, props: { ...p.props, slug: n.slug } })));
 const { lang, slug } = Astro.props;
 const n = articles.find((x) => x.slug === slug), u = ui[lang], a = n[lang], path = `articles/${slug}/`, art = render(a.body, n.sources);
-const T = { en: ['In short', 'On this page', 'Written by the AFLAAK team and checked against the sources above. Found a mistake? Write to', 'Opening photo'], ar: ['باختصار', 'في هذه الصفحة', 'كتبها فريق أفلاك وراجعها على المصادر أعلاه. وجدت خطأ؟ اكتب إلى', 'صورة الافتتاح'] }[lang];
+const A = artWords(lang), T = [A.inShort, A.on, A.eds + ' ' + A.wrong, A.pic];
 const pic = picOf(n), pc = credit(pic), figs = figsOf(n), url = abs(lang, path);
 const ld = [{ '@type': 'Article', headline: a.title.slice(0, 110), description: a.dek, image: [`${site}/photo/${pic}-1500.webp`], datePublished: n.date, dateModified: n.updated ?? n.date, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: url, inLanguage: lang, articleSection: topicName(lang, n.topic), wordCount: art.words, citation: Object.values(n.sources).map((s) => s[2] ?? s[1]) }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [u.articles, 'articles/'], [a.title, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) }];
 // What to read or watch next: the films the article names, then the articles and films on the same subject.
 const others = articles.filter((x) => x !== n).sort((x, y) => (y.topic === n.topic) - (x.topic === n.topic)).slice(0, 2);
 const watch = [...(n.films ?? []).map((s) => videos.find((v) => v.slug === s)).filter(Boolean), ...videos.filter((v) => v.topic === n.topic), ...videos].filter((v, i, l) => l.indexOf(v) === i).slice(0, 4 - others.length);
 ---
-<Base lang={lang} path={path} title={a.title} desc={a.dek} alts={full} type="article" ld={ld} published={n.date} modified={n.updated} image={`${site}/photo/og-${pic}.jpg`}>
+<Base lang={lang} path={path} title={a.title} desc={a.dek} alts={tongues(n)} type="article" ld={ld} published={n.date} modified={n.updated} image={`${site}/photo/og-${pic}.jpg`}>
   <article class="film story" style={`--c:${pc.c}`}>
     <header class="hero"><div class="cam"><Photo name={pic} lang={lang} eager /></div><div class="say"><h1>{a.title}</h1><p class="dek">{a.dek}</p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, `topics/${pathOf(n.topic).slug}/`)}>{topicName(lang, n.topic)}</a> · {mins(lang, minutes(a.body))} · {date(lang, n.date)}<Views lang={lang} page={`articles/${slug}`} /></span></p></div></header>
     <div class="body"><aside>{a.short?.length > 0 && <details open><summary>{T[0]}</summary><ul>{a.short.map((k) => <li>{k}</li>)}</ul></details>}{art.toc.length > 2 && <details open><summary>{T[1]}</summary><ol class="toc">{art.toc.map((h) => <li><a href={`#${h.id}`}>{h.t}</a></li>)}</ol></details>}</aside>

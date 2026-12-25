@@ -1,0 +1,34 @@
+cleo|Berlin'deki Altes Museum'da bulunan ve genellikle VII. Kleopatra olarak tanımlanan mermer baş
+cleo2|Dendera tapınağının duvarında Kleopatra ve oğlu Caesarion
+tut|Tutankhamun'un altın maskesinin bir kopyası, yakından
+tutmask|Mumyanın yüzünü örten maske. Dünyadaki sergilerde birebir kopyaları da gösteriliyor.
+tutwall|Tutankhamun'un duvarları resimli mezar odası, KV62
+tutdig|Mezarın kenarında toplanan kalabalık, Şubat 1923
+valley|V. ve VI. Ramses'in mezarı, Tutankhamun'unkinin hemen yanında
+sphinx|Gize'deki Büyük Sfenks
+sphinx2|Kefren piramidinin önünde Sfenks
+nose|19. yüzyılda kumdan yarı yarıya çıkarılmış Sfenks. Pençelerinin arasında Rüya Steli duruyor.
+roberts|David Roberts'ın 1839'da resmettiği haliyle Sfenks
+sphinxnight|Gece ışıklandırılmış Sfenks ve bir piramit
+paws|1875 dolaylarında göğsüne kadar kuma gömülü Sfenks
+giza|Güneyden Gize piramitleri, önde kraliçelerin küçük piramitleri
+gizasun|Gize'de gün batımı
+gallery|Büyük Piramit'in içindeki Büyük Galeri, 1984
+vent|Siyah duman bacası, derin okyanus tabanında bir sıcak su kaynağı
+bismuth|Makro mercek altında bir bizmut kristali
+naica|Meksika'daki Naica Kristal Mağarası. Aşağıdaki kişi ölçeği gösteriyor.
+fluorite|Milano Doğa Tarihi Müzesi'nde mavi florit
+orion|Hubble teleskobunun gördüğü Orion Bulutsusu
+dexter|19. yüzyıldan bir baskıda Dexter'ın Newburyport'taki konağı ve heykelleri
+wombat|Tazmanya, Maria Adası'nda bir bayağı vombat
+wombat2|Tazmanya, Maria Adası'nda genç bir vombat
+papyrus|Edwin Smith tıp papirüsü. Merer'in günlüğü değil, ama siyah ve kırmızı mürekkeple yazılmış aynı tür hızlı el yazısını gösteriyor.
+felucca|Gün batımında Nil'de yelkenliler
+saqqara|Sakkara'da Coser'in Basamaklı Piramidi
+planet|Başka bir gezegenin, 29 Cygni b'nin sanatçı tasviri
+incense|Bugün tütsü. Bu alışkanlık yazıdan çok daha eski.
+desert|Suudi Arabistan'da Ula yakınlarında kumtaşı arazisi
+lascaux|Lascaux'nun resimli hayvanları. Mağaranın kendisi kapalı, ziyaretçiler birebir kopyalarını görüyor.
+earth|NASA'nın Mavi Bilye görüntüsü. Uydular karayı ayrıntılı görür; okyanus tabanı ise düz bir mavinin altında gizli kalır.
+stars|Denizin üzerinde Samanyolu
+nodules|2019'da Clarion-Clipperton Bölgesi'nin düzlüğünde bir sünger. Çevresindeki koyu topaklar nodüllerdir.

@@ -1,0 +1,6 @@
+---
+// The languages that a text can be read in, each a link to it there.
+import { byCode, href } from '../data/langs.js';
+const { codes, path } = Astro.props;
+---
+{codes.map((c, i) => <>{i > 0 && ' · '}<a href={href(c, path)} hreflang={c} lang={c} dir={byCode[c].dir}>{byCode[c].own}</a></>)}
