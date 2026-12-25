@@ -438,5 +438,20 @@
   "lic": "CC BY 3.0",
   "licUrl": "https://creativecommons.org/licenses/by/3.0/",
   "src": "https://commons.wikimedia.org/wiki/File:Dendera_Tempel_Kleopatra_Cäsarion_06.jpg"
+ },
+ "scribe": {
+  "w": 1179,
+  "h": 789,
+  "x": 56,
+  "y": 40,
+  "c": "#b5652c",
+  "by": "Rama",
+  "lic": "CC BY-SA 3.0 FR",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+  "src": "https://commons.wikimedia.org/wiki/File:Seated_scribe-E_3023-IMG_9797-gradient.jpg",
+  "cap": [
+   "The Seated Scribe, a painted limestone statue from Saqqara, more than 4,500 years old. Louvre Museum",
+   "الكاتب الجالس، تمثال من الحجر الجيري الملوّن من سقارة عمره أكثر من 4500 سنة. متحف اللوفر"
+  ]
  }
 }

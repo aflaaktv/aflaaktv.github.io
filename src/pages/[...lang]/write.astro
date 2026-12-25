@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import { ui } from '../../data/ui.js';
+import { write } from '../../data/write.js';
+import { full, langPaths } from '../../lib/content.js';
+import { href } from '../../data/langs.js';
+import { credit } from '../../data/pictures.js';
+import { community } from '../../community/config.js';
+import { say } from '../../community/strings.js';
+export const getStaticPaths = () => langPaths();
+const { lang } = Astro.props, u = ui[lang], t = write[lang], own = full.includes(lang) ? lang : 'en', to = 'contact@aflaak.tv';
+// A letter with the three things we need, already in the reader's language.
+const letter = `mailto:${to}?subject=${encodeURIComponent(`AFLAAK: ${t.title}`)}&body=${encodeURIComponent([t.mName, t.mIdea, t.mSources].map((s) => `${s}:\r\n\r\n`).join('\r\n'))}`;
+---
+<Base lang={lang} path="write/" title={t.title} desc={t.dek} image="https://aflaak.tv/photo/og-scribe.jpg">
+  <section class="plain"><header class="hero slim" style={`--c:${credit('scribe').c}`}><div class="cam"><Photo name="scribe" alt="" eager /></div><div class="say"><h1>{t.title}</h1><p class="dek">{t.dek}</p><p class="acts"><a class="btn go" href={letter}>{t.btn}</a></p></div></header><div class="body one"><div class="text prose">
+    <h2>{t.hName}</h2><p>{t.pName}</p>
+    <h2>{t.hWhat}</h2><p>{t.pWhat}</p>
+    <h2>{t.hNeed}</h2><ul class="need">{[t.l1, t.l2, t.l3].map((s) => <li>{s}</li>)}</ul>
+    <h2>{t.hNext}</h2><ol class="need">{[t.s1, t.s2, t.s3].map((s) => <li>{s}</li>)}</ol>
+    <p class="acts"><a class="btn go" href={letter}>{t.btn}</a></p>
+    <p><a href={`mailto:${to}`} dir="ltr">{to}</a></p>
+    {community.open && <div class="shorter"><p>{t.short}</p><p class="acts"><a class="btn" href={href(own, 'community/')} hreflang={own}>{u.community ?? say(own).community}</a></p></div>}
+    <p class="note">{t.age}</p>
+  </div></div></section>
+</Base>
+<style>
+  .need{padding-inline-start:1.2em;margin:0}.need li{margin-block:.6em;padding-inline-start:.3em}.need li::marker{color:var(--mark);font-weight:700}
+  .prose .acts{margin-block:36px 14px}.prose .btn.go{color:#171311}.prose .btn:not(.go){color:inherit}
+  .shorter{background:var(--tint);border-radius:4px;padding:clamp(20px,3vw,32px);margin-block:44px 24px}.shorter p{margin:0}.shorter .acts{margin:18px 0 0}
+</style>

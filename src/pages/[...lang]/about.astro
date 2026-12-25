@@ -3,7 +3,8 @@ import Base from '../../layouts/Base.astro';
 import Photo from '../../components/Photo.astro';
 import Level from '../../components/Level.astro';
 import { full, langPaths } from '../../lib/content.js';
-import { channel, patreon } from '../../data/langs.js';
+import { channel, patreon, href } from '../../data/langs.js';
+import { write } from '../../data/write.js';
 export const getStaticPaths = () => langPaths(full);
 const { lang } = Astro.props;
 const lv = [4, 3, 2, 1, 0];
@@ -21,6 +22,6 @@ const T = {
     {T.s.map(([h, p]) => <><h2>{h}</h2>{p && <p>{p}</p>}</>)}
     <ul class="claims scale">{lv.map((n) => <li><Level n={n} lang={lang} /><p>{T.what[n]}</p></li>)}</ul>
     {T.s2.map(([h, p]) => <><h2>{h}</h2><p>{p}</p></>)}
-    <p><a class="btn" href={channel}>YouTube</a> <a class="btn" href={patreon}>Patreon</a></p>
+    <p><a class="btn" href={href(lang, 'write/')}>{write[lang].title}</a> <a class="btn" href={channel}>YouTube</a> <a class="btn" href={patreon}>Patreon</a></p>
   </div></div></section>
 </Base>

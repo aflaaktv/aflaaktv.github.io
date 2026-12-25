@@ -7,6 +7,7 @@ import { api } from '../config.js';
 import '../styles/account.css';
 import { community } from '../community/config.js';
 import { say } from '../community/strings.js';
+import { write } from '../data/write.js';
 import Photo from '../components/Photo.astro';
 import arHead from '@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2?url';
 import arText from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2?url';
@@ -66,7 +67,7 @@ const canon = abs(lang, to);
   <main id="main"><slot /></main>
   <footer>
     <section class="scene"><Photo name="milky" alt="" /><div><p class="sign">{u.tagline}</p><p class="acts"><a class="btn go" href={subscribe}>{u.subscribe}</a></p></div></section>
-    <div class="fnav"><nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}<a href={href(own, 'evidence/')} hreflang={own} lang={own}>{ui[own].evidence}</a><a href={href(own, 'about/')} hreflang={own} lang={own}>{about[own][0]}</a><a href={href(own, 'credits/')} hreflang={own} lang={own}>{about[own][2]}</a><a href={href(own, 'privacy/')} hreflang={own} lang={own}>{about[own][1]}</a>{club && <><a href={href(own, 'community/')} hreflang={own} lang={own}>{say(own).community}</a><a href={href(own, 'community/rules/')} hreflang={own} lang={own}>{cap(say(own).rules)}</a><a href={href(own, 'community/terms/')} hreflang={own} lang={own}>{cap(say(own).terms)}</a></>}<a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={patreon}>Patreon</a><a href={`/rss-${own}.xml`}>RSS</a></nav>
+    <div class="fnav"><nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}<a href={href(own, 'evidence/')} hreflang={own} lang={own}>{ui[own].evidence}</a><a href={href(own, 'about/')} hreflang={own} lang={own}>{about[own][0]}</a><a href={href(own, 'credits/')} hreflang={own} lang={own}>{about[own][2]}</a><a href={href(own, 'privacy/')} hreflang={own} lang={own}>{about[own][1]}</a>{club && <><a href={href(own, 'community/')} hreflang={own} lang={own}>{say(own).community}</a><a href={href(own, 'community/rules/')} hreflang={own} lang={own}>{cap(say(own).rules)}</a><a href={href(own, 'community/terms/')} hreflang={own} lang={own}>{cap(say(own).terms)}</a></>}<a href={href(lang, 'write/')}>{write[lang].title}</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={patreon}>Patreon</a><a href={`/rss-${own}.xml`}>RSS</a></nav>
     <nav class="flangs" aria-label={u.language}>{langs.map((l) => <a href={abs(alts.includes(l.code) ? l.code : l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</nav>
     </div>
   </footer>

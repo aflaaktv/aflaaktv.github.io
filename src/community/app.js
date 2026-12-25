@@ -1,6 +1,6 @@
 // The community page: one address, and what comes after # says what to show.
 import { T, h, icon, text, time, face, base, nf, counted, share, toast, press, ask, err, lang, leave, askText } from './core.js';
-import { link, byline, menu, reportBox, likeButton, comments, rulesNote } from './parts.js';
+import { link, byline, menu, reportBox, likeButton, comments, rulesNote, writeNote } from './parts.js';
 import { shrink } from './image.js';
 import { translated } from './tr.js';
 import { count } from '../scripts/views.js';
@@ -68,7 +68,7 @@ export async function start(api) {
         h('div', { class: 'cnav' }, words ? h('h2', {}, `${t.searchIn} «${words}»`) : h('nav', { 'aria-label': t.community }, tabs.map((k) => h('a', { href: link(k === 'new' ? at : `${at === '/' ? '' : at}/${k}`), 'aria-current': k === tab ? 'page' : null }, t.tabs[k]))), h('form', { class: 'find', role: 'search', onsubmit: (e) => { e.preventDefault(); if (q.value.trim()) go(`/find/${encodeURIComponent(q.value.trim())}`); else home(); } }, icon('find'), q)),
         !words && me?.profile && h('a', { class: 'prompt', href: link(topic ? `/new/${topic}` : '/new') }, face(me.profile), h('span', {}, t.postPh), icon('photo')), tf && !words && h('p', { class: 'acts tf' }, tf),
         ...(await stream(words ? { words } : { tab, topic, kind: tab === 'talk' ? 'talk' : null }, words ? t.none : tab === 'following' ? t.noneFollow : tab === 'saved' ? t.noneSaved : null))),
-      h('aside', { class: 'side' }, !me?.profile && h('div', { class: 'joinbox' }, h('p', {}, t.joinSay), h('p', { class: 'acts' }, h('a', { class: 'btn go', href: link('/join') }, byMail() ? t.join : t.enter))), rulesNote()))];
+      h('aside', { class: 'side' }, !me?.profile && h('div', { class: 'joinbox' }, h('p', {}, t.joinSay), h('p', { class: 'acts' }, h('a', { class: 'btn go', href: link('/join') }, byMail() ? t.join : t.enter))), writeNote(), rulesNote()))];
     },
     async post(id) {
       heroOff(true); const p = await api.post(id); if (!p) return [narrow(h('h1', {}, t.noPost), h('p', {}, h('a', { class: 'btn', href: base() + '#/' }, t.back)))]; document.title = `${p.tr?.text.title || p.title || p.body.slice(0, 60)} | ${t.community}`; document.documentElement.style.setProperty('--c', looks[p.topic].c);
