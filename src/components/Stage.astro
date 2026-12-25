@@ -20,5 +20,5 @@ const pause = { en: 'Pause', ar: 'إيقاف مؤقت' }[lang] ?? 'Pause';
   </article>; })}
   <div class="motto" style={`--fit:${Math.min(1, 23 / [...u.motto].length).toFixed(2)}`}><h1><span class="vh">AFLAAK{lang === 'ar' && ' أفلاك'}: </span>{u.motto}</h1><p><span>{u.proof}</span> <span>{u.themes}</span></p></div>
   <div class="strip"><button class="hold" aria-label={pause} aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" /></svg></button>
-    {list.map((v, i) => { const pic = hero[v.slug]; return <button class="tab" data-i={i} aria-current={i ? undefined : 'true'} aria-label={text(v, lang).title}><Photo name={pic} alt="" sizes="(max-width:860px) 90px, 270px" small eager /><span>{ago(lang, yearsAgo(v))}</span><i></i></button>; })}</div>
+    {list.map((v, i) => { const pic = hero[v.slug]; return <button class="tab" data-i={i} aria-current={i ? undefined : 'true'} aria-label={text(v, lang).title}><Photo name={pic} alt="" sizes="(max-width:860px) 90px, 270px" small eager /><span>{yearsAgo(v) >= 100 ? ago(lang, yearsAgo(v)) : u[v.topic]}</span><i></i></button>; })}</div>
 </section>

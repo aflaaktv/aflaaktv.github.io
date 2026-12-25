@@ -9,5 +9,5 @@ const t = text(v, lang), pic = hero[v.slug];
 ---
 <a class={`card ${v.kind}`} href={href(lang, `films/${v.slug}/`)} style={`--c:${credit(pic).c}`}>
   <Photo name={pic} alt="" sizes={sizes} />
-  <span class="over"><strong>{t.title}</strong><span class="sub">{ago(lang, yearsAgo(v))} · {v.kind === 'film' ? mins(lang, Math.round(v.dur / 60)) : ui[lang][v.topic]}</span></span>
+  <span class="over"><strong>{t.title}</strong><span class="sub">{[yearsAgo(v) >= 100 && ago(lang, yearsAgo(v)), (v.kind !== 'film' || yearsAgo(v) < 100) && ui[lang][v.topic], v.kind === 'film' && mins(lang, Math.round(v.dur / 60))].filter(Boolean).join(' · ')}</span></span>
 </a>
