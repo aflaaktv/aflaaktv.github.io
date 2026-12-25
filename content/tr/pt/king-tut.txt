@@ -1,0 +1,45 @@
+# 5bddd160b9
+T A tumba de Tutancâmon: o que continua sem solução
+D Ele morreu com cerca de dezenove anos e não deixou herdeiro. Um século de exames resolveu algumas perguntas sobre ele e abriu outras.
+C Tutancâmon foi morto por um golpe na cabeça | A tomografia de 2005 não encontrou golpe. O osso solto se explica pelo manuseio da múmia.
+C Os pais de Tutancâmon eram irmãos | Os perfis de DNA do homem da KV55 e da Dama Mais Jovem sustentam isso. Os nomes deles são outra questão.
+C A adaga de Tutancâmon foi feita de um meteorito | Dois estudos independentes mediram níquel e cobalto que só o ferro meteorítico contém.
+C Abrir a tumba de Tutancâmon trouxe uma maldição | As pessoas expostas à “maldição” viveram mais ou menos o mesmo que as que não foram.
+C A malária e uma doença óssea mataram Tutancâmon | É a proposta mais conhecida. Especialistas publicaram pelo menos outras duas.
+C Nefertiti está atrás de uma parede da tumba de Tutancâmon | O terceiro e mais cuidadoso levantamento por radar não encontrou câmara oculta.
+C Howard Carter ficou com objetos da tumba | Uma carta de 1934 e a devolução de 19 objetos pelo Met apontam nessa direção.
+F Na lista de fontes, a Factum Foundation estava marcada como museu. É uma fundação e agora aparece como instituição.
+===
+Howard Carter chegou à porta selada em novembro de 1922. O que havia atrás dela é o sepultamento real mais completo já encontrado no Egito, e também um dos mais estranhos: uma tumba pequena, abarrotada de objetos, com manchas marrons nas paredes recém-pintadas. O menino lá dentro foi radiografado, escaneado e analisado mais do que qualquer outro faraó. Este artigo segue as evidências do filme e diz com clareza onde elas param.
+
+## Um sepultamento que parece apressado
+
+As manchas marrons já estavam lá quando a equipe de Carter fotografou as paredes. Microbiólogos de Harvard encontraram nelas melaninas, um subproduto de fungos ou bactérias, e nenhum sinal de que algo ainda esteja vivo ou crescendo [spots]. Ralph Mitchell, que liderou o trabalho, sugeriu que a tinta ainda estava úmida quando a tumba foi fechada. Ele chamou isso de palpite, e nós também devemos chamar. Combina com um rei que morreu jovem, antes que uma tumba maior ficasse pronta.
+
+## Quem eram seus pais
+
+Entre 2007 e 2009, uma equipe liderada por Zahi Hawass coletou amostras de onze múmias reais aparentadas. Os perfis genéticos apontaram o homem da tumba KV55 e a mulher conhecida como Dama Mais Jovem (KV35YL) como os pais de Tutancâmon e sugeriram que os dois eram irmãos [jama]. A maioria dos egiptólogos identifica o homem da KV55 com Aquenáton, embora sua idade ao morrer ainda seja discutida. A Dama Mais Jovem não tem nome.
+
+## O que o matou
+
+A velha história de assassinato veio de uma radiografia que mostrava um pedaço de osso solto dentro do crânio. A tomografia de 2005 não encontrou golpe na cabeça. Encontrou uma perna quebrada [ct].
+
+O estudo de 2010 acrescentou uma doença óssea dolorosa no pé esquerdo e vestígios do parasita da malária. Nenhuma das doenças o teria matado sozinha, escreveram os autores, que apontaram a necrose óssea junto com a malária como a causa mais provável [jama]. Dois especialistas em medicina tropical responderam na mesma revista que adultos que crescem com a malária costumam sobreviver a ela e propuseram, em vez disso, a doença falciforme [timmann]. Em 2024, outro artigo defendeu uma ruptura do baço [spleen]. Três explicações respeitáveis são três a mais do que se precisa para dar o caso por encerrado.
+
+## Uma adaga vinda do céu
+
+Uma das duas adagas sobre seu corpo tinha uma lâmina de ferro que quase não enferrujou, numa época anterior à fundição de ferro no Egito. Um estudo de 2016 mediu nela 10,8 por cento de níquel e 0,58 por cento de cobalto, a impressão digital de um meteorito [comelli]. Uma equipe japonesa e egípcia confirmou o resultado em 2022, encontrou na lâmina traços do padrão cristalino do próprio meteorito e mostrou que ela foi forjada em calor baixo. A cola do cabo de ouro sugere que foi feita no exterior e pode ter sido um presente [matsui].
+
+## A maldição, posta à prova
+
+Lorde Carnarvon morreu cinco meses depois da abertura, e os jornais fizeram o resto. Em 2002, um estatístico testou a história. Dos 44 ocidentais que Carter citou como presentes no Egito na época, 25 assistiram a uma abertura ou a um exame. Viveram em média até os 70 anos, contra 75 dos demais, uma diferença que o acaso explica facilmente [nelson].
+
+## As coisas que Carter levou
+
+Em 1934, o filólogo Alan Gardiner escreveu a Carter que um amuleto que Carter lhe dera havia sido identificado como igual a outros da tumba pelo diretor do Museu Egípcio. A carta foi publicada em 2022 [gardiner]. Em 2010, o Metropolitan Museum de Nova York reconheceu o direito do Egito a 19 pequenos objetos que vieram da tumba [met]. Algo saiu que não deveria ter saído. Quanto, não se sabe.
+
+## Atrás da parede pintada
+
+Em 2015, o egiptólogo Nicholas Reeves propôs que linhas tênues no reboco marcavam duas portas ocultas e que Nefertiti estava atrás de uma delas [reeves]. Um primeiro levantamento por radar pareceu concordar. Um segundo, não. O terceiro, liderado por Franco Porcelli, da Universidade Politécnica de Turim, e anunciado em 2018, não encontrou câmaras e disse isso com um nível de confiança muito alto [radar] [npr].
+
+O sepultamento de Nefertiti não foi identificado. Simplesmente não está atrás daquela parede, até onde as melhores medições podem dizer.

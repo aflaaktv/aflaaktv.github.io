@@ -1,0 +1,20 @@
+# 233c11715f
+T De ce face wombatul caca în cuburi?
+D Este singurul animal cunoscut care face asta. Secretul stă în ultima parte a unui intestin elastic.
+C Wombații au anusul pătrat | Forma apare în interiorul intestinului.
+C Rigiditatea inegală a intestinului face colțurile cuburilor | Disecția, testele de întindere și un model sunt de acord.
+C Excrementele în formă de cub îi ajută pe wombați să-și marcheze teritoriul | Este plauzibil și se repetă des, dar nu a fost bine testat.
+===
+Wombatul comun este un marsupial rotund, somnoros și mâncător de iarbă din Australia. Lasă în urmă cuburi maronii ordonate. Corpul lui nu are nicio deschidere pătrată, așa că de unde vin colțurile?
+
+## Uită-te la ultima porțiune
+
+O echipă condusă de Patricia Yang și David Hu a disecat wombați și a testat pereții intestinului. Cuburile se formează în ultimele 17 procente ale intestinului. De jur împrejurul inelului intestinal, unele zone sunt cam de două ori mai groase și de patru ori mai rigide decât restul [yang].
+
+Zonele rigide strâng repede, iar zonele moi urmează încet. Repetă asta de mii de ori în timp ce conținutul se usucă și apar colțuri. Un model matematic al unui inel cu părți rigide și moi a dat același rezultat [yang].
+
+## Ce rămâne deschis
+
+Modelul explică colțurile. Cum se formează capetele plate este mai puțin clar. Și de ce tocmai cuburi? O idee răspândită este că nu se rostogolesc de pe pietrele pe care wombații le lasă ca mesaje. Este o presupunere bună pe care nimeni nu a testat-o cum trebuie.
+
+O versiune anterioară a lucrării a câștigat în 2019 premiul Ig Nobel pentru fizică, acordat cercetărilor care îi fac pe oameni întâi să râdă și apoi să gândească.

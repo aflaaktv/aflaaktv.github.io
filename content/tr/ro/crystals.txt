@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 de cristale, apoi încă 380.000
+D A fost nevoie de decenii ca să se adune primul număr. Pe al doilea l-a propus un singur model de computer.
+C Instrumentul de IA GNoME a găsit 380.000 de candidați la cristale stabile | Este rezultatul publicat, iar datele sunt deschise.
+C 736 dintre cristalele GNoME erau deja confirmate în laboratoare | Articolul din Nature le numără.
+===
+Cercetătorii au umplut timp de decenii baze de date cu cristale anorganice stabile. Când Google DeepMind și-a antrenat sistemul GNoME, lista aceea comună conținea vreo 48.000 [gnome].
+
+GNoME a propus 2,2 milioane de structuri noi și a marcat aproximativ 380.000 drept cele mai stabile [deepmind]. Laboratoare din alte părți făcuseră deja independent 736 dintre structurile lui stabile, fără să știe de predicții. Este cel mai puternic semn că metoda funcționează [gnome].
+
+## Citește numărul încet
+
+Un cristal prezis este o adresă, nu o casă. Calculul spune că acea așezare a atomilor ar trebui să se țină laolaltă. Nu spune cum să o construiești. Fiecare candidat are încă nevoie de o rețetă, un cuptor și cineva răbdător.
+
+Filmul întreg urmărește pașii următori: mașini care proiectează materiale la comandă și un laborator robotizat ale cărui prime rezultate au trebuit corectate.

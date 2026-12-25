@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Como as pirâmides foram realmente construídas?
+D Um diário de bordo, um rio perdido e um monte de areia molhada respondem a uma parte maior da pergunta do que qualquer tecnologia perdida. Um ponto continua em aberto.
+C Equipes organizadas, com moradia e comida, construíram a Grande Pirâmide | O diário de Merer e a cidade dos trabalhadores em Gizé mostram como o trabalho era conduzido.
+C A pedra da pirâmide veio por água | O diário, o pólen e os testemunhos de solo apontam todos para um braço do Nilo em Gizé.
+C A areia molhada tornava os trenós mais fáceis de puxar | A física foi medida. Uma pintura de tumba mostra um líquido sendo derramado.
+C Rampas ergueram os blocos da pirâmide | As rampas são o único método com vestígios físicos. O desenho exato é desconhecido.
+C Há um grande vazio oculto dentro da Grande Pirâmide | Três técnicas de múons concordam. Sua finalidade não é conhecida.
+C Satélites viram uma rede oculta sob as pirâmides | O artigo foi retratado em agosto de 2026.
+C Os blocos da pirâmide foram moldados como concreto | Os geólogos encontram calcário natural, em camadas.
+C A Grande Pirâmide era uma usina de energia | Nenhuma fiação, combustível, resíduo ou texto sustenta isso.
+F Na lista de fontes, ensaios de especialistas estavam marcados como estudos. Agora têm uma categoria própria.
+===
+Não sobreviveu nenhuma planta. Há algo quase melhor: o diário de trabalho de um homem que levou pedra de barco para a Grande Pirâmide. Ao redor dele se juntaram evidências vindas da lama do rio, das paredes das pedreiras e da física de partículas. O filme as separa em quatro níveis, do comprovado ao sem fundamento. Aqui está o dossiê.
+
+## Os homens que a construíram
+
+Em 2013, uma equipe francesa e egípcia liderada por Pierre Tallet encontrou papiros em Wadi al-Jarf, um porto no Mar Vermelho. São os papiros escritos mais antigos que se conhecem. Neles, um inspetor chamado Merer anota, meio dia por meio dia, como sua equipe transportava calcário de barco de Tura a Gizé, prestando contas a Ankhhaf, meio-irmão do rei [smith]. A edição de Tallet calcula a equipe em cerca de 40 homens e data o diário do ano 26 do reinado de Quéops, o último conhecido [merer].
+
+Ao sul da Esfinge, a equipe de Mark Lehner escavou a cidade onde viviam pessoas assim: padarias, alojamentos e grandes quantidades de ossos de boi [smith]. Era trabalho organizado, com moradia e comida.
+
+## O rio que se foi
+
+As pirâmides ficam na borda do deserto, longe do Nilo de hoje. Dois estudos explicam por que isso não era problema. O pólen da planície de inundação de Gizé mostra que um braço do rio se manteve alto durante os reinados de Quéops, Quéfren e Miquerinos [sheisha]. Em 2024, imagens de radar e testemunhos de solo traçaram um longo braço extinto, chamado Ahramat, ao pé do planalto onde fica a maioria das pirâmides, com calçadas que terminam em sua margem [ahramat].
+
+## Mover a pedra
+
+Uma pintura numa tumba egípcia mostra um homem derramando líquido diante de um trenó que carrega uma estátua gigante. Em 2014, físicos em Amsterdã testaram a ideia. Um pouco de água endurece a areia e reduz muito o atrito. Água demais estraga tudo [sand].
+
+Na pedreira de alabastro de Hatnub, arqueólogos descobriram uma rampa íngreme do tempo de Quéops, ladeada por escadas e buracos de postes, construída para arrastar blocos por inclinações de 20 por cento ou mais [hatnub]. Ela prova que os trabalhadores de Quéops sabiam puxar cargas pesadas por rampas íngremes. Não prova que o mesmo sistema existia em Gizé.
+
+## Erguê-la
+
+Esta é a parte em aberto. Rampas retas, em zigue-zague, em espiral e internas já foram todas propostas. Em 2026, um modelo de computador mostrou que uma rampa deixada ao longo das arestas da pirâmide e preenchida no fim poderia colocar as pedras no lugar dentro do reinado de Quéops [edge]. Um modelo que funciona é uma possibilidade, não um achado. Ninguém descobriu ainda a rampa que terminou a Grande Pirâmide.
+
+## Os vazios e a afirmação do radar
+
+Os raios cósmicos atravessam a pedra e vão rareando pelo caminho. Com eles, a equipe ScanPyramids encontrou em 2017 um vazio de pelo menos 30 metros de comprimento acima da Grande Galeria [void] e, em 2023, mediu um corredor de cerca de nove metros atrás da face norte [corridor]. Três métodos de detecção concordaram quanto ao primeiro. Para que serviam os espaços não se sabe.
+
+Um artigo separado, de 2022, afirmava que um radar de satélite tinha visto uma rede de estruturas dentro da pirâmide. A revista o retratou em 10 de agosto de 2026, citando falhas metodológicas graves e erros estatísticos. Os autores discordam [retraction].
+
+## Concreto, Órion e uma usina de energia
+
+A ideia de que os blocos foram moldados como concreto foi estudada e respondida por geólogos, que encontram calcário natural com fósseis e camadas no lugar [concrete]. A correspondência com Órion exige um mapa virado de cabeça para baixo [krupp]. Para a usina de energia não há fiação, nem combustível, nem resíduo, nem texto. Uma ideia sem vestígio é uma história.

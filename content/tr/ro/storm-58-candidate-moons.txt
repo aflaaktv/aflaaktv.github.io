@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Trei posibile luni trec prin fața unei planete tinere din Orion
+D Nicio lună nu a fost confirmată vreodată în afara sistemului nostru solar. Webb poate a văzut trei deodată, iar chiar echipa lui cere răbdare.
+K Webb a înregistrat patru scăderi mici în lumina lui STORM 58
+K Articolul a fost publicat după evaluare colegială
+K Autorii nu au găsit nicio defecțiune a instrumentului
+U Dacă scăderile vin de la luni sau de la praf
+U Masa reală a candidaților
+U Dacă STORM 58 plutește liber sau orbitează o stea
+===
+În mijlocul Nebuloasei Orion plutește un obiect numit STORM 58, de vreo opt ori mai greu decât Jupiter și vechi de aproximativ un milion de ani. Telescopul Spațial James Webb i-a urmărit vecinătatea timp de 36 de ore și a făcut vreo 2.000 de imagini în infraroșu. În acest timp, obiectul a pălit de patru ori, foarte puțin [cfa].
+
+Andrew Vanderburg și colegii lui cred că prin fața lui ar fi putut trece niște luni. Articolul lor din The Astrophysical Journal Letters descrie trei candidați, cu orbite probabile de la mai puțin de o zi până la câteva zile [paper].
+
+## Mari, dar poate nu grele
+
+Scăderile sugerează obiecte de câteva ori mai late decât Pământul. Asta nu le face gigante. La vârsta aceasta, o lume mică poate purta încă o haină umflată de hidrogen, așa că masa lor poate fi apropiată de a Pământului [cfa]. Dacă sunt reale, STORM 58 ar putea arăta ca Jupiter în primele lui zile, când i se formau cele patru luni mari [paper].
+
+## De ce „candidat” este cuvântul potrivit
+
+Astronomilor le place să vadă cel puțin trei treceri ale aceluiași obiect. Cel mai rapid candidat are două. Ceilalți doi au câte una. Aglomerări de praf care trec prin față ar putea imita efectul, iar afirmații mai vechi despre luni în jurul planetelor îndepărtate s-au destrămat [cfa].
+
+Echipa a căutat timp de cinci luni o altă explicație și nu a găsit niciuna. Eric Agol, un astronom care nu a participat, spune că e nevoie de mai multe treceri [cfa]. Cercetătorii cer mai mult timp cu Webb. Din aproape 6.500 de planete confirmate dincolo de Soare, niciuna nu are încă o lună confirmată.

@@ -1,0 +1,56 @@
+# 8ee706e146
+T O que há no fundo do oceano que não foi mapeado?
+D Mais de dois terços do leito marinho nunca foram medidos em detalhe. O que vimos dele com os próprios olhos caberia dentro de um estado pequeno.
+C 71% do fundo do mar ainda não foi mapeado | O Seabed 2030 calculou a parte mapeada em 28,7% em abril de 2026.
+C Vimos cerca de 0,001% do fundo do mar profundo | É uma estimativa feita a partir de mergulhos registrados. Alguns mergulhos nunca foram divulgados.
+C Nódulos no fundo do mar produzem oxigênio no escuro | Os instrumentos registraram um aumento. Artigos posteriores contestam a causa, e a revista analisa questionamentos sobre o estudo.
+C Um teste de mineração de 1979 ainda pode ser visto no fundo do mar | Cientistas voltaram em 2023 e encontraram as marcas a cerca de 4.700 metros.
+F O link do estudo de Bell e colegas levava ao comunicado de imprensa. Agora leva ao próprio estudo.
+===
+Ouvimos com frequência que a Lua está mais bem mapeada que o fundo do mar. É verdade em um sentido preciso. Luz e radar atravessam o espaço vazio, mas na água do mar se apagam em algumas dezenas de metros, na melhor das hipóteses [mayer]. Para cartografar as profundezas, um navio precisa passar por cima delas e enviar som para baixo. Este artigo desce por etapas: o que foi medido, o que é estimado, o que foi visto e o que ninguém resolveu ainda.
+
+## Desenhar um chão que não se vê
+
+Um navio de levantamento moderno emite um leque de feixes sonoros e cronometra cada eco [noaamap]. Quanto mais funda a água, mais larga é a área que um feixe cobre. Por isso o Seabed 2030, o projeto que reúne as cartas do mundo, pede menos detalhe à medida que a água se aprofunda: quadrados de 100 metros de lado em águas mais rasas e de 800 metros nas fossas mais profundas [mayer]. Um quadrado conta como mapeado assim que uma única sondagem cai dentro dele.
+
+Por essa medida, 28,7 por cento do fundo do mar do mundo estava mapeado em abril de 2026, depois de um ano que acrescentou quase cinco milhões de quilômetros quadrados [iho]. Restam 71,3 por cento. A parte mapeada soma cerca de 104 milhões de quilômetros quadrados, mais de dois terços da área de toda a terra firme [iho].
+
+O resto é trabalho lento. Em 2018, os cientistas por trás do projeto estimaram que um único navio precisaria de cerca de 350 anos para concluir as águas com mais de 200 metros de profundidade e de uns 620 a mais para os mares rasos [mayer]. Por isso contam com muitos navios ao mesmo tempo e com sondagens que empresas e órgãos públicos já têm, mas nunca compartilharam.
+
+## O que os satélites conseguem sentir
+
+Não mapeado não quer dizer desconhecido. Uma montanha submarina tem massa a mais. Sua gravidade atrai água para si e eleva muito levemente a superfície do mar acima dela, e satélites conseguem medir essa saliência [swot]. O satélite americano e francês SWOT, lançado em dezembro de 2022, faz isso tão bem que um ano de seus dados mostra mais detalhes do que trinta anos de medições mais antigas [yu]. O número de montes submarinos conhecidos pode subir de 44.000 para 100.000 [swot].
+
+Ainda é uma imagem borrada, com resolução de cerca de oito quilômetros [yu]. A busca pelo avião desaparecido MH370 mostra o que borrada quer dizer. Navios cartografaram cerca de 279.000 quilômetros quadrados do Oceano Índico entre 2014 e 2016. Nos mapas anteriores da área, um ponto representava mais de cinco quilômetros quadrados. Os navios conseguiam distinguir formas do tamanho de um campo de futebol. Cartografaram uma encosta submarina que desce mais de cinco quilômetros e mais de 150 montes submarinos e elevações menores [mh370].
+
+As lacunas podem ferir pessoas. Em 2005, o submarino americano San Francisco bateu num monte submarino que não estava em suas cartas [noaamap].
+
+## Mapeado não é visto
+
+Uma carta dá a forma de um lugar, não o que vive ali. Para isso alguém precisa olhar, com uma câmera ou por uma janela. Em 2025, uma equipe liderada por Katy Croff Bell reuniu 43.681 registros de mergulhos profundos feitos desde 1958. Juntos, eles cobrem no máximo 3.823 quilômetros quadrados, cerca de 0,001 por cento do fundo do mar profundo [bell]. Os autores comparam isso com Rhode Island, o menor estado dos Estados Unidos.
+
+A amostra também é desequilibrada. Cinco países fizeram 97 por cento dos mergulhos, e cânions e encostas foram visitados com muito mais frequência do que as vastas planícies [bell]. Algumas empresas e governos guardam seus mergulhos para si, de modo que o número real é maior. Mesmo que fosse dez vezes maior, ainda seria só cerca de 0,01 por cento [bellnews].
+
+Um olhar pode mudar uma ciência. Em fevereiro de 1977, geólogos desceram uma câmera a cerca de 2.500 metros perto das Ilhas Galápagos para procurar fontes mornas. Não havia nenhum biólogo a bordo, porque ninguém imaginava que seria preciso. Encontraram as fontes e, ao redor delas, moluscos bivalves, mexilhões, caranguejos e vermes tubícolas, que viviam da química da água, e não da luz do sol [whoi].
+
+## A planície de pedras metálicas
+
+Entre o Havaí e o México fica a Zona Clarion-Clipperton, cerca de seis milhões de quilômetros quadrados de planície profunda, boa parte dela coberta de blocos escuros de rocha rica em metais chamados nódulos. Empresas querem extraí-los. Biólogos que reuniram os registros em 2023 contaram 5.578 tipos de animais da zona e estimaram que 88 a 92 por cento deles ainda não tinham nome científico [rabone].
+
+Sabemos um pouco do que a mineração deixaria para trás. Em 1979, uma máquina de teste percorreu a planície a uma profundidade de cerca de 4.700 metros. Cientistas voltaram em 2023. As marcas ainda estavam lá. Os animais pequenos da lama haviam em grande parte voltado, e algumas criaturas unicelulares maiores haviam se instalado. Animais maiores que vivem fixos num lugar ainda eram muito raros [track].
+
+## O enigma do oxigênio
+
+Em 2024, uma equipe relatou algo estranho na mesma zona. Em câmaras seladas colocadas no fundo, em escuridão total, o oxigênio deveria cair devagar à medida que animais e micróbios o consomem. Em vez disso, subiu, em algumas câmaras a mais de três vezes o nível normal em dois dias. Os autores mediram até 0,95 volt entre pontos na superfície de nódulos e propuseram que as pedras podem agir como baterias e decompor a água do mar [dark].
+
+A afirmação é contestada. Decompor a água do mar dessa forma exige cerca de 1,6 volt, como dizem os próprios autores [dark]. Em dezembro de 2025, um grupo de críticos argumentou que o ar preso nas câmaras poderia explicar o aumento e observou que ninguém havia medido o hidrogênio que deveria aparecer junto com o oxigênio [downes]. Em 2026, outro artigo não encontrou ligação entre os nódulos e o oxigênio, que também subiu em câmaras sem nódulos [webber]. E desde abril de 2026 o primeiro estudo traz uma nota da revista: os editores estão analisando questionamentos sobre ele e dirão mais quando terminarem [dark].
+
+Há dinheiro dos dois lados dessa discussão. A The Metals Company, que quer extrair os nódulos, foi a principal financiadora do primeiro estudo [dark]. Vários dos críticos trabalham para ela, como eles mesmos declaram [downes] [webber]. Os revisores do artigo de 2026 também não concordaram entre si: até setembro, dois o haviam aprovado, um tinha ressalvas e dois não o haviam aprovado [webber]. Os instrumentos registraram um aumento. Se foi o fundo do mar que produziu esse oxigênio é uma questão em aberto.
+
+## Quem decide
+
+A planície profunda fica fora das águas de qualquer país, então suas regras são feitas pela Autoridade Internacional dos Fundos Marinhos. Em julho de 2026, seu conselho encerrou mais uma vez uma sessão sem adotar as regras para a mineração e marcou as próximas negociações para março de 2027 [isa].
+
+O resto de nós depende do fundo do mar mais do que percebe. Cabos deitados sobre ele transportam mais de 99 por cento dos dados que passam entre países e são danificados de 150 a 200 vezes por ano, na maioria das vezes por equipamentos de pesca e âncoras [itu]. Os alertas de tsunami e os estudos do clima também precisam de sua forma [noaamap].
+
+O que se pode dizer com confiança é modesto. Medimos pouco mais de um quarto do fundo do oceano e não olhamos para quase nada dele. É difícil julgar o valor de um lugar quando ninguém o desenhou.

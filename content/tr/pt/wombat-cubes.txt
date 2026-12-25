@@ -1,0 +1,20 @@
+# 233c11715f
+T Por que o vombate faz cocô em cubos?
+D É o único animal conhecido que faz isso. O segredo está na parte final de um intestino elástico.
+C Os vombates têm o ânus quadrado | A forma surge dentro do intestino.
+C A rigidez desigual do intestino do vombate forma os cantos dos cubos | Dissecação, testes de estiramento e um modelo concordam.
+C As fezes em forma de cubo ajudam os vombates a marcar território | É plausível e muito repetido, mas não foi bem testado.
+===
+O vombate-comum é um marsupial australiano redondo, sonolento e comedor de capim. Deixa para trás cubos marrons bem-feitos. Seu corpo não tem nenhuma abertura quadrada, então de onde vêm os cantos?
+
+## Olhe o trecho final
+
+Uma equipe liderada por Patricia Yang e David Hu dissecou vombates e testou as paredes do intestino. Os cubos se formam nos últimos 17 por cento do intestino. Ao redor do anel intestinal, algumas zonas são cerca de duas vezes mais espessas e quatro vezes mais rígidas que o resto [yang].
+
+As zonas rígidas apertam depressa, e as moles acompanham devagar. Repita isso milhares de vezes enquanto o conteúdo seca, e surgem cantos. Um modelo matemático de um anel com partes rígidas e moles deu o mesmo resultado [yang].
+
+## O que ainda está em aberto
+
+O modelo explica os cantos. Como se formam as extremidades planas é menos claro. E por que cubos, afinal? Uma ideia comum é que eles não rolam das pedras onde os vombates os deixam como mensagens. É um bom palpite que ninguém testou direito.
+
+Uma versão anterior do trabalho ganhou o Prêmio Ig Nobel de Física de 2019, concedido a pesquisas que primeiro fazem as pessoas rir e depois pensar.

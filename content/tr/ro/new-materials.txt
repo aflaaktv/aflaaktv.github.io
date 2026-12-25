@@ -1,0 +1,15 @@
+# 84021078be
+T Ce înseamnă „2,2 milioane de materiale noi”?
+D Titlul este adevărat și este ușor de înțeles greșit. Iată ce numără cifra.
+C IA a făcut 2,2 milioane de materiale noi | A prezis structuri. Fabricarea lor este un pas separat.
+C IA a făcut dintr-odată 800 de ani de descoperiri de materiale | Este comparația proprie a DeepMind și depinde de cum numeri.
+===
+În noiembrie 2023, un articol din Nature descria GNoME, o IA antrenată de Google DeepMind. A găsit 2,2 milioane de structuri cristaline care, potrivit calculelor de fizică, sunt mai stabile decât combinațiile cunoscute ale acelorași elemente [gnome]. DeepMind a comparat asta cu aproape 800 de ani de cunoaștere în ritmul de dinainte [deepmind].
+
+## Ce numără cifra
+
+Numără predicții. Partea cea mai promițătoare este o listă de aproximativ 380.000. Pentru 736 dintre structurile stabile există o dovadă independentă, pentru că laboratoarele le făcuseră [gnome].
+
+## Ce nu numără
+
+Nu numără baterii noi sau cipuri mai rapide. Un cristal stabil poate fi fragil, otrăvitor, mult prea scump sau pur și simplu plictisitor. Unii chimiști au întrebat și câte dintre intrări sunt cu adevărat noi și utile. Lista este o hartă a locurilor care merită vizitate. Cea mai mare parte a călătoriei e încă înainte.

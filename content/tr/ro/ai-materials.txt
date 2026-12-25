@@ -1,0 +1,60 @@
+# ddd4cb295f
+T IA a prezis milioane de materiale. Le putem fabrica?
+D Un computer poate propune un cristal în câteva secunde. Transformarea lui într-o pulbere dintr-un vas este locul unde începe adevăratul test.
+C IA a prezis 2,2 milioane de structuri cristaline noi | Este rezultatul raportat în articolul din Nature, iar datele sunt publice.
+C Orice cristal prezis de IA poate fi fabricat | Stabilitatea calculată nu este o rețetă. Doar o mică parte a fost făcută.
+C Un laborator robotizat a făcut 41 de materiale noi în 17 zile | Acesta este numărul din primul articol. După corectură sunt 36 din 57 de ținte, noi pentru sistem și nu întotdeauna pentru știință.
+C IA poate proiecta un material cu o proprietate aleasă | S-a arătat în laborator pentru un material, cu o abatere de cel mult 20% față de țintă.
+F Am scris că GNoME a învățat din 48.000 de cristale stabile. Acesta este numărul cunoscut înainte de el; sistemul a învățat dintr-o bază de date de materiale mai mare.
+===
+Fiecare salt al tehnologiei a așteptat un material: bronzul, oțelul, siliciul, compușii litiului dintr-o baterie. Găsirea unora noi era odinioară lentă, o chestiune de încercări, greșeli și noroc. În noiembrie 2023, două articole au apărut unul lângă altul în Nature și au sugerat că această căutare ar putea fi mult grăbită. Articolul de față urmărește promisiunea de la o listă dintr-un computer până la o pulbere dintr-un vas și spune ce a rămas din ea după ce alții au verificat-o.
+
+## De ce durează atât un material
+
+Bateria din telefonul tău este una dintre poveștile de succes și tot a cerut două decenii. Stanley Whittingham a construit în anii 1970 o baterie cu litiu care funcționa, dar era prea explozivă ca să fie vândută. În 1980, John Goodenough a arătat că un oxid de cobalt poate da în jur de patru volți. În 1985, Akira Yoshino a făcut prima versiune potrivită pentru piață, iar astfel de baterii au ajuns în magazine în 1991 [nobel]. Compusul potrivit a fost doar un pas. A trebuit găsit, fabricat, îmblânzit, produs la scară mare și plătit.
+
+Un computer nu poate face cea mai mare parte din toate acestea. Poate însă să sugereze unde să cauți.
+
+## Lista
+
+Înainte de munca Google DeepMind, aproximativ 48.000 de cristale erau cunoscute ca stabile prin calcul. Sistemul companiei, GNoME, a pornit de la o bază de date publică de materiale și apoi s-a instruit singur în runde: propune structuri, le verifică cu ecuațiile fizicii cuantice, învață din erori, propune din nou. A ajuns la 2,2 milioane de structuri care păreau mai stabile decât ce se cunoștea înainte. Aproximativ 380.000 dintre ele formează lista finală a celor mai stabile [gnome].
+
+Printre ele sunt circa 52.000 de cristale stratificate, o familie care include grafitul și rudele lui. Alte laboratoare făcuseră independent 736 dintre structuri [gnome] [deepmind]. Este un semn bun pentru metodă. Este, în același timp, o mică parte din întreg.
+
+Cuvântul „stabil” cere aici atenție. Înseamnă că, într-un calcul, un cristal nu ar trebui să se descompună în altceva la zero absolut. Nu spune cum să-l prepari, dacă rezistă în aer sau dacă este bun la ceva.
+
+## Ce au găsit chimiștii în listă
+
+În 2024, doi chimiști experimentați ai materialelor, Anthony Cheetham și Ram Seshadri, au parcurs lista publicată și au citit atent un eșantion de 250 de intrări. Peste 18.000 de intrări conțin prometiu, actiniu sau protactiniu, elemente radioactive atât de rare încât nimeni nu ar construi nimic din ele. Altele așază două metale asemănătoare într-un tipar ordonat acolo unde natura le-ar amesteca la întâmplare. Cei doi nu găsiseră încă un compus nou cu adevărat remarcabil și, cum pentru nicio intrare nu fusese arătată o utilizare, au preferat să vorbească despre compuși propuși, nu despre materiale [cheetham].
+
+Nu au respins metoda. Au numit credibile compozițiile propuse și au cerut să fie introduse în ea mai multe cunoștințe de chimie [cheetham].
+
+## Să ceri o proprietate
+
+GNoME filtrează. MatterGen, de la Microsoft, pornește din celălalt capăt: descrii proprietatea pe care o vrei, iar el desenează o structură care i se potrivește. A învățat din aproximativ 608.000 de materiale stabile. Începe cu atomi împrăștiați la întâmplare și îi mută, pas cu pas, până formează un cristal [msr].
+
+Un proiect a fost fabricat într-un laborator din Shenzhen. Modelului i se ceruse un material care să reziste la comprimare cu o valoare de 200 de gigapascali. Valoarea măsurată a fost 169, la mai puțin de 20 la sută de țintă [mattergen] [msr]. În proba reală, atomii de tantal și de crom își schimbaseră locurile la întâmplare, ceea ce proiectul nu arăta [msr].
+
+Amestecul acesta contează. În 2026, un articol din Materials Horizons a susținut că modelul „prezice compuși din setul de date de antrenament”, cum spune titlul lui [juelsholt]. Dacă e așa, testul arată că modelul poate găsi un material potrivit. Nu arată că a inventat unul. Oricum ar fi, o singură probă este un început, nu o statistică.
+
+## Laboratorul robotizat și corectura lui
+
+La Berkeley, A-Lab a lăsat programe și roboți să lucreze împreună timp de 17 zile. Programul învățase din peste 30.000 de rețete publicate. El alegea pulberile, roboții le amestecau și le duceau la cuptoare, razele X arătau ce se formase, iar când o rețetă eșua, programul propunea alta [alab]. Primul articol a numărat 41 de compuși noi din 58 de încercări.
+
+Alți chimiști au recitit imaginile cu raze X. În martie 2024, un grup de la Princeton și Londra a ajuns la concluzia că niciunul dintre produse nu era nou. Cam două treimi, au scris ei, erau probabil compuși cunoscuți în care metalele sunt amestecate la întâmplare [leeman].
+
+Autorii au reluat atunci fiecare imagine manual. Corectura lor, publicată în ianuarie 2026, spune că 36 dintre cele 40 de reușite raportate au rezistat, că patru nu au putut fi confirmate doar cu raze X și că încă una se afla din greșeală în datele de antrenament. Au precizat și că „nou” însemna nou pentru sistem, nu întotdeauna nou pentru știință [correction]. Cifra corectată este 36 din 57 [alab].
+
+Credem că aceasta este cea mai bună parte a poveștii. Afirmația s-a micșorat, în public, pentru că oamenii au verificat.
+
+## O afirmație mai mică, care a rezistat
+
+Un fel mai discret de predicție pune o întrebare îngustă și apoi o testează. O echipă condusă de Cornell a construit un model din datele a peste 4.000 de supraconductori, materiale care conduc electricitatea fără pierderi când sunt destul de reci. A învățat să estimeze la ce temperatură dispare pierderea. Pentru un compus de platină, plumb și bismut a spus 2,93 grade peste zero absolut. Colegii lor de la Princeton l-au fabricat și au măsurat 2,98 [lesser].
+
+Nimeni nu va cabla un oraș cu el, pentru că trebuie ținut la mai puțin de minus 270 de grade Celsius. Dar numărul a fost aproape, modelul a arătat ce indiciu folosise, iar cristalul a fost real. Așa arată o predicție verificată.
+
+## La ce să te aștepți
+
+Între o predicție și un produs stau sinteza, scara, costul și siguranța. Pentru bateria cu litiu, drumul a durat din anii 1970 până în 1991, iar multe materiale nu ajung niciodată la capătul lui.
+
+Ce s-a schimbat este începutul cozii. Oamenii de știință pot porni acum de la o listă lungă de presupuneri bune, iar roboții pot încerca unele dintre ele zi și noapte. Partea lentă s-a mutat de la găsirea candidaților la fabricarea lor și la citirea onestă a ceea ce a ieșit din cuptor. Care dintre ele va ajunge în telefonul tău, nu știe nimeni încă.

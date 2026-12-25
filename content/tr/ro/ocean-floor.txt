@@ -1,0 +1,56 @@
+# 8ee706e146
+T Ce se află pe fundul necartografiat al oceanului?
+D Peste două treimi din fundul mării nu au fost măsurate niciodată în detaliu. Ce am văzut din el cu ochii noștri ar încăpea într-un stat mic.
+C 71% din fundul mării este încă necartografiat | Seabed 2030 a stabilit partea cartografiată la 28,7% în aprilie 2026.
+C Am văzut cam 0,001% din fundul mării adânci | Este o estimare din scufundările înregistrate. Unele scufundări nu au fost făcute publice niciodată.
+C Nodulii de pe fundul mării produc oxigen în întuneric | Instrumentele au înregistrat o creștere. Articole ulterioare contestă cauza, iar revista analizează obiecții la studiu.
+C Un test de minerit din 1979 încă se mai vede pe fundul mării | Oamenii de știință s-au întors în 2023 și au găsit urmele la aproximativ 4.700 de metri.
+F Linkul către studiul lui Bell și al colegilor ducea la comunicatul de presă. Acum duce chiar la studiu.
+===
+Auzim des că Luna este mai bine cartografiată decât fundul mării. Este adevărat într-un sens precis. Lumina și radarul traversează spațiul gol, dar în apa mării se sting în cel mult câteva zeci de metri [mayer]. Ca să cartografieze adâncul, o navă trebuie să treacă pe deasupra lui și să trimită sunet în jos. Articolul acesta coboară în trepte: ce s-a măsurat, ce se estimează, ce s-a văzut și ce nu a lămurit încă nimeni.
+
+## Să desenezi un fund pe care nu îl vezi
+
+O navă modernă de cercetare trimite un evantai de fascicule sonore și cronometrează fiecare ecou [noaamap]. Cu cât apa e mai adâncă, cu atât e mai lat petecul acoperit de un fascicul. De aceea Seabed 2030, proiectul care adună hărțile lumii, cere mai puține detalii pe măsură ce apa se adâncește: pătrate cu latura de 100 de metri în ape mai puțin adânci și de 800 de metri în cele mai adânci fose [mayer]. Un pătrat e socotit cartografiat de îndată ce cade în el o singură sondare.
+
+După această măsură, în aprilie 2026 era cartografiat 28,7 la sută din fundul mării al lumii, după un an care a adăugat aproape cinci milioane de kilometri pătrați [iho]. Rămân 71,3 la sută. Partea cartografiată înseamnă vreo 104 milioane de kilometri pătrați, mai mult de două treimi din suprafața întregului uscat [iho].
+
+Restul e muncă lentă. În 2018, oamenii de știință din spatele proiectului au estimat că o singură navă ar avea nevoie de vreo 350 de ani ca să termine apele mai adânci de 200 de metri și de încă aproximativ 620 pentru mările puțin adânci [mayer]. Așa că se bazează pe multe nave deodată și pe sondări pe care companiile și instituțiile le au deja, dar nu le-au împărtășit niciodată.
+
+## Ce pot simți sateliții
+
+Necartografiat nu înseamnă necunoscut. Un munte submarin are masă în plus. Gravitația lui atrage apa spre el și ridică foarte puțin suprafața mării de deasupra, iar sateliții pot măsura umflătura aceea [swot]. Satelitul american și francez SWOT, lansat în decembrie 2022, face asta atât de bine încât un singur an din datele lui arată mai multe detalii decât treizeci de ani de măsurători mai vechi [yu]. Numărul munților submarini cunoscuți ar putea crește de la 44.000 la 100.000 [swot].
+
+Este totuși o imagine neclară, cu o rezoluție de vreo opt kilometri [yu]. Căutarea avionului dispărut MH370 arată ce înseamnă neclar. Navele au cartografiat aproximativ 279.000 de kilometri pătrați din Oceanul Indian între 2014 și 2016. Pe hărțile anterioare ale zonei, un punct ținea loc de peste cinci kilometri pătrați. Navele puteau distinge forme de mărimea unui teren de fotbal. Au cartografiat un versant submarin care coboară peste cinci kilometri și peste 150 de munți submarini și dealuri mai mici [mh370].
+
+Golurile pot răni oameni. În 2005, submarinul american San Francisco s-a izbit de un munte submarin care nu era pe hărțile lui [noaamap].
+
+## Cartografiat nu înseamnă văzut
+
+O hartă dă forma unui loc, nu ce trăiește acolo. Pentru asta trebuie să se uite cineva, cu o cameră sau printr-o fereastră. În 2025, o echipă condusă de Katy Croff Bell a adunat 43.681 de înregistrări ale scufundărilor la mare adâncime făcute din 1958 încoace. Împreună acoperă cel mult 3.823 de kilometri pătrați, cam 0,001 la sută din fundul mării adânci [bell]. Autorii compară asta cu Rhode Island, cel mai mic stat din Statele Unite.
+
+Eșantionul este și dezechilibrat. Cinci țări au făcut 97 la sută din scufundări, iar canioanele și pantele au fost vizitate mult mai des decât câmpiile întinse [bell]. Unele companii și guverne își țin scufundările pentru ele, deci numărul real este mai mare. Chiar dacă ar fi de zece ori mai mare, tot ar fi doar aproximativ 0,01 la sută [bellnews].
+
+O singură privire poate schimba o știință. În februarie 1977, geologii au coborât o cameră la vreo 2.500 de metri, lângă Insulele Galápagos, ca să caute izvoare calde. Nu era niciun biolog la bord, pentru că nimeni nu-și închipuia că va fi nevoie de unul. Au găsit izvoarele și, în jurul lor, scoici, midii, crabi și viermi tubicoli, care trăiau din chimia apei, nu din lumina soarelui [whoi].
+
+## Câmpia pietrelor de metal
+
+Între Hawaii și Mexic se întinde Zona Clarion-Clipperton, vreo șase milioane de kilometri pătrați de câmpie adâncă, mare parte presărată cu bulgări întunecați de rocă bogată în metale, numiți noduli. Companiile vor să îi exploateze. Biologii care au pus datele laolaltă în 2023 au numărat 5.578 de feluri de animale din zonă și au estimat că 88 până la 92 la sută dintre ele nu aveau încă un nume științific [rabone].
+
+Știm câte ceva despre ce ar lăsa în urmă mineritul. În 1979, o mașină de test a traversat câmpia la o adâncime de aproximativ 4.700 de metri. Oamenii de știință s-au întors în 2023. Urmele erau încă acolo. Animalele mici din mâl reveniseră în mare parte, și se așezaseră câteva creaturi unicelulare mai mari. Animalele mai mari, care trăiesc fixate într-un loc, erau încă foarte rare [track].
+
+## Enigma oxigenului
+
+În 2024, o echipă a raportat ceva ciudat din aceeași zonă. În camere etanșe așezate pe fund, în întuneric total, oxigenul ar trebui să scadă încet, pe măsură ce animalele și microbii îl consumă. În schimb a crescut, în unele camere la peste trei ori nivelul normal în două zile. Autorii au măsurat până la 0,95 volți între puncte de pe suprafața nodulilor și au propus că pietrele s-ar putea comporta ca niște baterii și ar descompune apa mării [dark].
+
+Afirmația este contestată. Descompunerea apei mării în felul acesta cere cam 1,6 volți, cum spun chiar autorii [dark]. În decembrie 2025, un grup de critici a susținut că aerul prins în camere ar putea explica creșterea și a observat că nimeni nu măsurase hidrogenul care ar trebui să apară odată cu oxigenul [downes]. În 2026, un alt articol nu a găsit nicio legătură între noduli și oxigen, care a crescut și în camere fără noduli [webber]. Iar din aprilie 2026 primul studiu poartă o notă a revistei: redactorii analizează obiecții la adresa lui și vor spune mai multe când termină [dark].
+
+Banii stau de ambele părți ale disputei. The Metals Company, care vrea să exploateze nodulii, a fost principalul finanțator al primului studiu [dark]. Mai mulți dintre critici lucrează pentru ea, cum declară ei înșiși [downes] [webber]. Nici recenzorii articolului din 2026 nu au fost de acord între ei: până în septembrie, doi îl aprobaseră, unul avea rezerve și doi nu îl aprobaseră [webber]. Instrumentele au înregistrat o creștere. Dacă fundul mării a produs acel oxigen este o întrebare deschisă.
+
+## Cine hotărăște
+
+Câmpia adâncă se află în afara apelor oricărei țări, așa că regulile pentru ea sunt făcute de Autoritatea Internațională pentru Fundul Mărilor. În iulie 2026, consiliul ei a încheiat din nou o sesiune fără să adopte regulile pentru minerit și a stabilit următoarele discuții pentru martie 2027 [isa].
+
+Noi, ceilalți, depindem de fundul mării mai mult decât observăm. Cablurile așezate pe el transportă peste 99 la sută din datele care trec de la o țară la alta și sunt avariate de 150 până la 200 de ori pe an, mai ales de unelte de pescuit și ancore [itu]. Și alertele de tsunami, și studiile climatice au nevoie de forma lui [noaamap].
+
+Ce se poate spune cu încredere este modest. Am măsurat puțin mai mult de un sfert din fundul oceanului și nu ne-am uitat la aproape nimic din el. E greu să judeci cât valorează un loc pe care nu l-a desenat nimeni.

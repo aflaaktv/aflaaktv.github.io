@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Três possíveis luas passam diante de um planeta jovem em Órion
+D Nenhuma lua jamais foi confirmada fora do nosso sistema solar. O Webb pode ter visto três de uma vez, e a própria equipe pede paciência.
+K O Webb registrou quatro pequenas quedas na luz de STORM 58
+K O artigo foi publicado após revisão por pares
+K Os autores não encontraram falha no instrumento
+U Se as quedas vêm de luas ou de poeira
+U A massa real dos candidatos
+U Se STORM 58 flutua livre ou orbita uma estrela
+===
+No meio da Nebulosa de Órion flutua um objeto chamado STORM 58, cerca de oito vezes mais pesado que Júpiter e com aproximadamente um milhão de anos. O Telescópio Espacial James Webb observou seus arredores por 36 horas e fez cerca de 2.000 imagens em infravermelho. Nesse tempo, o objeto escureceu quatro vezes, muito levemente [cfa].
+
+Andrew Vanderburg e seus colegas acham que luas podem ter passado diante dele. O artigo deles na The Astrophysical Journal Letters descreve três candidatas, com órbitas prováveis de menos de um dia a poucos dias [paper].
+
+## Grandes, mas talvez não pesadas
+
+As quedas sugerem objetos várias vezes mais largos que a Terra. Isso não faz deles gigantes. Nessa idade, um mundo pequeno ainda pode vestir um casaco inchado de hidrogênio, de modo que sua massa pode ser próxima à da Terra [cfa]. Se forem reais, STORM 58 pode se parecer com Júpiter em seus primeiros dias, quando suas quatro grandes luas estavam se formando [paper].
+
+## Por que “candidata” é a palavra certa
+
+Os astrônomos gostam de ver pelo menos três passagens do mesmo objeto. A candidata mais rápida tem duas. As outras duas têm uma cada. Aglomerados de poeira passando na frente poderiam imitar o efeito, e afirmações anteriores sobre luas ao redor de planetas distantes não se sustentaram [cfa].
+
+A equipe passou cinco meses procurando outra explicação e não encontrou nenhuma. Eric Agol, astrônomo que não participou do trabalho, diz que são necessárias mais passagens [cfa]. Os pesquisadores estão pedindo mais tempo com o Webb. Dos quase 6.500 planetas confirmados além do Sol, nenhum tem ainda uma lua confirmada.

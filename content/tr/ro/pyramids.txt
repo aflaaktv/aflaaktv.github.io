@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Cum au fost construite de fapt piramidele?
+D Un jurnal de lucru, un râu pierdut și o grămadă de nisip ud răspund la o parte mai mare din întrebare decât orice tehnologie pierdută. O parte este încă deschisă.
+C Echipe organizate, găzduite și hrănite au construit Marea Piramidă | Jurnalul lui Merer și orașul muncitorilor de la Giza arată cum era condusă munca.
+C Piatra piramidei a venit pe apă | Jurnalul, polenul și carotele de sol indică toate un braț al Nilului la Giza.
+C Nisipul ud făcea săniile mai ușor de tras | Fizica este măsurată. O pictură dintr-un mormânt arată cum se toarnă un lichid.
+C Rampele au ridicat blocurile piramidei | Rampele sunt singura metodă cu urme fizice. Forma exactă este necunoscută.
+C Există un gol mare ascuns în interiorul Marii Piramide | Trei tehnici cu miuoni sunt de acord. Scopul lui nu este cunoscut.
+C Sateliții au văzut o rețea ascunsă sub piramide | Articolul a fost retras în august 2026.
+C Blocurile piramidei au fost turnate ca betonul | Geologii găsesc calcar natural, stratificat.
+C Marea Piramidă a fost o centrală electrică | Nu o susțin nici cabluri, nici combustibil, nici deșeuri, nici vreun text.
+F În lista surselor, eseurile specialiștilor erau marcate ca studii. Acum au propria etichetă.
+===
+Nu s-a păstrat niciun plan. Există ceva aproape mai bun: jurnalul de lucru al unui om care a transportat piatră cu barca la Marea Piramidă. În jurul lui s-au adunat dovezi din mâlul râului, din pereții carierelor și din fizica particulelor. Filmul le împarte pe patru niveluri, de la dovedit la nefondat. Iată dosarul.
+
+## Oamenii care au construit-o
+
+În 2013, o echipă franceză și egipteană condusă de Pierre Tallet a găsit papirusuri la Wadi al-Jarf, un port la Marea Roșie. Sunt cele mai vechi papirusuri scrise cunoscute. În ele, un inspector pe nume Merer notează, jumătate de zi cu jumătate de zi, cum echipa lui transporta calcar cu barca de la Tura la Giza, dând socoteală lui Ankhhaf, fratele vitreg al regelui [smith]. Ediția lui Tallet socotește echipa la vreo 40 de oameni și datează jurnalul în anul 26 al domniei lui Khufu, ultimul cunoscut [merer].
+
+La sud de Sfinx, echipa lui Mark Lehner a dezgropat orașul în care trăiau astfel de oameni: brutării, barăci și cantități mari de oase de vită [smith]. Era muncă organizată, cu oameni găzduiți și hrăniți.
+
+## Râul care nu mai este
+
+Piramidele stau la marginea deșertului, departe de Nilul de astăzi. Două studii explică de ce asta nu era o problemă. Polenul din lunca de la Giza arată că un braț al râului a rămas înalt în timpul domniilor lui Khufu, Khafra și Menkaura [sheisha]. În 2024, imagini radar și carote de sol au urmărit un braț lung dispărut, numit Ahramat, la poalele platoului pe care stau cele mai multe piramide, cu drumuri procesionale care se termină la malul lui [ahramat].
+
+## Cum se muta piatra
+
+O pictură dintr-un mormânt egiptean arată un om care toarnă lichid în fața unei sănii ce poartă o statuie uriașă. În 2014, fizicieni din Amsterdam au testat ideea. Puțină apă întărește nisipul și reduce mult frecarea. Prea multă apă strică totul [sand].
+
+La cariera de alabastru de la Hatnub, arheologii au descoperit o rampă abruptă din vremea lui Khufu, flancată de scări și găuri de stâlpi, construită pentru a trage blocuri pe pante de 20 la sută sau mai mult [hatnub]. Dovedește că muncitorii lui Khufu știau să tragă încărcături grele pe rampe abrupte. Nu dovedește că același sistem exista la Giza.
+
+## Cum se ridica
+
+Aceasta este partea deschisă. S-au propus rampe drepte, în zigzag, în spirală și interioare. În 2026, un model de computer a arătat că o rampă lăsată de-a lungul muchiilor piramidei și umplută la sfârșit ar putea așeza pietrele în timpul domniei lui Khufu [edge]. Un model care funcționează este o posibilitate, nu o descoperire. Nimeni nu a dezgropat încă rampa cu care s-a terminat Marea Piramidă.
+
+## Golurile și afirmația radar
+
+Razele cosmice trec prin piatră și se răresc pe drum. Cu ajutorul lor, echipa ScanPyramids a găsit în 2017 un gol lung de cel puțin 30 de metri deasupra Marii Galerii [void], iar în 2023 a măsurat un coridor lung de vreo nouă metri în spatele feței de nord [corridor]. Trei metode de detecție au fost de acord asupra primului. La ce foloseau spațiile nu se știe.
+
+Un articol separat, din 2022, pretindea că radarul din satelit văzuse o rețea de structuri în interiorul piramidei. Revista l-a retras la 10 august 2026, invocând deficiențe metodologice grave și erori statistice. Autorii nu sunt de acord [retraction].
+
+## Beton, Orion și o centrală electrică
+
+Ideea că blocurile au fost turnate ca betonul a fost studiată de geologi, iar răspunsul lor este calcar natural, cu fosilele și straturile la locul lor [concrete]. Potrivirea cu Orion cere o hartă întoarsă cu susul în jos [krupp]. Pentru centrala electrică nu există nici cabluri, nici combustibil, nici deșeuri, nici vreun text. O idee fără urmă este o poveste.

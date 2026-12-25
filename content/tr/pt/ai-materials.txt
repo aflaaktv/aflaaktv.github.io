@@ -1,0 +1,60 @@
+# ddd4cb295f
+T A IA previu milhões de materiais. Conseguimos fabricá-los?
+D Um computador pode propor um cristal em segundos. Transformá-lo em pó num recipiente é onde começa o verdadeiro teste.
+C A IA previu 2,2 milhões de novas estruturas cristalinas | É o resultado relatado no artigo da Nature, e os dados são públicos.
+C Todo cristal previsto pela IA pode ser fabricado | Estabilidade calculada não é receita. Só uma pequena parte foi feita.
+C Um laboratório robótico fez 41 materiais novos em 17 dias | Essa é a contagem do primeiro artigo. Depois da correção são 36 de 57 alvos, novos para o sistema e nem sempre para a ciência.
+C A IA pode projetar um material com uma propriedade escolhida | Foi demonstrado em laboratório para um material, a menos de 20% do valor pretendido.
+F Escrevemos que o GNoME aprendeu com 48.000 cristais estáveis. Esse é o número que se conhecia antes dele; o sistema aprendeu com um banco de dados de materiais maior.
+===
+Cada salto da tecnologia esperou por um material: o bronze, o aço, o silício, os compostos de lítio de uma bateria. Encontrar novos materiais costumava ser lento, uma questão de tentativa, erro e sorte. Em novembro de 2023, dois artigos saíram lado a lado na Nature e sugeriram que a busca poderia ficar muito mais rápida. Este artigo acompanha essa promessa, de uma lista no computador até um pó num recipiente, e conta o que restou dela depois que outros a conferiram.
+
+## Por que um material demora tanto
+
+A bateria do seu celular é uma das histórias de sucesso, e mesmo assim levou duas décadas. Stanley Whittingham construiu nos anos 1970 uma bateria de lítio que funcionava, mas era explosiva demais para ser vendida. Em 1980, John Goodenough mostrou que um óxido de cobalto podia fornecer cerca de quatro volts. Em 1985, Akira Yoshino fez a primeira versão adequada ao mercado, e baterias assim chegaram às lojas em 1991 [nobel]. O composto certo foi apenas um passo. Foi preciso encontrá-lo, fabricá-lo, domá-lo, produzi-lo em escala e pagar por ele.
+
+Um computador não consegue fazer a maior parte disso. O que ele pode fazer é sugerir onde procurar.
+
+## A lista
+
+Antes do trabalho do Google DeepMind, cerca de 48.000 cristais eram conhecidos como estáveis segundo cálculos. O sistema da empresa, o GNoME, partiu de um banco de dados público de materiais e depois ensinou a si mesmo em rodadas: propor estruturas, verificá-las com as equações da física quântica, aprender com os erros, propor de novo. Terminou com 2,2 milhões de estruturas que pareciam mais estáveis do que o que se conhecia antes. Cerca de 380.000 delas formam a lista final das mais estáveis [gnome].
+
+Entre elas há cerca de 52.000 cristais em camadas, uma família que inclui o grafite e seus parentes. Outros laboratórios haviam feito 736 das estruturas de forma independente [gnome] [deepmind]. É um bom sinal para o método. É também uma pequena parte do todo.
+
+Aqui é preciso cuidado com a palavra “estável”. Ela significa que, em um cálculo, o cristal não deveria se desfazer em outra coisa no zero absoluto. Não diz como prepará-lo, se ele sobrevive ao ar nem se serve para alguma coisa.
+
+## O que os químicos encontraram na lista
+
+Em 2024, dois químicos de materiais experientes, Anthony Cheetham e Ram Seshadri, examinaram a lista publicada e leram com atenção uma amostra de 250 entradas. Mais de 18.000 entradas contêm promécio, actínio ou protactínio, elementos radioativos tão escassos que ninguém construiria nada com eles. Outras colocam dois metais parecidos num padrão ordenado onde a natureza os misturaria ao acaso. Os dois ainda não haviam encontrado um composto novo que chamasse a atenção e, como nenhuma aplicação havia sido mostrada para nenhuma entrada, preferiram falar em compostos propostos, e não em materiais [cheetham].
+
+Eles não descartaram o método. Consideraram plausíveis as composições propostas e pediram que mais conhecimento de química fosse incorporado a ele [cheetham].
+
+## Pedir uma propriedade
+
+O GNoME filtra. O MatterGen, da Microsoft, começa pelo outro lado: descreva a propriedade que deseja e ele desenha uma estrutura que combine com ela. Ele aprendeu com cerca de 608.000 materiais estáveis. Começa com átomos espalhados ao acaso e os move, passo a passo, até formar um cristal [msr].
+
+Um dos projetos foi feito em um laboratório de Shenzhen. O modelo tinha recebido o pedido de um material que resistisse à compressão com um valor de 200 gigapascals. O valor medido foi 169, a menos de 20 por cento do alvo [mattergen] [msr]. Na amostra real, os átomos de tântalo e de cromo haviam trocado de lugar ao acaso, o que o projeto não mostrava [msr].
+
+Essa mistura importa. Em 2026, um artigo na Materials Horizons sustentou que o modelo “prevê compostos do conjunto de dados de treinamento”, como diz o título [juelsholt]. Se for assim, o teste mostra que o modelo consegue achar um material adequado. Não mostra que inventou um. Em qualquer caso, uma amostra é um começo, e não uma estatística.
+
+## O laboratório robótico e sua correção
+
+Em Berkeley, o A-Lab deixou programas e robôs trabalharem juntos por 17 dias. O programa havia aprendido com mais de 30.000 receitas publicadas. Ele escolhia os pós, robôs os misturavam e levavam aos fornos, raios X mostravam o que tinha se formado e, quando uma receita falhava, o programa propunha outra [alab]. O primeiro artigo contou 41 compostos novos em 58 tentativas.
+
+Outros químicos leram de novo os padrões de raios X. Em março de 2024, um grupo de Princeton e Londres concluiu que nenhum dos produtos era novo. Cerca de dois terços, escreveram, eram provavelmente compostos conhecidos em que os metais se misturam ao acaso [leeman].
+
+Os autores então revisaram cada padrão à mão. A correção, publicada em janeiro de 2026, diz que 36 dos 40 sucessos relatados se mantiveram, que quatro não puderam ser confirmados só com raios X e que mais um estava nos dados de treinamento por engano. Eles também deixaram claro que “novo” queria dizer novo para o sistema, nem sempre novo para a ciência [correction]. O número corrigido é 36 de 57 [alab].
+
+Achamos que esta é a melhor parte da história. A afirmação encolheu, em público, porque houve quem conferisse.
+
+## Uma afirmação menor que se sustentou
+
+Um tipo mais discreto de previsão faz uma pergunta estreita e depois a testa. Uma equipe liderada por Cornell construiu um modelo a partir dos registros de mais de 4.000 supercondutores, materiais que conduzem eletricidade sem perdas quando estão frios o bastante. Ele aprendeu a estimar a que temperatura a perda desaparece. Para um composto de platina, chumbo e bismuto, indicou 2,93 graus acima do zero absoluto. Os colegas de Princeton o fabricaram e mediram 2,98 [lesser].
+
+Ninguém vai eletrificar uma cidade com ele, porque precisa ficar mais frio que 270 graus Celsius negativos. Mas o número ficou perto, o modelo mostrou que pista tinha usado e o cristal era real. É assim que se parece uma previsão conferida.
+
+## O que esperar
+
+Entre uma previsão e um produto estão a síntese, a escala, o custo e a segurança. No caso da bateria de lítio, esse caminho foi dos anos 1970 a 1991, e muitos materiais nunca chegam ao fim dele.
+
+O que mudou foi o começo da fila. Os cientistas agora podem partir de uma longa lista de bons palpites, e robôs podem testar alguns deles dia e noite. A parte lenta passou de encontrar candidatos para fabricá-los e para ler com honestidade o que saiu do forno. Qual deles vai parar no seu celular, ninguém sabe ainda.
