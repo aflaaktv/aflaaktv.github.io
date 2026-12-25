@@ -8,7 +8,8 @@
   "by": "-Merce-",
   "lic": "CC BY-SA 2.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Replica_of_the_funerary_mask_of_Tutankhamun_(4888400644).jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Replica_of_the_funerary_mask_of_Tutankhamun_(4888400644).jpg",
+  "tall": 1116
  },
  "tutmask": {
   "w": 1179,
@@ -63,7 +64,8 @@
   "by": "Petar Milošević",
   "lic": "CC BY-SA 4.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_(أبو_الهول).jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_(أبو_الهول).jpg",
+  "tall": 1116
  },
  "sphinx2": {
   "w": 1179,
@@ -85,7 +87,8 @@
   "by": "Maison Bonfils",
   "lic": "Public domain",
   "licUrl": "",
-  "src": "https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg",
+  "tall": 1116
  },
  "roberts": {
   "w": 1239,
@@ -96,7 +99,8 @@
   "by": "David Roberts",
   "lic": "Public domain",
   "licUrl": "",
-  "src": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg",
+  "tall": 868
  },
  "sphinxnight": {
   "w": 1179,
@@ -107,7 +111,8 @@
   "by": "Fortepan / Inkey Tibor",
   "lic": "CC BY-SA 3.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Gíza,_Egyiptom._A_nagy_szfinx,_jobbra_a_háttérben_a_Hafré_piramis._Fortepan_93327.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Gíza,_Egyiptom._A_nagy_szfinx,_jobbra_a_háttérben_a_Hafré_piramis._Fortepan_93327.jpg",
+  "tall": 1116
  },
  "paws": {
   "w": 1010,
@@ -129,7 +134,8 @@
   "by": "Ricardo Liberato",
   "lic": "CC BY-SA 2.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+  "tall": 1116
  },
  "gizasun": {
   "w": 1393,
@@ -151,7 +157,8 @@
   "by": "Mike McBey",
   "lic": "CC BY 2.0",
   "licUrl": "https://creativecommons.org/licenses/by/2.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Looking_upwards,_along_the_Grand_Gallery,_inside_the_Great_Pyramid_1984_(50535456558).jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Looking_upwards,_along_the_Grand_Gallery,_inside_the_Great_Pyramid_1984_(50535456558).jpg",
+  "tall": 1116
  },
  "vent": {
   "w": 1525,
@@ -162,7 +169,8 @@
   "by": "MARUM, University of Bremen",
   "lic": "CC BY 4.0",
   "licUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:MARUM_Schwarzer_Raucher.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:MARUM_Schwarzer_Raucher.jpg",
+  "tall": 1116
  },
  "bismuth": {
   "w": 1525,
@@ -173,7 +181,8 @@
   "by": "Daniel George, Eucled Design",
   "lic": "CC BY-SA 3.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Bismuth_crystal_macro1.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Bismuth_crystal_macro1.jpg",
+  "tall": 1116
  },
  "naica": {
   "w": 1179,
@@ -184,7 +193,8 @@
   "by": "Alexander Van Driessche",
   "lic": "CC BY 3.0",
   "licUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG"
+  "src": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG",
+  "tall": 1116
  },
  "fluorite": {
   "w": 1185,
@@ -195,7 +205,8 @@
   "by": "Giovanni Dall'Orto",
   "lic": "CC BY-SA 2.5 IT",
   "licUrl": "https://creativecommons.org/licenses/by-sa/2.5/it/",
-  "src": "https://commons.wikimedia.org/wiki/File:9104_-_Milano_-_Museo_storia_naturale_-_Fluorite_-_Foto_Giovanni_Dall'Orto_22-Apr-2007.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:9104_-_Milano_-_Museo_storia_naturale_-_Fluorite_-_Foto_Giovanni_Dall'Orto_22-Apr-2007.jpg",
+  "tall": 1116
  },
  "moai": {
   "w": 1525,
@@ -206,7 +217,8 @@
   "by": "Rivi",
   "lic": "CC BY-SA 3.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki_cropped.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki_cropped.jpg",
+  "tall": 1116
  },
  "moai2": {
   "w": 1048,
@@ -239,7 +251,8 @@
   "by": "Woudloper",
   "lic": "CC BY-SA 3.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Dodecahedron_Aventicum.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Dodecahedron_Aventicum.jpg",
+  "tall": 1116
  },
  "orion": {
   "w": 1523,
@@ -250,7 +263,8 @@
   "by": "NASA, ESA, M. Robberto (STScI/ESA)",
   "lic": "Public domain",
   "licUrl": "",
-  "src": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_(3866).png"
+  "src": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_(3866).png",
+  "tall": 1032
  },
  "dexter": {
   "w": 1523,
@@ -261,7 +275,8 @@
   "by": "Bufford's Lithography",
   "lic": "Public domain",
   "licUrl": "",
-  "src": "https://commons.wikimedia.org/wiki/File:A_view_of_the_mansion_of_the_late_Lord_Timothy_Dexter_in_High_Street,_Newburyport,_1810_byBuffordsLithography_detail.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:A_view_of_the_mansion_of_the_late_Lord_Timothy_Dexter_in_High_Street,_Newburyport,_1810_byBuffordsLithography_detail.jpg",
+  "tall": 1120
  },
  "wombat": {
   "w": 1179,
@@ -283,7 +298,8 @@
   "by": "Charles J. Sharp",
   "lic": "CC BY-SA 4.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Common_wombat_(Vombatus_ursinus_tasmaniensis)_juvenile_Maria_Island.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Common_wombat_(Vombatus_ursinus_tasmaniensis)_juvenile_Maria_Island.jpg",
+  "tall": 1116
  },
  "whale": {
   "w": 1179,
@@ -305,7 +321,8 @@
   "by": "Stanislav Stelmakhovich",
   "lic": "CC0",
   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:A_massive_humpback_whale_glides_directly_beneath_the_camera.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:A_massive_humpback_whale_glides_directly_beneath_the_camera.jpg",
+  "tall": 1060
  },
  "papyrus": {
   "w": 964,
@@ -327,7 +344,8 @@
   "by": "Marc Ryckaert",
   "lic": "CC BY-SA 4.0",
   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Sunset_on_the_Nile_R01.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Sunset_on_the_Nile_R01.jpg",
+  "tall": 1116
  },
  "saqqara": {
   "w": 1179,
@@ -338,7 +356,8 @@
   "by": "Vyacheslav Argenberg",
   "lic": "CC BY 4.0",
   "licUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Saqqara,_Pyramid_of_Djoser_2,_Ancient_Egypt.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Saqqara,_Pyramid_of_Djoser_2,_Ancient_Egypt.jpg",
+  "tall": 1116
  },
  "planet": {
   "w": 1399,
@@ -349,7 +368,8 @@
   "by": "NASA, ESA, CSA, J. Olmsted (STScI)",
   "lic": "CC BY 4.0",
   "licUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Exoplanet_29_Cygni_b_(Artist's_Concept)_(weic2607a).jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Exoplanet_29_Cygni_b_(Artist's_Concept)_(weic2607a).jpg",
+  "tall": 1116
  },
  "incense": {
   "w": 1187,
@@ -360,7 +380,8 @@
   "by": "Pixabay contributor 4174332",
   "lic": "CC0",
   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Incense_in_India.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Incense_in_India.jpg",
+  "tall": 1116
  },
  "desert": {
   "w": 1179,
@@ -382,7 +403,8 @@
   "by": "JoJan",
   "lic": "CC BY 4.0",
   "licUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Lascaux_015.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Lascaux_015.jpg",
+  "tall": 859
  },
  "earth": {
   "w": 1523,
@@ -426,7 +448,8 @@
   "by": "Richard Mortel",
   "lic": "CC BY 2.0",
   "licUrl": "https://creativecommons.org/licenses/by/2.0/",
-  "src": "https://commons.wikimedia.org/wiki/File:Cleopatra_VII,_40-30_BCE;_Altes_Museum,_Berlin_(2)_(28399851109).jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Cleopatra_VII,_40-30_BCE;_Altes_Museum,_Berlin_(2)_(28399851109).jpg",
+  "tall": 981
  },
  "cleo2": {
   "w": 1048,
@@ -482,7 +505,8 @@
   "cap": [
    "Detail of another Byzantine church floor from Idlib province: the mosaic from the church of St George at Houad, dated 568 AD, now in the Maarat al-Numan museum. It is not the new find.",
    "جزء من أرضية كنيسة بيزنطية أخرى من محافظة إدلب: فسيفساء كنيسة القديس جاورجيوس في Houad، المؤرخة بعام 568م، وهي اليوم في متحف معرة النعمان. ليست الاكتشاف الجديد."
-  ]
+  ],
+  "tall": 1107
  },
  "haruna": {
   "w": 1512,
@@ -497,7 +521,8 @@
   "cap": [
    "Mount Haruna seen from Shibukawa. Its sixth-century pumice buried the tombs; the tombs themselves are not in the picture.",
    "جبل هارونا كما يُرى من شيبوكاوا. دفن خفافه القبور في القرن السادس، والقبور نفسها ليست في الصورة."
-  ]
+  ],
+  "tall": 1107
  },
  "hubblesm4": {
   "w": 1050,
@@ -512,7 +537,8 @@
   "cap": [
    "The Hubble Space Telescope, photographed from the Space Shuttle Atlantis in 2009. It is not a picture of the planet or its star.",
    "تلسكوب هابل الفضائي، مصوّرًا من مكوك الفضاء أتلانتس عام 2009. ليست صورة للكوكب أو لنجمه."
-  ]
+  ],
+  "tall": 1116
  },
  "derinkuyu": {
   "w": 1512,
