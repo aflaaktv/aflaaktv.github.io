@@ -20,7 +20,7 @@ function player() {
 // A page that is online before its film: the date in the reader's own time, and the player by itself when the film is out.
 function opening() {
   const all = $$('[data-from],[data-until]'), links = $$('[data-href]'); if (!all.length && !links.length) return;
-  $$('time[data-loc]').forEach((e) => { try { e.textContent = new Intl.DateTimeFormat(e.dataset.loc, { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }).format(new Date(e.dateTime)); } catch {} });
+  $$('time[data-loc]').forEach((e) => { try { const t = new Intl.DateTimeFormat(e.dataset.loc, { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }).format(new Date(e.dateTime)); if (!/\bM\d/.test(t)) e.textContent = t; } catch {} }); // a browser without the month names of a language writes "M12": the built time, in UTC, stays then
   const look = () => { const now = Date.now(); let next = 1 / 0; const past = (iso) => { const d = Date.parse(iso) - now; if (d > 0) next = Math.min(next, d); return d <= 0; };
     all.forEach((e) => { const f = e.dataset.from; e.hidden = f ? !past(f) : past(e.dataset.until); }); links.forEach((a) => past(a.dataset.on) && (a.href = a.dataset.href));
     if (next < 1 / 0) setTimeout(look, Math.min(next + 300, 6e5)); }; look();
