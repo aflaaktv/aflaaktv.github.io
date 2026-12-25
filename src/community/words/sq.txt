@@ -52,3 +52,4 @@ one={n} koment; other={n} komente
 Komuniteti ka nevojë për JavaScript në shfletuesin tënd. | Shkruaj me ne | Ke në mendje një artikull të plotë? Shkruaje këtu, dhe shfaqet menjëherë me emrin tënd.
 Pa përgjigje | Çfarë shihet në foto? | Kush e bëri? | Foto
 Më njofto kur dikush përgjigjet | U bë. Kjo pajisje do të të njoftojë. | Mos më njofto më në këtë pajisje | Shfletuesi yt bllokon njoftimet nga aflaak.tv. Lejoji te cilësimet e tij për këtë sajt, pastaj shtyp përsëri. | Në një iPhone ose iPad, shtoje më parë AFLAAK në ekranin bazë: shtyp Ndaj, pastaj Shto në ekranin bazë. Hape prej andej dhe shtyp butonin te cilësimet.
+Leximi është i hapur për të gjithë. Për të shkruar, komentuar ose ndarë foto të duhet një llogari, dhe është falas. | Në pritje të shqyrtimit | Faleminderit. Postimi yt pret që ekipi ta lexojë. | Faleminderit. Komenti yt pret që ekipi ta lexojë. | Llogaritë e reja nuk janë hapur ende. | Sot janë hapur shumë llogari nga ky rrjet.

@@ -13,9 +13,9 @@ import { places, stories } from '../../lib/places.js';
 import { pageIn } from '../../data/pages.js';
 export const getStaticPaths = () => langPaths();
 const { lang } = Astro.props;
-const u = ui[lang], own = full.includes(lang) ? lang : 'en', maker = pageIn('credits', lang), groups = places(lang), [zin, zout, all, globe, every, prev, next] = mapWords[lang];
+const u = ui[lang], maker = pageIn('credits', lang), groups = places(lang), [zin, zout, all, globe, every, prev, next] = mapWords[lang];
 const list = stories(lang).sort((a, b) => a.y - b.y);
-const items = list.map((s) => { const c = credit(s.pic); return { id: s.id, p: s.p, t: s.t, u: s.u, y: year(lang, s.y), pic: s.pic, at: `${c.x}% ${c.y}%`, film: s.film ? 1 : 0, topic: s.topic, k: s.kind ? u[s.kind] : u[s.topic], v: s.kind ? u.read : u.watch, l: s.kind ? own : lang }; });
+const items = list.map((s) => { const c = credit(s.pic); return { id: s.id, p: s.p, t: s.t, u: s.u, y: year(lang, s.y), pic: s.pic, at: `${c.x}% ${c.y}%`, film: s.film ? 1 : 0, topic: s.topic, k: s.kind ? u[s.kind] : u[s.topic], v: s.kind ? u.read : u.watch, l: lang }; });
 const topics = ['egypt', 'arch', 'hist', 'sci', 'nature', 'space'].filter((t) => list.some((s) => s.topic === t));
 const json = JSON.stringify({ lang, items, earth, lands, words: { map: u.map } }).replace(/</g, '\\u003c');
 ---
@@ -31,6 +31,6 @@ const json = JSON.stringify({ lang, items, earth, lands, words: { map: u.map } }
       <ol class="tline">{items.map((s) => <li><button type="button"><Photo name={s.pic} alt="" sizes="64px" small /><b>{s.y}</b><span lang={s.l === lang ? undefined : s.l}>{s.t}</span></button></li>)}</ol></div>
     <script type="application/json" id="mapdata" set:html={json} />
   </section>
-  <section class="worldwrap"><div class="band"><div class="places">{groups.map((g) => <section>{g.items.map((it) => <a href={it.u}><Photo name={it.pic} alt="" sizes="96px" /><strong lang={it.kind ? own : undefined}>{it.t}</strong><span class="sub">{it.kind ? `${u[it.kind]} · ` : ''}{year(lang, it.y)}</span></a>)}</section>)}</div></div></section>
+  <section class="worldwrap"><div class="band"><div class="places">{groups.map((g) => <section>{g.items.map((it) => <a href={it.u}><Photo name={it.pic} alt="" sizes="96px" /><strong>{it.t}</strong><span class="sub">{it.kind ? `${u[it.kind]} · ` : ''}{year(lang, it.y)}</span></a>)}</section>)}</div></div></section>
 </Base>
 <script>import '../../scripts/map.js';</script>

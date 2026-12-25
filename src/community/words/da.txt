@@ -52,3 +52,4 @@ one={n} kommentar; other={n} kommentarer
 Fællesskabet kræver JavaScript i din browser. | Skriv med os | Har du en hel artikel i tankerne? Skriv den her, så vises den med det samme under dit navn.
 Intet svar endnu | Hvad viser fotoet? | Hvem tog det? | Foto
 Sig til, når nogen svarer | Færdig. Denne enhed siger til. | Hold op med at sige til på denne enhed | Din browser blokerer notifikationer fra aflaak.tv. Tillad dem i dens indstillinger for dette websted, og tryk igen. | På en iPhone eller iPad skal du først føje AFLAAK til hjemmeskærmen: Tryk på Del og derefter på Føj til hjemmeskærm. Åbn det derfra, og tryk på knappen i indstillingerne.
+Alle kan læse med. For at skrive, kommentere eller dele billeder skal du have en konto, og den er gratis. | Venter på gennemgang | Tak. Dit opslag venter på, at teamet læser det. | Tak. Din kommentar venter på, at teamet læser den. | Nye konti er ikke åbne endnu. | Der er åbnet for mange konti fra dette netværk i dag.

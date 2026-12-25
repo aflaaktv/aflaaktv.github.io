@@ -52,3 +52,4 @@ one={n} hozzászólás; other={n} hozzászólás
 A közösséghez JavaScript kell a böngésződben. | Írj velünk | Egy egész cikk jár a fejedben? Írd meg itt, és azonnal megjelenik a neved alatt.
 Még nincs válasz | Mi látható a fotón? | Ki készítette? | Fotó
 Szólj, ha valaki válaszol | Kész. Ez az eszköz szólni fog. | Ne szólj többet ezen az eszközön | A böngésződ letiltja az aflaak.tv értesítéseit. Engedélyezd őket a beállításaiban ennél a webhelynél, majd nyomd meg újra. | iPhone-on vagy iPaden előbb add hozzá az AFLAAK-ot a főképernyőhöz: koppints a Megosztás, majd a Főképernyőhöz adás gombra. Nyisd meg onnan, és nyomd meg a gombot a beállításokban.
+Olvasni bárki tud. Az íráshoz, hozzászóláshoz és képek megosztásához fiók kell, és ez ingyenes. | Ellenőrzésre vár | Köszönjük. A bejegyzésed arra vár, hogy a csapat elolvassa. | Köszönjük. A hozzászólásod arra vár, hogy a csapat elolvassa. | Új fiókot még nem lehet nyitni. | Ma túl sok fiókot nyitottak erről a hálózatról.

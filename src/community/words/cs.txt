@@ -52,3 +52,4 @@ one={n} komentář; few={n} komentáře; many={n} komentáře; other={n} koment�
 Komunita potřebuje ve vašem prohlížeči JavaScript. | Pište s námi | Máte v hlavě celý článek? Napište ho sem a hned se zobrazí pod vaším jménem.
 Bez odpovědi | Co je na fotce? | Kdo ji vyfotil? | Foto
 Dejte mi vědět, když někdo odpoví | Hotovo. Toto zařízení vám dá vědět. | Na tomto zařízení mi už nedávejte vědět | Váš prohlížeč blokuje oznámení z aflaak.tv. Povolte je v jeho nastavení pro tento web a stiskněte znovu. | Na iPhonu nebo iPadu nejdřív přidejte AFLAAK na plochu: klepněte na Sdílet a pak na Přidat na plochu. Otevřete ho odtamtud a stiskněte tlačítko v nastavení.
+Čtení je otevřené všem. Ke psaní, komentování a sdílení fotografií potřebujete účet a ten je zdarma. | Čeká na kontrolu | Děkujeme. Váš příspěvek čeká, až si ho tým přečte. | Děkujeme. Váš komentář čeká, až si ho tým přečte. | Nové účty zatím nejsou otevřené. | Z této sítě bylo dnes otevřeno příliš mnoho účtů.

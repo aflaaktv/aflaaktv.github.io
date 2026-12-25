@@ -52,3 +52,4 @@ one={n} athugasemd; other={n} athugasemdir
 Samfélagið þarf JavaScript í vafranum þínum. | Skrifaðu með okkur | Ertu með heila grein í huga? Skrifaðu hana hér og hún birtist strax undir þínu nafni.
 Ekkert svar enn | Hvað sést á myndinni? | Hver tók hana? | Mynd
 Láttu mig vita þegar einhver svarar | Búið. Þetta tæki lætur þig vita. | Hætta að láta mig vita í þessu tæki | Vafrinn þinn lokar á tilkynningar frá aflaak.tv. Leyfðu þær í stillingum hans fyrir þennan vef og ýttu aftur. | Í iPhone eða iPad skaltu fyrst bæta AFLAAK við heimaskjáinn: ýttu á Deila og svo á Bæta á heimaskjá. Opnaðu þaðan og ýttu á hnappinn í stillingunum.
+Allir geta lesið. Til að skrifa, gera athugasemd eða deila myndum þarftu aðgang og hann er ókeypis. | Bíður yfirferðar | Takk. Færslan þín bíður þess að teymið lesi hana. | Takk. Athugasemdin þín bíður þess að teymið lesi hana. | Ekki er enn opið fyrir nýja aðganga. | Of margir aðgangar voru stofnaðir af þessu neti í dag.

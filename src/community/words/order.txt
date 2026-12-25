@@ -52,3 +52,4 @@ count
 noscript writeH writeSay
 tabs.open photoAlt photoBy photoCredit
 tellMe tellOn tellOff tellNo tellPhone
+joinSay held heldPost heldComment e.signups_closed e.too_many

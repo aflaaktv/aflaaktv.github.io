@@ -52,3 +52,4 @@ one={n} kommentar; other={n} kommentarer
 Communityn behöver JavaScript i din webbläsare. | Skriv med oss | Har du en hel artikel i tankarna? Skriv den här, så visas den direkt under ditt namn.
 Inga svar än | Vad visar fotot? | Vem tog det? | Foto
 Säg till när någon svarar | Klart. Den här enheten säger till. | Sluta säga till på den här enheten | Din webbläsare blockerar aviseringar från aflaak.tv. Tillåt dem i inställningarna för den här sidan och tryck igen. | På en iPhone eller iPad lägger du först till AFLAAK på hemskärmen: tryck på Dela och sedan på Lägg till på hemskärmen. Öppna därifrån och tryck på knappen i inställningarna.
+Läsa kan alla. För att skriva, kommentera eller dela foton behöver du ett konto, och det är gratis. | Väntar på granskning | Tack. Ditt inlägg väntar på att teamet ska läsa det. | Tack. Din kommentar väntar på att teamet ska läsa den. | Nya konton är inte öppna än. | För många konton har öppnats från det här nätverket i dag.

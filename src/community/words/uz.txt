@@ -52,3 +52,4 @@ one={n} izoh; other={n} izoh
 Hamjamiyat uchun brauzeringizda JavaScript kerak. | Biz bilan yozing | Butun bir maqola yozmoqchimisiz? Shu yerga yozing, u darhol ismingiz bilan chiqadi.
 Javobsiz | Suratda nima ko‘rinadi? | Uni kim olgan? | Surat
 Kimdir javob bersa, menga xabar bering | Tayyor. Bu qurilma sizga xabar beradi. | Bu qurilmada boshqa xabar bermang | Brauzeringiz aflaak.tv bildirishnomalarini to‘smoqda. Uning sozlamalarida shu sayt uchun ruxsat bering va yana bosing. | iPhone yoki iPad’da avval AFLAAKni bosh ekranga qo‘shing: Ulashish, so‘ng Bosh ekranga qo‘shishni bosing. Uni o‘sha yerdan oching va sozlamalardagi tugmani bosing.
+O‘qish hamma uchun ochiq. Yozish, izoh qoldirish yoki surat ulashish uchun hisob kerak, u esa bepul. | Ko‘rib chiqilishini kutmoqda | Rahmat. Postingiz jamoa o‘qishini kutmoqda. | Rahmat. Izohingiz jamoa o‘qishini kutmoqda. | Yangi hisoblar hali ochilmayapti. | Bugun bu tarmoqdan juda ko‘p hisob ochildi.

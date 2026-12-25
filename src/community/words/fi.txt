@@ -52,3 +52,4 @@ one={n} kommentti; other={n} kommenttia
 Yhteisö tarvitsee selaimessasi JavaScriptin. | Kirjoita kanssamme | Onko mielessäsi kokonainen artikkeli? Kirjoita se tähän, niin se näkyy heti omalla nimelläsi.
 Vailla vastausta | Mitä kuvassa näkyy? | Kuka sen otti? | Kuva
 Kerro, kun joku vastaa | Valmista. Tämä laite kertoo sinulle. | Lopeta kertominen tällä laitteella | Selaimesi estää aflaak.tv:n ilmoitukset. Salli ne sen asetuksissa tälle sivustolle ja paina uudelleen. | Lisää AFLAAK iPhonessa tai iPadissa ensin Koti-valikkoon: napauta Jaa ja sitten Lisää Koti-valikkoon. Avaa se sieltä ja paina painiketta asetuksissa.
+Lukeminen on avointa kaikille. Kirjoittamiseen, kommentointiin ja kuvien jakamiseen tarvitset tilin, ja se on maksuton. | Odottaa tarkistusta | Kiitos. Julkaisusi odottaa, että tiimi lukee sen. | Kiitos. Kommenttisi odottaa, että tiimi lukee sen. | Uusia tilejä ei voi vielä avata. | Tästä verkosta on tänään avattu liian monta tiliä.

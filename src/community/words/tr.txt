@@ -52,3 +52,4 @@ one={n} yorum; other={n} yorum
 Topluluk için tarayıcında JavaScript gerekir. | Bizimle yaz | Aklında bütün bir makale mi var? Buraya yaz, hemen senin adınla görünsün.
 Yanıtsız | Fotoğrafta ne görülüyor? | Kim çekti? | Fotoğraf
 Biri yanıtlayınca bana haber ver | Tamam. Bu cihaz sana haber verecek. | Bu cihazda artık haber verme | Tarayıcın aflaak.tv bildirimlerini engelliyor. Ayarlarından bu site için izin ver, sonra yeniden bas. | iPhone veya iPad’de önce AFLAAK’ı ana ekrana ekle: Paylaş’a, sonra Ana Ekrana Ekle’ye dokun. Oradan aç ve ayarlardaki düğmeye bas.
+Okumak herkese açık. Yazmak, yorum yapmak veya fotoğraf paylaşmak için bir hesap gerekir ve ücretsizdir. | İnceleme bekliyor | Teşekkürler. Gönderin, ekibin okumasını bekliyor. | Teşekkürler. Yorumun, ekibin okumasını bekliyor. | Yeni hesaplar henüz açılmıyor. | Bugün bu ağdan çok fazla hesap açıldı.

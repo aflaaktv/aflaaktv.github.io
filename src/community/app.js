@@ -37,7 +37,7 @@ export async function start(api) {
   // The opening photo follows the topic.
   const looks = JSON.parse($('#looks').textContent);
   function look(k, title, dek) { const v = looks[k] ?? looks.home, i = $('.ph', hero); if (i.dataset.n !== v.name) { i.dataset.n = v.name; i.srcset = v.srcset; i.src = v.src; i.style.objectPosition = v.at; } document.documentElement.style.setProperty('--c', v.c); hero.style.setProperty('--c', v.c); $('h1', hero).textContent = title; $('.dek', hero).textContent = dek; }
-  const at1 = (page) => (page.startsWith('guess/') ? `${rootOf()}/guess/#${+page.slice(6)}` : `${page.startsWith('films/') ? rootOf() : full()}/${page}/#comments`); // the page a comment stands under
+  const at1 = (page) => (page.startsWith('guess/') ? `${rootOf()}/guess/#${+page.slice(6)}` : `${rootOf()}/${page}/#comments`); // the page a comment stands under
   // A post whose question belongs to a film: times written there open the film.
   const films = JSON.parse($('#films')?.textContent || '{}'), pw = JSON.parse($('#pw')?.textContent || 'null'), filmAt = (p) => filmOf(films[p.poll?.page]);
   const heroOff = (off) => document.body.classList.toggle('inner', off);

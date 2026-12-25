@@ -1,9 +1,8 @@
 ---
-// An invitation to suggest a topic for a coming film (src/community/ideas.js). The community speaks Arabic and English.
+// An invitation to suggest a topic for a coming film (src/community/ideas.js).
 import { ui } from '../data/ui.js';
-import { full } from '../lib/content.js';
 import { href } from '../data/langs.js';
 import { community } from '../community/config.js';
-const { lang } = Astro.props, own = full.includes(lang) ? lang : 'en';
+const { lang } = Astro.props;
 ---
-{community.open && <p class="acts suggest"><a class="btn" href={href(own, 'community/') + '#/ideas'} hreflang={own}>{ui[lang].topicFor}</a></p>}
+{community.open && <p class="acts suggest"><a class="btn" href={href(lang, 'community/') + '#/ideas'}>{ui[lang].topicFor}</a></p>}
