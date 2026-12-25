@@ -1,0 +1,10 @@
+---
+// The object of the day on the home page: the photo and the way into the game (guess/).
+import { guess } from '../data/guess.js';
+import { href } from '../data/langs.js';
+import { pieces } from '../../content/guess/pieces.js';
+import '../styles/guess.css';
+const { lang } = Astro.props, t = guess[lang], to = href(lang, 'guess/');
+---
+<section class="gz-door" data-list={JSON.stringify(pieces.map(({ id, w, h, col }) => [id, w, h, col]))}><a class="gz-im" href={to} tabindex="-1"><img alt={t.alt} width="620" height="620" loading="lazy" decoding="async" /></a><div><h2>{t.title}</h2><p>{t.dek}</p><p class="acts"><a class="btn go" href={to}>{t.play}</a></p></div></section>
+<script>import '../scripts/guessdoor.js';</script>
