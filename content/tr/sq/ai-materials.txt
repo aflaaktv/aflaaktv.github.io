@@ -1,0 +1,60 @@
+# ddd4cb295f
+T IA parashikoi miliona materiale. A mund t’i bëjmë?
+D Një kompjuter mund të propozojë një kristal për pak sekonda. Prova e vërtetë fillon kur ai duhet të bëhet pluhur në një enë.
+C IA parashikoi 2,2 milionë struktura të reja kristalore | Ky është rezultati i botuar i artikullit në Nature, dhe të dhënat janë publike.
+C Çdo kristal që parashikoi IA mund të bëhet | Qëndrueshmëria e llogaritur nuk është recetë. Vetëm një pjesë e vogël është bërë.
+C Një laborator me robotë bëri 41 materiale të reja për 17 ditë | Ky është numri i artikullit të parë. Pas korrigjimit janë 36 nga 57 objektiva, të reja për sistemin, por jo gjithmonë për shkencën.
+C IA mund të projektojë një material me një veti të zgjedhur | Kjo u tregua në laborator për një material, brenda 20% të objektivit.
+F Kishim shkruar se GNoME mësoi nga 48.000 kristale të qëndrueshme. Ky është numri që njihej para tij; sistemi mësoi nga një bazë më e madhe të dhënash për materialet.
+===
+Çdo hap i madh i teknologjisë ka pritur një material: bronzin, çelikun, silicin, përbërjet e litiumit në një bateri. Gjetja e të rejave dikur ishte e ngadaltë, çështje provash, gabimesh dhe fati. Në nëntor 2023 në Nature dolën krah për krah dy artikuj që lanë të kuptohej se kërkimi mund të përshpejtohej shumë. Ky artikull e ndjek atë premtim nga një listë në kompjuter te një pluhur në enë dhe tregon çfarë mbeti prej tij pasi e kontrolluan të tjerët.
+
+## Pse një material kërkon kaq shumë kohë
+
+Bateria në telefonin tënd është një nga historitë e suksesit, dhe prapëseprapë deshi dy dekada. Stanley Whittingham ndërtoi në vitet 1970 një bateri litiumi që punonte, por ishte tepër shpërthyese për t’u shitur. Në vitin 1980 John Goodenough tregoi se një oksid kobalti mund të jepte rreth katër volt. Në vitin 1985 Akira Yoshino bëri versionin e parë të përshtatshëm për treg, dhe bateri të tilla arritën në dyqane në vitin 1991 [nobel]. Përbërja e duhur ishte vetëm një hap. Duhej gjetur, bërë, zbutur, prodhuar në sasi të mëdha dhe paguar.
+
+Një kompjuter nuk i bën dot shumicën e këtyre. Ajo që mund të bëjë është të sugjerojë ku duhet kërkuar.
+
+## Lista
+
+Para punës së Google DeepMind njiheshin rreth 48.000 kristale të qëndrueshme sipas llogaritjeve. Sistemi i saj, GNoME, u nis nga një bazë publike të dhënash për materialet dhe pastaj e mësoi vetveten me raunde: propozo struktura, kontrolloji me ekuacionet e fizikës kuantike, mëso nga gabimet, propozo përsëri. Përfundoi me 2,2 milionë struktura që dukeshin më të qëndrueshme se ato që njiheshin më parë. Rreth 380.000 prej tyre formojnë listën përfundimtare të më të qëndrueshmeve [gnome].
+
+Mes tyre janë rreth 52.000 kristale me shtresa, një familje ku hyjnë grafiti dhe të afërmit e tij. Laboratorë të tjerë kishin bërë në mënyrë të pavarur 736 prej këtyre strukturave [gnome] [deepmind]. Kjo është shenjë e mirë për metodën. Është edhe një pjesë e vogël e së tërës.
+
+Fjala «i qëndrueshëm» këtu kërkon kujdes. Do të thotë se, sipas një llogaritjeje, kristali nuk duhet të shpërbëhet në diçka tjetër në zeron absolute. Nuk thotë si të gatuhet, a mbijeton në ajër apo a hyn në punë për diçka.
+
+## Çfarë gjetën kimistët në listë
+
+Në vitin 2024 dy kimistë me përvojë të materialeve, Anthony Cheetham dhe Ram Seshadri, e shqyrtuan listën e botuar dhe lexuan me kujdes një mostër prej 250 zërash. Më shumë se 18.000 zëra përmbajnë promet, aktin ose protaktin, elemente radioaktive aq të rralla sa askush nuk do të ndërtonte gjë me to. Të tjerë vendosin dy metale të ngjashme në një rregull të pastër, aty ku natyra do t’i përziente rastësisht. Ende nuk kishin gjetur ndonjë përbërje vërtet të re, dhe meqë për asnjë zë nuk ishte treguar ndonjë përdorim, parapëlqenin të flisnin për përbërje të propozuara e jo për materiale [cheetham].
+
+Ata nuk e hodhën poshtë metodën. I quajtën të besueshme përbërjet e propozuara dhe kërkuan që në të të futej më shumë njohuri kimie [cheetham].
+
+## Të kërkosh një veti
+
+GNoME filtron. MatterGen, i Microsoft-it, fillon nga ana tjetër: përshkruaj vetinë që do dhe ai vizaton një strukturë që i përshtatet. Mësoi nga rreth 608.000 materiale të qëndrueshme. Fillon me atome të shpërndara rastësisht dhe i zhvendos, hap pas hapi, drejt një kristali [msr].
+
+Një projekt u bë në një laborator në Shenzhen. Modelit i ishte kërkuar një material që i reziston shtypjes me një vlerë prej 200 gigapaskalësh. Vlera e matur ishte 169, brenda 20 përqind të objektivit [mattergen] [msr]. Në mostrën e vërtetë atomet e tantalit dhe të kromit kishin ndërruar vendet rastësisht, gjë që projekti nuk e tregonte [msr].
+
+Kjo përzierje ka rëndësi. Në vitin 2026 një artikull në Materials Horizons argumentoi se modeli «parashikon përbërje nga të dhënat e stërvitjes», siç thotë titulli i tij [juelsholt]. Nëse është kështu, prova tregon se modeli mund të gjejë një material të përshtatshëm. Nuk tregon se e shpiku. Sidoqoftë, një mostër është fillim dhe jo statistikë.
+
+## Laboratori me robotë dhe korrigjimi i tij
+
+Në Berkeley, A-Lab i la programin dhe robotët të punonin bashkë për 17 ditë. Programi kishte mësuar nga më shumë se 30.000 receta të botuara. Ai zgjidhte pluhurat, robotët i përzienin dhe i çonin në furra, rrezet X tregonin çfarë ishte formuar, dhe kur një recetë dështonte programi propozonte një tjetër [alab]. Artikulli i parë numëroi 41 përbërje të reja nga 58 përpjekje.
+
+Kimistë të tjerë i lexuan përsëri figurat e rrezeve X. Në mars 2024 një grup nga Princeton-i dhe Londra arriti në përfundimin se asnjë prej produkteve nuk ishte i ri. Rreth dy të tretat, shkruan ata, ishin ndoshta përbërje të njohura ku metalet janë përzier rastësisht [leeman].
+
+Pastaj autorët i kaluan një nga një me dorë të gjitha figurat. Korrigjimi i tyre, i botuar në janar 2026, thotë se 36 nga 40 sukseset e njoftuara qëndruan, se katër nuk mund të konfirmoheshin vetëm me rreze X, dhe se një tjetër kishte qenë gabimisht në të dhënat e stërvitjes. Ata sqaruan gjithashtu se «i ri» do të thoshte i ri për sistemin, jo gjithmonë i ri për shkencën [correction]. Shifra e korrigjuar është 36 nga 57 [alab].
+
+Mendojmë se kjo është pjesa më e mirë e historisë. Pohimi u zvogëlua, në publik, sepse njerëzit e kontrolluan.
+
+## Një pohim më i vogël që qëndroi
+
+Një lloj më i qetë parashikimi bën një pyetje të ngushtë dhe pastaj e vë në provë. Një ekip i drejtuar nga Cornell-i ndërtoi një model nga të dhënat e më shumë se 4.000 superpërcjellësve, materiale që e përcjellin elektricitetin pa humbje kur janë mjaft të ftohta. Ai mësoi të vlerësojë në çfarë temperature zhduket humbja. Për një përbërje platini, plumbi dhe bismuti tha 2,93 gradë mbi zeron absolute. Kolegët e tyre në Princeton e bënë dhe matën 2,98 [lesser].
+
+Askush nuk do të shtrojë rrjetin e një qyteti me të, sepse duhet mbajtur më e ftohtë se minus 270 gradë Celsius. Por numri ishte afër, modeli tregoi cilën shenjë kishte përdorur, dhe kristali ishte i vërtetë. Kështu duket një parashikim i kontrolluar.
+
+## Çfarë të presim
+
+Mes një parashikimi dhe një produkti qëndrojnë sinteza, prodhimi në sasi të mëdha, kostoja dhe siguria. Për baterinë e litiumit ajo rrugë zgjati nga vitet 1970 deri në 1991, dhe shumë materiale nuk arrijnë kurrë në fund të saj.
+
+Ajo që ka ndryshuar është fillimi i radhës. Shkencëtarët tani mund të nisen nga një listë e gjatë hamendësimesh të mira, dhe robotët mund t’i provojnë disa prej tyre ditë e natë. Pjesa e ngadaltë ka kaluar nga gjetja e kandidatëve te bërja e tyre, dhe te leximi i ndershëm i asaj që doli nga furra. Cili do të përfundojë në telefonin tënd, ende nuk e di askush.

@@ -1,0 +1,60 @@
+# ddd4cb295f
+T La IA va predir milions de materials. Els podem fabricar?
+D Un ordinador pot proposar un cristall en segons. La prova de debò comença quan cal convertir-lo en una pols dins d’un plat.
+C La IA va predir 2,2 milions d’estructures cristal·lines noves | És el resultat publicat a l’article de Nature, i les dades són públiques.
+C Tots els cristalls que la IA va predir es poden fabricar | L’estabilitat calculada no és una recepta. Només se n’ha fabricat una petita part.
+C Un laboratori de robots va fabricar 41 materials nous en 17 dies | És el recompte del primer article. Després de la correcció són 36 de 57 objectius, nous per al sistema i no sempre per a la ciència.
+C La IA pot dissenyar un material amb una propietat triada | Es va demostrar al laboratori amb un material, a menys d’un 20% de l’objectiu.
+F Havíem escrit que GNoME va aprendre de 48.000 cristalls estables. Aquest és el nombre que es coneixia abans; el sistema va aprendre d’una base de dades de materials més gran.
+===
+Cada salt de la tecnologia ha hagut d’esperar un material: el bronze, l’acer, el silici, els compostos de liti d’una bateria. Trobar-ne de nous era lent, qüestió de proves, errors i sort. El novembre del 2023 van aparèixer a Nature dos articles l’un al costat de l’altre que suggerien que la recerca es podia accelerar molt. Aquest article segueix aquella promesa des d’una llista en un ordinador fins a una pols en un plat, i diu què en va quedar quan altres ho van comprovar.
+
+## Per què un material triga tant
+
+La bateria del teu telèfon és una de les històries d’èxit, i tot i així va costar dues dècades. Stanley Whittingham va construir als anys setanta una bateria de liti que funcionava, però era massa explosiva per vendre-la. El 1980 John Goodenough va demostrar que un òxid de cobalt podia donar uns quatre volts. El 1985 Akira Yoshino va fer la primera versió apta per al mercat, i aquestes bateries van arribar a les botigues el 1991 [nobel]. El compost adequat només n’era un pas. Calia trobar-lo, fabricar-lo, domar-lo, produir-lo a gran escala i pagar-lo.
+
+Un ordinador no pot fer la major part d’això. El que pot fer és suggerir on cal buscar.
+
+## La llista
+
+Abans del treball de Google DeepMind es coneixien uns 48.000 cristalls estables segons els càlculs. El seu sistema, GNoME, va partir d’una base de dades pública de materials i després es va ensenyar a si mateix per rondes: proposar estructures, comprovar-les amb les equacions de la física quàntica, aprendre dels errors i tornar a proposar. Va acabar amb 2,2 milions d’estructures que semblaven més estables que el que es coneixia fins llavors. Unes 380.000 formen la llista final de les més estables [gnome].
+
+Entre elles hi ha uns 52.000 cristalls laminars, una família que inclou el grafit i els seus parents. Altres laboratoris havien fabricat 736 d’aquestes estructures de manera independent [gnome] [deepmind]. És un bon senyal per al mètode. També és una petita part del conjunt.
+
+La paraula «estable» demana cura. Vol dir que, segons un càlcul, un cristall no s’hauria de descompondre en una altra cosa al zero absolut. No diu com cuinar-lo, si sobreviu a l’aire ni si serveix per a res.
+
+## Què van trobar els químics a la llista
+
+El 2024 dos químics de materials experimentats, Anthony Cheetham i Ram Seshadri, van repassar la llista publicada i van llegir amb atenció una mostra de 250 entrades. Més de 18.000 entrades contenen prometi, actini o protoactini, elements radioactius tan escassos que ningú no en faria res. D’altres posen dos metalls semblants en un patró endreçat allà on la natura els barrejaria a l’atzar. Encara no hi havien trobat cap compost que fos sorprenentment nou, i com que no s’havia demostrat cap ús per a cap entrada, preferien parlar de compostos proposats i no de materials [cheetham].
+
+No van rebutjar el mètode. Van dir que les composicions proposades eren creïbles, i van demanar que s’hi incorporés més coneixement de química [cheetham].
+
+## Demanar una propietat
+
+GNoME filtra. MatterGen, de Microsoft, comença per l’altre extrem: descrius la propietat que vols i dibuixa una estructura que hi encaixi. Va aprendre d’uns 608.000 materials estables. Comença amb àtoms escampats a l’atzar i els mou, pas a pas, fins a formar un cristall [msr].
+
+Un dels dissenys es va fabricar en un laboratori de Shenzhen. S’havia demanat al model un material que resistís la compressió amb un valor de 200 gigapascals. El valor mesurat va ser 169, a menys d’un 20 per cent de l’objectiu [mattergen] [msr]. En la mostra real, els àtoms de tàntal i de crom s’havien intercanviat el lloc a l’atzar, cosa que el disseny no mostrava [msr].
+
+Aquesta barreja és important. El 2026 un article a Materials Horizons va defensar que el model «prediu compostos del conjunt de dades d’entrenament», com diu el títol [juelsholt]. Si és així, la prova demostra que el model pot trobar un material adequat. No demostra que l’hagi inventat. Sigui com sigui, una mostra és un començament i no una estadística.
+
+## El laboratori de robots i la seva correcció
+
+A Berkeley, l’A-Lab va deixar que programes i robots treballessin junts durant 17 dies. El programa havia après de més de 30.000 receptes publicades. Triava les pólvores, els robots les barrejaven i les portaven als forns, els raigs X mostraven què s’havia format i, quan una recepta fallava, el programa en proposava una altra [alab]. El primer article va comptar 41 compostos nous en 58 intents.
+
+Altres químics van tornar a llegir els patrons de raigs X. El març del 2024 un grup de Princeton i Londres va concloure que cap dels productes no era nou. Uns dos terços, van escriure, eren probablement compostos coneguts en què els metalls estan barrejats a l’atzar [leeman].
+
+Llavors els autors van repassar tots els patrons a mà. La seva correcció, publicada el gener del 2026, diu que 36 dels 40 èxits anunciats es van mantenir, que quatre no es podien confirmar només amb raigs X i que un altre era a les dades d’entrenament per error. També van deixar clar que «nou» volia dir nou per al sistema, no sempre nou per a la ciència [correction]. La xifra corregida és 36 de 57 [alab].
+
+Creiem que aquesta és la millor part de la història. L’afirmació es va encongir, en públic, perquè hi va haver gent que ho va comprovar.
+
+## Una afirmació més petita que va aguantar
+
+Hi ha una mena de predicció més discreta que fa una sola pregunta concreta i després la posa a prova. Un equip dirigit des de Cornell va construir un model a partir dels registres de més de 4.000 superconductors, materials que condueixen l’electricitat sense pèrdues quan són prou freds. Va aprendre a estimar a quina temperatura desapareix la pèrdua. Per a un compost de platí, plom i bismut va dir 2,93 graus per sobre del zero absolut. Els seus col·legues de Princeton el van fabricar i van mesurar 2,98 [lesser].
+
+Ningú no farà la instal·lació elèctrica d’una ciutat amb ell, perquè s’ha de mantenir a menys de 270 graus Celsius sota zero. Però el nombre s’hi va acostar, el model va mostrar quina pista havia fet servir i el cristall era real. Així és una predicció comprovada.
+
+## Què en podem esperar
+
+Entre una predicció i un producte hi ha la síntesi, l’escala, el cost i la seguretat. Per a la bateria de liti aquell camí va anar dels anys setanta fins al 1991, i molts materials no n’arriben mai al final.
+
+El que ha canviat és el principi de la cua. Ara els científics poden començar amb una llarga llista de bones suposicions, i els robots en poden provar algunes nit i dia. La part lenta ha passat de trobar candidats a fabricar-los, i a llegir amb honestedat el que ha sortit del forn. Quin acabarà al teu telèfon, encara no ho sap ningú.

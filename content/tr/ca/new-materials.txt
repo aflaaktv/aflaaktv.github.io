@@ -1,0 +1,15 @@
+# 84021078be
+T Què vol dir «2,2 milions de materials nous»?
+D El titular és cert, i és fàcil llegir-lo malament. Això és el que compta el nombre.
+C La IA va fabricar 2,2 milions de materials nous | Va predir estructures. Fabricar-les és un pas a part.
+C La IA va fer 800 anys de descobriment de materials de cop | És la comparació de la mateixa DeepMind i depèn de com es compti.
+===
+El novembre del 2023 un article a Nature va descriure GNoME, una IA entrenada per Google DeepMind. Va trobar 2,2 milions d’estructures cristal·lines que, segons els càlculs de la física, són més estables que les combinacions conegudes dels mateixos elements [gnome]. DeepMind ho va comparar amb gairebé 800 anys de coneixement al ritme anterior [deepmind].
+
+## Què compta el nombre
+
+Compta prediccions. La part més prometedora és una llista d’unes 380.000. Per a 736 de les estructures estables hi ha una prova independent, perquè els laboratoris les havien fabricat [gnome].
+
+## Què no compta
+
+No compta bateries noves ni xips més ràpids. Un cristall estable pot ser fràgil, verinós, massa car o simplement avorrit. Alguns químics també s’han preguntat quantes entrades són realment noves i útils. La llista és un mapa de llocs que val la pena visitar. La major part del viatge encara és per fer.

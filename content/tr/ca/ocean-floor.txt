@@ -1,0 +1,56 @@
+# 8ee706e146
+T Què hi ha al fons oceànic sense cartografiar?
+D Més de dos terços del fons marí no s’han mesurat mai en detall. El que n’hem vist amb els nostres ulls cabria en un petit estat dels Estats Units.
+C El 71% del fons marí encara no està cartografiat | Seabed 2030 va situar la part cartografiada en el 28,7% l’abril del 2026.
+C Hem vist al voltant del 0,001% del fons del mar profund | És una estimació a partir d’immersions registrades. Algunes immersions no es van fer mai públiques.
+C Els nòduls del fons marí produeixen oxigen a les fosques | Els instruments van registrar un augment. Articles posteriors en discuteixen la causa, i la revista estudia objeccions a la investigació.
+C Un assaig miner del 1979 encara es veu al fons del mar | Els científics hi van tornar el 2023 i van trobar els rastres a uns 4.700 metres.
+F L’enllaç a l’estudi de Katy Croff Bell i col·legues portava al comunicat de premsa. Ara porta a l’estudi mateix.
+===
+Sovint sentim que la Lluna està més ben cartografiada que el fons del mar. És cert en un sentit precís. La llum i el radar travessen l’espai buit, però a l’aigua de mar s’esvaeixen, en el millor dels casos, en desenes de metres [mayer]. Per cartografiar les profunditats, un vaixell hi ha de navegar per sobre i enviar-hi so. Aquest article baixa per esglaons: què s’ha mesurat, què s’estima, què s’ha vist i què encara no ha resolt ningú.
+
+## Dibuixar un fons que no es veu
+
+Un vaixell de prospecció modern emet un ventall de feixos de so i cronometra cada eco [noaamap]. Com més profunda és l’aigua, més ampla és la zona que cobreix un feix. Per això Seabed 2030, el projecte que aplega les cartes del món, demana menys detall a mesura que l’aigua s’enfondeix: quadrats de 100 metres d’amplada en aigües més somes i de 800 metres a les fosses més profundes [mayer]. Un quadrat es considera cartografiat tan bon punt hi cau un sol sondeig.
+
+Amb aquesta mesura, l’abril del 2026 hi havia cartografiat el 28,7 per cent del fons marí del món, després d’un any que hi va afegir gairebé cinc milions de quilòmetres quadrats [iho]. En queda el 71,3 per cent. La part cartografiada fa uns 104 milions de quilòmetres quadrats, més de dos terços de la superfície de tota la terra ferma [iho].
+
+La resta és feina lenta. El 2018 els científics del projecte van calcular que un sol vaixell necessitaria uns 350 anys per acabar les aigües de més de 200 metres de fondària, i uns 620 més per als mars soms [mayer]. Per això compten amb molts vaixells alhora, i amb sondejos que empreses i organismes ja tenen però no han compartit mai.
+
+## Què poden notar els satèl·lits
+
+Sense cartografiar no vol dir desconegut. Una muntanya submarina té massa de més. La seva gravetat atrau l’aigua i aixeca molt lleugerament la superfície del mar que té a sobre, i els satèl·lits poden mesurar aquest bony [swot]. El satèl·lit nord-americà i francès SWOT, llançat el desembre del 2022, ho fa tan bé que un any de les seves dades mostra més detall que trenta anys de mesuraments anteriors [yu]. El nombre de muntanyes submarines conegudes podria passar de 44.000 a 100.000 [swot].
+
+Continua sent una imatge borrosa, amb una resolució d’uns vuit quilòmetres [yu]. La recerca de l’avió perdut MH370 mostra què vol dir borrosa. Els vaixells van cartografiar uns 279.000 quilòmetres quadrats de l’oceà Índic entre el 2014 i el 2016. Als mapes anteriors de la zona, un punt representava més de cinc quilòmetres quadrats. Els vaixells podien distingir formes de la mida d’un camp de futbol. Van cartografiar un vessant submarí que baixa més de cinc quilòmetres, i més de 150 muntanyes submarines i turons més petits [mh370].
+
+Els buits poden fer mal a la gent. El 2005 el submarí nord-americà San Francisco va xocar contra una muntanya submarina que no era a les seves cartes [noaamap].
+
+## Cartografiat no és vist
+
+Una carta dona la forma d’un lloc, no el que hi viu. Per a això algú hi ha de mirar, amb una càmera o per una finestra. El 2025 un equip dirigit per Katy Croff Bell va aplegar 43.681 registres d’immersions profundes fetes des del 1958. Juntes cobreixen com a màxim 3.823 quilòmetres quadrats, al voltant del 0,001 per cent del fons del mar profund [bell]. Els autors ho comparen amb Rhode Island, l’estat més petit dels Estats Units.
+
+La mostra també està descompensada. Cinc països van fer el 97 per cent de les immersions, i els canyons i els vessants es van visitar molt més sovint que les grans planes [bell]. Algunes empreses i governs es guarden les seves immersions, de manera que el nombre real és més alt. Encara que fos deu vegades més alt, continuaria sent només d’un 0,01 per cent [bellnews].
+
+Una mirada pot canviar una ciència. El febrer del 1977 uns geòlegs van baixar una càmera fins a uns 2.500 metres prop de les illes Galápagos per buscar fonts tèbies. No hi havia cap biòleg a bord, perquè ningú no s’imaginava que en caldria cap. Van trobar les fonts, i al voltant cloïsses, musclos, crancs i cucs tubulars que viuen de la química de l’aigua i no de la llum del sol [whoi].
+
+## La plana de pedres de metall
+
+Entre Hawaii i Mèxic hi ha la zona Clarion-Clipperton, uns sis milions de quilòmetres quadrats de plana profunda, bona part escampada de blocs foscos de roca rica en metalls anomenats nòduls. Hi ha empreses que els volen extreure. Els biòlegs que van reunir els registres el 2023 van comptar 5.578 menes d’animals de la zona, i van calcular que entre el 88 i el 92 per cent encara no tenien nom científic [rabone].
+
+Sabem una mica què deixaria la mineria. El 1979 una màquina de prova va recórrer la plana a uns 4.700 metres de fondària. Els científics hi van tornar el 2023. Els rastres encara hi eren. Els animals petits del fang havien tornat en gran part, i s’hi havien instal·lat algunes criatures unicel·lulars més grans. Els animals més grossos que viuen fixats en un lloc encara eren molt escassos [track].
+
+## L’enigma de l’oxigen
+
+El 2024 un equip va anunciar una cosa estranya de la mateixa zona. En cambres tancades posades al fons, en foscor total, l’oxigen hauria de baixar a poc a poc a mesura que els animals i els microbis el consumeixen. En lloc d’això va pujar, en algunes cambres fins a més del triple del nivell normal en dos dies. Els autors van mesurar fins a 0,95 volts entre punts de la superfície dels nòduls, i van proposar que les pedres potser actuen com piles i separen l’aigua de mar [dark].
+
+L’afirmació és discutida. Separar l’aigua de mar d’aquesta manera demana uns 1,6 volts, com diuen els mateixos autors [dark]. El desembre del 2025 un grup de crítics va argumentar que l’aire atrapat a les cambres podia explicar l’augment, i va fer notar que ningú no havia mesurat l’hidrogen que hauria d’aparèixer amb l’oxigen [downes]. El 2026 un altre article no va trobar cap relació entre els nòduls i l’oxigen, que també pujava en cambres sense nòduls [webber]. I des de l’abril del 2026 el primer estudi porta una nota de la seva revista: els editors estudien les objeccions que ha rebut, i en diran més quan hagin acabat [dark].
+
+Hi ha diners a totes dues bandes d’aquesta discussió. The Metals Company, que vol extreure els nòduls, va ser la principal finançadora del primer estudi [dark]. Diversos dels crítics hi treballen, com declaren ells mateixos [downes] [webber]. Els revisors de l’article del 2026 tampoc no es van posar d’acord: al setembre dos l’havien aprovat, un tenia reserves i dos no l’havien aprovat [webber]. Els instruments van registrar un augment. Si aquell oxigen el va fer el fons marí és una pregunta oberta.
+
+## Qui decideix
+
+La plana profunda és fora de les aigües de tots els països, de manera que les normes les fa l’Autoritat Internacional dels Fons Marins. El juliol del 2026 el seu consell va tornar a tancar una sessió sense adoptar les normes de la mineria, i va fixar les converses següents per al març del 2027 [isa].
+
+La resta de nosaltres depenem del fons marí més del que notem. Els cables que hi reposen porten més del 99 per cent de les dades que passen entre països, i es fan malbé entre 150 i 200 vegades l’any, sobretot per arts de pesca i àncores [itu]. Els avisos de tsunami i els estudis del clima també en necessiten la forma [noaamap].
+
+El que es pot dir amb seguretat és modest. Hem mesurat una mica més d’un quart del fons oceànic i no n’hem mirat gairebé res. Costa jutjar què val un lloc quan ningú no l’ha dibuixat.

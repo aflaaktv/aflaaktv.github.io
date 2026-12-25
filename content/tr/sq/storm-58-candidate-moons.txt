@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Tri hëna të mundshme kalojnë para një planeti të ri në Orion
+D Asnjë hënë nuk është konfirmuar ndonjëherë jashtë sistemit tonë diellor. Webb mund të ketë parë tri njëherësh, dhe vetë ekipi i tij kërkon durim.
+K Webb regjistroi katër ulje të vogla në dritën e STORM 58
+K Artikulli është botuar pas recensimit
+K Autorët nuk gjetën ndonjë defekt në instrument
+U A vijnë uljet nga hëna apo nga pluhuri
+U Masa e vërtetë e kandidateve
+U A lundron STORM 58 i lirë apo sillet rreth një ylli
+===
+Në mes të Mjegullnajës së Orionit lundron një objekt i quajtur STORM 58, rreth tetë herë më i rëndë se Jupiteri dhe afërsisht një milion vjeç. Teleskopi hapësinor James Webb e vëzhgoi rrethinën e tij për 36 orë dhe bëri rreth 2.000 figura infra të kuqe. Në atë kohë objekti u zbeh katër herë, fare pak [cfa].
+
+Andrew Vanderburg dhe kolegët e tij mendojnë se para tij mund të kenë kaluar hëna. Artikulli i tyre në The Astrophysical Journal Letters përshkruan tri kandidate, me orbita të mundshme nga më pak se një ditë deri në disa ditë [paper].
+
+## Të mëdha, por ndoshta jo të rënda
+
+Uljet lënë të kuptohet objekte disa herë më të gjera se Toka. Kjo nuk i bën gjigante. Në këtë moshë një botë e vogël mund të mbajë ende një pallto të fryrë hidrogjeni, ndaj masa e tyre mund të jetë afër asaj të Tokës [cfa]. Nëse janë të vërteta, STORM 58 mund t’i ngjajë Jupiterit në ditët e tij të para, kur po formoheshin katër hënat e tij të mëdha [paper].
+
+## Pse «kandidate» është fjala e duhur
+
+Astronomëve u pëlqen të shohin të paktën tri kalime të të njëjtit objekt. Kandidatja më e shpejtë ka dy. Dy të tjerat kanë nga një. Grumbuj pluhuri që kalojnë përpara mund ta imitojnë efektin, dhe pohime të mëparshme për hëna rreth planetëve të largët janë rrëzuar [cfa].
+
+Ekipi kaloi pesë muaj duke kërkuar një shpjegim tjetër dhe nuk e gjeti. Eric Agol, një astronom që nuk mori pjesë, thotë se duhen më shumë kalime [cfa]. Studiuesit po kërkojnë më shumë kohë me Webb-in. Nga gati 6.500 planetë të konfirmuar përtej sistemit diellor, asnjëri ende nuk ka një hënë të konfirmuar.

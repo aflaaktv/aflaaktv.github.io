@@ -1,0 +1,20 @@
+# 233c11715f
+T Per què l’uombat fa caca en cubs?
+D És l’únic animal que se sap que ho fa. El secret és a l’últim tram d’un budell elàstic.
+C Els uombats tenen l’anus quadrat | La forma es fa dins de l’intestí.
+C La rigidesa desigual del budell de l’uombat fa les arestes dels cubs | Dissecció, proves d’estirament i un model hi coincideixen.
+C Els excrements en forma de cub ajuden els uombats a marcar territori | És plausible i es repeteix sovint, però no s’ha comprovat bé.
+===
+L’uombat comú és un marsupial d’Austràlia rodanxó i dormilega que menja herba. Va deixant uns cubs marrons ben fets. El seu cos no té cap obertura quadrada, així que d’on surten les arestes?
+
+## Mira l’últim tram
+
+Un equip dirigit per Patricia Yang i David Hu va disseccionar uombats i va posar a prova les parets del budell. Els cubs es formen a l’últim 17 per cent de l’intestí. Al voltant de l’anell del budell, algunes zones són unes dues vegades més gruixudes i quatre vegades més rígides que la resta [yang].
+
+Les zones rígides estrenyen de pressa i les toves les segueixen a poc a poc. Repeteix-ho milers de vegades mentre el contingut s’asseca, i apareixen les arestes. Un model matemàtic d’un anell amb parts rígides i toves va donar el mateix resultat [yang].
+
+## El que encara és obert
+
+El model explica les arestes. Com es formen els extrems plans és menys clar. I per què cubs, al capdavall? Una idea habitual és que no rodolen de les roques on els uombats els deixen com a missatges. És una bona suposició que ningú no ha comprovat com cal.
+
+Una versió anterior del treball va guanyar el premi Ig Nobel de física del 2019, que es dona a recerques que primer fan riure i després fan pensar.

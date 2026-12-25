@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Com es van construir realment les piràmides?
+D Un diari de treball, un riu perdut i un munt de sorra mullada responen més part de la pregunta que cap tecnologia perduda. Una part encara és oberta.
+C Colles organitzades, allotjades i alimentades, van construir la Gran Piràmide | El diari de Merer i la ciutat dels treballadors de Gizeh mostren com s’organitzava la feina.
+C La pedra de la piràmide va arribar per aigua | El diari, el pol·len i els sondejos del sòl apunten a un braç del Nil a Gizeh.
+C La sorra mullada feia més fàcil estirar els trineus | La física s’ha mesurat. Una pintura d’una tomba mostra com s’hi aboca líquid.
+C Els blocs de la piràmide es van pujar amb rampes | Les rampes són l’únic mètode amb rastres físics. No se’n coneix el disseny exacte.
+C Hi ha un gran buit amagat dins la Gran Piràmide | Tres tècniques de muons coincideixen. No se’n coneix la funció.
+C Els satèl·lits van veure una xarxa amagada sota les piràmides | L’article es va retractar l’agost del 2026.
+C Els blocs de la piràmide es van abocar com formigó | Els geòlegs hi troben calcària natural, amb capes.
+C La Gran Piràmide era una central elèctrica | No ho avala cap cablatge, combustible, residu ni text.
+F A la llista de fonts, els assaigs d’especialistes constaven com a estudis. Ara tenen una etiqueta pròpia.
+===
+No se’n conserva cap plànol. Hi ha una cosa gairebé millor: el diari de treball d’un home que transportava pedra en vaixell fins a la Gran Piràmide. Al seu voltant s’han anat aplegant proves del fang del riu, de les parets de les pedreres i de la física de partícules. La pel·lícula les ordena en quatre nivells, de demostrat a sense fonament. Aquest és l’expedient.
+
+## Els homes que la van construir
+
+El 2013 un equip francès i egipci dirigit per Pierre Tallet va trobar papirs a Wadi al-Jarf, un port del mar Roig. Són els papirs escrits més antics que es coneixen. Un inspector anomenat Merer hi anota, mig dia per mig dia, com la seva colla portava calcària en vaixell de Tura a Gizeh, sota les ordres d’Ankhhaf, germanastre del rei [smith]. L’edició de Tallet calcula una colla d’uns 40 homes i data el diari l’any 26 del regnat de Kheops, l’últim que es coneix [merer].
+
+Al sud de l’Esfinx, l’equip de Mark Lehner ha excavat la ciutat on vivia aquesta gent: forns de pa, barracons i grans quantitats d’ossos de bou [smith]. Era una feina organitzada, amb allotjament i menjar.
+
+## El riu que ja no hi és
+
+Les piràmides són a la vora del desert, lluny del Nil d’avui. Dos estudis expliquen per què això no era un problema. El pol·len de la plana inundable de Gizeh mostra que un braç del riu es va mantenir alt durant els regnats de Kheops, Khefren i Micerí [sheisha]. El 2024 imatges de radar i sondejos del sòl van resseguir una llarga branca extingida, anomenada Ahramat, al peu de l’altiplà on hi ha la majoria de les piràmides, amb calçades que acaben a la seva riba [ahramat].
+
+## Moure la pedra
+
+Una pintura d’una tomba egípcia mostra un home que aboca líquid davant d’un trineu que porta una estàtua gegant. El 2014 uns físics d’Amsterdam van posar a prova la idea. Una mica d’aigua endureix la sorra i redueix molt la fricció. Massa aigua ho espatlla [sand].
+
+A la pedrera d’alabastre de Hatnub, els arqueòlegs van descobrir una rampa dreta de l’època de Kheops, flanquejada per escales i forats de pals, feta per arrossegar blocs per pendents del 20 per cent o més [hatnub]. Demostra que els treballadors de Kheops sabien estirar càrregues pesants per rampes costerudes. No demostra que a Gizeh hi hagués el mateix sistema.
+
+## Pujar-la
+
+Aquesta és la part oberta. S’han proposat rampes rectes, en ziga-zaga, en espiral i interiors. El 2026 un model informàtic va mostrar que una rampa deixada al llarg de les arestes de la piràmide i omplerta al final podria col·locar les pedres dins del regnat de Kheops [edge]. Un model que funciona és una possibilitat, no una troballa. Ningú no ha descobert encara la rampa que va acabar la Gran Piràmide.
+
+## Els buits i l’afirmació del radar
+
+Els raigs còsmics travessen la pedra i es van fent més escassos pel camí. Amb ells, l’equip ScanPyramids va trobar el 2017 un buit d’almenys 30 metres de llarg sobre la Gran Galeria [void], i el 2023 va mesurar un corredor d’uns nou metres darrere de la cara nord [corridor]. Tres mètodes de detecció van coincidir en el primer. No se sap per a què servien aquests espais.
+
+Un altre article, del 2022, afirmava que el radar per satèl·lit havia vist una xarxa d’estructures dins la piràmide. La revista el va retractar el 10 d’agost del 2026, per defectes metodològics greus i errors estadístics. Els autors no hi estan d’acord [retraction].
+
+## Formigó, Orió i una central elèctrica
+
+La idea que els blocs es van abocar com formigó l’han estudiada i contestada els geòlegs, que hi troben calcària natural amb els fòssils i les capes al seu lloc [concrete]. La coincidència amb Orió demana un mapa posat cap per avall [krupp]. De la central elèctrica no n’hi ha ni cablatge, ni combustible, ni residus, ni cap text. Una idea sense rastre és un conte.

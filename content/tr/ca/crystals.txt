@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 cristalls, i després 380.000 més
+D Van caldre dècades per aplegar el primer nombre. Un sol model d’ordinador va proposar el segon.
+C L’eina d’IA GNoME va trobar 380.000 candidats a cristall estable | És el resultat publicat, i les dades són obertes.
+C 736 dels cristalls de GNoME ja s’han confirmat en laboratoris | L’article de Nature els compta.
+===
+Els investigadors han passat dècades omplint bases de dades de cristalls inorgànics estables. Quan Google DeepMind va entrenar el seu sistema GNoME, aquella llista compartida en tenia uns 48.000 [gnome].
+
+GNoME va proposar 2,2 milions d’estructures noves i en va marcar unes 380.000 com les més estables [deepmind]. Laboratoris d’altres llocs ja havien fabricat 736 de les seves estructures estables de manera independent, sense conèixer les prediccions. És el senyal més clar que el mètode funciona [gnome].
+
+## Llegeix el nombre a poc a poc
+
+Un cristall predit és una adreça, no una casa. El càlcul diu que aquella disposició d’àtoms s’hauria de mantenir unida. No diu com construir-la. A cada candidat encara li falten una recepta, un forn i algú amb paciència.
+
+La pel·lícula completa segueix els passos següents: màquines que dissenyen materials per encàrrec i un laboratori de robots els primers resultats del qual es van haver de corregir.

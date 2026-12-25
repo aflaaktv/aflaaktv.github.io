@@ -1,0 +1,15 @@
+# 84021078be
+T Çfarë do të thotë «2,2 milionë materiale të reja»?
+D Titulli është i vërtetë, dhe është e lehtë ta lexosh gabim. Ja çfarë numëron ai numër.
+C IA bëri 2,2 milionë materiale të reja | Ajo parashikoi struktura. Bërja e tyre është hap më vete.
+C IA bëri 800 vjet zbulimesh materialesh përnjëherë | Është krahasim i vetë DeepMind-it dhe varet nga mënyra si numëron.
+===
+Në nëntor 2023 një artikull në Nature përshkroi GNoME, një IA të stërvitur nga Google DeepMind. Ajo gjeti 2,2 milionë struktura kristalore që, sipas llogaritjeve të fizikës, janë më të qëndrueshme se kombinimet e njohura të po atyre elementeve [gnome]. DeepMind e krahasoi këtë me gati 800 vjet njohuri me ritmin e mëparshëm [deepmind].
+
+## Çfarë numëron numri
+
+Numëron parashikime. Pjesa më premtuese është një listë prej rreth 380.000. Për 736 nga strukturat e qëndrueshme ka provë të pavarur, sepse laboratorët i kishin bërë [gnome].
+
+## Çfarë nuk numëron
+
+Nuk numëron bateri të reja a çipa më të shpejtë. Një kristal i qëndrueshëm mund të jetë i brishtë, helmues, tepër i shtrenjtë ose thjesht i mërzitshëm. Disa kimistë kanë pyetur edhe sa nga zërat janë vërtet të rinj dhe të dobishëm. Lista është një hartë vendesh që ia vlen t’i vizitosh. Pjesa më e madhe e udhëtimit është ende përpara.

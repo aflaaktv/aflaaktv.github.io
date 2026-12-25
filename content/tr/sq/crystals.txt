@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 kristale, dhe pastaj edhe 380.000 të tjera
+D U deshën dekada për të mbledhur numrin e parë. Një model i vetëm kompjuterik propozoi të dytin.
+C Mjeti i IA-së GNoME gjeti 380.000 kandidatë për kristale të qëndrueshme | Ky është rezultati i botuar, dhe të dhënat janë të hapura.
+C 736 nga kristalet e GNoME janë konfirmuar tashmë në laboratorë | I numëron artikulli në Nature.
+===
+Studiuesit kanë kaluar dekada duke mbushur baza të dhënash me kristale inorganike të qëndrueshme. Kur Google DeepMind stërviti sistemin e vet GNoME, ajo listë e përbashkët kishte rreth 48.000 [gnome].
+
+GNoME propozoi 2,2 milionë struktura të reja dhe shënoi rreth 380.000 si më të qëndrueshmet [deepmind]. Laboratorë gjetkë kishin bërë tashmë 736 nga strukturat e tij të qëndrueshme në mënyrë të pavarur, pa ditur për parashikimet. Kjo është shenja më e fortë se metoda funksionon [gnome].
+
+## Lexoje numrin ngadalë
+
+Një kristal i parashikuar është një adresë, jo një shtëpi. Llogaritja thotë se ajo renditje atomesh duhet të mbahet bashkë. Nuk thotë si të ndërtohet. Çdo kandidat ka ende nevojë për një recetë, një furrë dhe dikë me durim.
+
+Filmi i plotë ndjek hapat e mëtejshëm: makina që projektojnë materiale me porosi, dhe një laborator me robotë, rezultatet e para të të cilit u desh të korrigjoheshin.

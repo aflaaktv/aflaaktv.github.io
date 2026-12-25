@@ -1,0 +1,20 @@
+# 233c11715f
+T Pse vombati i bën jashtëqitjet kub?
+D Është e vetmja kafshë që dihet se e bën këtë. E fshehta është në pjesën e fundit të një zorre elastike.
+C Vombatët kanë anus katror | Forma krijohet brenda zorrës.
+C Ngurtësia e pabarabartë e zorrës së vombatit i bën këndet e kubeve | Disekimi, provat e tërheqjes dhe një model pajtohen.
+C Jashtëqitjet në formë kubi u ndihmojnë vombatëve të shënojnë territorin | Është e besueshme dhe përsëritet shpesh, por nuk është provuar mirë.
+===
+Vombati i zakonshëm është një marsupial i Australisë, i rrumbullakët, gjumash, që ha bar. Pas vetes lë kube të rregullta ngjyrë kafe. Trupi i tij nuk ka asnjë hapje katrore, atëherë nga vijnë këndet?
+
+## Shiko pjesën e fundit
+
+Një ekip i drejtuar nga Patricia Yang dhe David Hu disekoi vombatë dhe vuri në provë muret e zorrës. Kubet formohen në 17 përqindëshin e fundit të zorrës. Përreth unazës së zorrës, disa zona janë rreth dy herë më të trasha dhe katër herë më të ngurta se pjesa tjetër [yang].
+
+Zonat e ngurta shtrëngohen shpejt dhe zonat e buta i ndjekin ngadalë. Përsërite këtë mijëra herë ndërsa përmbajtja thahet, dhe shfaqen këndet. Një model matematik i një unaze me pjesë të ngurta e të buta dha të njëjtin rezultat [yang].
+
+## Çfarë është ende e hapur
+
+Modeli i shpjegon këndet. Si formohen skajet e sheshta është më pak e qartë. Dhe pse kube, në fund të fundit? Një ide e zakonshme është se ato nuk rrokullisen nga gurët ku vombatët i lënë si mesazhe. Është një hamendësim i mirë që askush nuk e ka provuar siç duhet.
+
+Një version i mëparshëm i kësaj pune fitoi çmimin Ig Nobel të fizikës për vitin 2019, që jepet për kërkime që i bëjnë njerëzit të qeshin e pastaj të mendojnë.
