@@ -1,0 +1,9 @@
+---
+// A film's own discussion in the community (src/data/talks.js). The community speaks Arabic and English and shows the post in the reader's language.
+import { talks } from '../data/talks.js';
+import { full } from '../lib/content.js';
+import { href } from '../data/langs.js';
+import { community } from '../community/config.js';
+const { lang, slug } = Astro.props, talk = talks[slug], own = full.includes(lang) ? lang : 'en';
+---
+{community.open && talk && <p class="acts talk"><a class="btn go" href={`${href(own, 'community/')}#/p/${talk.post}`} hreflang={own}>{talk.say[lang] ?? talk.say.en}</a></p>}

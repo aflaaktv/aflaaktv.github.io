@@ -9,6 +9,7 @@ import Share from '../../../components/Share.astro';
 import Views from '../../../components/Views.astro';
 import Byline from '../../../components/Byline.astro';
 import Fixes from '../../../components/Fixes.astro';
+import Talk from '../../../components/Talk.astro';
 import Suggest from '../../../components/Suggest.astro';
 import Comments from '../../../components/Comments.astro';
 import { pathOf } from '../../../data/paths.js';
@@ -54,6 +55,7 @@ const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
         {t.full && <section class="verdicts" aria-labelledby="says"><h2 id="says">{T.says}</h2><ul class="claims">{v[lang].claims.map(([c, n, why, at]) => <li><Level n={n} lang={lang} /><strong>{c}</strong><p>{why}{at != null && at > 0 && <> <a href={watch(v, at)} data-at={at} data-from={wait} hidden={soon}>{T.jump} {mm(at)}</a></>}</p></li>)}</ul></section>}
         {art && <Byline lang={lang} written={written} updated={updated} />}
         {art ? <div class="prose">{art.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([n]) => <Fig name={n} lang={lang} />)}<Fragment set:html={h} /></>)}</div> : <div class="prose">{t.paras.map((p) => <p>{p}</p>)}<p class="note">{u.fullNote} <a href={href('en', path)} hreflang="en" lang="en">English</a> · <a href={href('ar', path)} hreflang="ar" lang="ar">العربية</a></p></div>}
+        <Talk lang={lang} slug={slug} />
         <Share lang={lang} url={url} title={t.title} />
         <section id="sources"><h2>{u.sources}</h2><Sources sources={v.sources} lang={lang} />{T && <Fixes lang={lang} fixes={v.fixes} />}{T && <p class="note">{T.eds} {T.wrong} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p>}<p class="note">{T && `${T.pic}: ${caption(pic, lang).replace(/\.$/, '')}. `}{pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section>
         <Suggest lang={lang} />
