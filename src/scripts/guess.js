@@ -16,12 +16,12 @@ const OLD = 4000, NEW = 1900, bend = 1.6;
 const yearAt = (v) => { const y = NEW - (NEW + OLD) * (1 - v / 1000) ** bend, s = y < -1000 ? 50 : y < 1000 ? 20 : 10; return Math.round(y / s) * s || 1; };
 const spotOf = (y) => 1 - ((NEW - Math.min(NEW, Math.max(-OLD, y))) / (NEW + OLD)) ** (1 / bend);
 const range = $('input'), out = $('.gz-year'), band = $('.gz-band'), go = $('.gz-go .btn'), end = $('.gz-end');
-$('.gz-ticks').innerHTML = [-3000, -1000, 1, 1000, 1500, 1900].map((y) => `<li style="--t:${spotOf(y).toFixed(4)}">${y === 1 ? plain(1) : y < 0 ? `−${plain(-y)}` : plain(y)}</li>`).join('');
+$('.gz-ticks').innerHTML = (small ? [-3000, -1000, 1, 1000, 1900] : [-3000, -1000, 1, 1000, 1500, 1900]).map((y) => `<li style="--t:${spotOf(y).toFixed(4)}">${y === 1 ? plain(1) : y < 0 ? `−${plain(-y)}` : plain(y)}</li>`).join('');
 
 /* the map */
 const W = 512, mx = (lng) => (lng + 180) / 360, my = (lat) => { const s = Math.sin((lat * Math.PI) / 180); return 0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI); };
 const box = $('.gz-map .mapbox'), line = $('.gz-line path'), HOME = { center: [18, 22], zoom: -2 };
-const map = new Flat({ container: box, ...HOME, minZoom: -2, maxZoom: 6, locale: { 'Map.Title': D.map }, style: { sources: { base: { tiles: [`${location.origin}/earth/b/{z}/{x}/{y}.webp`], minzoom: small ? 1 : 2, maxzoom: 5 } }, layers: [{ id: 'base', source: 'base' }] } });
+const map = new Flat({ container: box, ...HOME, minZoom: -2, maxZoom: 6, locale: { 'Map.Title': D.map }, style: { sources: { base: { tiles: [`${location.origin}/earth/b/{z}/{x}/{y}.webp`], minzoom: small ? 1 : 2, maxzoom: 5 } }, layers: [{ id: 'base', source: 'base', minzoom: -3 }] } });
 const pin = (c) => { const e = document.createElement('div'); e.className = `gz-pin ${c}`; e.innerHTML = '<svg viewBox="0 0 30 40"><path d="M15 1C7 1 1 7 1 15c0 10 14 24 14 24s14-14 14-24C29 7 23 1 15 1z"/><circle cx="15" cy="15" r="5"/></svg>'; return new Marker({ element: e }).setOffset([0, -20]); };
 const mine = pin('mine'), real = pin('real');
 let n = 1, piece, guess = null, year = null, answer = null, done = false, timer = 0, pending = null;
