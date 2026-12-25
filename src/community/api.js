@@ -32,8 +32,9 @@ const signed = async (paths) => { if (!paths.length) return {}; const r = await 
 async function photos(list) { const wait = await signed(list.filter((f) => f.stored === 'held').map((f) => f.path)); for (const f of list) f.src = f.stored === 'photos' ? pub(f) : wait[f.path]; return list; }
 async function dress(rows, what) {
   // Translations into the reader's language. They are an extra: if they don't come, the originals show.
-  const l = reader(), ids = rows.filter((r) => r.status === 'live').map((r) => +r.id), tr = ids.length ? get(`translations?select=id:${what}_id,src,title,body&lang=eq.${enc(l)}&${what}_id=in.(${ids.join()})`).catch(() => []) : [];
+  const l = reader(), ids = rows.filter((r) => r.status === 'live').map((r) => +r.id), num = what === 'post' && ids.length ? get(`views?select=post_id,n&post_id=in.(${ids.join()})`).catch(() => []) : [], tr = ids.length ? get(`translations?select=id:${what}_id,src,title,body&lang=eq.${enc(l)}&${what}_id=in.(${ids.join()})`).catch(() => []) : [];
   if (s && rows.length) { const col = what === 'post' ? 'post_id' : 'comment_id', mine = new Set((await get(`likes?select=${col}&${col}=in.(${rows.map((r) => +r.id).join()})`)).map((x) => x[col])); for (const r of rows) r.liked = mine.has(r.id); }
+  const seen = new Map((await num).map((x) => [x.post_id, x.n])); if (what === 'post') for (const r of rows) r.views = seen.get(r.id) ?? 0;
   const said = new Map((await tr).map((x) => [x.id, x])); for (const r of rows) { const x = said.get(r.id); if (x) r.tr = { lang: l, src: x.src, text: { title: x.title, body: x.body } }; }
   for (const r of rows) r.author = person(r.author);
   if (what === 'post') { for (const r of rows) r.photos = r.photos.filter((f) => f.want !== 'gone').sort((a, b) => a.place - b.place); await photos(rows.flatMap((r) => r.photos)); }

@@ -52,6 +52,8 @@ function comments() {
 }
 // The newest community posts on the home page come only when the reader gets near them.
 function fresh() { const e = $('#latest'); if (e) new IntersectionObserver((x, o) => { if (x[0].isIntersecting) { o.disconnect(); import('./latest.js').then((m) => m.latest(e)).catch(() => $('.mosaic', e)?.remove()); } }, { rootMargin: '700px' }).observe(e); }
+// The number of views comes after the page itself, and only where the page has a place for it.
+function seen() { const e = $('.seen[data-page]'); if (e) (globalThis.requestIdleCallback ?? setTimeout)(() => import('./views.js').then((m) => m.views(e)).catch(() => {})); }
 function visits(api, lang, path) {
   if (!/^https:/.test(api) || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent) || navigator.webdriver) return; let t0 = Date.now(), deep = 0, sent = false, ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
   if (ref === location.hostname) ref = '';
@@ -96,7 +98,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); $$('.sky').forEach(skyMachine); opening(); player(); quiz(); search(lang); account(path); bar(); fresh(); comments(); visits(api, lang, path);
+  stage(); halls(); $$('.sky').forEach(skyMachine); opening(); player(); quiz(); search(lang); account(path); bar(); fresh(); comments(); seen(); visits(api, lang, path);
   const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); } }
   const nf = $('#nf'); if (nf) { const m = JSON.parse(nf.dataset.t), g = location.pathname.split('/')[1], k = m[g] ? g : store.get('lang') || wanted((x) => m[x]); if (m[k]) { nf.textContent = m[k][0]; $('#nfh').textContent = m[k][1]; $('#nfh').href = m[k][2]; }
     // The sources page of a film that came out this minute: say so, look again every 15 seconds for ten minutes, and open it as soon as it is there.

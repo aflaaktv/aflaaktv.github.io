@@ -173,7 +173,7 @@ aside details{margin-bottom:28px}aside summary{font:var(--hw) calc(var(--k)*27px
 .more>h2{margin-bottom:.45em}.more{padding-top:0}
 
 /* who wrote a page and when, and what was corrected */
-.byline{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;line-height:1.5;color:var(--soft);margin:0 0 26px;padding-bottom:16px;border-bottom:1px solid var(--rule)}.byline b{color:var(--ink);font-weight:600}.fixes{margin:0 0 20px;padding:16px 18px;background:var(--tint);border-radius:4px;font-size:15.500px;line-height:1.55}.fixes h3{font-size:calc(var(--k)*24px);margin-bottom:6px}.fixes ul{margin:0;padding-inline-start:1.1em}
+.seen{white-space:nowrap}.seen[hidden]{display:none}.seen svg{width:1.250em;height:1.250em;margin:0 .1em -.28em;fill:none;stroke:currentColor;stroke-width:1.700}.seen b{font-weight:inherit;margin-inline-start:.3em}.byline{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;line-height:1.5;color:var(--soft);margin:0 0 26px;padding-bottom:16px;border-bottom:1px solid var(--rule)}.byline b{color:var(--ink);font-weight:600}.fixes{margin:0 0 20px;padding:16px 18px;background:var(--tint);border-radius:4px;font-size:15.500px;line-height:1.55}.fixes h3{font-size:calc(var(--k)*24px);margin-bottom:6px}.fixes ul{margin:0;padding-inline-start:1.1em}
 
 /* sky machine */
 .sky{position:relative;height:100svh;min-height:640px;background:#04060d;color:#fff;overflow:hidden;isolation:isolate}.sky canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;touch-action:pan-y;cursor:ew-resize}

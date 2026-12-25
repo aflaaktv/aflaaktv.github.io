@@ -4,7 +4,7 @@ The pages are static. Accounts, posts, comments and photos live in a Supabase pr
 
 ## 1. Supabase project
 1. New project, free plan, region Frankfurt (eu-central-1). Keep "Enable Data API" on, expose only the schema `public`.
-2. Run the three files in `supabase/migrations` in order.
+2. Run the files in `supabase/migrations` in order.
 3. Deploy the four functions in `supabase/functions` (photo, account, mail, notify) with the gateway's own session check off: each checks its caller itself.
 4. `update app.settings set functions_url = 'https://<project>.supabase.co/functions/v1';`
 5. Authentication settings, the same as in `supabase/config.jsonc`:

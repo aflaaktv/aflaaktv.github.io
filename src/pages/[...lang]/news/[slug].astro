@@ -5,6 +5,7 @@ import Fig from '../../../components/Fig.astro';
 import News from '../../../components/News.astro';
 import Sources from '../../../components/Sources.astro';
 import Share from '../../../components/Share.astro';
+import Views from '../../../components/Views.astro';
 import Byline from '../../../components/Byline.astro';
 import Fixes from '../../../components/Fixes.astro';
 import Comments from '../../../components/Comments.astro';
@@ -24,7 +25,7 @@ const pc = credit(pic), figs = figsOf(n);
 ---
 <Base lang={lang} path={path} title={a.title} desc={a.dek} alts={full} type="article" ld={ld} published={n.date} modified={n.updated} image={`${site}/photo/og-${pic}.jpg`}>
   <article class="film story" style={`--c:${pc.c}`}>
-    <header class="hero"><div class="cam"><Photo name={pic} lang={lang} eager /></div><div class="say"><h1>{a.title}</h1><p class="dek">{a.dek}</p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, `topics/${pathOf(n.topic).slug}/`)}>{topicName(lang, n.topic)}</a> · {date(lang, n.date)}</span></p></div></header>
+    <header class="hero"><div class="cam"><Photo name={pic} lang={lang} eager /></div><div class="say"><h1>{a.title}</h1><p class="dek">{a.dek}</p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, `topics/${pathOf(n.topic).slug}/`)}>{topicName(lang, n.topic)}</a> · {date(lang, n.date)}<Views lang={lang} page={`news/${slug}`} /></span></p></div></header>
     <div class="body"><aside><details open><summary>{T[0]}</summary><ul>{a.known.map((k) => <li>{k}</li>)}</ul></details><details open><summary>{T[1]}</summary><ul>{a.unknown.map((k) => <li>{k}</li>)}</ul></details></aside>
     <div class="text"><Byline lang={lang} written={n.date} updated={n.updated ?? n.date} /><div class="prose">{art.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([x]) => <Fig name={x} lang={lang} />)}<Fragment set:html={h} /></>)}</div>
       <Share lang={lang} url={abs(lang, path)} title={a.title} /><section id="sources"><h2>{u.sources}</h2><Sources sources={n.sources} lang={lang} /><Fixes lang={lang} fixes={n.fixes} /><p class="note">{T[2]} {T[3]} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p><p class="note">{T[4]}: {caption(pic, lang).replace(/\.$/, '')}. {pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section><Comments lang={lang} path={`news/${slug}`} /></div></div>

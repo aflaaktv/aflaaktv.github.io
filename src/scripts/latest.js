@@ -8,7 +8,7 @@ const cut = (t, n = 150) => { t = t.replace(/https?:\/\/\S+/g, '').replace(/\s+/
 function tile(p, word) {
   const said = p.tr?.text ?? p, src = first(p), img = src && h('img', { class: 'ph', src, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' }); if (img) img.onerror = () => img.remove();
   return h('a', { class: `tile t-${p.topic}`, href: `${base()}#/p/${+p.id}` }, img, h('span', { class: 'over' }, h('strong', { dir: 'auto', lang: p.tr?.lang }, cut(said.title || said.body || '')),
-    h('span', { class: 'who1' }, face(p.author), h('bdi', {}, p.author?.name ?? 'AFLAAK'), h('i', {}, time(p.created_at)), p.replies > 0 && h('i', { class: 'n1', 'aria-label': `${word}: ${nf(p.replies)}` }, icon('talk'), nf(p.replies)))));
+    h('span', { class: 'who1' }, face(p.author), h('bdi', {}, p.author?.name ?? 'AFLAAK'), h('i', {}, time(p.created_at)), p.replies > 0 && h('i', { class: 'n1', 'aria-label': `${word}: ${nf(p.replies)}` }, icon('talk'), nf(p.replies)), p.views > 0 && h('i', { class: 'n1' }, icon('eye'), nf(p.views)))));
 }
 export async function latest(el) {
   const box = el.querySelector('.mosaic');

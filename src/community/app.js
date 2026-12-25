@@ -3,6 +3,7 @@ import { T, h, icon, text, time, face, base, nf, counted, share, toast, press, a
 import { link, byline, menu, reportBox, likeButton, comments, rulesNote } from './parts.js';
 import { shrink } from './image.js';
 import { translated } from './tr.js';
+import { count } from '../scripts/views.js';
 const TOPICS = ['arch', 'civ', 'sci', 'odd'];
 const $ = (s, r = document) => r.querySelector(s);
 export async function start(api) {
@@ -35,6 +36,7 @@ export async function start(api) {
 
   function card(p, whole = false) {
     const own = me?.profile && p.author?.id === me.profile.id, url = location.origin + link(`/p/${p.id}`), tag = whole ? 'h1' : 'h2';
+    const eyed = h('span', {}), eye = h('span', { class: 'act eyes', title: t.views }, icon('eye'), eyed), look = () => { eye.hidden = !p.views; eyed.textContent = nf(p.views || 0); eye.setAttribute('aria-label', `${t.views}: ${nf(p.views || 0)}`); }; look();
     const el = h('article', { class: `item ${p.kind} ${p.status}`, 'data-id': p.id }, h('header', {}, byline(p.author, h('span', { class: 'meta' }, !whole && [h('a', { href: link(`/t/${p.topic}`) }, t.topics[p.topic]), ' · '], whole ? time(p.created_at) : h('a', { href: link(`/p/${p.id}`) }, time(p.created_at)), p.edited_at && ` · ${t.edited}`, p.pinned && h('b', { class: 'pin1' }, t.pinned))), menu([
         own && p.status !== 'hidden' && [t.edit, () => go(`/edit/${p.id}`)], own && [t.del, async () => { if (!(await ask(t.delSure, '', t.del))) return; await api.delPost(p.id); if (whole) home(); else el.remove(); }, true],
         !own && [t.report, () => (me?.profile ? reportBox(api, { post: p.id }) : gate())],
@@ -42,7 +44,8 @@ export async function start(api) {
         me?.mod && !own && [t.removeIt, async () => { const why = await askText(t.removeIt, t.why, t.removeIt); if (why === null) return; await api.act('remove', 'post', p.id, why); if (whole) home(); else el.remove(); }, true]])),
       p.status !== 'live' && h('p', { class: 'wait' }, p.status === 'held' ? t.held : t.hidden),
       translated(p, (x, l) => { const long = !whole && x.body.length > 420; return [p.kind === 'talk' && h(tag, { dir: 'auto', lang: l }, whole ? x.title : h('a', { href: link(`/p/${p.id}`) }, x.title)), x.body && h('div', { class: 'txt', dir: 'auto', lang: l }, text(long ? x.body.slice(0, 380).replace(/\s+\S*$/, '') + '… ' : x.body), long && h('a', { href: link(`/p/${p.id}`), lang: lang() }, t.more))]; }), gallery(p.photos),
-      p.status === 'live' && h('div', { class: 'row' }, likeButton(api, me, p, { post: p.id }, gate), h('a', { class: 'act', href: link(`/p/${p.id}`), 'aria-label': counted(p.replies) }, icon('talk'), p.replies ? nf(p.replies) : ''), h('button', { type: 'button', class: 'act', 'aria-label': t.share, onclick: () => share(url, p.title || p.body.slice(0, 80)) }, icon('share'))));
+      p.status === 'live' && h('div', { class: 'row' }, likeButton(api, me, p, { post: p.id }, gate), h('a', { class: 'act', href: link(`/p/${p.id}`), 'aria-label': counted(p.replies) }, icon('talk'), p.replies ? nf(p.replies) : ''), eye, h('button', { type: 'button', class: 'act', 'aria-label': t.share, onclick: () => share(url, p.title || p.body.slice(0, 80)) }, icon('share'))));
+    if (whole && p.status === 'live') count({ p_post: p.id }, (n) => { p.views = n; look(); }, () => el.isConnected); // a view is an opened post, not a passing look at the list
     return el;
   }
   async function stream(o, emptyWords) {

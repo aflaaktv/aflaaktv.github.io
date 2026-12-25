@@ -6,6 +6,7 @@ import Level from '../../../components/Level.astro';
 import Card from '../../../components/Card.astro';
 import Sources from '../../../components/Sources.astro';
 import Share from '../../../components/Share.astro';
+import Views from '../../../components/Views.astro';
 import Byline from '../../../components/Byline.astro';
 import Fixes from '../../../components/Fixes.astro';
 import Comments from '../../../components/Comments.astro';
@@ -40,7 +41,7 @@ const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
     <header class="hero" class:list={v.kind} data-id={v.id}>
       <div class="cam"><Photo name={pic} lang={lang} eager /></div>
       <div class="say"><h1>{t.title}</h1>{t.dek && <p class="dek">{t.dek}</p>}
-        <p class="acts">{soon && <><span class="btn go due" data-until={wait}><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.500a9.500 9.500 0 1 0 0 19 9.500 9.500 0 0 0 0-19zm1 4.500v4.600l3.400 2-1 1.700L11 12.700V7z" /></svg><span>{u.watch} · <time datetime={wait} data-loc={locale(lang)}>{moment(lang, wait)}</time></span></span><a class="btn" data-until={wait} href={subscribe}>{u.subscribe}</a></>}<a class="btn go play" href={watch(v)} aria-label={u.play} data-from={wait} hidden={soon}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z" /></svg>{u.watch} {mm(v.dur)}</a><a class="btn" href="#sources">{u.sources}</a><span class="sub"><a href={href(lang, `topics/${pathOf(v.topic).slug}/`)}>{topicName(lang, v.topic)}</a> · {v.year >= 2015 ? date(lang, v.date) : year(lang, v.year)}</span></p></div>
+        <p class="acts">{soon && <><span class="btn go due" data-until={wait}><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.500a9.500 9.500 0 1 0 0 19 9.500 9.500 0 0 0 0-19zm1 4.500v4.600l3.400 2-1 1.700L11 12.700V7z" /></svg><span>{u.watch} · <time datetime={wait} data-loc={locale(lang)}>{moment(lang, wait)}</time></span></span><a class="btn" data-until={wait} href={subscribe}>{u.subscribe}</a></>}<a class="btn go play" href={watch(v)} aria-label={u.play} data-from={wait} hidden={soon}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z" /></svg>{u.watch} {mm(v.dur)}</a><a class="btn" href="#sources">{u.sources}</a><span class="sub"><a href={href(lang, `topics/${pathOf(v.topic).slug}/`)}>{topicName(lang, v.topic)}</a> · {v.year >= 2015 ? date(lang, v.date) : year(lang, v.year)}<Views lang={lang} page={`films/${slug}`} /></span></p></div>
     </header>
     <div class="body">
       <aside>
