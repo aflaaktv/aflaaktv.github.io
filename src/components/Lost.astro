@@ -1,0 +1,12 @@
+---
+// An address that leads nowhere. GitHub shows 404.html for all of them; it hands the reader on to this same page in their own language (/ar/lost/), which puts the address they asked for back into the bar.
+import Base from '../layouts/Base.astro';
+import Photo from './Photo.astro';
+import { ui } from '../data/ui.js';
+import { langs, href } from '../data/langs.js';
+import { soon } from '../data/soon.js';
+const { lang } = Astro.props, u = ui[lang];
+---
+<Base lang={lang} path={lang === 'en' ? '404/' : 'lost/'} title={u.notFound} noindex>
+  <section class="scene lost"><Photo name="valley" alt="" eager /><div><h1 id="nf" data-soon={soon[lang]}>{u.notFound}</h1><p class="acts" style="margin-top:24px"><a class="btn go" href={href(lang)}>{u.home}</a><a class="btn" href={href(lang, 'films/')}>{u.films}</a><button class="btn" data-open="search">{u.search}</button></p></div></section>
+</Base>

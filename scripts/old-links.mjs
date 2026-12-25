@@ -12,4 +12,6 @@ for (const old of fs.readFileSync('src/data/old-paths.txt', 'utf8').trim().split
   fs.mkdirSync(path.dirname(file), { recursive: true }); n++;
   fs.writeFileSync(file, `<!doctype html><html lang="${c}"><head><meta charset="utf-8"><title>AFLAAK | aflaak.tv</title><link rel="canonical" href="${site}${url}"><meta http-equiv="refresh" content="0;url=${url}"><script>location.replace(${JSON.stringify(url)}+location.hash)</script></head><body><a href="${url}">aflaak.tv</a></body></html>`);
 }
+// English is the site's plain address; whoever writes /en/ gets it, also when the browser speaks another language.
+fs.mkdirSync('dist/en', { recursive: true }); fs.writeFileSync('dist/en/index.html', `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AFLAAK | aflaak.tv</title><link rel="canonical" href="${site}/"><script>try{localStorage.setItem("lang","en")}catch(e){}location.replace("/"+location.hash)</script><meta http-equiv="refresh" content="0;url=/"></head><body><a href="/">aflaak.tv</a></body></html>`);
 console.log(n, 'old addresses lead to their new pages');

@@ -88,16 +88,16 @@ export const api = {
   // `state` and `nonce` tie the answer to this very visit, so an answer made for someone else, or used before, is refused.
   google: !!community.google,
   async googleGo(o) {
-    const rnd = () => [...crypto.getRandomValues(new Uint8Array(24))].map((b) => b.toString(16).padStart(2, '0')).join(''), nonce = rnd(), state = rnd(), hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(nonce)))].map((b) => b.toString(16).padStart(2, '0')).join('');
+    const rnd = () => [...crypto.getRandomValues(new Uint8Array(24))].map((b) => b.toString(16).padStart(2, '0')).join(''), nonce = rnd(), state = `${o.lang}.${rnd()}`, hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(nonce)))].map((b) => b.toString(16).padStart(2, '0')).join('');
     asked.put({ ...asked.all(), [state]: { ...o, nonce, at: Date.now() } });
-    location.assign(`https://accounts.google.com/o/oauth2/v2/auth?${new URLSearchParams({ client_id: community.google, redirect_uri: `${location.origin}/community/`, response_type: 'id_token', scope: 'openid email', nonce: hash, state, prompt: 'select_account', hl: o.lang })}`);
+    location.assign(`https://accounts.google.com/o/oauth2/v2/auth?${new URLSearchParams({ client_id: community.google, redirect_uri: `${location.origin}/community/`, response_type: 'id_token', scope: 'openid email', nonce: hash, state, prompt: 'select_account', hl: { 'zh-Hans': 'zh-CN', 'zh-Hant': 'zh-TW' }[o.lang] ?? o.lang })}`);
     await new Promise((r) => setTimeout(r, 6000));
   },
   async googleBack() {
     if (!/^#(?!\/).*(id_token|error)=/.test(location.hash)) return null;
     const p = new URLSearchParams(location.hash.slice(1)); history.replaceState(null, '', location.pathname + '#/'); const o = asked.take(p.get('state') ?? '');
     // Not asked from this browser, or answered already: the answer is thrown away unread. Whoever is signed in stays signed in.
-    if (!o) { let l = null; try { l = localStorage.getItem('lang'); } catch {} l ??= navigator.languages?.[0] ?? ''; return { lang: /^ar/i.test(l) ? 'ar' : 'en', ...(s ? {} : { error: 'google_lost' }) }; }
+    if (!o) return { lang: reader(), ...(s ? {} : { error: 'google_lost' }) };
     if (!p.get('id_token')) return { ...o, error: p.get('error') === 'access_denied' ? 'google_no' : 'google' };
     try { keep(await call('/auth/v1/token?grant_type=id_token', { open: true, body: { provider: 'google', id_token: p.get('id_token'), nonce: o.nonce } })); return o; } catch (x) { return { ...o, error: ['signups_closed', 'too_many', 'offline'].includes(x.message) ? x.message : 'google' }; }
   },

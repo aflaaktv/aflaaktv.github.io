@@ -1,0 +1,7 @@
+---
+// The page for a wrong address in every language but English, which is 404.html itself (src/components/Lost.astro).
+import Lost from '../../components/Lost.astro';
+import { langPaths } from '../../lib/content.js';
+export const getStaticPaths = () => langPaths().filter((p) => p.params.lang);
+---
+<Lost lang={Astro.props.lang} />

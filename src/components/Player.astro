@@ -1,0 +1,17 @@
+---
+// The film itself, ready to play, with the channel beside it. Nothing is loaded from YouTube before a press (src/scripts/site.js); without scripts the press opens YouTube.
+import Photo from './Photo.astro';
+import { ui, moment, locale } from '../data/ui.js';
+import { subscribe, channel, byCode } from '../data/langs.js';
+import { watch, opened } from '../lib/content.js';
+import { hero, inside, credit } from '../data/pictures.js';
+const { v, lang, title, mm } = Astro.props;
+const u = ui[lang], soon = !opened(v), wait = soon ? v.opens : undefined, wide = (inside[v.slug] ?? []).map(([n]) => n).find((n) => { const p = credit(n); return p.w > p.h; }), pic = wide ?? hero[v.slug];
+---
+<section class={`tv ${v.kind}`} aria-label={u.watch}>
+  <div class="tvbox">
+    <a class="play" href={watch(v)} data-from={wait} hidden={soon}><Photo name={pic} alt="" sizes="(max-width:860px) 100vw, 860px" /><svg viewBox="0 0 96 68" aria-hidden="true"><rect width="96" height="68" rx="14" /><path d="M38 18v32l28-16z" /></svg><span class="vh">{u.play}: {title}</span><b>{mm(v.dur)}</b></a>
+    {soon && <div class="due" data-until={wait}><Photo name={pic} alt="" sizes="(max-width:860px) 100vw, 860px" /><p>{u.watch} · <time datetime={wait} data-loc={locale(lang)}>{moment(lang, wait)}</time></p></div>}
+  </div>
+  <div class="tvside"><a class="chan" href={channel}><img src="/media/icon-192.png" width="56" height="56" alt="" loading="lazy" /><span><strong>{byCode[lang].name}</strong><i dir="ltr">@aflaaktv</i></span></a><a class="btn go" href={subscribe}><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 5h16a2.500 2.500 0 0 1 2.500 2.500v9A2.500 2.500 0 0 1 20 19H4a2.500 2.500 0 0 1-2.500-2.500v-9A2.500 2.500 0 0 1 4 5zm6 3.700v6.600l5.700-3.300z" /></svg>{u.subscribe}</a></div>
+</section>

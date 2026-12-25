@@ -23,6 +23,12 @@ const shape = (p) => { const own = p.lang === 'ar' ? 'ar' : 'en', langs = [...ne
 const known = (l) => { const n = new Map(), add = (a) => a && n.set(a.id ?? a.handle, (n.get(a.id ?? a.handle) ?? 0) + 1); for (const p of l) { add(p.author); for (const c of p.said ?? []) add(c.author); } return (p) => p.author.role === 'mod' || (Date.now() - new Date(p.author.created_at ?? 0) > 3 * 864e5 && n.get(p.author.id ?? p.author.handle) >= 3); };
 let kept; export const posts = () => (kept ??= load().then((l) => { const old = known(l); return l.map((p) => ({ ...shape(p), said: p.said ?? [], known: old(p) })); }));
 export const textIn = (p, lang) => (lang === 'ar' && p.ar ? { ...p.ar, lang: 'ar' } : { title: p.title, body: p.body, lang: p.lang });
+// The five newest posts with every translation there is, for the home pages.
+let new5; export const newest = () => (new5 ??= posts().then(async (l) => {
+  const five = l.filter((p) => p.title || p.body).sort((a, b) => (a.created_at < b.created_at ? 1 : -1)).slice(0, 5), tr = new Map(five.map((p) => [p.id, p.tr ?? {}])); if (!five.length) return [];
+  if (!globalThis.process?.env.AFLAAK_POSTS) try { for (const x of await get(`translations?select=post_id,lang,title,body&post_id=in.(${five.map((p) => +p.id).join()})&limit=1000`)) tr.get(x.post_id)[x.lang] = x; } catch (e) { console.warn('newest posts without translations:', e.message); }
+  return five.map((p) => ({ ...p, tr: tr.get(p.id) }));
+}));
 export const headline = (t) => cut(said(t), 110) || 'AFLAAK';
 export const summary = (t) => cut((t.title ? t.body : t.body).replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim(), 260);
 // A line or two with nothing beside it is no page for a search engine, nor is one by a new account; it still has its address.

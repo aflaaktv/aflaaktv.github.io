@@ -5,7 +5,8 @@
 .dock{position:fixed;inset:auto 0 0;z-index:40;height:var(--dock);padding:0 4px env(safe-area-inset-bottom,0px);display:flex;align-items:center;background:#0c0a09;color:#d9d0c6;box-shadow:0 -1px 0 #ffffff24}
 .dock a{flex:1 1 auto;min-width:0;display:grid;justify-items:center;align-content:center;gap:2px;height:54px;padding:0 2px;text-decoration:none;font-size:11.500px;font-weight:500;line-height:1.35}.dock span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dock svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.700;stroke-linecap:round;stroke-linejoin:round}.dock [aria-current]{color:var(--gold)}
-.dock .pen{height:48px;margin-inline:4px;border-radius:4px;background:var(--gold);color:#171311;font-weight:700}.dock .pen svg{width:21px;height:21px;stroke-width:2}
+/* writing is an act, not a place: its icon stands on gold, and its name lights up only on the writing page, like the others */
+.dock .pen svg{box-sizing:border-box;width:44px;height:26px;padding:3px 0;border-radius:13px;background:var(--gold);color:#171311;stroke-width:2;margin-block:-1px}.dock .pen span{color:#fff}.dock .pen[aria-current] span{color:var(--gold)}
 /* map and community are in the bar, so the menu at the top fits; what is left slides under a soft edge */
 .top nav .low{display:none}.top nav{gap:16px;mask-image:linear-gradient(90deg,#0000,#000 var(--pad),#000 calc(100% - var(--pad)),#0000)}
 body>footer{padding-bottom:var(--dock)}.stage,.mapapp{height:calc(100svh - var(--dock))}

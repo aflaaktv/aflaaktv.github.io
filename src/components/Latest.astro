@@ -1,14 +1,16 @@
 ---
-// The newest posts of the community. The page is built with quiet empty tiles; the posts themselves come when the reader gets near (src/scripts/latest.js).
-// Without an answer from the community the tiles go away and the heading with its button stays.
-import { ui } from '../data/ui.js';
+// The newest posts of the community. They are part of the page as it was built, in the page's language where there is a translation; when the reader gets near, src/scripts/latest.js looks for newer ones.
+import { ui, date } from '../data/ui.js';
 import { href } from '../data/langs.js';
 import { community } from '../community/config.js';
+import { newest } from '../community/pages.js';
 const { lang } = Astro.props;
 const u = ui[lang], url = href(lang, 'community/');
 const say = { en: 'The latest from members and from the AFLAAK team.', ar: 'آخر ما كتبه الأعضاء وفريق أفلاك.' }[lang];
+const cut = (t, n = 150) => { t = t.replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim(); return t.length > n ? `${t.slice(0, n).replace(/\s+\S*$/, '')}…` : t; };
+const list = community.open ? (await newest()).map((p) => { const t = p.lang !== lang && p.tr[lang]; return { id: p.id, topic: p.topic, at: p.created_at, who: p.author.name, pic: p.photos[0], replies: p.replies, lang: t ? lang : p.lang, says: cut((t || p).title || (t || p).body), to: ['en', 'ar'].includes(lang) ? href(p.langs.includes(lang) ? lang : p.langs[0], `community/p/${p.id}/`) : `${url}#/p/${p.id}` }; }) : [];
 ---
 {community.open && <section class="band latest" id="latest" data-comments={u.comments}>
   <div class="latesthead"><div><h2><a class="quiet" href={url}>{u.community}</a></h2>{say && <p class="lede">{say}</p>}</div><a class="btn" href={url}>{u.joinIn}</a></div>
-  <div class="mosaic n5" aria-busy="true">{[0, 1, 2, 3, 4].map(() => <span class="tile" />)}</div>
+  {list.length > 0 && <div class={`mosaic n${list.length}`}>{list.map((p) => <a class={`tile t-${p.topic}`} href={p.to} data-id={p.id}>{p.pic && <img class="ph" src={p.pic.thumb} alt={p.pic.alt} width={p.pic.w} height={p.pic.h} loading="lazy" decoding="async" referrerpolicy="no-referrer" />}<span class="over"><strong dir="auto" lang={p.lang}>{p.says}</strong><span class="who1"><bdi>{p.who}</bdi><i><time datetime={p.at}>{date(lang, p.at)}</time></i>{p.replies > 0 && <i class="n1" aria-label={`${u.comments}: ${p.replies}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-4.500 4v-4H4z" /></svg>{p.replies}</i>}</span></span></a>)}</div>}
 </section>}

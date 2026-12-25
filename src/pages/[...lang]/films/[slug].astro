@@ -9,6 +9,7 @@ import Share from '../../../components/Share.astro';
 import Views from '../../../components/Views.astro';
 import Byline from '../../../components/Byline.astro';
 import Fixes from '../../../components/Fixes.astro';
+import Player from '../../../components/Player.astro';
 import Talk from '../../../components/Talk.astro';
 import Suggest from '../../../components/Suggest.astro';
 import Comments from '../../../components/Comments.astro';
@@ -46,6 +47,7 @@ const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
       <div class="say"><h1>{t.title}</h1>{t.dek && <p class="dek">{t.dek}</p>}
         <p class="acts">{soon && <><span class="btn go due" data-until={wait}><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.500a9.500 9.500 0 1 0 0 19 9.500 9.500 0 0 0 0-19zm1 4.500v4.600l3.400 2-1 1.700L11 12.700V7z" /></svg><span>{u.watch} · <time datetime={wait} data-loc={locale(lang)}>{moment(lang, wait)}</time></span></span><a class="btn" data-until={wait} href={subscribe}>{u.subscribe}</a></>}<a class="btn go play" href={watch(v)} aria-label={u.play} data-from={wait} hidden={soon}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z" /></svg>{u.watch} {mm(v.dur)}</a><a class="btn" href="#sources">{u.sources}</a><span class="sub"><a href={href(lang, `topics/${pathOf(v.topic).slug}/`)}>{topicName(lang, v.topic)}</a> · {v.year >= 2015 ? date(lang, v.date) : year(lang, v.year)}<Views lang={lang} page={`films/${slug}`} /></span></p></div>
     </header>
+    <Player v={v} lang={lang} title={t.title} mm={mm} />
     <div class="body">
       <aside>
         {t.chapters.length > 0 && <details open><summary>{u.chapters}</summary><ol class="chap">{t.chapters.map((c) => <li><a href={soon ? undefined : watch(v, c.at)} data-href={soon ? watch(v, c.at) : undefined} data-on={wait} data-at={c.at}><b>{c.t}</b> {c.label}</a></li>)}</ol></details>}

@@ -11,6 +11,7 @@ import { community } from '../community/config.js';
 import { say } from '../community/words.js';
 import { write } from '../data/write.js';
 import Photo from '../components/Photo.astro';
+import * as early from '../data/first.js';
 import arHead from '@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2?url';
 import arText from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2?url';
 import laHead from '@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-latin-wght-normal.woff2?url';
@@ -19,7 +20,7 @@ import cyHead from '@fontsource-variable/sofia-sans-condensed/files/sofia-sans-c
 import cyText from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-cyrillic-wght-normal.woff2?url';
 const fonts = { arabic: [arHead, arText], latin: Astro.props.lang === 'vi' ? [laText] : [laHead, laText], cyrillic: [cyHead, cyText] };
 const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code), image = `${site}/photo/og-share.jpg`, ld = [], type = 'website', noindex = false, tone = '', video, published, modified, seo = alts } = Astro.props;
-const to = path === "404/" ? "" : path;
+const to = path === '404/' || path === 'lost/' ? '' : path;
 const L = byCode[lang], u = ui[lang], home = path === '' && !noindex;
 const nav = [['films/', u.films], ['news/', u.news], ...(articles.length ? [['articles/', u.articles]] : []), ['sky/', u.sky], ['map/', u.map], ['guess/', guess[lang].title]];
 const own = full.includes(lang) ? lang : 'en', feed = readLangs.includes(lang) ? lang : 'en', club = community.open || path.startsWith('community/') ? say(lang) : null, cap = (s) => s[0].toUpperCase() + s.slice(1);
@@ -52,7 +53,7 @@ const canon = abs(lang, to);
   <link rel="alternate" type="application/rss+xml" title="AFLAAK" href={`/rss-${feed}.xml`} />
   <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
   <script type="speculationrules" set:html={JSON.stringify({ prerender: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/s/*' } }] }, eagerness: 'moderate' }] })} />
-  {home && lang === 'en' && <script is:inline>try{var s=localStorage.getItem("lang");if(!/^[a-z]{2,3}(-Han[st])?$/.test(s))s=null;if(!s&&!/bot|crawl|spider|lighthouse|preview/i.test(navigator.userAgent)&&!navigator.webdriver){var A="ar es pt fr de it nl ca ru uk bg sr hr sl sk cs pl hu ro sq el tr uz ka he fa hi th vi id ms fil ja ko sv no da fi is et lt".split(" ");for(var l of navigator.languages||[]){l=l.toLowerCase();var b=l.split("-")[0];if(b=="en")break;if(b=="zh"){s=/tw|hk|mo|hant/.test(l)?"zh-Hant":"zh-Hans";break}b={iw:"he",nb:"no",nn:"no",tl:"fil","in":"id"}[b]||b;if(A.includes(b)){s=b;break}}}if(s&&s!="en")location.replace("/"+s+"/"+location.hash)}catch(e){}</script>}
+  {(() => { const first = home && lang === 'en' ? early.home : path === '404/' ? early.lost : path === 'lost/' ? early.found : path === 'community/' && lang === 'en' ? early.back : null; return first && <script is:inline set:html={first} />; })()}
 </head>
 <body class={tone} data-lang={lang} data-api={api} data-path={path}>
   <a class="skip" href="#main">{u.read}</a>

@@ -10,8 +10,10 @@ function player() {
   const h = $('.hero[data-id]'); if (!h || globalThis.AFLAAK_PREVIEW) return;
   const w = document.createElement('div'), f = document.createElement('iframe'), l = document.documentElement.lang; w.className = 'screen'; w.append(f);
   f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = document.title;
-  const play = (at = 0) => { const n = $('#hint'); if (n) n.hidden = true; f.src = `https://www.youtube-nocookie.com/embed/${h.dataset.id}?autoplay=1&start=${at}&hl=${l}&cc_lang_pref=${l}`; if (!w.isConnected) h.append(w); h.classList.add('playing'); h.scrollIntoView({ behavior: 'smooth' }); };
-  $('.play', h).addEventListener('click', (e) => { e.preventDefault(); play(); });
+  // It plays where the press was: in the opening picture or in the player under it. Chapters use the one that is on, and the player when none is.
+  const tv = $('.tvbox') ?? h; let on = tv;
+  const play = (at = 0, place = on) => { const n = $('#hint'); if (n) n.hidden = true; on.classList.remove('playing'); on = place; f.src = `https://www.youtube-nocookie.com/embed/${h.dataset.id}?autoplay=1&start=${at}&hl=${l}&cc_lang_pref=${l}`; if (w.parentNode !== on) on.append(w); on.classList.add('playing'); on.scrollIntoView({ behavior: 'smooth', block: on === h ? 'start' : 'center' }); };
+  for (const p of new Set([h, tv])) $('.play', p).addEventListener('click', (e) => { e.preventDefault(); play(0, p); });
   $$('[data-at]').forEach((a) => a.addEventListener('click', (e) => { if (!a.href) return; e.preventDefault(); play(+a.dataset.at); }));
 }
 // A page that is online before its film: the date in the reader's own time, and the player by itself when the film is out.
@@ -51,7 +53,7 @@ function comments() {
   if (location.hash === '#comments') go(); else new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); go(); } }, { rootMargin: '900px' }).observe(c);
 }
 // The newest community posts on the home page come only when the reader gets near them.
-function fresh() { const e = $('#latest'); if (e) new IntersectionObserver((x, o) => { if (x[0].isIntersecting) { o.disconnect(); import('./latest.js').then((m) => m.latest(e)).catch(() => $('.mosaic', e)?.remove()); } }, { rootMargin: '700px' }).observe(e); }
+function fresh() { const e = $('#latest'); if (e) new IntersectionObserver((x, o) => { if (x[0].isIntersecting) { o.disconnect(); import('./latest.js').then((m) => m.latest(e)).catch(() => {}); } }, { rootMargin: '700px' }).observe(e); }
 // The number of views comes after the page itself, and only where the page has a place for it.
 function seen() { const e = $('.seen[data-page]'); if (e) (globalThis.requestIdleCallback ?? setTimeout)(() => import('./views.js').then((m) => m.views(e)).catch(() => {})); }
 function visits(api, lang, path) {
@@ -90,6 +92,8 @@ function bar() {
   const t = $('.top'), m = document.createElement('i'); if (!t) return; m.className = 'topmark'; document.body.prepend(m); document.documentElement.style.setProperty('--bar', `${t.offsetHeight}px`);
   new IntersectionObserver((e) => t.classList.toggle('stuck', !e[0].isIntersecting)).observe(m);
 }
+// The bar at the bottom: on the community's writing page the light moves from "Community" to "Write".
+function dock(path) { const d = $$('.dock a'); if (d.length < 5 || !path.startsWith('community/')) return; const look = () => { const w = location.hash.startsWith('#/new'); [[2, w], [4, !w]].forEach(([i, on]) => (on ? d[i].setAttribute('aria-current', 'page') : d[i].removeAttribute('aria-current'))); }; addEventListener('hashchange', look); look(); }
 export function init() {
   const b = document.body, { lang, api = '', path = '' } = b.dataset;
   $$('[data-open]').forEach((x) => (x.onclick = () => $('#' + x.dataset.open).showModal())); $$('dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('a')) d.close(); }));
@@ -98,11 +102,11 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); $$('.sky').forEach(skyMachine); opening(); player(); quiz(); search(lang); account(path); bar(); fresh(); comments(); seen(); visits(api, lang, path);
+  stage(); halls(); $$('.sky').forEach(skyMachine); opening(); player(); quiz(); search(lang); account(path); bar(); dock(path); fresh(); comments(); seen(); visits(api, lang, path);
   const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); } }
-  const nf = $('#nf'); if (nf) { const m = JSON.parse(nf.dataset.t), g = location.pathname.split('/')[1], k = m[g] ? g : store.get('lang') || wanted((x) => m[x]); if (m[k]) { nf.textContent = m[k][0]; $('#nfh').textContent = m[k][1]; $('#nfh').href = m[k][2]; }
+  const nf = $('#nf'); if (nf) {
     // The sources page of a film that came out this minute: say so, look again every 15 seconds for ten minutes, and open it as soon as it is there.
-    if (/^\/s\/[a-z0-9-]+\/?$/.test(location.pathname)) { const w = m[k] ?? m.en, u = location.pathname.replace(/\/?$/, '/'); let n = 0; nf.textContent = w[3]; const t = setInterval(async () => { const r = await fetch(`${u}?n=${Date.now()}`, { cache: 'no-store' }).catch(() => null); if (r?.ok) { clearInterval(t); location.replace(`${u}?n=${Date.now()}`); } else if (++n > 40) { clearInterval(t); nf.textContent = w[0]; } }, 15000); } }
+    if (/^\/s\/[a-z0-9-]+\/?$/.test(location.pathname)) { const w = nf.textContent, u = location.pathname.replace(/\/?$/, '/'); let n = 0; nf.textContent = nf.dataset.soon; const t = setInterval(async () => { const r = await fetch(`${u}?n=${Date.now()}`, { cache: 'no-store' }).catch(() => null); if (r?.ok) { clearInterval(t); location.replace(`${u}?n=${Date.now()}`); } else if (++n > 40) { clearInterval(t); nf.textContent = w; } }, 15000); } }
   const h = $('#hint'), hs = $('#hints'); if (h && hs && !sl && !store.get('lang') && !store.get('nohint')) { const m = JSON.parse(hs.textContent), k = wanted((x) => x === lang || m[x]); if (k && k !== lang) { const a = $('a', h); a.textContent = m[k][0]; a.href = m[k][1]; a.lang = k; a.onclick = () => store.set('lang', k); $('button', h).onclick = () => { h.hidden = true; store.set('nohint', 1); }; h.hidden = false;
     // It leaves by itself: after ten seconds on screen, or as soon as reading starts, and comes back at most three times. The language menu keeps the choice.
     const n = +(store.get('hintn') || 0) + 1; store.set('hintn', n); if (n >= 3) store.set('nohint', 1);
