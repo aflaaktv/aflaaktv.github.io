@@ -40,3 +40,6 @@ whale|En knölval. Ingen har någonsin fotograferat 52-hertzvalen.
 whale2|En knölval hoppar upp ur vattnet
 milky|Under Vintergatan under Perseiderna
 scribe|Den sittande skrivaren, en målad kalkstensstaty från Saqqara, mer än 4 500 år gammal. Louvren
+houadmosaic|Detalj av ett annat bysantinskt kyrkgolv från Idlibprovinsen: mosaiken från Sankt Georgs kyrka i Houad, daterad till år 568, i dag på museet i Maarat al-Numan. Det är inte det nya fyndet.
+hubblesm4|Rymdteleskopet Hubble fotograferat från rymdfärjan Atlantis 2009. Det är inte en bild av planeten eller dess stjärna.
+haruna|Berget Haruna sett från Shibukawa. Dess pimpsten från 500-talet begravde gravarna; själva gravarna syns inte på bilden.

@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Une jeune étoile attire à elle l’atmosphère de sa planète
+D Hubble a vu l’hydrogène de la planète DS Tucanae A b tomber vers son étoile, guidé par le champ magnétique de celle-ci.
+K L’hydrogène de la planète se dirige vers l’étoile à une vitesse de 100 à 400 km/s
+K La planète, de la taille de Neptune, fait le tour de son étoile en huit jours, à environ 140 années-lumière
+K L’étude est publiée dans Nature Astronomy
+U Si la planète perdra toute son atmosphère
+U À quel point l’aspiration magnétique est courante autour d’autres étoiles
+===
+Beaucoup de planètes qui tournent près de leur étoile perdent du gaz. La lumière de l’étoile chauffe leur haute atmosphère, et le vent stellaire souffle d’ordinaire le gaz qui s’échappe vers l’espace. Autour de la jeune étoile DS Tucanae A, le télescope spatial Hubble a vu l’inverse : de l’hydrogène de la planète se dirigeant vers l’étoile, à une vitesse de 100 à 400 kilomètres par seconde [nasa].
+
+La planète, DS Tucanae A b, a à peu près la taille de Neptune. Elle fait le tour de son étoile tous les huit jours, à moins de 13 millions de kilomètres. L’étoile ressemble au Soleil mais elle est jeune, et elle se trouve à environ 140 années-lumière. Le télescope TESS de la NASA a découvert la planète en 2019 [nasa].
+
+## Pris dans les lignes magnétiques
+
+L’équipe est dirigée par Leonardo dos Santos, du Space Telescope Science Institute, et ses modèles ont été réalisés par Andres Presa, de l’université de Leyde. Ils expliquent le flux ainsi : le gaz qui quitte la planète est capté par les lignes du champ magnétique de l’étoile et conduit le long de celles-ci jusqu’aux pôles magnétiques de l’étoile, qui l’avale. Ils appellent cela l’aspiration magnétique, un type de contact entre une étoile et sa planète jamais observé auparavant [nasa] [paper]. Hubble a aussi trouvé de l’hydrogène devant la planète et derrière elle [nasa].
+
+Une jeune étoile comme celle-ci est très active, et son champ magnétique est enchevêtré : certaines lignes relient ses pôles, d’autres forment de petites boucles, d’autres encore s’étendent loin dans l’espace [nasa].
+
+## Une planète qui rapetisse
+
+La planète a moins de 15 fois la masse de la Terre, et elle perd peut-être plus de quatre masses terrestres de gaz par milliard d’années. À ce rythme, elle pourrait perdre toute son atmosphère et finir en noyau rocheux et dense. La perte devrait ralentir à mesure que l’étoile vieillit et se calme [nasa].
+
+Parke Loyd, d’Eureka Scientific, membre de l’équipe, indique que les premiers résultats d’un relevé encore en cours suggèrent que beaucoup de planètes ont des atmosphères qui s’échappent comme celle-ci [nasa].

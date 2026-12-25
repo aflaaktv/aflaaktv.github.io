@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Een jonge ster trekt de atmosfeer van zijn planeet naar zich toe
+D Hubble zag waterstof van de planeet DS Tucanae A b naar zijn ster vallen, geleid door het magneetveld van de ster.
+K Waterstof van de planeet beweegt met 100 tot 400 km/s naar de ster
+K De planeet is zo groot als Neptunus, draait in acht dagen om zijn ster en staat op zo’n 140 lichtjaar
+K De studie is verschenen in Nature Astronomy
+U Of de planeet zijn hele atmosfeer zal verliezen
+U Hoe vaak magnetisch afzuigen bij andere sterren voorkomt
+===
+Veel planeten die dicht bij hun ster draaien, verliezen gas. Het sterlicht verhit hun bovenste atmosfeer, en de sterrenwind blaast het ontsnappende gas meestal de ruimte in. Rond de jonge ster DS Tucanae A zag de Hubble-ruimtetelescoop het omgekeerde: waterstof van de planeet dat met 100 tot 400 kilometer per seconde naar de ster beweegt [nasa].
+
+De planeet, DS Tucanae A b, is ongeveer zo groot als Neptunus. Hij draait elke acht dagen om zijn ster, op minder dan 13 miljoen kilometer afstand. De ster lijkt op de zon maar is jong, en staat op zo’n 140 lichtjaar. NASA’s telescoop TESS ontdekte de planeet in 2019 [nasa].
+
+## Gevangen op magnetische lijnen
+
+Het team wordt geleid door Leonardo dos Santos van het Space Telescope Science Institute, en de modellen zijn gemaakt door Andres Presa van de Universiteit Leiden. Zij verklaren de stroom zo: gas dat de planeet verlaat, wordt opgevangen door lijnen van het magneetveld van de ster en daarlangs naar de magnetische polen van de ster geleid, waar de ster het opslokt. Ze noemen het magnetisch afzuigen, een soort contact tussen een ster en zijn planeet dat nooit eerder was waargenomen [nasa] [paper]. Hubble vond ook waterstof voor en achter de planeet [nasa].
+
+Een jonge ster als deze is heel actief, en zijn magneetveld is warrig: sommige lijnen verbinden zijn polen, andere vormen kleine lussen en weer andere reiken ver de ruimte in [nasa].
+
+## Een planeet die krimpt
+
+De planeet heeft minder dan 15 keer de massa van de aarde en verliest misschien meer dan vier aardmassa’s gas per miljard jaar. In dat tempo kan hij zijn hele atmosfeer kwijtraken en eindigen als een dichte, rotsachtige kern. Het verlies zou moeten afnemen naarmate de ster ouder en rustiger wordt [nasa].
+
+Parke Loyd van Eureka Scientific, lid van het team, zegt dat de eerste resultaten van een nog lopend onderzoek erop wijzen dat veel planeten zulke ontsnappende atmosferen hebben [nasa].

@@ -1,0 +1,24 @@
+# cebf86ed4b
+T En ung stjerne trækker sin planets atmosfære til sig
+D Hubble så brint fra planeten DS Tucanae A b falde mod sin stjerne, ledt af stjernens magnetfelt.
+K Brint fra planeten bevæger sig mod stjernen med 100 til 400 km/s
+K Planeten er på størrelse med Neptun, kredser om sin stjerne på otte dage og ligger omkring 140 lysår væk
+K Undersøgelsen er offentliggjort i Nature Astronomy
+U Om planeten vil miste hele sin atmosfære
+U Hvor almindelig magnetisk udsugning er omkring andre stjerner
+===
+Mange planeter, der kredser tæt på deres stjerner, mister gas. Stjernens lys opvarmer deres øvre atmosfære, og stjernevinden blæser som regel den undslupne gas ud i rummet. Omkring den unge stjerne DS Tucanae A så Hubble-rumteleskopet det modsatte: brint fra planeten, der bevæger sig mod stjernen med 100 til 400 kilometer i sekundet [nasa].
+
+Planeten, DS Tucanae A b, er omtrent på størrelse med Neptun. Den kredser om sin stjerne hver ottende dag, mindre end 13 millioner kilometer væk. Stjernen ligner Solen, men er ung, og den ligger omkring 140 lysår væk. NASA’s teleskop TESS fandt planeten i 2019 [nasa].
+
+## Fanget på magnetiske linjer
+
+Holdet ledes af Leonardo dos Santos fra Space Telescope Science Institute, og modellerne er lavet af Andres Presa fra Leiden Universitet. De forklarer strømmen sådan: Gas, der forlader planeten, fanges af linjer i stjernens magnetfelt og føres langs dem til stjernens magnetiske poler, hvor stjernen sluger den. De kalder det magnetisk udsugning, en slags kontakt mellem en stjerne og dens planet, som aldrig før var set [nasa] [paper]. Hubble fandt også brint foran og bag planeten [nasa].
+
+En ung stjerne som denne er meget aktiv, og dens magnetfelt er filtret: Nogle linjer forbinder dens poler, nogle danner små sløjfer, og andre rækker langt ud i rummet [nasa].
+
+## En planet, der skrumper
+
+Planeten har mindre end 15 gange Jordens masse, og den mister måske mere end fire jordmasser gas pr. milliard år. I det tempo kan den miste hele sin atmosfære og ende som en tæt, klippefyldt kerne. Tabet bør aftage, efterhånden som stjernen ældes og falder til ro [nasa].
+
+Parke Loyd fra Eureka Scientific, et medlem af holdet, siger, at de første resultater fra en kortlægning, der stadig er i gang, tyder på, at mange planeter har sådanne undslippende atmosfærer [nasa].

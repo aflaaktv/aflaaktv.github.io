@@ -1,0 +1,24 @@
+# cebf86ed4b
+T En ung stjärna drar sin planets atmosfär till sig
+D Hubble såg väte från planeten DS Tucanae A b falla mot sin stjärna, lett dit av stjärnans magnetfält.
+K Väte från planeten rör sig mot stjärnan med 100 till 400 km/s
+K Planeten är lika stor som Neptunus, kretsar runt sin stjärna på åtta dagar och ligger cirka 140 ljusår bort
+K Studien är publicerad i Nature Astronomy
+U Om planeten kommer att förlora hela sin atmosfär
+U Hur vanlig magnetisk utsugning är kring andra stjärnor
+===
+Många planeter som kretsar nära sina stjärnor förlorar gas. Stjärnljuset värmer deras övre atmosfär, och stjärnvinden blåser oftast ut den gas som läcker i rymden. Runt den unga stjärnan DS Tucanae A såg rymdteleskopet Hubble motsatsen: väte från planeten som rör sig mot stjärnan med 100 till 400 kilometer per sekund [nasa].
+
+Planeten, DS Tucanae A b, är ungefär lika stor som Neptunus. Den kretsar runt sin stjärna var åttonde dag, på mindre än 13 miljoner kilometers avstånd. Stjärnan liknar solen men är ung, och den ligger cirka 140 ljusår bort. Nasas teleskop TESS upptäckte planeten 2019 [nasa].
+
+## Fångad på magnetiska linjer
+
+Gruppen leds av Leonardo dos Santos vid Space Telescope Science Institute, och modellerna har gjorts av Andres Presa vid Leidens universitet. De förklarar flödet så här: gas som lämnar planeten fångas av linjer i stjärnans magnetfält och leds längs dem till stjärnans magnetiska poler, där stjärnan sväljer den. De kallar det magnetisk utsugning, en sorts kontakt mellan en stjärna och dess planet som aldrig tidigare hade observerats [nasa] [paper]. Hubble hittade också väte framför och bakom planeten [nasa].
+
+En ung stjärna som denna är mycket aktiv, och dess magnetfält är trassligt: vissa linjer förbinder dess poler, vissa bildar små slingor och andra sträcker sig långt ut i rymden [nasa].
+
+## En planet som krymper
+
+Planeten har mindre än 15 gånger jordens massa och förlorar kanske mer än fyra jordmassor gas per miljard år. I den takten skulle den kunna förlora hela sin atmosfär och sluta som en tät, stenig kärna. Förlusten bör avta i takt med att stjärnan åldras och lugnar ner sig [nasa].
+
+Parke Loyd från Eureka Scientific, en av medlemmarna i gruppen, säger att de första resultaten från en kartläggning som fortfarande pågår tyder på att många planeter har sådana läckande atmosfärer [nasa].

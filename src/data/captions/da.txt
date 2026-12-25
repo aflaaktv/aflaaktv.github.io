@@ -40,3 +40,6 @@ whale|En pukkelhval. Ingen har nogensinde fotograferet 52 hertz-hvalen.
 whale2|En pukkelhval springer op af vandet
 milky|Under Mælkevejen under Perseiderne
 scribe|Den siddende skriver, en malet kalkstensstatue fra Saqqara, mere end 4.500 år gammel. Louvre
+houadmosaic|Udsnit af et andet byzantinsk kirkegulv fra Idlib-provinsen: mosaikken fra Sankt Georgs Kirke i Houad, dateret til år 568, i dag på museet i Maarat al-Numan. Det er ikke det nye fund.
+hubblesm4|Hubble-rumteleskopet fotograferet fra rumfærgen Atlantis i 2009. Det er ikke et billede af planeten eller dens stjerne.
+haruna|Bjerget Haruna set fra Shibukawa. Dets pimpsten fra 500-tallet begravede gravene; selve gravene er ikke med på billedet.

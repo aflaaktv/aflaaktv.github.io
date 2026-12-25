@@ -40,3 +40,6 @@ whale|Een bultrug. Niemand heeft de 52-hertzwalvis ooit gefotografeerd.
 whale2|Een bultrug springt uit het water
 milky|Onder de Melkweg tijdens de Perseïden
 scribe|De zittende schrijver, een beschilderd kalkstenen beeld uit Saqqara, meer dan 4500 jaar oud. Louvre
+houadmosaic|Detail van een andere Byzantijnse kerkvloer uit de provincie Idlib: het mozaïek uit de Sint-Joriskerk van Houad, gedateerd 568 n.Chr., nu in het museum van Maarat al-Numan. Het is niet de nieuwe vondst.
+hubblesm4|De Hubble-ruimtetelescoop, gefotografeerd vanuit de spaceshuttle Atlantis in 2009. Het is geen beeld van de planeet of zijn ster.
+haruna|De berg Haruna gezien vanuit Shibukawa. Zijn puimsteen uit de zesde eeuw bedolf de graven; de graven zelf staan niet op de foto.

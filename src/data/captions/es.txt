@@ -40,3 +40,6 @@ whale|Una ballena jorobada. Nadie ha fotografiado nunca a la ballena de 52 herci
 whale2|Una ballena jorobada saltando fuera del agua
 milky|Bajo la Vía Láctea durante las Perseidas
 scribe|El escriba sentado, estatua de caliza pintada de Saqqara, de más de 4500 años. Museo del Louvre
+houadmosaic|Detalle de otro suelo de iglesia bizantina de la provincia de Idlib: el mosaico de la iglesia de San Jorge en Houad, fechado en el 568 d. C., hoy en el museo de Maarat al-Numan. No es el nuevo hallazgo.
+hubblesm4|El telescopio espacial Hubble, fotografiado desde el transbordador Atlantis en 2009. No es una imagen del planeta ni de su estrella.
+haruna|El monte Haruna visto desde Shibukawa. Su piedra pómez del siglo VI sepultó las tumbas; las tumbas no aparecen en la foto.

@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Una estrella joven atrae hacia sí la atmósfera de su planeta
+D El Hubble vio hidrógeno del planeta DS Tucanae A b cayendo hacia su estrella, guiado por el campo magnético de esta.
+K El hidrógeno del planeta avanza hacia la estrella a entre 100 y 400 km/s
+K El planeta, del tamaño de Neptuno, da una vuelta a su estrella cada ocho días, a unos 140 años luz
+K El estudio se publica en Nature Astronomy
+U Si el planeta perderá toda su atmósfera
+U Lo frecuente que es la succión magnética en otras estrellas
+===
+Muchos planetas que orbitan cerca de sus estrellas pierden gas. La luz de la estrella calienta su atmósfera superior, y el viento estelar suele arrastrar el gas que escapa hacia el espacio. Alrededor de la joven estrella DS Tucanae A, el telescopio espacial Hubble vio lo contrario: hidrógeno del planeta avanzando hacia la estrella, a entre 100 y 400 kilómetros por segundo [nasa].
+
+El planeta, DS Tucanae A b, tiene más o menos el tamaño de Neptuno. Da una vuelta a su estrella cada ocho días, a menos de 13 millones de kilómetros. La estrella se parece al Sol, pero es joven, y está a unos 140 años luz. El telescopio TESS de la NASA descubrió el planeta en 2019 [nasa].
+
+## Atrapado en las líneas magnéticas
+
+El equipo está dirigido por Leonardo dos Santos, del Space Telescope Science Institute, y sus modelos los hizo Andres Presa, de la Universidad de Leiden. Explican el flujo así: el gas que abandona el planeta queda atrapado por las líneas del campo magnético de la estrella y es conducido a lo largo de ellas hasta los polos magnéticos de la estrella, que se lo traga. Lo llaman succión magnética, un tipo de contacto entre una estrella y su planeta que nunca se había observado [nasa] [paper]. El Hubble encontró también hidrógeno delante y detrás del planeta [nasa].
+
+Una estrella joven como esta es muy activa, y su campo magnético está enmarañado: algunas líneas unen sus polos, otras forman pequeños bucles y otras se extienden lejos en el espacio [nasa].
+
+## Un planeta que se encoge
+
+El planeta tiene menos de 15 veces la masa de la Tierra, y quizá pierde más de cuatro masas terrestres de gas cada mil millones de años. A ese ritmo podría perder toda su atmósfera y acabar como un núcleo rocoso y denso. La pérdida debería frenarse a medida que la estrella envejezca y se calme [nasa].
+
+Parke Loyd, de Eureka Scientific y miembro del equipo, dice que los primeros resultados de un sondeo aún en curso indican que muchos planetas tienen atmósferas que escapan como esta [nasa].

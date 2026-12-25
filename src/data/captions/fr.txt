@@ -40,3 +40,6 @@ whale|Une baleine à bosse. Personne n’a jamais photographié la baleine de 52
 whale2|Une baleine à bosse bondissant hors de l’eau
 milky|Sous la Voie lactée pendant les Perséides
 scribe|Le Scribe accroupi, statue de calcaire peint de Saqqarah, vieille de plus de 4 500 ans. Musée du Louvre
+houadmosaic|Détail d’un autre sol d’église byzantin de la province d’Idlib : la mosaïque de l’église Saint-Georges de Houad, datée de 568 apr. J.-C., aujourd’hui au musée de Maarat al-Numan. Ce n’est pas la nouvelle découverte.
+hubblesm4|Le télescope spatial Hubble photographié depuis la navette Atlantis en 2009. Ce n’est pas une image de la planète ni de son étoile.
+haruna|Le mont Haruna vu de Shibukawa. Ses ponces du VIe siècle ont enseveli les tombes ; les tombes elles-mêmes ne figurent pas sur la photo.

@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Nuori tähti vetää planeettansa kaasukehää puoleensa
+D Hubble näki planeetta DS Tucanae A b:n vetyä putoavan tähteä kohti tähden magneettikentän ohjaamana.
+K Planeetan vety liikkuu tähteä kohti 100–400 km/s
+K Neptunuksen kokoinen planeetta kiertää tähtensä kahdeksassa päivässä noin 140 valovuoden päässä
+K Tutkimus on julkaistu Nature Astronomy -lehdessä
+U Menettääkö planeetta koko kaasukehänsä
+U Kuinka yleistä magneettinen imu on muiden tähtien ympärillä
+===
+Monet tähtiään lähellä kiertävät planeetat menettävät kaasua. Tähden valo kuumentaa niiden yläilmakehää, ja tähtituuli puhaltaa karkaavan kaasun yleensä avaruuteen. Nuoren DS Tucanae A -tähden ympärillä Hubble-avaruusteleskooppi näki päinvastaista: planeetan vetyä liikkumassa tähteä kohti 100–400 kilometrin sekuntinopeudella [nasa].
+
+Planeetta, DS Tucanae A b, on suunnilleen Neptunuksen kokoinen. Se kiertää tähtensä kahdeksan päivän välein alle 13 miljoonan kilometrin etäisyydellä. Tähti muistuttaa Aurinkoa mutta on nuori, ja se on noin 140 valovuoden päässä. NASAn TESS-teleskooppi löysi planeetan vuonna 2019 [nasa].
+
+## Magneettisiin viivoihin vangittuna
+
+Ryhmää johtaa Leonardo dos Santos Space Telescope Science Institutesta, ja sen mallit teki Andres Presa Leidenin yliopistosta. He selittävät virtauksen näin: planeetalta lähtevä kaasu jää tähden magneettikentän viivoihin ja kulkee niitä pitkin tähden magneettisille navoille, joilla tähti nielaisee sen. He kutsuvat ilmiötä magneettiseksi imuksi, tähden ja sen planeetan väliseksi vuorovaikutukseksi, jota ei ollut aiemmin havaittu [nasa] [paper]. Hubble löysi vetyä myös planeetan edestä ja takaa [nasa].
+
+Tällainen nuori tähti on hyvin aktiivinen, ja sen magneettikenttä on sotkuinen: osa viivoista yhdistää sen navat, osa muodostaa pieniä silmukoita ja osa ulottuu kauas avaruuteen [nasa].
+
+## Kutistuva planeetta
+
+Planeetan massa on alle 15 kertaa Maan massa, ja se menettää ehkä yli neljä Maan massaa kaasua miljardissa vuodessa. Sillä tahdilla se voisi menettää koko kaasukehänsä ja päätyä tiheäksi, kiviseksi ytimeksi. Menetyksen pitäisi hidastua, kun tähti vanhenee ja rauhoittuu [nasa].
+
+Ryhmään kuuluva Parke Loyd Eureka Scientificistä sanoo, että yhä käynnissä olevan kartoituksen ensimmäiset tulokset viittaavat siihen, että monilla planeetoilla on samanlainen karkaava kaasukehä [nasa].

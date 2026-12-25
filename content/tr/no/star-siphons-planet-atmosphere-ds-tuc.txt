@@ -1,0 +1,24 @@
+# cebf86ed4b
+T En ung stjerne trekker planetens atmosfære til seg
+D Hubble så hydrogen fra planeten DS Tucanae A b falle mot stjernen, ledet av stjernens magnetfelt.
+K Hydrogen fra planeten beveger seg mot stjernen med 100 til 400 km/s
+K Planeten er like stor som Neptun, går rundt stjernen på åtte dager og ligger rundt 140 lysår unna
+K Studien er publisert i Nature Astronomy
+U Om planeten vil miste hele atmosfæren
+U Hvor vanlig magnetisk avsuging er rundt andre stjerner
+===
+Mange planeter som går nær stjernene sine, mister gass. Stjernelyset varmer opp den øvre atmosfæren deres, og stjernevinden blåser vanligvis gassen som slipper unna, ut i rommet. Rundt den unge stjernen DS Tucanae A så romteleskopet Hubble det motsatte: hydrogen fra planeten som beveger seg mot stjernen med 100 til 400 kilometer i sekundet [nasa].
+
+Planeten, DS Tucanae A b, er omtrent like stor som Neptun. Den går rundt stjernen sin hver åttende dag, mindre enn 13 millioner kilometer unna. Stjernen ligner Solen, men er ung, og ligger rundt 140 lysår unna. NASAs teleskop TESS fant planeten i 2019 [nasa].
+
+## Fanget på magnetiske linjer
+
+Teamet ledes av Leonardo dos Santos ved Space Telescope Science Institute, og modellene er laget av Andres Presa ved Universitetet i Leiden. De forklarer strømmen slik: Gass som forlater planeten, fanges av linjer i stjernens magnetfelt og føres langs dem til stjernens magnetiske poler, der stjernen sluker den. De kaller det magnetisk avsuging, en form for kontakt mellom en stjerne og planeten dens som aldri var sett før [nasa] [paper]. Hubble fant også hydrogen foran og bak planeten [nasa].
+
+En ung stjerne som denne er svært aktiv, og magnetfeltet er floket: Noen linjer forbinder polene, noen danner små løkker, og andre strekker seg langt ut i rommet [nasa].
+
+## En planet som krymper
+
+Planeten har mindre enn 15 ganger jordens masse, og den mister kanskje mer enn fire jordmasser gass per milliard år. I det tempoet kan den miste hele atmosfæren og ende som en tett, steinete kjerne. Tapet bør avta etter hvert som stjernen blir eldre og roligere [nasa].
+
+Parke Loyd fra Eureka Scientific, et medlem av teamet, sier at de første resultatene fra en kartlegging som fortsatt pågår, tyder på at mange planeter har slike unnslippende atmosfærer [nasa].

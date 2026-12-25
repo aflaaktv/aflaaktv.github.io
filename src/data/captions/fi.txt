@@ -40,3 +40,6 @@ whale|Ryhävalas. Kukaan ei ole koskaan valokuvannut 52 hertsin valasta.
 whale2|Vedestä hyppäävä ryhävalas
 milky|Linnunradan alla perseidien aikaan
 scribe|Istuva kirjuri, maalattu kalkkikiviveistos Sakkarasta, yli 4 500 vuotta vanha. Louvre
+houadmosaic|Yksityiskohta toisesta Idlibin maakunnan bysanttilaisesta kirkon lattiasta: Houadin Pyhän Yrjön kirkon mosaiikki vuodelta 568, nykyään Maarat al-Numanin museossa. Se ei ole uusi löytö.
+hubblesm4|Hubble-avaruusteleskooppi kuvattuna Atlantis-sukkulasta vuonna 2009. Kuva ei esitä planeettaa eikä sen tähteä.
+haruna|Haruna-vuori Shibukawasta nähtynä. Sen 500-luvun hohkakivi hautasi haudat; hautoja itseään ei näy kuvassa.
