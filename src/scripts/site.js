@@ -103,7 +103,11 @@ export function init() {
   const nf = $('#nf'); if (nf) { const m = JSON.parse(nf.dataset.t), g = location.pathname.split('/')[1], k = m[g] ? g : store.get('lang') || wanted((x) => m[x]); if (m[k]) { nf.textContent = m[k][0]; $('#nfh').textContent = m[k][1]; $('#nfh').href = m[k][2]; }
     // The sources page of a film that came out this minute: say so, look again every 15 seconds for ten minutes, and open it as soon as it is there.
     if (/^\/s\/[a-z0-9-]+\/?$/.test(location.pathname)) { const w = m[k] ?? m.en, u = location.pathname.replace(/\/?$/, '/'); let n = 0; nf.textContent = w[3]; const t = setInterval(async () => { const r = await fetch(`${u}?n=${Date.now()}`, { cache: 'no-store' }).catch(() => null); if (r?.ok) { clearInterval(t); location.replace(`${u}?n=${Date.now()}`); } else if (++n > 40) { clearInterval(t); nf.textContent = w[0]; } }, 15000); } }
-  const h = $('#hint'), hs = $('#hints'); if (h && hs && !sl && !store.get('lang') && !store.get('nohint')) { const m = JSON.parse(hs.textContent), k = wanted((x) => x === lang || m[x]); if (k && k !== lang) { const a = $('a', h); a.textContent = m[k][0]; a.href = m[k][1]; a.lang = k; a.onclick = () => store.set('lang', k); $('button', h).onclick = () => { h.hidden = true; store.set('nohint', 1); }; h.hidden = false; addEventListener('scroll', () => { if (scrollY > innerHeight * 0.6) h.hidden = true; }, { passive: true }); } }
+  const h = $('#hint'), hs = $('#hints'); if (h && hs && !sl && !store.get('lang') && !store.get('nohint')) { const m = JSON.parse(hs.textContent), k = wanted((x) => x === lang || m[x]); if (k && k !== lang) { const a = $('a', h); a.textContent = m[k][0]; a.href = m[k][1]; a.lang = k; a.onclick = () => store.set('lang', k); $('button', h).onclick = () => { h.hidden = true; store.set('nohint', 1); }; h.hidden = false;
+    // It leaves by itself: after ten seconds on screen, or as soon as reading starts, and comes back at most three times. The language menu keeps the choice.
+    const n = +(store.get('hintn') || 0) + 1; store.set('hintn', n); if (n >= 3) store.set('nohint', 1);
+    const go = () => { if (!h.matches(':hover,:focus-within')) h.hidden = true; }; setTimeout(go, 10000); h.addEventListener('pointerleave', () => setTimeout(go, 3000));
+    addEventListener('scroll', () => { if (scrollY > Math.min(160, innerHeight * 0.6)) h.hidden = true; }, { passive: true }); } }
 }
 grow();
 if (!globalThis.AFLAAK_PREVIEW) init();

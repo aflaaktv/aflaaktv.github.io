@@ -1,0 +1,45 @@
+#motto|topics|proof
+en|Beyond what we know|History, science and space|Evidence, not hype
+ar|أبعد مما نعرف|التاريخ والعلم والكون|أدلة لا مبالغات
+es|Más allá de lo que sabemos|Historia, ciencia y espacio|Pruebas, no humo
+pt|Além do que sabemos|História, ciência e espaço|Evidências, não exageros
+fr|Au-delà du connu|Histoire, science et espace|Des preuves, pas du sensationnel
+de|Jenseits des Bekannten|Geschichte, Wissenschaft und Weltall|Belege statt Hype
+it|Oltre ciò che sappiamo|Storia, scienza e spazio|Prove, non sensazionalismo
+nl|Voorbij wat we weten|Geschiedenis, wetenschap en ruimte|Bewijs, geen hype
+ca|Més enllà del que sabem|Història, ciència i espai|Proves, no fum
+ru|За пределами известного|История, наука и космос|Доказательства, а не шумиха
+uk|За межами відомого|Історія, наука і космос|Докази, а не галас
+bg|Отвъд познатото|История, наука и космос|Доказателства, не шум
+sr|Изван граница познатог|Историја, наука и свемир|Докази, а не сензације
+hr|Izvan granica poznatog|Povijest, znanost i svemir|Dokazi, a ne senzacije
+sl|Onkraj znanega|Zgodovina, znanost in vesolje|Dokazi, ne senzacije
+sk|Za hranicami poznaného|História, veda a vesmír|Dôkazy, nie senzácie
+cs|Za hranicemi poznaného|Historie, věda a vesmír|Důkazy, ne senzace
+pl|Poza granicami tego, co znamy|Historia, nauka i kosmos|Dowody, nie sensacje
+hu|Túl az ismerten|Történelem, tudomány és világűr|Bizonyítékok, nem szenzációk
+ro|Dincolo de ceea ce știm|Istorie, știință și spațiu|Dovezi, nu senzațional
+sq|Përtej asaj që dimë|Historia, shkenca dhe hapësira|Prova, jo zhurmë
+el|Πέρα από όσα ξέρουμε|Ιστορία, επιστήμη και διάστημα|Τεκμήρια, όχι υπερβολές
+tr|Bildiklerimizin ötesinde|Tarih, bilim ve uzay|Abartı değil, kanıt
+uz|Bilganlarimizdan nariga|Tarix, fan va koinot|Shov-shuv emas, dalil
+ka|იმის მიღმა, რაც ვიცით|ისტორია, მეცნიერება და კოსმოსი|მტკიცებულება და არა სენსაცია
+he|מעבר למה שאנחנו יודעים|היסטוריה, מדע וחלל|ראיות, לא רעש
+fa|فراتر از آنچه می‌دانیم|تاریخ، علم و فضا|شواهد، نه هیاهو
+hi|जो हम जानते हैं, उससे आगे|इतिहास, विज्ञान और अंतरिक्ष|प्रमाण, सनसनी नहीं
+th|ไกลกว่าที่เรารู้|ประวัติศาสตร์ วิทยาศาสตร์ และอวกาศ|หลักฐาน ไม่ใช่กระแส
+vi|Vượt xa những gì ta biết|Lịch sử, khoa học và vũ trụ|Bằng chứng, không thổi phồng
+id|Melampaui yang kita ketahui|Sejarah, sains, dan antariksa|Bukti, bukan sensasi
+ms|Melangkaui apa yang kita tahu|Sejarah, sains dan angkasa|Bukti, bukan sensasi
+fil|Higit pa sa ating nalalaman|Kasaysayan, agham at kalawakan|Ebidensiya, hindi ingay
+zh-Hans|超越已知|历史、科学与太空|讲证据，不炒作
+zh-Hant|超越已知|歷史、科學與太空|講證據，不炒作
+ja|既知の、その先へ|歴史、科学、宇宙|誇張ではなく証拠を
+ko|우리가 아는 것, 그 너머|역사, 과학, 우주|과장이 아닌 증거로
+sv|Bortom det vi vet|Historia, vetenskap och rymd|Bevis, inte hajp
+no|Bortenfor det vi vet|Historie, vitenskap og verdensrom|Bevis, ikke hype
+da|Hinsides det kendte|Historie, videnskab og rummet|Beviser, ikke hype
+fi|Tuntemamme tuolla puolen|Historia, tiede ja avaruus|Todisteita, ei kohua
+is|Handan þess sem við vitum|Saga, vísindi og geimurinn|Sönnunargögn, ekki æsifréttir
+et|Kaugemal sellest, mida teame|Ajalugu, teadus ja kosmos|Tõendid, mitte kära
+lt|Anapus to, ką žinome|Istorija, mokslas ir kosmosas|Įrodymai, ne sensacijos

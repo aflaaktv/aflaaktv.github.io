@@ -3,6 +3,8 @@ const [head, ...rows] = fs.readFileSync('src/data/ui.txt', 'utf8').trim().split(
 const keys = head.slice(1).split('|');
 export const ui = {};
 for (const r of rows) { const [c, ...v] = r.split('|'); ui[c] = Object.fromEntries(keys.map((k, i) => [k, v[i]])); }
+// The site's headline, what it is about and its promise, each in the natural words of its language.
+for (const r of fs.readFileSync('src/data/motto.txt', 'utf8').trim().split('\n').slice(1)) { const [c, ...v] = r.split('|'); ui[c].motto = v[0]; ui[c].themes = v[1]; ui[c].proof = v[2]; }
 export const num = (lang, n) => new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-latn' : lang === 'fa' ? 'fa' : lang, { maximumFractionDigits: 0 }).format(n);
 export const fill = (s, n) => s.replace('{n}', n);
 export const year = (lang, y) => fill(ui[lang][y < 0 ? 'bc' : 'ad'], lang === 'fa' ? new Intl.NumberFormat('fa', { useGrouping: false }).format(Math.abs(y)) : String(Math.abs(y)));

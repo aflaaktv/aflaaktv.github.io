@@ -11,7 +11,7 @@
 body>footer{padding-bottom:var(--dock)}.stage,.mapapp{height:calc(100svh - var(--dock))}
 .hint,body .toast{bottom:calc(var(--dock) + 14px)}
 /* the first screen of the home page: title, text and buttons fit between the menu and the bar */
-.stage{min-height:540px}.stage .say{padding-bottom:98px}.stage .say h2{font-size:calc(var(--k)*var(--fit,1)*clamp(48px,14.500vw,84px))}
+.stage{min-height:540px}.stage .say{padding-bottom:98px}
 /* room for the keyboard, and nothing over a film that plays */
 body:has(input:not([type=checkbox],[type=radio],[type=range]):focus,textarea:focus) .dock,body:has(.hero.playing) .dock{display:none}
 }

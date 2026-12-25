@@ -18,10 +18,10 @@ const { lang } = Astro.props;
 const u = ui[lang];
 // One, two or five cards: the numbers that fill whole rows.
 const fresh = articles.slice(0, articles.length >= 5 ? 5 : articles.length >= 2 ? 2 : 1);
+const DOT = /^(zh|ja)/;
 const INTRO = { en: 'Documentaries on ancient mysteries, science and space, each with a full article and every source.', ar: 'أفلام وثائقية عن الألغاز القديمة والعلوم والفضاء، ومع كل فيلم مقالة كاملة وكل مصادره.' };
 ---
-<Base lang={lang} title={u.tagline} desc={`${INTRO[lang] ?? u.tagline} ${films.map((v) => text(v, lang).title).join(' · ')}`}>
-  <h1 class="vh">AFLAAK{lang === 'ar' && ' أفلاك'}: {u.tagline}</h1>
+<Base lang={lang} title={`${u.motto} | ${u.themes}`} desc={`${INTRO[lang] ?? [u.themes, u.proof].join(DOT.test(lang) ? '。' : '. ') + (DOT.test(lang) ? '。' : '.')} ${films.map((v) => text(v, lang).title).join(' · ')}`}>
   <Stage lang={lang} />
   <Doors lang={lang} />
   <section class="papers band"><h2><a href={href(lang, 'news/')}>{u.news}</a></h2><News list={news.slice(0, 4)} lang={lang} /></section>

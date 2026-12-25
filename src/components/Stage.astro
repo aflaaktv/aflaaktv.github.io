@@ -1,5 +1,6 @@
 ---
 // The opening screen: every film gets the whole window in turn, and the strip below moves between them.
+import '../styles/motto.css';
 import Photo from './Photo.astro';
 import { ui, ago } from '../data/ui.js';
 import { films, text, yearsAgo, opened } from '../lib/content.js';
@@ -17,6 +18,7 @@ const pause = { en: 'Pause', ar: 'إيقاف مؤقت' }[lang] ?? 'Pause';
     <div class="say" style={`--fit:${fit(t.title)}`}><h2><a href={href(lang, `films/${v.slug}/`)}>{t.title}</a></h2><p>{t.dek}</p>
       <p class="acts">{soon && <a class="btn go" data-until={wait} href={href(lang, `films/${v.slug}/`)}>{u.article}</a>}<a class="btn go" data-from={wait} hidden={soon} href={href(lang, `films/${v.slug}/`)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z" /></svg>{u.watch}</a><a class="btn sub1" href={subscribe}><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 5h16a2.500 2.500 0 0 1 2.500 2.500v9A2.500 2.500 0 0 1 20 19H4a2.500 2.500 0 0 1-2.500-2.500v-9A2.500 2.500 0 0 1 4 5zm6 3.700v6.600l5.700-3.300z" /></svg>{u.subscribe}</a><a class="btn src1" href={href(lang, `films/${v.slug}/`) + '#sources'}>{u.sources}</a></p></div>
   </article>; })}
+  <div class="motto"><h1><span class="vh">AFLAAK{lang === 'ar' && ' أفلاك'}: </span>{u.motto}</h1><p><span>{u.proof}</span> <span>{u.themes}</span></p></div>
   <div class="strip"><button class="hold" aria-label={pause} aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" /></svg></button>
     {list.map((v, i) => { const pic = hero[v.slug]; return <button class="tab" data-i={i} aria-current={i ? undefined : 'true'} aria-label={text(v, lang).title}><Photo name={pic} alt="" sizes="(max-width:860px) 90px, 270px" small eager /><span>{ago(lang, yearsAgo(v))}</span><i></i></button>; })}</div>
 </section>
