@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Piramidalar aslida qanday qurilgan?
+D Ish kundaligi, yo‘qolgan daryo va bir uyum ho‘l qum savolning har qanday yo‘qolgan texnologiyadan ko‘proq qismiga javob beradi. Bir qismi hali ochiq.
+C Buyuk piramidani turar joy va ovqat bilan ta’minlangan uyushgan guruhlar qurgan | Merer kundaligi va Gizadagi ishchilar shahri mehnat qanday boshqarilganini ko‘rsatadi.
+C Piramida toshi suv orqali kelgan | Kundalik, gulchang va tuproq namunalari Gizadagi Nil tarmog‘iga ishora qiladi.
+C Ho‘l qum chanalarni tortishni osonlashtirgan | Fizikasi o‘lchangan. Qabrdagi rasm suyuqlik quyilayotganini ko‘rsatadi.
+C Piramida bloklari qiya yo‘laklar yordamida ko‘tarilgan | Qiya yo‘laklar moddiy izi bor yagona usul. Aniq loyihasi noma’lum.
+C Buyuk piramida ichida katta yashirin bo‘shliq bor | Uchta myuon usuli bir fikrda. Uning vazifasi noma’lum.
+C Sun’iy yo‘ldoshlar piramidalar ostida yashirin tarmoqni ko‘rgan | Maqola 2026-yil avgustida qaytarib olindi.
+C Piramida bloklari beton kabi quyilgan | Geologlar tabiiy, qatlamli ohaktosh topadi.
+C Buyuk piramida elektr stansiyasi bo‘lgan | Buni na simlar, na yoqilg‘i, na chiqindi, na matn tasdiqlaydi.
+F Manbalar ro‘yxatida mutaxassislar maqolalari tadqiqot deb belgilangan edi. Endi ularning o‘z yorlig‘i bor.
+===
+Saqlanib qolgan chizma yo‘q. Undan deyarli yaxshiroq narsa bor: Buyuk piramidaga kemada tosh tashigan odamning ish kundaligi. Uning atrofida daryo balchig‘i, karyer devorlari va zarralar fizikasidan dalillar to‘plandi. Film ularni isbotlangandan asossizgacha to‘rt darajaga ajratadi. Mana hujjatlar.
+
+## Uni qurgan odamlar
+
+2013-yilda Pyer Talle boshchiligidagi fransuz-misr guruhi Qizil dengiz bo‘yidagi port Vodi al-Jarfda papiruslar topdi. Bular ma’lum bo‘lgan eng qadimgi yozuvli papiruslar. Ularda Merer ismli nazoratchi guruhi ohaktoshni Turadan Gizaga qanday tashiganini va shohning ota yoki ona bir qarindoshi Anxxafga hisobot berganini yarim kunma-yarim kun yozib boradi [smith]. Tallening nashri guruhni 40 ga yaqin kishi deb ko‘rsatadi va kundalikni Xufu hukmronligining 26-yiliga, ma’lum bo‘lgan so‘nggi yilga qo‘yadi [merer].
+
+Sfinksdan janubda Mark Lener guruhi shunday odamlar yashagan shaharni qazib ochgan: novvoyxonalar, yotoqxonalar va ko‘p miqdorda mol suyaklari [smith]. Bu turar joy va ovqat bilan ta’minlangan uyushgan mehnat edi.
+
+## Yo‘qolgan daryo
+
+Piramidalar cho‘l chetida, bugungi Nildan uzoqda turadi. Ikki tadqiqot nega bu muammo bo‘lmaganini tushuntiradi. Giza toshqin tekisligidagi gulchang daryoning bir tarmog‘i Xufu, Xafra va Menkaura hukmronligi davomida baland turganini ko‘rsatadi [sheisha]. 2024-yilda radar tasvirlari va tuproq namunalari ko‘pchilik piramidalar turgan plato etagi bo‘ylab Ahramat deb nomlangan uzun so‘ngan tarmoqni aniqladi; tosh yo‘laklar uning qirg‘og‘ida tugaydi [ahramat].
+
+## Toshni siljitish
+
+Misr qabridagi rasm ulkan haykal ortilgan chana oldida suyuqlik quyayotgan odamni ko‘rsatadi. 2014-yilda Amsterdamdagi fiziklar bu fikrni sinab ko‘rdi. Ozgina suv qumni qotiradi va ishqalanishni keskin kamaytiradi. Suvning ortig‘i buni buzadi [sand].
+
+Hatnub alebastr karyerida arxeologlar Xufu davridan qolgan, yonlarida zina va ustun chuqurlari bor tik qiya yo‘lakni topdi; u bloklarni 20 foiz va undan ortiq qiyalikdan tortib chiqarish uchun qurilgan [hatnub]. Bu Xufu ishchilari og‘ir yukni tik yo‘lakdan tortishni bilganini isbotlaydi. Xuddi shu tizim Gizada bo‘lganini isbotlamaydi.
+
+## Ko‘tarish
+
+Bu ochiq qism. To‘g‘ri, zigzag, burama va ichki qiya yo‘laklarning hammasi taklif qilingan. 2026-yilda kompyuter modeli piramida qirralari bo‘ylab qoldirilib, oxirida to‘ldiriladigan yo‘lak toshlarni Xufu hukmronligi ichida joylashtira olishini ko‘rsatdi [edge]. Ishlaydigan model topilma emas, imkoniyat. Buyuk piramidani bitkazgan yo‘lakni hali hech kim topmagan.
+
+## Bo‘shliqlar va radar da’vosi
+
+Kosmik nurlar toshdan o‘tib, yo‘l-yo‘lakay siyraklashadi. Ulardan foydalanib ScanPyramids guruhi 2017-yilda Katta galereya ustida uzunligi kamida 30 metr bo‘lgan bo‘shliqni topdi [void], 2023-yilda esa shimoliy yuz ortidagi taxminan to‘qqiz metrlik yo‘lakni o‘lchadi [corridor]. Birinchisi bo‘yicha uchta aniqlash usuli bir fikrda bo‘ldi. Bo‘shliqlar nima uchun kerak bo‘lgani noma’lum.
+
+2022-yildagi alohida maqola sun’iy yo‘ldosh radari piramida ichida tuzilmalar tarmog‘ini ko‘rganini da’vo qildi. Jurnali uni jiddiy uslubiy kamchiliklar va statistik xatolar sababli 2026-yil 10-avgustda qaytarib oldi. Mualliflar rozi emas [retraction].
+
+## Beton, Orion va elektr stansiyasi
+
+Bloklar beton kabi quyilgan degan fikrni geologlar o‘rganib, javob bergan: ular toshqotgan qoldiqlari va qatlamlari joyida turgan tabiiy ohaktoshni topadi [concrete]. Orionga moslik uchun xaritani teskari aylantirish kerak [krupp]. Elektr stansiyasi uchun sim ham, yoqilg‘i ham, chiqindi ham, matn ham yo‘q. Izsiz fikr ertakdir.

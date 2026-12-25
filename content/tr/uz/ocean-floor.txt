@@ -1,0 +1,56 @@
+# 8ee706e146
+T Okeanning xaritalanmagan tubida nima yotibdi?
+D Dengiz tubining uchdan ikkidan ortig‘i hech qachon batafsil o‘lchanmagan. O‘z ko‘zimiz bilan ko‘rganimiz kichik bir shtatga sig‘ardi.
+C Dengiz tubining 71 foizi hali xaritaga tushirilmagan | Seabed 2030 2026-yil aprelida xaritalangan ulushni 28,7% deb ko‘rsatdi.
+C Chuqur dengiz tubining taxminan 0,001 foizini ko‘rganmiz | Bu qayd etilgan sho‘ng‘ishlar asosidagi taxmin. Ba’zi sho‘ng‘ishlar hech qachon ommaga ochilmagan.
+C Dengiz tubidagi nodullar zulmatda kislorod hosil qiladi | Asboblar o‘sishni qayd etdi. Keyingi maqolalar sababni bahsga qo‘yadi, jurnal esa tadqiqot haqidagi xavotirlarni ko‘rib chiqmoqda.
+C 1979-yilgi konchilik sinovi hali ham dengiz tubida ko‘rinadi | Olimlar 2023-yilda qaytib borib, taxminan 4 700 metrda izlarni topdi.
+F Keti Kroff Bell va hamkasblari tadqiqotiga havola matbuot xabariga olib borardi. Endi u tadqiqotning o‘ziga olib boradi.
+===
+Oy dengiz tubidan yaxshiroq xaritalangan degan gapni tez-tez eshitamiz. Bu bitta aniq ma’noda to‘g‘ri. Yorug‘lik va radar bo‘sh fazodan o‘tadi, dengiz suvida esa eng yaxshi holatda o‘nlab metr ichida so‘nadi [mayer]. Chuqurlikni xaritaga tushirish uchun kema uning ustidan suzib o‘tib, pastga tovush yuborishi kerak. Bu maqola pog‘onama-pog‘ona pastga tushadi: nima o‘lchangan, nima taxmin qilingan, nima ko‘rilgan va nimani hali hech kim hal qilmagan.
+
+## Ko‘rinmaydigan tubni chizish
+
+Zamonaviy tadqiqot kemasi yelpig‘ichdek tovush nurlarini yuborib, har bir aks sado vaqtini o‘lchaydi [noaamap]. Suv qancha chuqur bo‘lsa, bitta nur qoplaydigan maydon shuncha keng. Shuning uchun dunyo xaritalarini to‘playdigan Seabed 2030 loyihasi suv chuqurlashgan sari kamroq tafsilot so‘raydi: sayozroq suvda eni 100 metr, eng chuqur novlarda esa 800 metr bo‘lgan kvadratlar [mayer]. Kvadratga bitta chuqurlik o‘lchovi tushishi bilan u xaritalangan hisoblanadi.
+
+Shu o‘lchov bo‘yicha 2026-yil aprelida dunyo dengiz tubining 28,7 foizi xaritalangan edi, o‘tgan yili deyarli besh million kvadrat kilometr qo‘shildi [iho]. Demak, 71,3 foiz qoldi. Xaritalangan qism taxminan 104 million kvadrat kilometrni tashkil etadi, bu butun quruqlik maydonining uchdan ikkidan ortig‘i [iho].
+
+Qolgani sekin ish. 2018-yilda loyiha ortidagi olimlar bitta kemaga 200 metrdan chuqur suvlarni tugatish uchun taxminan 350 yil, sayoz dengizlar uchun esa yana taxminan 620 yil kerak bo‘lishini hisobladi [mayer]. Shuning uchun ular bir vaqtda ko‘p kemaga hamda kompaniya va idoralarda bor, lekin hech qachon ulashilmagan chuqurlik o‘lchovlariga umid qiladi.
+
+## Sun’iy yo‘ldoshlar nimani his qila oladi
+
+Xaritalanmagan degani noma’lum degani emas. Suv osti tog‘ining ortiqcha massasi bor. Uning tortishish kuchi suvni o‘ziga tortib, ustidagi dengiz yuzasini juda oz ko‘taradi va sun’iy yo‘ldoshlar bu do‘nglikni o‘lchay oladi [swot]. 2022-yil dekabrida uchirilgan Amerika–Fransiya SWOT yo‘ldoshi buni shunchalik yaxshi qiladiki, uning bir yillik ma’lumoti o‘ttiz yillik eski o‘lchovlardan ko‘proq tafsilot ko‘rsatadi [yu]. Ma’lum suv osti tog‘lari soni 44 000 dan 100 000 gacha oshishi mumkin [swot].
+
+Bu hali ham xira tasvir, aniqligi taxminan sakkiz kilometr [yu]. Xira degani nima ekanini yo‘qolgan MH370 samolyotini izlash ko‘rsatadi. Kemalar 2014–2016-yillarda Hind okeanining taxminan 279 000 kvadrat kilometrini xaritaladi. Hududning avvalgi xaritalarida bitta nuqta besh kvadrat kilometrdan ortiqni bildirardi. Kemalar futbol maydonidek shakllarni ajrata olardi. Ular besh kilometrdan ortiq pastga tushadigan suv osti tog‘ yonbag‘rini hamda 150 dan ortiq suv osti tog‘i va kichikroq tepaliklarni xaritaga tushirdi [mh370].
+
+Bo‘shliqlar odamlarga zarar yetkazishi mumkin. 2005-yilda Amerikaning San-Fransisko suv osti kemasi xaritalarida bo‘lmagan suv osti tog‘iga urildi [noaamap].
+
+## Xaritalangan degani ko‘rilgan degani emas
+
+Xarita joyning shaklini beradi, u yerda nima yashashini emas. Buning uchun kimdir kamera bilan yoki derazadan qarashi kerak. 2025-yilda Keti Kroff Bell boshchiligidagi guruh 1958-yildan beri qilingan chuqur sho‘ng‘ishlarning 43 681 yozuvini to‘pladi. Ular birgalikda ko‘pi bilan 3 823 kvadrat kilometrni, chuqur dengiz tubining taxminan 0,001 foizini qoplaydi [bell]. Mualliflar buni AQShning eng kichik shtati Rod-Aylend bilan taqqoslaydi.
+
+Namuna bir tomonga og‘gan ham. Sho‘ng‘ishlarning 97 foizini besh mamlakat bajargan, kanyon va yonbag‘irlarga keng tekisliklardan ancha ko‘p borilgan [bell]. Ba’zi kompaniya va hukumatlar sho‘ng‘ishlarini sir tutadi, shuning uchun haqiqiy son kattaroq. O‘n baravar katta bo‘lganda ham, u hali atigi 0,01 foizcha bo‘lardi [bellnews].
+
+Bir qarash butun fanni o‘zgartirishi mumkin. 1977-yil fevralida geologlar iliq buloqlarni izlab, Galapagos orollari yaqinida kamerani taxminan 2 500 metrga tushirdi. Bortda biolog yo‘q edi, chunki kerak bo‘lishini hech kim tasavvur qilmagan. Ular buloqlarni, atrofida esa quyosh nuri emas, suv kimyosi hisobiga yashaydigan chig‘anoqlar, midiyalar, qisqichbaqalar va naychali chuvalchanglarni topdi [whoi].
+
+## Metall toshlar tekisligi
+
+Gavayi bilan Meksika orasida Klarion-Klipperton zonasi yotadi; bu taxminan olti million kvadrat kilometrlik chuqur tekislik bo‘lib, ko‘p qismiga nodul deb ataladigan, metallga boy to‘q tosh bo‘laklari sochilgan. Kompaniyalar ularni qazib olmoqchi. 2023-yilda yozuvlarni birlashtirgan biologlar zonadan 5 578 xil hayvonni sanadi va ularning 88–92 foizida hali ilmiy nom yo‘qligini baholadi [rabone].
+
+Konchilik nima qoldirishi haqida ozgina bilamiz. 1979-yilda sinov mashinasi tekislikdan taxminan 4 700 metr chuqurlikda yurib o‘tgan. Olimlar 2023-yilda qaytdi. Izlar hali o‘sha yerda edi. Balchiqdagi mayda hayvonlar asosan qaytib kelgan, ba’zi yirikroq bir hujayrali jonzotlar ham joylashib olgan. Bir joyga yopishib yashaydigan yirikroq hayvonlar hali juda kam edi [track].
+
+## Kislorod jumbog‘i
+
+2024-yilda bir guruh o‘sha zonadan g‘alati narsani xabar qildi. Tubga qo‘yilgan yopiq kameralarda, to‘liq zulmatda, hayvonlar va mikroblar ishlatgani sari kislorod asta-sekin kamayishi kerak. Buning o‘rniga u oshdi, ba’zi kameralarda ikki kun ichida odatdagi darajadan uch baravardan ko‘proqqa yetdi. Mualliflar nodullar yuzasidagi nuqtalar orasida 0,95 voltgacha o‘lchadi va toshlar batareyadek ishlab, dengiz suvini parchalashi mumkinligini taklif qildi [dark].
+
+Da’vo bahsli. Mualliflarning o‘zi aytganidek, dengiz suvini shu yo‘l bilan parchalash uchun taxminan 1,6 volt kerak [dark]. 2025-yil dekabrida bir guruh tanqidchilar o‘sishni kameralarda qolib ketgan havo izohlashi mumkinligini ta’kidladi va kislorod bilan birga paydo bo‘lishi kerak bo‘lgan vodorodni hech kim o‘lchamaganini qayd etdi [downes]. 2026-yilda boshqa maqola nodullar bilan kislorod orasida bog‘liqlik topmadi; kislorod nodulsiz kameralarda ham oshgan [webber]. 2026-yil aprelidan beri esa birinchi tadqiqotda jurnalining eslatmasi bor: muharrirlar u haqdagi xavotirlarni ko‘rib chiqmoqda va tugatgach ko‘proq aytadi [dark].
+
+Bu bahsning ikkala tomonida ham pul turibdi. Nodullarni qazib olmoqchi bo‘lgan The Metals Company birinchi tadqiqotning asosiy moliyachisi edi [dark]. Tanqidchilarning bir nechtasi, o‘zlari aytganidek, unda ishlaydi [downes] [webber]. 2026-yilgi maqola taqrizchilari ham o‘zaro kelisha olmadi: sentabrgacha ikkitasi ma’qulladi, bittasida e’tirozlar bor edi, ikkitasi ma’qullamadi [webber]. Asboblar o‘sishni qayd etdi. O‘sha kislorodni dengiz tubi hosil qilganmi, bu ochiq savol.
+
+## Kim qaror qiladi
+
+Chuqur tekislik barcha mamlakatlar suvlaridan tashqarida yotadi, shuning uchun uning qoidalarini Xalqaro dengiz tubi tashkiloti belgilaydi. 2026-yil iyulida uning kengashi sessiyani yana konchilik qoidalarini qabul qilmasdan yopdi va keyingi muzokaralarni 2027-yil martiga belgiladi [isa].
+
+Qolganlarimiz dengiz tubiga o‘zimiz sezganimizdan ko‘proq bog‘liqmiz. Unda yotgan kabellar mamlakatlar orasida o‘tadigan ma’lumotning 99 foizdan ortig‘ini tashiydi va yiliga 150–200 marta, asosan baliq ovlash anjomlari va langarlardan shikastlanadi [itu]. Sunami haqida ogohlantirish va iqlim tadqiqotlari uchun ham uning shakli kerak [noaamap].
+
+Ishonch bilan aytish mumkin bo‘lgan narsa kamtarona. Biz okean tubining chorakdan sal ko‘prog‘ini o‘lchadik, deyarli hech qismiga qaramadik. Hech kim chizmagan joyning qadrini baholash qiyin.

@@ -1,0 +1,15 @@
+# 84021078be
+T “2,2 million yangi material” nimani anglatadi?
+D Sarlavha to‘g‘ri, lekin uni noto‘g‘ri o‘qish oson. Mana bu son nimani sanaydi.
+C Sun’iy intellekt 2,2 million yangi material yaratdi | U tuzilmalarni bashorat qildi. Ularni yaratish alohida qadam.
+C Sun’iy intellekt 800 yillik material kashfiyotini birdaniga qildi | Bu DeepMindning o‘z taqqoslashi va qanday sanashingizga bog‘liq.
+===
+2023-yil noyabrida Nature jurnalidagi maqola Google DeepMind o‘rgatgan sun’iy intellekt GNoME ni tasvirladi. U fizika hisob-kitoblariga ko‘ra o‘sha elementlarning ma’lum birikmalaridan barqarorroq 2,2 million kristall tuzilmasini topdi [gnome]. DeepMind buni avvalgi sur’atdagi deyarli 800 yillik bilim bilan taqqosladi [deepmind].
+
+## Son nimani sanaydi
+
+U bashoratlarni sanaydi. Eng umidli qismi 380 000 ga yaqin tuzilma ro‘yxati. Barqaror tuzilmalarning 736 tasi uchun mustaqil isbot bor, chunki laboratoriyalar ularni yaratgan edi [gnome].
+
+## Nimani sanamaydi
+
+U yangi batareyalarni yoki tezroq chiplarni sanamaydi. Barqaror kristall mo‘rt, zaharli, haddan tashqari qimmat yoki shunchaki zerikarli bo‘lishi mumkin. Ba’zi kimyogarlar yozuvlarning qanchasi chindan yangi va foydali ekanini ham so‘ragan. Ro‘yxat borishga arziydigan joylar xaritasi. Yo‘lning ko‘p qismi hali oldinda.

@@ -1,0 +1,20 @@
+# 233c11715f
+T Nega vombat kub shaklida najas chiqaradi?
+D Buni qilishi ma’lum bo‘lgan yagona hayvon shu. Siri cho‘ziluvchan ichakning oxirgi qismida.
+C Vombatlarning orqa chiqaruv teshigi kvadrat | Shakl ichak ichida hosil bo‘ladi.
+C Kublarning burchaklarini vombat ichagining notekis qattiqligi hosil qiladi | Yorib o‘rganish, cho‘zish sinovlari va model bir fikrda.
+C Kub shaklidagi najas vombatlarga hududini belgilashga yordam beradi | Bu ishonarli va tez-tez takrorlanadi, ammo yaxshi sinalmagan.
+===
+Oddiy vombat Avstraliyada yashaydigan yumaloq, uyquchi, o‘t yeydigan xaltali hayvon. U ortidan tartibli jigarrang kublar qoldiradi. Tanasida kvadrat teshik yo‘q, unda burchaklar qayerdan keladi?
+
+## Oxirgi qismiga qarang
+
+Patrisiya Yang va Devid Xu boshchiligidagi guruh vombatlarni yorib, ichak devorlarini sinab ko‘rdi. Kublar ichakning oxirgi 17 foizida hosil bo‘ladi. Ichak halqasi bo‘ylab ba’zi joylar qolganidan taxminan ikki baravar qalin va to‘rt baravar qattiq [yang].
+
+Qattiq joylar tez siqiladi, yumshoqlari sekin ergashadi. Ichidagi narsa qurib borar ekan, buni minglab marta takrorlang va burchaklar paydo bo‘ladi. Qattiq va yumshoq qismlari bor halqaning matematik modeli xuddi shu natijani berdi [yang].
+
+## Nima hali ochiq
+
+Model burchaklarni tushuntiradi. Tekis uchlari qanday hosil bo‘lishi kamroq ravshan. Umuman nega kub? Keng tarqalgan fikrga ko‘ra, ular vombatlar xabar sifatida qoldiradigan toshlardan dumalab ketmaydi. Bu hech kim to‘g‘ri sinamagan yaxshi taxmin.
+
+Ishning oldingi varianti odamlarni avval kuldirib, keyin o‘ylantiradigan tadqiqotlarga beriladigan Ig Nobel mukofotini 2019-yilda fizika bo‘yicha oldi.

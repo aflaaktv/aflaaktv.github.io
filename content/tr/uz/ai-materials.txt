@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Sun’iy intellekt millionlab materialni bashorat qildi. Ularni yarata olamizmi?
+D Kompyuter kristallni bir necha soniyada taklif qila oladi. Haqiqiy sinov uni idishdagi kukunga aylantirish kerak bo‘lganda boshlanadi.
+C Sun’iy intellekt 2,2 million yangi kristall tuzilmasini bashorat qildi | Bu Nature jurnalidagi maqolaning e’lon qilingan natijasi, ma’lumotlar esa ochiq.
+C Sun’iy intellekt bashorat qilgan har bir kristallni yaratish mumkin | Hisoblangan barqarorlik retsept emas. Faqat kichik qismi yaratilgan.
+C Robotli laboratoriya 17 kunda 41 ta yangi material yaratdi | Birinchi maqola shuncha sanagan. Tuzatishdan keyin bu 57 maqsaddan 36 tasi; ular tizim uchun yangi, fan uchun esa har doim ham emas.
+C Sun’iy intellekt tanlangan xossaga ega materialni loyihalay oladi | Bu laboratoriyada bitta material uchun ko‘rsatildi, maqsaddan farqi 20% ichida.
+F GNoME 48 000 barqaror kristalldan o‘rgangan deb yozgan edik. Bu undan oldin ma’lum bo‘lgan son; tizim kattaroq materiallar bazasidan o‘rgangan.
+===
+Texnologiyadagi har bir sakrash biror materialni kutgan: bronzani, po‘latni, kremniyni, batareyadagi litiy birikmalarini. Yangilarini topish ilgari sekin kechardi, u sinov, xato va omadga bog‘liq edi. 2023-yil noyabrida Nature jurnalida yonma-yon ikki maqola chiqdi va izlanish ancha tezlashishi mumkinligini ko‘rsatdi. Bu maqola o‘sha va’dani kompyuterdagi ro‘yxatdan idishdagi kukungacha kuzatadi va boshqalar tekshirgandan keyin undan nima qolganini aytadi.
+
+## Nega material uchun shuncha vaqt ketadi
+
+Telefoningizdagi batareya muvaffaqiyatli hikoyalardan biri, shunda ham u yigirma yil oldi. Stenli Uittingem 1970-yillarda ishlaydigan, ammo sotish uchun haddan tashqari portlovchi litiy batareyasini yasadi. 1980-yilda Jon Gudenaf kobalt oksidi taxminan to‘rt volt bera olishini ko‘rsatdi. 1985-yilda Akira Yosino bozorga yaroqli birinchi nusxani yaratdi va bunday batareyalar 1991-yilda do‘konlarga yetib keldi [nobel]. To‘g‘ri birikma faqat bitta qadam edi. Uni topish, yaratish, jilovlash, ko‘plab ishlab chiqarish va haqini to‘lash kerak edi.
+
+Kompyuter bularning ko‘pini qila olmaydi. U qayerdan izlash kerakligini taklif qila oladi.
+
+## Ro‘yxat
+
+Google DeepMind ishidan oldin hisob-kitobga ko‘ra barqaror bo‘lgan 48 000 ga yaqin kristall ma’lum edi. Uning GNoME tizimi ochiq materiallar bazasidan boshladi, keyin esa bosqichma-bosqich o‘zini o‘zi o‘rgatdi: tuzilmalarni taklif qil, ularni kvant fizikasi tenglamalari bilan tekshir, xatolardan o‘rgan, yana taklif qil. Oxirida u ilgari ma’lum bo‘lganlardan barqarorroq ko‘ringan 2,2 million tuzilmaga ega bo‘ldi. Ularning taxminan 380 000 tasi eng barqarorlarning yakuniy ro‘yxatini tashkil etadi [gnome].
+
+Ular orasida 52 000 ga yaqin qatlamli kristall bor; bu oilaga grafit va uning qarindoshlari kiradi. Boshqa laboratoriyalar bu tuzilmalarning 736 tasini mustaqil ravishda yaratgan edi [gnome] [deepmind]. Bu usul uchun yaxshi belgi. Ayni paytda bu butunning kichik qismi.
+
+Bu yerda “barqaror” so‘ziga ehtiyot bo‘lish kerak. U hisob-kitobga ko‘ra kristall mutlaq nolda boshqa narsaga parchalanib ketmasligi lozimligini bildiradi. Uni qanday pishirishni, havoda chidash-chidamasligini yoki biror narsaga yaroqli ekanini aytmaydi.
+
+## Kimyogarlar ro‘yxatdan nima topdi
+
+2024-yilda ikki tajribali material kimyogari Entoni Chitem va Ram Seshadri e’lon qilingan ro‘yxatni ko‘zdan kechirib, 250 yozuvdan iborat namunani sinchiklab o‘qidi. 18 000 dan ortiq yozuvda prometiy, aktiniy yoki protaktiniy bor; bu radioaktiv elementlar shunchalik kamyobki, ulardan hech kim hech narsa yasamaydi. Boshqalari ikki o‘xshash metallni tartibli naqshga joylaydi, tabiat esa ularni tasodifiy aralashtirib yuborgan bo‘lardi. Ular hali hayratlanarli darajada yangi birikma topmagan edi va hech bir yozuv uchun qo‘llanish ko‘rsatilmagani sababli materiallar emas, taklif qilingan birikmalar deyishni ma’qul ko‘rdi [cheetham].
+
+Ular usulni rad etmadi. Taklif qilingan tarkiblarni ishonarli deb atab, unga ko‘proq kimyo bilimi kiritilishini so‘radi [cheetham].
+
+## Xossani so‘rash
+
+GNoME saralaydi. Microsoft yaratgan MatterGen esa boshqa uchidan boshlaydi: istagan xossangizni tasvirlaysiz, u mos tuzilmani chizadi. U taxminan 608 000 barqaror materialdan o‘rgangan. U tasodifiy sochilgan atomlardan boshlaydi va ularni qadam-baqadam kristallga joylashtiradi [msr].
+
+Bitta loyiha Shenchjendagi laboratoriyada yaratildi. Modeldan siqishga 200 gigapaskal qiymat bilan qarshilik qiladigan material so‘ralgan edi. O‘lchangan qiymat 169 chiqdi, maqsaddan farqi 20 foiz ichida [mattergen] [msr]. Haqiqiy namunada tantal va xrom atomlari tasodifiy o‘rin almashgan edi, loyihada esa bu ko‘rsatilmagan [msr].
+
+Bu aralashish muhim. 2026-yilda Materials Horizons jurnalidagi maqola, sarlavhasida aytilganidek, model “o‘quv ma’lumotlari to‘plamidagi birikmalarni bashorat qiladi” deb ta’kidladi [juelsholt]. Agar shunday bo‘lsa, sinov model mos materialni topa olishini ko‘rsatadi. Uni ixtiro qilganini ko‘rsatmaydi. Har holda bitta namuna boshlanish, statistika emas.
+
+## Robotli laboratoriya va uning tuzatishi
+
+Berklida A-Lab dastur va robotlarni 17 kun birga ishlatdi. Dastur 30 000 dan ortiq e’lon qilingan retseptdan o‘rgangan edi. U kukunlarni tanlar, robotlar ularni aralashtirib pechlarga olib borar, rentgen nurlari nima hosil bo‘lganini ko‘rsatar, retsept ish bermasa, dastur boshqasini taklif qilar edi [alab]. Birinchi maqola 58 urinishdan 41 ta yangi birikma sanadi.
+
+Boshqa kimyogarlar rentgen tasvirlarini qayta o‘qidi. 2024-yil martida Prinston va Londondan bir guruh mahsulotlarning hech biri yangi emas degan xulosaga keldi. Ularning yozishicha, taxminan uchdan ikki qismi metallari tasodifiy aralashgan ma’lum birikmalar bo‘lsa kerak [leeman].
+
+Shundan keyin mualliflar har bir tasvirni qo‘lda ko‘rib chiqdi. 2026-yil yanvarida chiqqan tuzatishga ko‘ra, xabar qilingan 40 muvaffaqiyatdan 36 tasi tasdiqlandi, to‘rttasini faqat rentgen bilan tasdiqlab bo‘lmadi, yana bittasi esa xato bilan o‘quv ma’lumotlarida bo‘lgan. Ular “yangi” so‘zi tizim uchun yangi degani ekanini, har doim ham fan uchun yangi emasligini ham aniqlashtirdi [correction]. Tuzatilgan son 57 tadan 36 ta [alab].
+
+Bizningcha, bu hikoyaning eng yaxshi qismi. Da’vo hammaning ko‘z o‘ngida kichraydi, chunki odamlar uni tekshirdi.
+
+## Sinovdan o‘tgan kichikroq da’vo
+
+Bashoratning sokinroq turi bitta tor savol beradi va keyin uni sinaydi. Kornell universiteti boshchiligidagi guruh 4 000 dan ortiq o‘ta o‘tkazgich haqidagi yozuvlardan model tuzdi; bu materiallar yetarlicha sovuq bo‘lganda elektrni yo‘qotishsiz o‘tkazadi. Model yo‘qotish qaysi haroratda yo‘qolishini baholashni o‘rgandi. Platina, qo‘rg‘oshin va vismut birikmasi uchun u mutlaq noldan 2,93 daraja yuqori dedi. Prinstondagi hamkasblari uni yaratib, 2,98 ni o‘lchadi [lesser].
+
+Hech kim u bilan shaharga sim tortmaydi, chunki u minus 270 daraja selsiydan sovuqroq saqlanishi kerak. Ammo son yaqin chiqdi, model qaysi belgidan foydalanganini ko‘rsatdi, kristall esa haqiqiy edi. Tekshirilgan bashorat mana shunday ko‘rinadi.
+
+## Nimani kutish mumkin
+
+Bashorat bilan mahsulot orasida sintez, ko‘plab ishlab chiqarish, narx va xavfsizlik turadi. Litiy batareyasi uchun bu yo‘l 1970-yillardan 1991-yilgacha cho‘zildi, ko‘p materiallar esa uning oxiriga hech qachon yetib bormaydi.
+
+O‘zgargani navbatning boshi. Endi olimlar yaxshi taxminlarning uzun ro‘yxatidan boshlashi, robotlar esa ulardan ba’zilarini kechayu kunduz sinashi mumkin. Sekin qism nomzodlarni topishdan ularni yaratishga va pechdan nima chiqqanini halol o‘qishga ko‘chdi. Qaysi biri telefoningizga yetib borishini hali hech kim bilmaydi.

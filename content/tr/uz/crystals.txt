@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 kristall, keyin esa yana 380 000 ta
+D Birinchi sonni yig‘ish uchun o‘nlab yillar ketdi. Ikkinchisini bitta kompyuter modeli taklif qildi.
+C GNoME sun’iy intellekt vositasi 380 000 barqaror kristall nomzodini topdi | Bu e’lon qilingan natija, ma’lumotlar esa ochiq.
+C GNoME kristallarining 736 tasi laboratoriyalarda allaqachon tasdiqlangan | Ularni Nature jurnalidagi maqola sanaydi.
+===
+Tadqiqotchilar o‘nlab yillar davomida ma’lumotlar bazalarini barqaror noorganik kristallar bilan to‘ldirib keldi. Google DeepMind o‘zining GNoME tizimini o‘rgatganda bu umumiy ro‘yxatda ularning 48 000 ga yaqini bor edi [gnome].
+
+GNoME 2,2 million yangi tuzilmani taklif qildi va 380 000 ga yaqinini eng barqaror deb belgiladi [deepmind]. Boshqa joylardagi laboratoriyalar uning barqaror tuzilmalaridan 736 tasini bashoratlardan bexabar holda, mustaqil ravishda allaqachon yaratgan edi. Bu usul ishlashining eng kuchli belgisi [gnome].
+
+## Sonni shoshmasdan o‘qing
+
+Bashorat qilingan kristall uy emas, manzil. Hisob-kitob atomlarning bunday joylashuvi birga turishi kerakligini aytadi. Uni qanday qurishni aytmaydi. Har bir nomzodga hali retsept, pech va sabrli odam kerak.
+
+To‘liq film keyingi qadamlarni kuzatadi: buyurtma bo‘yicha material loyihalaydigan mashinalarni va dastlabki natijalarini tuzatishga to‘g‘ri kelgan robotli laboratoriyani.
