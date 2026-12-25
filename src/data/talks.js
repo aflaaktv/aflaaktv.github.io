@@ -1,5 +1,15 @@
 // Discussions in the community that belong to a film's page: the post's number and its title in the page's language (src/components/Talk.astro).
+// Newer ones stand in talks/<film>.txt, one line for a language: code|title|text. The text is the post's own and lives in the community; the page shows the title.
+import tut from './talks/king-tut.txt?raw';
+import sphinx from './talks/sphinx-age.txt?raw';
+import ocean from './talks/ocean-floor.txt?raw';
+import materials from './talks/ai-materials.txt?raw';
+const from = (post, t) => ({ post, say: Object.fromEntries(t.trim().split('\n').map((r) => r.split('|').slice(0, 2))) });
 export const talks = {
+  'king-tut': from(29, tut),
+  'sphinx-age': from(28, sphinx),
+  'ocean-floor': from(27, ocean),
+  'ai-materials': from(26, materials),
   'cleopatra-tomb': { post: 25, say: {
     ar: "أين تبحث عن مقبرة كليوباترا؟",
     bg: "Къде бихте търсили гробницата на Клеопатра?",
