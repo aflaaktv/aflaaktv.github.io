@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48 000 kristalli ja siis veel 380 000
+D Esimese arvu kogumiseks kulus aastakümneid. Teise pakkus välja üks arvutimudel.
+C Tehisaru tööriist GNoME leidis 380 000 stabiilse kristalli kandidaati | See on avaldatud tulemus ja andmed on avatud.
+C 736 GNoME kristalli olid laborites juba kinnitatud | Nature’i artikkel loeb need kokku.
+===
+Teadlased on aastakümneid täitnud andmebaase stabiilsete anorgaaniliste kristallidega. Kui Google DeepMind oma GNoME süsteemi treenis, oli selles ühises loendis neid umbes 48 000 [gnome].
+
+GNoME pakkus 2,2 miljonit uut struktuuri ja märkis umbes 380 000 neist kõige stabiilsemateks [deepmind]. Mujal asuvad laborid olid 736 selle stabiilset struktuuri juba sõltumatult valmistanud, ennustustest teadmata. See on tugevaim märk, et meetod toimib [gnome].
+
+## Loe seda arvu aeglaselt
+
+Ennustatud kristall on aadress, mitte maja. Arvutus ütleb, et selline aatomite paigutus peaks koos püsima. See ei ütle, kuidas seda ehitada. Iga kandidaat vajab endiselt retsepti, ahju ja kedagi kannatlikku.
+
+Täispikk film jälgib järgmisi samme: masinaid, mis kavandavad materjale tellimuse järgi, ja robotlaborit, mille esimesi tulemusi tuli parandada.

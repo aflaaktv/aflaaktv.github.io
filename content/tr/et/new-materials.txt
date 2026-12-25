@@ -1,0 +1,15 @@
+# 84021078be
+T Mida tähendab „2,2 miljonit uut materjali“?
+D Pealkiri on õige ja seda on lihtne valesti lugeda. Siin on, mida see arv loendab.
+C Tehisaru valmistas 2,2 miljonit uut materjali | Ta ennustas struktuure. Nende valmistamine on eraldi samm.
+C Tehisaru tegi korraga ära 800 aasta jagu materjaliavastusi | See on DeepMindi enda võrdlus ja sõltub sellest, kuidas loendada.
+===
+2023. aasta novembris kirjeldas Nature’i artikkel GNoME-t, Google DeepMindi treenitud tehisaru. See leidis 2,2 miljonit kristallstruktuuri, mis on füüsikaarvutuste järgi stabiilsemad kui samade elementide tuntud kombinatsioonid [gnome]. DeepMind võrdles seda ligi 800 aasta jagu teadmistega varasemas tempos [deepmind].
+
+## Mida arv loendab
+
+See loendab ennustusi. Kõige lootustandvam osa on umbes 380 000 kandidaadi loend. 736 stabiilse struktuuri kohta on sõltumatu tõend, sest laborid olid need valmistanud [gnome].
+
+## Mida see ei loenda
+
+See ei loenda uusi akusid ega kiiremaid kiipe. Stabiilne kristall võib olla habras, mürgine, liiga kallis või lihtsalt igav. Mõned keemikud on ka küsinud, kui palju kirjeid on tõeliselt uued ja kasulikud. Loend on kaart paikadest, mida tasub külastada. Suurem osa reisist on alles ees.

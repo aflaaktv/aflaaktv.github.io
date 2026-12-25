@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Tehisaru ennustas miljoneid materjale. Kas me suudame neid valmistada?
+D Arvuti võib kristalli välja pakkuda sekunditega. Tõeline proovikivi on teha sellest tassis olev pulber.
+C Tehisaru ennustas 2,2 miljonit uut kristallstruktuuri | See on Nature’i artiklis esitatud tulemus ja andmed on avalikud.
+C Iga tehisaru ennustatud kristalli saab valmistada | Arvutatud stabiilsus ei ole retsept. Valmistatud on ainult väike osa.
+C Robotlabor valmistas 17 päevaga 41 uut materjali | See on esimese artikli arv. Pärast parandust on neid 36 eesmärki 57-st, uued süsteemi ja mitte alati teaduse jaoks.
+C Tehisaru suudab kavandada valitud omadusega materjali | Laboris näidati seda ühe materjaliga, eesmärgist vähem kui 20% kaugusel.
+F Kirjutasime, et GNoME õppis 48 000 stabiilsest kristallist. See on arv, mis oli teada enne seda; süsteem õppis suuremast materjalide andmebaasist.
+===
+Iga hüpe tehnikas on oodanud mõnd materjali: pronksi, terast, räni, aku liitiumiühendeid. Uute leidmine oli varem aeglane, katsete, eksimuste ja õnne asi. 2023. aasta novembris ilmus Nature’is kõrvuti kaks artiklit, mis andsid mõista, et otsing võib minna palju kiiremaks. See artikkel järgib seda lubadust arvutis olevast loendist tassis oleva pulbrini ja ütleb, mis sellest järele jäi, kui teised olid seda kontrollinud.
+
+## Miks võtab materjal nii kaua aega
+
+Sinu telefoni aku on üks edulugudest ja ometi läks selleks kaks aastakümmet. Stanley Whittingham ehitas 1970. aastatel liitiumaku, mis töötas, kuid oli müümiseks liiga plahvatusohtlik. 1980. aastal näitas John Goodenough, et koobaltoksiid võib anda umbes neli volti. 1985. aastal tegi Akira Yoshino esimese turule sobiva variandi ja sellised akud jõudsid poodidesse 1991. aastal [nobel]. Õige ühend oli ainult üks samm. See tuli leida, valmistada, taltsutada, suuremas mahus tootma hakata ja kinni maksta.
+
+Arvuti ei saa enamikuga sellest hakkama. Küll aga saab ta soovitada, kust otsida.
+
+## Loend
+
+Enne Google DeepMindi tööd teati arvutuste põhjal umbes 48 000 stabiilset kristalli. Selle süsteem GNoME alustas avalikust materjalide andmebaasist ja õpetas end siis ise ringide kaupa: paku struktuure, kontrolli neid kvantfüüsika võrranditega, õpi vigadest, paku uuesti. Lõpuks oli tal 2,2 miljonit struktuuri, mis paistsid stabiilsemad kui varem teada olnu. Umbes 380 000 neist moodustavad kõige stabiilsemate lõpliku loendi [gnome].
+
+Nende seas on umbes 52 000 kihilist kristalli, perekond, kuhu kuuluvad grafiit ja selle sugulased. Teised laborid olid 736 struktuuri sõltumatult valmistanud [gnome] [deepmind]. See on meetodi jaoks hea märk. See on ka väike osa tervikust.
+
+Sõnaga „stabiilne“ tuleb siin ettevaatlik olla. See tähendab, et arvutuse järgi ei tohiks kristall absoluutse nulli juures millekski muuks laguneda. See ei ütle, kuidas seda küpsetada, kas see peab õhu käes vastu või kas sellest on millekski kasu.
+
+## Mida keemikud loendist leidsid
+
+2024. aastal vaatasid kaks kogenud materjalikeemikut, Anthony Cheetham ja Ram Seshadri, avaldatud loendi läbi ja lugesid hoolikalt 250 kirje valimit. Üle 18 000 kirje sisaldab promeetiumi, aktiiniumi või protaktiiniumi, radioaktiivseid elemente, mis on nii haruldased, et keegi ei ehitaks neist midagi. Teised seavad kaks sarnast metalli korrapärasesse mustrisse, kus loodus segaks need juhuslikult. Silmatorkavalt uut ühendit polnud nad veel leidnud ja kuna ühegi kirje jaoks polnud kasutust näidatud, eelistasid nad rääkida pakutud ühenditest, mitte materjalidest [cheetham].
+
+Meetodit nad kõrvale ei heitnud. Nad nimetasid pakutud koostisi usutavaks ja palusid, et sellesse lisataks rohkem keemiateadmisi [cheetham].
+
+## Omaduse tellimine
+
+GNoME sõelub. Microsofti MatterGen alustab teisest otsast: kirjelda soovitud omadust ja ta joonistab sellele vastava struktuuri. Ta õppis umbes 608 000 stabiilsest materjalist. Ta alustab juhuslikult laiali puistatud aatomitest ja nihutab neid samm-sammult kristalliks [msr].
+
+Üks kavand valmistati Shenzheni laboris. Mudelilt oli küsitud materjali, mis peab kokkusurumisele vastu väärtusega 200 gigapaskalit. Mõõdetud väärtus oli 169, eesmärgist vähem kui 20 protsendi kaugusel [mattergen] [msr]. Tegelikus proovis olid tantaali ja kroomi aatomid juhuslikult kohad vahetanud, mida kavand ei näidanud [msr].
+
+See segunemine loeb. 2026. aastal väideti ajakirja Materials Horizons artiklis, et mudel „ennustab ühendeid treeningandmestikust“, nagu seisab selle pealkirjas [juelsholt]. Kui see on nii, siis näitab katse, et mudel suudab leida sobiva materjali. See ei näita, et ta mõne leiutas. Igal juhul on üks proov algus, mitte statistika.
+
+## Robotlabor ja selle parandus
+
+Berkeleys lasi A-Lab tarkvaral ja robotitel 17 päeva koos töötada. Tarkvara oli õppinud enam kui 30 000 avaldatud retseptist. See valis pulbrid, robotid segasid need ja viisid ahjudesse, röntgenikiired näitasid, mis oli tekkinud, ja kui retsept ei õnnestunud, pakkus tarkvara järgmise [alab]. Esimeses artiklis loeti 58 katsest kokku 41 uut ühendit.
+
+Teised keemikud lugesid röntgenmustreid uuesti. 2024. aasta märtsis jõudis Princetoni ja Londoni rühm järeldusele, et ükski saadus polnud uus. Umbes kaks kolmandikku, kirjutasid nad, olid tõenäoliselt tuntud ühendid, milles metallid on juhuslikult segunenud [leeman].
+
+Seejärel vaatasid autorid iga mustri käsitsi üle. Nende 2026. aasta jaanuaris avaldatud parandus ütleb, et 40-st teatatud õnnestumisest pidas paika 36, et nelja ei saanud ainult röntgeni põhjal kinnitada ja et veel üks oli eksikombel treeningandmetes olnud. Nad tegid ka selgeks, et „uus“ tähendas uut süsteemi, mitte alati teaduse jaoks [correction]. Parandatud arv on 36 57-st [alab].
+
+Meie arvates on see loo parim osa. Väide kahanes avalikult, sest inimesed kontrollisid.
+
+## Väiksem väide, mis pidas paika
+
+Vaiksemat laadi ennustus esitab ühe kitsa küsimuse ja paneb selle siis proovile. Cornelli juhitud rühm ehitas mudeli enam kui 4000 ülijuhi andmete põhjal; ülijuhid on materjalid, mis kannavad piisavalt külmana elektrit kadudeta. Mudel õppis hindama, millisel temperatuuril kadu haihtub. Plaatina, plii ja vismuti ühendi kohta ütles ta 2,93 kraadi üle absoluutse nulli. Kolleegid Princetonis valmistasid selle ja mõõtsid 2,98 [lesser].
+
+Keegi ei hakka sellega linna elektrivõrku ehitama, sest seda tuleb hoida külmemana kui miinus 270 Celsiuse kraadi. Aga arv oli lähedal, mudel näitas, millist vihjet ta oli kasutanud, ja kristall oli päris. Selline näeb välja kontrollitud ennustus.
+
+## Mida oodata
+
+Ennustuse ja toote vahel seisavad süntees, mastaap, hind ja ohutus. Liitiumakul võttis see tee aega 1970. aastatest 1991. aastani ja paljud materjalid ei jõua kunagi selle lõppu.
+
+Muutunud on järjekorra algus. Teadlased saavad nüüd alustada heade oletuste pikast loendist ja robotid võivad mõnda neist ööpäev läbi proovida. Aeglane osa on nihkunud kandidaatide leidmiselt nende valmistamisele ja sellele, et ahjust tulnut ausalt lugeda. Milline neist sinu telefoni jõuab, ei tea veel keegi.

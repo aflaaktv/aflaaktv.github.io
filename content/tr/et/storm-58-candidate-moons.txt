@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Kolm võimalikku kuud möödub Orionis noore planeedi eest
+D Väljaspool meie päikesesüsteemi ei ole ühtegi kuud veel kinnitatud. Webb võis näha kolme korraga ja tema enda rühm palub kannatust.
+K Webb registreeris STORM 58 valguses neli väikest langust
+K Artikkel on pärast eelretsenseerimist avaldatud
+K Autorid ei leidnud mõõteriistal viga
+U Kas langused tulevad kuudest või tolmust
+U Kandidaatide tegelik mass
+U Kas STORM 58 hõljub vabalt või tiirleb ümber tähe
+===
+Keset Orioni udukogu hõljub objekt nimega STORM 58, umbes kaheksa korda Jupiterist raskem ja ligikaudu miljon aastat vana. James Webbi kosmoseteleskoop jälgis selle ümbrust 36 tundi ja tegi umbes 2000 infrapunapilti. Selle ajaga tuhmus objekt neli korda, väga vähesel määral [cfa].
+
+Andrew Vanderburg ja tema kolleegid arvavad, et selle eest võisid mööduda kuud. Nende artikkel ajakirjas The Astrophysical Journal Letters kirjeldab kolme kandidaati, mille tiirlemisperiood on tõenäoliselt vähem kui ööpäevast mõne päevani [paper].
+
+## Suured, aga võib-olla mitte rasked
+
+Langused viitavad objektidele, mis on Maast mitu korda laiemad. Hiiglasi see neist ei tee. Selles vanuses võib väike taevakeha kanda veel kohevat vesinikukuube, nii et nende mass võib olla Maa omale lähedal [cfa]. Kui need on päris, võib STORM 58 meenutada Jupiteri selle esimestel päevadel, kui selle neli suurt kuud alles tekkisid [paper].
+
+## Miks „kandidaat“ on õige sõna
+
+Astronoomid tahavad näha sama objekti vähemalt kolme möödumist. Kõige kiiremal kandidaadil on neid kaks. Kahel ülejäänul on kummalgi üks. Eest mööduvad tolmutombud võivad sama mõju jäljendada ja varasemad väited kaugete planeetide kuude kohta on kokku varisenud [cfa].
+
+Rühm otsis viis kuud teist seletust ega leidnud seda. Eric Agol, astronoom, kes töös ei osalenud, ütleb, et vaja on rohkem möödumisi [cfa]. Uurijad taotlevad Webbiga rohkem aega. Ligi 6500 kinnitatud planeedist väljaspool päikesesüsteemi ei ole seni ühelgi kinnitatud kuud.

@@ -1,0 +1,56 @@
+# 8ee706e146
+T Mis on kaardistamata ookeanipõhjas?
+D Üle kahe kolmandiku merepõhjast ei ole kunagi üksikasjalikult mõõdetud. See, mida oleme sellest oma silmaga näinud, mahuks ära ühte väikesesse osariiki.
+C 71% merepõhjast on endiselt kaardistamata | Seabed 2030 andis 2026. aasta aprillis kaardistatud osaks 28,7%.
+C Oleme näinud umbes 0,001% süvamere põhjast | See on hinnang registreeritud sukeldumiste põhjal. Mõnda sukeldumist ei ole kunagi avalikustatud.
+C Merepõhja noodulid toodavad pimeduses hapnikku | Mõõteriistad registreerisid tõusu. Hilisemad artiklid vaidlustavad põhjuse ja ajakiri kaalub uuringu kohta esitatud kahtlusi.
+C 1979. aasta kaevandamiskatse on merepõhjas ikka veel näha | Teadlased läksid 2023. aastal tagasi ja leidsid jäljed umbes 4700 meetri sügavuselt.
+F Belli ja kolleegide uuringu link viis selle pressiteateni. Nüüd viib see uuringu endani.
+===
+Me kuuleme sageli, et Kuu on merepõhjast paremini kaardistatud. Ühes täpses mõttes on see tõsi. Valgus ja radar läbivad tühja ruumi, aga merevees hääbuvad nad parimal juhul kümnete meetritega [mayer]. Süviku kaardistamiseks peab laev selle kohal sõitma ja heli alla saatma. See artikkel laskub astmete kaupa: mis on mõõdetud, mis on hinnatud, mis on nähtud ja mida pole veel keegi lahendanud.
+
+## Kuidas joonistada põhja, mida ei näe
+
+Tänapäevane mõõdistuslaev saadab välja lehvikukujulise helikiirte kimbu ja mõõdab iga kaja aega [noaamap]. Mida sügavam vesi, seda laiema laigu üks kiir katab. Seepärast nõuab Seabed 2030, maailma merekaarte koguv projekt, vee süvenedes vähem üksikasju: madalamas vees 100 meetri laiuseid ruute ja sügavaimates süvikutes 800 meetri laiuseid [mayer]. Ruut loetakse kaardistatuks, kui sellesse langeb üksainus sügavusmõõt.
+
+Selle mõõdupuu järgi oli 2026. aasta aprillis kaardistatud 28,7 protsenti maailma merepõhjast, pärast aastat, mis lisas ligi viis miljonit ruutkilomeetrit [iho]. Alles jääb 71,3 protsenti. Kaardistatud osa on kokku umbes 104 miljonit ruutkilomeetrit, üle kahe kolmandiku kogu maismaa pindalast [iho].
+
+Ülejäänu on aeglane töö. 2018. aastal hindasid projekti taga olevad teadlased, et üksainus laev vajaks üle 200 meetri sügavuse vee lõpetamiseks umbes 350 aastat ja madalate merede jaoks veel umbes 620 [mayer]. Seega loodavad nad paljudele laevadele korraga ja sügavusmõõtudele, mis firmadel ja ametitel on juba olemas, kuid mida pole kunagi jagatud.
+
+## Mida satelliidid tajuvad
+
+Kaardistamata ei tähenda tundmatut. Veealusel mäel on lisamass. Selle gravitatsioon tõmbab vett enda poole ja tõstab merepinda enda kohal väga vähesel määral ning satelliidid suudavad seda kühmu mõõta [swot]. 2022. aasta detsembris üles saadetud Ameerika ja Prantsuse satelliit SWOT teeb seda nii hästi, et selle ühe aasta andmed näitavad rohkem üksikasju kui kolmkümmend aastat vanemaid mõõtmisi [yu]. Teadaolevate veealuste mägede arv võib kasvada 44 000-lt 100 000-ni [swot].
+
+See on siiski udune pilt, lahutusvõimega umbes kaheksa kilomeetrit [yu]. Mida „udune“ tähendab, näitab kadunud reisilennuki MH370 otsimine. Laevad kaardistasid aastatel 2014–2016 umbes 279 000 ruutkilomeetrit India ookeani. Piirkonna varasematel kaartidel tähistas üks punkt enam kui viit ruutkilomeetrit. Laevad suutsid eristada jalgpalliväljaku suurusi vorme. Nad kaardistasid veealuse mäekülje, mis langeb üle viie kilomeetri, ning enam kui 150 veealust mäge ja väiksemat küngast [mh370].
+
+Lüngad võivad inimestele viga teha. 2005. aastal sõitis Ameerika allveelaev San Francisco otsa veealusele mäele, mida selle kaartidel ei olnud [noaamap].
+
+## Kaardistatud ei tähenda nähtud
+
+Kaart annab koha kuju, mitte seda, mis seal elab. Selleks peab keegi vaatama, kaameraga või läbi akna. 2025. aastal kogus Katy Croff Belli juhitud rühm kokku 43 681 kirjet süvasukeldumistest alates 1958. aastast. Kokku katavad need kõige rohkem 3823 ruutkilomeetrit, umbes 0,001 protsenti süvamere põhjast [bell]. Autorid võrdlevad seda Rhode Islandiga, Ameerika Ühendriikide väikseima osariigiga.
+
+Valim on ka kaldu. Viis riiki tegid 97 protsenti sukeldumistest ning kanjonites ja nõlvadel käidi palju sagedamini kui laiadel tasandikel [bell]. Mõned firmad ja valitsused hoiavad oma sukeldumised enda teada, nii et tegelik arv on suurem. Isegi kui see oleks kümme korda suurem, oleks see ikkagi ainult umbes 0,01 protsenti [bellnews].
+
+Üks pilk võib muuta terve teaduse. 1977. aasta veebruaris lasid geoloogid Galápagose saarte lähedal kaamera umbes 2500 meetri sügavusele, et otsida sooje allikaid. Pardal ei olnud ühtegi bioloogi, sest keegi ei osanud arvata, et teda võiks vaja minna. Nad leidsid allikad ja nende ümber karbid, krabid ja toruussid, kes elasid vee keemiast, mitte päikesevalgusest [whoi].
+
+## Metallkivide tasandik
+
+Hawaii ja Mehhiko vahel asub Clarioni-Clippertoni vöönd, umbes kuus miljonit ruutkilomeetrit süvameretasandikku, millest suur osa on üle külvatud metallirikka kivimi tumedate kamakatega, mida nimetatakse nooduliteks. Firmad tahavad neid kaevandada. Bioloogid, kes 2023. aastal andmed kokku panid, loendasid vööndist 5578 liiki loomi ja hindasid, et 88–92 protsendil neist pole veel teaduslikku nime [rabone].
+
+Me teame natuke sellest, mida kaevandamine maha jätaks. 1979. aastal sõitis üks katsemasin üle tasandiku umbes 4700 meetri sügavusel. Teadlased naasid 2023. aastal. Jäljed olid ikka alles. Mudas elavad väikesed loomad olid enamasti tagasi tulnud ja kohale oli kolinud ka mõni suurem ainurakne. Suuremaid loomi, kes elavad ühe koha külge kinnitunult, oli endiselt väga vähe [track].
+
+## Hapnikumõistatus
+
+2024. aastal teatas üks rühm samast vööndist midagi veidrat. Põhja asetatud suletud kambrites, täielikus pimeduses, peaks hapnik aeglaselt vähenema, kui loomad ja mikroobid seda kasutavad. Selle asemel see tõusis, mõnes kambris kahe päevaga üle kolme korra tavalisest tasemest kõrgemale. Autorid mõõtsid noodulite pinna punktide vahel kuni 0,95 volti ja pakkusid, et kivid võivad toimida nagu patareid ja lagundada merevett [dark].
+
+Väide on vaieldav. Merevee niisuguseks lagundamiseks läheb vaja umbes 1,6 volti, nagu autorid ise ütlevad [dark]. 2025. aasta detsembris väitis rühm kriitikuid, et tõusu võib seletada kambritesse lõksu jäänud õhk, ja märkis, et keegi polnud mõõtnud vesinikku, mis peaks koos hapnikuga tekkima [downes]. 2026. aastal ei leidnud üks teine artikkel seost noodulite ja hapniku vahel; hapnik tõusis ka kambrites, kus nooduleid ei olnud [webber]. Ja alates 2026. aasta aprillist on esimese uuringu juures ajakirja märkus: toimetajad kaaluvad selle kohta esitatud kahtlusi ja ütlevad rohkem, kui on lõpetanud [dark].
+
+Raha on selle vaidluse mõlemal poolel. The Metals Company, kes tahab nooduleid kaevandada, oli esimese uuringu peamine rahastaja [dark]. Mitu kriitikut töötab selle heaks, nagu nad ise teatavad [downes] [webber]. Ka 2026. aasta artikli retsensendid ei olnud omavahel ühel meelel: septembriks oli kaks selle heaks kiitnud, ühel olid reservatsioonid ja kaks ei olnud seda heaks kiitnud [webber]. Mõõteriistad registreerisid tõusu. Kas selle hapniku tootis merepõhi, on lahtine küsimus.
+
+## Kes otsustab
+
+Süvameretasandik jääb väljapoole iga riigi vett, nii et reeglid teeb selle jaoks Rahvusvaheline Süvamerepõhja Organisatsioon. 2026. aasta juulis lõpetas selle nõukogu taas istungjärgu kaevandamisreegleid vastu võtmata ja määras järgmised läbirääkimised 2027. aasta märtsisse [isa].
+
+Meie ülejäänud sõltume merepõhjast rohkem, kui märkame. Sellel lebavad kaablid kannavad üle 99 protsendi riikide vahel liikuvatest andmetest ja neid kahjustatakse 150–200 korda aastas, enamasti kalapüügivahendite ja ankrutega [itu]. Selle kuju on vaja ka tsunamihoiatusteks ja kliimauuringuteks [noaamap].
+
+Kindlalt saab öelda vähe. Oleme mõõtnud ookeanipõhjast veidi üle veerandi ja vaadanud sellest peaaegu mitte midagi. Raske on hinnata, mida üks paik väärt on, kui keegi pole seda joonistanud.

@@ -1,0 +1,56 @@
+# 8ee706e146
+T Hvað er á ókortlagða hafsbotninum?
+D Meira en tveir þriðju hlutar hafsbotnsins hafa aldrei verið mældir í smáatriðum. Það sem við höfum séð af honum með eigin augum kæmist fyrir í litlu ríki.
+C 71% hafsbotnsins er enn ókortlagt | Seabed 2030 sagði kortlagða hlutann vera 28,7% í apríl 2026.
+C Við höfum séð um 0,001% af botni djúphafsins | Það er mat byggt á skráðum köfunum. Sumar kafanir voru aldrei gerðar opinberar.
+C Hnyðlingar á hafsbotni mynda súrefni í myrkri | Mælitæki skráðu aukningu. Síðari greinar deila um orsökina og tímaritið er að skoða athugasemdir við rannsóknina.
+C Námuprófun frá 1979 sést enn á hafsbotninum | Vísindamenn fóru aftur 2023 og fundu förin á um 4.700 metra dýpi.
+F Tengillinn á rannsókn Bell og samstarfsfólks lá á fréttatilkynningu hennar. Hann liggur nú á rannsóknina sjálfa.
+===
+Við heyrum oft að tunglið sé betur kortlagt en hafsbotninn. Það er rétt í einum nákvæmum skilningi. Ljós og radar fara um tómt rúm en í sjó dofna þau á fáeinum tugum metra í besta falli [mayer]. Til að kortleggja djúpið þarf skip að sigla yfir það og senda hljóð niður. Þessi grein fer niður í þrepum: hvað hefur verið mælt, hvað er áætlað, hvað hefur sést og hvað enginn hefur enn skorið úr um.
+
+## Að teikna botn sem ekki sést
+
+Nútímalegt mælingaskip sendir út blævæng af hljóðgeislum og tímamælir hvert bergmál [noaamap]. Því dýpra sem vatnið er, þeim mun stærri blett þekur einn geisli. Þess vegna biður Seabed 2030, verkefnið sem safnar saman sjókortum heimsins, um minni nákvæmni eftir því sem dýpkar: 100 metra breiða reiti þar sem grynnra er og 800 metra breiða í dýpstu djúpálunum [mayer]. Reitur telst kortlagður þegar ein einasta dýptarmæling lendir í honum.
+
+Á þann mælikvarða voru 28,7 prósent af hafsbotni heimsins kortlögð í apríl 2026, eftir ár sem bætti við nærri fimm milljónum ferkílómetra [iho]. Þá eru 71,3 prósent eftir. Kortlagði hlutinn er alls um 104 milljónir ferkílómetra, meira en tveir þriðju af flatarmáli alls þurrlendis [iho].
+
+Afgangurinn er seinlegt verk. Árið 2018 áætluðu vísindamennirnir að baki verkefninu að eitt skip þyrfti um 350 ár til að ljúka við hafsvæði dýpri en 200 metra og um 620 til viðbótar fyrir grunnsævið [mayer]. Þess vegna treysta þeir á mörg skip í einu og á dýptarmælingar sem fyrirtæki og stofnanir eiga nú þegar en hafa aldrei deilt.
+
+## Það sem gervitungl skynja
+
+Ókortlagt merkir ekki óþekkt. Neðansjávarfjall hefur aukinn massa. Þyngdarkraftur þess dregur vatn að sér og lyftir yfirborði sjávar fyrir ofan það örlítið, og gervitungl geta mælt þá bungu [swot]. Bandaríska og franska gervitunglið SWOT, sem skotið var á loft í desember 2022, gerir þetta svo vel að eins árs gögn frá því sýna meiri smáatriði en þrjátíu ár af eldri mælingum [yu]. Þekktum neðansjávarfjöllum gæti fjölgað úr 44.000 í 100.000 [swot].
+
+Þetta er samt óskýr mynd, með um átta kílómetra upplausn [yu]. Leitin að týndu farþegaþotunni MH370 sýnir hvað óskýrt merkir. Skip kortlögðu um 279.000 ferkílómetra af Indlandshafi á árunum 2014 til 2016. Á eldri kortum af svæðinu stóð einn punktur fyrir meira en fimm ferkílómetra. Skipin gátu greint form á stærð við fótboltavöll. Þau kortlögðu neðansjávarfjallshlíð sem fellur um meira en fimm kílómetra og meira en 150 neðansjávarfjöll og minni hæðir [mh370].
+
+Eyðurnar geta skaðað fólk. Árið 2005 sigldi bandaríski kafbáturinn San Francisco á neðansjávarfjall sem var ekki á kortum hans [noaamap].
+
+## Kortlagt er ekki það sama og séð
+
+Kort sýnir lögun staðar en ekki hvað lifir þar. Til þess þarf einhver að horfa, með myndavél eða út um glugga. Árið 2025 safnaði teymi undir forystu Katyar Croff Bell saman 43.681 skráningu um djúpkafanir frá 1958. Samtals ná þær yfir í mesta lagi 3.823 ferkílómetra, um 0,001 prósent af botni djúphafsins [bell]. Höfundarnir bera það saman við Rhode Island, minnsta ríki Bandaríkjanna.
+
+Úrtakið er líka skakkt. Fimm lönd stóðu að 97 prósentum kafananna og gljúfur og hlíðar voru heimsótt miklu oftar en víðáttumiklar sléttur [bell]. Sum fyrirtæki og stjórnvöld halda köfunum sínum fyrir sig, svo að raunverulega talan er hærri. Jafnvel þótt hún væri tífalt hærri væri hún samt aðeins um 0,01 prósent [bellnews].
+
+Eitt augnablik getur breytt heilli vísindagrein. Í febrúar 1977 létu jarðfræðingar myndavél síga um 2.500 metra nálægt Galápagoseyjum til að leita að heitum uppsprettum. Enginn líffræðingur var um borð, því að engum datt í hug að þess þyrfti. Þeir fundu uppspretturnar og í kringum þær skeljar, krækling, krabba og pípuorma sem lifðu á efnafræði vatnsins en ekki sólarljósi [whoi].
+
+## Slétta málmsteinanna
+
+Á milli Hawaii og Mexíkó er Clarion-Clipperton-svæðið, um sex milljónir ferkílómetra af djúpsjávarsléttu, að stórum hluta þakin dökkum molum úr málmríku bergi sem kallast hnyðlingar. Fyrirtæki vilja vinna þá. Líffræðingar sem tóku skráningar saman árið 2023 töldu 5.578 tegundir dýra frá svæðinu og áætluðu að 88 til 92 prósent þeirra ættu sér enn ekkert fræðiheiti [rabone].
+
+Við vitum svolítið um hvað námuvinnsla skildi eftir sig. Árið 1979 ók tilraunavél yfir sléttuna á um 4.700 metra dýpi. Vísindamenn sneru aftur árið 2023. Förin voru enn þar. Smádýr í leðjunni voru að mestu komin aftur og sumar stærri einfruma lífverur höfðu flutt inn. Stærri dýr sem lifa föst á einum stað voru enn mjög sjaldgæf [track].
+
+## Súrefnisgátan
+
+Árið 2024 greindi teymi frá einhverju undarlegu á sama svæði. Í lokuðum hólfum sem sett voru á botninn, í algjöru myrkri, ætti súrefni að minnka hægt eftir því sem dýr og örverur nota það. Það jókst í staðinn, í sumum hólfum upp í meira en þrefalt venjulegt magn á tveimur dögum. Höfundarnir mældu allt að 0,95 volt á milli punkta á yfirborði hnyðlinga og stungu upp á því að steinarnir gætu virkað eins og rafhlöður og klofið sjó [dark].
+
+Fullyrðingin er umdeild. Til að kljúfa sjó á þennan hátt þarf um 1,6 volt, eins og höfundarnir segja sjálfir [dark]. Í desember 2025 hélt hópur gagnrýnenda því fram að loft sem lokast hefði inni í hólfunum gæti skýrt aukninguna og benti á að enginn hefði mælt vetnið sem ætti að koma fram með súrefninu [downes]. Árið 2026 fann önnur grein engin tengsl á milli hnyðlinganna og súrefnisins, sem jókst líka í hólfum án hnyðlinga [webber]. Og frá því í apríl 2026 fylgir fyrstu rannsókninni athugasemd frá tímaritinu: ritstjórarnir eru að skoða ábendingar um hana og segja meira þegar þeir hafa lokið því [dark].
+
+Peningar standa báðum megin í þessari deilu. The Metals Company, sem vill vinna hnyðlingana, var helsti styrktaraðili fyrstu rannsóknarinnar [dark]. Nokkrir gagnrýnendanna vinna fyrir fyrirtækið, eins og þeir taka sjálfir fram [downes] [webber]. Ritrýnendur greinarinnar frá 2026 voru heldur ekki sammála: í september höfðu tveir samþykkt hana, einn hafði fyrirvara og tveir höfðu ekki samþykkt hana [webber]. Mælitækin skráðu aukningu. Hvort hafsbotninn myndaði þetta súrefni er opin spurning.
+
+## Hver ræður
+
+Djúpsjávarsléttan er utan lögsögu allra landa og því setur Alþjóðahafsbotnsstofnunin reglurnar um hana. Í júlí 2026 lauk ráð hennar enn einni lotu án þess að samþykkja reglur um námuvinnslu og setti næstu viðræður í mars 2027 [isa].
+
+Við hin erum háðari hafsbotninum en við tökum eftir. Strengir sem liggja á honum flytja yfir 99 prósent af gögnunum sem fara á milli landa og þeir skemmast 150 til 200 sinnum á ári, aðallega vegna veiðarfæra og akkera [itu]. Flóðbylgjuviðvaranir og loftslagsrannsóknir þurfa líka á lögun hans að halda [noaamap].
+
+Það sem hægt er að segja með vissu er hógvært. Við höfum mælt rúmlega fjórðung hafsbotnsins og litið á næstum ekkert af honum. Það er erfitt að meta hvers virði staður er þegar enginn hefur teiknað hann.

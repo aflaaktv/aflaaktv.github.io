@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Kuidas püramiidid tegelikult ehitati?
+D Logiraamat, kadunud jõgi ja hunnik märga liiva vastavad küsimusest suuremale osale kui ükski kadunud tehnoloogia. Üks osa on veel lahtine.
+C Suure püramiidi ehitasid organiseeritud töörühmad, kellele anti eluase ja toit | Mereri logiraamat ja Giza tööliste linn näitavad, kuidas tööd korraldati.
+C Püramiidi kivi tuli vett mööda | Logiraamat, õietolm ja pinnasesüdamikud osutavad kõik Niiluse harule Giza juures.
+C Märg liiv tegi kelkude vedamise kergemaks | Füüsika on mõõdetud. Hauamaal näitab, kuidas valatakse vedelikku.
+C Püramiidi plokid tõsteti üles kaldteedel | Kaldteed on ainus meetod, millest on füüsilisi jälgi. Täpne ehitus on teadmata.
+C Suure püramiidi sees on suur peidetud tühimik | Kolm müüonitehnikat langevad kokku. Selle otstarvet ei teata.
+C Satelliidid nägid püramiidide all peidetud võrku | Artikkel võeti tagasi 2026. aasta augustis.
+C Püramiidi plokid valati nagu betoon | Geoloogid leiavad looduslikku kihilist lubjakivi.
+C Suur püramiid oli elektrijaam | Seda ei toeta ükski juhtmestik, kütus, jääk ega tekst.
+F Allikate loendis olid asjatundjate esseed märgitud uuringuteks. Nüüd on neil oma silt.
+===
+Ehitusjoonist ei ole säilinud. On midagi peaaegu paremat: Suure püramiidi juurde laevaga kivi vedanud mehe tööpäevik. Selle ümber on kogunenud tõendeid jõemudast, kivimurru seintest ja osakestefüüsikast. Film jagab need nelja astmesse, tõestatust toetuseta väideteni. Siin on toimik.
+
+## Mehed, kes selle ehitasid
+
+2013. aastal leidis Pierre Tallet’ juhitud Prantsuse ja Egiptuse rühm papüüruseid Wadi al-Jarfist, Punase mere äärsest sadamast. Need on vanimad teadaolevad kirjaga papüürused. Neis märgib Mereri-nimeline inspektor poole päeva kaupa, kuidas tema rühm vedas lubjakivi Turast Gizasse, andes aru kuninga poolvennale Anhhafile [smith]. Tallet’ väljaanne hindab rühma suuruseks umbes 40 meest ja dateerib logiraamatu Hufu 26. valitsemisaastasse, viimasesse teadaolevasse [merer].
+
+Sfinksist lõunas on Mark Lehneri rühm välja kaevanud linna, kus sellised inimesed elasid: pagarikojad, barakid ja suures koguses veiseluid [smith]. See oli organiseeritud tööjõud, kellele anti eluase ja toit.
+
+## Jõgi, mida enam ei ole
+
+Püramiidid seisavad kõrbe serval, kaugel tänapäevasest Niilusest. Kaks uuringut seletavad, miks see polnud probleem. Giza lammi õietolm näitab, et üks jõeharu püsis Hufu, Hafra ja Menkaura valitsusajal kõrge [sheisha]. 2024. aastal jälgisid radaripildid ja pinnasesüdamikud pikka, ammu kuivanud haru, mis sai nimeks Ahramat, piki selle platoo jalamit, millel seisab enamik püramiide, koos tõusuteedega, mis lõpevad selle kaldal [ahramat].
+
+## Kivi liigutamine
+
+Egiptuse hauamaal näitab meest, kes valab vedelikku hiiglaslikku kuju kandva kelgu ette. 2014. aastal kontrollisid Amsterdami füüsikud seda mõtet. Veidi vett muudab liiva jäigaks ja vähendab hõõrdumist tugevasti. Liiga palju vett rikub kõik ära [sand].
+
+Hatnubi alabastrimurrust tõid arheoloogid päevavalgele Hufu aegse järsu kaldtee, mille kõrval on trepid ja postiaugud ja mis ehitati plokkide vedamiseks üles 20-protsendisest või järsemast nõlvast [hatnub]. See tõestab, et Hufu töölised oskasid raskeid koormaid järsust kaldteest üles tõmmata. See ei tõesta, et Gizas oli sama süsteem.
+
+## Selle tõstmine
+
+See on lahtine osa. Pakutud on sirgeid, siksakilisi, spiraalseid ja sisemisi kaldteid. 2026. aastal näitas arvutimudel, et püramiidi servi mööda jäetud ja lõpus täidetud kaldtee võiks kivid paika panna Hufu valitsusaja jooksul [edge]. Toimiv mudel on võimalus, mitte leid. Keegi ei ole veel välja kaevanud kaldteed, millega Suur püramiid lõpetati.
+
+## Tühimikud ja radariväide
+
+Kosmilised kiired läbivad kivi ja hõrenevad teel. Nende abil leidis ScanPyramidsi rühm 2017. aastal Suure galerii kohalt vähemalt 30 meetri pikkuse tühimiku [void] ja mõõtis 2023. aastal põhjakülje taga umbes üheksa meetri pikkuse koridori [corridor]. Esimese puhul langesid kokku kolm tuvastusmeetodit. Milleks need ruumid olid, on teadmata.
+
+Eraldi 2022. aasta artiklis väideti, et satelliidiradar oli näinud püramiidi sees rajatiste võrku. Ajakiri võttis selle tagasi 10. augustil 2026, viidates tõsistele metoodilistele puudustele ja statistikavigadele. Autorid ei ole nõus [retraction].
+
+## Betoon, Orion ja elektrijaam
+
+Mõtet, et plokid valati nagu betoon, on uurinud ja sellele vastanud geoloogid, kes leiavad looduslikku lubjakivi, mille kivistised ja kihid on omal kohal [concrete]. Orioni kokkusobitamiseks tuleb kaart tagurpidi keerata [krupp]. Elektrijaama kohta ei ole juhtmestikku, kütust, jääke ega teksti. Jäljetu mõte on lugu.

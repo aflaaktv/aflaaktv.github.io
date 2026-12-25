@@ -1,0 +1,15 @@
+# 12a47e5a38
+T 48.000 kristallar og svo 380.000 í viðbót
+D Það tók áratugi að safna fyrri tölunni. Eitt tölvulíkan stakk upp á þeirri seinni.
+C Gervigreindartólið GNoME fann 380.000 kristalla sem gætu verið stöðugir | Það er birta niðurstaðan og gögnin eru opin.
+C 736 af kristöllum GNoME höfðu þegar verið staðfestir á rannsóknarstofum | Greinin í Nature telur þá.
+===
+Vísindamenn hafa varið áratugum í að fylla gagnagrunna af stöðugum ólífrænum kristöllum. Þegar Google DeepMind þjálfaði GNoME-kerfið voru um 48.000 þeirra á þessum sameiginlega lista [gnome].
+
+GNoME stakk upp á 2,2 milljónum nýrra bygginga og merkti um 380.000 sem þær stöðugustu [deepmind]. Rannsóknarstofur annars staðar höfðu þegar búið til 736 af stöðugu byggingunum óháð kerfinu, án þess að vita af spánum. Það er sterkasta merkið um að aðferðin virki [gnome].
+
+## Lestu töluna hægt
+
+Kristall sem spáð er fyrir um er heimilisfang, ekki hús. Útreikningurinn segir að þessi uppröðun frumeinda ætti að haldast saman. Hann segir ekki hvernig á að smíða hana. Hver þeirra þarf enn uppskrift, ofn og einhvern þolinmóðan.
+
+Kvikmyndin í fullri lengd fylgir næstu skrefum: vélum sem hanna efni eftir pöntun og vélmennastofu sem þurfti að leiðrétta fyrstu niðurstöður sínar.

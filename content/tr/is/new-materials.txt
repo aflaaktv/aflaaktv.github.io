@@ -1,0 +1,15 @@
+# 84021078be
+T Hvað merkir „2,2 milljónir nýrra efna“?
+D Fyrirsögnin er sönn og auðvelt er að misskilja hana. Þetta er það sem talan telur.
+C Gervigreind bjó til 2,2 milljónir nýrra efna | Hún spáði fyrir um byggingar. Að búa þær til er annað skref.
+C Gervigreind vann 800 ár af efnauppgötvunum í einu | Það er samanburður DeepMind sjálfs og fer eftir því hvernig talið er.
+===
+Í nóvember 2023 lýsti grein í Nature GNoME, gervigreind sem Google DeepMind þjálfaði. Hún fann 2,2 milljónir kristalbygginga sem eru, samkvæmt eðlisfræðilegum útreikningum, stöðugri en þekktar samsetningar sömu frumefna [gnome]. DeepMind líkti þessu við nærri 800 ára virði af þekkingu á fyrri hraða [deepmind].
+
+## Það sem talan telur
+
+Hún telur spár. Sá hluti sem lofar mestu er listi yfir um 380.000. Fyrir 736 af stöðugu byggingunum er til óháð sönnun, því að rannsóknarstofur höfðu búið þær til [gnome].
+
+## Það sem hún telur ekki
+
+Hún telur ekki nýjar rafhlöður eða hraðvirkari kubba. Stöðugur kristall getur verið stökkur, eitraður, allt of dýr eða einfaldlega óspennandi. Sumir efnafræðingar hafa líka spurt hversu margar færslnanna séu í raun nýjar og gagnlegar. Listinn er kort yfir staði sem vert er að heimsækja. Mest af ferðalaginu er enn eftir.

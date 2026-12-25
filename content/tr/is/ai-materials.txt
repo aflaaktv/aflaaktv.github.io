@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Gervigreind spáði fyrir um milljónir efna. Getum við búið þau til?
+D Tölva getur stungið upp á kristal á nokkrum sekúndum. Raunverulega prófið hefst þegar á að breyta honum í duft í skál.
+C Gervigreind spáði fyrir um 2,2 milljónir nýrra kristalbygginga | Það er niðurstaðan sem greint er frá í greininni í Nature og gögnin eru opinber.
+C Hægt er að búa til alla kristalla sem gervigreind spáði fyrir um | Reiknaður stöðugleiki er ekki uppskrift. Aðeins lítill hluti hefur verið búinn til.
+C Vélmennastofa bjó til 41 nýtt efni á 17 dögum | Það er talan í fyrstu greininni. Eftir leiðréttingu eru það 36 af 57 markmiðum, ný fyrir kerfið og ekki alltaf fyrir vísindin.
+C Gervigreind getur hannað efni með valinn eiginleika | Sýnt var fram á það á rannsóknarstofu fyrir eitt efni, innan við 20% frá markmiðinu.
+F Við skrifuðum að GNoME hefði lært af 48.000 stöðugum kristöllum. Það er fjöldinn sem var þekktur áður; kerfið lærði af stærri gagnagrunni um efni.
+===
+Hvert stökk í tækni hefur beðið eftir efni: bronsi, stáli, kísli, litínsamböndunum í rafhlöðu. Áður var seinlegt að finna ný efni og réðst af tilraunum, mistökum og heppni. Í nóvember 2023 birtust tvær greinar hlið við hlið í Nature og bentu til þess að leitin gæti orðið miklu hraðari. Þessi grein fylgir því fyrirheiti frá lista í tölvu að dufti í skál og segir hvað var eftir af því þegar aðrir höfðu farið yfir það.
+
+## Hvers vegna efni tekur svona langan tíma
+
+Rafhlaðan í símanum þínum er ein af velgengnissögunum og samt tók hún tvo áratugi. Stanley Whittingham smíðaði litínrafhlöðu á áttunda áratugnum sem virkaði en var of sprengihætt til að selja. Árið 1980 sýndi John Goodenough að kóbaltoxíð gat gefið um fjögur volt. Árið 1985 gerði Akira Yoshino fyrstu útgáfuna sem hentaði á markað og slíkar rafhlöður komu í búðir 1991 [nobel]. Rétta efnasambandið var aðeins eitt skref. Það þurfti að finna það, búa það til, temja það, auka framleiðsluna og borga fyrir allt saman.
+
+Tölva getur ekki gert mest af þessu. Hún getur hins vegar bent á hvar á að leita.
+
+## Listinn
+
+Áður en Google DeepMind hóf sína vinnu voru um 48.000 kristallar þekktir sem stöðugir samkvæmt útreikningum. Kerfi fyrirtækisins, GNoME, byrjaði á opinberum gagnagrunni um efni og kenndi sér síðan sjálft í lotum: að stinga upp á byggingum, prófa þær með jöfnum skammtafræðinnar, læra af villunum og stinga aftur upp á. Það endaði með 2,2 milljónir bygginga sem virtust stöðugri en það sem áður var þekkt. Um 380.000 þeirra mynda lokalistann yfir þær stöðugustu [gnome].
+
+Þar á meðal eru um 52.000 lagskiptir kristallar, fjölskylda sem grafít og skyld efni tilheyra. Aðrar rannsóknarstofur höfðu búið til 736 af byggingunum óháð þessu [gnome] [deepmind]. Það er gott merki um aðferðina. Það er líka lítill hluti af heildinni.
+
+Hér þarf að fara varlega með orðið „stöðugur“. Það merkir að kristall ætti ekki að brotna niður í eitthvað annað við alkul, samkvæmt útreikningi. Það segir ekki hvernig á að baka hann, hvort hann þolir loft eða hvort hann er til einhvers gagnlegur.
+
+## Það sem efnafræðingar fundu á listanum
+
+Árið 2024 fóru tveir reyndir efnisfræðingar, Anthony Cheetham og Ram Seshadri, yfir birta listann og lásu 250 færslna úrtak vandlega. Meira en 18.000 færslur innihalda prómetín, aktín eða prótaktín, geislavirk frumefni sem eru svo sjaldgæf að enginn myndi smíða neitt úr þeim. Aðrar raða tveimur líkum málmum í snyrtilegt mynstur þar sem náttúran myndi blanda þeim af handahófi. Þeir höfðu enn ekki fundið nýtt efnasamband sem vakti sérstaka athygli, og þar sem ekki hafði verið sýnt fram á not af neinni færslu vildu þeir heldur tala um tillögur að efnasamböndum en um efni [cheetham].
+
+Þeir höfnuðu ekki aðferðinni. Þeir kölluðu samsetningarnar sem stungið var upp á trúverðugar og báðu um að meiri efnafræðiþekking yrði byggð inn í hana [cheetham].
+
+## Að biðja um eiginleika
+
+GNoME síar. MatterGen, frá Microsoft, byrjar á hinum endanum: þú lýsir eiginleikanum sem þú vilt og það teiknar byggingu sem passar. Það lærði af um 608.000 stöðugum efnum. Það byrjar á frumeindum sem dreift er af handahófi og færir þær, skref fyrir skref, í kristal [msr].
+
+Ein hönnunin var búin til á rannsóknarstofu í Shenzhen. Líkanið hafði verið beðið um efni sem stenst þrýsting með gildinu 200 gígapasköl. Mælda gildið var 169, innan við 20 prósent frá markmiðinu [mattergen] [msr]. Í raunverulega sýninu höfðu tantal- og krómfrumeindirnar skipt um sæti af handahófi, en það sýndi hönnunin ekki [msr].
+
+Sú blöndun skiptir máli. Árið 2026 hélt grein í Materials Horizons því fram að líkanið „spái fyrir um efnasambönd úr þjálfunargögnunum“, eins og segir í titli hennar [juelsholt]. Sé það rétt sýnir prófunin að líkanið getur fundið efni sem hentar. Hún sýnir ekki að það hafi fundið upp nýtt. Hvort heldur er þá er eitt sýni byrjun en ekki tölfræði.
+
+## Vélmennastofan og leiðrétting hennar
+
+Í Berkeley lét A-Lab hugbúnað og vélmenni vinna saman í 17 daga. Hugbúnaðurinn hafði lært af meira en 30.000 birtum uppskriftum. Hann valdi duftin, vélmenni blönduðu þau og báru þau í ofnana, röntgengeislar sýndu hvað hafði myndast og þegar uppskrift brást stakk hugbúnaðurinn upp á annarri [alab]. Í fyrstu greininni voru talin 41 nýtt efnasamband í 58 tilraunum.
+
+Aðrir efnafræðingar lásu röntgenmynstrin aftur. Í mars 2024 komst hópur frá Princeton og London að þeirri niðurstöðu að engin af afurðunum væri ný. Um tveir þriðju hlutar þeirra, skrifuðu þeir, væru líklega þekkt efnasambönd þar sem málmarnir eru blandaðir af handahófi [leeman].
+
+Höfundarnir fóru þá yfir hvert einasta mynstur í höndunum. Í leiðréttingu þeirra, sem birtist í janúar 2026, segir að 36 af þeim 40 árangursríku tilraunum sem greint var frá hafi staðist, að fjórar hafi ekki verið hægt að staðfesta með röntgengeislum einum og að ein til viðbótar hafi fyrir mistök verið í þjálfunargögnunum. Þeir tóku líka skýrt fram að „nýtt“ merkti nýtt fyrir kerfið, ekki alltaf nýtt fyrir vísindin [correction]. Leiðrétta talan er 36 af 57 [alab].
+
+Okkur finnst þetta besti hluti sögunnar. Fullyrðingin minnkaði, fyrir opnum tjöldum, af því að fólk fór yfir hana.
+
+## Minni fullyrðing sem stóðst
+
+Hógværari tegund spádóms spyr einnar þröngrar spurningar og prófar svo svarið. Teymi undir forystu Cornell smíðaði líkan úr skrám um meira en 4.000 ofurleiðara, efni sem leiða rafmagn án taps þegar þau eru nógu köld. Það lærði að áætla við hvaða hita tapið hverfur. Fyrir efnasamband úr platínu, blýi og bismút sagði það 2,93 gráður yfir alkuli. Samstarfsfólk þeirra í Princeton bjó það til og mældi 2,98 [lesser].
+
+Enginn mun leggja rafmagn um borg með því, enda þarf að halda því kaldara en mínus 270 gráðum á Celsíus. En talan var nærri lagi, líkanið sýndi hvaða vísbendingu það hafði notað og kristallinn var raunverulegur. Þannig lítur spádómur út sem hefur verið sannreyndur.
+
+## Við hverju má búast
+
+Á milli spádóms og vöru standa efnasmíði, umfang, kostnaður og öryggi. Fyrir litínrafhlöðuna tók sú leið frá áttunda áratugnum til 1991 og mörg efni komast aldrei á leiðarenda.
+
+Það sem hefur breyst er fremsti hluti raðarinnar. Vísindamenn geta nú byrjað á löngum lista af góðum ágiskunum og vélmenni geta prófað sumar þeirra allan sólarhringinn. Hægi hlutinn hefur færst frá því að finna efnileg efni yfir í að búa þau til og að lesa heiðarlega úr því sem kom út úr ofninum. Hvert þeirra endar í símanum þínum veit enginn enn.
