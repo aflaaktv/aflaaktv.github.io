@@ -26,7 +26,7 @@ async function token() {
 }
 const rpc = (f, body = {}, q = '') => call(`/rest/v1/rpc/${f}${q}`, { body }), get = (q) => call(`/rest/v1/${q}`, { method: 'GET' });
 const pub = (p) => `${url}/storage/v1/object/public/photos/${p.path}`;
-const PERSON = 'id,handle,name,role,avatar:photos!profiles_avatar_fkey(path,stored,want)', POST = `id,kind,topic,title,body,lang,status,pinned,locked,likes,replies,created_at,edited_at,quote,best,author:profiles(${PERSON}),photos!photos_post_id_fkey(id,path,w,h,place,stored,want)`;
+const PERSON = 'id,handle,name,role,avatar:photos!profiles_avatar_fkey(path,stored,want)', POST = `id,kind,topic,title,body,lang,status,pinned,locked,likes,replies,created_at,edited_at,quote,best,idea,film,author:profiles(${PERSON}),photos!photos_post_id_fkey(id,path,w,h,place,stored,want)`;
 const person = (p) => p && { ...p, photo: p.avatar?.stored === 'photos' ? pub(p.avatar) : null };
 const signed = async (paths) => { if (!paths.length) return {}; const r = await call('/storage/v1/object/sign/held', { body: { expiresIn: 1800, paths } }).catch(() => []); return Object.fromEntries((r ?? []).filter((x) => x.signedURL).map((x) => [x.path, `${url}/storage/v1${x.signedURL}`])); };
 async function photos(list) { const wait = await signed(list.filter((f) => f.stored === 'held').map((f) => f.path)); for (const f of list) f.src = f.stored === 'photos' ? pub(f) : wait[f.path]; return list; }
@@ -91,6 +91,7 @@ export const api = {
   addPost: async (o) => { const r = await rpc('add_post', { p_kind: o.kind, p_topic: o.topic, p_title: o.title, p_body: o.body, p_photos: o.photos, p_lang: o.lang, ...(o.quote ? { p_quote: o.quote } : {}) }); if (o.photos.length) await call('/functions/v1/photo', { body: {} }).catch(() => {}); return r; },
   editPost: (id, title, body) => rpc('edit_post', { p_id: id, p_title: title, p_body: body }), delPost: async (id) => { await rpc('delete_post', { p_id: id }); call('/functions/v1/photo', { body: {} }).catch(() => {}); },
   addComment: (o) => rpc('add_comment', { p_post: o.post ?? null, p_page: o.page ?? null, p_parent: o.parent ?? null, p_body: o.body }), delComment: (id) => rpc('delete_comment', { p_id: id }),
+  addIdea: (o) => rpc('add_idea', { p_topic: o.topic, p_title: o.title, p_body: o.body, p_lang: o.lang }), closeIdeas: (title) => rpc('close_ideas', { p_title: title }),
   save: (id, on) => rpc('set_save', { p_post: id, p_on: on }), best: (post, comment) => rpc('set_best', { p_post: post, p_comment: comment }), topics: async () => (s ? (await get('topics?select=topic')).map((x) => x.topic) : []), topic: (k, on) => rpc('set_topic', { p_topic: k, p_on: on }),
   record: (token) => rpc('record', { p_token: token }), myRecord: () => rpc('my_record'), setRecord: (o) => rpc('set_record', { p_on: o.on, p_parts: o.parts, p_picks: o.picks, p_new: !!o.fresh }),
   mute: (id, on) => rpc('set_mute', { p_who: id, p_on: on }), quiet: (kinds) => rpc('set_quiet', { p_kinds: kinds }), mutes: async () => (await get('mutes?select=who:profiles!mutes_muted_fkey(id,handle,name)&limit=100')).map((b) => b.who).filter(Boolean),
