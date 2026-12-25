@@ -7,7 +7,7 @@ import { shrink } from './image.js';
 import { translated } from './tr.js';
 import { bell, hush } from './bell.js';
 import { built, pageOf } from './built.js';
-import { count } from '../scripts/views.js';
+import { sight } from '../scripts/views.js';
 const BY = ['comment', 'reply', 'mention', 'quote', 'best', 'like', 'follow']; // notifications that come from a member
 const TOPICS = ['arch', 'civ', 'sci', 'odd'];
 const $ = (s, r = document) => r.querySelector(s);
@@ -57,7 +57,7 @@ export async function start(api) {
       p.status !== 'live' && h('p', { class: 'wait' }, p.status === 'held' ? t.held : t.hidden),
       translated(p, (x, l) => { const long = !whole && x.body.length > 420; return [p.kind === 'talk' && h(tag, { dir: 'auto', lang: l }, whole ? x.title : h('a', at(p), x.title)), x.body && h('div', { class: 'txt', dir: 'auto', lang: l }, text(long ? x.body.slice(0, 380).replace(/\s+\S*$/, '') + '… ' : x.body), long && h('a', { ...at(p), lang: lang() }, t.more))]; }), p.idea && filmLink(p), whole && p.size ? translated(p, (x, l) => readArticle({ ...x, lang: l ?? p.lang }, (f) => f.src && gallery([f], true)), 'article') : gallery(p.size ? p.photos?.slice(0, 1) : p.photos, whole), p.quote && quotebox(p.quoted),
       p.status === 'live' && h('div', { class: 'row' }, p.idea ? voteButton(api, me, p, gate) : likeButton(api, me, p, { post: p.id }, gate), h('a', { ...at(p), class: 'act', 'aria-label': counted(p.replies) }, icon('talk'), p.replies ? nf(p.replies) : ''), eye, h('button', { type: 'button', class: 'act', 'aria-label': t.quote, title: t.quote, onclick: () => (me?.profile ? go(`/quote/${p.id}`) : gate()) }, icon('quote')), keep, h('button', { type: 'button', class: 'act', 'aria-label': t.share, onclick: () => share(location.origin + (pageOf(p.id, true) ?? link(`/p/${p.id}`)), p.title || p.body.slice(0, 80)) }, icon('share'))));
-    if (whole && p.status === 'live') count({ p_post: p.id }, (n) => { p.views = n; look(); }, () => el.isConnected); // a view is an opened post, not a passing look at the list
+    if (p.status === 'live') sight(el, p.id, (n) => { p.views = n; look(); });
     return el;
   }
   async function stream(o, emptyWords) {
