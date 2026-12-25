@@ -43,3 +43,5 @@ scribe|Istuv kirjutaja, maalitud lubjakivist kuju Sakkarast, üle 4500 aasta van
 houadmosaic|Osa teise Bütsantsi kiriku põrandast Idlibi provintsis: Houadi Püha Jüri kiriku mosaiik, dateeritud aastasse 568 pKr, praegu Maarat al-Numani muuseumis. See pole uus leid.
 hubblesm4|Hubble'i kosmoseteleskoop, pildistatud kosmosesüstikult Atlantis 2009. aastal. See pole pilt planeedist ega selle tähest.
 haruna|Haruna mägi Shibukawast vaadatuna. Selle 6. sajandi pimss mattis hauad; haudu endid pildil pole.
+derinkuyu|Kiviuks oma süvendis trepi kõrval, Derinkuyu
+derinkuyu2|Vaade alla Derinkuyu õhutusšahti
