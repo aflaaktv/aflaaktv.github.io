@@ -1,6 +1,6 @@
 // The page's side of the community service (Supabase). It holds no secret: what a visitor or a member may do is decided by the server rules in backend/community.
 import { community } from './config.js';
-import { reader } from './tr.js';
+import { reader, onAsk } from './tr.js';
 const { url, key } = community, K = 'aflaak-session', G = 'aflaak-google';
 const fail = (m) => { throw new Error(m); };
 let s = null; try { s = JSON.parse(localStorage.getItem(K)); } catch {}
@@ -31,10 +31,30 @@ const person = (p) => p && { ...p, photo: p.avatar?.stored === 'photos' ? pub(p.
 const signed = async (paths) => { if (!paths.length) return {}; const r = await call('/storage/v1/object/sign/held', { body: { expiresIn: 1800, paths } }).catch(() => []); return Object.fromEntries((r ?? []).filter((x) => x.signedURL).map((x) => [x.path, `${url}/storage/v1${x.signedURL}`])); };
 async function photos(list) { const wait = await signed(list.filter((f) => f.stored === 'held').map((f) => f.path)); for (const f of list) f.src = f.stored === 'photos' ? pub(f) : wait[f.path]; return list; }
 // Translations into the reader's language. They are an extra: if they don't come, the originals show.
+const spoken = (l, what, ids, long) => get(`translations?select=id:${what}_id,src,title,body${long ? ',article' : ''}&lang=eq.${enc(l)}&${what}_id=in.(${ids.join()})`).catch(() => []);
+const tell = (r, x, l) => { if (x.src === l) r.same = true; else r.tr = { lang: l, src: x.src, text: { title: x.title, body: x.body }, ...(x.article ? { article: { article: x.article } } : {}) }; };
 async function speak(rows, what) {
   const l = reader(), ids = rows.filter((r) => r.status === 'live').map((r) => +r.id); if (!ids.length) return;
-  const said = new Map((await get(`translations?select=id:${what}_id,src,title,body&lang=eq.${enc(l)}&${what}_id=in.(${ids.join()})`).catch(() => [])).map((x) => [x.id, x])); for (const r of rows) { const x = said.get(r.id); if (x) r.tr = { lang: l, src: x.src, text: { title: x.title, body: x.body } }; }
+  const said = new Map((await spoken(l, what, ids, rows.some((r) => r.article))).map((x) => [x.id, x]));
+  for (const r of rows) { const x = said.get(r.id); if (x) tell(r, x, l); r.ask = r.status === 'live' && l !== 'ka' && /* the model is not good enough at Georgian yet */ !r.same && !(r.author?.role === 'mod' && (r.lang ?? 'en') === l) && what; }
 }
+// A text that has no translation yet: the page names it, the server decides (its limits are in the database), and the page looks a few times whether the answer has come.
+let wishes = [], soon = 0; const pause = (ms) => new Promise((f) => setTimeout(f, ms));
+async function wish() {
+  const l = reader(), all = wishes.splice(0, 30); soon = wishes.length ? setTimeout(wish, 300) : 0; const of = (what) => all.filter((w) => w.row.ask === what).map((w) => +w.row.id);
+  const r = await rpc('translate', { p_lang: l, p_posts: [...new Set(of('post'))], p_comments: [...new Set(of('comment'))] }).catch(() => null); if (!r) return;
+  let wait = all.filter((w) => (w.row.ask === 'post' ? r.posts : r.comments).includes(w.row.id));
+  for (const ms of [2500, 2500, 4000, 6000, 9000, 14000, 20000]) {
+    if (!wait.length) return; await pause(ms);
+    for (const what of ['post', 'comment']) { const mine = wait.filter((w) => w.row.ask === what); if (!mine.length) continue; for (const x of await spoken(l, what, [...new Set(mine.map((w) => +w.row.id))])) for (const w of mine) if (w.row.id === x.id) { tell(w.row, x, l); w.done(); wait = wait.filter((y) => y !== w); } }
+  }
+}
+// The long text of an article follows when its title and introduction are there.
+async function wishLong(row, done) {
+  for (let i = 0; !row.tr && !row.same && i < 60; i++) await pause(1000); if (!row.tr || row.tr.article) return done(); const l = row.tr.lang, r = await rpc('translate', { p_lang: l, p_article: +row.id }).catch(() => null); if (!r?.article) return;
+  for (const ms of [6000, 6000, 8000, 10000, 15000, 25000, 40000]) { await pause(ms); const [x] = await spoken(l, 'post', [+row.id], true); if (x?.article) { tell(row, x, l); return done(); } }
+}
+onAsk((row, part, done) => { if (part === 'article') return wishLong(row, done); wishes.push({ row, done }); soon ||= setTimeout(wish, 300); });
 // The posts that other posts quote. One that is gone, hidden or blocked does not come, and the page says so.
 async function quoted(rows) {
   const ids = [...new Set(rows.map((r) => r.quote).filter(Boolean))]; if (!ids.length) return;

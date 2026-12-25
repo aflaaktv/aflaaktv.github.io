@@ -54,12 +54,15 @@ export function reader() {
   let k = null; try { k = localStorage.getItem('lang'); } catch {} return Object.hasOwn(words, k ?? '') ? k : wanted((x) => Object.hasOwn(words, x)) ?? 'en';
 }
 const called = (code, l) => { try { return new Intl.DisplayNames([l], { type: 'language' }).of(code); } catch { return code; } };
-// draw(row, code) makes the text, from the translation or from the original; the line under it changes between the two.
-export function translated(row, draw) {
-  if (!row.tr) return draw(row); const box = h('div', { class: 'said' }), l = row.tr.lang, [auto, orig, back] = words[l] ?? words.en, from = called(row.tr.src, l); let on = true;
+// A text without a translation asks for one when it comes into view (`asks` is set by api.js: it asks the server, waits, and fills in row.tr). The original stands until the answer is there, and stays when there is none.
+let asks = null; export const onAsk = (f) => { asks = f; };
+const seen = globalThis.IntersectionObserver && new IntersectionObserver((l) => { for (const e of l) if (e.isIntersecting) { seen.unobserve(e.target); e.target.ask?.(); } }, { rootMargin: '150px' });
+// draw(row, code) makes the text, from the translation or from the original; the line under it changes between the two. `part` is the text itself or the long text of an article.
+export function translated(row, draw, part = 'text') {
+  const has = () => row.tr?.[part]; if (!has() && !(row.ask && asks)) return draw(row); const box = h('div', { class: 'said' }); let on = true;
   const show = (focus) => {
-    const b = h('button', { type: 'button', onclick: () => { on = !on; show(true); } }, on ? orig : back);
-    box.replaceChildren(...[draw(on ? { ...row, ...row.tr.text } : row, on ? l : row.tr.src)].flat().filter(Boolean), h('p', { class: 'tr', lang: l, dir: 'auto' }, on && h('span', {}, auto.includes('{l}') ? auto.replace('{l}', from) : `${auto} (${from})`), b)); if (focus) b.focus();
+    const l = row.tr.lang, [auto, orig, back] = words[l] ?? words.en, from = called(row.tr.src, l), b = h('button', { type: 'button', onclick: () => { on = !on; show(true); } }, on ? orig : back);
+    box.replaceChildren(...[draw(on ? { ...row, ...row.tr[part] } : row, on ? l : row.tr.src)].flat().filter(Boolean), h('p', { class: 'tr', lang: l, dir: 'auto' }, on && h('span', {}, row.tr.src === 'und' ? auto.replace(/\s*\S*\{l\}/, '') : auto.includes('{l}') ? auto.replace('{l}', from) : `${auto} (${from})`), b)); if (focus) b.focus();
   };
-  show(); return box;
+  if (has()) show(); else { box.append(...[draw(row)].flat().filter(Boolean)); box.ask = () => asks(row, part, () => { if (has()) show(); }); if (seen) seen.observe(box); else box.ask(); } return box;
 }
