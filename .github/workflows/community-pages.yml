@@ -2,7 +2,7 @@ name: Follow the community
 # Every post has a page of its own on the site. This looks for posts that were added, edited, hidden or deleted, and builds the site again when there are any.
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '13,28,43,58 * * * *'
   workflow_dispatch:
 permissions: {}
 concurrency:
