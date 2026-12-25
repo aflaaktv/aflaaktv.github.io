@@ -1,0 +1,26 @@
+---
+// How to support AFLAAK. It promises only what the channel itself promises in public (names in the end credits); prices and tiers stand on Patreon alone.
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import { ui } from '../../data/ui.js';
+import { support } from '../../data/support.js';
+import { langPaths } from '../../lib/content.js';
+import { href, subscribe, patreon } from '../../data/langs.js';
+import { credit } from '../../data/pictures.js';
+import { community } from '../../community/config.js';
+const has = Object.keys(support);
+export const getStaticPaths = () => langPaths(Object.keys(support));
+const { lang } = Astro.props, u = ui[lang], t = support[lang], free = [[t.f1, subscribe], [t.f2, href(lang, 'films/')], [t.f3, 'mailto:contact@aflaak.tv'], [t.f4, href(lang, 'write/')]];
+---
+<Base lang={lang} path="support/" title={t.title} desc={t.dek} alts={has} image="https://aflaak.tv/photo/og-valley.jpg">
+  <section class="plain"><header class="hero slim" style={`--c:${credit('valley').c}`}><div class="cam"><Photo name="valley" alt="" eager /></div><div class="say"><h1>{t.title}</h1><p class="dek">{t.dek}</p><p class="acts"><a class="btn go" href={patreon}>{t.btn}</a><a class="btn" href={subscribe}>{u.subscribe}</a></p></div></header>
+  <div class="body one"><div class="text prose">
+    <h2>{t.hPat}</h2><p>{t.pPat}</p>
+    <h2>{t.hAll}</h2><p>{t.pAll}</p>
+    <h2>{t.hFree}</h2><ul>{free.map(([s, to]) => <li><a href={to}>{s}</a></li>)}</ul>
+    {community.open && <><h2>{t.hClub}</h2><p>{t.pClub}</p><p class="acts"><a class="btn go" href={`${href(lang, 'community/')}#/ideas`}>{t.club}</a></p></>}
+  </div></div></section>
+</Base>
+<style>
+  ul{padding-inline-start:1.2em}li{margin-block:.6em}li::marker{color:var(--mark)}.prose .btn.go{color:#171311}.acts{margin-top:26px}
+</style>
