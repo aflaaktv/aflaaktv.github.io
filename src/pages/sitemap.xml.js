@@ -1,11 +1,13 @@
 import { videos, news, articles, newsMonths, text, full, abs, thumb } from '../lib/content.js';
 import { langs } from '../data/langs.js';
+import { community } from '../community/config.js';
 const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export function GET() {
   const all = langs.map((l) => l.code), out = [];
   const add = (path, codes, mod, extra = () => '') => { for (const c of codes) out.push(`<url><loc>${abs(c, path)}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}${codes.map((k) => `<xhtml:link rel="alternate" hreflang="${k}" href="${abs(k, path)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${abs('en', path)}"/>${extra(c)}</url>`); };
   add('', all, [news[0].date, articles[0]?.date ?? ''].sort().pop()); add('films/', all, videos[0].date); add('sky/', all); add('map/', all, news[0].date);
   add('news/', full, news[0].date); add('evidence/', full); add('about/', full); add('privacy/', full); add('credits/', full);
+  if (community.open) { add('community/', full); add('community/rules/', full); add('community/terms/', full); }
   for (const v of videos) add(`films/${v.slug}/`, all.filter((c) => !text(v, c).untranslated), v.updated ?? v.date, (c) => { const t = text(v, c); return `<video:video><video:thumbnail_loc>${thumb(v)}</video:thumbnail_loc><video:title>${x(t.title)}</video:title><video:description>${x((t.dek || v.en.dek).slice(0, 900))}</video:description><video:player_loc>https://www.youtube.com/embed/${v.id}</video:player_loc><video:duration>${v.dur}</video:duration><video:publication_date>${v.date}</video:publication_date></video:video>`; });
   for (const n of news) add(`news/${n.slug}/`, full, n.updated ?? n.date);
   if (articles.length) add('articles/', full, articles[0].date);

@@ -1,0 +1,43 @@
+// Pieces used on several pages: comments, menus, reports.
+import { T, h, icon, text, time, face, base, nf, share, toast, press, ask, err, counted, lang, askText } from './core.js';
+export const link = (hash) => base() + '#' + hash;
+export const byline = (p, extra) => { const t = T(); return h('span', { class: 'by' }, p ? h('a', { href: link(`/u/${p.handle}`), class: 'who' }, face(p), h('b', { dir: 'auto' }, p.name), p.role === 'mod' && h('i', { class: 'teamtag' }, t.team)) : h('span', { class: 'who' }, face(null), h('b', {}, t.newMember)), extra); };
+export function menu(items) {
+  const list = items.filter(Boolean); if (!list.length) return null; const t = T(), pop = h('div', { class: 'pop', hidden: true, role: 'menu' }, list.map(([w, f, danger]) => h('button', { type: 'button', role: 'menuitem', class: danger ? 'danger' : '', onclick: () => { pop.hidden = true; b.setAttribute('aria-expanded', 'false'); Promise.resolve(f()).catch((x) => toast(err(x))); } }, w)));
+  const b = h('button', { type: 'button', class: 'act', 'aria-label': t.menu, 'aria-haspopup': 'menu', 'aria-expanded': 'false', onclick: (e) => { e.stopPropagation(); const open = pop.hidden; document.querySelectorAll('.pop').forEach((x) => (x.hidden = true)); pop.hidden = !open; b.setAttribute('aria-expanded', String(open)); if (open) pop.querySelector('button').focus(); } }, icon('dots'));
+  return h('span', { class: 'menu', onkeydown: (e) => { if (e.key === 'Escape') { pop.hidden = true; b.focus(); } } }, b, pop);
+}
+document.addEventListener('click', () => document.querySelectorAll('.pop').forEach((x) => (x.hidden = true)));
+export function reportBox(api, target) {
+  const t = T(), d = h('dialog', { class: 'ask' }), note = h('textarea', { rows: 2, maxlength: 500, dir: 'auto', 'aria-label': t.reportNote, placeholder: t.reportNote }), go = h('button', { class: 'btn go' }, t.reportSend);
+  const form = h('form', { onsubmit: press(go, async () => { const reason = new FormData(form).get('why'); await api.report({ ...target, reason, note: note.value }); d.close(); toast(t.reported); }) }, h('h2', {}, t.reportH), Object.entries(t.reasons).map(([k, w], i) => h('label', { class: 'pick' }, h('input', { type: 'radio', name: 'why', value: k, required: true, checked: i === 0 }), h('span', {}, w))), note, h('p', { class: 'problem', role: 'alert' }), h('p', { class: 'acts' }, go, h('button', { type: 'button', class: 'btn', onclick: () => d.close() }, t.cancel)));
+  d.append(form); d.addEventListener('close', () => d.remove()); document.body.append(d); d.showModal();
+}
+export function likeButton(api, me, row, target, gate) {
+  const t = T(), n = h('span', {}), b = h('button', { type: 'button', class: 'act like', 'aria-label': t.like }, icon('heart'), n), draw = () => { n.textContent = row.likes ? nf(row.likes) : ''; b.setAttribute('aria-pressed', String(!!row.liked)); }; draw();
+  b.onclick = async () => { if (!me?.profile) return gate(); const on = !row.liked; row.liked = on; row.likes += on ? 1 : -1; draw(); try { await api.like(target, on); } catch (x) { row.liked = !on; row.likes += on ? -1 : 1; draw(); toast(err(x)); } }; return b;
+}
+// The comments under a post, a film, a discovery or an article.
+export async function comments(api, me, where, { locked = false, gate }) {
+  const t = T(), list = h('ol', { class: 'talks' }), more = h('p', {}), head = h('h2', {}, t.comments), rows = new Map(); let skip = 0, count = 0;
+  const empty = h('p', { class: 'note' }, t.noComments), show = () => { empty.hidden = list.children.length > 0; head.textContent = count ? counted(count) : t.comments; };
+  const form = (parent, done) => {
+    const area = h('textarea', { rows: parent ? 2 : 3, maxlength: 2000, required: true, dir: 'auto', placeholder: t.commentPh, 'aria-label': parent ? t.reply : t.commentPh }), go = h('button', { class: 'btn go' }, t.send);
+    const f = h('form', { class: 'write', onsubmit: press(go, async () => { const body = area.value.trim(); if (body.length < 2) throw new Error('empty'); const r = await api.addComment({ ...where, parent, body }); area.value = ''; add([{ id: r.id, parent, body, status: r.status, likes: 0, created_at: new Date().toISOString(), author: me.profile }], true); if (r.status !== 'live') toast(t.heldComment); done?.(); }) }, face(me.profile), h('div', {}, area, h('p', { class: 'problem', role: 'alert' }), h('p', { class: 'acts' }, go, parent && h('button', { type: 'button', class: 'btn', onclick: () => done?.() }, t.cancel))));
+    if (parent) setTimeout(() => area.focus()); return f;
+  };
+  const one = (c) => {
+    const kids = h('ol', {}), own = me?.profile && c.author?.id === me.profile.id, slot = h('div', {});
+    const li = h('li', { id: `c${c.id}`, class: c.status }, c.status === 'gone' ? h('p', { class: 'note' }, t.gone) : [byline(c.author, time(c.created_at)), c.status !== 'live' && h('p', { class: 'wait' }, c.status === 'held' ? t.held : t.hidden), h('p', { class: 'txt', dir: 'auto' }, text(c.body)),
+      h('p', { class: 'row' }, c.status === 'live' && likeButton(api, me, c, { comment: c.id }, gate), c.status === 'live' && !locked && h('button', { type: 'button', class: 'act', onclick: () => { if (!me?.profile) return gate(); slot.replaceChildren(form(c.id, () => slot.replaceChildren())); } }, icon('talk'), t.reply), menu([
+        own && [t.del, async () => { if (await ask(t.delSure, '', t.del)) { await api.delComment(c.id); if (kids.children.length) li.replaceChildren(h('p', { class: 'note' }, t.gone), kids); else li.remove(); count--; show(); } }, true],
+        !own && me?.profile && [t.report, () => reportBox(api, { comment: c.id })], me?.mod && !own && [t.removeIt, async () => { const why = await askText(t.removeIt, t.why, t.removeIt); if (why === null) return; await api.act('remove', 'comment', c.id, why); li.remove(); count--; show(); }, true]])), slot], kids);
+    rows.set(c.id, kids); return li;
+  };
+  const add = (cs, fresh) => { for (const c of cs) { (c.parent && rows.get(c.parent) || list).append(one(c)); if (c.status === 'live') count++; } show(); if (fresh) document.getElementById(`c${cs[0].id}`)?.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
+  const load = async () => { const cs = await api.comments({ ...where, skip }); skip += cs.length; add(cs); more.replaceChildren(...(cs.length === 100 ? [h('button', { class: 'btn', onclick: (e) => press(e.currentTarget, load)(e) }, t.more)] : [])); };
+  await load(); show();
+  return h('section', { class: 'com' }, head, locked ? h('p', { class: 'note' }, t.locked) : me?.profile ? form(null) : h('p', { class: 'acts' }, h('button', { class: 'btn go', onclick: gate }, t.toComment)), empty, list, more);
+}
+export const rulesNote = () => { const t = T(), l = lang() === 'ar' ? '/ar' : ''; return h('div', { class: 'rulesnote' }, h('h2', {}, t.rulesH), h('ul', {}, t.rulesShort.map((r) => h('li', {}, r))), h('a', { href: `${l}/community/rules/` }, t.rulesAll)); };
+export { share };

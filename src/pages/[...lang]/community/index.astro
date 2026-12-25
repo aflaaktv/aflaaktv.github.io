@@ -1,0 +1,27 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Photo from '../../../components/Photo.astro';
+import '../../../styles/community.css';
+import { full, langPaths } from '../../../lib/content.js';
+import { href } from '../../../data/langs.js';
+import { credit } from '../../../data/pictures.js';
+import { community } from '../../../community/config.js';
+import { say } from '../../../community/strings.js';
+export const getStaticPaths = () => (community.url ? langPaths(full) : []);
+const { lang } = Astro.props, t = say(lang), pics = { home: 'moai', arch: 'saqqara', civ: 'tutwall', sci: 'stars', odd: 'dodeca2' }, home = href(lang, 'community/');
+const looks = Object.fromEntries(Object.entries(pics).map(([k, n]) => { const p = credit(n); return [k, { name: n, c: p.c, at: `${p.x}% ${p.y}%`, src: `/photo/${n}-1500.webp`, srcset: `/photo/${n}-800.webp 800w, /photo/${n}-1500.webp 1500w` }]; }));
+---
+<Base lang={lang} path="community/" noindex={!community.open} title={t.community} desc={t.metaDesc} alts={full} tone="community">
+  <header class="hero slim comhero" style={`--c:${credit(pics.home).c}`}><div class="cam"><Photo name={pics.home} alt="" eager /></div><div class="say"><h1>{t.h1}</h1><p class="dek">{t.dek}</p></div></header>
+  <p class="wait top1" id="demo" hidden>{t.demo}</p>
+  <div class="cbar" id="cbar"></div>
+  <nav id="topics" aria-label={t.topic}><a href={`${home}#/`} data-k="all">{t.all}</a>{Object.entries(t.topics).map(([k, w]) => <a href={`${home}#/t/${k}`} data-k={k} style={`--c:${credit(pics[k]).c}`}><Photo name={pics[k]} alt="" small sizes="(max-width:860px) 40vw, 24vw" /><span>{w}</span></a>)}</nav>
+  <div id="app" aria-live="polite"><noscript><p class="wait">{lang === 'ar' ? 'يحتاج المجتمع إلى تفعيل JavaScript في متصفحك.' : 'The community needs JavaScript in your browser.'}</p></noscript></div>
+  <script type="application/json" id="looks" set:html={JSON.stringify(looks)} />
+  <script>
+    import { service } from '../../../community/box.js';
+    import { start } from '../../../community/app.js';
+    const run = () => service().then(start);
+    if (!globalThis.AFLAAK_PREVIEW) run(); else globalThis.AFLAAK_COMMUNITY = run;
+  </script>
+</Base>

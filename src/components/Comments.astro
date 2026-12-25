@@ -1,8 +1,11 @@
 ---
-// Comments on the site itself will need an account. Until then a film's comments are the ones under it on YouTube.
+// Comments on the site need an account (src/community). While there is no community, a film's comments are the ones under it on YouTube.
 import { ui } from '../data/ui.js';
+import { community } from '../community/config.js';
+import '../styles/community.css';
 import { watch } from '../lib/content.js';
-const { lang, v } = Astro.props;
+const { lang, path, v } = Astro.props;
 const u = ui[lang];
 ---
-{v && <section class="comments" id="comments"><h2>{u.comments}</h2><p><a class="btn" href={watch(v)}>{u.comments} · YouTube</a></p></section>}
+{community.open ? <section class="comments com" id="comments" data-path={path} data-club><h2>{u.comments}</h2></section>
+  : v && <section class="comments" id="comments"><h2>{u.comments}</h2><p><a class="btn" href={watch(v)}>{u.comments} · YouTube</a></p></section>}

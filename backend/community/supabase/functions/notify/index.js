@@ -1,0 +1,45 @@
+// Every ten minutes, called by our own database: puts photos in their place, keeps the subscriber list right, and sends one message when the site has something new.
+import { say, internal, db, settle, resend, esc } from '../_shared/server.js';
+import { newsLetter, dropContact, FROM } from '../_shared/letters.js';
+const env = (k) => Deno.env.get(k), SITE = env('AFLAAK_TEST_SITE') ?? 'https://aflaak.tv', MOST = 950; // the free plan holds 1,000 readers
+const seg = { ar: env('RESEND_SEGMENT_AR') ?? 'b9da1e79-053e-4d72-ac3f-0ef8c5276243', en: env('RESEND_SEGMENT_EN') ?? '431e21dc-24e7-4859-9eef-61bd395e1e14' }; // the two lists of readers, not secret
+async function readers(m) {
+  let n = m.count, done = 0;
+  // People who left through the link in a message.
+  for (const l of ['ar', 'en']) for (let after = '', go = !!seg[l]; go; ) { const r = await resend(`/segments/${seg[l]}/contacts?limit=100${after && `&after=${after}`}`); if (!r.ok) break; const left = r.body.data.filter((c) => c.unsubscribed).map((c) => c.email.toLowerCase()); if (left.length) { const x = await db('srv_mail_left', { p_emails: left }); n -= x; m.change = m.change.filter((c) => !left.includes(c.email) || !c.want); }
+    for (const e of await db('srv_mail_strangers', { p_emails: r.body.data.filter((c) => !c.unsubscribed).map((c) => c.email.toLowerCase()) })) await dropContact(e); after = r.body.data.at(-1)?.id; go = r.body.has_more && !!after; }
+  for (const c of m.change) {
+    const old = c.old?.split(' ')[0];
+    if (old && (!c.want || old !== c.email || !c.old.endsWith(' ' + c.lang))) { const r = await dropContact(old); if (!r.ok && r.status !== 404) continue; if (c.state === 'on') n--; }
+    if (!c.want) { await db('srv_mail_done', { p_id: c.id, p_state: 'none', p_address: null }); done++; continue; }
+    if (n >= MOST) { if (c.state !== 'full') await db('srv_mail_done', { p_id: c.id, p_state: 'full', p_address: null }); continue; }
+    await dropContact(c.email);                                       // a person who left once and ticked the box again starts clean
+    const r = await resend('/contacts', 'POST', { email: c.email, unsubscribed: false, segments: [{ id: seg[c.lang] }] });
+    if (r.ok) { await db('srv_mail_done', { p_id: c.id, p_state: 'on', p_address: `${c.email} ${c.lang}` }); n++; done++; } else console.error('contact', r.status, r.body?.name);
+  }
+  return done;
+}
+async function letters(m) {
+  const r = await fetch(`${SITE}/new.json`, { redirect: 'error' }); if (!r.ok) return 'no list';
+  const list = (await r.json()).filter((x) => /^(film|article|news)\/[a-z0-9-]{1,90}$/.test(x.id) && x.ar && x.en), known = new Set(m.known), fresh = list.filter((x) => !known.has(x.id));
+  if (!fresh.length) return 'nothing new';
+  if (!m.on || !known.size) { await db('srv_mail_claim', { p_items: fresh.map((x) => x.id), p_state: 'seen' }); return 'noted'; }   // the letter is off, or this is the first run: nothing old is ever sent
+  const claimed = new Set(await db('srv_mail_claim', { p_items: fresh.map((x) => x.id), p_state: 'sending' })), items = fresh.filter((x) => claimed.has(x.id)), ids = items.map((x) => x.id);
+  if (!items.length) return 'taken';
+  if (items.length > 6) { await db('srv_mail_mark', { p_items: ids, p_state: 'stopped', p_note: 'More than six new pages at once: not sent.' }); return 'stopped'; }
+  const notes = [];
+  for (const l of ['ar', 'en']) { const x = await resend('/broadcasts', 'POST', { segment_id: seg[l], from: FROM, name: `${ids[0]} ${l}`, ...newsLetter(items, l), send: true }); notes.push(`${l}:${x.ok ? 'sent' : `${x.status} ${x.body?.name ?? ''}`}`); }
+  await db('srv_mail_mark', { p_items: ids, p_state: notes.every((x) => x.endsWith(':sent')) ? 'sent' : 'failed', p_note: notes.join(', ') });
+  return notes.join(', ');
+}
+// One line a day to the moderators when something waits for them.
+async function remind(m) { if (!m.waiting) return; for (const to of m.mods.slice(0, 5)) if (await db('srv_mail_count', { p_address: `mod:${to}` })) await resend('/emails', 'POST', { from: FROM, to: [to], subject: `مجتمع أفلاك: ${m.waiting} بانتظار مراجعتك`, html: `<div dir="rtl" style="font:16px/1.7 Arial"><p>${esc(m.waiting)} من المنشورات والتعليقات والبلاغات تنتظر مراجعتك.</p><p><a href="https://aflaak.tv/ar/community/#/mod">افتح صفحة الإشراف</a></p></div>` }); }
+Deno.serve(async (req) => {
+  const out = {};
+  try {
+    if (req.method !== 'POST' || !(await internal(req))) return say(req, { error: 'no' }, 403);
+    out.photos = await settle(); if ((await req.json().catch(() => null))?.only === 'photos') return say(req, out);
+    if (env('RESEND_API_KEY')) { const m = await db('srv_mail_state'); if (seg.ar && seg.en) out.readers = await readers(m); out.letters = await letters(m); await remind(m); }
+    return say(req, out);
+  } catch (e) { console.error(e.message); return say(req, { ...out, error: 'try_again' }, 500); }
+});

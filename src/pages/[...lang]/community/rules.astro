@@ -1,0 +1,9 @@
+---
+import Law from '../../../components/Law.astro';
+import { full, langPaths } from '../../../lib/content.js';
+import { community } from '../../../community/config.js';
+import { rules } from '../../../community/law.js';
+export const getStaticPaths = () => (community.url ? langPaths(full) : []);
+const { lang } = Astro.props;
+---
+<Law lang={lang} path="community/rules/" text={rules[lang]} photo="gallery" />

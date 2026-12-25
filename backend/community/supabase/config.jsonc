@@ -1,0 +1,30 @@
+{
+  // Used for the local test copy (npx supabase start). The live project has the same sign-in rules; see ../SETUP.md.
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "aflaak",
+  "api": { "enabled": true, "port": 54321, "schemas": ["public"], "extra_search_path": ["public"], "max_rows": 100 },
+  "db": { "port": 54322, "shadow_port": 54320, "major_version": 17, "migrations": { "enabled": true }, "seed": { "enabled": false } },
+  "realtime": { "enabled": false }, "studio": { "enabled": false }, "analytics": { "enabled": false },
+  "local_smtp": { "enabled": true, "port": 54324 },
+  "storage": { "enabled": true, "file_size_limit": "1MiB" },
+  "auth": {
+    "enabled": true, "site_url": "https://aflaak.tv", "additional_redirect_urls": [], "jwt_expiry": 3600,
+    "enable_refresh_token_rotation": true, "refresh_token_reuse_interval": 10, "enable_signup": true, "enable_anonymous_sign_ins": false,
+    "minimum_password_length": 10, "password_requirements": "letters_digits",
+    "rate_limit": { "email_sent": 60, "token_refresh": 150, "sign_in_sign_ups": 30, "token_verifications": 30 },
+    "email": { "enabled": true, "double_confirm_changes": true, "enable_confirmations": true, "secure_password_change": true, "max_frequency": "60s", "otp_length": 8, "otp_expiry": 900 },
+    // Only the address and the unique number of the Google account are asked for; the browser brings Google's signed answer, so no secret is needed.
+    "external": { "google": { "enabled": true, "client_id": "test-client.apps.googleusercontent.com", "secret": "", "skip_nonce_check": false } },
+    "mfa": { "max_enrolled_factors": 3, "totp": { "enroll_enabled": true, "verify_enabled": true } },
+    "hook": {
+      "before_user_created": { "enabled": true, "uri": "pg-functions://postgres/app/before_signup" },
+      "send_email": { "enabled": true, "uri": "pg-functions://postgres/app/send_code" }
+    }
+  },
+  "edge_runtime": { "enabled": true, "policy": "per_worker", "deno_version": 2 },
+  "functions": {
+    // Each function checks the caller itself (a member's session, or our own database's key).
+    "photo": { "verify_jwt": false, "entrypoint": "./functions/photo/index.js" }, "account": { "verify_jwt": false, "entrypoint": "./functions/account/index.js" },
+    "mail": { "verify_jwt": false, "entrypoint": "./functions/mail/index.js" }, "notify": { "verify_jwt": false, "entrypoint": "./functions/notify/index.js" }
+  }
+}

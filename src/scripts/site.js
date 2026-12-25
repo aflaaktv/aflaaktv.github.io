@@ -37,6 +37,11 @@ function halls() {
 function grow() {
   document.addEventListener('click', (e) => { const a = e.target.closest?.('a[href*="/films/"],a[href*="/news/"],a[href*="/articles/"]'), m = a && $('.ph', a); if (!m) return; $$('.film .hero .cam .ph').forEach((x) => (x.style.viewTransitionName = 'none')); m.style.viewTransitionName = 'pic'; }, true);
 }
+// Comments load only when a reader comes near them (src/community).
+function comments() {
+  const c = $('.comments[data-club]'); if (!c) return; const go = () => import('../community/box.js').then((m) => m.box(c));
+  if (location.hash === '#comments') go(); else new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); go(); } }, { rootMargin: '900px' }).observe(c);
+}
 function visits(api, lang, path) {
   if (!/^https:/.test(api) || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent) || navigator.webdriver) return; let t0 = Date.now(), deep = 0, sent = false, ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
   if (ref === location.hostname) ref = '';
@@ -60,6 +65,7 @@ function search(lang) {
     const f = rows.map((r) => [w.every((k) => r[4].includes(k)) ? 3 : w.every((k) => r[4].includes(k) || r[5].includes(k)) ? 1 : 0, r]).filter((x) => x[0]).sort((a, b) => b[0] - a[0]).slice(0, 14);
     hits.innerHTML = f.map(([, r]) => { const at = Math.max(0, r[5].indexOf(w[0]) - 50); return `<li><a href="${r[1]}"><b>${esc(r[0])}</b><span>${esc(r[2])} · ${esc(r[3].slice(at, at + 130))}</span></a></li>`; }).join(''); };
 }
+function account() { const a = $('#acc'); if (!a) return; try { const m = JSON.parse(store.get('aflaak-me')); if (m?.n) { a.setAttribute('aria-label', a.dataset.in); a.classList.add('in'); a.textContent = [...m.n.trim()][0].toUpperCase(); if (m.u) a.dataset.new = m.u; } } catch {} }
 export function init() {
   const b = document.body, { lang, api = '', path = '' } = b.dataset;
   $$('[data-open]').forEach((x) => (x.onclick = () => $('#' + x.dataset.open).showModal())); $$('dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('a')) d.close(); }));
@@ -68,7 +74,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); $$('.sky').forEach(skyMachine); player(); quiz(); search(lang); visits(api, lang, path);
+  stage(); halls(); $$('.sky').forEach(skyMachine); player(); quiz(); search(lang); account(); comments(); visits(api, lang, path);
   const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); } }
   const nf = $('#nf'); if (nf) { const m = JSON.parse(nf.dataset.t), g = location.pathname.split('/')[1], k = m[g] ? g : store.get('lang') || wanted((x) => m[x]); if (m[k]) { nf.textContent = m[k][0]; $('#nfh').textContent = m[k][1]; $('#nfh').href = m[k][2]; } }
   const h = $('#hint'), hs = $('#hints'); if (h && hs && !sl && !store.get('lang') && !store.get('nohint')) { const m = JSON.parse(hs.textContent), k = wanted((x) => x === lang || m[x]); if (k && k !== lang) { const a = $('a', h); a.textContent = m[k][0]; a.href = m[k][1]; a.lang = k; a.onclick = () => store.set('lang', k); $('button', h).onclick = () => { h.hidden = true; store.set('nohint', 1); }; h.hidden = false; addEventListener('scroll', () => { if (scrollY > innerHeight * 0.6) h.hidden = true; }, { passive: true }); } }

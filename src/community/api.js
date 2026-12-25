@@ -1,0 +1,89 @@
+// The page's side of the community service (Supabase). It holds no secret: what a visitor or a member may do is decided by the server rules in backend/community.
+import { community } from './config.js';
+const { url, key } = community, K = 'aflaak-session', G = 'aflaak-google';
+const fail = (m) => { throw new Error(m); };
+let s = null; try { s = JSON.parse(localStorage.getItem(K)); } catch {}
+const keep = (v) => { s = v && { a: v.access_token, r: v.refresh_token, x: Date.now() + v.expires_in * 1000 }; try { if (s) localStorage.setItem(K, JSON.stringify(s)); else { localStorage.removeItem(K); localStorage.removeItem('aflaak-me'); } } catch {} };
+addEventListener('storage', (e) => { if (e.key === K) { try { s = JSON.parse(e.newValue); } catch { s = null; } } });
+const CODES = { invalid_credentials: 'bad_login', otp_expired: 'bad_code', weak_password: 'weak', same_password: 'same_password', over_email_send_rate_limit: 'wait', over_request_rate_limit: 'wait', email_address_invalid: 'bad_email', validation_failed: 'bad_email', signup_disabled: 'signups_closed', mfa_verification_failed: 'bad_code', user_already_exists: 'already', email_exists: 'already' };
+async function call(path, { method = 'POST', body, raw, headers = {}, open = false } = {}) {
+  const t = open ? null : await token(); let r;
+  try { r = await fetch(url + path, { method, headers: { apikey: key, ...(t ? { Authorization: `Bearer ${t}` } : {}), ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}), ...headers }, body: raw ?? (body !== undefined ? JSON.stringify(body) : undefined), credentials: 'omit', referrerPolicy: 'no-referrer' }); } catch { fail('offline'); }
+  const txt = await r.text(); let j = null; try { j = txt ? JSON.parse(txt) : null; } catch {}
+  if (r.ok) return j;
+  if (r.status === 401 && t && !path.startsWith('/auth')) { keep(null); fail('sign_in'); }
+  if (r.status === 401 && path.startsWith('/rest')) fail('sign_in');
+  const m = CODES[j?.error_code] ?? (/^[a-z_]{2,20}$/.test(j?.message ?? '') ? j.message : /^[a-z_]{2,20}$/.test(j?.msg ?? '') ? j.msg : /^[a-z_]{2,20}$/.test(j?.error ?? '') ? j.error : r.status === 429 ? 'wait' : 'try_again'); fail(m);
+}
+// Only one tab renews the session at a time; the others wait and take the new one.
+async function token() {
+  if (!s) return null; if (s.x - Date.now() > 60000) return s.a;
+  const renew = async () => { try { s = JSON.parse(localStorage.getItem(K)) ?? null; } catch {} if (!s) return null; if (s.x - Date.now() > 60000) return s.a; let r; try { r = await fetch(`${url}/auth/v1/token?grant_type=refresh_token`, { method: 'POST', headers: { apikey: key, 'Content-Type': 'application/json' }, body: JSON.stringify({ refresh_token: s.r }) }); } catch { return s.a; } if (r.status >= 500) return s.a; keep(r.ok ? await r.json() : null); return s?.a ?? null; };
+  return navigator.locks ? navigator.locks.request('aflaak-renew', renew) : renew();
+}
+const rpc = (f, body = {}, q = '') => call(`/rest/v1/rpc/${f}${q}`, { body }), get = (q) => call(`/rest/v1/${q}`, { method: 'GET' });
+const pub = (p) => `${url}/storage/v1/object/public/photos/${p.path}`;
+const PERSON = 'id,handle,name,role,avatar:photos!profiles_avatar_fkey(path,stored,want)', POST = `id,kind,topic,title,body,lang,status,pinned,locked,likes,replies,created_at,edited_at,author:profiles(${PERSON}),photos!photos_post_id_fkey(id,path,w,h,place,stored,want)`;
+const person = (p) => p && { ...p, photo: p.avatar?.stored === 'photos' ? pub(p.avatar) : null };
+const signed = async (paths) => { if (!paths.length) return {}; const r = await call('/storage/v1/object/sign/held', { body: { expiresIn: 1800, paths } }).catch(() => []); return Object.fromEntries((r ?? []).filter((x) => x.signedURL).map((x) => [x.path, `${url}/storage/v1${x.signedURL}`])); };
+async function photos(list) { const wait = await signed(list.filter((f) => f.stored === 'held').map((f) => f.path)); for (const f of list) f.src = f.stored === 'photos' ? pub(f) : wait[f.path]; return list; }
+async function dress(rows, what) {
+  if (s && rows.length) { const col = what === 'post' ? 'post_id' : 'comment_id', mine = new Set((await get(`likes?select=${col}&${col}=in.(${rows.map((r) => +r.id).join()})`)).map((x) => x[col])); for (const r of rows) r.liked = mine.has(r.id); }
+  for (const r of rows) r.author = person(r.author);
+  if (what === 'post') { for (const r of rows) r.photos = r.photos.filter((f) => f.want !== 'gone').sort((a, b) => a.place - b.place); await photos(rows.flatMap((r) => r.photos)); }
+  return rows;
+}
+// A small piece of work that shows the server a person's browser is here (backend: app.before_signup).
+async function proof(email, bits) { const { sha256 } = await import('./sha256.js'), t = String(Date.now()); for (let n = 0; ; n++) { if (n % 20000 === 0) await new Promise((r) => setTimeout(r)); const w = sha256(`${email}:${t}:${n}`); if (w >>> (32 - bits) === 0) return { t, n: String(n) }; } }
+const claims = () => { try { return JSON.parse(atob(s.a.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))); } catch { return {}; } };
+const enc = encodeURIComponent;
+export const api = {
+  demo: false, signedIn: () => !!s, state: () => call('/rest/v1/rpc/open_state', { body: {}, open: true }),
+  async me() { if (!s) return null; const m = await rpc('whoami'); if (!m) return null; if (m.profile?.avatar) { const [f] = await photos(await get(`photos?select=path,stored&id=eq.${m.profile.avatar}`)); m.profile.photo = f?.src; } m.strong = claims().aal === 'aal2'; return m; },
+  handleFree: (h) => rpc('handle_free', { h }),
+  async signUp({ email, password, lang }) { email = email.trim().toLowerCase(); const o = await this.state(); if (!o.signups) fail('signups_closed'); await call('/auth/v1/signup', { open: true, body: { email, password, data: { lang, pow: await proof(email, o.pow) } } }); },
+  resend: (email) => call('/auth/v1/resend', { open: true, body: { type: 'signup', email: email.trim().toLowerCase() } }),
+  async confirm(email, code, type = 'signup') { keep(await call('/auth/v1/verify', { open: true, body: { type, email: email.trim().toLowerCase(), token: code } })); },
+  async signIn(email, password) { keep(await call('/auth/v1/token?grant_type=password', { open: true, body: { email: email.trim().toLowerCase(), password } })); },
+  // Google: the visitor goes to Google's own page and comes back to /community/ with an answer signed by Google. No script of Google runs on this site and only the address is asked for.
+  // `state` and `nonce` tie the answer to this very visit, so an answer made for someone else, or used before, is refused.
+  google: !!community.google,
+  async googleGo(o) {
+    const rnd = () => [...crypto.getRandomValues(new Uint8Array(24))].map((b) => b.toString(16).padStart(2, '0')).join(''), nonce = rnd(), state = rnd(), hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(nonce)))].map((b) => b.toString(16).padStart(2, '0')).join('');
+    sessionStorage.setItem(G, JSON.stringify({ ...o, nonce, state, at: Date.now() }));
+    location.assign(`https://accounts.google.com/o/oauth2/v2/auth?${new URLSearchParams({ client_id: community.google, redirect_uri: `${location.origin}/community/`, response_type: 'id_token', scope: 'openid email', nonce: hash, state, prompt: 'select_account', hl: o.lang })}`);
+    await new Promise((r) => setTimeout(r, 6000));
+  },
+  async googleBack() {
+    if (!/^#(?!\/).*(id_token|error)=/.test(location.hash)) return null;
+    const p = new URLSearchParams(location.hash.slice(1)); history.replaceState(null, '', location.pathname + '#/'); let o = null; try { o = JSON.parse(sessionStorage.getItem(G)); sessionStorage.removeItem(G); } catch {}
+    if (!o || !o.state || p.get('state') !== o.state || Date.now() - o.at > 900000) return { ...o, error: 'google' };
+    if (!p.get('id_token')) return { ...o, error: p.get('error') === 'access_denied' ? 'google_no' : 'google' };
+    try { keep(await call('/auth/v1/token?grant_type=id_token', { open: true, body: { provider: 'google', id_token: p.get('id_token'), nonce: o.nonce } })); return o; } catch (x) { return { ...o, error: ['signups_closed', 'too_many', 'offline'].includes(x.message) ? x.message : 'google' }; }
+  },
+  viaGoogle: () => (claims().app_metadata?.providers ?? []).includes('google'), fresh: () => (claims().amr ?? []).some((a) => ['password', 'oauth'].includes(a.method) && Date.now() / 1000 - a.timestamp < 540),
+  async signOut() { await call('/auth/v1/logout?scope=local', { body: {} }).catch(() => {}); keep(null); },
+  forgot: (email) => call('/auth/v1/recover', { open: true, body: { email: email.trim().toLowerCase() } }),
+  newPassword: (password) => call('/auth/v1/user', { method: 'PUT', body: { password } }),
+  join: (o) => rpc('join_community', { p_handle: o.handle, p_name: o.name, p_adult: o.adult, p_terms: o.terms, p_mail: o.mail, p_lang: o.lang }),
+  feed: async (o) => dress(await rpc('feed', { p_tab: o.tab ?? 'new', p_topic: o.topic ?? null, p_kind: o.kind ?? null, p_author: o.author ?? null, p_words: o.words ?? null, p_skip: o.skip ?? 0 }, `?select=${POST}`), 'post'),
+  post: async (id) => (await dress(await get(`posts?select=${POST}&id=eq.${+id}`), 'post'))[0],
+  comments: async (o) => dress(await get(`comments?select=id,parent,body,status,likes,created_at,edited_at,author:profiles(${PERSON})&${o.post ? `post_id=eq.${+o.post}` : `page=eq.${enc(o.page)}`}&order=created_at.asc&limit=100&offset=${o.skip ?? 0}`), 'comment'),
+  addPost: async (o) => { const r = await rpc('add_post', { p_kind: o.kind, p_topic: o.topic, p_title: o.title, p_body: o.body, p_photos: o.photos, p_lang: o.lang }); if (o.photos.length) await call('/functions/v1/photo', { body: {} }).catch(() => {}); return r; },
+  editPost: (id, title, body) => rpc('edit_post', { p_id: id, p_title: title, p_body: body }), delPost: async (id) => { await rpc('delete_post', { p_id: id }); call('/functions/v1/photo', { body: {} }).catch(() => {}); },
+  addComment: (o) => rpc('add_comment', { p_post: o.post ?? null, p_page: o.page ?? null, p_parent: o.parent ?? null, p_body: o.body }), delComment: (id) => rpc('delete_comment', { p_id: id }),
+  like: (o, on) => rpc('set_like', { p_post: o.post ?? null, p_comment: o.comment ?? null, p_on: on }), follow: (id, on) => rpc('set_follow', { p_who: id, p_on: on }), block: (id, on) => rpc('set_block', { p_who: id, p_on: on }),
+  report: (o) => rpc('report', { p_post: o.post ?? null, p_comment: o.comment ?? null, p_profile: o.member ?? null, p_reason: o.reason, p_note: o.note }),
+  async member(handle) { const [p] = await get(`profiles?select=${PERSON},bio,followers,following,posts,created_at&handle=eq.${enc(handle.toLowerCase())}`); if (!p) return null; if (s) [p.followed, p.blocked] = (await Promise.all([get(`follows?select=followed&followed=eq.${p.id}`), get(`blocks?select=blocked&blocked=eq.${p.id}`)])).map((x) => x.length > 0); return person(p); },
+  notices: async () => (await get(`notices?select=id,kind,post_id,comment_id,note,seen,created_at,actor:profiles!notices_actor_fkey(${PERSON})&order=created_at.desc&limit=60`)).map((n) => ({ ...n, actor: person(n.actor) })), readNotices: () => rpc('read_notices'),
+  blocks: async () => (await get('blocks?select=who:profiles!blocks_blocked_fkey(id,handle,name)&limit=100')).map((b) => b.who).filter(Boolean),
+  saveProfile: (name, bio) => rpc('save_profile', { p_name: name, p_bio: bio }), setMail: (on, lang) => rpc('set_mail', { p_on: on, p_lang: lang }),
+  upload: (blob, kind) => call('/functions/v1/photo', { raw: blob, headers: { 'Content-Type': 'image/jpeg', 'X-Kind': kind } }), setAvatar: async (id) => { const r = await rpc('set_avatar', { p_photo: id }); await call('/functions/v1/photo', { body: {} }).catch(() => {}); return r; },
+  data: () => rpc('my_data'), async erase(password) { if (password || !this.fresh()) { const { email } = claims(); await this.signIn(email, password); } await call('/functions/v1/account', { body: {} }); keep(null); },
+  steps: async () => ((await call('/auth/v1/user', { method: 'GET' })).factors ?? []).filter((f) => f.status === 'verified'),
+  async stepStart() { for (const f of (await call('/auth/v1/user', { method: 'GET' })).factors ?? []) if (f.status !== 'verified') await call(`/auth/v1/factors/${f.id}`, { method: 'DELETE' }); const f = await call('/auth/v1/factors', { body: { factor_type: 'totp', friendly_name: 'app', issuer: 'AFLAAK' } }); return { id: f.id, qr: f.totp.qr_code.startsWith('data:') ? f.totp.qr_code : `data:image/svg+xml;utf8,${enc(f.totp.qr_code)}`, secret: f.totp.secret }; },
+  async stepCheck(id, code) { const c = await call(`/auth/v1/factors/${id}/challenge`, { body: {} }); keep(await call(`/auth/v1/factors/${id}/verify`, { body: { challenge_id: c.id, code } })); },
+  async queue() { const q = await rpc('mod_queue'), all = [...q.posts.flatMap((p) => p.photos), ...q.avatars]; await photos(all); return q; },
+  async recent(skip = 0) { const l = await rpc('mod_recent', { p_skip: skip }); await photos(l.flatMap((x) => x.photos)); return l; },
+  act: async (what, kind, id, reason = '') => { await rpc('mod_act', { p_what: what, p_kind: kind, p_id: String(id), p_reason: reason }); }, modSettings: (o) => rpc('mod_settings', { p_signups: o.signups, p_writing: o.writing, p_uploads: o.uploads, p_review: o.review, p_autohide: o.autohide, p_mailing: o.mailing, p_words: o.words }),
+};

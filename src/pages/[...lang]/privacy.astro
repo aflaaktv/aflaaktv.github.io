@@ -3,6 +3,8 @@ import Base from '../../layouts/Base.astro';
 import Photo from '../../components/Photo.astro';
 import { full, langPaths } from '../../lib/content.js';
 import { api } from '../../config.js';
+import { community } from '../../community/config.js';
+import { privacy } from '../../community/law.js';
 export const getStaticPaths = () => langPaths(full);
 const { lang } = Astro.props;
 const T = {
@@ -11,5 +13,7 @@ const T = {
 }[lang];
 // Until the visits service is connected (src/config.js), the page says that nothing is collected.
 if (!api) { const N = { en: ['We do not count or follow visitors.', 'The site is hosted by GitHub Pages, which keeps technical logs. We collect nothing else.'], ar: ['لا نعدّ الزوار ولا نتتبعهم.', 'تستضيف الموقعَ خدمةُ GitHub Pages وتحتفظ بسجلات تقنية. ولا نجمع نحن شيئًا آخر.'] }[lang]; T[2][0][1] = N[0]; T[2][4][1] = N[1]; }
+// With the community open, the page also says what an account holds.
+if (community.open) { const c = privacy[lang]; T[1] = c[0]; T[2] = [T[2][0], ...c[1], ...T[2].slice(1)]; T[2].at(-1)[1] = T[2].at(-1)[1].replace(' We collect nothing else.', '').replace(' ولا نجمع نحن شيئًا آخر.', ''); }
 ---
 <Base lang={lang} path="privacy/" title={T[0]} desc={T[1]} alts={full}><section class="plain"><header class="hero slim" style="--c:#c99b6b"><div class="cam"><Photo name="roberts" alt="" eager /></div><div class="say"><h1>{T[0]}</h1><p class="dek">{T[1]}</p></div></header><div class="body one"><div class="text prose">{T[2].map(([h, p]) => <><h2>{h}</h2><p>{p}</p></>)}</div></div></section></Base>
