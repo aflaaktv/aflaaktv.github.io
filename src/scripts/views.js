@@ -2,8 +2,10 @@
 import { community } from '../community/config.js';
 const ask = (path, body, keepalive = false) => fetch(`${community.url}/rest/v1/${path}`, { keepalive, method: body ? 'POST' : 'GET', headers: { apikey: community.key, ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body && JSON.stringify(body), credentials: 'omit', referrerPolicy: 'no-referrer' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 export const written = (n, l) => new Intl.NumberFormat(l === 'ar' ? 'ar-u-nu-latn' : l, { notation: n > 9999 ? 'compact' : 'standard' }).format(n);
+// A browser driven by a program, or one that says it only pretends to be one ("compatible;"), sees the numbers and adds nothing.
+const driven = () => navigator.webdriver || /compatible;/.test(navigator.userAgent);
 export function count(what, done, still = () => true) {
-  if (community.demo || navigator.webdriver) return; let left = 5, tick = setInterval(async () => {
+  if (community.demo || driven()) return; let left = 5, tick = setInterval(async () => {
     if (!still()) return clearInterval(tick); if (document.visibilityState !== 'visible' || document.prerendering || --left > 0) return;
     clearInterval(tick); const n = await ask('rpc/view', what); if (n > 0 && still()) done(n);
   }, 1000);
@@ -22,7 +24,7 @@ function watch(list) {
   }
 }
 export function sight(el, id, done) {
-  if (community.demo || navigator.webdriver || sent.has(+id) || !('IntersectionObserver' in globalThis)) return;
+  if (community.demo || driven() || sent.has(+id) || !('IntersectionObserver' in globalThis)) return;
   if (!eye) {
     eye = new IntersectionObserver(watch, { threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1] });
     // Leaving the page or the tab: what was seen goes out at once.
