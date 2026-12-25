@@ -1,9 +1,9 @@
 # 6426b9069c
-T K čemu sloužil římský dvanáctistěn?
+T K čemu sloužil římský dodekaedr?
 D Ze země bylo vykopáno víc než sto těchto dutých dvanáctistěnných bronzů. Žádný Říman nikdy nezapsal, co to bylo.
-C Víme, k čemu sloužil římský dvanáctistěn | Nezmiňuje ho žádný starověký text ani obraz.
-C Římský dvanáctistěn byl nástroj na pletení rukavic | Dnes to jde. Takové pletení je však známo až z mnohem pozdější doby.
-C Římský dvanáctistěn měl rituální použití | Je to pracovní hypotéza archeologů bez přímého důkazu.
+C Víme, k čemu sloužil římský dodekaedr | Nezmiňuje ho žádný starověký text ani obraz.
+C Římský dodekaedr byl nástroj na pletení rukavic | Dnes to jde. Takové pletení je však známo až z mnohem pozdější doby.
+C Římský dodekaedr měl rituální použití | Je to pracovní hypotéza archeologů bez přímého důkazu.
 F V seznamu zdrojů byla Wikipedie označena jako reportáž. Nyní je označena jako encyklopedie.
 ===
 Vejde se do jedné ruky. Dvanáct pětiúhelníkových stěn, v každé kulatý otvor, malá kulička na každém rohu a uvnitř nic. Známe asi 130 těchto předmětů a nevysvětluje je ani jeden římský text [ca].
@@ -39,4 +39,4 @@ V roce 2025 rozvedli tuto myšlenku Michael Guggenberger a Stephen Leach v časo
 
 ## Proč je „nevíme“ odpověď
 
-Je to dobrý argument, a pořád jen argument. Rozhodnout by to mohlo něco docela obyčejného: dvanáctistěn v hrobě nebo ve svatyni, na němž by bylo použití ještě vidět, obrázek nebo jediný řádek textu. Jáma v Norton Disney ukazuje, proč záleží na pečlivém kopání. U většiny ze 130 kusů je místo v zemi ztraceno a s ním i nejlepší stopa, jakou jsme mohli mít.
+Je to dobrý argument, a pořád jen argument. Rozhodnout by to mohlo něco docela obyčejného: dodekaedr v hrobě nebo ve svatyni, na němž by bylo použití ještě vidět, obrázek nebo jediný řádek textu. Jáma v Norton Disney ukazuje, proč záleží na pečlivém kopání. U většiny ze 130 kusů je místo v zemi ztraceno a s ním i nejlepší stopa, jakou jsme mohli mít.

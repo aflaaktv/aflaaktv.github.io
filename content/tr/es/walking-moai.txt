@@ -1,0 +1,43 @@
+# 77468bc02b
+T ¿Caminaron las estatuas de la isla de Pascua?
+D Los isleños siempre lo dijeron. Dieciocho personas con tres cuerdas mostraron cómo pudo ocurrir.
+C Se puede hacer caminar con cuerdas un moái de varias toneladas | Se hizo en 2012 con una réplica de 4,35 toneladas y 18 personas.
+C La gente de Rapa Nui llevó los moáis a su sitio haciéndolos caminar | La base, la inclinación y los caminos encajan. Algunos arqueólogos no están de acuerdo.
+===
+Los moáis de Rapa Nui se tallaron junto a un volcán y se levantaron a kilómetros de allí, en una isla sin ruedas ni animales grandes. ¿Cómo viajaron? La tradición de la isla tiene una respuesta corta: caminaron [wiki].
+
+## El problema
+
+En la isla hay casi mil estatuas [nature]. Casi todas se cortaron de la piedra volcánica blanda de una sola cantera, Rano Raraku. Una estatua media mide unos 4 metros y pesa alrededor de 12,5 toneladas. La mayor que llegó a levantarse sobre una plataforma pesa unas 82 [wiki].
+
+Durante mucho tiempo los estudiosos las imaginaron tumbadas, arrastradas en trineos o rodando sobre troncos. El escritor Jared Diamond construyó sobre esa imagen una advertencia: los isleños talaron sus árboles para mover las estatuas, y su sociedad se derrumbó [nature].
+
+## La prueba
+
+En 2012, un equipo dirigido por Carl Lipo y Terry Hunt probó la otra manera. Construyó una réplica de hormigón de 4,35 toneladas, según el modelo de una estatua concreta que yace junto a un antiguo camino, con la misma inclinación hacia delante [lipo25]. La pusieron de pie y le ataron tres cuerdas. Cuatro personas tiraban por turnos a cada lado y diez sujetaban la cuerda de atrás.
+
+No salió a la primera. Se les cayó varias veces. Después la estatua empezó a balancearse, dio un paso adelante y recorrió 100 metros en 40 minutos [lipo25].
+
+No fueron los primeros. En 1986, el ingeniero checo Pavel Pavel y Thor Heyerdahl habían balanceado así dos moáis auténticos, con 8 y con 16 personas. Pararon porque las bases se estaban dañando [nova].
+
+## Lo que muestran los viejos caminos
+
+En 2025, Lipo y Hunt publicaron un estudio que abarca 962 moáis. El grupo clave son 62 estatuas que nunca llegaron y siguen tendidas junto a los antiguos caminos [lipo25].
+
+- **La base:** es ancha, más o menos como los hombros. A las estatuas de las plataformas se la recortaron después.
+- **La inclinación:** se inclinan hacia delante entre unos 6 y 15 grados, de modo que no podían sostenerse solas, pero se balancearían bien.
+- **Los ojos:** ninguna de las 62 tiene cuencas talladas. Llegaban al final del viaje.
+- **Las caídas:** las estatuas boca abajo aparecen más a menudo en tramos cuesta abajo, y las que están de espaldas más a menudo en tramos cuesta arriba.
+- **Los caminos:** tienen unos 4,5 metros de ancho y son ligeramente cóncavos, lo que daría estabilidad a una estatua que se balancea.
+
+## Lo que dicen los críticos
+
+Jo Anne Van Tilburg, que dirige el Easter Island Statue Project, llamó a la prueba de 2012 «un número de exhibición y no un experimento». Dice que la réplica tiene la forma equivocada y que su propio equipo ha mostrado que las estatuas se pueden mover tumbadas, sobre troncos [nature]. El arqueólogo Nicolas Cauwe lee de otro modo las estatuas caídas. Para él, muchas se agrietaron cuando ya yacían en el suelo, y algunas habían pasado décadas de pie junto a los caminos [star].
+
+Lipo y Hunt responden a cada punto en su artículo. Dicen que la réplica copia una estatua medida y que las huellas de la erosión siguen las capas de la piedra [lipo25]. La otra parte no se ha dejado convencer.
+
+## Lo que no está resuelto
+
+Las estatuas más grandes pesan muchas veces más que la réplica. Para ellas los autores se apoyan en cálculos: entre 15 y 60 personas para iniciar el movimiento, y menos para mantenerlo [lipo25]. Nadie ha hecho caminar una estatua de ese tamaño. Las nueve estatuas más largas de los caminos, de más de 8 metros cada una, yacen todas a no más de unos 4,3 kilómetros de la cantera. Los autores lo toman como señal de que gigantes así fracasaban a menudo por el camino [lipo25].
+
+Van Tilburg resume la cautela en una frase: que algo se pudiera hacer no significa que se hiciera [star]. El experimento muestra que caminar es posible con pocas personas. Los caminos y las bases lo hacen probable. Y los isleños lo decían antes de que nadie midiera nada.

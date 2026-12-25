@@ -1,0 +1,43 @@
+# 77468bc02b
+T Les statues de l'île de Pâques ont-elles marché ?
+D Les habitants l'ont toujours dit. Dix-huit personnes et trois cordes ont montré comment cela a pu se passer.
+C On peut faire marcher avec des cordes un moaï de plusieurs tonnes | Cela a été fait en 2012 avec une réplique de 4,35 tonnes et 18 personnes.
+C Les habitants de Rapa Nui ont fait marcher les moaï jusqu'à leur place | La base, l'inclinaison et les chemins concordent. Certains archéologues ne sont pas d'accord.
+===
+Les moaï de Rapa Nui ont été taillés près d'un volcan et dressés à des kilomètres de là, sur une île sans roue ni grands animaux. Comment ont-ils voyagé ? La tradition de l'île a une réponse courte : ils ont marché [wiki].
+
+## Le problème
+
+L'île compte près de mille statues [nature]. Presque toutes ont été tirées de la pierre volcanique tendre d'une seule carrière, Rano Raraku. Une statue moyenne mesure environ 4 mètres et pèse autour de 12,5 tonnes. La plus grande jamais dressée sur une plateforme pèse environ 82 tonnes [wiki].
+
+Longtemps, les chercheurs les ont imaginées couchées, traînées sur des traîneaux ou roulées sur des troncs. L'écrivain Jared Diamond a bâti un avertissement sur cette image : les insulaires ont abattu leurs arbres pour déplacer leurs statues, et leur société s'est effondrée [nature].
+
+## L'essai
+
+En 2012, une équipe dirigée par Carl Lipo et Terry Hunt a essayé l'autre manière. Elle a construit une réplique en béton de 4,35 tonnes, d'après une statue précise couchée au bord d'un ancien chemin, avec la même inclinaison vers l'avant [lipo25]. On l'a mise debout et on y a attaché trois cordes. Quatre personnes tiraient tour à tour de chaque côté, et dix tenaient la corde à l'arrière.
+
+Cela n'a pas marché tout de suite. Ils l'ont fait tomber plusieurs fois. Puis la statue s'est mise à osciller, a fait un pas en avant et a parcouru 100 mètres en 40 minutes [lipo25].
+
+Ils n'étaient pas les premiers. En 1986, l'ingénieur tchèque Pavel Pavel et Thor Heyerdahl avaient fait osciller ainsi deux vrais moaï, avec 8 puis 16 personnes. Ils ont arrêté parce que les bases s'abîmaient [nova].
+
+## Ce que montrent les anciens chemins
+
+En 2025, Lipo et Hunt ont publié une étude qui porte sur 962 moaï. Le groupe clé est celui des 62 statues qui ne sont jamais arrivées et gisent encore le long des anciens chemins [lipo25].
+
+- **La base :** elle est large, à peu près comme les épaules. Celle des statues dressées sur les plateformes a été retaillée plus tard.
+- **L'inclinaison :** elles penchent vers l'avant d'environ 6 à 15 degrés, si bien qu'elles ne pouvaient pas tenir seules, mais oscilleraient bien.
+- **Les yeux :** aucune des 62 n'a d'orbites taillées. Elles venaient à la fin du voyage.
+- **Les chutes :** les statues tombées face contre terre se trouvent plus souvent dans les descentes, celles sur le dos plus souvent dans les montées.
+- **Les chemins :** ils font environ 4,5 mètres de large et sont légèrement creux, ce qui stabiliserait une statue qui oscille.
+
+## Ce que disent les critiques
+
+Jo Anne Van Tilburg, qui dirige l'Easter Island Statue Project, a qualifié l'essai de 2012 de « coup de spectacle et non d'expérience ». Elle dit que la réplique n'a pas la bonne forme et que sa propre équipe a montré que l'on peut déplacer les statues couchées, sur des troncs [nature]. L'archéologue Nicolas Cauwe lit autrement les statues tombées. Pour lui, beaucoup se sont fissurées alors qu'elles gisaient au sol, et certaines étaient restées debout au bord des chemins pendant des décennies [star].
+
+Lipo et Hunt répondent à chaque point dans leur article. Ils disent que la réplique suit une statue mesurée et que les marques d'érosion suivent les couches de la pierre [lipo25]. L'autre camp n'a pas été convaincu.
+
+## Ce qui n'est pas tranché
+
+Les plus grandes statues pèsent bien des fois plus que la réplique. Pour elles, les auteurs s'appuient sur le calcul : entre 15 et 60 personnes pour lancer le mouvement, et moins pour l'entretenir [lipo25]. Personne n'a fait marcher une statue de cette taille. Les neuf plus longues statues des chemins, de plus de 8 mètres chacune, gisent toutes à moins d'environ 4,3 kilomètres de la carrière. Les auteurs y voient le signe que de tels géants échouaient souvent en route [lipo25].
+
+Van Tilburg résume la prudence en une phrase : ce n'est pas parce qu'une chose pouvait se faire qu'elle s'est faite [star]. L'expérience montre que la marche est possible avec peu de monde. Les chemins et les bases la rendent probable. Et les insulaires le disaient avant que quiconque ne mesure quoi que ce soit.

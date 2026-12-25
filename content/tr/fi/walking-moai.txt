@@ -1,0 +1,43 @@
+# 77468bc02b
+T Kävelivätkö Pääsiäissaaren patsaat?
+D Saarelaiset ovat aina sanoneet niin. Kahdeksantoista ihmistä ja kolme köyttä näyttivät, miten se olisi voinut käydä.
+C Monen tonnin moain saa kävelemään köysillä | Se tehtiin vuonna 2012 4,35 tonnin jäljennöksellä ja 18 ihmisellä.
+C Rapa Nuin asukkaat kävelyttivät moait paikoilleen | Pohja, kallistus ja tiet sopivat siihen. Osa arkeologeista on eri mieltä.
+===
+Rapa Nuin moait veistettiin tulivuoren luona ja pystytettiin kilometrien päähän saarella, jolla ei ollut pyöriä eikä suuria eläimiä. Miten ne kulkivat? Saaren perimätiedolla on lyhyt vastaus: ne kävelivät [wiki].
+
+## Ongelma
+
+Saarella on lähes tuhat patsasta [nature]. Lähes kaikki hakattiin yhden louhoksen, Rano Rarakun, pehmeästä vulkaanisesta kivestä. Keskikokoinen patsas on noin 4 metriä korkea ja painaa noin 12,5 tonnia. Suurin koskaan jalustalle pystytetty painaa noin 82 [wiki].
+
+Tutkijat kuvittelivat patsaat pitkään makuulleen, reellä vedettyinä tai tukkien päällä vieritettyinä. Kirjailija Jared Diamond rakensi tuon kuvan varaan varoituksen: saarelaiset kaatoivat puunsa siirtääkseen patsaitaan, ja heidän yhteiskuntansa romahti [nature].
+
+## Koe
+
+Vuonna 2012 Carl Lipon ja Terry Huntin johtama ryhmä kokeili toista tapaa. Se rakensi 4,35 tonnin betonijäljennöksen tietystä patsaasta, joka makaa muinaisen tien vieressä, ja antoi sille saman kallistuksen eteenpäin [lipo25]. Jäljennös nostettiin pystyyn ja siihen sidottiin kolme köyttä. Kummallakin puolella veti vuorotellen neljä ihmistä, ja kymmenen piteli köyttä takana.
+
+Se ei onnistunut heti. He kaatoivat sen useita kertoja. Sitten patsas alkoi keinua, astui eteenpäin ja eteni 100 metriä 40 minuutissa [lipo25].
+
+He eivät olleet ensimmäisiä. Vuonna 1986 tšekkiläinen insinööri Pavel Pavel ja Thor Heyerdahl olivat keinuttaneet näin kahta aitoa moaita 8 ja 16 ihmisen voimin. He lopettivat, koska pohjat vaurioituivat [nova].
+
+## Mitä vanhat tiet näyttävät
+
+Vuonna 2025 Lipo ja Hunt julkaisivat tutkimuksen, joka kattaa 962 moaita. Tärkein ryhmä on 62 patsasta, jotka eivät koskaan päässeet perille ja makaavat yhä vanhojen teiden varsilla [lipo25].
+
+- **Pohja:** se on leveä, suunnilleen hartioiden levyinen. Jalustoilla seisovien patsaiden pohjaa muotoiltiin myöhemmin.
+- **Kallistus:** ne nojaavat eteenpäin noin 6–15 astetta, joten ne eivät pysyisi pystyssä yksin mutta keinuisivat hyvin.
+- **Silmät:** yhdelläkään 62 patsaasta ei ole veistettyjä silmäkuoppia. Ne tehtiin matkan lopussa.
+- **Kaatumiset:** kasvoillaan makaavia patsaita on useammin alamäissä ja selällään makaavia useammin ylämäissä.
+- **Tiet:** ne ovat noin 4,5 metriä leveitä ja hieman koveria, mikä tukisi keinuvaa patsasta.
+
+## Mitä kriitikot sanovat
+
+Easter Island Statue Projectia johtava Jo Anne Van Tilburg kutsui vuoden 2012 koetta ”tempuksi eikä kokeeksi”. Hän sanoo, että jäljennös on väärän muotoinen ja että hänen oma ryhmänsä on osoittanut, että patsaita voi siirtää makuullaan tukkien päällä [nature]. Arkeologi Nicolas Cauwe tulkitsee kaatuneet patsaat toisin. Hänestä monet halkesivat maatessaan maassa, ja jotkut olivat seisoneet teiden varsilla vuosikymmeniä [star].
+
+Lipo ja Hunt vastaavat artikkelissaan jokaiseen kohtaan. He sanovat, että jäljennös noudattaa mitattua patsasta ja että rapautumisen jäljet seuraavat kiven kerroksia [lipo25]. Toinen osapuoli ei ole vakuuttunut.
+
+## Mitä ei ole ratkaistu
+
+Suurimmat patsaat painavat monin verroin enemmän kuin jäljennös. Niiden kohdalla tekijät nojaavat laskelmiin: 15–60 ihmistä liikkeen aloittamiseen ja vähemmän sen ylläpitämiseen [lipo25]. Kukaan ei ole kävelyttänyt sen kokoista patsasta. Teiden varsien yhdeksän pisintä patsasta, kukin yli 8 metriä, makaavat kaikki enintään noin 4,3 kilometrin päässä louhoksesta. Tekijät pitävät tätä merkkinä siitä, että tällaisten jättiläisten matka katkesi usein [lipo25].
+
+Van Tilburg tiivistää varauksen yhteen virkkeeseen: se, että jotain olisi voitu tehdä, ei tarkoita, että niin tehtiin [star]. Koe osoittaa, että kävelyttäminen onnistuu vähällä väellä. Tiet ja pohjat tekevät siitä todennäköisen. Ja saarelaiset sanoivat niin ennen kuin kukaan mittasi mitään.

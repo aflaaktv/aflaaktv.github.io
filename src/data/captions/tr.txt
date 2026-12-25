@@ -34,8 +34,8 @@ stars|Denizin üzerinde Samanyolu
 nodules|2019'da Clarion-Clipperton Bölgesi'nin düzlüğünde bir sünger. Çevresindeki koyu topaklar nodüllerdir.
 moai|Ahu Tongariki heykelleri, Paskalya Adası
 moai2|Taş ocağının yamacında bırakılmış heykeller, Rano Raraku
-dodeca|Bronz bir onikiyüzlü
-dodeca2|Bugünkü İsviçre'de bulunan Aventicum'dan onikiyüzlü
+dodeca|Bronz bir dodekahedron
+dodeca2|Bugünkü İsviçre'de bulunan Aventicum'dan dodekahedron
 whale|Bir kambur balina. 52 hertzlik balinayı şimdiye kadar kimse fotoğraflamadı.
 whale2|Sudan sıçrayan bir kambur balina
 milky|Perseidler sırasında Samanyolu'nun altında
