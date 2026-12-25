@@ -46,8 +46,8 @@ et|Muinasajalugu|Kosmos ja teadus|Maa ja loodus
 lt|Senovės istorija|Kosmosas ir mokslas|Žemė ir gamta`;
 const words = Object.fromEntries(WORDS.split('\n').map((r) => { const [c, ...w] = r.split('|'); return [c, w]; }));
 export const paths = [
-  { slug: 'ancient-history', pic: 'valley', topics: ['egypt', 'arch', 'hist'], also: 'sky' },
-  { slug: 'space-science', pic: 'orion', topics: ['space', 'sci'], also: 'sky' },
+  { slug: 'ancient-history', pic: 'valley', topics: ['egypt', 'arch', 'hist'], also: 'map' },
+  { slug: 'space-science', pic: 'orion', topics: ['space', 'sci'], also: 'news' },
   { slug: 'earth-nature', pic: 'vent', topics: ['nature'], also: 'map' },
 ].map((p, i) => ({ ...p, name: (lang) => words[lang][i], films: videos.filter((v) => v.kind === 'film' && p.topics.includes(v.topic)), shorts: videos.filter((v) => v.kind === 'short' && p.topics.includes(v.topic)), news: news.filter((n) => p.topics.includes(n.topic)), articles: articles.filter((n) => p.topics.includes(n.topic)) }));
 export const pathOf = (topic) => paths.find((p) => p.topics.includes(topic));

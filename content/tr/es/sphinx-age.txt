@@ -1,4 +1,4 @@
-# d14e6c607c
+# a0055dc462
 T ¿Es la Esfinge más antigua que Egipto?
 D Cinco teorías famosas dicen que el monumento esconde una edad perdida. Cada una recibe aquí su mejor argumento y después se enfrenta a la piedra.
 C La Esfinge se esculpió en el reinado de Kefrén | La cantera, los bloques del templo y la calzada los relacionan. Ningún texto de su reinado lo confirma.
@@ -25,7 +25,7 @@ Otro geólogo, James Harrell, respondió que los mismos perfiles redondeados apa
 
 ## Teoría 2: las estrellas
 
-En 10 500 a. C., dice el argumento, la Esfinge miraba su propia imagen, la constelación de Leo, que salía justo por el este en el equinoccio de primavera, mientras el Cinturón de Orión coincidía con las tres pirámides. La parte del cielo se puede comprobar, y para eso construimos una máquina: la Máquina del cielo de este sitio lleva las estrellas reales de vuelta a esa fecha. Leo sale, en efecto, antes que el sol del equinoccio en aquella época.
+En 10 500 a. C., dice el argumento, la Esfinge miraba su propia imagen, la constelación de Leo, que salía justo por el este en el equinoccio de primavera, mientras el Cinturón de Orión coincidía con las tres pirámides. La parte del cielo se puede comprobar. Leo sale, en efecto, antes que el sol del equinoccio en aquella época.
 
 El problema es lo demás. Nada en la meseta data de entonces. El astrónomo E. C. Krupp señaló que, para ajustar Orión a las pirámides, hay que poner el mapa al revés [krupp]. Una coincidencia elegida a posteriori no es una fecha.
 

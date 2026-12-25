@@ -1,6 +1,6 @@
 # aflaak.tv
 
-The website of the AFLAAK documentary channel: articles, rated claims and sources for every film, discoveries, a sky machine and a map, in 44 languages. A static site made with Astro and published on GitHub Pages.
+The website of the AFLAAK documentary channel: articles, rated claims and sources for every film, discoveries and a map, in 44 languages. A static site made with Astro and published on GitHub Pages.
 
 - `content/videos/`: one file for each film, with its article, claims and sources. A film with `held: true` stays off the site.
 - `content/news/`: one file for each story.

@@ -1,4 +1,4 @@
-# d14e6c607c
+# a0055dc462
 T Mas matanda ba ang Sphinx kaysa sa Ehipto?
 D Sinasabi ng limang tanyag na teorya na may itinatagong nawalang panahon ang monumento. Dito, nakukuha ng bawat isa ang pinakamahusay nitong katwiran, at saka humaharap sa bato.
 C Inukit ang Sphinx sa paghahari ni Khafre | Pinag-uugnay sila ng tibagan, ng mga bloke ng templo at ng kalsadang bato. Walang teksto mula sa kaniyang paghahari ang nagpapatunay nito.
@@ -25,7 +25,7 @@ Sumagot ang isa pang heologo, si James Harrell, na lumilitaw rin ang ganoong bil
 
 ## Teorya 2: ang mga bituin
 
-Ayon sa katwiran, noong 10,500 BC ay tumingin ang Sphinx sa sarili nitong larawan, ang konstelasyong Leo, na sumisikat sa mismong silangan sa ekinoks ng tagsibol, habang tumutugma sa tatlong piramide ang Sinturon ng Orion. Masusuri ang bahagi tungkol sa langit, at gumawa kami ng makina para rito: ibinabalik ng Makina ng langit sa site na ito ang mga totoong bituin sa petsang iyon. Sumisikat nga ang Leo bago ang araw ng ekinoks sa panahong iyon.
+Ayon sa katwiran, noong 10,500 BC ay tumingin ang Sphinx sa sarili nitong larawan, ang konstelasyong Leo, na sumisikat sa mismong silangan sa ekinoks ng tagsibol, habang tumutugma sa tatlong piramide ang Sinturon ng Orion. Masusuri ang bahagi tungkol sa langit. Sumisikat nga ang Leo bago ang araw ng ekinoks sa panahong iyon.
 
 Nasa iba pa ang problema. Walang anuman sa talampas ang mula sa panahong iyon. Binanggit ng astronomong si E. C. Krupp na para maitugma ang Orion sa mga piramide, kailangang baligtarin ang mapa [krupp]. Hindi petsa ang tugmang pinili mo pagkatapos ng pangyayari.
 

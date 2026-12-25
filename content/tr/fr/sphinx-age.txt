@@ -1,4 +1,4 @@
-# d14e6c607c
+# a0055dc462
 T Le Sphinx est-il plus vieux que l’Égypte ?
 D Cinq théories célèbres affirment que le monument cache un âge perdu. Chacune reçoit ici ses meilleurs arguments, puis affronte la pierre.
 C Le Sphinx a été sculpté sous le règne de Khéphren | La carrière, les blocs du temple et la chaussée les relient. Aucun texte de son règne ne le confirme.
@@ -25,7 +25,7 @@ Un autre géologue, James Harrell, a répondu que les mêmes profils arrondis ap
 
 ## Théorie 2 : les étoiles
 
-En 10 500 av. J.-C., selon l’argument, le Sphinx regardait sa propre image, la constellation du Lion, se lever plein est à l’équinoxe de printemps, tandis que la Ceinture d’Orion correspondait aux trois pyramides. La partie qui concerne le ciel peut se vérifier, et nous avons construit une machine pour cela : la Machine céleste de ce site ramène les vraies étoiles à cette date. Le Lion se lève bien avant le soleil de l’équinoxe à cette époque.
+En 10 500 av. J.-C., selon l’argument, le Sphinx regardait sa propre image, la constellation du Lion, se lever plein est à l’équinoxe de printemps, tandis que la Ceinture d’Orion correspondait aux trois pyramides. La partie qui concerne le ciel peut se vérifier. Le Lion se lève bien avant le soleil de l’équinoxe à cette époque.
 
 L’ennui, c’est le reste. Rien sur le plateau ne date de ce temps. L’astronome E. C. Krupp a fait remarquer que, pour ajuster Orion aux pyramides, il faut retourner la carte [krupp]. Une correspondance que l’on choisit après coup n’est pas une date.
 

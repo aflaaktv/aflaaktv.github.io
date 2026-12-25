@@ -1,4 +1,4 @@
-# d14e6c607c
+# a0055dc462
 T Ist die Sphinx älter als Ägypten?
 D Fünf berühmte Theorien sagen, das Denkmal verberge ein verlorenes Zeitalter. Jede bekommt hier ihre stärksten Argumente und trifft dann auf den Stein.
 C Die Sphinx wurde in der Regierungszeit des Chephren gemeißelt | Der Steinbruch, die Tempelblöcke und der Aufweg verbinden sie. Kein Text aus seiner Zeit bestätigt es.
@@ -25,7 +25,7 @@ Ein anderer Geologe, James Harrell, entgegnete, dass dieselben gerundeten Profil
 
 ## Theorie 2: die Sterne
 
-10.500 v. Chr., so das Argument, blickte die Sphinx auf ihr eigenes Abbild, das Sternbild Löwe, das zur Frühlings-Tagundnachtgleiche genau im Osten aufging, während der Oriongürtel den drei Pyramiden entsprach. Der Teil mit dem Himmel lässt sich prüfen, und wir haben dafür eine Maschine gebaut: Die Himmelsmaschine auf dieser Website dreht die wirklichen Sterne auf dieses Datum zurück. In jener Zeit geht der Löwe tatsächlich vor der Sonne der Tagundnachtgleiche auf.
+10.500 v. Chr., so das Argument, blickte die Sphinx auf ihr eigenes Abbild, das Sternbild Löwe, das zur Frühlings-Tagundnachtgleiche genau im Osten aufging, während der Oriongürtel den drei Pyramiden entsprach. Der Teil mit dem Himmel lässt sich prüfen. In jener Zeit geht der Löwe tatsächlich vor der Sonne der Tagundnachtgleiche auf.
 
 Schwierig ist der Rest. Nichts auf dem Plateau stammt aus dieser Zeit. Der Astronom E. C. Krupp wies darauf hin, dass man die Karte auf den Kopf stellen muss, damit der Orion zu den Pyramiden passt [krupp]. Eine Übereinstimmung, die man im Nachhinein auswählt, ist keine Datierung.
 

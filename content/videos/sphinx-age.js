@@ -20,7 +20,7 @@ Another geologist, James Harrell, replied that the same rounded profiles appear 
 
 ## Theory 2: the stars
 
-In 10,500 BC, the argument goes, the Sphinx looked at its own image, the constellation Leo, rising due east at the spring equinox, while Orion's Belt matched the three pyramids. The sky part can be checked, and we built a machine for it: the Sky machine on this site moves the real stars back to that date. Leo does rise before the equinox sun in that age.
+In 10,500 BC, the argument goes, the Sphinx looked at its own image, the constellation Leo, rising due east at the spring equinox, while Orion's Belt matched the three pyramids. The sky part can be checked. Leo does rise before the equinox sun in that age.
 
 The trouble is the rest. Nothing on the plateau dates from then. The astronomer E. C. Krupp pointed out that to fit Orion to the pyramids, the map has to be turned upside down [krupp]. A match you choose after the fact is not a date.
 
@@ -63,7 +63,7 @@ Five theories, and none of them brings an object, a layer or a text from an earl
 
 ## النظرية الثانية: النجوم
 
-تقول الفكرة إن أبا الهول كان في عام 10500 ق.م ينظر إلى صورته، كوكبة الأسد، وهي تشرق من الشرق تمامًا عند الاعتدال الربيعي، بينما يطابق حزام الجبار الأهرامات الثلاثة. الجزء الخاص بالسماء يمكن التحقق منه، وقد بنينا آلة لذلك: «آلة السماء» في هذا الموقع تعيد النجوم الحقيقية إلى ذلك التاريخ. والأسد يشرق فعلًا قبل شمس الاعتدال في ذلك العصر.
+تقول الفكرة إن أبا الهول كان في عام 10500 ق.م ينظر إلى صورته، كوكبة الأسد، وهي تشرق من الشرق تمامًا عند الاعتدال الربيعي، بينما يطابق حزام الجبار الأهرامات الثلاثة. الجزء الخاص بالسماء يمكن التحقق منه. والأسد يشرق فعلًا قبل شمس الاعتدال في ذلك العصر.
 
 المشكلة في الباقي. لا شيء على الهضبة يعود إلى ذلك الزمن. وبيّن الفلكي إدوين كروب أن مطابقة الجبار بالأهرامات تتطلب قلب الخريطة رأسًا على عقب [krupp]. التطابق الذي تختاره بعد أن ترى النتيجة ليس تأريخًا.
 

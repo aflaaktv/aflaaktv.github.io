@@ -1,4 +1,4 @@
-# d14e6c607c
+# a0055dc462
 T Sfinks Misrdan ham qadimiymi?
 D Beshta mashhur nazariya yodgorlik yo‘qolgan davrni yashiradi deydi. Har biri bu yerda eng kuchli himoyasini oladi, keyin tosh bilan yuzlashadi.
 C Sfinks Xafra hukmronligi davrida yo‘nilgan | Ularni karyer, ibodatxona bloklari va tosh yo‘lak bog‘laydi. Uning davridagi hech bir matn buni tasdiqlamaydi.
@@ -25,7 +25,7 @@ Boshqa geolog Jeyms Xarrell xuddi shunday yumaloqlangan shakllar yaqin atrofdagi
 
 ## 2-nazariya: yulduzlar
 
-Bu dalilga ko‘ra, miloddan avvalgi 10 500-yilda Sfinks bahorgi tengkunlikda aniq sharqdan chiqayotgan o‘z tasviriga, Asad yulduz turkumiga qarab turgan, Orion kamari esa uch piramidaga mos kelgan. Osmonga oid qismini tekshirish mumkin va biz buning uchun mashina yasadik: ushbu saytdagi Osmon mashinasi haqiqiy yulduzlarni o‘sha sanaga qaytaradi. O‘sha davrda Asad chindan ham tengkunlik quyoshidan oldin chiqadi.
+Bu dalilga ko‘ra, miloddan avvalgi 10 500-yilda Sfinks bahorgi tengkunlikda aniq sharqdan chiqayotgan o‘z tasviriga, Asad yulduz turkumiga qarab turgan, Orion kamari esa uch piramidaga mos kelgan. Osmonga oid qismini tekshirish mumkin. O‘sha davrda Asad chindan ham tengkunlik quyoshidan oldin chiqadi.
 
 Muammo qolgan qismida. Platoda o‘sha davrga oid hech narsa yo‘q. Astronom E. K. Krapp Orionni piramidalarga moslash uchun xaritani teskari aylantirish kerakligini ko‘rsatdi [krupp]. Keyin tanlab olingan moslik sana emas.
 

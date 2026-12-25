@@ -1,4 +1,3 @@
-import { skyMachine } from './skymachine.js';
 import { wanted } from './wanted.js';
 import { mark, team } from './team.js';
 export { wanted };
@@ -110,7 +109,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); $$('.sky').forEach(skyMachine); opening(); player(); quiz(); search(lang); account(path); bar(); dock(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
+  stage(); halls(); opening(); player(); quiz(); search(lang); account(path); bar(); dock(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
   const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); $$('[data-k]').forEach((e) => { e.textContent = v[10][e.dataset.k]; }); document.title = `${v[0]} · AFLAAK`;
     // The menus around it come from a page in the reader's language.
     fetch(`/${k}/lost/`).then((r) => r.text()).then((x) => { const d = new DOMParser().parseFromString(x, 'text/html'); document.documentElement.dataset.script = d.documentElement.dataset.script; for (const q of ['header nav', '.brand', '#acc span', '.lang span', '.fnav nav', '.sign', '.scene .sub', '.scene .btn', '.dock']) { const a = $(q), b = d.querySelector(q); if (a && b && !(q === '#acc span' && a.textContent !== 'Sign in')) { a.innerHTML = b.innerHTML; if (b.href) a.href = b.href; } } }).catch(() => {}); } }
