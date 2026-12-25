@@ -1,0 +1,43 @@
+# 77468bc02b
+T Van caminar les estàtues de l'illa de Pasqua?
+D Els illencs sempre ho han dit. Divuit persones amb tres cordes van mostrar com podia haver anat.
+C Es pot fer caminar amb cordes un moai de diverses tones | Es va fer el 2012 amb una rèplica de 4,35 tones i 18 persones.
+C La gent de Rapa Nui va portar els moais al seu lloc fent-los caminar | La base, la inclinació i els camins hi encaixen. Alguns arqueòlegs no hi estan d'acord.
+===
+Els moais de Rapa Nui es van tallar al costat d'un volcà i es van dreçar a quilòmetres de distància, en una illa sense rodes ni animals grossos. Com van viatjar? La tradició de l'illa té una resposta curta: van caminar [wiki].
+
+## El problema
+
+A l'illa hi ha gairebé mil estàtues [nature]. Quasi totes es van tallar de la pedra volcànica tova d'una sola pedrera, Rano Raraku. Una estàtua mitjana fa uns 4 metres d'alt i pesa al voltant de 12,5 tones. La més gran que mai es va dreçar sobre una plataforma en pesa unes 82 [wiki].
+
+Durant molt de temps els estudiosos se les van imaginar ajagudes, arrossegades amb trineus o fetes rodar sobre troncs. L'escriptor Jared Diamond va construir un advertiment sobre aquesta imatge: els illencs van talar els arbres per moure les estàtues, i la seva societat es va ensorrar [nature].
+
+## La prova
+
+El 2012, un equip dirigit per Carl Lipo i Terry Hunt va provar l'altra manera. Va construir una rèplica de formigó de 4,35 tones, segons el model d'una estàtua concreta que jau al costat d'un camí antic, amb la mateixa inclinació cap endavant [lipo25]. La van posar dreta i hi van lligar tres cordes. Quatre persones estiraven per torns a cada costat i deu aguantaven la corda del darrere.
+
+No va sortir a la primera. Els va caure diverses vegades. Després l'estàtua va començar a balancejar-se, va fer un pas endavant i va recórrer 100 metres en 40 minuts [lipo25].
+
+No van ser els primers. El 1986, l'enginyer txec Pavel Pavel i Thor Heyerdahl havien balancejat així dos moais autèntics, amb 8 i amb 16 persones. Es van aturar perquè les bases es feien malbé [nova].
+
+## El que mostren els camins antics
+
+El 2025, Lipo i Hunt van publicar un estudi que abasta 962 moais. El grup clau són 62 estàtues que no van arribar mai i encara jauen al llarg dels camins antics [lipo25].
+
+- **La base:** és ampla, més o menys com les espatlles. A les estàtues de les plataformes la van retallar més tard.
+- **La inclinació:** s'inclinen cap endavant uns 6 a 15 graus, de manera que no podien aguantar-se soles, però es balancejarien bé.
+- **Els ulls:** cap de les 62 té les conques tallades. Arribaven al final del viatge.
+- **Les caigudes:** les estàtues de bocaterrosa es troben més sovint en trams de baixada, i les que jauen d'esquena més sovint en trams de pujada.
+- **Els camins:** fan uns 4,5 metres d'ample i són lleugerament còncaus, cosa que donaria estabilitat a una estàtua que es balanceja.
+
+## El que diuen els crítics
+
+Jo Anne Van Tilburg, que dirigeix l'Easter Island Statue Project, va dir que la prova del 2012 era «un número d'exhibició i no un experiment». Diu que la rèplica té la forma equivocada i que el seu propi equip ha mostrat que les estàtues es poden moure ajagudes, sobre troncs [nature]. L'arqueòleg Nicolas Cauwe llegeix d'una altra manera les estàtues caigudes. Per a ell, moltes es van esquerdar mentre jeien a terra, i algunes havien estat dretes al costat dels camins durant dècades [star].
+
+Lipo i Hunt responen a cada punt al seu article. Diuen que la rèplica copia una estàtua mesurada i que les marques de l'erosió segueixen les capes de la pedra [lipo25]. L'altra banda no s'ha deixat convèncer.
+
+## El que no està resolt
+
+Les estàtues més grans pesen moltes vegades més que la rèplica. Per a aquestes, els autors es basen en càlculs: entre 15 i 60 persones per iniciar el moviment, i menys per mantenir-lo [lipo25]. Ningú no ha fet caminar una estàtua d'aquesta mida. Les nou estàtues més llargues dels camins, de més de 8 metres cadascuna, jauen totes a no més d'uns 4,3 quilòmetres de la pedrera. Els autors hi veuen un senyal que gegants així sovint fracassaven pel camí [lipo25].
+
+Van Tilburg resumeix la cautela en una frase: que una cosa es pogués fer no vol dir que es fes [star]. L'experiment mostra que caminar és possible amb poca gent. Els camins i les bases ho fan probable. I els illencs ho deien abans que ningú mesurés res.

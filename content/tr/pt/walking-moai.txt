@@ -1,0 +1,43 @@
+# 77468bc02b
+T As estátuas da Ilha de Páscoa andaram?
+D Os moradores da ilha sempre disseram que sim. Dezoito pessoas com três cordas mostraram como pode ter acontecido.
+C Dá para fazer um moai de várias toneladas andar com cordas | Isso foi feito em 2012 com uma réplica de 4,35 toneladas e 18 pessoas.
+C O povo de Rapa Nui levou os moais ao lugar fazendo-os andar | A base, a inclinação e as estradas combinam com isso. Parte dos arqueólogos discorda.
+===
+Os moais de Rapa Nui foram esculpidos junto a um vulcão e erguidos a quilômetros dali, em uma ilha sem rodas nem animais grandes. Como viajaram? A tradição da ilha tem uma resposta curta: andaram [wiki].
+
+## O problema
+
+Há quase mil estátuas na ilha [nature]. Quase todas foram cortadas da pedra vulcânica macia de uma única pedreira, Rano Raraku. Uma estátua média tem cerca de 4 metros de altura e pesa em torno de 12,5 toneladas. A maior que já foi erguida sobre uma plataforma pesa cerca de 82 [wiki].
+
+Por muito tempo os estudiosos as imaginaram deitadas, arrastadas em trenós ou roladas sobre troncos. O escritor Jared Diamond construiu um alerta sobre essa imagem: os ilhéus derrubaram suas árvores para mover as estátuas, e sua sociedade entrou em colapso [nature].
+
+## O teste
+
+Em 2012, uma equipe liderada por Carl Lipo e Terry Hunt tentou o outro jeito. Construiu uma réplica de concreto de 4,35 toneladas, com a forma de uma estátua específica que jaz ao lado de uma estrada antiga, com a mesma inclinação para a frente [lipo25]. Puseram-na de pé e amarraram três cordas. Quatro pessoas puxavam de cada lado, alternadamente, e dez seguravam a corda atrás.
+
+Não deu certo de primeira. Eles a derrubaram várias vezes. Depois a estátua começou a balançar, deu um passo à frente e percorreu 100 metros em 40 minutos [lipo25].
+
+Não foram os primeiros. Em 1986, o engenheiro tcheco Pavel Pavel e Thor Heyerdahl tinham balançado dois moais verdadeiros desse modo, com 8 e com 16 pessoas. Pararam porque as bases estavam sendo danificadas [nova].
+
+## O que mostram as estradas antigas
+
+Em 2025, Lipo e Hunt publicaram um estudo que abrange 962 moais. O grupo principal são 62 estátuas que nunca chegaram e ainda jazem ao longo das estradas antigas [lipo25].
+
+- **A base:** é larga, mais ou menos como os ombros. Nas estátuas das plataformas, foi aparada depois.
+- **A inclinação:** elas pendem para a frente cerca de 6 a 15 graus, de modo que não ficariam de pé sozinhas, mas balançariam bem.
+- **Os olhos:** nenhuma das 62 tem órbitas esculpidas. Elas vinham no fim da viagem.
+- **As quedas:** estátuas caídas de rosto aparecem mais em trechos de descida, e estátuas de costas mais em trechos de subida.
+- **As estradas:** têm cerca de 4,5 metros de largura e são ligeiramente côncavas, o que daria firmeza a uma estátua balançando.
+
+## O que dizem os críticos
+
+Jo Anne Van Tilburg, que dirige o Easter Island Statue Project, chamou o teste de 2012 de “uma proeza de exibição e não um experimento”. Ela diz que a réplica tem a forma errada e que sua própria equipe mostrou que as estátuas podem ser movidas deitadas, sobre troncos [nature]. O arqueólogo Nicolas Cauwe lê as estátuas caídas de outro modo. Para ele, muitas racharam enquanto jaziam no chão, e algumas tinham ficado de pé ao lado das estradas por décadas [star].
+
+Lipo e Hunt respondem a cada ponto em seu artigo. Dizem que a réplica copia uma estátua medida e que as marcas de desgaste seguem as camadas da pedra [lipo25]. O outro lado não se convenceu.
+
+## O que não está resolvido
+
+As maiores estátuas pesam muitas vezes mais que a réplica. Para elas os autores se apoiam em cálculos: entre 15 e 60 pessoas para iniciar o movimento, e menos para mantê-lo [lipo25]. Ninguém fez andar uma estátua desse tamanho. As nove estátuas mais longas das estradas, com mais de 8 metros cada, jazem todas a no máximo cerca de 4,3 quilômetros da pedreira. Os autores veem nisso um sinal de que gigantes assim muitas vezes fracassavam no caminho [lipo25].
+
+Van Tilburg põe a cautela em uma frase: só porque algo podia ser feito não quer dizer que foi feito [star]. O experimento mostra que andar é possível com poucas pessoas. As estradas e as bases tornam isso provável. E os ilhéus já diziam isso antes que alguém medisse qualquer coisa.

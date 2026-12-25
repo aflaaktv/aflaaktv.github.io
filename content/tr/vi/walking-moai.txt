@@ -1,0 +1,43 @@
+# 77468bc02b
+T Các pho tượng trên đảo Phục Sinh có biết đi không?
+D Người dân đảo luôn nói vậy. Mười tám người với ba sợi dây đã cho thấy chuyện đó có thể diễn ra thế nào.
+C Có thể dùng dây làm cho một moai nặng nhiều tấn “bước đi” | Người ta đã làm được năm 2012 với bản sao 4,35 tấn và 18 người.
+C Người Rapa Nui đưa các moai về chỗ bằng cách cho chúng “bước đi” | Phần đế, độ nghiêng và các con đường đều khớp. Một số nhà khảo cổ không đồng ý.
+===
+Các moai của Rapa Nui được đẽo bên một ngọn núi lửa và dựng cách đó nhiều kilômét, trên một hòn đảo không có bánh xe và không có thú lớn. Chúng đến đó bằng cách nào? Truyền thống của đảo có câu trả lời ngắn gọn: chúng đi bộ [wiki].
+
+## Vấn đề
+
+Trên đảo có gần một nghìn pho tượng [nature]. Hầu như tất cả được cắt từ đá núi lửa mềm của một mỏ đá duy nhất, Rano Raraku. Một pho trung bình cao khoảng 4 mét và nặng chừng 12,5 tấn. Pho lớn nhất từng được dựng lên bệ nặng khoảng 82 tấn [wiki].
+
+Suốt thời gian dài, giới nghiên cứu hình dung chúng nằm ngang, được kéo trên xe trượt hoặc lăn trên những thân gỗ. Nhà văn Jared Diamond dựng một lời cảnh báo trên hình ảnh ấy: dân đảo chặt hết cây để di chuyển tượng, và xã hội của họ sụp đổ [nature].
+
+## Cuộc thử
+
+Năm 2012, một nhóm do Carl Lipo và Terry Hunt dẫn đầu thử cách còn lại. Họ làm một bản sao bê tông nặng 4,35 tấn theo đúng một pho tượng nằm bên con đường cổ, với cùng độ nghiêng về phía trước [lipo25]. Họ dựng nó đứng thẳng và buộc ba sợi dây. Mỗi bên bốn người kéo luân phiên, và mười người giữ sợi dây phía sau.
+
+Không thành công ngay. Họ làm đổ nó vài lần. Rồi pho tượng bắt đầu lắc lư, bước tới và đi được 100 mét trong 40 phút [lipo25].
+
+Họ không phải những người đầu tiên. Năm 1986, kỹ sư người Séc Pavel Pavel và Thor Heyerdahl đã lắc hai moai thật theo cách này với 8 và 16 người. Họ dừng lại vì phần đế đang bị hư hại [nova].
+
+## Những con đường cổ cho thấy gì
+
+Năm 2025, Lipo và Hunt công bố một nghiên cứu bao gồm 962 moai. Nhóm then chốt là 62 pho tượng không bao giờ tới nơi và vẫn nằm dọc những con đường cổ [lipo25].
+
+- **Phần đế:** rộng, gần bằng bề ngang vai. Các pho trên bệ có phần đế được đẽo bớt về sau.
+- **Độ nghiêng:** chúng nghiêng về trước khoảng 6 đến 15 độ, nên không thể tự đứng nhưng sẽ lắc lư tốt.
+- **Đôi mắt:** không pho nào trong 62 pho có hốc mắt được đẽo. Hốc mắt chỉ được làm ở cuối hành trình.
+- **Những lần đổ:** tượng nằm úp mặt gặp nhiều hơn ở đoạn xuống dốc, còn tượng nằm ngửa gặp nhiều hơn ở đoạn lên dốc.
+- **Các con đường:** rộng khoảng 4,5 mét và hơi lõm, điều sẽ giữ vững một pho tượng đang lắc lư.
+
+## Người phản đối nói gì
+
+Jo Anne Van Tilburg, người điều hành Easter Island Statue Project, gọi cuộc thử năm 2012 là “một màn trình diễn chứ không phải thí nghiệm”. Bà nói rằng bản sao có hình dạng sai và rằng chính nhóm của bà đã cho thấy tượng có thể được chuyển đi khi nằm ngang, trên những thân gỗ [nature]. Nhà khảo cổ Nicolas Cauwe đọc các pho tượng đổ theo cách khác. Theo ông, nhiều pho nứt trong lúc nằm trên mặt đất, và một số đã đứng bên đường hàng chục năm [star].
+
+Lipo và Hunt trả lời từng điểm trong bài báo của họ. Họ nói rằng bản sao dựa theo một pho tượng đã được đo, và các vết phong hóa đi theo những lớp trong đá [lipo25]. Phía bên kia chưa bị thuyết phục.
+
+## Điều chưa ngã ngũ
+
+Những pho tượng lớn nhất nặng gấp nhiều lần bản sao. Với chúng, các tác giả dựa vào tính toán: từ 15 đến 60 người để bắt đầu chuyển động, và ít hơn để duy trì nó [lipo25]. Chưa ai làm cho một pho tượng cỡ đó bước đi. Chín pho tượng dài nhất trên các con đường, mỗi pho hơn 8 mét, đều nằm trong khoảng 4,3 kilômét tính từ mỏ đá. Các tác giả coi đó là dấu hiệu cho thấy những khối khổng lồ như vậy thường thất bại giữa đường [lipo25].
+
+Van Tilburg gói sự thận trọng trong một câu: một việc có thể làm được không có nghĩa là nó đã được làm [star]. Thí nghiệm cho thấy có thể cho tượng bước đi với ít người. Những con đường và phần đế khiến điều đó có khả năng xảy ra. Và người dân đảo đã nói vậy trước khi có ai đo đạc bất cứ thứ gì.
