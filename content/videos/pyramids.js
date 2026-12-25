@@ -8,7 +8,7 @@ export default {
 
 ## The men who built it
 
-In 2013 a French and Egyptian team led by Pierre Tallet found papyri at Wadi al-Jarf, a harbour on the Red Sea. They are the oldest inscribed papyri known. In them an inspector named Merer notes, half-day by half-day, how his crew of about 200 men ferried limestone from Tura to Giza, reporting to Ankhhaf, the king's half-brother. The latest date in the archive is year 27 of Khufu's reign [smith].
+In 2013 a French and Egyptian team led by Pierre Tallet found papyri at Wadi al-Jarf, a harbour on the Red Sea. They are the oldest inscribed papyri known. In them an inspector named Merer notes, half-day by half-day, how his crew ferried limestone from Tura to Giza, reporting to Ankhhaf, the king's half-brother [smith]. Tallet's edition puts the crew at about 40 men and dates the logbook to year 26 of Khufu's reign, the last one known [merer].
 
 South of the Sphinx, Mark Lehner's team has dug the town where such people lived: bakeries, barracks, and large quantities of beef bones [smith]. This was organised labour that was housed and fed.
 
@@ -53,7 +53,7 @@ The idea that the blocks were cast like concrete has been studied and answered b
 
 ## الرجال الذين بنوه
 
-في 2013 عثر فريق فرنسي مصري بقيادة بيير تاليه على برديات في وادي الجرف، وهو ميناء على البحر الأحمر. إنها أقدم برديات مكتوبة نعرفها. فيها يدوّن مفتش اسمه مرر، نصف يوم بعد نصف يوم، كيف نقل فريقه المؤلف من نحو 200 رجل الحجر الجيري من طرة إلى الجيزة تحت إشراف عنخ حاف، أخي الملك غير الشقيق. وأحدث تاريخ في الأرشيف هو السنة السابعة والعشرون من حكم خوفو [smith].
+في 2013 عثر فريق فرنسي مصري بقيادة بيير تاليه على برديات في وادي الجرف، وهو ميناء على البحر الأحمر. إنها أقدم برديات مكتوبة نعرفها. فيها يدوّن مفتش اسمه مرر، نصف يوم بعد نصف يوم، كيف نقل فريقه الحجر الجيري من طرة إلى الجيزة تحت إشراف عنخ حاف، أخي الملك غير الشقيق [smith]. ويقدّر تاليه في نشرته العلمية عدد الفريق بنحو 40 رجلًا، ويؤرخ الدفتر بالسنة السادسة والعشرين من حكم خوفو، وهي آخر سنة معروفة منه [merer].
 
 جنوب أبي الهول كشف فريق مارك لينر المدينة التي عاش فيها أمثال هؤلاء: مخابز ومهاجع وكميات كبيرة من عظام البقر [smith]. كان ذلك عملًا منظمًا، لأصحابه سكن وطعام.
 
