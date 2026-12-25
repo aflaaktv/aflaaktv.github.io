@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { api } from '../src/config.js';
 import { community } from '../src/community/config.js';
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
-const runs = /^(|module|text\/javascript|application\/javascript)$/, service = /^https:/.test(api) ? ' https://script.google.com https://script.googleusercontent.com' : '';
+const runs = /^(|module|speculationrules|text\/javascript|application\/javascript)$/, service = /^https:/.test(api) ? ' https://script.google.com https://script.googleusercontent.com' : '';
 let n = 0;
 for (const f of walk('dist').filter((f) => f.endsWith('.html') && !/\/google[0-9a-f]+\.html$/.test(f))) {
   const h = fs.readFileSync(f, 'utf8'), hashes = new Set(), here = community.url && (community.open || /\/community\//.test(f));
