@@ -6,4 +6,4 @@ import { href } from '../data/langs.js';
 import { community } from '../community/config.js';
 const { lang } = Astro.props, own = full.includes(lang) ? lang : 'en';
 ---
-{community.open && <p class="acts suggest"><a class="btn" href={href(own, 'community/') + '#/ideas'} hreflang={own}>{ui[lang].suggest}</a></p>}
+{community.open && <p class="acts suggest"><a class="btn" href={href(own, 'community/') + '#/ideas'} hreflang={own}>{ui[lang].topicFor}</a></p>}
