@@ -3,13 +3,14 @@ import { langs } from '../data/langs.js';
 import { speaks } from '../data/pages.js';
 import { paths } from '../data/paths.js';
 import { posts, thin } from '../community/pages.js';
+import { support } from '../data/support.js';
 import { community } from '../community/config.js';
 import { clubs } from '../community/words.js';
 const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export async function GET() {
   const all = langs.map((l) => l.code), out = [];
   const add = (path, codes, mod, extra = () => '') => { for (const c of codes) out.push(`<url><loc>${abs(c, path)}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}${codes.map((k) => `<xhtml:link rel="alternate" hreflang="${k}" href="${abs(k, path)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${abs(codes.includes('en') ? 'en' : codes[0], path)}"/>${extra(c)}</url>`); };
-  add('', all, [news[0].date, articles[0]?.date ?? ''].sort().pop()); add('films/', all, online(videos[0])); add('sky/', all); add('map/', all, news[0].date); add('write/', all); add('guess/', all);
+  add('', all, [news[0].date, articles[0]?.date ?? ''].sort().pop()); add('films/', all, online(videos[0])); add('sky/', all); add('map/', all, news[0].date); add('write/', all); add('support/', Object.keys(support)); add('guess/', all);
   for (const p of paths) add(`topics/${p.slug}/`, all, [...p.films, ...p.shorts, ...p.news, ...p.articles].map((v) => online(v)).sort().pop());
   add('news/', newsLangs, news[0].date); add('evidence/', claimLangs); for (const p of ['about', 'privacy', 'credits']) add(`${p}/`, speaks(p));
   if (community.open) { add('community/', clubs); for (const p of ['rules', 'terms', ...(community.removal ? ['remove'] : [])]) add(`community/${p}/`, speaks(p)); for (const p of await posts()) if (!thin(p)) add(`community/p/${p.id}/`, [...new Set(p.langs)], (p.edited_at ?? p.created_at).slice(0, 10)); }
