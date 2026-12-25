@@ -1,0 +1,13 @@
+---
+// The form of the weekly letter. An address is only kept once its owner has pressed the link we send there (backend/community, letter_ask and letter_yes).
+import { letter } from '../data/letter.js';
+import { ui } from '../data/ui.js';
+import { full } from '../lib/content.js';
+import { href } from '../data/langs.js';
+import { community } from '../community/config.js';
+const { lang, head = 'h2', class: c = '' } = Astro.props, t = letter[lang] ?? letter.en, H = head, own = full.includes(lang) ? lang : 'en', id = `mail-${c || 'a'}`;
+---
+{community.open && <form class:list={['mailme', c]} data-letter={own} data-sent={t.sent} data-again={t.again} lang={letter[lang] ? undefined : 'en'}>
+  <div><H>{t.title}</H><p>{t.line}</p></div>
+  <div class="mailrow"><label class="vh" for={id}>{t.mail}</label><input id={id} type="email" name="email" required maxlength="200" autocomplete="email" inputmode="email" dir="ltr" placeholder={t.mail} /><button class="btn go">{t.btn}</button><p class="mailnote" role="status">{t.note} <a href={href(own, 'privacy/')}>{ui[own].privacy}</a></p></div>
+</form>}

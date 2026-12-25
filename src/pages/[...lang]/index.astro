@@ -5,6 +5,7 @@ import Doors from '../../components/Doors.astro';
 import TimeWalk from '../../components/TimeWalk.astro';
 import GuessDoor from '../../components/GuessDoor.astro';
 import World from '../../components/World.astro';
+import Letter from '../../components/Letter.astro';
 import Latest from '../../components/Latest.astro';
 import Quiz from '../../components/Quiz.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
@@ -30,6 +31,7 @@ const INTRO = { en: 'Documentaries on ancient mysteries, science and space, each
   <GuessDoor lang={lang} />
   <TimeWalk lang={lang} />
   <Latest lang={lang} />
+  <section class="band mailband"><Letter lang={lang} class="home" /></section>
   {claimLangs.includes(lang) && <Quiz lang={lang} />}
   <section class="band"><h2 style="margin-bottom:.45em">{u.shorts}</h2><div class="wall small">{shorts.slice(0, 8).map((v) => <Card v={v} lang={lang} sizes="(max-width:860px) 50vw, 25vw" />)}</div><p class="acts" style="margin-top:28px"><a class="btn" href={href(lang, 'films/')}>{u.allFilms}</a></p></section>
   <section class="worldwrap"><div class="band worldhead"><h2>{u.map}</h2><p class="lede">{u.mapLead}</p></div><World lang={lang} /></section>

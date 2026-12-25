@@ -6,7 +6,7 @@ const seg = { ar: env('RESEND_SEGMENT_AR') ?? 'b9da1e79-053e-4d72-ac3f-0ef8c5276
 async function readers(m) {
   let n = m.count, done = 0;
   // People who left through the link in a message.
-  for (const l of ['ar', 'en']) for (let after = '', go = !!seg[l]; go; ) { const r = await resend(`/segments/${seg[l]}/contacts?limit=100${after && `&after=${after}`}`); if (!r.ok) break; const left = r.body.data.filter((c) => c.unsubscribed).map((c) => c.email.toLowerCase()); if (left.length) { const x = await db('srv_mail_left', { p_emails: left }); n -= x; m.change = m.change.filter((c) => !left.includes(c.email) || !c.want); }
+  for (const l of ['ar', 'en']) for (let after = '', go = !!seg[l]; go; ) { const r = await resend(`/segments/${seg[l]}/contacts?limit=100${after && `&after=${after}`}`); if (!r.ok) break; const left = r.body.data.filter((c) => c.unsubscribed).map((c) => c.email.toLowerCase()); if (left.length) { const gone = await db('srv_letter_left', { p_emails: left }), x = await db('srv_mail_left', { p_emails: left }); n -= x + gone.length; for (const e of gone) await dropContact(e); m.change = m.change.filter((c) => !left.includes(c.email) || !c.want); }
     for (const e of await db('srv_mail_strangers', { p_emails: r.body.data.filter((c) => !c.unsubscribed).map((c) => c.email.toLowerCase()) })) await dropContact(e); after = r.body.data.at(-1)?.id; go = r.body.has_more && !!after; }
   for (const c of m.change) {
     const old = c.old?.split(' ')[0];
@@ -24,9 +24,12 @@ async function letters(m) {
   const list = (await r.json()).filter((x) => /^(film|article|news)\/[a-z0-9-]{1,90}$/.test(x.id) && x.ar && x.en), known = new Set(m.known), fresh = list.filter((x) => !known.has(x.id));
   if (!fresh.length) return 'nothing new';
   if (!m.on || !known.size) { await db('srv_mail_claim', { p_items: fresh.map((x) => x.id), p_state: 'seen' }); return 'noted'; }   // the letter is off, or this is the first run: nothing old is ever sent
-  const claimed = new Set(await db('srv_mail_claim', { p_items: fresh.map((x) => x.id), p_state: 'sending' })), items = fresh.filter((x) => claimed.has(x.id)), ids = items.map((x) => x.id);
+  // One letter a week: on Saturday from 14:00 UTC, when the week's film is out. Until then the new pages wait.
+  const now = new Date(env('AFLAAK_TEST_NOW') ?? Date.now()); if (now.getUTCDay() !== 6 || now.getUTCHours() < 14 || (m.last && now - new Date(m.last) < 5 * 864e5)) return 'waits for Saturday';
+  // At most six pieces, films first; what does not fit is left out for good.
+  const rank = { film: 0, article: 1, news: 2 }, pick = [...fresh].sort((a, b) => rank[a.kind] - rank[b.kind]), rest = pick.splice(6); if (rest.length) await db('srv_mail_claim', { p_items: rest.map((x) => x.id), p_state: 'seen' });
+  const claimed = new Set(await db('srv_mail_claim', { p_items: pick.map((x) => x.id), p_state: 'sending' })), items = pick.filter((x) => claimed.has(x.id)), ids = items.map((x) => x.id);
   if (!items.length) return 'taken';
-  if (items.length > 6) { await db('srv_mail_mark', { p_items: ids, p_state: 'stopped', p_note: 'More than six new pages at once: not sent.' }); return 'stopped'; }
   const notes = [];
   for (const l of ['ar', 'en']) { const some = await resend(`/segments/${seg[l]}/contacts?limit=1`); if (some.ok && !some.body?.data?.length) { notes.push(`${l}:nobody`); continue; } const x = await resend('/broadcasts', 'POST', { segment_id: seg[l], from: FROM, name: `${ids[0]} ${l}`, ...newsLetter(items, l), send: true }); notes.push(`${l}:${x.ok ? 'sent' : `${x.status} ${x.body?.name ?? ''}`}`); }
   await db('srv_mail_mark', { p_items: ids, p_state: notes.every((x) => /:(sent|nobody)$/.test(x)) ? 'sent' : 'failed', p_note: notes.join(', ') });

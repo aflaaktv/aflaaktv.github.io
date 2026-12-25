@@ -1,0 +1,15 @@
+---
+// The page that the first letter opens: the key stands after the # and never reaches a server's log. Nothing happens before the press, so a mail program that opens links by itself confirms nothing.
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import Letter from '../../components/Letter.astro';
+import { letter } from '../../data/letter.js';
+import { langPaths } from '../../lib/content.js';
+import { credit } from '../../data/pictures.js';
+export const getStaticPaths = () => langPaths(Object.keys(letter));
+const { lang } = Astro.props, t = letter[lang];
+---
+<Base lang={lang} path="letter/" title={t.title} desc={`${t.line} ${t.note}`} alts={Object.keys(letter)}>
+  <section class="plain"><header class="hero slim" style={`--c:${credit('scribe').c}`}><div class="cam"><Photo name="scribe" alt="" eager /></div><div class="say"><h1 id="okh" data-ok={t.okTitle}>{t.title}</h1><p class="dek" id="okl" data-ok={t.okLine}>{t.line}</p><p class="acts" id="okp" hidden><button class="btn go" id="oky" data-done={t.okDone} data-fail={t.okFail}>{t.okBtn}</button></p></div></header>
+  <div class="body one"><div class="text"><Letter lang={lang} class="page" /></div></div></section>
+</Base>

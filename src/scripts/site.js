@@ -101,6 +101,8 @@ function bar() {
 }
 // The bar at the bottom: on the community's writing page the light moves from "Community" to "Write".
 function dock(path) { const d = $$('.dock a'); if (d.length < 5 || !path.startsWith('community/')) return; const look = () => { const w = location.hash.startsWith('#/new'); [[2, w], [4, !w]].forEach(([i, on]) => (on ? d[i].setAttribute('aria-current', 'page') : d[i].removeAttribute('aria-current'))); }; addEventListener('hashchange', look); look(); }
+// The letter's form and page (src/scripts/letter.js) load their code with the first press.
+function mailme(path) { $$('.mailme').forEach((f) => f.addEventListener('submit', (e) => { e.preventDefault(); import('./letter.js').then((m) => m.ask(f)); })); if (path === 'letter/' && location.hash) import('./letter.js').then((m) => m.confirm()); }
 export function init() {
   const b = document.body, { lang, api = '', path = '' } = b.dataset;
   $$('[data-open]').forEach((x) => (x.onclick = () => $('#' + x.dataset.open).showModal())); $$('dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('a')) d.close(); }));
@@ -109,7 +111,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); opening(); player(); quiz(); search(lang); account(path); bar(); dock(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
+  stage(); halls(); opening(); player(); quiz(); search(lang); account(path); bar(); dock(path); mailme(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
   const sl = $('#sloc'); if (sl) { const m = JSON.parse(sl.textContent), k = store.get('lang') || wanted((x) => m[x]); if (k && m[k] && k !== 'en') { const v = m[k]; document.documentElement.lang = k; document.documentElement.dir = v[7]; $$('[data-l]').forEach((e) => { e.textContent = v[e.dataset.l]; if (e.dataset.h) e.href = v[e.dataset.h]; }); $$('[data-k]').forEach((e) => { e.textContent = v[10][e.dataset.k]; }); document.title = `${v[0]} · AFLAAK`;
     // The menus around it come from a page in the reader's language.
     fetch(`/${k}/lost/`).then((r) => r.text()).then((x) => { const d = new DOMParser().parseFromString(x, 'text/html'); document.documentElement.dataset.script = d.documentElement.dataset.script; for (const q of ['header nav', '.brand', '#acc span', '.lang span', '.fnav nav', '.sign', '.scene .sub', '.scene .btn', '.dock']) { const a = $(q), b = d.querySelector(q); if (a && b && !(q === '#acc span' && a.textContent !== 'Sign in')) { a.innerHTML = b.innerHTML; if (b.href) a.href = b.href; } } }).catch(() => {}); } }
