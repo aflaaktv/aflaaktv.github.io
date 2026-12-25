@@ -3,7 +3,8 @@ import '../styles/site.css';
 import { langs, byCode, href, site, subscribe, channel, patreon } from '../data/langs.js';
 import { ui } from '../data/ui.js';
 import { guess } from '../data/guess.js';
-import { full, readLangs, abs, articles } from '../lib/content.js';
+import { full, abs, articles } from '../lib/content.js';
+import { brief } from '../lib/brief.js';
 import { api } from '../config.js';
 import '../styles/account.css';
 import '../styles/dock.css';
@@ -23,7 +24,7 @@ const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code
 const to = path === '404/' || path === 'lost/' ? '' : path;
 const L = byCode[lang], u = ui[lang], home = path === '' && !noindex;
 const nav = [['films/', u.films], ['news/', u.news], ...(articles.length ? [['articles/', u.articles]] : []), ['sky/', u.sky], ['map/', u.map], ['guess/', guess[lang].title]];
-const own = full.includes(lang) ? lang : 'en', feed = readLangs.includes(lang) ? lang : 'en', club = community.open || path.startsWith('community/') ? say(lang) : null, cap = (s) => s[0].toUpperCase() + s.slice(1);
+const own = full.includes(lang) ? lang : 'en', club = community.open || path.startsWith('community/') ? say(lang) : null, cap = (s) => s[0].toUpperCase() + s.slice(1);
 // The bar at the bottom of phones: the places a thumb wants, on every page.
 const club2 = club && (u.community ?? club.community), dock = club && [['', u.home, 'M4 11.500 12 4.500l8 7V20h-5.500v-5h-5v5H4z'], ['films/', u.films, 'M4 5.500h16v13H4zM10 9v6l5-3z'], [`${href(lang, 'community/')}#/new`, u.toWrite, 'M4.500 19.500l1-4.200L16 4.800l3.200 3.200L8.700 18.500zM13.700 7.100l3.200 3.200'], ['map/', u.map, 'M12 21c4.300-4.700 6.500-8.200 6.500-11.200a6.500 6.500 0 0 0-13 0C5.500 12.800 7.700 16.300 12 21zM12 7.300a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z'], [href(lang, 'community/'), club2, 'M8.700 5.200a3.300 3.300 0 1 0 0 6.600 3.300 3.300 0 0 0 0-6.600zM2.500 19.500c.4-3.500 2.900-5.200 6.200-5.200s5.800 1.700 6.200 5.200M15.500 5.700a3 3 0 0 1 0 5.700M17.300 14.700c2.400.5 3.900 2.100 4.200 4.800']].map(([p, t, d], i) => ({ t, d, i, to: p.startsWith('/') ? p : href(lang, p), on: i === 0 ? path === '' : i === 4 ? path.startsWith('community/') : i !== 2 && path.startsWith(p) }));
 const about = { en: ['How we work', 'Privacy', 'Picture credits'], ar: ['كيف نعمل', 'الخصوصية', 'حقوق الصور'] };
@@ -38,19 +39,19 @@ const canon = abs(lang, to);
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{pageTitle}</title>
-  <meta name="description" content={desc.slice(0, 300)} />
+  <meta name="description" content={brief(desc, lang)} />
   {noindex ? <meta name="robots" content="noindex" /> : <><meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" /><link rel="canonical" href={canon} /></>}
   {(fonts[L.script] ?? []).map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
   {!noindex && seo.map((c) => <link rel="alternate" hreflang={c === 'fil' ? 'fil' : c} href={abs(c, to)} />)}
   {!noindex && <link rel="alternate" hreflang="x-default" href={abs(seo.includes('en') ? 'en' : seo[0], to)} />}
   <meta property="og:site_name" content="AFLAAK" /><meta property="og:type" content={type} />
-  <meta property="og:title" content={title} /><meta property="og:description" content={desc.slice(0, 200)} />
+  <meta property="og:title" content={title} /><meta property="og:description" content={brief(desc, lang)} />
   <meta property="og:url" content={canon} /><meta property="og:image" content={image} /><meta property="og:locale" content={lang.replace('-', '_')} />
   {published && <meta property="article:published_time" content={published} />}{modified && <meta property="article:modified_time" content={modified} />}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="color-scheme" content="light dark" /><meta name="theme-color" content="#0c0a09" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="apple-touch-icon" href="/media/logo.png" /><link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="alternate" type="application/rss+xml" title="AFLAAK" href={`/rss-${feed}.xml`} />
+  <link rel="alternate" type="application/rss+xml" title="AFLAAK" href={`/rss-${lang}.xml`} />
   <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
   <script type="speculationrules" set:html={JSON.stringify({ prerender: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/s/*' } }] }, eagerness: 'moderate' }] })} />
   {(() => { const first = home && lang === 'en' ? early.home : path === '404/' ? early.lost : path === 'lost/' ? early.found : path === 'community/' && lang === 'en' ? early.back : null; return first && <script is:inline set:html={first} />; })()}
@@ -72,7 +73,7 @@ const canon = abs(lang, to);
   <main id="main"><slot /></main>
   <footer>
     <section class="scene"><Photo name="milky" alt="" /><div><p class="sign">{u.motto}</p><p class="sub">{u.proof}</p><p class="acts"><a class="btn go" href={subscribe}>{u.subscribe}</a></p></div></section>
-    <div class="fnav"><nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}<a href={href(own, 'evidence/')} hreflang={own} lang={own}>{ui[own].evidence}</a><a href={href(own, 'about/')} hreflang={own} lang={own}>{about[own][0]}</a><a href={href(own, 'credits/')} hreflang={own} lang={own}>{about[own][2]}</a><a href={href(own, 'privacy/')} hreflang={own} lang={own}>{about[own][1]}</a>{club && <><a href={href(lang, 'community/')}>{club2}</a><a href={href(own, 'community/rules/')} hreflang={own} lang={own}>{cap(say(own).rules)}</a><a href={href(own, 'community/terms/')} hreflang={own} lang={own}>{cap(say(own).terms)}</a></>}<a href={href(lang, 'write/')}>{write[lang].title}</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={patreon}>Patreon</a><a href={`/rss-${feed}.xml`}>RSS</a></nav>
+    <div class="fnav"><nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}<a href={href(own, 'evidence/')} hreflang={own} lang={own}>{ui[own].evidence}</a><a href={href(own, 'about/')} hreflang={own} lang={own}>{about[own][0]}</a><a href={href(own, 'credits/')} hreflang={own} lang={own}>{about[own][2]}</a><a href={href(own, 'privacy/')} hreflang={own} lang={own}>{about[own][1]}</a>{club && <><a href={href(lang, 'community/')}>{club2}</a><a href={href(own, 'community/rules/')} hreflang={own} lang={own}>{cap(say(own).rules)}</a><a href={href(own, 'community/terms/')} hreflang={own} lang={own}>{cap(say(own).terms)}</a></>}<a href={href(lang, 'write/')}>{write[lang].title}</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={patreon}>Patreon</a><a href={`/rss-${lang}.xml`}>RSS</a></nav>
     <nav class="flangs" aria-label={u.language}>{langs.map((l) => <a href={abs(alts.includes(l.code) ? l.code : l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</nav>
     </div>
   </footer>

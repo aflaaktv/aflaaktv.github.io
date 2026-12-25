@@ -65,7 +65,7 @@ function visits(api, lang, path) {
   addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && send()); addEventListener('pagehide', send);
 }
 function quiz() {
-  const c = $('.quiz .q'); if (!c) return; const T = JSON.parse(c.dataset.t), LV = JSON.parse(c.dataset.lv), all = JSON.parse($('#claims').textContent).sort(() => Math.random() - 0.5); let i = 0, ok = 0, seen = 0;
+  const c = $('.quiz .q'); if (!c) return; const T = JSON.parse(c.dataset.t), LV = JSON.parse(c.dataset.lv), claims = JSON.parse($('#claims').textContent), all = [claims[0], ...claims.slice(1).sort(() => Math.random() - 0.5)]; let i = 0, ok = 0, seen = 0;
   const q = $('.claim', c), o = $$('.opts button', c), a = $('.ans', c), s = $('.score', c), right = (n) => (n >= 3 ? 0 : n === 2 ? 1 : 2);
   const next = () => { q.textContent = all[i % all.length].c; a.hidden = true; o.forEach((b) => { b.disabled = false; b.className = ''; }); };
   o.forEach((b) => (b.onclick = () => { const x = all[i % all.length], r = right(x.n), g = +b.dataset.a; seen++; if (g === r) ok++; o.forEach((k, j) => { k.disabled = true; k.className = j === r ? 'yes' : j === g ? 'no' : ''; }); a.innerHTML = `<p><b>${T.r[g === r ? 0 : 1]} ${esc(LV[x.n])}.</b> ${esc(x.w)} <a href="${x.u}">${esc(x.t)}</a></p><button class="nextq">${T.n}</button>`; a.hidden = false; $('.nextq', a).onclick = () => { i++; next(); }; s.textContent = `${T.s}: ${ok} / ${seen}`; }));

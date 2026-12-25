@@ -10,6 +10,6 @@ const T = { en: { a: ['The evidence backs it', 'Still disputed', 'Legend'], n: '
 const all = videos.flatMap((v) => v[lang].claims.map(([c, n, w]) => ({ c, n, w, t: v[lang].title, u: href(lang, `films/${v.slug}/`), p: hero[v.slug] })));
 ---
 <section class="quiz"><div class="qpic"><Photo name="sphinxnight" alt="" /></div>
-  <div class="card q" data-t={JSON.stringify(T)} data-lv={JSON.stringify([0, 1, 2, 3, 4].map((n) => u[`lv${n}`]))}><H>{u.quiz}</H><p class="claim"></p><div class="opts">{T.a.map((a, i) => <button data-a={i}>{a}</button>)}</div><div class="ans" aria-live="polite" hidden></div><p class="score"></p></div>
+  <div class="card q" data-t={JSON.stringify(T)} data-lv={JSON.stringify([0, 1, 2, 3, 4].map((n) => u[`lv${n}`]))}><H>{u.quiz}</H><p class="claim">{all[0]?.c}</p><div class="opts">{T.a.map((a, i) => <button data-a={i}>{a}</button>)}</div><div class="ans" aria-live="polite" hidden></div><p class="score"></p></div>
   <script type="application/json" id="claims" set:html={JSON.stringify(all).replace(/</g, '\\u003c')} />
 </section>

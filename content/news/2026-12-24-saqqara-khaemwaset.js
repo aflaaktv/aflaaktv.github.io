@@ -1,5 +1,5 @@
 export default {
-  slug: 'saqqara-khaemwaset-sarcophagi', date: '2026-12-24', updated: '2026-12-25', event: '2026-12-21', topic: 'egypt', year: -1250, place: [29.84, 31.22],
+  slug: 'saqqara-khaemwaset-sarcophagi', films: ['pyramids', 'king-tut'], date: '2026-12-24', updated: '2026-12-25', event: '2026-12-21', topic: 'egypt', year: -1250, place: [29.84, 31.22],
   shape: '30,8,1 70,8,1 70,40,0 30,40,0 40,40,1 60,40,1 60,56,0 40,56,0 6,60,2 46,60,2 46,80,2 6,80,2 54,60,2 94,60,2 94,80,2 54,80,2 26,70,3 74,70,3|0-4 1-5 4-7 5-6 7-6 8-9 9-10 10-11 11-8 12-13 13-14 14-15 15-12',
   en: {
     title: 'Three granite sarcophagi at Saqqara carry the names of a queen and a prince of Ramses II',

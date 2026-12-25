@@ -4,6 +4,7 @@ import Photo from '../../../components/Photo.astro';
 import Fig from '../../../components/Fig.astro';
 import Level from '../../../components/Level.astro';
 import Card from '../../../components/Card.astro';
+import News from '../../../components/News.astro';
 import Sources from '../../../components/Sources.astro';
 import Share from '../../../components/Share.astro';
 import Views from '../../../components/Views.astro';
@@ -15,7 +16,7 @@ import Suggest from '../../../components/Suggest.astro';
 import Comments from '../../../components/Comments.astro';
 import { pathOf } from '../../../data/paths.js';
 import { ui, year, date, fill, num, ago, moment, locale } from '../../../data/ui.js';
-import { videos, text, langPaths, abs, thumb, watch, yearsAgo, topicName, opened, posted, tongues } from '../../../lib/content.js';
+import { newsOf, videos, text, langPaths, abs, thumb, watch, yearsAgo, topicName, opened, posted, tongues } from '../../../lib/content.js';
 import { href, langs, site, subscribe } from '../../../data/langs.js';
 import { render } from '../../../lib/markup.js';
 import { art, readIn } from '../../../data/art.js';
@@ -59,6 +60,7 @@ const pic = hero[slug], pc = credit(pic), figs = inside[slug] ?? [];
         {page && <Byline lang={lang} written={written} updated={updated} />}
         {page ? <div class="prose">{page.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([n]) => <Fig name={n} lang={lang} />)}<Fragment set:html={h} /></>)}</div> : <div class="prose">{t.paras.map((p) => <p>{p}</p>)}<p class="note">{readIn[lang]} <Tongues codes={tongues(v)} path={path} /></p></div>}
         <Talk lang={lang} slug={slug} />
+        {newsOf(v).length > 0 && <section class="pair"><h2>{u.news}</h2><News list={newsOf(v)} lang={lang} lead={false} /></section>}
         <Share lang={lang} url={url} title={t.title} />
         <section id="sources"><h2>{u.sources}</h2><Sources sources={v.sources} lang={lang} more={page ? v.more : []} />{T && <Fixes lang={lang} fixes={v.fixes} />}{T && <p class="note">{T.eds} {T.wrong} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p>}<p class="note">{T && `${T.pic}: ${caption(pic, lang).replace(/\.$/, '')}. `}{pc.by}, {pc.licUrl ? <a href={pc.licUrl} rel="license noopener">{pc.lic}</a> : pc.lic}, <a href={pc.src} rel="noopener">Wikimedia Commons</a></p></section>
         <Suggest lang={lang} />

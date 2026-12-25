@@ -10,7 +10,7 @@ function tile(p, word, old) {
   const said = p.tr?.text ?? p, f = first(p), img = f && h('img', { class: 'ph', src: f.thumb ?? f.src, alt: f.alt ?? '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' }); if (img) img.onerror = () => img.remove();
   const n = h('span', {}), eye = h('i', { class: 'n1' }, icon('eye'), n), show = (v) => { eye.hidden = !(v > 0); n.textContent = nf(v || 0); }; show(p.views);
   const text = h('span', { class: 'over' }, h('strong', { dir: 'auto', lang: p.tr?.lang }, cut(said.title || said.body || '')),
-    h('span', { class: 'who1' }, face(p.author), h('bdi', {}, p.author?.name ?? 'AFLAAK'), h('i', {}, time(p.created_at)), p.replies > 0 && h('i', { class: 'n1', 'aria-label': `${word}: ${nf(p.replies)}` }, icon('talk'), nf(p.replies)), eye));
+    h('span', { class: 'who1' }, face(p.author), h('bdi', {}, p.author?.name ?? 'AFLAAK'), ' ', h('i', {}, time(p.created_at)), ' ', p.replies > 0 && h('i', { class: 'n1', 'aria-label': `${word}: ${nf(p.replies)}` }, icon('talk'), nf(p.replies)), eye));
   // The same post in the same place keeps its picture; only what is written on it is renewed.
   if (old) { old.querySelector('.over').replaceWith(text); sight(old, p.id, show); return old; }
   const el = h('a', { class: `tile t-${p.topic}`, href: pageOf(p.id) ?? `${base()}#/p/${+p.id}` }, img, text);

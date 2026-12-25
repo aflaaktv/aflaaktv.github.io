@@ -60,5 +60,9 @@ export const abs = (lang, path) => site + href(lang, path);
 export const thumb = (v, q = 'maxresdefault') => `https://i.ytimg.com/vi/${v.id}/${v.kind === 'film' ? q : 'hq720'}.jpg`;
 export const watch = (v, at) => (v.kind === 'film' ? `https://www.youtube.com/watch?v=${v.id}${at ? `&t=${at}s` : ''}` : `https://www.youtube.com/shorts/${v.id}`);
 export const langPaths = (list = langs.map((l) => l.code)) => list.map((c) => ({ params: { lang: c === 'en' ? undefined : c }, props: { lang: c } }));
+// A discovery and the films that go with it: the ones its file names in `films`, else the nearest of the same subject. A film page shows the same pairs from the other side.
+const near = (list, x) => list.filter((y) => y !== x && y.topic === x.topic).slice(0, 2);
+export const filmsOf = (n) => { const own = (n.films ?? []).map((s) => videos.find((v) => v.slug === s)).filter(Boolean); return own.length ? own : near(videos, n).slice(0, 1); };
+export const newsOf = (v) => { const own = news.filter((n) => n.films?.includes(v.slug)); return (own.length ? own : near(news, v)).slice(0, 3); };
 export const levelKey = (n) => `lv${n}`;
 export const topicName = (lang, t) => ui[lang][t];

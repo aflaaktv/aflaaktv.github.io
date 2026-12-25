@@ -152,6 +152,8 @@ body:has(.mapapp) .hint{bottom:auto;top:92px}
 
 /* film and story pages */
 .hero{position:relative;height:min(100svh,1050px);min-height:600px;background:var(--deep);color:#fff;overflow:hidden}.hero .say{padding-bottom:clamp(30px,4vw,64px)}.hero .say h1{font-size:calc(var(--k)*clamp(48px,7.200vw,122px));max-width:12em}.hero .sub{color:#efe7dd;font-size:16px;margin:0 0 0 6px}
+/* a discovery and its films, a film and its discoveries */
+.pair{margin-top:56px}.pair h2{margin-bottom:.55em}.pair .wall{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}.pair .stories.even{grid-template-columns:minmax(0,1fr);row-gap:0}.pair .stories.even li{border-top:1px solid var(--rule)}.pair .stories.even a{grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:20px;padding:18px 0}
 /* the player under the opening picture */
 .tv{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:24px clamp(28px,4vw,64px);padding:clamp(28px,4vw,56px) var(--pad);background:var(--black);color:#fff}
 .tvbox{position:relative;flex:1 1 560px;max-width:860px;min-width:0;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#000}.tv.short .tvbox{flex:0 1 330px;min-width:0;width:min(78vw,330px);aspect-ratio:9/16}
