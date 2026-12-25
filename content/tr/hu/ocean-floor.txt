@@ -1,0 +1,56 @@
+# 8ee706e146
+T Mi rejlik a feltérképezetlen óceánfenéken?
+D A tengerfenék több mint kétharmadát soha nem mérték fel részletesen. Amit pedig a saját szemünkkel láttunk belőle, elférne egy kisebb amerikai államban.
+C A tengerfenék 71%-a még feltérképezetlen | A Seabed 2030 szerint 2026 áprilisában 28,7% volt a feltérképezett rész.
+C A mélytengeri fenéknek körülbelül 0,001%-át láttuk | A feljegyzett merüléseken alapuló becslés. Egyes merüléseket soha nem hoztak nyilvánosságra.
+C A tengerfenék gumói oxigént termelnek a sötétben | A műszerek emelkedést mértek. Későbbi tanulmányok vitatják az okát, a folyóirat pedig vizsgálja a tanulmánnyal kapcsolatos aggályokat.
+C Egy 1979-es bányászati próba nyoma máig látszik a tengerfenéken | A kutatók 2023-ban visszatértek, és nagyjából 4700 méteres mélységben megtalálták a nyomokat.
+F A Bell és munkatársai tanulmányára mutató hivatkozás a sajtóközleményhez vezetett. Most már magához a tanulmányhoz vezet.
+===
+Gyakran halljuk, hogy a Holdat jobban feltérképezték, mint a tengerfeneket. Egy pontos értelemben ez igaz. A fény és a radar áthalad az űrön, a tengervízben viszont legjobb esetben is néhány tíz méteren belül elhal [mayer]. A mélység feltérképezéséhez egy hajónak át kell haladnia fölötte, és hangot kell leküldenie. Ez a cikk lépcsőnként ereszkedik lefelé: mit mértek meg, mit becsülnek, mit láttak, és mit nem döntött még el senki.
+
+## Lerajzolni egy láthatatlan feneket
+
+Egy korszerű kutatóhajó legyező alakban hangsugarakat bocsát ki, és megméri minden visszhang idejét [noaamap]. Minél mélyebb a víz, annál szélesebb foltot fed le egy sugár. Ezért a világ térképeit összegyűjtő projekt, a Seabed 2030 a mélységgel egyre kevesebb részletet kér: a sekélyebb vizekben 100 méter, a legmélyebb árkokban 800 méter széles négyzeteket [mayer]. Egy négyzet akkor számít feltérképezettnek, ha egyetlen mélységmérés esik bele.
+
+E mérce szerint 2026 áprilisában a világ tengerfenekének 28,7 százaléka volt feltérképezve, egy olyan év után, amely csaknem ötmillió négyzetkilométert tett hozzá [iho]. Marad 71,3 százalék. A feltérképezett rész körülbelül 104 millió négyzetkilométer, több mint az összes szárazföld területének kétharmada [iho].
+
+A többi lassú munka. 2018-ban a projekt mögött álló tudósok úgy becsülték, hogy egyetlen hajónak körülbelül 350 évre volna szüksége a 200 méternél mélyebb vizek befejezéséhez, és további mintegy 620-ra a sekély tengerekhez [mayer]. Ezért egyszerre sok hajóra számítanak, meg olyan mérésekre, amelyek cégeknél és hivataloknál már megvannak, de soha nem osztották meg őket.
+
+## Amit a műholdak megéreznek
+
+A feltérképezetlen nem jelent ismeretlent. Egy víz alatti hegynek többlettömege van. A gravitációja maga felé húzza a vizet, és egészen kicsit megemeli fölötte a tenger felszínét, a műholdak pedig meg tudják mérni ezt a dudort [swot]. A 2022 decemberében felbocsátott amerikai–francia SWOT műhold ezt olyan jól csinálja, hogy egyévnyi adata több részletet mutat, mint harminc évnyi régebbi mérés [yu]. Az ismert fenékhegyek száma 44 000-ről 100 000-re nőhet [swot].
+
+Ez azonban még mindig elmosódott kép, nagyjából nyolc kilométeres felbontással [yu]. Hogy mit jelent az elmosódott, azt az eltűnt MH370-es utasszállító keresése mutatja meg. A hajók 2014 és 2016 között az Indiai-óceán mintegy 279 000 négyzetkilométerét térképezték fel. A terület korábbi térképein egyetlen pont több mint öt négyzetkilométert képviselt. A hajók futballpálya méretű alakzatokat is ki tudtak venni. Feltérképeztek egy víz alatti hegyoldalt, amely több mint öt kilométert zuhan, és több mint 150 fenékhegyet és kisebb dombot [mh370].
+
+A hiányok embereknek is árthatnak. 2005-ben a San Francisco nevű amerikai tengeralattjáró nekiütközött egy fenékhegynek, amely nem szerepelt a térképein [noaamap].
+
+## A feltérképezett nem látott
+
+A térkép egy hely alakját adja meg, nem azt, ami ott él. Ahhoz valakinek oda kell néznie, kamerával vagy egy ablakon át. 2025-ben a Katy Croff Bell vezette csapat 43 681 feljegyzést gyűjtött össze az 1958 óta végzett mélytengeri merülésekről. Együtt legfeljebb 3823 négyzetkilométert fednek le, a mélytengeri fenék körülbelül 0,001 százalékát [bell]. A szerzők ezt Rhode Islandhez hasonlítják, az Egyesült Államok legkisebb államához.
+
+A minta ráadásul egyoldalú. A merülések 97 százalékát öt ország végezte, és a kanyonokat meg a lejtőket sokkal gyakrabban keresték fel, mint a széles síkságokat [bell]. Egyes cégek és kormányok nem beszélnek a merüléseikről, tehát a valódi szám nagyobb. Még ha tízszer akkora volna is, akkor is csak körülbelül 0,01 százalék lenne [bellnews].
+
+Egyetlen pillantás megváltoztathat egy tudományt. 1977 februárjában geológusok kamerát eresztettek le körülbelül 2500 méterre a Galápagos-szigetek közelében, hogy meleg forrásokat keressenek. Biológus nem volt a fedélzeten, mert senki sem gondolta, hogy szükség lesz rá. Megtalálták a forrásokat, körülöttük pedig kagylókat, rákokat és csőférgeket, amelyek a víz kémiájából élnek, nem a napfényből [whoi].
+
+## A fémes kövek síksága
+
+Hawaii és Mexikó között fekszik a Clarion–Clipperton-zóna, mintegy hatmillió négyzetkilométernyi mélytengeri síkság, amelynek jó részét sötét, fémben gazdag kőzetrögök, úgynevezett gumók borítják. Cégek bányászni akarják őket. Azok a biológusok, akik 2023-ban összerakták az adatokat, 5578 állatfajt számoltak össze a zónából, és úgy becsülték, hogy 88–92 százalékuknak még nincs tudományos neve [rabone].
+
+Egy keveset tudunk arról, mit hagyna maga után a bányászat. 1979-ben egy próbagép végighajtott a síkságon, nagyjából 4700 méteres mélységben. A tudósok 2023-ban visszatértek. A nyomok még mindig ott voltak. Az iszapban élő kis állatok nagyrészt visszatelepültek, és néhány nagyobb egysejtű is beköltözött. A nagyobb, egy helyben rögzülve élő állatok azonban még mindig nagyon ritkák voltak [track].
+
+## Az oxigénrejtély
+
+2024-ben egy csapat furcsaságról számolt be ugyanebből a zónából. A fenékre helyezett zárt kamrákban, teljes sötétségben az oxigénnek lassan fogynia kellene, ahogy az állatok és a mikrobák felhasználják. Ehelyett emelkedett, egyes kamrákban két napon belül a szokásos szint több mint háromszorosára. A szerzők legfeljebb 0,95 voltot mértek a gumók felszínének pontjai között, és azt vetették fel, hogy a kövek elemként működhetnek, és bonthatják a tengervizet [dark].
+
+Az állítás vitatott. A tengervíz ilyen bontásához körülbelül 1,6 volt kell, ahogy maguk a szerzők is mondják [dark]. 2025 decemberében bírálók egy csoportja azzal érvelt, hogy a kamrákban rekedt levegő megmagyarázhatja az emelkedést, és megjegyezte, hogy senki sem mérte meg a hidrogént, amelynek az oxigénnel együtt kellene megjelennie [downes]. 2026-ban egy másik tanulmány nem talált kapcsolatot a gumók és az oxigén között, amely gumók nélküli kamrákban is emelkedett [webber]. 2026 áprilisa óta pedig az első tanulmány mellett ott áll a folyóirat megjegyzése: a szerkesztők vizsgálják a vele kapcsolatos aggályokat, és ha végeztek, többet mondanak [dark].
+
+A vita mindkét oldalán pénz áll. Az első tanulmány fő finanszírozója a The Metals Company volt, amely bányászni akarja a gumókat [dark]. A bírálók közül többen neki dolgoznak, ahogy ezt maguk is jelzik [downes] [webber]. A 2026-os tanulmány lektorai sem értettek egyet egymással: szeptemberig ketten jóváhagyták, egynek fenntartásai voltak, ketten pedig nem hagyták jóvá [webber]. A műszerek emelkedést mértek. Hogy a tengerfenék termelte-e ezt az oxigént, az nyitott kérdés.
+
+## Ki dönt
+
+A mélytengeri síkság minden ország vizein kívül fekszik, ezért szabályait a Nemzetközi Tengerfenék-hatóság hozza. 2026 júliusában a tanácsa ismét úgy zárt le egy ülésszakot, hogy nem fogadta el a bányászat szabályait, a következő tárgyalásokat pedig 2027 márciusára tűzte ki [isa].
+
+Mi, többiek jobban függünk a tengerfenéktől, mint gondolnánk. A rajta fekvő kábelek továbbítják az országok között áramló adatok több mint 99 százalékát, és évente 150–200 alkalommal sérülnek meg, többnyire halászeszközök és horgonyok miatt [itu]. A cunamiriasztáshoz és az éghajlatkutatáshoz is szükség van az alakjára [noaamap].
+
+Biztosan csak keveset mondhatunk. Az óceánfenéknek valamivel több mint a negyedét mértük meg, és szinte semmit sem néztünk meg belőle. Nehéz megítélni, mit ér egy hely, amelyet még senki sem rajzolt le.

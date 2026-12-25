@@ -1,0 +1,56 @@
+# 8ee706e146
+T Che cosa c'è sul fondale oceanico non mappato?
+D Più di due terzi del fondale marino non sono mai stati misurati in dettaglio. Quello che ne abbiamo visto con i nostri occhi starebbe in un piccolo Stato americano.
+C Il 71% del fondale marino non è ancora mappato | Seabed 2030 ha indicato la quota mappata al 28,7% nell'aprile 2026.
+C Abbiamo visto circa lo 0,001% del fondale profondo | È una stima basata sulle immersioni registrate. Alcune immersioni non sono mai state rese pubbliche.
+C I noduli del fondale producono ossigeno al buio | Gli strumenti hanno registrato un aumento. Lavori successivi ne contestano la causa e la rivista sta valutando le riserve sullo studio.
+C Una prova di estrazione del 1979 si vede ancora sul fondale | Gli scienziati sono tornati nel 2023 e hanno trovato i solchi a circa 4.700 metri.
+F Il link allo studio di Bell e colleghi portava al comunicato stampa. Ora porta allo studio stesso.
+===
+Si sente spesso dire che la Luna è mappata meglio del fondo del mare. In un senso preciso è vero. La luce e il radar attraversano lo spazio vuoto, ma nell'acqua di mare svaniscono al massimo entro alcune decine di metri [mayer]. Per cartografare gli abissi una nave deve passarci sopra e inviare suoni verso il basso. Questo articolo scende per gradini: che cosa è stato misurato, che cosa è stimato, che cosa è stato visto e che cosa nessuno ha ancora chiarito.
+
+## Disegnare un fondale che non si vede
+
+Una moderna nave da rilevamento emette un ventaglio di fasci sonori e misura il tempo di ogni eco [noaamap]. Più l'acqua è profonda, più larga è la zona coperta da un fascio. Per questo Seabed 2030, il progetto che raccoglie le carte di tutto il mondo, chiede meno dettaglio man mano che la profondità aumenta: quadrati larghi 100 metri nelle acque meno profonde e 800 metri nelle fosse più profonde [mayer]. Un quadrato conta come mappato appena vi cade un singolo scandaglio.
+
+Secondo questo criterio nell'aprile 2026 era mappato il 28,7 per cento del fondale marino mondiale, dopo un anno che aveva aggiunto quasi cinque milioni di chilometri quadrati [iho]. Resta il 71,3 per cento. La parte mappata è di circa 104 milioni di chilometri quadrati, più di due terzi della superficie di tutte le terre emerse [iho].
+
+Il resto è un lavoro lento. Nel 2018 gli scienziati del progetto stimarono che a una sola nave servirebbero circa 350 anni per completare le acque più profonde di 200 metri e altri 620 circa per i mari bassi [mayer]. Contano quindi su molte navi insieme e su scandagli che aziende ed enti possiedono già ma non hanno mai condiviso.
+
+## Che cosa possono sentire i satelliti
+
+Non mappato non significa sconosciuto. Una montagna sottomarina ha una massa in più. La sua gravità attira l'acqua e solleva di pochissimo la superficie del mare sopra di sé, e i satelliti possono misurare quel rigonfiamento [swot]. Il satellite americano e francese SWOT, lanciato nel dicembre 2022, lo fa così bene che un anno dei suoi dati mostra più dettagli di trent'anni di misure precedenti [yu]. Il numero di montagne sottomarine conosciute potrebbe salire da 44.000 a 100.000 [swot].
+
+Rimane un'immagine sfocata, con una risoluzione di circa otto chilometri [yu]. Che cosa significhi sfocata lo mostra la ricerca dell'aereo di linea scomparso MH370. Tra il 2014 e il 2016 le navi cartografarono circa 279.000 chilometri quadrati dell'Oceano Indiano. Sulle carte precedenti della zona un solo punto rappresentava più di cinque chilometri quadrati. Le navi riuscivano a distinguere forme grandi come un campo da calcio. Cartografarono il fianco di una montagna sottomarina che scende per più di cinque chilometri e oltre 150 montagne sottomarine e colline più piccole [mh370].
+
+Le lacune possono fare del male alle persone. Nel 2005 il sottomarino americano San Francisco urtò una montagna sottomarina che non era sulle sue carte [noaamap].
+
+## Mappato non vuol dire visto
+
+Una carta dà la forma di un luogo, non ciò che ci vive. Per quello qualcuno deve guardare, con una telecamera o da un oblò. Nel 2025 una squadra guidata da Katy Croff Bell ha raccolto 43.681 registrazioni di immersioni profonde effettuate dal 1958. Insieme coprono al massimo 3.823 chilometri quadrati, circa lo 0,001 per cento del fondale profondo [bell]. Gli autori fanno il paragone con il Rhode Island, lo Stato più piccolo degli Stati Uniti.
+
+Il campione è anche sbilanciato. Cinque Paesi hanno effettuato il 97 per cento delle immersioni, e canyon e pendii sono stati visitati molto più spesso delle grandi pianure [bell]. Alcune aziende e alcuni governi tengono per sé le proprie immersioni, quindi il numero reale è più alto. Anche se fosse dieci volte più alto, sarebbe comunque solo circa lo 0,01 per cento [bellnews].
+
+Uno sguardo può cambiare una scienza. Nel febbraio 1977 alcuni geologi calarono una fotocamera a circa 2.500 metri vicino alle isole Galápagos per cercare sorgenti calde. A bordo non c'era nessun biologo, perché nessuno immaginava che ne sarebbe servito uno. Trovarono le sorgenti e, intorno, vongole, cozze, granchi e vermi tubicoli che vivono della chimica dell'acqua e non della luce del sole [whoi].
+
+## La pianura delle pietre metalliche
+
+Tra le Hawaii e il Messico si trova la zona Clarion-Clipperton, circa sei milioni di chilometri quadrati di pianura abissale, in buona parte cosparsa di grumi scuri di roccia ricca di metalli chiamati noduli. Alcune aziende vogliono estrarli. I biologi che nel 2023 hanno messo insieme i dati hanno contato 5.578 specie di animali nella zona e hanno stimato che tra l'88 e il 92 per cento di esse non avesse ancora un nome scientifico [rabone].
+
+Sappiamo qualcosa di ciò che l'estrazione lascerebbe dietro di sé. Nel 1979 una macchina di prova attraversò la pianura a circa 4.700 metri di profondità. Gli scienziati sono tornati nel 2023. I solchi erano ancora lì. I piccoli animali del fango erano in gran parte tornati e si erano insediate alcune creature unicellulari più grandi. Gli animali più grandi che vivono fissati in un punto erano ancora molto rari [track].
+
+## L'enigma dell'ossigeno
+
+Nel 2024 una squadra ha riferito qualcosa di strano dalla stessa zona. In camere sigillate poste sul fondo, nel buio totale, l'ossigeno dovrebbe calare lentamente man mano che animali e microbi lo consumano. Invece è salito, in alcune camere fino a oltre tre volte il livello normale in due giorni. Gli autori hanno misurato fino a 0,95 volt tra punti della superficie dei noduli e hanno proposto che le pietre possano comportarsi come batterie e scindere l'acqua di mare [dark].
+
+L'affermazione è contestata. Per scindere così l'acqua di mare servono circa 1,6 volt, come dicono gli stessi autori [dark]. Nel dicembre 2025 un gruppo di critici ha sostenuto che l'aria intrappolata nelle camere potrebbe spiegare l'aumento e ha osservato che nessuno aveva misurato l'idrogeno che dovrebbe comparire insieme all'ossigeno [downes]. Nel 2026 un altro lavoro non ha trovato alcun legame tra i noduli e l'ossigeno, che saliva anche nelle camere senza noduli [webber]. E dall'aprile 2026 il primo studio porta una nota della sua rivista: i redattori stanno valutando le riserve su di esso e diranno di più quando avranno finito [dark].
+
+I soldi stanno da entrambe le parti di questa disputa. The Metals Company, che vuole estrarre i noduli, è stata il principale finanziatore del primo studio [dark]. Diversi critici lavorano per lei, come dichiarano essi stessi [downes] [webber]. Nemmeno i revisori del lavoro del 2026 erano d'accordo tra loro: a settembre due lo avevano approvato, uno aveva riserve e due non lo avevano approvato [webber]. Gli strumenti hanno registrato un aumento. Se quell'ossigeno lo abbia prodotto il fondale è una domanda aperta.
+
+## Chi decide
+
+La pianura abissale si trova fuori dalle acque di qualsiasi Paese, perciò le sue regole le stabilisce l'Autorità internazionale dei fondali marini. Nel luglio 2026 il suo consiglio ha chiuso ancora una volta una sessione senza adottare le regole per l'estrazione e ha fissato i prossimi colloqui per marzo 2027 [isa].
+
+Tutti noi dipendiamo dal fondo del mare più di quanto ci accorgiamo. I cavi che vi sono posati trasportano oltre il 99 per cento dei dati che passano da un Paese all'altro e vengono danneggiati da 150 a 200 volte l'anno, soprattutto da attrezzi da pesca e ancore [itu]. Della sua forma hanno bisogno anche gli allarmi per gli tsunami e gli studi sul clima [noaamap].
+
+Quello che si può dire con sicurezza è poco. Abbiamo misurato poco più di un quarto del fondale oceanico e non ne abbiamo guardato quasi nulla. È difficile giudicare quanto valga un luogo che nessuno ha disegnato.

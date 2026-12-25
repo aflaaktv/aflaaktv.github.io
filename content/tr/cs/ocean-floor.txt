@@ -1,0 +1,56 @@
+# 8ee706e146
+T Co leží na nezmapovaném dně oceánu?
+D Více než dvě třetiny mořského dna nebyly nikdy podrobně změřeny. To, co jsme z něj viděli na vlastní oči, by se vešlo do malého amerického státu.
+C 71 % mořského dna stále není zmapováno | Podle projektu Seabed 2030 činil zmapovaný podíl v dubnu 2026 28,7 %.
+C Viděli jsme asi 0,001 % hlubokomořského dna | Je to odhad ze zaznamenaných ponorů. Některé ponory nebyly nikdy zveřejněny.
+C Konkrece na mořském dně vyrábějí kyslík ve tmě | Přístroje zaznamenaly vzestup. Pozdější práce zpochybňují příčinu a časopis posuzuje výhrady ke studii.
+C Zkouška těžby z roku 1979 je na mořském dně vidět dodnes | Vědci se vrátili v roce 2023 a našli stopy v hloubce asi 4 700 metrů.
+F Odkaz na studii Bellové a jejích kolegů vedl na tiskovou zprávu. Nyní vede na samotnou studii.
+===
+Často slýcháme, že Měsíc je zmapován lépe než mořské dno. V jednom přesném smyslu je to pravda. Světlo a radar procházejí prázdným prostorem, ale v mořské vodě slábnou přinejlepším během desítek metrů [mayer]. Aby se dala zmapovat hlubina, musí nad ní proplout loď a vyslat dolů zvuk. Tento článek sestupuje po stupních: co bylo změřeno, co je odhadnuto, co bylo spatřeno a co zatím nikdo nerozhodl.
+
+## Nakreslit dno, které není vidět
+
+Moderní průzkumná loď vysílá vějíř zvukových paprsků a měří čas každé ozvěny [noaamap]. Čím je voda hlubší, tím širší plochu jeden paprsek pokryje. Projekt Seabed 2030, který shromažďuje mapy z celého světa, proto s rostoucí hloubkou žádá méně podrobností: čtverce široké 100 metrů v mělčí vodě a 800 metrů v nejhlubších příkopech [mayer]. Čtverec se počítá za zmapovaný, jakmile do něj spadne jediné měření hloubky.
+
+Podle tohoto měřítka bylo v dubnu 2026 zmapováno 28,7 procenta světového mořského dna, po roce, který přidal téměř pět milionů čtverečních kilometrů [iho]. Zbývá 71,3 procenta. Zmapovaná část činí asi 104 milionů čtverečních kilometrů, více než dvě třetiny rozlohy veškeré souše [iho].
+
+Zbytek je pomalá práce. V roce 2018 vědci stojící za projektem odhadli, že jediná loď by k dokončení vod hlubších než 200 metrů potřebovala asi 350 let a dalších asi 620 let na mělká moře [mayer]. Počítají proto s mnoha loděmi najednou a s měřeními, která už firmy a úřady mají, ale nikdy je nesdílely.
+
+## Co cítí družice
+
+Nezmapované neznamená neznámé. Podmořská hora má hmotnost navíc. Její přitažlivost k ní táhne vodu a nepatrně nad ní zvedá mořskou hladinu a družice tuto vyvýšeninu dokážou změřit [swot]. Americko-francouzská družice SWOT, vypuštěná v prosinci 2022, to dělá tak dobře, že rok jejích dat ukazuje více podrobností než třicet let starších měření [yu]. Počet známých podmořských hor by mohl vzrůst ze 44 000 na 100 000 [swot].
+
+Je to však stále rozmazaný obraz s rozlišením asi osm kilometrů [yu]. Co znamená rozmazaný, ukazuje pátrání po ztraceném letadle MH370. V letech 2014 až 2016 zmapovaly lodě asi 279 000 čtverečních kilometrů Indického oceánu. Na dřívějších mapách té oblasti připadal jeden bod na více než pět čtverečních kilometrů. Lodě rozeznaly tvary velké jako fotbalové hřiště. Zmapovaly podmořský horský svah, který klesá o více než pět kilometrů, a více než 150 podmořských hor a menších pahorků [mh370].
+
+Mezery mohou ublížit lidem. V roce 2005 narazila americká ponorka San Francisco do podmořské hory, která nebyla v jejích mapách [noaamap].
+
+## Zmapované není spatřené
+
+Mapa udává tvar místa, ne to, co tam žije. K tomu se tam musí někdo podívat, kamerou nebo okénkem. V roce 2025 shromáždil tým vedený Katy Croff Bellovou 43 681 záznamů o hlubokomořských ponorech od roku 1958. Dohromady pokrývají nanejvýš 3 823 čtverečních kilometrů, asi 0,001 procenta hlubokomořského dna [bell]. Autoři to srovnávají s Rhode Islandem, nejmenším státem Spojených států.
+
+Vzorek je navíc nevyvážený. Pět zemí provedlo 97 procent ponorů a kaňony a svahy byly navštěvovány mnohem častěji než široké pláně [bell]. Některé firmy a vlády si své ponory nechávají pro sebe, takže skutečné číslo je vyšší. I kdyby bylo desetkrát vyšší, stále by šlo jen asi o 0,01 procenta [bellnews].
+
+Jediný pohled může změnit vědu. V únoru 1977 spustili geologové u Galapág kameru do hloubky asi 2 500 metrů, aby hledali teplé prameny. Na palubě nebyl žádný biolog, protože nikoho nenapadlo, že by byl potřeba. Prameny našli a kolem nich škeble, slávky, kraby a trubicovité červy, kteří žijí z chemie vody, a ne ze slunečního světla [whoi].
+
+## Pláň kovových kamenů
+
+Mezi Havají a Mexikem leží zóna Clarion-Clipperton, asi šest milionů čtverečních kilometrů hlubokomořské pláně, z velké části poseté tmavými hroudami horniny bohaté na kovy, kterým se říká konkrece. Firmy je chtějí těžit. Biologové, kteří v roce 2023 dali záznamy dohromady, napočítali v zóně 5 578 druhů živočichů a odhadli, že 88 až 92 procent z nich ještě nemá vědecké jméno [rabone].
+
+O tom, co by po sobě těžba zanechala, něco málo víme. V roce 1979 projel po pláni v hloubce asi 4 700 metrů zkušební stroj. Vědci se vrátili v roce 2023. Stopy tam stále byly. Drobní živočichové v bahně se z velké části vrátili a nastěhovali se i někteří větší jednobuněční tvorové. Větší živočichové, kteří žijí přisedlí na jednom místě, však byli stále velmi vzácní [track].
+
+## Kyslíková záhada
+
+V roce 2024 ohlásil jeden tým ze stejné zóny něco zvláštního. V uzavřených komorách umístěných na dně, v naprosté tmě, by měl kyslík pomalu ubývat, jak ho živočichové a mikrobi spotřebovávají. Místo toho rostl, v některých komorách během dvou dnů na více než trojnásobek běžné úrovně. Autoři naměřili až 0,95 voltu mezi body na povrchu konkrecí a navrhli, že kameny mohou fungovat jako baterie a štěpit mořskou vodu [dark].
+
+Toto tvrzení je sporné. Štěpení mořské vody tímto způsobem vyžaduje asi 1,6 voltu, jak říkají sami autoři [dark]. V prosinci 2025 skupina kritiků namítla, že vzestup by mohl vysvětlit vzduch uvězněný v komorách, a poznamenala, že nikdo nezměřil vodík, který by se měl objevit spolu s kyslíkem [downes]. V roce 2026 další práce nenašla žádnou souvislost mezi konkrecemi a kyslíkem, který stoupal i v komorách bez konkrecí [webber]. A od dubna 2026 nese první studie poznámku svého časopisu: redaktoři posuzují výhrady k ní a řeknou více, až skončí [dark].
+
+Peníze stojí na obou stranách tohoto sporu. Hlavním sponzorem první studie byla společnost The Metals Company, která chce konkrece těžit [dark]. Několik kritiků pro ni pracuje, jak sami uvádějí [downes] [webber]. Neshodli se ani recenzenti práce z roku 2026: do září ji dva schválili, jeden měl výhrady a dva ji neschválili [webber]. Přístroje zaznamenaly vzestup. Zda ten kyslík vyrobilo mořské dno, je otevřená otázka.
+
+## Kdo rozhoduje
+
+Hlubokomořská pláň leží mimo vody všech zemí, a proto její pravidla určuje Mezinárodní úřad pro mořské dno. V červenci 2026 jeho rada opět uzavřela zasedání, aniž přijala pravidla pro těžbu, a další jednání stanovila na březen 2027 [isa].
+
+My ostatní závisíme na mořském dně víc, než si všímáme. Kabely, které na něm leží, přenášejí přes 99 procent dat, jež putují mezi zeměmi, a bývají poškozeny 150krát až 200krát ročně, většinou rybářským náčiním a kotvami [itu]. Jeho tvar potřebují i varování před tsunami a výzkum klimatu [noaamap].
+
+S jistotou lze říci jen málo. Změřili jsme o něco víc než čtvrtinu oceánského dna a nepodívali jsme se téměř na nic z něj. Těžko soudit, jakou cenu má místo, které nikdo nenakreslil.

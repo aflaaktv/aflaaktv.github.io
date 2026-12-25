@@ -1,0 +1,60 @@
+# ddd4cb295f
+T KI hat Millionen Materialien vorhergesagt. Können wir sie herstellen?
+D Ein Computer schlägt in Sekunden einen Kristall vor. Die eigentliche Prüfung beginnt, wenn daraus ein Pulver in einer Schale werden soll.
+C KI hat 2,2 Millionen neue Kristallstrukturen vorhergesagt | Das ist das berichtete Ergebnis der Arbeit in Nature, und die Daten sind öffentlich.
+C Jeder von KI vorhergesagte Kristall lässt sich herstellen | Berechnete Stabilität ist kein Rezept. Nur ein kleiner Teil wurde hergestellt.
+C Ein Roboterlabor stellte in 17 Tagen 41 neue Materialien her | So zählte es die erste Arbeit. Nach der Korrektur sind es 36 von 57 Zielen, neu für das System und nicht immer für die Wissenschaft.
+C KI kann ein Material nach einer gewünschten Eigenschaft entwerfen | Im Labor wurde das für ein Material gezeigt, bis auf 20 % am Zielwert.
+F Wir hatten geschrieben, GNoME habe aus 48.000 stabilen Kristallen gelernt. So viele waren vor ihm bekannt; das System selbst lernte aus einer größeren Materialdatenbank.
+===
+Jeder Sprung in der Technik hat auf ein Material gewartet: Bronze, Stahl, Silizium, die Lithiumverbindungen in einer Batterie. Neue zu finden war früher langsam, eine Sache von Versuch, Irrtum und Glück. Im November 2023 erschienen in Nature nebeneinander zwei Arbeiten, die nahelegten, dass die Suche sehr viel schneller werden könnte. Dieser Artikel verfolgt das Versprechen von einer Liste im Computer bis zu einem Pulver in einer Schale und sagt, was davon übrig blieb, nachdem andere es geprüft hatten.
+
+## Warum ein Material so lange dauert
+
+Die Batterie in Ihrem Telefon gehört zu den Erfolgsgeschichten, und auch sie brauchte zwei Jahrzehnte. Stanley Whittingham baute in den 1970er Jahren eine Lithiumbatterie, die funktionierte, aber zu explosiv für den Verkauf war. 1980 zeigte John Goodenough, dass ein Kobaltoxid etwa vier Volt liefern kann. 1985 baute Akira Yoshino die erste markttaugliche Version, und 1991 kamen solche Batterien in die Läden [nobel]. Die richtige Verbindung war nur ein Schritt. Sie musste gefunden, hergestellt, gezähmt, in großem Maßstab produziert und bezahlt werden.
+
+Das meiste davon kann ein Computer nicht. Er kann vorschlagen, wo man suchen soll.
+
+## Die Liste
+
+Vor der Arbeit von Google DeepMind galten nach Berechnungen etwa 48.000 Kristalle als stabil. Das System GNoME ging von einer öffentlichen Materialdatenbank aus und brachte sich dann in Runden selbst bei: Strukturen vorschlagen, mit den Gleichungen der Quantenphysik prüfen, aus den Fehlern lernen, erneut vorschlagen. Am Ende standen 2,2 Millionen Strukturen, die stabiler aussahen als das bis dahin Bekannte. Rund 380.000 davon bilden die endgültige Liste der stabilsten [gnome].
+
+Darunter sind etwa 52.000 Schichtkristalle, eine Familie, zu der Graphit und seine Verwandten gehören. Andere Labore hatten 736 der Strukturen unabhängig hergestellt [gnome] [deepmind]. Für die Methode ist das ein gutes Zeichen. Es ist zugleich ein kleiner Teil des Ganzen.
+
+Mit dem Wort „stabil“ muss man hier vorsichtig sein. Es bedeutet, dass ein Kristall laut einer Berechnung am absoluten Nullpunkt nicht in etwas anderes zerfallen sollte. Es sagt nicht, wie man ihn zubereitet, ob er an der Luft übersteht oder ob er zu irgendetwas nützt.
+
+## Was Chemiker in der Liste fanden
+
+2024 sahen zwei erfahrene Materialchemiker, Anthony Cheetham und Ram Seshadri, die veröffentlichte Liste durch und lasen eine Stichprobe von 250 Einträgen genau. Mehr als 18.000 Einträge enthalten Promethium, Actinium oder Protactinium, radioaktive Elemente, die so selten sind, dass niemand etwas daraus bauen würde. Andere ordnen zwei ähnliche Metalle in einem sauberen Muster an, wo die Natur sie zufällig mischen würde. Eine auffallend neue Verbindung hatten sie noch nicht gefunden, und da für keinen Eintrag ein Nutzen gezeigt war, sprachen sie lieber von vorgeschlagenen Verbindungen als von Materialien [cheetham].
+
+Die Methode verwarfen sie nicht. Sie nannten die vorgeschlagenen Zusammensetzungen glaubwürdig und verlangten, mehr chemisches Wissen einzubauen [cheetham].
+
+## Eine Eigenschaft bestellen
+
+GNoME filtert. MatterGen von Microsoft beginnt am anderen Ende: Man beschreibt die gewünschte Eigenschaft, und es zeichnet eine passende Struktur. Gelernt hat es aus etwa 608.000 stabilen Materialien. Es beginnt mit zufällig verstreuten Atomen und verschiebt sie Schritt für Schritt zu einem Kristall [msr].
+
+Ein Entwurf wurde in einem Labor in Shenzhen hergestellt. Vom Modell war ein Material verlangt worden, das dem Zusammendrücken mit einem Wert von 200 Gigapascal widersteht. Der gemessene Wert war 169, innerhalb von 20 Prozent des Ziels [mattergen] [msr]. In der wirklichen Probe hatten die Tantal- und Chromatome zufällig die Plätze getauscht, was der Entwurf nicht zeigte [msr].
+
+Diese Vermischung ist wichtig. 2026 argumentierte eine Arbeit in Materials Horizons, das Modell „sagt Verbindungen aus dem Trainingsdatensatz voraus“, wie es im Titel heißt [juelsholt]. Wenn das stimmt, zeigt der Test, dass das Modell ein passendes Material finden kann. Er zeigt nicht, dass es eines erfunden hat. So oder so ist eine Probe ein Anfang und keine Statistik.
+
+## Das Roboterlabor und seine Korrektur
+
+In Berkeley ließ das A-Lab Software und Roboter 17 Tage lang zusammenarbeiten. Die Software hatte aus mehr als 30.000 veröffentlichten Rezepten gelernt. Sie wählte die Pulver aus, Roboter mischten sie und trugen sie zu den Öfen, Röntgenstrahlen zeigten, was entstanden war, und wenn ein Rezept scheiterte, schlug die Software ein anderes vor [alab]. Die erste Arbeit zählte 41 neue Verbindungen bei 58 Versuchen.
+
+Andere Chemiker lasen die Röntgenmuster noch einmal. Im März 2024 kam eine Gruppe aus Princeton und London zu dem Schluss, dass keines der Produkte neu war. Etwa zwei Drittel, schrieben sie, seien wahrscheinlich bekannte Verbindungen, in denen die Metalle zufällig gemischt sind [leeman].
+
+Daraufhin gingen die Autoren jedes Muster von Hand durch. Ihre Korrektur vom Januar 2026 besagt, dass 36 der 40 gemeldeten Erfolge Bestand hatten, dass sich vier allein mit Röntgenstrahlen nicht bestätigen ließen und dass ein weiterer versehentlich in den Trainingsdaten gewesen war. Sie stellten auch klar, dass „neu“ neu für das System hieß, nicht immer neu für die Wissenschaft [correction]. Die korrigierte Zahl lautet 36 von 57 [alab].
+
+Wir halten das für den besten Teil der Geschichte. Die Behauptung schrumpfte, öffentlich, weil Menschen nachgeprüft hatten.
+
+## Eine kleinere Behauptung, die hielt
+
+Eine leisere Art der Vorhersage stellt eine einzige enge Frage und prüft sie dann. Ein von der Cornell-Universität geleitetes Team baute ein Modell aus den Daten von mehr als 4000 Supraleitern, Materialien, die Strom verlustfrei leiten, wenn sie kalt genug sind. Es lernte abzuschätzen, bei welcher Temperatur der Verlust verschwindet. Für eine Verbindung aus Platin, Blei und Bismut nannte es 2,93 Grad über dem absoluten Nullpunkt. Kollegen in Princeton stellten sie her und maßen 2,98 [lesser].
+
+Niemand wird damit eine Stadt verkabeln, denn sie muss kälter als minus 270 Grad Celsius gehalten werden. Aber die Zahl lag nah, das Modell zeigte, welchen Hinweis es genutzt hatte, und der Kristall war echt. So sieht eine geprüfte Vorhersage aus.
+
+## Was zu erwarten ist
+
+Zwischen einer Vorhersage und einem Produkt stehen Synthese, Maßstab, Kosten und Sicherheit. Bei der Lithiumbatterie dauerte dieser Weg von den 1970er Jahren bis 1991, und viele Materialien erreichen sein Ende nie.
+
+Geändert hat sich der Anfang der Schlange. Forschende können nun mit einer langen Liste guter Vermutungen beginnen, und Roboter können einige davon rund um die Uhr ausprobieren. Der langsame Teil hat sich vom Finden der Kandidaten zu ihrer Herstellung verlagert und zum ehrlichen Lesen dessen, was aus dem Ofen kam. Welches davon in Ihrem Telefon landet, weiß noch niemand.

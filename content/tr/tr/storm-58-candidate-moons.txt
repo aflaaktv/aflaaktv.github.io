@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Üç olası uydu Orion'daki genç bir gezegenin önünden geçiyor
+D Güneş sistemimizin dışında henüz hiçbir uydu doğrulanmadı. Webb aynı anda üçünü görmüş olabilir, kendi ekibi ise sabır istiyor.
+K Webb, STORM 58'in ışığında dört küçük düşüş kaydetti
+K Makale hakem değerlendirmesinden sonra yayımlandı
+K Yazarlar alette bir kusur bulmadı
+U Düşüşlerin uydulardan mı tozdan mı kaynaklandığı
+U Adayların gerçek kütlesi
+U STORM 58'in serbestçe mi dolaştığı, yoksa bir yıldızın çevresinde mi döndüğü
+===
+Orion Bulutsusu'nun ortasında STORM 58 adlı bir gök cismi süzülüyor: Jüpiter'den yaklaşık sekiz kat ağır ve kabaca bir milyon yaşında. James Webb Uzay Teleskobu çevresini 36 saat izledi ve yaklaşık 2.000 kızılötesi görüntü aldı. Bu sürede cisim dört kez, çok hafifçe söndü [cfa].
+
+Andrew Vanderburg ve meslektaşları, önünden uyduların geçmiş olabileceğini düşünüyor. The Astrophysical Journal Letters'taki makaleleri, yörüngeleri büyük olasılıkla bir günden azla birkaç gün arasında değişen üç adayı anlatıyor [paper].
+
+## Büyük, ama belki ağır değil
+
+Düşüşler, Dünya'dan birkaç kat geniş cisimlere işaret ediyor. Bu onları dev yapmaz. Bu yaşta küçük bir dünya hâlâ kabarmış bir hidrojen örtüsü taşıyabilir, dolayısıyla kütleleri Dünya'nınkine yakın olabilir [cfa]. Gerçeklerse STORM 58, dört büyük uydusunun oluştuğu ilk günlerindeki Jüpiter'e benzeyebilir [paper].
+
+## "Aday" neden doğru sözcük
+
+Gökbilimciler aynı cismin en az üç geçişini görmek ister. En hızlı adayın iki geçişi var. Öteki ikisinin birer tane. Önden geçen toz kümeleri aynı etkiyi yaratabilir ve uzak gezegenlerin uydularına ilişkin önceki iddialar çöktü [cfa].
+
+Ekip beş ay boyunca başka bir açıklama aradı ve bulamadı. Çalışmada yer almayan gökbilimci Eric Agol daha çok geçiş gerektiğini söylüyor [cfa]. Araştırmacılar Webb'den ek süre istiyor. Güneş sisteminin dışındaki yaklaşık 6.500 doğrulanmış gezegenden hiçbirinin henüz doğrulanmış bir uydusu yok.

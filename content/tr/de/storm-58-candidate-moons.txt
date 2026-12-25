@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Drei mögliche Monde ziehen vor einem jungen Planeten im Orion vorbei
+D Außerhalb unseres Sonnensystems wurde noch nie ein Mond bestätigt. Webb hat vielleicht drei auf einmal gesehen, und das eigene Team bittet um Geduld.
+K Webb zeichnete vier kleine Einbrüche im Licht von STORM 58 auf
+K Die Arbeit ist nach Begutachtung erschienen
+K Die Autoren fanden keinen Fehler am Instrument
+U Ob die Einbrüche von Monden oder von Staub stammen
+U Die wahre Masse der Kandidaten
+U Ob STORM 58 frei treibt oder einen Stern umkreist
+===
+Mitten im Orionnebel treibt ein Objekt namens STORM 58, etwa achtmal so schwer wie Jupiter und rund eine Million Jahre alt. Das James-Webb-Weltraumteleskop beobachtete seine Umgebung 36 Stunden lang und nahm etwa 2000 Infrarotbilder auf. In dieser Zeit wurde das Objekt viermal ganz leicht dunkler [cfa].
+
+Andrew Vanderburg und seine Kollegen halten es für möglich, dass Monde davor vorbeigezogen sind. Ihre Arbeit in The Astrophysical Journal Letters beschreibt drei Kandidaten mit wahrscheinlichen Umlaufzeiten von weniger als einem Tag bis zu einigen Tagen [paper].
+
+## Groß, aber vielleicht nicht schwer
+
+Die Einbrüche deuten auf Objekte hin, die mehrmals so breit sind wie die Erde. Zu Riesen macht sie das nicht. In diesem Alter kann eine kleine Welt noch eine aufgeblähte Hülle aus Wasserstoff tragen, ihre Masse könnte also nahe an der der Erde liegen [cfa]. Wenn sie echt sind, könnte STORM 58 aussehen wie Jupiter in seinen ersten Tagen, als seine vier großen Monde entstanden [paper].
+
+## Warum „Kandidat“ das richtige Wort ist
+
+Astronomen möchten mindestens drei Durchgänge desselben Objekts sehen. Der schnellste Kandidat hat zwei. Die beiden anderen haben je einen. Staubklumpen, die davor vorbeiziehen, könnten den Effekt nachahmen, und frühere Meldungen über Monde ferner Planeten sind in sich zusammengefallen [cfa].
+
+Das Team suchte fünf Monate lang nach einer anderen Erklärung und fand keine. Eric Agol, ein nicht beteiligter Astronom, sagt, es brauche mehr Durchgänge [cfa]. Die Forschenden bitten um mehr Beobachtungszeit mit Webb. Von fast 6500 bestätigten Planeten jenseits unseres Sonnensystems hat bis heute keiner einen bestätigten Mond.

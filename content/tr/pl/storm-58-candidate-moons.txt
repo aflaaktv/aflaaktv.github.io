@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Trzy możliwe księżyce przechodzą przed młodą planetą w Orionie
+D Poza naszym Układem Słonecznym nie potwierdzono jeszcze żadnego księżyca. Webb mógł zobaczyć trzy naraz, a jego własny zespół prosi o cierpliwość.
+K Webb zarejestrował cztery małe spadki światła obiektu STORM 58
+K Artykuł opublikowano po recenzji
+K Autorzy nie znaleźli usterki przyrządu
+U Czy spadki pochodzą od księżyców, czy od pyłu
+U Prawdziwa masa kandydatów
+U Czy STORM 58 dryfuje swobodnie, czy okrąża gwiazdę
+===
+Pośrodku Mgławicy Oriona unosi się obiekt o nazwie STORM 58, około ośmiu razy cięższy od Jowisza i liczący mniej więcej milion lat. Kosmiczny Teleskop Jamesa Webba obserwował jego okolice przez 36 godzin i wykonał około 2000 zdjęć w podczerwieni. W tym czasie obiekt cztery razy bardzo nieznacznie pociemniał [cfa].
+
+Andrew Vanderburg i jego współpracownicy sądzą, że przed obiektem mogły przejść księżyce. Ich artykuł w The Astrophysical Journal Letters opisuje trzech kandydatów o prawdopodobnych orbitach trwających od niecałej doby do kilku dób [paper].
+
+## Duże, ale może nie ciężkie
+
+Spadki sugerują obiekty kilka razy szersze od Ziemi. Nie czyni ich to olbrzymami. W tym wieku mały świat może jeszcze nosić napuchnięty płaszcz wodoru, więc ich masa może być bliska ziemskiej [cfa]. Jeśli są prawdziwe, STORM 58 może przypominać Jowisza z jego pierwszych dni, gdy powstawały jego cztery wielkie księżyce [paper].
+
+## Dlaczego „kandydat” to właściwe słowo
+
+Astronomowie chcą zobaczyć co najmniej trzy przejścia tego samego obiektu. Najszybszy kandydat ma dwa. Dwaj pozostali mają po jednym. Skupiska pyłu przechodzące z przodu mogłyby naśladować ten efekt, a wcześniejsze doniesienia o księżycach odległych planet się rozpadły [cfa].
+
+Zespół przez pięć miesięcy szukał innego wyjaśnienia i go nie znalazł. Eric Agol, astronom niezwiązany z pracą, mówi, że potrzeba więcej przejść [cfa]. Badacze proszą o dodatkowy czas na teleskopie Webba. Spośród prawie 6500 potwierdzonych planet poza Układem Słonecznym żadna nie ma jeszcze potwierdzonego księżyca.

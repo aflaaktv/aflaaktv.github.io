@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Három lehetséges hold vonul el egy fiatal bolygó előtt az Orionban
+D Naprendszerünkön kívül még egyetlen holdat sem erősítettek meg. A Webb talán egyszerre hármat látott, és a saját csapata kér türelmet.
+K A Webb négy kis elhalványulást rögzített a STORM 58 fényében
+K A tanulmány szakmai lektorálás után jelent meg
+K A szerzők nem találtak hibát a műszerben
+U Holdak vagy por okozza-e az elhalványulásokat
+U Mekkora a jelöltek valódi tömege
+U Szabadon sodródik-e a STORM 58, vagy egy csillag körül kering
+===
+Az Orion-köd közepén lebeg egy STORM 58 nevű égitest, amely körülbelül nyolcszor nehezebb a Jupiternél, és nagyjából egymillió éves. A James Webb űrtávcső 36 órán át figyelte a környezetét, és körülbelül 2000 infravörös felvételt készített. Ez idő alatt az égitest négyszer halványult el, egészen kicsit [cfa].
+
+Andrew Vanderburg és kollégái szerint holdak vonulhattak el előtte. A The Astrophysical Journal Letters folyóiratban megjelent tanulmányuk három jelöltet ír le, valószínűleg egy napnál rövidebbtől néhány naposig terjedő keringéssel [paper].
+
+## Nagyok, de talán nem nehezek
+
+Az elhalványulások a Földnél többször szélesebb égitestekre utalnak. Ettől még nem óriások. Ebben a korban egy kis világ még viselhet felfúvódott hidrogénköpenyt, így a tömegük közel lehet a Földéhez [cfa]. Ha valódiak, a STORM 58 olyan lehet, mint a Jupiter az első napjaiban, amikor négy nagy holdja kialakult [paper].
+
+## Miért a „jelölt” a helyes szó
+
+A csillagászok szeretnék ugyanannak az égitestnek legalább három átvonulását látni. A leggyorsabb jelöltnek kettő van. A másik kettőnek egy-egy. Az előtte elhaladó porcsomók ugyanilyen hatást kelthetnének, és a távoli bolygók holdjairól szóló korábbi állítások szétestek [cfa].
+
+A csapat öt hónapon át keresett más magyarázatot, és nem talált. Eric Agol csillagász, aki nem vett részt a munkában, azt mondja, több átvonulásra van szükség [cfa]. A kutatók további időt kérnek a Webben. A Napon túli csaknem 6500 megerősített bolygó közül eddig egynek sincs megerősített holdja.

@@ -1,0 +1,56 @@
+# 8ee706e146
+T Haritası çıkarılmamış okyanus tabanında ne var?
+D Deniz tabanının üçte ikisinden fazlası hiçbir zaman ayrıntılı olarak ölçülmedi. Kendi gözümüzle gördüğümüz bölümü küçük bir eyalete sığardı.
+C Deniz tabanının %71'inin haritası hâlâ yok | Seabed 2030, haritalanan payı Nisan 2026'da %28,7 olarak açıkladı.
+C Derin deniz tabanının yaklaşık %0,001'ini gördük | Bu, kayda geçmiş dalışlardan çıkarılan bir tahmin. Bazı dalışlar hiç açıklanmadı.
+C Deniz tabanındaki yumrular karanlıkta oksijen üretiyor | Aletler bir artış kaydetti. Sonraki makaleler nedenine itiraz ediyor, dergi de çalışmaya yönelik kaygıları değerlendiriyor.
+C 1979'daki bir madencilik denemesi deniz tabanında hâlâ görülebiliyor | Bilim insanları 2023'te geri döndü ve izleri yaklaşık 4.700 metrede buldu.
+F Bell ve arkadaşlarının çalışmasına verilen bağlantı basın bültenine gidiyordu. Artık çalışmanın kendisine gidiyor.
+===
+Ay'ın deniz tabanından daha iyi haritalandığını sık sık duyarız. Belirli bir anlamda bu doğru. Işık ve radar boş uzaydan geçer, ama deniz suyunda en iyi durumda onlarca metre içinde sönümlenir [mayer]. Derinlerin haritasını çıkarmak için bir geminin üzerinden geçip aşağıya ses göndermesi gerekir. Bu makale basamak basamak iniyor: neyin ölçüldüğü, neyin tahmin edildiği, neyin görüldüğü ve neyin henüz kimse tarafından çözülemediği.
+
+## Göremediğin bir tabanı çizmek
+
+Çağdaş bir araştırma gemisi yelpaze biçiminde ses demetleri gönderir ve her yankının süresini ölçer [noaamap]. Su ne kadar derinse bir demetin kapladığı alan o kadar geniş olur. Bu yüzden dünyanın haritalarını bir araya getiren Seabed 2030 projesi, su derinleştikçe daha az ayrıntı ister: sığ sularda 100 metre, en derin hendeklerde 800 metre genişliğinde kareler [mayer]. Bir kare, içine tek bir derinlik ölçümü düştüğünde haritalanmış sayılır.
+
+Bu ölçüye göre, neredeyse beş milyon kilometrekarenin eklendiği bir yılın ardından Nisan 2026'da dünya deniz tabanının yüzde 28,7'si haritalanmıştı [iho]. Geriye yüzde 71,3 kalıyor. Haritalanan bölüm yaklaşık 104 milyon kilometrekare, yani bütün karaların yüzölçümünün üçte ikisinden fazla [iho].
+
+Gerisi yavaş bir iş. Projenin arkasındaki bilim insanları 2018'de, tek bir geminin 200 metreden derin suları bitirmek için yaklaşık 350 yıla, sığ denizler için de yaklaşık 620 yıla daha ihtiyaç duyacağını hesapladı [mayer]. Bu nedenle aynı anda çalışan çok sayıda gemiye ve şirketlerle kurumların elinde bulunan ama hiç paylaşmadığı ölçümlere güveniyorlar.
+
+## Uyduların hissedebildiği
+
+Haritalanmamış, bilinmiyor demek değildir. Su altındaki bir dağın fazladan kütlesi vardır. Kütleçekimi suyu kendine çeker ve üzerindeki deniz yüzeyini çok hafifçe yükseltir; uydular bu kabartıyı ölçebilir [swot]. Aralık 2022'de fırlatılan Amerikan-Fransız uydusu SWOT bunu o kadar iyi yapıyor ki bir yıllık verisi, otuz yıllık eski ölçümlerden daha çok ayrıntı gösteriyor [yu]. Bilinen denizaltı dağlarının sayısı 44.000'den 100.000'e çıkabilir [swot].
+
+Yine de bu, yaklaşık sekiz kilometre çözünürlüklü bulanık bir görüntü [yu]. Bulanığın ne demek olduğunu kayıp yolcu uçağı MH370'in aranması gösteriyor. Gemiler 2014 ile 2016 arasında Hint Okyanusu'nun yaklaşık 279.000 kilometrekaresinin haritasını çıkardı. Bölgenin eski haritalarında tek bir nokta beş kilometrekareden fazlasını temsil ediyordu. Gemiler futbol sahası büyüklüğündeki biçimleri seçebiliyordu. Beş kilometreden fazla alçalan bir denizaltı dağ yamacını ve 150'den fazla denizaltı dağı ile daha küçük tepeyi haritaladılar [mh370].
+
+Boşluklar insanlara zarar verebilir. 2005'te Amerikan denizaltısı San Francisco, haritalarında bulunmayan bir denizaltı dağına çarptı [noaamap].
+
+## Haritalanmış, görülmüş demek değil
+
+Harita bir yerin biçimini verir, orada neyin yaşadığını değil. Bunun için birinin bir kamerayla ya da pencereden bakması gerekir. 2025'te Katy Croff Bell yönetimindeki bir ekip, 1958'den bu yana yapılan derin dalışlara ait 43.681 kaydı bir araya getirdi. Hepsi birlikte en fazla 3.823 kilometrekareyi, derin deniz tabanının yaklaşık yüzde 0,001'ini kapsıyor [bell]. Yazarlar bunu Amerika Birleşik Devletleri'nin en küçük eyaleti olan Rhode Island ile karşılaştırıyor.
+
+Örneklem dengesiz de. Dalışların yüzde 97'sini beş ülke yaptı; kanyonlar ve yamaçlar geniş düzlüklerden çok daha sık ziyaret edildi [bell]. Bazı şirketler ve hükümetler dalışlarını kendine saklıyor, dolayısıyla gerçek sayı daha yüksek. On kat yüksek olsaydı bile yine yalnızca yaklaşık yüzde 0,01 ederdi [bellnews].
+
+Tek bir bakış bir bilimi değiştirebilir. Şubat 1977'de jeologlar, ılık su kaynakları aramak için Galápagos Adaları yakınında yaklaşık 2.500 metreye bir kamera indirdi. Gemide biyolog yoktu, çünkü kimse birine ihtiyaç duyulacağını düşünmemişti. Kaynakları buldular; çevrelerinde de güneş ışığıyla değil suyun kimyasıyla yaşayan çift kabuklular, midyeler, yengeçler ve tüp solucanları vardı [whoi].
+
+## Metal taşların düzlüğü
+
+Hawaii ile Meksika arasında Clarion-Clipperton Bölgesi uzanır: yaklaşık altı milyon kilometrekarelik derin bir düzlük, büyük bölümü yumru adı verilen, metalce zengin koyu renkli kaya parçalarıyla kaplı. Şirketler bunları çıkarmak istiyor. 2023'te kayıtları bir araya getiren biyologlar bölgeden 5.578 hayvan türü saydı ve bunların yüzde 88 ila 92'sinin henüz bilimsel bir adı olmadığını tahmin etti [rabone].
+
+Madenciliğin geride ne bırakacağı hakkında biraz bilgimiz var. 1979'da bir deneme makinesi yaklaşık 4.700 metre derinlikteki düzlüğü katetti. Bilim insanları 2023'te geri döndü. İzler hâlâ oradaydı. Çamurdaki küçük hayvanlar büyük ölçüde geri gelmişti, bazı daha büyük tek hücreli canlılar da yerleşmişti. Bir yere tutunarak yaşayan daha büyük hayvanlar ise hâlâ çok azdı [track].
+
+## Oksijen bilmecesi
+
+2024'te bir ekip aynı bölgeden tuhaf bir şey bildirdi. Dibe yerleştirilen kapalı odacıklarda, tam karanlıkta, hayvanlar ve mikroplar kullandıkça oksijenin yavaş yavaş azalması gerekir. Bunun yerine arttı, bazı odacıklarda iki gün içinde normal düzeyin üç katından fazlasına çıktı. Yazarlar yumruların yüzeyindeki noktalar arasında 0,95 volta kadar gerilim ölçtü ve taşların pil gibi davranıp deniz suyunu ayrıştırıyor olabileceğini öne sürdü [dark].
+
+Bu iddia tartışmalı. Yazarların kendilerinin de belirttiği gibi, deniz suyunu bu yolla ayrıştırmak yaklaşık 1,6 volt gerektirir [dark]. Aralık 2025'te bir grup eleştirmen, odacıklarda sıkışan havanın artışı açıklayabileceğini savundu ve oksijenle birlikte ortaya çıkması gereken hidrojeni kimsenin ölçmediğine dikkat çekti [downes]. 2026'da başka bir makale yumrularla oksijen arasında bağlantı bulmadı; oksijen yumrusuz odacıklarda da artmıştı [webber]. Nisan 2026'dan beri de ilk çalışmanın üzerinde dergisinin bir notu var: editörler çalışmaya yönelik kaygıları değerlendiriyor ve bitirdiklerinde daha fazlasını söyleyecekler [dark].
+
+Bu tartışmanın iki yanında da para var. Yumruları çıkarmak isteyen The Metals Company, ilk çalışmanın ana destekçisiydi [dark]. Eleştirmenlerin birkaçı, kendilerinin de belirttiği gibi, onun için çalışıyor [downes] [webber]. 2026 tarihli makalenin hakemleri de kendi aralarında anlaşamadı: Eylüle kadar ikisi onayladı, birinin çekinceleri vardı, ikisi onaylamadı [webber]. Aletler bir artış kaydetti. Bu oksijeni deniz tabanının üretip üretmediği açık bir soru.
+
+## Kim karar veriyor
+
+Derin düzlük bütün ülkelerin sularının dışında kaldığı için kurallarını Uluslararası Deniz Yatağı Otoritesi koyuyor. Temmuz 2026'da konseyi, madencilik kurallarını kabul etmeden bir oturumu daha kapattı ve sonraki görüşmeleri Mart 2027'ye bıraktı [isa].
+
+Geri kalan herkes deniz tabanına fark ettiğinden daha çok bağımlı. Üzerindeki kablolar ülkeler arasında geçen verinin yüzde 99'undan fazlasını taşıyor ve yılda 150 ila 200 kez, çoğunlukla balıkçılık gereçleri ve çapalar yüzünden hasar görüyor [itu]. Tsunami uyarıları ve iklim araştırmaları da onun biçimine ihtiyaç duyuyor [noaamap].
+
+Güvenle söylenebilecekler az. Okyanus tabanının dörtte birinden biraz fazlasını ölçtük, neredeyse hiçbir yerine bakmadık. Kimsenin çizmediği bir yerin değerini ölçmek zor.

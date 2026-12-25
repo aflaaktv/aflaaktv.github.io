@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Az MI több millió anyagot jósolt meg. Elő tudjuk állítani őket?
+D Egy számítógép másodpercek alatt javasol egy kristályt. Az igazi próba ott kezdődik, amikor porrá kell válnia egy tálkában.
+C Az MI 2,2 millió új kristályszerkezetet jósolt meg | Ez a Nature-ben megjelent tanulmány közölt eredménye, és az adatok nyilvánosak.
+C Az MI által megjósolt minden kristály előállítható | A kiszámított stabilitás nem recept. Csak kis részüket állították elő.
+C Egy robotlaboratórium 17 nap alatt 41 új anyagot készített | Ennyit számolt az első tanulmány. A helyesbítés után 57 célból 36, amelyek a rendszernek újak, a tudománynak nem mindig.
+C Az MI meg tud tervezni egy anyagot kívánt tulajdonságra | Laboratóriumban egyetlen anyagnál mutatták ki, a céltól 20%-on belül.
+F Azt írtuk, hogy a GNoME 48 000 stabil kristályból tanult. Ennyit ismertek előtte; maga a rendszer egy nagyobb anyagadatbázisból tanult.
+===
+A technika minden ugrása egy anyagra várt: bronzra, acélra, szilíciumra, az akkumulátorok lítiumvegyületeire. Az újak megtalálása régen lassú volt, próbálkozás, tévedés és szerencse dolga. 2023 novemberében két tanulmány jelent meg egymás mellett a Nature-ben, és azt sugallta, hogy a keresés nagyon felgyorsulhat. Ez a cikk ezt az ígéretet követi a számítógépes listától a tálkában lévő porig, és elmondja, mi maradt belőle, miután mások ellenőrizték.
+
+## Miért tart ilyen sokáig egy anyag
+
+A telefonunk akkumulátora a sikertörténetek közé tartozik, és így is két évtizedbe telt. Stanley Whittingham az 1970-es években épített egy lítiumos telepet, amely működött, de túlságosan robbanásveszélyes volt ahhoz, hogy eladják. 1980-ban John Goodenough megmutatta, hogy egy kobalt-oxid körülbelül négy voltot adhat. 1985-ben Josino Akira elkészítette az első, piacra alkalmas változatot, és 1991-ben az ilyen akkumulátorok a boltokba kerültek [nobel]. A megfelelő vegyület csak egy lépés volt. Meg kellett találni, elő kellett állítani, meg kellett szelídíteni, nagy mennyiségben kellett gyártani, és valakinek ki kellett fizetnie.
+
+Ennek a nagy részét egy számítógép nem tudja elvégezni. Azt tudja javasolni, hol keressünk.
+
+## A lista
+
+A Google DeepMind munkája előtt számítások szerint körülbelül 48 000 kristályt ismertek stabilnak. A rendszere, a GNoME egy nyilvános anyagadatbázisból indult, majd körökben tanította magát: szerkezeteket javasolt, a kvantumfizika egyenleteivel ellenőrizte őket, tanult a hibákból, és újra javasolt. A végén 2,2 millió szerkezetnél tartott, amelyek stabilabbnak látszottak a korábban ismerteknél. Közülük körülbelül 380 000 alkotja a legstabilabbak végső listáját [gnome].
+
+Van köztük mintegy 52 000 réteges kristály, az a család, amelybe a grafit és rokonai tartoznak. Más laboratóriumok ezektől függetlenül 736 szerkezetet állítottak elő [gnome] [deepmind]. A módszer szempontjából ez jó jel. Az egésznek viszont csak kis része.
+
+A „stabil” szóval itt óvatosan kell bánni. Azt jelenti, hogy egy számítás szerint a kristálynak abszolút nulla fokon nem kellene valami mássá szétesnie. Nem mondja meg, hogyan kell elkészíteni, túléli-e a levegőt, vagy hasznos-e bármire.
+
+## Mit találtak a vegyészek a listán
+
+2024-ben két tapasztalt anyagkémikus, Anthony Cheetham és Ram Seshadri átnézte a közzétett listát, és egy 250 tételes mintát alaposan elolvasott. Több mint 18 000 tétel tartalmaz prométiumot, aktíniumot vagy protaktíniumot, olyan ritka radioaktív elemeket, amelyekből senki sem építene semmit. Mások két hasonló fémet rendeznek szabályos mintába, ahol a természet véletlenszerűen keverné őket. Feltűnően új vegyületet még nem találtak, és mivel egyetlen tételnél sem mutattak ki felhasználást, inkább javasolt vegyületekről beszéltek, nem anyagokról [cheetham].
+
+A módszert nem vetették el. A javasolt összetételeket hihetőnek nevezték, és azt kérték, hogy több kémiai tudást építsenek bele [cheetham].
+
+## Tulajdonságot kérni
+
+A GNoME szűr. A Microsoft MatterGen nevű rendszere a másik végéről indul: írjuk le a kívánt tulajdonságot, és ő rajzol hozzá illő szerkezetet. Nagyjából 608 000 stabil anyagból tanult. Véletlenszerűen szétszórt atomokkal kezd, és lépésről lépésre kristállyá rendezi őket [msr].
+
+Az egyik tervet egy sencseni laboratóriumban elkészítették. A modelltől olyan anyagot kértek, amely 200 gigapascalos értékkel áll ellen az összenyomásnak. A mért érték 169 volt, a céltól 20 százalékon belül [mattergen] [msr]. A valódi mintában a tantál- és a krómatomok véletlenszerűen helyet cseréltek, amit a terv nem mutatott [msr].
+
+Ez a keveredés számít. 2026-ban a Materials Horizons egyik tanulmánya azt állította, hogy a modell „a tanító adathalmaz vegyületeit jósolja meg”, ahogy a címe fogalmaz [juelsholt]. Ha így van, akkor a próba azt mutatja, hogy a modell meg tud találni egy megfelelő anyagot. Azt nem mutatja, hogy feltalált egyet. Akárhogy is, egyetlen minta kezdet, nem statisztika.
+
+## A robotlaboratórium és a helyesbítése
+
+Berkeleyben az A-Lab 17 napon át együtt dolgoztatott szoftvert és robotokat. A szoftver több mint 30 000 közzétett receptből tanult. Kiválasztotta a porokat, a robotok összekeverték és a kemencékhez vitték őket, a röntgensugár megmutatta, mi keletkezett, és ha egy recept kudarcot vallott, a szoftver másikat javasolt [alab]. Az első tanulmány 58 kísérletből 41 új vegyületet számolt össze.
+
+Más kémikusok újraolvasták a röntgenmintázatokat. 2024 márciusában egy princetoni és londoni csoport arra jutott, hogy a termékek egyike sem volt új. Körülbelül kétharmaduk, írták, valószínűleg ismert vegyület volt, amelyben a fémek véletlenszerűen keverednek [leeman].
+
+A szerzők ezután kézzel végigmentek minden mintázaton. 2026 januárjában közzétett helyesbítésük szerint a bejelentett 40 sikerből 36 megállta a helyét, négyet pusztán röntgenből nem lehetett megerősíteni, egy további pedig tévedésből benne volt a tanító adatokban. Azt is világossá tették, hogy az „új” a rendszernek újat jelentett, nem mindig a tudománynak újat [correction]. A helyesbített szám 57-ből 36 [alab].
+
+Szerintünk ez a történet legjobb része. Az állítás nyilvánosan összement, mert az emberek ellenőrizték.
+
+## Egy kisebb állítás, amely megállt
+
+A jóslás egy csendesebb fajtája egyetlen szűk kérdést tesz fel, majd ellenőrzi. Egy, a Cornell Egyetemről vezetett csapat több mint 4000 szupravezető adataiból épített modellt; ezek olyan anyagok, amelyek elég hidegben veszteség nélkül vezetik az áramot. A modell megtanulta megbecsülni, milyen hőmérsékleten tűnik el a veszteség. Egy platinából, ólomból és bizmutból álló vegyületre az abszolút nulla fok fölött 2,93 fokot mondott. Princetoni kollégáik elkészítették, és 2,98-at mértek [lesser].
+
+Várost senki sem fog vele behuzalozni, mert mínusz 270 Celsius-foknál hidegebben kell tartani. De a szám közel volt, a modell megmutatta, melyik nyomot használta, és a kristály valódi volt. Így néz ki egy ellenőrzött jóslat.
+
+## Mire számíthatunk
+
+A jóslat és a termék között ott áll a szintézis, a méretnövelés, a költség és a biztonság. A lítiumakkumulátornál ez az út az 1970-es évektől 1991-ig tartott, és sok anyag soha nem ér a végére.
+
+Ami megváltozott, az a sor eleje. A tudósok most jó sejtések hosszú listájából indulhatnak ki, és a robotok közülük néhányat éjjel-nappal kipróbálhatnak. A lassú rész a jelöltek megtalálásáról az előállításukra tevődött át, és arra, hogy becsületesen leolvassuk, mi jött ki a kemencéből. Hogy melyik kerül végül a telefonunkba, azt még senki sem tudja.

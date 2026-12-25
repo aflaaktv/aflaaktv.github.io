@@ -1,0 +1,56 @@
+# 8ee706e146
+T Was liegt auf dem unkartierten Meeresboden?
+D Mehr als zwei Drittel des Meeresbodens wurden nie genau vermessen. Was wir mit eigenen Augen davon gesehen haben, würde in einen kleinen US-Bundesstaat passen.
+C 71 % des Meeresbodens sind noch nicht kartiert | Seabed 2030 gab den kartierten Anteil im April 2026 mit 28,7 % an.
+C Wir haben etwa 0,001 % des Tiefseebodens gesehen | Das ist eine Schätzung aus verzeichneten Tauchgängen. Manche Tauchgänge wurden nie öffentlich gemacht.
+C Knollen auf dem Meeresboden erzeugen im Dunkeln Sauerstoff | Instrumente zeichneten einen Anstieg auf. Spätere Arbeiten bestreiten die Ursache, und die Zeitschrift prüft Bedenken gegen die Studie.
+C Ein Abbautest von 1979 ist auf dem Meeresboden noch zu sehen | Forschende kehrten 2023 zurück und fanden die Spuren in etwa 4700 Metern Tiefe.
+F Der Link zur Studie von Bell und Kollegen führte zu ihrer Pressemitteilung. Er führt jetzt zur Studie selbst.
+===
+Oft heißt es, der Mond sei besser kartiert als der Meeresboden. In einem genauen Sinn stimmt das. Licht und Radar durchqueren den leeren Raum, im Meerwasser aber verlieren sie sich bestenfalls innerhalb einiger Dutzend Meter [mayer]. Um die Tiefe zu kartieren, muss ein Schiff darüberfahren und Schall hinabschicken. Dieser Artikel steigt stufenweise hinunter: was gemessen ist, was geschätzt ist, was gesehen wurde und was noch niemand geklärt hat.
+
+## Einen Boden zeichnen, den man nicht sieht
+
+Ein modernes Vermessungsschiff sendet einen Fächer von Schallstrahlen aus und misst die Zeit jedes Echos [noaamap]. Je tiefer das Wasser, desto breiter die Fläche, die ein Strahl abdeckt. Deshalb verlangt Seabed 2030, das Projekt, das die Karten der Welt zusammenträgt, mit zunehmender Tiefe weniger Genauigkeit: Quadrate von 100 Metern Breite im flacheren Wasser und von 800 Metern in den tiefsten Gräben [mayer]. Ein Quadrat gilt als kartiert, sobald eine einzige Lotung hineinfällt.
+
+Nach diesem Maß waren im April 2026 28,7 Prozent des weltweiten Meeresbodens kartiert, nach einem Jahr, in dem fast fünf Millionen Quadratkilometer hinzukamen [iho]. Bleiben 71,3 Prozent. Der kartierte Teil umfasst etwa 104 Millionen Quadratkilometer, mehr als zwei Drittel der gesamten Landfläche [iho].
+
+Der Rest ist langsame Arbeit. 2018 schätzten die Fachleute hinter dem Projekt, dass ein einziges Schiff etwa 350 Jahre brauchen würde, um die Gewässer mit mehr als 200 Metern Tiefe abzuschließen, und rund 620 weitere für die flachen Meere [mayer]. Sie setzen deshalb auf viele Schiffe zugleich und auf Lotungen, die Unternehmen und Behörden längst besitzen, aber nie geteilt haben.
+
+## Was Satelliten spüren können
+
+Unkartiert heißt nicht unbekannt. Ein Berg unter Wasser hat zusätzliche Masse. Seine Schwerkraft zieht Wasser an und hebt die Meeresoberfläche darüber ganz leicht an, und Satelliten können diese Wölbung messen [swot]. Der amerikanisch-französische Satellit SWOT, gestartet im Dezember 2022, kann das so gut, dass ein Jahr seiner Daten mehr Einzelheiten zeigt als dreißig Jahre älterer Messungen [yu]. Die Zahl der bekannten Tiefseeberge könnte von 44.000 auf 100.000 steigen [swot].
+
+Es bleibt ein unscharfes Bild mit einer Auflösung von etwa acht Kilometern [yu]. Was unscharf heißt, zeigt die Suche nach dem verschollenen Flugzeug MH370. Zwischen 2014 und 2016 kartierten Schiffe rund 279.000 Quadratkilometer des Indischen Ozeans. Auf den früheren Karten des Gebiets stand ein Punkt für mehr als fünf Quadratkilometer. Die Schiffe konnten Formen von der Größe eines Fußballfelds erkennen. Sie kartierten einen Berghang unter Wasser, der mehr als fünf Kilometer abfällt, und mehr als 150 Tiefseeberge und kleinere Hügel [mh370].
+
+Die Lücken können Menschen schaden. 2005 rammte das amerikanische U-Boot San Francisco einen Tiefseeberg, der auf seinen Karten fehlte [noaamap].
+
+## Kartiert ist nicht gesehen
+
+Eine Karte gibt die Form eines Ortes wieder, nicht, was dort lebt. Dafür muss jemand hinschauen, mit einer Kamera oder durch ein Fenster. 2025 trug ein Team unter Leitung von Katy Croff Bell 43.681 Aufzeichnungen von Tieftauchgängen seit 1958 zusammen. Zusammen decken sie höchstens 3823 Quadratkilometer ab, etwa 0,001 Prozent des Tiefseebodens [bell]. Die Autoren vergleichen das mit Rhode Island, dem kleinsten Bundesstaat der USA.
+
+Die Stichprobe ist zudem einseitig. Fünf Länder unternahmen 97 Prozent der Tauchgänge, und Schluchten und Hänge wurden weit häufiger besucht als die großen Ebenen [bell]. Manche Unternehmen und Regierungen behalten ihre Tauchgänge für sich, die wirkliche Zahl ist also höher. Selbst wenn sie zehnmal so hoch wäre, ergäbe das nur etwa 0,01 Prozent [bellnews].
+
+Ein Blick kann eine Wissenschaft verändern. Im Februar 1977 ließen Geologen nahe den Galapagosinseln eine Kamera etwa 2500 Meter hinab, um warme Quellen zu suchen. Ein Biologe war nicht an Bord, denn niemand konnte sich vorstellen, dass einer gebraucht würde. Sie fanden die Quellen und um sie herum Muscheln, Miesmuscheln, Krebse und Röhrenwürmer, die von der Chemie des Wassers leben und nicht vom Sonnenlicht [whoi].
+
+## Die Ebene der metallischen Steine
+
+Zwischen Hawaii und Mexiko liegt die Clarion-Clipperton-Zone, etwa sechs Millionen Quadratkilometer Tiefseeebene, großenteils übersät mit dunklen Klumpen metallreichen Gesteins, den Manganknollen. Unternehmen wollen sie abbauen. Biologen, die 2023 die Aufzeichnungen zusammenführten, zählten 5578 Tierarten aus der Zone und schätzten, dass 88 bis 92 Prozent davon noch keinen wissenschaftlichen Namen haben [rabone].
+
+Ein wenig wissen wir darüber, was der Abbau hinterlassen würde. 1979 fuhr eine Testmaschine in etwa 4700 Metern Tiefe über die Ebene. 2023 kehrten Forschende zurück. Die Spuren waren noch da. Kleine Tiere im Schlamm waren weitgehend zurückgekommen, und einige größere Einzeller hatten sich angesiedelt. Größere Tiere, die fest an einem Ort leben, waren noch immer sehr selten [track].
+
+## Das Sauerstoffrätsel
+
+2024 berichtete ein Team etwas Merkwürdiges aus derselben Zone. In verschlossenen Kammern, die auf den Grund gesetzt wurden, sollte der Sauerstoff in völliger Dunkelheit langsam abnehmen, weil Tiere und Mikroben ihn verbrauchen. Stattdessen stieg er, in manchen Kammern innerhalb von zwei Tagen auf mehr als das Dreifache des normalen Werts. Die Autoren maßen bis zu 0,95 Volt zwischen Punkten auf der Oberfläche von Knollen und schlugen vor, dass die Steine wie Batterien wirken und Meerwasser spalten könnten [dark].
+
+Die Behauptung ist umstritten. Meerwasser auf diese Weise zu spalten erfordert etwa 1,6 Volt, wie die Autoren selbst sagen [dark]. Im Dezember 2025 argumentierte eine Gruppe von Kritikern, in den Kammern eingeschlossene Luft könne den Anstieg erklären, und merkte an, dass niemand den Wasserstoff gemessen habe, der zusammen mit dem Sauerstoff auftreten müsste [downes]. 2026 fand eine weitere Arbeit keinen Zusammenhang zwischen den Knollen und dem Sauerstoff, der auch in Kammern ohne Knollen anstieg [webber]. Und seit April 2026 trägt die erste Studie einen Hinweis ihrer Zeitschrift: Die Redaktion prüft Bedenken gegen sie und will mehr sagen, wenn sie fertig ist [dark].
+
+Geld steht auf beiden Seiten dieses Streits. The Metals Company, die die Knollen abbauen will, war der wichtigste Geldgeber der ersten Studie [dark]. Mehrere der Kritiker arbeiten für sie, wie sie selbst angeben [downes] [webber]. Auch die Gutachter der Arbeit von 2026 waren sich nicht einig: Bis September hatten zwei sie gebilligt, einer hatte Vorbehalte, und zwei hatten sie nicht gebilligt [webber]. Die Instrumente zeichneten einen Anstieg auf. Ob der Meeresboden diesen Sauerstoff erzeugt hat, ist eine offene Frage.
+
+## Wer entscheidet
+
+Die Tiefseeebene liegt außerhalb der Gewässer aller Staaten, deshalb macht die Internationale Meeresbodenbehörde ihre Regeln. Im Juli 2026 beendete ihr Rat erneut eine Tagung, ohne die Regeln für den Abbau zu beschließen, und setzte die nächsten Gespräche für März 2027 an [isa].
+
+Wir Übrigen hängen stärker vom Meeresboden ab, als wir merken. Kabel, die auf ihm liegen, übertragen über 99 Prozent der Daten, die zwischen Ländern fließen, und sie werden 150- bis 200-mal im Jahr beschädigt, meist durch Fischereigerät und Anker [itu]. Auch Tsunamiwarnungen und Klimaforschung brauchen seine Form [noaamap].
+
+Was sich mit Sicherheit sagen lässt, ist bescheiden. Wir haben etwas mehr als ein Viertel des Ozeanbodens vermessen und fast nichts davon angeschaut. Es ist schwer zu beurteilen, was ein Ort wert ist, den noch niemand gezeichnet hat.

@@ -1,0 +1,60 @@
+# ddd4cb295f
+T Yapay zekâ milyonlarca malzeme öngördü. Onları yapabilir miyiz?
+D Bir bilgisayar saniyeler içinde bir kristal önerebilir. Asıl sınav, onu bir kaptaki toza dönüştürürken başlar.
+C Yapay zekâ 2,2 milyon yeni kristal yapısı öngördü | Bu, Nature'daki makalenin bildirdiği sonuç ve veriler herkese açık.
+C Yapay zekânın öngördüğü her kristal yapılabilir | Hesaplanan kararlılık bir tarif değildir. Yalnızca küçük bir bölümü yapıldı.
+C Bir robot laboratuvar 17 günde 41 yeni malzeme yaptı | İlk makalenin sayısı bu. Düzeltmeden sonra 57 hedeften 36'sı; bunlar sistem için yeni, bilim için her zaman değil.
+C Yapay zekâ seçilen bir özelliğe göre malzeme tasarlayabilir | Laboratuvarda tek bir malzeme için, hedefe yüzde 20 yakınlıkla gösterildi.
+F GNoME'un 48.000 kararlı kristalden öğrendiğini yazmıştık. Bu, ondan önce bilinen sayıdır; sistemin kendisi daha büyük bir malzeme veri tabanından öğrendi.
+===
+Teknolojideki her sıçrama bir malzemeyi bekledi: tunç, çelik, silisyum, pildeki lityum bileşikleri. Yenilerini bulmak eskiden yavaştı; deneme, yanılma ve şans işiydi. Kasım 2023'te Nature'da yan yana iki makale yayımlandı ve aramanın çok hızlanabileceğini düşündürdü. Bu makale o vaadi bilgisayardaki bir listeden bir kaptaki toza kadar izliyor ve başkaları denetledikten sonra ondan ne kaldığını anlatıyor.
+
+## Bir malzeme neden bu kadar uzun sürer
+
+Telefonunuzdaki pil başarı öykülerinden biri, yine de yirmi yıl aldı. Stanley Whittingham 1970'lerde çalışan ama satılamayacak kadar patlayıcı olan bir lityum pil yaptı. 1980'de John Goodenough bir kobalt oksidin yaklaşık dört volt verebildiğini gösterdi. 1985'te Akira Yoshino piyasaya uygun ilk sürümü yaptı ve bu piller 1991'de mağazalara ulaştı [nobel]. Doğru bileşik yalnızca bir adımdı. Bulunması, yapılması, ehlileştirilmesi, büyük ölçekte üretilmesi ve parasının ödenmesi gerekiyordu.
+
+Bir bilgisayar bunların çoğunu yapamaz. Yapabildiği, nereye bakılacağını önermektir.
+
+## Liste
+
+Google DeepMind'ın çalışmasından önce, hesaplamaya göre kararlı olduğu bilinen yaklaşık 48.000 kristal vardı. Sistemi GNoME, herkese açık bir malzeme veri tabanından yola çıktı ve sonra kendini turlar hâlinde eğitti: yapı öner, kuantum fiziğinin denklemleriyle denetle, hatalardan öğren, yeniden öner. Sonunda, önceden bilinenlerden daha kararlı görünen 2,2 milyon yapıya ulaştı. Bunların yaklaşık 380.000'i en kararlıların son listesini oluşturuyor [gnome].
+
+Aralarında grafit ve akrabalarını içeren bir aile olan yaklaşık 52.000 katmanlı kristal var. Başka laboratuvarlar bu yapıların 736'sını bağımsız olarak yapmıştı [gnome] [deepmind]. Yöntem için bu iyi bir işaret. Aynı zamanda bütünün küçük bir payı.
+
+"Kararlı" sözcüğü burada dikkat istiyor. Bir hesaplamaya göre kristalin mutlak sıfırda başka bir şeye ayrışmaması gerektiği anlamına geliyor. Nasıl hazırlanacağını, havada dayanıp dayanmayacağını ya da bir işe yarayıp yaramayacağını söylemiyor.
+
+## Kimyacılar listede ne buldu
+
+2024'te iki deneyimli malzeme kimyacısı, Anthony Cheetham ve Ram Seshadri, yayımlanan listeyi inceledi ve 250 kayıtlık bir örneği dikkatle okudu. 18.000'den fazla kayıt prometyum, aktinyum ya da protaktinyum içeriyor; bunlar, kimsenin bir şey yapmayacağı kadar az bulunan radyoaktif elementler. Başka kayıtlar, doğanın rastgele karıştıracağı iki benzer metali düzgün bir desene yerleştiriyor. Çarpıcı biçimde yeni bir bileşiğe henüz rastlamamışlardı; hiçbir kayıt için bir kullanım gösterilmediğinden malzemelerden değil, önerilen bileşiklerden söz etmeyi yeğlediler [cheetham].
+
+Yöntemi reddetmediler. Önerilen bileşimleri inandırıcı buldular ve içine daha çok kimya bilgisi yerleştirilmesini istediler [cheetham].
+
+## Bir özellik istemek
+
+GNoME eler. Microsoft'un MatterGen'i ise öteki uçtan başlar: istediğiniz özelliği tarif edin, o da buna uyan bir yapı çizsin. Yaklaşık 608.000 kararlı malzemeden öğrendi. Rastgele dağılmış atomlarla başlar ve onları adım adım bir kristale taşır [msr].
+
+Tasarımlardan biri Şenzen'deki bir laboratuvarda yapıldı. Modelden, sıkıştırılmaya 200 gigapascal değeriyle direnen bir malzeme istenmişti. Ölçülen değer 169 oldu; hedefin yüzde 20 yakınında [mattergen] [msr]. Gerçek örnekte tantal ve krom atomları rastgele yer değiştirmişti, tasarım bunu göstermiyordu [msr].
+
+Bu karışma önemli. 2026'da Materials Horizons'ta yayımlanan bir makale, başlığındaki ifadeyle modelin "eğitim veri kümesindeki bileşikleri öngördüğünü" savundu [juelsholt]. Öyleyse deney, modelin uygun bir malzeme bulabildiğini gösterir. Bir malzeme icat ettiğini göstermez. Her iki durumda da tek örnek bir başlangıçtır, istatistik değil.
+
+## Robot laboratuvar ve düzeltmesi
+
+Berkeley'deki A-Lab, yazılım ile robotları 17 gün birlikte çalıştırdı. Yazılım 30.000'den fazla yayımlanmış tariften öğrenmişti. Tozları o seçti, robotlar karıştırıp fırınlara taşıdı, X ışınları neyin oluştuğunu gösterdi ve bir tarif başarısız olunca yazılım başkasını önerdi [alab]. İlk makale 58 denemeden 41 yeni bileşik saydı.
+
+Başka kimyacılar X ışını desenlerini yeniden okudu. Mart 2024'te Princeton ve Londra'dan bir grup, ürünlerin hiçbirinin yeni olmadığı sonucuna vardı. Yaklaşık üçte ikisinin, metallerin rastgele karıştığı bilinen bileşikler olduğunu yazdılar; bunu olası buluyorlardı [leeman].
+
+Bunun üzerine yazarlar her deseni elle gözden geçirdi. Ocak 2026'da yayımlanan düzeltmelerine göre bildirilen 40 başarıdan 36'sı ayakta kaldı, dördü yalnızca X ışınlarıyla doğrulanamadı, biri de yanlışlıkla eğitim verilerinde yer almıştı. "Yeni" sözcüğünün sistem için yeni anlamına geldiğini, her zaman bilim için yeni anlamına gelmediğini de açıkladılar [correction]. Düzeltilmiş rakam 57'de 36 [alab].
+
+Bizce öykünün en iyi bölümü bu. İddia, insanlar denetlediği için, herkesin gözü önünde küçüldü.
+
+## Ayakta kalan daha küçük bir iddia
+
+Daha sessiz bir öngörü türü tek bir dar soru sorar ve sonra onu sınar. Cornell'den yönetilen bir ekip, yeterince soğukken elektriği kayıpsız ileten malzemeler olan 4.000'den fazla süperiletkenin kayıtlarından bir model kurdu. Model, kaybın hangi sıcaklıkta yok olduğunu kestirmeyi öğrendi. Platin, kurşun ve bizmuttan oluşan bir bileşik için mutlak sıfırın 2,93 derece üstünü söyledi. Princeton'daki meslektaşları bileşiği yaptı ve 2,98 ölçtü [lesser].
+
+Kimse onunla bir kente kablo döşemeyecek, çünkü eksi 270 santigrat dereceden daha soğuk tutulması gerekiyor. Ama sayı yakındı, model hangi ipucunu kullandığını gösterdi ve kristal gerçekti. Denetlenmiş bir öngörü böyle görünür.
+
+## Ne beklemeli
+
+Bir öngörüyle bir ürün arasında sentez, ölçek, maliyet ve güvenlik durur. Lityum pilde bu yol 1970'lerden 1991'e kadar sürdü ve pek çok malzeme yolun sonuna hiç ulaşamaz.
+
+Değişen, kuyruğun başı. Bilim insanları artık uzun bir iyi tahminler listesinden başlayabiliyor, robotlar da bunların bazılarını gece gündüz deneyebiliyor. Yavaş bölüm, adayları bulmaktan onları yapmaya ve fırından ne çıktığını dürüstçe okumaya kaydı. Hangisinin telefonunuza gireceğini henüz kimse bilmiyor.

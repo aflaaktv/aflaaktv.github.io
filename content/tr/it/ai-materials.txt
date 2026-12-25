@@ -1,0 +1,60 @@
+# ddd4cb295f
+T L'IA ha previsto milioni di materiali. Sappiamo produrli?
+D Un computer propone un cristallo in pochi secondi. La vera prova comincia quando bisogna trasformarlo in una polvere in un piattino.
+C L'IA ha previsto 2,2 milioni di nuove strutture cristalline | È il risultato riportato dall'articolo su Nature, e i dati sono pubblici.
+C Ogni cristallo previsto dall'IA si può produrre | La stabilità calcolata non è una ricetta. Ne è stata prodotta solo una piccola parte.
+C Un laboratorio robotico ha prodotto 41 nuovi materiali in 17 giorni | È il conteggio del primo articolo. Dopo la correzione sono 36 su 57 obiettivi, nuovi per il sistema e non sempre per la scienza.
+C L'IA può progettare un materiale con una proprietà scelta | In laboratorio lo si è mostrato per un materiale, entro il 20% dall'obiettivo.
+F Avevamo scritto che GNoME ha imparato da 48.000 cristalli stabili. È il numero di quelli noti prima; il sistema ha imparato da una banca dati di materiali più grande.
+===
+Ogni salto della tecnologia ha atteso un materiale: il bronzo, l'acciaio, il silicio, i composti di litio di una batteria. Trovarne di nuovi era un tempo lento, una questione di tentativi, errori e fortuna. Nel novembre 2023 su Nature uscirono fianco a fianco due articoli, che facevano pensare che la ricerca potesse accelerare molto. Questo articolo segue quella promessa da un elenco su un computer a una polvere in un piattino e dice che cosa ne è rimasto dopo le verifiche di altri.
+
+## Perché un materiale richiede tanto tempo
+
+La batteria del vostro telefono è una delle storie di successo, eppure ha richiesto due decenni. Stanley Whittingham costruì negli anni Settanta una batteria al litio che funzionava ma era troppo esplosiva per essere venduta. Nel 1980 John Goodenough mostrò che un ossido di cobalto poteva dare circa quattro volt. Nel 1985 Akira Yoshino realizzò la prima versione adatta al mercato, e batterie di quel tipo arrivarono nei negozi nel 1991 [nobel]. Il composto giusto era solo un passo. Andava trovato, prodotto, domato, portato su larga scala e pagato.
+
+La maggior parte di tutto questo un computer non può farla. Può però suggerire dove cercare.
+
+## L'elenco
+
+Prima del lavoro di Google DeepMind erano noti circa 48.000 cristalli stabili secondo i calcoli. Il suo sistema, GNoME, partì da una banca dati pubblica di materiali e poi istruì sé stesso per cicli: proporre strutture, verificarle con le equazioni della fisica quantistica, imparare dagli errori, proporre di nuovo. Arrivò a 2,2 milioni di strutture che sembravano più stabili di quanto si conosceva prima. Circa 380.000 di esse formano l'elenco finale delle più stabili [gnome].
+
+Tra queste ci sono circa 52.000 cristalli a strati, una famiglia che comprende la grafite e i suoi parenti. Altri laboratori avevano prodotto in modo indipendente 736 delle strutture [gnome] [deepmind]. È un buon segno per il metodo. È anche una piccola parte del totale.
+
+La parola «stabile» qui richiede attenzione. Significa che, secondo un calcolo, un cristallo non dovrebbe scomporsi in qualcos'altro allo zero assoluto. Non dice come prepararlo, se resiste all'aria o se serve a qualcosa.
+
+## Che cosa hanno trovato i chimici nell'elenco
+
+Nel 2024 due esperti chimici dei materiali, Anthony Cheetham e Ram Seshadri, hanno esaminato l'elenco pubblicato e letto con attenzione un campione di 250 voci. Più di 18.000 voci contengono promezio, attinio o protoattinio, elementi radioattivi così rari che nessuno ci costruirebbe nulla. Altre dispongono due metalli simili in uno schema ordinato dove la natura li mescolerebbe a caso. Non avevano ancora trovato un composto davvero nuovo e, poiché per nessuna voce era stato mostrato un impiego, preferivano parlare di composti proposti e non di materiali [cheetham].
+
+Non hanno respinto il metodo. Hanno definito credibili le composizioni proposte e chiesto di incorporarvi più conoscenze di chimica [cheetham].
+
+## Chiedere una proprietà
+
+GNoME filtra. MatterGen, di Microsoft, parte dall'altro capo: si descrive la proprietà desiderata e il modello disegna una struttura che corrisponde. Ha imparato da circa 608.000 materiali stabili. Comincia con atomi sparsi a caso e li sposta, passo dopo passo, fino a formare un cristallo [msr].
+
+Uno dei progetti è stato realizzato in un laboratorio di Shenzhen. Al modello era stato chiesto un materiale che resistesse alla compressione con un valore di 200 gigapascal. Il valore misurato è stato 169, entro il 20 per cento dall'obiettivo [mattergen] [msr]. Nel campione reale gli atomi di tantalio e di cromo si erano scambiati di posto a caso, cosa che il progetto non mostrava [msr].
+
+Questa mescolanza conta. Nel 2026 un articolo su Materials Horizons ha sostenuto che il modello «prevede composti presi dal set di dati di addestramento», come dice il titolo [juelsholt]. Se è così, la prova mostra che il modello sa trovare un materiale adatto. Non mostra che ne abbia inventato uno. In ogni caso un campione è un inizio e non una statistica.
+
+## Il laboratorio robotico e la sua correzione
+
+A Berkeley l'A-Lab ha fatto lavorare insieme software e robot per 17 giorni. Il software aveva imparato da più di 30.000 ricette pubblicate. Sceglieva le polveri, i robot le mescolavano e le portavano ai forni, i raggi X mostravano che cosa si era formato e, quando una ricetta falliva, il software ne proponeva un'altra [alab]. Il primo articolo contava 41 nuovi composti su 58 tentativi.
+
+Altri chimici hanno riletto i tracciati a raggi X. Nel marzo 2024 un gruppo di Princeton e Londra ha concluso che nessuno dei prodotti era nuovo. Circa due terzi, scrivevano, erano probabilmente composti noti nei quali i metalli sono mescolati a caso [leeman].
+
+Gli autori hanno allora ricontrollato a mano ogni tracciato. La loro correzione, pubblicata nel gennaio 2026, dice che 36 dei 40 successi dichiarati hanno retto, che quattro non si potevano confermare con i soli raggi X e che un altro era finito per errore nei dati di addestramento. Hanno anche chiarito che «nuovo» voleva dire nuovo per il sistema, non sempre nuovo per la scienza [correction]. Il dato corretto è 36 su 57 [alab].
+
+Per noi è la parte migliore della storia. L'affermazione si è ridotta, in pubblico, perché qualcuno ha controllato.
+
+## Un'affermazione più piccola che ha retto
+
+Un tipo di previsione più silenzioso pone una sola domanda ristretta e poi la mette alla prova. Una squadra guidata dalla Cornell University ha costruito un modello a partire dai dati di oltre 4.000 superconduttori, materiali che trasportano elettricità senza perdite quando sono abbastanza freddi. Il modello ha imparato a stimare a quale temperatura la perdita scompare. Per un composto di platino, piombo e bismuto ha indicato 2,93 gradi sopra lo zero assoluto. I colleghi di Princeton lo hanno prodotto e hanno misurato 2,98 [lesser].
+
+Nessuno ci cablerà una città, perché va tenuto a una temperatura inferiore a meno 270 gradi Celsius. Ma il numero era vicino, il modello mostrava quale indizio aveva usato e il cristallo era reale. Ecco che aspetto ha una previsione verificata.
+
+## Che cosa aspettarsi
+
+Tra una previsione e un prodotto ci sono la sintesi, la scala, il costo e la sicurezza. Per la batteria al litio quel percorso è durato dagli anni Settanta al 1991, e molti materiali non arrivano mai in fondo.
+
+A cambiare è stato l'inizio della fila. Oggi gli scienziati possono partire da un lungo elenco di buone ipotesi e i robot possono provarne alcune giorno e notte. La parte lenta si è spostata dal trovare i candidati al produrli e al leggere con onestà che cosa è uscito dal forno. Quale finirà nel vostro telefono, ancora nessuno lo sa.

@@ -1,0 +1,60 @@
+# ddd4cb295f
+T SI przewidziała miliony materiałów. Czy umiemy je wytworzyć?
+D Komputer proponuje kryształ w kilka sekund. Prawdziwy sprawdzian zaczyna się wtedy, gdy trzeba go zamienić w proszek w naczyniu.
+C SI przewidziała 2,2 miliona nowych struktur krystalicznych | To ogłoszony wynik artykułu w Nature, a dane są publiczne.
+C Każdy kryształ przewidziany przez SI da się wytworzyć | Obliczona stabilność nie jest przepisem. Wytworzono tylko niewielką część.
+C Zrobotyzowane laboratorium wytworzyło 41 nowych materiałów w 17 dni | Tyle podał pierwszy artykuł. Po sprostowaniu jest to 36 z 57 celów, nowych dla systemu, a nie zawsze dla nauki.
+C SI potrafi zaprojektować materiał o wybranej właściwości | Pokazano to w laboratorium dla jednego materiału, z odchyleniem do 20% od celu.
+F Napisaliśmy, że GNoME uczył się na 48 000 stabilnych kryształów. Tyle znano ich przed nim; sam system uczył się na większej bazie danych o materiałach.
+===
+Każdy skok w technice czekał na materiał: brąz, stal, krzem, związki litu w baterii. Szukanie nowych było dawniej powolne, była to kwestia prób, błędów i szczęścia. W listopadzie 2023 roku w Nature ukazały się obok siebie dwa artykuły, które sugerowały, że poszukiwania mogą bardzo przyspieszyć. Ten artykuł śledzi tę obietnicę od listy w komputerze do proszku w naczyniu i mówi, co z niej zostało, gdy sprawdzili ją inni.
+
+## Dlaczego materiał powstaje tak długo
+
+Bateria w telefonie to jedna z historii sukcesu, a i tak zajęła dwie dekady. Stanley Whittingham zbudował w latach 70. baterię litową, która działała, ale była zbyt wybuchowa, by ją sprzedawać. W 1980 roku John Goodenough pokazał, że tlenek kobaltu może dawać około czterech woltów. W 1985 roku Akira Yoshino wykonał pierwszą wersję nadającą się na rynek, a w 1991 roku takie baterie trafiły do sklepów [nobel]. Właściwy związek był tylko jednym krokiem. Trzeba go było znaleźć, wytworzyć, okiełznać, wyprodukować na dużą skalę i opłacić.
+
+Większości z tego komputer nie zrobi. Może natomiast podpowiedzieć, gdzie szukać.
+
+## Lista
+
+Przed pracą Google DeepMind za stabilne według obliczeń uznawano około 48 000 kryształów. Jej system GNoME zaczął od publicznej bazy danych o materiałach, a potem uczył się sam w kolejnych rundach: zaproponuj struktury, sprawdź je równaniami fizyki kwantowej, wyciągnij wnioski z błędów, zaproponuj znowu. Skończył z 2,2 miliona struktur, które wyglądały na stabilniejsze niż to, co znano wcześniej. Około 380 000 z nich tworzy ostateczną listę najstabilniejszych [gnome].
+
+Jest wśród nich około 52 000 kryształów warstwowych, rodziny obejmującej grafit i jego krewnych. Inne laboratoria niezależnie wytworzyły 736 z tych struktur [gnome] [deepmind]. Dla metody to dobry znak. To zarazem niewielka część całości.
+
+Słowo „stabilny” wymaga tu ostrożności. Znaczy ono, że według obliczeń kryształ nie powinien rozpaść się na coś innego w temperaturze zera absolutnego. Nie mówi, jak go otrzymać, czy przetrwa na powietrzu ani czy do czegokolwiek się przyda.
+
+## Co chemicy znaleźli na liście
+
+W 2024 roku dwaj doświadczeni chemicy materiałowi, Anthony Cheetham i Ram Seshadri, przejrzeli opublikowaną listę i uważnie przeczytali próbkę 250 pozycji. Ponad 18 000 pozycji zawiera promet, aktyn lub protaktyn, pierwiastki promieniotwórcze tak rzadkie, że nikt nic by z nich nie zbudował. Inne układają dwa podobne metale w równy wzór tam, gdzie natura wymieszałaby je przypadkowo. Uderzająco nowego związku jeszcze nie znaleźli, a ponieważ dla żadnej pozycji nie wykazano zastosowania, woleli mówić o proponowanych związkach, a nie o materiałach [cheetham].
+
+Metody nie odrzucili. Proponowane składy nazwali wiarygodnymi i prosili, by wbudować w nią więcej wiedzy chemicznej [cheetham].
+
+## Poprosić o właściwość
+
+GNoME odsiewa. MatterGen firmy Microsoft zaczyna z drugiej strony: opisz pożądaną właściwość, a narysuje pasującą strukturę. Uczył się na około 608 000 stabilnych materiałów. Zaczyna od atomów rozrzuconych przypadkowo i krok po kroku przesuwa je w kryształ [msr].
+
+Jeden projekt wykonano w laboratorium w Shenzhen. Model poproszono o materiał, który opiera się ściskaniu z wartością 200 gigapaskali. Zmierzona wartość wyniosła 169, w granicach 20 procent od celu [mattergen] [msr]. W prawdziwej próbce atomy tantalu i chromu przypadkowo zamieniły się miejscami, czego projekt nie pokazywał [msr].
+
+To wymieszanie ma znaczenie. W 2026 roku artykuł w Materials Horizons dowodził, że model „przewiduje związki ze zbioru danych treningowych”, jak głosi jego tytuł [juelsholt]. Jeśli tak, próba pokazuje, że model potrafi znaleźć pasujący materiał. Nie pokazuje, że go wynalazł. Tak czy inaczej jedna próbka to początek, a nie statystyka.
+
+## Zrobotyzowane laboratorium i jego sprostowanie
+
+W Berkeley A-Lab pozwolił oprogramowaniu i robotom pracować razem przez 17 dni. Oprogramowanie uczyło się na ponad 30 000 opublikowanych przepisów. Wybierało proszki, roboty mieszały je i nosiły do pieców, promieniowanie rentgenowskie pokazywało, co powstało, a gdy przepis zawiódł, oprogramowanie proponowało inny [alab]. Pierwszy artykuł naliczył 41 nowych związków na 58 prób.
+
+Inni chemicy odczytali obrazy rentgenowskie ponownie. W marcu 2024 roku grupa z Princeton i Londynu uznała, że żaden z produktów nie był nowy. Około dwóch trzecich, napisali, to prawdopodobnie znane związki, w których metale są przypadkowo wymieszane [leeman].
+
+Autorzy przejrzeli wtedy ręcznie każdy obraz. Ich sprostowanie, opublikowane w styczniu 2026 roku, mówi, że 36 z 40 ogłoszonych sukcesów się obroniło, że czterech nie da się potwierdzić samym promieniowaniem rentgenowskim i że jeszcze jeden przez pomyłkę znalazł się w danych treningowych. Wyjaśnili też, że „nowy” oznaczało nowy dla systemu, a nie zawsze nowy dla nauki [correction]. Poprawiona liczba to 36 z 57 [alab].
+
+Uważamy, że to najlepsza część tej historii. Twierdzenie skurczyło się, publicznie, bo ludzie je sprawdzili.
+
+## Mniejsze twierdzenie, które się obroniło
+
+Cichszy rodzaj przewidywania zadaje jedno wąskie pytanie, a potem je sprawdza. Zespół kierowany z Uniwersytetu Cornella zbudował model na podstawie zapisów o ponad 4000 nadprzewodników, materiałów, które w dostatecznym zimnie przewodzą prąd bez strat. Nauczył się on szacować, w jakiej temperaturze straty znikają. Dla związku platyny, ołowiu i bizmutu podał 2,93 stopnia powyżej zera absolutnego. Ich koledzy z Princeton wykonali go i zmierzyli 2,98 [lesser].
+
+Nikt nie okabluje nim miasta, bo trzeba go trzymać w temperaturze niższej niż minus 270 stopni Celsjusza. Ale liczba była bliska, model pokazał, z jakiej wskazówki skorzystał, a kryształ był prawdziwy. Tak wygląda sprawdzone przewidywanie.
+
+## Czego się spodziewać
+
+Między przewidywaniem a produktem stoją synteza, skala, koszt i bezpieczeństwo. W przypadku baterii litowej ta droga trwała od lat 70. do 1991 roku, a wiele materiałów nigdy nie dociera do jej końca.
+
+Zmienił się początek kolejki. Naukowcy mogą teraz zaczynać od długiej listy dobrych przypuszczeń, a roboty mogą próbować niektórych z nich przez całą dobę. Powolna część przesunęła się ze znajdowania kandydatów na ich wytwarzanie i na uczciwe odczytywanie tego, co wyszło z pieca. Który z nich trafi do twojego telefonu, jeszcze nikt nie wie.

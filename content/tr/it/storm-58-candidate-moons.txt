@@ -1,0 +1,23 @@
+# 28c1cf6f70
+T Tre possibili lune passano davanti a un giovane pianeta in Orione
+D Nessuna luna è mai stata confermata fuori dal nostro sistema solare. Webb potrebbe averne viste tre insieme, e la sua stessa squadra chiede pazienza.
+K Webb ha registrato quattro piccoli cali nella luce di STORM 58
+K L'articolo è stato pubblicato dopo la revisione tra pari
+K Gli autori non hanno trovato difetti nello strumento
+U Se i cali siano dovuti a lune o a polvere
+U La vera massa dei candidati
+U Se STORM 58 vaghi libero o orbiti attorno a una stella
+===
+Nel mezzo della Nebulosa di Orione fluttua un oggetto chiamato STORM 58, circa otto volte più pesante di Giove e vecchio all'incirca un milione di anni. Il telescopio spaziale James Webb ne ha osservato i dintorni per 36 ore e ha scattato circa 2.000 immagini a infrarossi. In quel tempo l'oggetto si è affievolito quattro volte, pochissimo [cfa].
+
+Andrew Vanderburg e i suoi colleghi pensano che davanti all'oggetto possano essere passate delle lune. Il loro articolo su The Astrophysical Journal Letters descrive tre candidati, con orbite probabili da meno di un giorno a pochi giorni [paper].
+
+## Grandi, ma forse non pesanti
+
+I cali fanno pensare a oggetti diverse volte più larghi della Terra. Questo non ne fa dei giganti. A quell'età un piccolo mondo può ancora indossare un mantello gonfio di idrogeno, quindi la loro massa potrebbe essere vicina a quella terrestre [cfa]. Se sono reali, STORM 58 potrebbe somigliare a Giove nei suoi primi giorni, quando si formavano le sue quattro grandi lune [paper].
+
+## Perché «candidato» è la parola giusta
+
+Gli astronomi vogliono vedere almeno tre passaggi dello stesso oggetto. Il candidato più veloce ne ha due. Gli altri due ne hanno uno ciascuno. Grumi di polvere che passano davanti potrebbero imitare l'effetto, e affermazioni precedenti su lune attorno a pianeti lontani sono crollate [cfa].
+
+La squadra ha cercato per cinque mesi un'altra spiegazione e non l'ha trovata. Eric Agol, un astronomo che non ha partecipato al lavoro, dice che servono altri passaggi [cfa]. I ricercatori chiedono altro tempo con Webb. Dei quasi 6.500 pianeti confermati oltre il sistema solare, nemmeno uno ha ancora una luna confermata.

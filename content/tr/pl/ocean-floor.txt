@@ -1,0 +1,56 @@
+# 8ee706e146
+T Co leży na niezbadanym dnie oceanu?
+D Ponad dwóch trzecich dna morskiego nigdy dokładnie nie zmierzono. To, co widzieliśmy na własne oczy, zmieściłoby się w niewielkim stanie.
+C 71% dna morskiego wciąż nie ma na mapach | Według Seabed 2030 w kwietniu 2026 roku zmapowana część wynosiła 28,7%.
+C Widzieliśmy około 0,001% dna głębin | To szacunek na podstawie zapisanych zanurzeń. Niektórych zanurzeń nigdy nie ujawniono.
+C Konkrecje na dnie morza wytwarzają tlen w ciemności | Przyrządy zarejestrowały wzrost. Późniejsze prace podważają przyczynę, a czasopismo rozpatruje zastrzeżenia do badania.
+C Ślady próby wydobycia z 1979 roku wciąż widać na dnie | Naukowcy wrócili w 2023 roku i znaleźli koleiny na głębokości około 4700 metrów.
+F Odnośnik do badania Bell i współpracowników prowadził do komunikatu prasowego. Teraz prowadzi do samego badania.
+===
+Często słyszymy, że Księżyc jest lepiej zmapowany niż dno morza. W jednym ścisłym sensie to prawda. Światło i fale radarowe przechodzą przez pustą przestrzeń, ale w wodzie morskiej zanikają w najlepszym razie po kilkudziesięciu metrach [mayer]. Aby sporządzić mapę głębin, statek musi nad nimi przepłynąć i wysłać w dół dźwięk. Ten artykuł schodzi stopniami: co zmierzono, co oszacowano, co zobaczono i czego nikt jeszcze nie rozstrzygnął.
+
+## Narysować dno, którego nie widać
+
+Nowoczesny statek badawczy wysyła wachlarz wiązek dźwiękowych i mierzy czas każdego echa [noaamap]. Im głębsza woda, tym szerszy obszar obejmuje jedna wiązka. Dlatego Seabed 2030, projekt zbierający mapy z całego świata, wraz z głębokością wymaga mniejszej dokładności: kwadratów o szerokości 100 metrów w płytszej wodzie i 800 metrów w najgłębszych rowach [mayer]. Kwadrat uznaje się za zmapowany, gdy trafi w niego jeden pomiar głębokości.
+
+Według tej miary w kwietniu 2026 roku zmapowane było 28,7 procent światowego dna morskiego, po roku, który dodał prawie pięć milionów kilometrów kwadratowych [iho]. Zostaje 71,3 procent. Zmapowana część to około 104 milionów kilometrów kwadratowych, ponad dwie trzecie powierzchni wszystkich lądów [iho].
+
+Reszta to powolna praca. W 2018 roku naukowcy stojący za projektem oszacowali, że jeden statek potrzebowałby około 350 lat, by ukończyć wody głębsze niż 200 metrów, i jeszcze około 620 lat na płytkie morza [mayer]. Liczą więc na wiele statków jednocześnie i na pomiary, które firmy i instytucje już mają, ale nigdy ich nie udostępniły.
+
+## Co wyczuwają satelity
+
+Niezmapowane nie znaczy nieznane. Podwodna góra ma dodatkową masę. Jej grawitacja przyciąga wodę i odrobinę unosi nad nią powierzchnię morza, a satelity potrafią to wybrzuszenie zmierzyć [swot]. Amerykańsko-francuski satelita SWOT, wystrzelony w grudniu 2022 roku, robi to tak dobrze, że rok jego danych pokazuje więcej szczegółów niż trzydzieści lat starszych pomiarów [yu]. Liczba znanych gór podmorskich może wzrosnąć z 44 000 do 100 000 [swot].
+
+To jednak wciąż obraz rozmyty, o rozdzielczości około ośmiu kilometrów [yu]. Co znaczy rozmyty, pokazują poszukiwania zaginionego samolotu MH370. W latach 2014–2016 statki zmapowały około 279 000 kilometrów kwadratowych Oceanu Indyjskiego. Na wcześniejszych mapach tego obszaru jeden punkt odpowiadał ponad pięciu kilometrom kwadratowym. Statki potrafiły rozróżnić kształty wielkości boiska piłkarskiego. Zmapowały podwodne zbocze, które opada o ponad pięć kilometrów, oraz ponad 150 gór podmorskich i mniejszych wzgórz [mh370].
+
+Luki mogą szkodzić ludziom. W 2005 roku amerykański okręt podwodny San Francisco uderzył w górę podmorską, której nie było na jego mapach [noaamap].
+
+## Zmapowane nie znaczy zobaczone
+
+Mapa podaje kształt miejsca, a nie to, co tam żyje. Do tego ktoś musi spojrzeć, przez kamerę albo przez okno. W 2025 roku zespół kierowany przez Katy Croff Bell zebrał 43 681 zapisów głębokich zanurzeń od 1958 roku. Razem obejmują najwyżej 3823 kilometry kwadratowe, około 0,001 procent dna głębin [bell]. Autorzy porównują to z Rhode Island, najmniejszym stanem w Stanach Zjednoczonych.
+
+Próba jest też nierówna. Pięć krajów wykonało 97 procent zanurzeń, a kaniony i zbocza odwiedzano znacznie częściej niż szerokie równiny [bell]. Niektóre firmy i rządy zachowują swoje zanurzenia dla siebie, więc prawdziwa liczba jest większa. Nawet gdyby była dziesięć razy większa, dałoby to wciąż tylko około 0,01 procent [bellnews].
+
+Jedno spojrzenie może zmienić naukę. W lutym 1977 roku geolodzy opuścili kamerę na około 2500 metrów w pobliżu wysp Galapagos, by szukać ciepłych źródeł. Na pokładzie nie było biologa, bo nikt nie wyobrażał sobie, że będzie potrzebny. Znaleźli źródła, a wokół nich małże, omułki, kraby i rurkoczułkowce, które żyją dzięki chemii wody, a nie światłu słonecznemu [whoi].
+
+## Równina metalicznych kamieni
+
+Między Hawajami a Meksykiem leży strefa Clarion-Clipperton, około sześciu milionów kilometrów kwadratowych głębinowej równiny, w dużej części usianej ciemnymi bryłkami skały bogatej w metale, zwanymi konkrecjami. Firmy chcą je wydobywać. Biolodzy, którzy w 2023 roku zestawili zapisy, naliczyli w tej strefie 5578 gatunków zwierząt i oszacowali, że od 88 do 92 procent z nich nie ma jeszcze nazwy naukowej [rabone].
+
+Trochę wiemy o tym, co zostawiłoby po sobie wydobycie. W 1979 roku maszyna próbna przejechała po równinie na głębokości około 4700 metrów. Naukowcy wrócili w 2023 roku. Koleiny nadal tam były. Drobne zwierzęta w mule w dużej mierze powróciły, wprowadziły się też niektóre większe organizmy jednokomórkowe. Większych zwierząt, które żyją przytwierdzone w jednym miejscu, wciąż było bardzo mało [track].
+
+## Zagadka tlenu
+
+W 2024 roku pewien zespół doniósł o czymś dziwnym z tej samej strefy. W zamkniętych komorach ustawionych na dnie, w całkowitej ciemności, tlenu powinno powoli ubywać, bo zużywają go zwierzęta i mikroby. Tymczasem go przybywało, w niektórych komorach w ciągu dwóch dni do ponad trzykrotności zwykłego poziomu. Autorzy zmierzyli do 0,95 wolta między punktami na powierzchni konkrecji i wysunęli hipotezę, że kamienie mogą działać jak baterie i rozkładać wodę morską [dark].
+
+To twierdzenie jest sporne. Taki rozkład wody morskiej wymaga około 1,6 wolta, jak przyznają sami autorzy [dark]. W grudniu 2025 roku grupa krytyków dowodziła, że wzrost może wyjaśniać powietrze uwięzione w komorach, i zauważyła, że nikt nie zmierzył wodoru, który powinien pojawić się razem z tlenem [downes]. W 2026 roku inna praca nie znalazła związku między konkrecjami a tlenem, którego przybywało także w komorach bez konkrecji [webber]. A od kwietnia 2026 roku pierwsze badanie opatrzone jest notą czasopisma: redaktorzy rozpatrują zastrzeżenia wobec niego i powiedzą więcej, gdy skończą [dark].
+
+Pieniądze stoją po obu stronach tego sporu. The Metals Company, która chce wydobywać konkrecje, była głównym sponsorem pierwszego badania [dark]. Kilku krytyków dla niej pracuje, co sami zaznaczają [downes] [webber]. Recenzenci pracy z 2026 roku też nie byli zgodni: do września dwóch ją zatwierdziło, jeden miał zastrzeżenia, a dwóch jej nie zatwierdziło [webber]. Przyrządy zarejestrowały wzrost. Czy ten tlen wytworzyło dno morza, pozostaje pytaniem otwartym.
+
+## Kto decyduje
+
+Głębinowa równina leży poza wodami wszystkich państw, więc zasady ustala dla niej Międzynarodowa Organizacja Dna Morskiego. W lipcu 2026 roku jej rada znów zakończyła sesję bez przyjęcia zasad wydobycia i wyznaczyła kolejne rozmowy na marzec 2027 roku [isa].
+
+My wszyscy zależymy od dna morza bardziej, niż zauważamy. Leżące na nim kable przenoszą ponad 99 procent danych przepływających między krajami i ulegają uszkodzeniom od 150 do 200 razy w roku, głównie przez sprzęt rybacki i kotwice [itu]. Jego kształt jest też potrzebny do ostrzegania przed tsunami i do badań klimatu [noaamap].
+
+Z pewnością można powiedzieć niewiele. Zmierzyliśmy nieco ponad jedną czwartą dna oceanu i prawie niczego na nim nie obejrzeliśmy. Trudno ocenić, ile warte jest miejsce, którego nikt nie narysował.
