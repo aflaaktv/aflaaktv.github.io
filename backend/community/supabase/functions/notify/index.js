@@ -25,7 +25,7 @@ async function letters(m) {
   if (!fresh.length) return 'nothing new';
   if (!m.on || !known.size) { await db('srv_mail_claim', { p_items: fresh.map((x) => x.id), p_state: 'seen' }); return 'noted'; }   // the letter is off, or this is the first run: nothing old is ever sent
   // One letter a week: on Saturday from 14:00 UTC, when the week's film is out. Until then the new pages wait.
-  const now = new Date(env('AFLAAK_TEST_NOW') ?? Date.now()); if (now.getUTCDay() !== 6 || now.getUTCHours() < 14 || (m.last && now - new Date(m.last) < 864e5)) return 'waits for Saturday';
+  const now = new Date(env('AFLAAK_TEST_NOW') ?? Date.now()); if (now.getUTCDay() !== 6 || now.getUTCHours() < 14 || (m.last && now - new Date(m.last) < 72e6)) return 'waits for Saturday';
   // At most six pieces, films first; what does not fit is left out for good.
   const rank = { film: 0, article: 1, news: 2 }, pick = [...fresh].sort((a, b) => rank[a.kind] - rank[b.kind]), rest = pick.splice(6); if (rest.length) await db('srv_mail_claim', { p_items: rest.map((x) => x.id), p_state: 'seen' });
   const claimed = new Set(await db('srv_mail_claim', { p_items: pick.map((x) => x.id), p_state: 'sending' })), items = pick.filter((x) => claimed.has(x.id)), ids = items.map((x) => x.id);
