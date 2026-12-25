@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Integritet
+Ett konto bara om du vill ha ett.
+Besök
+Vi räknar sidvisningar för att veta vilka artiklar som läses. För varje visning sparar vi sidan, språket, webbplatsen du kom från, din enhets tidszon (som vi gissar landet utifrån), hur länge sidan var öppen och hur långt den rullades. Vi sparar inte din IP-adress, något namn eller någon identifierare som följer dig. Varje artikel visar hur många gånger den har öppnats, och varje inlägg i gemenskapen hur många gånger det har visats på besökarnas skärmar. För att en besökare ska räknas en gång om dagen sparar vi krypterade koder för nätverket, webbläsaren och sidan till nästa dag. De visar inte vilka sidor du läser.
+Ditt konto
+Om du öppnar ett konto sparar vi din e-postadress, en krypterad form av ditt lösenord som vi inte kan läsa, ditt användarnamn, namnet du valde och dagen då du godkände villkoren. Din e-postadress visas aldrig för andra medlemmar. Om du kommer in med Google ger Google oss din e-postadress och numret på ditt Google-konto, inget annat: inte ditt lösenord, dina kontakter eller dina filer. Google vet då att du använder den här webbplatsen. Vi behöver detta för att ditt konto ska fungera.
+Vad du gör i gemenskapen
+Vi sparar dina inlägg, kommentarer, foton och gillamarkeringar, medlemmarna du följer, tystar eller blockerar, ämnena du följer, inläggen du sparar, dina aviseringar och dina anmälningar. Inlägg, kommentarer, foton och din sida är offentliga: vem som helst kan läsa dem. Vem och vad du följer, vem du tystar eller blockerar och vad du sparar är synligt bara för dig. Vi tar bort platsen, kameran och tiden som är gömda i ett foto innan vi sparar det. Din översikt samlar dina offentliga bidrag och dagen du gick med på en sida. Ingen utom du ser den förrän du slår på dess länk; då ser alla som har länken de delar du har valt, tills du stänger av den.
+Säkerhet
+För att stoppa robotar sparar vi i högst två dagar en krypterad kod för nätverket som ett nytt konto kom från, och vi räknar hur ofta ett konto skriver. Det vi tar bort sparas i upp till 180 dagar ifall du invänder eller lagen kräver det, och raderas sedan.
+Det veckovisa brevet
+Vi mejlar dig nya filmer, upptäckter och artiklar bara om du ber om det: med rutan i ditt konto eller med formuläret på webbplatsen. Med formuläret skickar vi först ett enda meddelande med en länk, och brevet börjar först när du har tryckt på den. En adress som inte bekräftas raderas efter två dagar. I varje brev finns en länk för att sluta. Om du inte har något konto raderas din adress när du trycker på den. För att hindra floder av förfrågningar sparar vi en krypterad kod för ditt nätverk i högst två dagar.
+Aviseringar på din enhet
+Bara om du trycker på knappen för det säger den här enheten till när någon svarar dig, nämner dig eller citerar dig. För det sparar vi adressen som din webbläsare ger oss för den här enheten, och ditt språk. Meddelandet går genom tjänsten hos den som gör din webbläsare, till exempel Google, Apple, Mozilla eller Microsoft, låst så att bara din enhet kan läsa det. Det innehåller medlemmens namn och vad som hände, inte texten. Vi raderar adressen när du stoppar aviseringarna, loggar ut eller raderar ditt konto.
+Vilka som hjälper oss
+Konton, inlägg och foton lagras av Supabase på servrar i Europeiska unionen. Meddelanden skickas av Resend, ett företag i USA, som får din e-postadress för det. Båda arbetar för oss och får inte använda dina uppgifter för egen del. Vi säljer inte dina uppgifter till någon. Båda för korta tekniska loggar, som kan innehålla din IP-adress. För att översätta det du skriver till läsarens språk skickar vi bara texten, utan ditt namn, till Cloudflare, ett företag i USA, som inte får använda den för att träna sina modeller.
+Begäran om borttagning
+Om du ber oss att ta bort något sparar vi ditt namn, din e-postadress, det du skrev och innehållets adress, så att vi kan titta på det och svara dig, och vi raderar dem 180 dagar efter att din begäran har avslutats. Resend för begäran till vårt team med e-post. För att hindra floder av förfrågningar sparar vi en krypterad kod för ditt nätverk i högst två dagar.
+Dina rättigheter
+I inställningarna kan du rätta dina uppgifter, ladda ner allt vi har om dig och radera ditt konto med allt det innehåller. Du kan också skriva till aflaak-community@googlegroups.com, och du kan klaga hos dataskyddsmyndigheten i ditt land.
+Unga
+Gemenskapen är för personer som är 16 år eller äldre. Om du vet att ett yngre barn har ett konto, säg till så tar vi bort det.
+YouTube
+Ingenting laddas från YouTube förrän du trycker på spela. Från och med då gäller YouTubes integritetspolicy.
+Det första språket
+När du öppnar aflaak.tv utan ett språk i adressen läser vår server av din anslutnings land från din IP-adress för att välja det första språket. Vi sparar varken adressen eller landet, och ett språk du själv väljer går alltid först.
+På din enhet
+Språket du väljer sparas i din webbläsare. Du kan rensa det när som helst tillsammans med webbläsarens webbplatsdata. Spelet Gissa föremålet sparar dina svar, dina poäng och dina dagar i rad i din webbläsare. Det minns också dina röster. Dina gissningar i spelet stannar på din enhet; när du har klarat dagens föremål skickas bara dina poäng till oss, för att visa hur du ligger till jämfört med den dagens spelare.
+Omröstningar och det dagliga spelet
+Vi sparar hur många röster varje svar fick och, för varje dag i spelet, hur många spelare som nådde varje poängtal. Vi sparar inte vem som röstade eller spelade, och inte heller något namn eller konto med det. För att en röst eller ett resultat ska räknas en gång sparar vi krypterade koder för nätverket och för ett slumptal från din webbläsare till nästa dag.
+Var uppgifterna finns
+Webbplatsen ligger hos GitHub Pages, som för tekniska loggar. Besökssiffrorna finns i ett Google-kalkylark som tillhör kanalen, och siffrorna som visas på sidorna lagras av Supabase.

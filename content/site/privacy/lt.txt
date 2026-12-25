@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privatumas
+Paskyra tik jei jos nori.
+Apsilankymai
+Skaičiuojame puslapių peržiūras, kad žinotume, kurie straipsniai skaitomi. Apie kiekvieną peržiūrą saugome puslapį, kalbą, svetainę, iš kurios atėjai, tavo įrenginio laiko juostą (pagal ją spėjame šalį), kiek laiko puslapis buvo atvertas ir iki kur buvo slinkta. Nesaugome tavo IP adreso, vardo ar žymens, kuris tave sektų. Prie kiekvieno straipsnio matyti, kiek kartų jis buvo atvertas, o prie kiekvieno bendruomenės įrašo – kiek kartų jis pasirodė lankytojų ekranuose. Kad vienas lankytojas būtų skaičiuojamas kartą per dieną, iki kitos dienos saugome užšifruotus tinklo, naršyklės ir puslapio kodus. Jie nerodo, kuriuos puslapius skaitai.
+Tavo paskyra
+Jei atidarai paskyrą, saugome tavo el. paštą, užšifruotą tavo slaptažodžio pavidalą, kurio negalime perskaityti, tavo naudotojo vardą, tavo pasirinktą vardą ir dieną, kai sutikai su sąlygomis. Tavo el. paštas niekada nerodomas kitiems nariams. Jei įeini per „Google“, „Google“ duoda mums tavo el. pašto adresą ir tavo „Google“ paskyros numerį, nieko daugiau: nei slaptažodžio, nei kontaktų, nei failų. „Google“ tada žino, kad naudojiesi šia svetaine. Šių duomenų mums reikia, kad tavo paskyra veiktų.
+Ką veiki bendruomenėje
+Saugome tavo įrašus, komentarus, nuotraukas, pamėgimus, narius, kuriuos seki, nutildai ar užblokuoji, temas, kurias seki, įrašus, kuriuos išsaugai, tavo pranešimus ir tavo skundus. Įrašai, komentarai, nuotraukos ir tavo puslapis yra vieši: juos gali skaityti bet kas. Ką seki, ką nutildai ar užblokuoji ir ką išsaugai, matai tik tu. Prieš išsaugodami nuotrauką pašaliname joje paslėptą vietą, fotoaparatą ir laiką. Tavo suvestinė viename puslapyje surenka tavo viešą indėlį ir prisijungimo dieną. Niekas be tavęs jos nemato, kol neįjungi jos nuorodos; tada kiekvienas, turintis nuorodą, mato tavo pasirinktas dalis, kol jos neišjungi.
+Saugumas
+Kad sustabdytume robotus, ne ilgiau kaip dvi dienas saugome užšifruotą tinklo, iš kurio atėjo nauja paskyra, kodą ir skaičiuojame, kaip dažnai paskyra rašo. Ką pašaliname, saugome iki 180 dienų, jei prieštarautum ar to reikalautų įstatymas, o tada ištriname.
+Savaitinis laiškas
+Naujus filmus, atradimus ir straipsnius el. paštu siunčiame tik tada, jei to paprašai: langeliu savo paskyroje arba forma svetainėje. Po formos pirmiausia atsiunčiame vieną žinutę su nuoroda, ir laiškas prasideda tik tada, kai ją paspaudi. Nepatvirtintas adresas ištrinamas po dviejų dienų. Kiekviename laiške yra nuoroda, kaip jo atsisakyti. Jei paskyros neturi, tavo adresas ištrinamas, kai ją paspaudi. Kad išvengtume užklausų antplūdžio, ne ilgiau kaip dvi dienas saugome užšifruotą tavo tinklo kodą.
+Pranešimai tavo įrenginyje
+Tik jei paspaudi tam skirtą mygtuką, šis įrenginys praneša, kai kas nors tau atsako, tave pamini ar pacituoja. Tam saugome adresą, kurį tavo naršyklė mums duoda šiam įrenginiui, ir tavo kalbą. Žinutė keliauja per tavo naršyklės kūrėjo, pavyzdžiui, „Google“, „Apple“, „Mozilla“ ar „Microsoft“, paslaugą, užrakinta taip, kad ją perskaityti gali tik tavo įrenginys. Joje yra nario vardas ir tai, kas įvyko, o ne tekstas. Adresą ištriname, kai sustabdai pranešimus, atsijungi arba ištrini savo paskyrą.
+Kas mums padeda
+Paskyras, įrašus ir nuotraukas saugo „Supabase“ serveriuose Europos Sąjungoje. Laiškus siunčia „Resend“, Jungtinių Valstijų įmonė, kuri tam gauna tavo el. pašto adresą. Abi dirba mums ir negali naudoti tavo duomenų savo reikmėms. Tavo duomenų niekam neparduodame. Abi veda trumpus techninius žurnalus, kuriuose gali būti tavo IP adresas. Kad išverstume tai, ką parašai, į skaitytojo kalbą, siunčiame tik tekstą, be tavo vardo, Jungtinių Valstijų įmonei „Cloudflare“, kuri negali jo naudoti savo modeliams mokyti.
+Prašymai pašalinti
+Jei paprašai ką nors pašalinti, saugome tavo vardą, pavardę, el. paštą, tai, ką parašei, ir turinio adresą, kad galėtume jį peržiūrėti ir tau atsakyti, ir ištriname juos praėjus 180 dienų nuo prašymo užbaigimo. „Resend“ prašymą mūsų komandai perduoda el. paštu. Kad išvengtume užklausų antplūdžio, ne ilgiau kaip dvi dienas saugome užšifruotą tavo tinklo kodą.
+Tavo teisės
+Nustatymuose gali pataisyti savo duomenis, atsisiųsti viską, ką apie tave saugome, ir ištrinti savo paskyrą su viskuo, kas joje yra. Taip pat gali rašyti adresu aflaak-community@googlegroups.com ir gali pasiskųsti savo šalies duomenų apsaugos institucijai.
+Jaunimas
+Bendruomenė skirta 16 metų ir vyresniems žmonėms. Jei žinai, kad paskyrą turi jaunesnis vaikas, pasakyk mums ir ją pašalinsime.
+YouTube
+Iš „YouTube“ nieko neįkeliama, kol nepaspaudi leidimo mygtuko. Nuo tada galioja „YouTube“ privatumo politika.
+Pirmoji kalba
+Kai atveri aflaak.tv be kalbos adrese, mūsų serveris iš tavo IP adreso nuskaito tavo ryšio šalį, kad parinktų pirmąją kalbą. Nesaugome nei adreso, nei šalies, o tavo pasirinkta kalba visada svarbesnė.
+Tavo įrenginyje
+Tavo pasirinkta kalba įsimenama tavo naršyklėje. Gali ją bet kada išvalyti kartu su naršyklės svetainių duomenimis. Žaidimas „Atspėk radinį“ tavo naršyklėje saugo tavo atsakymus, taškus ir dienas iš eilės. Jis prisimena ir tavo balsus. Tavo spėjimai žaidime lieka tavo įrenginyje; kai užbaigi dienos daiktą, mums išsiunčiami tik tavo taškai, kad parodytume, kaip atrodai tarp tos dienos žaidėjų.
+Balsavimai ir kasdienis žaidimas
+Saugome, kiek balsų gavo kiekvienas atsakymas, ir kiekvienos žaidimo dienos, kiek žaidėjų surinko kiekvieną taškų skaičių. Nesaugome, kas balsavo ar žaidė, nei su tuo susijusio vardo ar paskyros. Kad balsas ar rezultatas būtų skaičiuojamas kartą, iki kitos dienos saugome užšifruotus tinklo ir atsitiktinio skaičiaus iš tavo naršyklės kodus.
+Kur saugomi duomenys
+Svetainę talpina „GitHub Pages“, kuri veda techninius žurnalus. Apsilankymų skaičiai saugomi kanalui priklausančioje „Google“ skaičiuoklėje, o puslapiuose rodomus skaičius saugo „Supabase“.

@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privatësia
+Një llogari vetëm nëse e do.
+Vizitat
+I numërojmë shikimet e faqeve që të dimë cilët artikuj lexohen. Për çdo shikim ruajmë faqen, gjuhën, sajtin nga ke ardhur, zonën orare të pajisjes sate (nga e cila hamendësojmë vendin), sa kohë ka qenë e hapur faqja dhe deri ku është lëvizur. Nuk e ruajmë adresën tënde IP, një emër ose një shenjë që të ndjek. Te çdo artikull shihet sa herë është hapur, dhe te çdo postim i komunitetit sa herë është shfaqur në ekranet e vizitorëve. Që një vizitor të numërohet një herë në ditë, ruajmë deri të nesërmen kode të koduara të rrjetit, të shfletuesit dhe të faqes. Ato nuk tregojnë cilat faqe lexon.
+Llogaria jote
+Nëse hap një llogari, ruajmë emailin tënd, një formë të koduar të fjalëkalimit tënd që nuk mund ta lexojmë, emrin tënd të përdoruesit, emrin që ke zgjedhur dhe ditën kur i ke pranuar kushtet. Emaili yt nuk u tregohet kurrë anëtarëve të tjerë. Nëse hyn me Google, Google na jep adresën tënde të emailit dhe numrin e llogarisë sate Google, asgjë tjetër: as fjalëkalimin, as kontaktet, as skedarët. Google atëherë e di që e përdor këtë sajt. Këto na duhen që llogaria jote të funksionojë.
+Çfarë bën në komunitet
+Ruajmë postimet, komentet, fotot dhe pëlqimet e tua, anëtarët që ndjek, hesht ose bllokon, temat që ndjek, postimet që ruan, njoftimet dhe raportimet e tua. Postimet, komentet, fotot dhe faqja jote janë publike: kushdo mund t’i lexojë. Kë dhe çfarë ndjek, kë hesht ose bllokon dhe çfarë ruan i sheh vetëm ti. Vendin, kamerën dhe kohën e fshehur në një foto i heqim para se ta ruajmë. Regjistri yt mbledh në një faqe kontributet e tua publike dhe ditën kur je bashkuar. Askush përveç teje nuk e sheh derisa t’ia aktivizosh lidhjen; atëherë kushdo që ka lidhjen i sheh pjesët që ke zgjedhur, derisa ta çaktivizosh.
+Siguria
+Për të ndalur robotët ruajmë deri në dy ditë një kod të koduar të rrjetit nga ka ardhur një llogari e re dhe numërojmë sa shpesh shkruan një llogari. Çfarë heqim ruhet deri në 180 ditë, në rast se kundërshton ose e kërkon ligji, dhe pastaj fshihet.
+Letra e përjavshme
+Filmat, zbulimet dhe artikujt e rinj t’i dërgojmë me email vetëm nëse e kërkon: me kutinë në llogarinë tënde ose me formularin në sajt. Me formularin të dërgojmë më parë një mesazh të vetëm me një lidhje, dhe letra fillon vetëm pasi ta shtypësh. Një adresë që nuk konfirmohet fshihet pas dy ditësh. Çdo letër ka një lidhje për ta ndalur. Nëse nuk ke llogari, adresa jote fshihet kur e shtyp. Për të parandaluar vërshimin e kërkesave ruajmë deri në dy ditë një kod të koduar të rrjetit tënd.
+Njoftimet në pajisjen tënde
+Vetëm nëse e shtyp butonin për këtë, kjo pajisje të tregon kur dikush të përgjigjet, të përmend ose të citon. Për këtë ruajmë adresën që na jep shfletuesi yt për këtë pajisje, dhe gjuhën tënde. Mesazhi udhëton përmes shërbimit të prodhuesit të shfletuesit tënd, si Google, Apple, Mozilla ose Microsoft, i kyçur ashtu që vetëm pajisja jote ta lexojë. Ai përmban emrin e anëtarit dhe çfarë ndodhi, jo tekstin. Adresën e fshijmë kur i ndal njoftimet, del nga llogaria ose e fshin llogarinë tënde.
+Kush na ndihmon
+Llogaritë, postimet dhe fotot i ruan Supabase në serverë në Bashkimin Evropian. Mesazhet i dërgon Resend, një kompani në Shtetet e Bashkuara, e cila për këtë merr adresën tënde të emailit. Të dyja punojnë për ne dhe nuk kanë të drejtë t’i përdorin të dhënat e tua për vete. Të dhënat e tua nuk ia shesim askujt. Të dyja mbajnë regjistra të shkurtër teknikë, që mund të përfshijnë adresën tënde IP. Për të përkthyer atë që shkruan në gjuhën e lexuesit dërgojmë vetëm tekstin, pa emrin tënd, te Cloudflare, një kompani në Shtetet e Bashkuara, e cila nuk ka të drejtë ta përdorë për të trajnuar modelet e saj.
+Kërkesat për heqje
+Nëse na kërkon të heqim diçka, ruajmë emrin tënd, emailin tënd, atë që ke shkruar dhe adresën e përmbajtjes, që ta shqyrtojmë dhe të të përgjigjemi, dhe i fshijmë 180 ditë pasi të mbyllet kërkesa. Resend ia çon kërkesën ekipit tonë me email. Për të parandaluar vërshimin e kërkesave ruajmë deri në dy ditë një kod të koduar të rrjetit tënd.
+Të drejtat e tua
+Te cilësimet mund t’i korrigjosh të dhënat e tua, të shkarkosh gjithçka që ruajmë për ty dhe ta fshish llogarinë tënde me gjithçka që përmban. Mund edhe të shkruash te aflaak-community@googlegroups.com dhe mund të ankohesh te autoriteti për mbrojtjen e të dhënave në vendin tënd.
+Të rinjtë
+Komuniteti është për njerëz 16 vjeç ose më shumë. Nëse di që një fëmijë më i vogël ka llogari, na trego dhe do ta heqim.
+YouTube
+Nga YouTube nuk ngarkohet asgjë derisa të shtypësh butonin e luajtjes. Që nga ai çast vlen politika e privatësisë së YouTube.
+Gjuha e parë
+Kur e hap aflaak.tv pa një gjuhë në adresë, serveri ynë e lexon nga adresa jote IP vendin e lidhjes sate për të zgjedhur gjuhën e parë. Nuk ruajmë as adresën, as vendin, dhe një gjuhë që e zgjedh vetë ka gjithmonë përparësi.
+Në pajisjen tënde
+Gjuha që zgjedh mbahet mend në shfletuesin tënd. Mund ta fshish në çdo kohë bashkë me të dhënat e sajteve në shfletues. Loja Gjej objektin i ruan në shfletuesin tënd përgjigjet, pikët dhe ditët e tua radhazi. Ajo mban mend edhe votat e tua. Hamendjet e tua në lojë mbeten në pajisjen tënde; kur e mbaron objektin e ditës, na dërgohen vetëm pikët e tua, për të treguar si qëndron mes lojtarëve të asaj dite.
+Votimet dhe loja e përditshme
+Ruajmë sa vota mori çdo përgjigje dhe, për çdo ditë të lojës, sa lojtarë arritën çdo rezultat. Nuk ruajmë kush votoi ose kush luajti, as një emër ose llogari bashkë me të. Që një votë ose rezultat të numërohet një herë, ruajmë deri të nesërmen kode të koduara të rrjetit dhe të një numri të rastit nga shfletuesi yt.
+Ku ruhen të dhënat
+Sajti strehohet nga GitHub Pages, që mban regjistra teknikë. Numrat e vizitave ruhen në një fletëllogaritëse Google që i përket kanalit, dhe numrat që shfaqen në faqe i ruan Supabase.

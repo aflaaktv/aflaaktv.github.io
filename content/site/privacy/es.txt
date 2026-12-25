@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privacidad
+Una cuenta solo si quieres tenerla.
+Visitas
+Contamos las visitas a las páginas para saber qué artículos se leen. De cada visita guardamos la página, el idioma, el sitio desde el que llegaste, la zona horaria de tu dispositivo (por la que deducimos el país), cuánto tiempo estuvo abierta la página y hasta dónde se desplazó. No guardamos tu dirección IP, ni un nombre, ni un identificador que te siga. Cada artículo muestra cuántas veces se ha abierto, y cada publicación de la comunidad cuántas veces ha aparecido en las pantallas de los visitantes. Para que un visitante cuente una vez al día, guardamos códigos cifrados de la red, el navegador y la página hasta el día siguiente. No revelan qué páginas lees.
+Tu cuenta
+Si abres una cuenta, guardamos tu correo, una forma cifrada de tu contraseña que no podemos leer, tu nombre de usuario, el nombre que elegiste y el día en que aceptaste las condiciones. Tu correo no se muestra nunca a otros miembros. Si entras con Google, Google nos da tu dirección de correo y el número de tu cuenta de Google, nada más: ni tu contraseña, ni tus contactos, ni tus archivos. Google sabe entonces que usas este sitio. Necesitamos estos datos para que tu cuenta funcione.
+Lo que haces en la comunidad
+Guardamos tus publicaciones, comentarios, fotos y me gusta, los miembros que sigues, silencias o bloqueas, los temas que sigues, las publicaciones que guardas, tus notificaciones y tus denuncias. Las publicaciones, los comentarios, las fotos y tu página son públicos: cualquiera puede leerlos. A quién y qué sigues, a quién silencias o bloqueas y lo que guardas solo lo ves tú. Quitamos el lugar, la cámara y la hora ocultos en una foto antes de guardarla. Tu historial reúne en una página tus aportaciones públicas y el día en que te uniste. Nadie más que tú lo ve hasta que activas su enlace; entonces cualquiera que tenga el enlace ve las partes que elegiste, hasta que lo desactivas.
+Seguridad
+Para frenar a los robots guardamos, durante un máximo de dos días, un código cifrado de la red desde la que se creó una cuenta nueva, y contamos con qué frecuencia escribe una cuenta. Lo que retiramos se conserva hasta 180 días por si te opones o la ley lo exige, y después se borra.
+La carta semanal
+Te enviamos por correo las películas, los descubrimientos y los artículos nuevos solo si lo pides: con la casilla de tu cuenta o con el formulario del sitio. Con el formulario te enviamos primero un único mensaje con un enlace, y la carta empieza solo después de que lo pulses. Una dirección sin confirmar se borra a los dos días. Cada carta lleva un enlace para dejar de recibirla. Si no tienes cuenta, tu dirección se borra cuando lo pulsas. Para evitar avalanchas de solicitudes guardamos un código cifrado de tu red durante un máximo de dos días.
+Notificaciones en tu dispositivo
+Solo si pulsas el botón para ello, este dispositivo te avisa cuando alguien te responde, te menciona o te cita. Para eso guardamos la dirección que tu navegador nos da para este dispositivo, y tu idioma. El mensaje viaja por el servicio del fabricante de tu navegador, como Google, Apple, Mozilla o Microsoft, cerrado de modo que solo tu dispositivo puede leerlo. Contiene el nombre del miembro y lo que ocurrió, no el texto. Borramos la dirección cuando pulsas detener, cierras la sesión o eliminas tu cuenta.
+Quién nos ayuda
+Las cuentas, las publicaciones y las fotos las almacena Supabase en servidores de la Unión Europea. Los mensajes los envía Resend, una empresa de Estados Unidos, que recibe para ello tu dirección de correo. Ambas trabajan para nosotros y no pueden usar tus datos para sí mismas. No vendemos tus datos a nadie. Ambas conservan registros técnicos breves, que pueden incluir tu dirección IP. Para traducir lo que escribes al idioma del lector enviamos solo el texto, sin tu nombre, a Cloudflare, una empresa de Estados Unidos, que no puede usarlo para entrenar sus modelos.
+Solicitudes de retirada
+Si nos pides que retiremos algo, guardamos tu nombre, tu correo, lo que escribiste y la dirección del contenido, para poder examinarlo y responderte, y los borramos 180 días después de cerrar la solicitud. Resend lleva la solicitud a nuestro equipo por correo. Para evitar avalanchas de solicitudes guardamos un código cifrado de tu red durante un máximo de dos días.
+Tus derechos
+En los ajustes puedes corregir tus datos, descargar todo lo que guardamos sobre ti y eliminar tu cuenta con todo lo que contiene. También puedes escribir a aflaak-community@googlegroups.com, y puedes reclamar ante la autoridad de protección de datos de tu país.
+Jóvenes
+La comunidad es para personas de 16 años o más. Si sabes que un menor de esa edad tiene una cuenta, dínoslo y la eliminaremos.
+YouTube
+No se carga nada de YouTube hasta que pulsas reproducir. A partir de ese momento se aplica la política de privacidad de YouTube.
+El primer idioma
+Cuando abres aflaak.tv sin un idioma en la dirección, nuestro servidor lee en tu dirección IP el país de tu conexión para elegir el primer idioma. No guardamos ni la dirección ni el país, y un idioma que elijas tú siempre tiene prioridad.
+En tu dispositivo
+El idioma que eliges se recuerda en tu navegador. Puedes borrarlo en cualquier momento con los datos de sitios de tu navegador. El juego Adivina la pieza guarda en tu navegador tus respuestas, tus puntos y tus días seguidos. También recuerda tus votos. Tus intentos en el juego se quedan en tu dispositivo; cuando terminas la pieza del día, solo se nos envían tus puntos, para mostrarte cómo quedas entre los jugadores de ese día.
+Las votaciones y el juego diario
+Guardamos cuántos votos recibió cada respuesta y, para cada día del juego, cuántos jugadores alcanzaron cada puntuación. No guardamos quién votó ni quién jugó, ni un nombre o una cuenta junto a ello. Para que un voto o una puntuación cuente una sola vez, guardamos códigos cifrados de la red y de un número aleatorio de tu navegador hasta el día siguiente.
+Dónde se guardan los datos
+El sitio está alojado en GitHub Pages, que conserva registros técnicos. Los recuentos de visitas se guardan en una hoja de cálculo de Google que pertenece al canal, y los números que se muestran en las páginas los guarda Supabase.

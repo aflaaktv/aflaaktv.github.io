@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Soukromí
+Účet, jen pokud ho chcete.
+Návštěvy
+Počítáme zobrazení stránek, abychom věděli, které články se čtou. U každého zobrazení uložíme stránku, jazyk, web, ze kterého jste přišli, časové pásmo vašeho zařízení (podle něhož odhadujeme zemi), jak dlouho byla stránka otevřená a kam až se posunula. Neukládáme vaši IP adresu, jméno ani značku, která by vás sledovala. U každého článku je vidět, kolikrát byl otevřen, a u každého příspěvku komunity, kolikrát se objevil na obrazovkách návštěvníků. Aby se jeden návštěvník počítal jednou za den, uchováváme do příštího dne zašifrované kódy sítě, prohlížeče a stránky. Neukazují, které stránky čtete.
+Váš účet
+Pokud si otevřete účet, uchováváme váš e-mail, zašifrovanou podobu vašeho hesla, kterou neumíme přečíst, vaše uživatelské jméno, jméno, které jste si zvolili, a den, kdy jste přijali podmínky. Váš e-mail se nikdy neukazuje ostatním členům. Pokud vstoupíte přes Google, Google nám dá vaši e-mailovou adresu a číslo vašeho účtu Google, nic jiného: ani heslo, ani kontakty, ani soubory. Google pak ví, že používáte tento web. Tyto údaje potřebujeme, aby váš účet fungoval.
+Co děláte v komunitě
+Uchováváme vaše příspěvky, komentáře, fotografie a označení To se mi líbí, členy, které sledujete, ztlumíte nebo zablokujete, témata, která sledujete, příspěvky, které si uložíte, vaše oznámení a vaše nahlášení. Příspěvky, komentáře, fotografie a vaše stránka jsou veřejné: může si je přečíst kdokoli. Koho a co sledujete, koho ztlumíte nebo zablokujete a co si uložíte, vidíte jen vy. Než fotografii uložíme, odstraníme z ní skryté místo, fotoaparát a čas. Váš záznam shromažďuje na jedné stránce vaše veřejné příspěvky a den, kdy jste se připojili. Nikdo kromě vás ho nevidí, dokud nezapnete jeho odkaz; potom každý, kdo má odkaz, vidí části, které jste vybrali, dokud ho nevypnete.
+Bezpečnost
+Abychom zastavili roboty, uchováváme nejvýše dva dny zašifrovaný kód sítě, ze které přišel nový účet, a počítáme, jak často účet píše. Co odstraníme, uchováváme nejvýše 180 dní pro případ, že byste vznesli námitku nebo to vyžadoval zákon, a potom to smažeme.
+Týdenní dopis
+Nové filmy, objevy a články vám posíláme e-mailem, jen pokud o to požádáte: políčkem ve svém účtu nebo formulářem na webu. U formuláře vám nejdřív pošleme jedinou zprávu s odkazem a dopis začne až poté, co ho stisknete. Adresa, která není potvrzena, se po dvou dnech smaže. V každém dopise je odkaz k odhlášení. Pokud nemáte účet, vaše adresa se smaže, když ho stisknete. Abychom zabránili záplavě žádostí, uchováváme nejvýše dva dny zašifrovaný kód vaší sítě.
+Oznámení na vašem zařízení
+Jen pokud stisknete příslušné tlačítko, toto zařízení vám dá vědět, když vám někdo odpoví, zmíní vás nebo vás cituje. K tomu uchováváme adresu, kterou nám pro toto zařízení dá váš prohlížeč, a váš jazyk. Zpráva putuje přes službu výrobce vašeho prohlížeče, například Google, Apple, Mozilla nebo Microsoft, uzamčená tak, že ji může přečíst jen vaše zařízení. Je v ní jméno člena a to, co se stalo, ne text. Adresu smažeme, když oznámení zastavíte, odhlásíte se nebo smažete svůj účet.
+Kdo nám pomáhá
+Účty, příspěvky a fotografie ukládá Supabase na serverech v Evropské unii. Zprávy posílá Resend, společnost ve Spojených státech, která k tomu dostane vaši e-mailovou adresu. Obě pracují pro nás a nesmějí používat vaše údaje pro sebe. Vaše údaje nikomu neprodáváme. Obě vedou krátké technické záznamy, ve kterých může být vaše IP adresa. Abychom to, co napíšete, přeložili do jazyka čtenáře, posíláme samotný text, bez vašeho jména, společnosti Cloudflare ve Spojených státech, která ho nesmí používat k trénování svých modelů.
+Žádosti o odstranění
+Pokud nás požádáte, abychom něco odstranili, uchováváme vaše jméno, váš e-mail, to, co jste napsali, a adresu obsahu, abychom si ho mohli prohlédnout a odpovědět vám, a smažeme je 180 dní po uzavření žádosti. Resend doručí žádost našemu týmu e-mailem. Abychom zabránili záplavě žádostí, uchováváme nejvýše dva dny zašifrovaný kód vaší sítě.
+Vaše práva
+V nastavení můžete opravit své údaje, stáhnout si vše, co o vás uchováváme, a smazat svůj účet se vším, co obsahuje. Můžete také napsat na aflaak-community@googlegroups.com a můžete podat stížnost úřadu pro ochranu údajů ve své zemi.
+Mladí lidé
+Komunita je pro lidi ve věku 16 let nebo starší. Pokud víte, že účet má mladší dítě, řekněte nám to a my ho odstraníme.
+YouTube
+Z YouTube se nic nenačte, dokud nestisknete přehrávání. Od té chvíle platí zásady ochrany soukromí YouTube.
+První jazyk
+Když otevřete aflaak.tv bez jazyka v adrese, náš server přečte z vaší IP adresy zemi vašeho připojení, aby vybral první jazyk. Neuchováváme ani adresu, ani zemi a jazyk, který si vyberete sami, má vždy přednost.
+Na vašem zařízení
+Jazyk, který si vyberete, si zapamatuje váš prohlížeč. Kdykoli ho můžete smazat spolu s daty webů v prohlížeči. Hra „Uhodněte předmět“ uchovává ve vašem prohlížeči vaše odpovědi, body a dny v řadě. Pamatuje si i vaše hlasy. Vaše tipy ve hře zůstávají na vašem zařízení; když dokončíte předmět dne, pošlou se nám jen vaše body, abychom ukázali, jak jste na tom mezi hráči toho dne.
+Hlasování a denní hra
+Uchováváme, kolik hlasů dostala každá odpověď, a pro každý den hry, kolik hráčů dosáhlo kterého skóre. Neuchováváme, kdo hlasoval nebo hrál, ani jméno či účet k tomu. Aby se hlas nebo skóre počítaly jednou, uchováváme do příštího dne zašifrované kódy sítě a náhodného čísla z vašeho prohlížeče.
+Kde se údaje uchovávají
+Web je umístěn na GitHub Pages, které vedou technické záznamy. Počty návštěv se uchovávají v tabulce Google, která patří kanálu, a čísla zobrazená na stránkách uchovává Supabase.

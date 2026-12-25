@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Persónuvernd
+Aðgangur aðeins ef þú vilt.
+Heimsóknir
+Við teljum síðuflettingar til að vita hvaða greinar eru lesnar. Fyrir hverja flettingu geymum við síðuna, tungumálið, vefinn sem þú komst frá, tímabelti tækisins þíns (sem við giskum á landið út frá), hve lengi síðan var opin og hve langt var skrunað. Við geymum ekki IP-töluna þína, nafn eða auðkenni sem fylgir þér. Við hverja grein sést hve oft hún hefur verið opnuð og við hverja færslu í samfélaginu hve oft hún hefur birst á skjám gesta. Svo að hver gestur teljist einu sinni á dag geymum við dulkóðaða kóða netsins, vafrans og síðunnar til næsta dags. Þeir sýna ekki hvaða síður þú lest.
+Aðgangurinn þinn
+Ef þú opnar aðgang geymum við netfangið þitt, dulkóðaða mynd af lykilorðinu þínu sem við getum ekki lesið, notandanafnið þitt, nafnið sem þú valdir og daginn sem þú samþykktir skilmálana. Netfangið þitt er aldrei sýnt öðrum félögum. Ef þú kemur inn með Google gefur Google okkur netfangið þitt og númer Google-reikningsins þíns, ekkert annað: hvorki lykilorð, tengiliði né skrár. Google veit þá að þú notar þennan vef. Við þurfum þetta til að aðgangurinn þinn virki.
+Það sem þú gerir í samfélaginu
+Við geymum færslurnar þínar, athugasemdir, myndir og það sem þér líkar við, félagana sem þú fylgir, þaggar niður í eða lokar á, efnin sem þú fylgir, færslurnar sem þú vistar, tilkynningarnar þínar og ábendingar um brot. Færslur, athugasemdir, myndir og síðan þín eru opinberar: hver sem er getur lesið þær. Hverjum og hverju þú fylgir, í hverjum þú þaggar eða á hverja þú lokar og hvað þú vistar sérð aðeins þú. Við fjarlægjum stað, myndavél og tíma sem leynast í mynd áður en við geymum hana. Yfirlitið þitt safnar opinberu framlagi þínu og deginum sem þú bættist við á eina síðu. Enginn nema þú sér það fyrr en þú kveikir á hlekknum að því; þá sjá allir sem hafa hlekkinn þá hluta sem þú valdir, þar til þú slekkur á honum.
+Öryggi
+Til að stöðva vélmenni geymum við í allt að tvo daga dulkóðaðan kóða netsins sem nýr aðgangur kom frá og teljum hve oft aðgangur skrifar. Það sem við fjarlægjum er geymt í allt að 180 daga ef þú skyldir andmæla eða lög krefjast þess og er síðan eytt.
+Vikulega bréfið
+Við sendum þér nýjar myndir, uppgötvanir og greinar í tölvupósti aðeins ef þú biður um það: með reitnum í aðganginum þínum eða með eyðublaðinu á vefnum. Með eyðublaðinu sendum við þér fyrst ein skilaboð með hlekk og bréfið byrjar ekki fyrr en þú hefur ýtt á hann. Netfangi sem er ekki staðfest er eytt eftir tvo daga. Í hverju bréfi er hlekkur til að hætta. Ef þú ert ekki með aðgang er netfanginu þínu eytt þegar þú ýtir á hann. Til að koma í veg fyrir flóð beiðna geymum við dulkóðaðan kóða netsins þíns í allt að tvo daga.
+Tilkynningar í tækinu þínu
+Aðeins ef þú ýtir á hnappinn til þess lætur þetta tæki þig vita þegar einhver svarar þér, nefnir þig eða vitnar í þig. Til þess geymum við vistfangið sem vafrinn þinn gefur okkur fyrir þetta tæki og tungumálið þitt. Skilaboðin fara um þjónustu framleiðanda vafrans þíns, svo sem Google, Apple, Mozilla eða Microsoft, læst þannig að aðeins tækið þitt getur lesið þau. Í þeim er nafn félagans og það sem gerðist, ekki textinn. Við eyðum vistfanginu þegar þú stöðvar tilkynningar, skráir þig út eða eyðir aðganginum þínum.
+Hverjir hjálpa okkur
+Aðgangar, færslur og myndir eru geymd hjá Supabase á netþjónum í Evrópusambandinu. Skilaboð sendir Resend, fyrirtæki í Bandaríkjunum, sem fær til þess netfangið þitt. Bæði vinna fyrir okkur og mega ekki nota gögnin þín fyrir sig. Við seljum engum gögnin þín. Bæði halda stuttar tæknilegar skrár sem geta innihaldið IP-töluna þína. Til að þýða það sem þú skrifar á tungumál lesandans sendum við aðeins textann, án nafns þíns, til Cloudflare, fyrirtækis í Bandaríkjunum, sem má ekki nota hann til að þjálfa líkön sín.
+Beiðnir um að fjarlægja
+Ef þú biður okkur að fjarlægja eitthvað geymum við nafnið þitt, netfangið þitt, það sem þú skrifaðir og slóð efnisins, svo að við getum skoðað það og svarað þér, og eyðum þeim 180 dögum eftir að beiðninni er lokað. Resend flytur teyminu okkar beiðnina í tölvupósti. Til að koma í veg fyrir flóð beiðna geymum við dulkóðaðan kóða netsins þíns í allt að tvo daga.
+Réttindi þín
+Í stillingum geturðu leiðrétt upplýsingarnar þínar, sótt allt sem við geymum um þig og eytt aðganginum þínum með öllu sem í honum er. Þú getur líka skrifað til aflaak-community@googlegroups.com og þú getur kvartað til persónuverndaryfirvalda í þínu landi.
+Ungt fólk
+Samfélagið er fyrir fólk sem er 16 ára eða eldra. Ef þú veist að yngra barn er með aðgang skaltu segja okkur það og við fjarlægjum hann.
+YouTube
+Ekkert er sótt frá YouTube fyrr en þú ýtir á spila. Upp frá því gildir persónuverndarstefna YouTube.
+Fyrsta tungumálið
+Þegar þú opnar aflaak.tv án tungumáls í slóðinni les netþjónninn okkar land tengingarinnar þinnar úr IP-tölunni þinni til að velja fyrsta tungumálið. Við geymum hvorki töluna né landið, og tungumál sem þú velur gengur alltaf fyrir.
+Í tækinu þínu
+Vafrinn þinn man tungumálið sem þú velur. Þú getur eytt því hvenær sem er með vefgögnum vafrans. Leikurinn Giskaðu á gripinn geymir svörin þín, stigin og dagana þína í röð í vafranum þínum. Hann man líka atkvæðin þín. Ágiskanir þínar í leiknum verða eftir í tækinu þínu; þegar þú lýkur grip dagsins eru aðeins stigin þín send til okkar, til að sýna hvar þú stendur meðal leikmanna þess dags.
+Atkvæðagreiðslur og daglegi leikurinn
+Við geymum hve mörg atkvæði hvert svar fékk og, fyrir hvern dag leiksins, hve margir leikmenn náðu hverjum stigafjölda. Við geymum ekki hver greiddi atkvæði eða hver spilaði, né nafn eða aðgang með því. Svo að atkvæði eða stig teljist einu sinni geymum við dulkóðaða kóða netsins og slembitölu úr vafranum þínum til næsta dags.
+Hvar gögnin eru geymd
+Vefurinn er hýstur hjá GitHub Pages, sem heldur tæknilegar skrár. Fjöldi heimsókna er geymdur í Google-töflureikni sem rásin á og tölurnar sem sjást á síðunum geymir Supabase.

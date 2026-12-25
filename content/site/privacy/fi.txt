@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Tietosuoja
+Tili vain, jos haluat sellaisen.
+Käynnit
+Laskemme sivujen katselut, jotta tiedämme, mitä artikkeleita luetaan. Jokaisesta katselusta tallennamme sivun, kielen, sivuston, jolta tulit, laitteesi aikavyöhykkeen (josta arvaamme maan), kuinka kauan sivu oli auki ja kuinka pitkälle sitä vieritettiin. Emme tallenna IP-osoitettasi, nimeä emmekä tunnistetta, joka seuraisi sinua. Jokaisesta artikkelista näkyy, kuinka monta kertaa se on avattu, ja jokaisesta yhteisön julkaisusta, kuinka monta kertaa se on näkynyt kävijöiden näytöillä. Jotta yksi kävijä laskettaisiin kerran päivässä, säilytämme verkon, selaimen ja sivun salattuja koodeja seuraavaan päivään. Ne eivät kerro, mitä sivuja luet.
+Tilisi
+Jos avaat tilin, säilytämme sähköpostiosoitteesi, salasanasi salatun muodon, jota emme voi lukea, käyttäjänimesi, valitsemasi nimen ja päivän, jona hyväksyit ehdot. Sähköpostiosoitettasi ei koskaan näytetä muille jäsenille. Jos tulet sisään Google-tilillä, Google antaa meille sähköpostiosoitteesi ja Google-tilisi numeron, ei muuta: ei salasanaasi, yhteystietojasi eikä tiedostojasi. Google tietää silloin, että käytät tätä sivustoa. Tarvitsemme näitä, jotta tilisi toimii.
+Mitä teet yhteisössä
+Säilytämme julkaisusi, kommenttisi, kuvasi ja tykkäyksesi, jäsenet, joita seuraat, jotka hiljennät tai estät, aiheet, joita seuraat, julkaisut, jotka tallennat, ilmoituksesi ja tekemäsi ilmiannot. Julkaisut, kommentit, kuvat ja sivusi ovat julkisia: kuka tahansa voi lukea ne. Ketä ja mitä seuraat, kenet hiljennät tai estät ja mitä tallennat, näkyy vain sinulle. Poistamme kuvaan kätketyn paikan, kameran ja ajan ennen kuin tallennamme kuvan. Koosteesi kerää yhdelle sivulle julkiset osallistumisesi ja liittymispäiväsi. Kukaan muu ei näe sitä, ennen kuin otat sen linkin käyttöön; silloin jokainen, jolla on linkki, näkee valitsemasi osat, kunnes poistat linkin käytöstä.
+Turvallisuus
+Robottien pysäyttämiseksi säilytämme enintään kaksi päivää salattua koodia verkosta, josta uusi tili tuli, ja laskemme, kuinka usein tili kirjoittaa. Se, minkä poistamme, säilytetään enintään 180 päivää siltä varalta, että vastustat poistoa tai laki vaatii sitä, ja hävitetään sitten.
+Viikoittainen kirje
+Lähetämme sinulle uudet elokuvat, löydöt ja artikkelit sähköpostitse vain, jos pyydät sitä: tilisi valintaruudulla tai sivuston lomakkeella. Lomakkeen jälkeen lähetämme sinulle ensin yhden viestin, jossa on linkki, ja kirje alkaa vasta, kun olet painanut sitä. Osoite, jota ei vahvisteta, poistetaan kahden päivän kuluttua. Jokaisessa kirjeessä on linkki, jolla sen voi lopettaa. Jos sinulla ei ole tiliä, osoitteesi poistetaan, kun painat sitä. Pyyntöjen tulvan estämiseksi säilytämme verkkosi salattua koodia enintään kaksi päivää.
+Ilmoitukset laitteellasi
+Vain jos painat sitä varten olevaa painiketta, tämä laite kertoo sinulle, kun joku vastaa sinulle, mainitsee sinut tai lainaa sinua. Sitä varten säilytämme osoitteen, jonka selaimesi antaa meille tätä laitetta varten, ja kielesi. Viesti kulkee selaimesi tekijän, esimerkiksi yhtiön Google, Apple, Mozilla tai Microsoft, palvelun kautta lukittuna niin, että vain sinun laitteesi voi lukea sen. Siinä on jäsenen nimi ja mitä tapahtui, ei tekstiä. Poistamme osoitteen, kun lopetat ilmoitukset, kirjaudut ulos tai poistat tilisi.
+Kuka auttaa meitä
+Tilit, julkaisut ja kuvat säilyttää Supabase palvelimilla Euroopan unionissa. Viestit lähettää Resend, yhdysvaltalainen yritys, joka saa sitä varten sähköpostiosoitteesi. Molemmat työskentelevät meille eivätkä saa käyttää tietojasi omiin tarkoituksiinsa. Emme myy tietojasi kenellekään. Molemmat pitävät lyhyitä teknisiä lokeja, joissa voi olla IP-osoitteesi. Kääntääksemme kirjoittamasi lukijan kielelle lähetämme pelkän tekstin, ilman nimeäsi, yhdysvaltalaiselle yritykselle Cloudflare, joka ei saa käyttää sitä malliensa kouluttamiseen.
+Poistopyynnöt
+Jos pyydät meitä poistamaan jotakin, säilytämme nimesi, sähköpostiosoitteesi, kirjoittamasi tekstin ja sisällön osoitteen, jotta voimme tutkia asian ja vastata sinulle, ja poistamme ne 180 päivän kuluttua pyynnön sulkemisesta. Resend toimittaa pyynnön tiimillemme sähköpostitse. Pyyntöjen tulvan estämiseksi säilytämme verkkosi salattua koodia enintään kaksi päivää.
+Oikeutesi
+Asetuksissa voit korjata tietojasi, ladata kaiken, mitä meillä on sinusta, ja poistaa tilisi kaikkine sisältöineen. Voit myös kirjoittaa osoitteeseen aflaak-community@googlegroups.com, ja voit valittaa maasi tietosuojaviranomaiselle.
+Nuoret
+Yhteisö on tarkoitettu 16 vuotta täyttäneille. Jos tiedät, että nuoremmalla lapsella on tili, kerro meille, niin poistamme sen.
+YouTube
+Mitään ei ladata palvelusta YouTube ennen kuin painat toistopainiketta. Siitä alkaen sovelletaan palvelun YouTube tietosuojakäytäntöä.
+Ensimmäinen kieli
+Kun avaat aflaak.tv-sivuston ilman kieltä osoitteessa, palvelimemme lukee IP-osoitteestasi yhteytesi maan valitakseen ensimmäisen kielen. Emme säilytä osoitetta emmekä maata, ja itse valitsemasi kieli on aina etusijalla.
+Laitteellasi
+Valitsemasi kieli muistetaan selaimessasi. Voit tyhjentää sen milloin tahansa selaimesi sivustotietojen mukana. Arvaa esine -peli säilyttää vastauksesi, pisteesi ja peräkkäiset päiväsi selaimessasi. Se muistaa myös äänesi. Arvauksesi pelissä pysyvät laitteellasi; kun saat päivän esineen valmiiksi, meille lähetetään vain pisteesi, jotta voimme näyttää, miten pärjäät sen päivän pelaajiin verrattuna.
+Äänestykset ja päivittäinen peli
+Säilytämme, kuinka monta ääntä kukin vastaus sai, ja jokaiselta pelin päivältä, kuinka moni pelaaja sai minkäkin pistemäärän. Emme säilytä, kuka äänesti tai pelasi, emmekä siihen liittyvää nimeä tai tiliä. Jotta ääni tai tulos laskettaisiin kerran, säilytämme verkon ja selaimesi satunnaisluvun salattuja koodeja seuraavaan päivään.
+Missä tietoja säilytetään
+Sivustoa ylläpitää GitHub Pages, joka pitää teknisiä lokeja. Käyntimäärät ovat kanavan omistamassa Google-laskentataulukossa, ja sivuilla näkyvät luvut säilyttää Supabase.

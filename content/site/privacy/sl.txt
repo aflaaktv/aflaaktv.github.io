@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Zasebnost
+Račun samo, če ga želite.
+Obiski
+Štejemo oglede strani, da vemo, kateri članki se berejo. Za vsak ogled shranimo stran, jezik, spletno mesto, s katerega ste prišli, časovni pas vaše naprave (iz katerega sklepamo o državi), kako dolgo je bila stran odprta in do kod je bila pomaknjena. Ne shranjujemo vašega naslova IP, imena ali oznake, ki bi vam sledila. Pri vsakem članku piše, kolikokrat je bil odprt, pri vsaki objavi v skupnosti pa, kolikokrat se je pojavila na zaslonih obiskovalcev. Da se obiskovalec šteje enkrat na dan, do naslednjega dne hranimo šifrirane kode omrežja, brskalnika in strani. Te ne pokažejo, katere strani berete.
+Vaš račun
+Če odprete račun, hranimo vaš e-poštni naslov, šifrirano obliko vašega gesla, ki je ne moremo prebrati, vaše uporabniško ime, ime, ki ste ga izbrali, in dan, ko ste sprejeli pogoje. Vaš e-poštni naslov se drugim članom nikoli ne pokaže. Če vstopite prek računa Google, nam Google da vaš e-poštni naslov in številko vašega računa Google, nič drugega: ne gesla, ne stikov, ne datotek. Google potem ve, da uporabljate to spletno mesto. Te podatke potrebujemo, da vaš račun deluje.
+Kaj počnete v skupnosti
+Hranimo vaše objave, komentarje, fotografije in všečke, člane, ki jim sledite, jih utišate ali blokirate, teme, ki jim sledite, objave, ki jih shranite, vaša obvestila in vaše prijave. Objave, komentarji, fotografije in vaša stran so javni: bere jih lahko vsakdo. Komu in čemu sledite, koga utišate ali blokirate in kaj shranite, vidite samo vi. Preden fotografijo shranimo, iz nje odstranimo skriti kraj, fotoaparat in čas. Vaša evidenca na eni strani zbere vaše javne prispevke in dan, ko ste se pridružili. Nihče razen vas je ne vidi, dokler ne vklopite njene povezave; potem vsakdo s povezavo vidi dele, ki ste jih izbrali, dokler je ne izklopite.
+Varnost
+Da ustavimo robote, največ dva dni hranimo šifrirano kodo omrežja, iz katerega je prišel nov račun, in štejemo, kako pogosto račun piše. Kar odstranimo, hranimo do 180 dni, če bi ugovarjali ali če to zahteva zakon, nato pa izbrišemo.
+Tedensko pismo
+Nove filme, odkritja in članke vam po e-pošti pošiljamo samo, če za to prosite: s poljem v svojem računu ali z obrazcem na spletnem mestu. Pri obrazcu vam najprej pošljemo eno sporočilo s povezavo, pismo pa se začne šele, ko jo pritisnete. Naslov, ki ni potrjen, se po dveh dneh izbriše. V vsakem pismu je povezava za odjavo. Če nimate računa, se vaš naslov izbriše, ko jo pritisnete. Da preprečimo poplavo zahtev, največ dva dni hranimo šifrirano kodo vašega omrežja.
+Obvestila na vaši napravi
+Samo če pritisnete gumb za to, vam ta naprava sporoči, ko vam kdo odgovori, vas omeni ali citira. Za to hranimo naslov, ki nam ga za to napravo da vaš brskalnik, in vaš jezik. Sporočilo potuje prek storitve izdelovalca vašega brskalnika, na primer Google, Apple, Mozilla ali Microsoft, zaklenjeno tako, da ga lahko prebere samo vaša naprava. V njem sta ime člana in to, kar se je zgodilo, ne pa besedilo. Naslov izbrišemo, ko obvestila ustavite, se odjavite ali izbrišete račun.
+Kdo nam pomaga
+Račune, objave in fotografije hrani Supabase na strežnikih v Evropski uniji. Sporočila pošilja Resend, podjetje v Združenih državah, ki za to prejme vaš e-poštni naslov. Obe podjetji delata za nas in vaših podatkov ne smeta uporabljati zase. Vaših podatkov ne prodajamo nikomur. Obe vodita kratke tehnične dnevnike, v katerih je lahko vaš naslov IP. Da to, kar napišete, prevedemo v jezik bralca, pošljemo samo besedilo, brez vašega imena, podjetju Cloudflare v Združenih državah, ki ga ne sme uporabljati za učenje svojih modelov.
+Zahteve za odstranitev
+Če nas prosite, naj kaj odstranimo, hranimo vaše ime, vaš e-poštni naslov, kar ste napisali, in naslov vsebine, da si jo lahko ogledamo in vam odgovorimo, ter jih izbrišemo 180 dni po zaprtju zahteve. Resend zahtevo po e-pošti prenese naši ekipi. Da preprečimo poplavo zahtev, največ dva dni hranimo šifrirano kodo vašega omrežja.
+Vaše pravice
+V nastavitvah lahko popravite svoje podatke, prenesete vse, kar hranimo o vas, in izbrišete račun z vsem, kar vsebuje. Lahko tudi pišete na aflaak-community@googlegroups.com in se lahko pritožite organu za varstvo podatkov svoje države.
+Mladi
+Skupnost je za ljudi, stare 16 let ali več. Če veste, da ima račun mlajši otrok, nam povejte in ga bomo odstranili.
+YouTube
+Z YouTuba se nič ne naloži, dokler ne pritisnete predvajanja. Od takrat velja pravilnik o zasebnosti YouTuba.
+Prvi jezik
+Ko odprete aflaak.tv brez jezika v naslovu, naš strežnik iz vašega naslova IP razbere državo vaše povezave, da izbere prvi jezik. Ne hranimo ne naslova ne države, jezik, ki ga izberete sami, pa ima vedno prednost.
+Na vaši napravi
+Jezik, ki ga izberete, si zapomni vaš brskalnik. Kadar koli ga lahko izbrišete skupaj s podatki spletnih mest v brskalniku. Igra „Uganite predmet“ v vašem brskalniku hrani vaše odgovore, točke in zaporedne dni. Zapomni si tudi vaše glasove. Vaša ugibanja v igri ostanejo na vaši napravi; ko končate predmet dneva, se nam pošljejo samo vaše točke, da pokažemo, kako ste se odrezali med igralci tistega dne.
+Glasovanja in dnevna igra
+Hranimo, koliko glasov je dobil vsak odgovor in, za vsak dan igre, koliko igralcev je doseglo posamezen rezultat. Ne hranimo, kdo je glasoval ali igral, niti imena ali računa ob tem. Da se glas ali rezultat šteje enkrat, do naslednjega dne hranimo šifrirane kode omrežja in naključnega števila iz vašega brskalnika.
+Kje se podatki hranijo
+Spletno mesto gosti GitHub Pages, ki vodi tehnične dnevnike. Števila obiskov hranimo v preglednici Google, ki pripada kanalu, števila, prikazana na straneh, pa hrani Supabase.

@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privacidade
+Uma conta só se você quiser.
+Visitas
+Contamos as visualizações de página para saber quais artigos são lidos. De cada visualização guardamos a página, o idioma, o site de onde você veio, o fuso horário do seu dispositivo (pelo qual estimamos o país), quanto tempo a página ficou aberta e até onde foi rolada. Não guardamos seu endereço IP, um nome nem um identificador que siga você. Cada artigo mostra quantas vezes foi aberto, e cada publicação da comunidade, quantas vezes apareceu na tela dos visitantes. Para que um visitante conte uma vez por dia, guardamos códigos embaralhados da rede, do navegador e da página até o dia seguinte. Eles não mostram quais páginas você lê.
+Sua conta
+Se você abre uma conta, guardamos seu e-mail, uma forma embaralhada da sua senha que não conseguimos ler, seu nome de usuário, o nome que você escolheu e o dia em que aceitou os termos. Seu e-mail nunca é mostrado a outros membros. Se você entra com o Google, o Google nos dá seu endereço de e-mail e o número da sua conta Google, nada mais: nem sua senha, nem seus contatos, nem seus arquivos. O Google fica então sabendo que você usa este site. Precisamos disso para manter sua conta funcionando.
+O que você faz na comunidade
+Guardamos suas publicações, comentários, fotos e curtidas, os membros que você segue, silencia ou bloqueia, os temas que você segue, as publicações que você salva, suas notificações e suas denúncias. Publicações, comentários, fotos e sua página são públicos: qualquer pessoa pode lê-los. Quem e o que você segue, quem você silencia ou bloqueia e o que você salva só você vê. Removemos o lugar, a câmera e a hora escondidos em uma foto antes de guardá-la. Seu histórico reúne em uma página suas contribuições públicas e o dia em que você entrou. Ninguém além de você o vê até você ativar o link dele; a partir daí, qualquer pessoa com o link vê as partes que você escolheu, até você desativá-lo.
+Segurança
+Para barrar robôs, guardamos por até dois dias um código embaralhado da rede de onde veio uma conta nova, e contamos com que frequência uma conta escreve. O que removemos é mantido por até 180 dias, caso você conteste ou a lei exija, e depois é apagado.
+A carta semanal
+Enviamos por e-mail novos filmes, descobertas e artigos somente se você pedir: com a caixa na sua conta ou com o formulário no site. Com o formulário, primeiro enviamos uma única mensagem com um link, e a carta só começa depois que você clicar nele. Um endereço não confirmado é apagado após dois dias. Toda carta tem um link para parar. Se você não tem conta, seu endereço é apagado quando você clica nele. Para evitar enxurradas de pedidos, guardamos um código embaralhado da sua rede por até dois dias.
+Notificações no seu dispositivo
+Somente se você apertar o botão para isso, este dispositivo avisa quando alguém responde a você, menciona você ou cita você. Para isso guardamos o endereço que seu navegador nos dá para este dispositivo, e seu idioma. A mensagem passa pelo serviço do fabricante do seu navegador, como Google, Apple, Mozilla ou Microsoft, trancada de modo que só o seu dispositivo possa lê-la. Ela contém o nome do membro e o que aconteceu, não o texto. Apagamos o endereço quando você aperta parar, sai da conta ou exclui sua conta.
+Quem nos ajuda
+Contas, publicações e fotos são armazenadas pela Supabase em servidores na União Europeia. As mensagens são enviadas pela Resend, uma empresa dos Estados Unidos, que recebe seu endereço de e-mail para isso. As duas trabalham para nós e não podem usar seus dados para si mesmas. Não vendemos seus dados a ninguém. As duas mantêm registros técnicos curtos, que podem incluir seu endereço IP. Para traduzir o que você escreve para o idioma do leitor, enviamos apenas o texto, sem o seu nome, à Cloudflare, uma empresa dos Estados Unidos, que não pode usá-lo para treinar seus modelos.
+Pedidos de remoção
+Se você nos pede para remover algo, guardamos seu nome, seu e-mail, o que você escreveu e o endereço do conteúdo, para podermos analisar o caso e responder, e os apagamos 180 dias depois de o pedido ser encerrado. A Resend leva o pedido à nossa equipe por e-mail. Para evitar enxurradas de pedidos, guardamos um código embaralhado da sua rede por até dois dias.
+Seus direitos
+Nas configurações você pode corrigir seus dados, baixar tudo o que guardamos sobre você e excluir sua conta com tudo o que ela contém. Você também pode escrever para aflaak-community@googlegroups.com, e pode reclamar à autoridade de proteção de dados do seu país.
+Jovens
+A comunidade é para pessoas com 16 anos ou mais. Se você sabe que uma criança mais nova tem uma conta, avise-nos e nós a removeremos.
+YouTube
+Nada é carregado do YouTube até você apertar o play. A partir daí vale a política de privacidade do YouTube.
+O primeiro idioma
+Quando você abre aflaak.tv sem um idioma no endereço, nosso servidor lê o país da sua conexão a partir do seu endereço IP para escolher o primeiro idioma. Não guardamos nem o endereço nem o país, e um idioma escolhido por você sempre vem primeiro.
+No seu dispositivo
+O idioma que você escolhe é lembrado no seu navegador. Você pode apagá-lo a qualquer momento junto com os dados de sites do navegador. O jogo Adivinhe a peça guarda no seu navegador suas respostas, seus pontos e seus dias seguidos. Ele também lembra seus votos. Seus palpites no jogo ficam no seu dispositivo; quando você termina a peça do dia, apenas seus pontos são enviados a nós, para mostrar como você se compara aos jogadores daquele dia.
+Votações e o jogo diário
+Guardamos quantos votos cada resposta recebeu e, para cada dia do jogo, quantos jogadores chegaram a cada pontuação. Não guardamos quem votou nem quem jogou, nem um nome ou uma conta junto com isso. Para que um voto ou uma pontuação conte uma vez só, guardamos códigos embaralhados da rede e de um número aleatório do seu navegador até o dia seguinte.
+Onde os dados ficam
+O site é hospedado pelo GitHub Pages, que mantém registros técnicos. As contagens de visitas ficam em uma planilha do Google que pertence ao canal, e os números mostrados nas páginas são guardados pela Supabase.

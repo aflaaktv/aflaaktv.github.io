@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privadesa
+Un compte només si en vols un.
+Visites
+Comptem les visualitzacions de les pàgines per saber quins articles es llegeixen. De cada visualització desem la pàgina, l’idioma, el lloc des d’on has arribat, el fus horari del teu dispositiu (del qual deduïm el país), quant de temps ha estat oberta la pàgina i fins on s’ha desplaçat. No desem la teva adreça IP, ni un nom, ni un identificador que et segueixi. Cada article mostra quantes vegades s’ha obert, i cada publicació de la comunitat quantes vegades ha aparegut a les pantalles dels visitants. Perquè un visitant compti un cop al dia, guardem fins l’endemà codis xifrats de la xarxa, el navegador i la pàgina. No mostren quines pàgines llegeixes.
+El teu compte
+Si obres un compte desem el teu correu, una forma xifrada de la teva contrasenya que no podem llegir, el teu nom d’usuari, el nom que has triat i el dia que vas acceptar les condicions. El teu correu no es mostra mai a altres membres. Si entres amb Google, Google ens dona la teva adreça de correu i el número del teu compte de Google, res més: ni la contrasenya, ni els contactes, ni els fitxers. Google sap aleshores que fas servir aquest lloc. Necessitem aquestes dades perquè el teu compte funcioni.
+El que fas a la comunitat
+Desem les teves publicacions, comentaris, fotos i m’agrada, els membres que segueixes, silencies o bloqueges, els temes que segueixes, les publicacions que deses, les teves notificacions i les teves denúncies. Les publicacions, els comentaris, les fotos i la teva pàgina són públics: tothom els pot llegir. Qui i què segueixes, qui silencies o bloqueges i què deses només ho veus tu. Traiem el lloc, la càmera i l’hora amagats en una foto abans de desar-la. El teu historial reuneix en una pàgina les teves aportacions públiques i el dia que t’hi vas unir. Ningú més que tu no el veu fins que n’actives l’enllaç; llavors qualsevol que tingui l’enllaç veu les parts que has triat, fins que el desactives.
+Seguretat
+Per aturar els robots guardem, durant dos dies com a màxim, un codi xifrat de la xarxa des d’on s’ha creat un compte nou, i comptem amb quina freqüència escriu un compte. El que retirem es conserva fins a 180 dies per si t’hi oposes o la llei ho exigeix, i després s’esborra.
+La carta setmanal
+T’enviem per correu les pel·lícules, els descobriments i els articles nous només si ho demanes: amb la casella del teu compte o amb el formulari del lloc. Amb el formulari t’enviem primer un sol missatge amb un enllaç, i la carta comença només després que el premis. Una adreça sense confirmar s’esborra al cap de dos dies. Cada carta té un enllaç per deixar de rebre-la. Si no tens compte, la teva adreça s’esborra quan el prems. Per evitar allaus de sol·licituds guardem un codi xifrat de la teva xarxa durant dos dies com a màxim.
+Notificacions al teu dispositiu
+Només si prems el botó corresponent, aquest dispositiu t’avisa quan algú et respon, t’esmenta o et cita. Per això desem l’adreça que el teu navegador ens dona per a aquest dispositiu, i el teu idioma. El missatge viatja pel servei del fabricant del teu navegador, com ara Google, Apple, Mozilla o Microsoft, tancat de manera que només el teu dispositiu el pot llegir. Conté el nom del membre i què ha passat, no el text. Esborrem l’adreça quan prems aturar, tanques la sessió o elimines el teu compte.
+Qui ens ajuda
+Els comptes, les publicacions i les fotos els emmagatzema Supabase en servidors de la Unió Europea. Els missatges els envia Resend, una empresa dels Estats Units, que per fer-ho rep la teva adreça de correu. Totes dues treballen per a nosaltres i no poden fer servir les teves dades per a elles mateixes. No venem les teves dades a ningú. Totes dues guarden registres tècnics breus, que poden incloure la teva adreça IP. Per traduir el que escrius a l’idioma del lector enviem només el text, sense el teu nom, a Cloudflare, una empresa dels Estats Units, que no el pot fer servir per entrenar els seus models.
+Sol·licituds de retirada
+Si ens demanes que retirem alguna cosa, desem el teu nom, el teu correu, el que has escrit i l’adreça del contingut, per poder examinar-ho i respondre’t, i els esborrem 180 dies després de tancar la sol·licitud. Resend porta la sol·licitud al nostre equip per correu. Per evitar allaus de sol·licituds guardem un codi xifrat de la teva xarxa durant dos dies com a màxim.
+Els teus drets
+A la configuració pots corregir les teves dades, baixar tot el que tenim sobre tu i eliminar el teu compte amb tot el que conté. També pots escriure a aflaak-community@googlegroups.com, i pots presentar una queixa a l’autoritat de protecció de dades del teu país.
+Joves
+La comunitat és per a persones de 16 anys o més. Si saps que un infant més petit té un compte, digues-nos-ho i l’eliminarem.
+YouTube
+No es carrega res de YouTube fins que prems reproduir. A partir d’aleshores s’aplica la política de privadesa de YouTube.
+El primer idioma
+Quan obres aflaak.tv sense cap idioma a l’adreça, el nostre servidor llegeix el país de la teva connexió a partir de la teva adreça IP per triar el primer idioma. No guardem ni l’adreça ni el país, i un idioma que triïs tu sempre va primer.
+Al teu dispositiu
+L’idioma que tries es recorda al teu navegador. El pots esborrar en qualsevol moment amb les dades de llocs del navegador. El joc Endevina la peça guarda al teu navegador les teves respostes, els teus punts i els teus dies seguits. També recorda els teus vots. Els teus intents al joc es queden al teu dispositiu; quan acabes la peça del dia, només se’ns envien els teus punts, per mostrar com quedes entre els jugadors d’aquell dia.
+Les votacions i el joc diari
+Desem quants vots ha rebut cada resposta i, per a cada dia del joc, quants jugadors han arribat a cada puntuació. No desem qui ha votat ni qui ha jugat, ni cap nom o compte associat. Perquè un vot o una puntuació compti un sol cop, guardem fins l’endemà codis xifrats de la xarxa i d’un nombre aleatori del teu navegador.
+On es guarden les dades
+El lloc està allotjat a GitHub Pages, que guarda registres tècnics. Els recomptes de visites es guarden en un full de càlcul de Google que pertany al canal, i els nombres que es mostren a les pàgines els guarda Supabase.

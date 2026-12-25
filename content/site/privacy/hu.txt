@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Adatvédelem
+Fiók csak akkor, ha szeretnél.
+Látogatások
+Számoljuk az oldalmegtekintéseket, hogy tudjuk, mely cikkeket olvassák. Minden megtekintésnél tároljuk az oldalt, a nyelvet, a webhelyet, ahonnan jöttél, az eszközöd időzónáját (ebből következtetünk az országra), mennyi ideig volt nyitva az oldal, és meddig görgették. Nem tároljuk az IP-címedet, nevet vagy olyan azonosítót, amely követne téged. Minden cikknél látszik, hányszor nyitották meg, és a közösség minden bejegyzésénél, hányszor jelent meg a látogatók képernyőjén. Hogy egy látogató naponta egyszer számítson, a következő napig megőrizzük a hálózat, a böngésző és az oldal titkosított kódjait. Ezek nem mutatják meg, mely oldalakat olvasod.
+A fiókod
+Ha fiókot nyitsz, tároljuk az e-mail-címedet, a jelszavad titkosított alakját, amelyet nem tudunk elolvasni, a felhasználónevedet, a választott nevedet és a napot, amikor elfogadtad a feltételeket. Az e-mail-címedet soha nem mutatjuk meg más tagoknak. Ha a Google segítségével lépsz be, a Google megadja nekünk az e-mail-címedet és a Google-fiókod számát, semmi mást: sem a jelszavadat, sem a névjegyeidet, sem a fájljaidat. A Google ekkor tudja, hogy használod ezt az oldalt. Ezekre az adatokra a fiókod működéséhez van szükségünk.
+Amit a közösségben csinálsz
+Tároljuk a bejegyzéseidet, a hozzászólásaidat, a fotóidat, a kedveléseidet, a tagokat, akiket követsz, némítasz vagy letiltasz, a témákat, amelyeket követsz, a bejegyzéseket, amelyeket elmentesz, az értesítéseidet és a bejelentéseidet. A bejegyzések, a hozzászólások, a fotók és az oldalad nyilvánosak: bárki elolvashatja őket. Hogy kit és mit követsz, kit némítasz vagy tiltasz le, és mit mentesz el, azt csak te látod. A fotóban rejtve tárolt helyet, fényképezőgépet és időpontot eltávolítjuk, mielőtt elmentjük. A személyes összesítőd egy oldalon gyűjti össze a nyilvános hozzájárulásaidat és a csatlakozásod napját. Rajtad kívül senki sem látja, amíg be nem kapcsolod a linkjét; onnantól bárki, akinek megvan a link, látja az általad kiválasztott részeket, amíg ki nem kapcsolod.
+Biztonság
+Hogy megállítsuk a robotokat, legfeljebb két napig megőrizzük annak a hálózatnak a titkosított kódját, ahonnan egy új fiók érkezett, és számoljuk, milyen gyakran ír egy fiók. Amit eltávolítunk, azt legfeljebb 180 napig őrizzük, ha tiltakoznál vagy a törvény megköveteli, azután töröljük.
+A heti levél
+Az új filmeket, felfedezéseket és cikkeket csak akkor küldjük el neked e-mailben, ha kéred: a fiókodban lévő jelölőnégyzettel vagy az oldalon lévő űrlappal. Az űrlap után először egyetlen üzenetet küldünk egy linkkel, és a levél csak azután indul, hogy megnyomtad. A meg nem erősített címet két nap után töröljük. Minden levélben van egy link a leiratkozáshoz. Ha nincs fiókod, a címedet töröljük, amikor megnyomod. Hogy elkerüljük a kérések áradatát, legfeljebb két napig megőrizzük a hálózatod titkosított kódját.
+Értesítések az eszközödön
+Ez az eszköz csak akkor szól, ha valaki válaszol neked, megemlít vagy idéz téged, ha megnyomod az erre szolgáló gombot. Ehhez tároljuk azt a címet, amelyet a böngésződ ad nekünk ehhez az eszközhöz, és a nyelvedet. Az üzenet a böngésződ készítőjének szolgáltatásán halad át, ilyen például a Google, az Apple, a Mozilla vagy a Microsoft, úgy lezárva, hogy csak a te eszközöd tudja elolvasni. A tag neve van benne és az, hogy mi történt, a szöveg nem. A címet töröljük, amikor leállítod az értesítéseket, kijelentkezel vagy törlöd a fiókodat.
+Akik segítenek nekünk
+A fiókokat, a bejegyzéseket és a fotókat a Supabase tárolja az Európai Unióban lévő szervereken. Az üzeneteket a Resend küldi, egy egyesült államokbeli cég, amely ehhez megkapja az e-mail-címedet. Mindkettő nekünk dolgozik, és nem használhatja az adataidat a saját céljaira. Az adataidat senkinek sem adjuk el. Mindkettő rövid technikai naplókat vezet, amelyekben benne lehet az IP-címed. Hogy amit írsz, azt az olvasó nyelvére lefordítsuk, magát a szöveget küldjük el, a neved nélkül, a Cloudflare nevű egyesült államokbeli cégnek, amely nem használhatja modelljei betanítására.
+Eltávolítási kérések
+Ha arra kérsz, hogy távolítsunk el valamit, tároljuk a nevedet, az e-mail-címedet, amit írtál, és a tartalom címét, hogy megvizsgálhassuk és válaszolhassunk, és a kérés lezárása után 180 nappal töröljük őket. A kérést a Resend juttatja el a csapatunkhoz e-mailben. Hogy elkerüljük a kérések áradatát, legfeljebb két napig megőrizzük a hálózatod titkosított kódját.
+A jogaid
+A beállításokban kijavíthatod az adataidat, letöltheted mindazt, amit rólad tárolunk, és törölheted a fiókodat mindennel együtt, ami benne van. Írhatsz az aflaak-community@googlegroups.com címre is, és panaszt tehetsz az országod adatvédelmi hatóságánál.
+Fiatalok
+A közösség 16 éves vagy idősebb embereknek szól. Ha tudod, hogy egy ennél fiatalabb gyereknek fiókja van, szólj nekünk, és eltávolítjuk.
+YouTube
+A YouTube oldaláról semmi sem töltődik be, amíg meg nem nyomod a lejátszást. Onnantól a YouTube adatvédelmi irányelvei érvényesek.
+Az első nyelv
+Amikor az aflaak.tv oldalt nyelv nélküli címmel nyitod meg, a szerverünk az IP-címedből kiolvassa a kapcsolatod országát, hogy kiválassza az első nyelvet. Sem a címet, sem az országot nem őrizzük meg, és az a nyelv, amelyet te választasz, mindig előnyt élvez.
+Az eszközödön
+A választott nyelvet a böngésződ jegyzi meg. Bármikor törölheted a böngésződ webhelyadataival együtt. A Találd ki a leletet játék a böngésződben őrzi a válaszaidat, a pontjaidat és az egymást követő napjaidat. A szavazataidra is emlékszik. A játékbeli tippjeid az eszközödön maradnak; amikor befejezed a nap tárgyát, csak a pontjaid jutnak el hozzánk, hogy megmutassuk, hol állsz az aznapi játékosok között.
+Szavazások és a napi játék
+Tároljuk, hány szavazatot kapott az egyes válasz, és a játék minden napjára, hogy hány játékos ért el egy-egy pontszámot. Nem tároljuk, ki szavazott vagy ki játszott, sem hozzá tartozó nevet vagy fiókot. Hogy egy szavazat vagy pontszám egyszer számítson, a következő napig megőrizzük a hálózat és a böngésződből származó véletlen szám titkosított kódjait.
+Hol tároljuk az adatokat
+Az oldalt a GitHub Pages üzemelteti, amely technikai naplókat vezet. A látogatásszámokat egy Google-táblázat őrzi, amely a csatornáé, az oldalakon látható számokat pedig a Supabase.

@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privasi
+Akaun hanya jika anda mahu.
+Lawatan
+Kami mengira paparan halaman untuk mengetahui artikel mana yang dibaca. Bagi setiap paparan kami menyimpan halaman, bahasa, laman asal anda, zon waktu peranti anda (yang kami gunakan untuk meneka negara), berapa lama halaman dibuka dan sejauh mana ia ditatal. Kami tidak menyimpan alamat IP anda, nama atau pengecam yang mengikuti anda. Setiap artikel menunjukkan berapa kali ia dibuka, dan setiap hantaran komuniti menunjukkan berapa kali ia muncul pada skrin pelawat. Supaya seorang pelawat dikira sekali sehari, kami menyimpan kod terkacau bagi rangkaian, pelayar dan halaman sehingga hari berikutnya. Kod itu tidak menunjukkan halaman mana yang anda baca.
+Akaun anda
+Jika anda membuka akaun, kami menyimpan e-mel anda, bentuk terkacau kata laluan anda yang tidak dapat kami baca, nama pengguna anda, nama yang anda pilih dan hari anda menerima terma. E-mel anda tidak pernah ditunjukkan kepada ahli lain. Jika anda masuk dengan Google, Google memberi kami alamat e-mel anda dan nombor akaun Google anda, tiada yang lain: bukan kata laluan, kenalan atau fail anda. Google kemudian tahu bahawa anda menggunakan laman ini. Kami memerlukannya untuk mengendalikan akaun anda.
+Apa yang anda lakukan dalam komuniti
+Kami menyimpan hantaran, komen, foto, suka, ahli yang anda ikuti, senyapkan atau sekat, topik yang anda ikuti, hantaran yang anda simpan, pemberitahuan dan laporan anda. Hantaran, komen, foto dan halaman anda terbuka kepada umum: sesiapa sahaja boleh membacanya. Siapa dan apa yang anda ikuti, siapa yang anda senyapkan atau sekat dan apa yang anda simpan hanya kelihatan kepada anda. Kami membuang tempat, kamera dan masa yang tersembunyi dalam foto sebelum menyimpannya. Rekod anda mengumpulkan sumbangan umum anda dan hari anda menyertai pada satu halaman. Tiada sesiapa selain anda melihatnya sehingga anda menghidupkan pautannya; selepas itu sesiapa yang mempunyai pautan melihat bahagian yang anda pilih, sehingga anda mematikannya.
+Keselamatan
+Untuk menghentikan robot, kami menyimpan kod terkacau bagi rangkaian asal akaun baharu selama paling lama dua hari, dan kami mengira berapa kerap sesuatu akaun menulis. Apa yang kami buang disimpan sehingga 180 hari sekiranya anda membantah atau undang-undang memerlukannya, kemudian dipadamkan.
+Surat mingguan
+Kami menghantar filem, penemuan dan artikel baharu melalui e-mel hanya jika anda memintanya: dengan kotak dalam akaun anda atau dengan borang di laman ini. Dengan borang, kami mula-mula menghantar satu mesej yang mengandungi pautan, dan surat hanya bermula selepas anda menekannya. Alamat yang tidak disahkan dipadamkan selepas dua hari. Setiap surat mempunyai pautan untuk berhenti. Jika anda tiada akaun, alamat anda dipadamkan apabila anda menekannya. Untuk mengelakkan banjir permintaan, kami menyimpan kod terkacau bagi rangkaian anda selama paling lama dua hari.
+Pemberitahuan pada peranti anda
+Hanya jika anda menekan butang untuknya, peranti ini memberitahu anda apabila seseorang membalas, menyebut atau memetik anda. Untuk itu kami menyimpan alamat yang diberikan pelayar anda kepada kami bagi peranti ini, dan bahasa anda. Mesej melalui perkhidmatan pembuat pelayar anda, seperti Google, Apple, Mozilla atau Microsoft, dikunci supaya hanya peranti anda dapat membacanya. Ia mengandungi nama ahli dan apa yang berlaku, bukan teksnya. Kami memadamkan alamat itu apabila anda menekan henti, log keluar atau memadamkan akaun anda.
+Siapa yang membantu kami
+Akaun, hantaran dan foto disimpan oleh Supabase pada pelayan di Kesatuan Eropah. Mesej dihantar oleh Resend, sebuah syarikat di Amerika Syarikat, yang menerima alamat e-mel anda untuk itu. Kedua-duanya bekerja untuk kami dan tidak boleh menggunakan data anda untuk diri mereka. Kami tidak menjual data anda kepada sesiapa. Kedua-duanya menyimpan log teknikal yang pendek, yang mungkin mengandungi alamat IP anda. Untuk menterjemah tulisan anda ke bahasa pembaca, kami menghantar teksnya sahaja, tanpa nama anda, kepada Cloudflare, sebuah syarikat di Amerika Syarikat, yang tidak boleh menggunakannya untuk melatih modelnya.
+Permintaan pembuangan
+Jika anda meminta kami membuang sesuatu, kami menyimpan nama anda, e-mel anda, apa yang anda tulis dan alamat kandungan itu, supaya kami dapat menelitinya dan menjawab anda, dan kami memadamkannya 180 hari selepas permintaan ditutup. Resend membawa permintaan itu kepada pasukan kami melalui e-mel. Untuk mengelakkan banjir permintaan, kami menyimpan kod terkacau bagi rangkaian anda selama paling lama dua hari.
+Hak anda
+Dalam tetapan anda boleh membetulkan butiran anda, memuat turun semua yang kami simpan tentang anda, dan memadamkan akaun anda bersama semua kandungannya. Anda juga boleh menulis kepada aflaak-community@googlegroups.com, dan boleh mengadu kepada pihak berkuasa perlindungan data negara anda.
+Orang muda
+Komuniti ini untuk orang berumur 16 tahun ke atas. Jika anda tahu bahawa kanak-kanak yang lebih muda mempunyai akaun, beritahu kami dan kami akan membuangnya.
+YouTube
+Tiada apa yang dimuatkan dari YouTube sehingga anda menekan main. Sejak itu dasar privasi YouTube terpakai.
+Bahasa pertama
+Apabila anda membuka aflaak.tv tanpa bahasa dalam alamat, pelayan kami membaca negara sambungan anda daripada alamat IP anda untuk memilih bahasa pertama. Kami tidak menyimpan alamat itu mahupun negaranya, dan bahasa yang anda pilih sendiri sentiasa didahulukan.
+Pada peranti anda
+Bahasa yang anda pilih diingati dalam pelayar anda. Anda boleh memadamkannya pada bila-bila masa bersama data laman pelayar anda. Permainan Teka artifak menyimpan jawapan, mata dan hari berturut-turut anda dalam pelayar anda. Ia juga mengingati undian anda. Tekaan anda dalam permainan kekal pada peranti anda; apabila anda menyelesaikan objek hari ini, hanya mata anda dihantar kepada kami, untuk menunjukkan kedudukan anda berbanding pemain hari itu.
+Undian dan permainan harian
+Kami menyimpan berapa undian yang diperoleh setiap jawapan dan, bagi setiap hari permainan, berapa pemain yang mencapai setiap skor. Kami tidak menyimpan siapa yang mengundi atau siapa yang bermain, mahupun nama atau akaun bersamanya. Supaya satu undi atau skor dikira sekali, kami menyimpan kod terkacau bagi rangkaian dan bagi satu nombor rawak daripada pelayar anda sehingga hari berikutnya.
+Tempat data disimpan
+Laman ini dihoskan oleh GitHub Pages, yang menyimpan log teknikal. Kiraan lawatan disimpan dalam hamparan Google milik saluran, dan angka yang dipaparkan pada halaman disimpan oleh Supabase.

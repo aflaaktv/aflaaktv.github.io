@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Confidențialitate
+Un cont doar dacă vrei unul.
+Vizite
+Numărăm afișările paginilor ca să aflăm ce articole se citesc. Pentru fiecare afișare păstrăm pagina, limba, site-ul de pe care ai venit, fusul orar al dispozitivului tău (din care deducem țara), cât timp a fost deschisă pagina și până unde a fost derulată. Nu păstrăm adresa ta IP, un nume sau un identificator care să te urmărească. La fiecare articol se vede de câte ori a fost deschis, iar la fiecare postare din comunitate, de câte ori a apărut pe ecranele vizitatorilor. Pentru ca un vizitator să fie numărat o dată pe zi, păstrăm până a doua zi coduri cifrate ale rețelei, ale browserului și ale paginii. Ele nu arată ce pagini citești.
+Contul tău
+Dacă îți deschizi un cont, păstrăm e-mailul tău, o formă cifrată a parolei tale pe care nu o putem citi, numele tău de utilizator, numele pe care l-ai ales și ziua în care ai acceptat termenii. E-mailul tău nu este arătat niciodată altor membri. Dacă intri cu Google, Google ne dă adresa ta de e-mail și numărul contului tău Google, nimic altceva: nici parola, nici contactele, nici fișierele. Google știe atunci că folosești acest site. Avem nevoie de aceste date ca să funcționeze contul tău.
+Ce faci în comunitate
+Păstrăm postările, comentariile, fotografiile și aprecierile tale, membrii pe care îi urmărești, îi ignori sau îi blochezi, subiectele pe care le urmărești, postările pe care le salvezi, notificările și sesizările tale. Postările, comentariile, fotografiile și pagina ta sunt publice: oricine le poate citi. Pe cine și ce urmărești, pe cine ignori sau blochezi și ce salvezi vezi doar tu. Eliminăm locul, aparatul și ora ascunse într-o fotografie înainte de a o păstra. Istoricul tău adună pe o singură pagină contribuțiile tale publice și ziua în care te-ai alăturat. Nimeni în afară de tine nu îl vede până când îi activezi linkul; atunci oricine are linkul vede părțile pe care le-ai ales, până când îl dezactivezi.
+Siguranță
+Ca să oprim roboții, păstrăm cel mult două zile un cod cifrat al rețelei din care a venit un cont nou și numărăm cât de des scrie un cont. Ce eliminăm păstrăm cel mult 180 de zile, în caz că faci obiecție sau că legea o cere, apoi ștergem.
+Scrisoarea săptămânală
+Îți trimitem prin e-mail filmele, descoperirile și articolele noi doar dacă ceri asta: cu căsuța din contul tău sau cu formularul de pe site. În cazul formularului îți trimitem mai întâi un singur mesaj cu un link, iar scrisoarea începe abia după ce îl apeși. O adresă neconfirmată este ștearsă după două zile. Fiecare scrisoare are un link pentru oprire. Dacă nu ai cont, adresa ta este ștearsă când îl apeși. Ca să prevenim un val de cereri, păstrăm cel mult două zile un cod cifrat al rețelei tale.
+Notificări pe dispozitivul tău
+Doar dacă apeși butonul pentru asta, acest dispozitiv îți spune când cineva îți răspunde, te menționează sau te citează. Pentru asta păstrăm adresa pe care browserul tău ne-o dă pentru acest dispozitiv și limba ta. Mesajul trece prin serviciul producătorului browserului tău, cum ar fi Google, Apple, Mozilla sau Microsoft, încuiat astfel încât doar dispozitivul tău să îl poată citi. Conține numele membrului și ce s-a întâmplat, nu textul. Ștergem adresa când oprești notificările, te deconectezi sau îți ștergi contul.
+Cine ne ajută
+Conturile, postările și fotografiile sunt stocate de Supabase pe servere din Uniunea Europeană. Mesajele sunt trimise de Resend, o companie din Statele Unite, care primește pentru asta adresa ta de e-mail. Ambele lucrează pentru noi și nu au voie să folosească datele tale pentru ele însele. Nu vindem nimănui datele tale. Ambele țin jurnale tehnice scurte, care pot include adresa ta IP. Ca să traducem ce scrii în limba cititorului, trimitem doar textul, fără numele tău, către Cloudflare, o companie din Statele Unite, care nu are voie să îl folosească pentru antrenarea modelelor sale.
+Cereri de eliminare
+Dacă ne ceri să eliminăm ceva, păstrăm numele tău, e-mailul tău, ce ai scris și adresa conținutului, ca să îl putem examina și să îți răspundem, și le ștergem la 180 de zile după închiderea cererii. Resend duce cererea la echipa noastră prin e-mail. Ca să prevenim un val de cereri, păstrăm cel mult două zile un cod cifrat al rețelei tale.
+Drepturile tale
+În setări poți corecta datele tale, poți descărca tot ce păstrăm despre tine și îți poți șterge contul cu tot ce conține. Poți și să scrii la aflaak-community@googlegroups.com și poți depune o plângere la autoritatea pentru protecția datelor din țara ta.
+Tinerii
+Comunitatea este pentru persoane de cel puțin 16 ani. Dacă știi că un copil mai mic are un cont, spune-ne și îl vom elimina.
+YouTube
+Nimic nu se încarcă de pe YouTube până nu apeși redarea. Din acel moment se aplică politica de confidențialitate a YouTube.
+Prima limbă
+Când deschizi aflaak.tv fără o limbă în adresă, serverul nostru citește din adresa ta IP țara conexiunii tale, ca să aleagă prima limbă. Nu păstrăm nici adresa, nici țara, iar o limbă aleasă de tine are întotdeauna prioritate.
+Pe dispozitivul tău
+Limba pe care o alegi este ținută minte în browserul tău. O poți șterge oricând împreună cu datele site-urilor din browser. Jocul Ghicește obiectul păstrează în browserul tău răspunsurile, punctele și zilele tale la rând. Ține minte și voturile tale. Încercările tale din joc rămân pe dispozitivul tău; când termini obiectul zilei, ni se trimit doar punctele tale, ca să arătăm cum stai față de jucătorii din acea zi.
+Voturile și jocul zilnic
+Păstrăm câte voturi a primit fiecare răspuns și, pentru fiecare zi a jocului, câți jucători au atins fiecare scor. Nu păstrăm cine a votat sau cine a jucat, nici un nume sau un cont legat de asta. Pentru ca un vot sau un scor să se numere o singură dată, păstrăm până a doua zi coduri cifrate ale rețelei și ale unui număr aleatoriu din browserul tău.
+Unde sunt păstrate datele
+Site-ul este găzduit de GitHub Pages, care ține jurnale tehnice. Numărul vizitelor este păstrat într-o foaie de calcul Google care aparține canalului, iar numerele afișate pe pagini sunt păstrate de Supabase.

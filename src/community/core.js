@@ -36,7 +36,7 @@ export function face(p, size = '') {
 }
 // The private preview has no addresses of its own, so it takes over this step.
 export const leave = (u) => (globalThis.AFLAAK_GO ?? ((x) => { location.href = x; }))(u);
-// Films, the community and "Write with us" have pages in every language of the site; news, articles, rules, terms and privacy in English and Arabic.
+// Every page of the site exists in every language, privacy, rules and terms too; full() is only for what is written in English and Arabic alone.
 export const root = (l = lang()) => (l === 'en' ? '' : `/${l}`), full = () => root(lang() === 'ar' ? 'ar' : 'en');
 export const base = () => `${root()}/community/`;
 export function toast(t) { document.querySelector('.toast')?.remove(); const e = h('p', { class: 'toast', role: 'status' }, t); document.body.append(e); setTimeout(() => e.remove(), 4200); }

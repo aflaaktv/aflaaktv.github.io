@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privatnost
+Račun samo ako ga želite.
+Posjeti
+Brojimo prikaze stranica kako bismo znali koji se članci čitaju. Za svaki prikaz čuvamo stranicu, jezik, web-mjesto s kojeg dolazite, vremensku zonu vašeg uređaja (po kojoj pretpostavljamo zemlju), koliko je dugo stranica bila otvorena i dokle je pomaknuta. Ne čuvamo vašu IP adresu, ime ni oznaku koja bi vas pratila. Uz svaki članak piše koliko je puta otvoren, a uz svaku objavu u zajednici koliko se puta pojavila na zaslonima posjetitelja. Da bi se jedan posjetitelj računao jednom dnevno, do sljedećeg dana čuvamo šifrirane kodove mreže, preglednika i stranice. Oni ne pokazuju koje stranice čitate.
+Vaš račun
+Ako otvorite račun, čuvamo vašu e-poštu, šifrirani oblik vaše lozinke koji ne možemo pročitati, vaše korisničko ime, ime koje ste odabrali i dan kada ste prihvatili uvjete. Vaša se e-pošta nikada ne prikazuje drugim članovima. Ako uđete preko Googlea, Google nam daje vašu adresu e-pošte i broj vašeg Google računa i ništa drugo: ni lozinku, ni kontakte, ni datoteke. Google tada zna da upotrebljavate ovo web-mjesto. Ti su nam podaci potrebni da bi vaš račun radio.
+Što radite u zajednici
+Čuvamo vaše objave, komentare, fotografije i oznake sviđanja, članove koje pratite, utišavate ili blokirate, teme koje pratite, objave koje spremate, vaše obavijesti i vaše prijave. Objave, komentari, fotografije i vaša stranica javni su: svatko ih može čitati. Koga i što pratite, koga utišavate ili blokirate i što spremate vidite samo vi. Prije spremanja iz fotografije uklanjamo skriveno mjesto, kameru i vrijeme. Vaša evidencija okuplja na jednoj stranici vaše javne doprinose i dan kada ste se pridružili. Nitko osim vas ne vidi je dok ne uključite njezinu poveznicu; tada svatko s poveznicom vidi dijelove koje ste odabrali, sve dok je ne isključite.
+Sigurnost
+Da bismo zaustavili robote, najviše dva dana čuvamo šifrirani kod mreže s koje je došao novi račun i brojimo koliko često račun piše. Ono što uklonimo čuva se do 180 dana, za slučaj da uložite prigovor ili da zakon to zahtijeva, a zatim se briše.
+Tjedno pismo
+Nove filmove, otkrića i članke šaljemo vam e-poštom samo ako to zatražite: kućicom u svojem računu ili obrascem na web-mjestu. Kod obrasca vam najprije šaljemo jednu poruku s poveznicom, a pismo počinje tek kad je pritisnete. Adresa koja nije potvrđena briše se nakon dva dana. U svakom je pismu poveznica za odjavu. Ako nemate račun, vaša se adresa briše kad je pritisnete. Da bismo spriječili poplavu zahtjeva, najviše dva dana čuvamo šifrirani kod vaše mreže.
+Obavijesti na vašem uređaju
+Samo ako pritisnete gumb za to, ovaj vam uređaj javlja kad vam netko odgovori, spomene vas ili vas citira. Za to čuvamo adresu koju nam vaš preglednik daje za ovaj uređaj, i vaš jezik. Poruka putuje kroz uslugu proizvođača vašeg preglednika, kao što su Google, Apple, Mozilla ili Microsoft, zaključana tako da je može pročitati samo vaš uređaj. U njoj su ime člana i ono što se dogodilo, a ne tekst. Adresu brišemo kad zaustavite obavijesti, odjavite se ili izbrišete račun.
+Tko nam pomaže
+Račune, objave i fotografije pohranjuje Supabase na poslužiteljima u Europskoj uniji. Poruke šalje Resend, tvrtka iz Sjedinjenih Država, koja za to dobiva vašu adresu e-pošte. Obje rade za nas i ne smiju upotrebljavati vaše podatke za sebe. Vaše podatke ne prodajemo nikome. Obje vode kratke tehničke zapise, u kojima može biti vaša IP adresa. Da bismo ono što napišete preveli na jezik čitatelja, šaljemo samo tekst, bez vašeg imena, tvrtki Cloudflare iz Sjedinjenih Država, koja ga ne smije upotrebljavati za obučavanje svojih modela.
+Zahtjevi za uklanjanje
+Ako zatražite da nešto uklonimo, čuvamo vaše ime, vašu e-poštu, ono što ste napisali i adresu sadržaja, kako bismo ga mogli pogledati i odgovoriti vam, i brišemo ih 180 dana nakon što zahtjev bude zaključen. Resend prenosi zahtjev našem timu e-poštom. Da bismo spriječili poplavu zahtjeva, najviše dva dana čuvamo šifrirani kod vaše mreže.
+Vaša prava
+U postavkama možete ispraviti svoje podatke, preuzeti sve što čuvamo o vama i izbrisati račun sa svime što sadrži. Možete i pisati na aflaak-community@googlegroups.com, a možete se i žaliti tijelu za zaštitu podataka svoje zemlje.
+Mladi
+Zajednica je za osobe od 16 ili više godina. Ako znate da mlađe dijete ima račun, javite nam i uklonit ćemo ga.
+YouTube
+Ništa se ne učitava s YouTubea dok ne pritisnete gumb za reprodukciju. Od tada vrijede pravila o privatnosti YouTubea.
+Prvi jezik
+Kad otvorite aflaak.tv bez jezika u adresi, naš poslužitelj iz vaše IP adrese očitava zemlju vaše veze kako bi odabrao prvi jezik. Ne čuvamo ni adresu ni zemlju, a jezik koji sami odaberete uvijek ima prednost.
+Na vašem uređaju
+Jezik koji odaberete pamti se u vašem pregledniku. Možete ga izbrisati u svakom trenutku zajedno s podacima web-mjesta u pregledniku. Igra „Pogodite predmet“ čuva u vašem pregledniku vaše odgovore, bodove i dane zaredom. Pamti i vaše glasove. Vaša pogađanja u igri ostaju na vašem uređaju; kad završite predmet dana, šalju nam se samo vaši bodovi, da bismo pokazali kako stojite među igračima toga dana.
+Glasanja i dnevna igra
+Čuvamo koliko je glasova dobio svaki odgovor i, za svaki dan igre, koliko je igrača postiglo svaki rezultat. Ne čuvamo tko je glasao ni tko je igrao, niti uz to ime ili račun. Da bi se glas ili rezultat računao jednom, do sljedećeg dana čuvamo šifrirane kodove mreže i nasumičnog broja iz vašeg preglednika.
+Gdje se podaci čuvaju
+Web-mjesto je smješteno na GitHub Pages, koji vodi tehničke zapise. Brojevi posjeta čuvaju se u Google tablici koja pripada kanalu, a brojeve prikazane na stranicama čuva Supabase.

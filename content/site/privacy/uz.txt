@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Maxfiylik
+Hisob — faqat o‘zingiz xohlasangiz.
+Tashriflar
+Qaysi maqolalar o‘qilishini bilish uchun sahifa ko‘rishlarini sanaymiz. Har bir ko‘rish uchun sahifani, tilni, qaysi saytdan kelganingizni, qurilmangizning vaqt mintaqasini (undan mamlakatni taxmin qilamiz), sahifa qancha vaqt ochiq turganini va qayergacha aylantirilganini saqlaymiz. IP manzilingizni, ismni yoki sizni kuzatib boradigan belgini saqlamaymiz. Har bir maqolada u necha marta ochilgani, jamoaning har bir postida esa u tashrif buyuruvchilar ekranida necha marta ko‘ringani yozilgan. Bir tashrif buyuruvchi kuniga bir marta sanalishi uchun tarmoq, brauzer va sahifaning shifrlangan kodlarini ertasi kungacha saqlaymiz. Ular qaysi sahifalarni o‘qiyotganingizni ko‘rsatmaydi.
+Hisobingiz
+Hisob ochsangiz, emailingizni, parolingizning biz o‘qiy olmaydigan shifrlangan shaklini, foydalanuvchi nomingizni, tanlagan ismingizni va shartlarni qabul qilgan kuningizni saqlaymiz. Emailingiz boshqa a’zolarga hech qachon ko‘rsatilmaydi. Google orqali kirsangiz, Google bizga email manzilingiz va Google hisobingiz raqamini beradi, boshqa hech narsa bermaydi: na parolingizni, na kontaktlaringizni, na fayllaringizni. Shunda Google bu saytdan foydalanishingizni biladi. Bular hisobingiz ishlashi uchun kerak.
+Jamoada nima qilasiz
+Postlaringiz, izohlaringiz, suratlaringiz, yoqtirishlaringiz, siz kuzatadigan, ovozini o‘chirgan yoki bloklagan a’zolar, kuzatadigan mavzularingiz, saqlab qo‘ygan postlaringiz, bildirishnomalaringiz va shikoyatlaringizni saqlaymiz. Postlar, izohlar, suratlar va sahifangiz ochiq: ularni istagan kishi o‘qiy oladi. Kimni va nimani kuzatishingiz, kimning ovozini o‘chirganingiz yoki bloklaganingiz va nimani saqlab qo‘yganingizni faqat o‘zingiz ko‘rasiz. Suratni saqlashdan oldin unda yashiringan joy, kamera va vaqtni olib tashlaymiz. Qaydnomangiz ochiq hissalaringizni va qo‘shilgan kuningizni bitta sahifaga jamlaydi. Havolasini yoqmaguningizcha uni sizdan boshqa hech kim ko‘rmaydi; keyin havolasi bor har bir kishi siz tanlagan qismlarni siz uni o‘chirmaguningizcha ko‘radi.
+Xavfsizlik
+Robotlarni to‘xtatish uchun yangi hisob kelgan tarmoqning shifrlangan kodini ko‘pi bilan ikki kun saqlaymiz va hisob qanchalik tez-tez yozishini sanaymiz. Olib tashlagan narsalarimiz e’tiroz bildirsangiz yoki qonun talab qilsa deb ko‘pi bilan 180 kun saqlanadi, keyin o‘chiriladi.
+Haftalik maktub
+Yangi filmlar, kashfiyotlar va maqolalarni emailingizga faqat so‘rasangiz yuboramiz: hisobingizdagi katakcha yoki saytdagi shakl orqali. Shakl orqali so‘ralganda avval sizga havolali bitta xabar yuboramiz va maktub faqat siz uni bosganingizdan keyin boshlanadi. Tasdiqlanmagan manzil ikki kundan keyin o‘chiriladi. Har bir maktubda to‘xtatish havolasi bor. Hisobingiz bo‘lmasa, uni bosganingizda manzilingiz o‘chiriladi. So‘rovlar to‘lib ketishining oldini olish uchun tarmog‘ingizning shifrlangan kodini ko‘pi bilan ikki kun saqlaymiz.
+Qurilmangizdagi bildirishnomalar
+Faqat buning uchun mo‘ljallangan tugmani bossangiz, kimdir sizga javob bersa, sizni tilga olsa yoki sizdan iqtibos keltirsa, bu qurilma sizga xabar beradi. Buning uchun brauzeringiz bizga bu qurilma uchun beradigan manzilni va tilingizni saqlaymiz. Xabar brauzeringiz ishlab chiqaruvchisining, masalan Google, Apple, Mozilla yoki Microsoft xizmati orqali o‘tadi va uni faqat qurilmangiz o‘qiy oladigan qilib qulflangan. Unda a’zoning ismi va nima bo‘lgani bor, matn yo‘q. Bildirishnomalarni to‘xtatsangiz, chiqib ketsangiz yoki hisobingizni o‘chirsangiz, manzilni o‘chiramiz.
+Bizga kim yordam beradi
+Hisoblar, postlar va suratlarni Supabase Yevropa Ittifoqidagi serverlarda saqlaydi. Xabarlarni AQShdagi Resend kompaniyasi yuboradi va buning uchun email manzilingizni oladi. Ikkalasi ham biz uchun ishlaydi va ma’lumotlaringizdan o‘zi uchun foydalana olmaydi. Ma’lumotlaringizni hech kimga sotmaymiz. Ikkalasi ham qisqa texnik jurnallar yuritadi, ularda IP manzilingiz bo‘lishi mumkin. Yozganlaringizni o‘quvchi tiliga tarjima qilish uchun faqat matnning o‘zini, ismingizsiz, AQShdagi Cloudflare kompaniyasiga yuboramiz, u undan modellarini o‘qitish uchun foydalana olmaydi.
+Olib tashlash so‘rovlari
+Bizdan biror narsani olib tashlashni so‘rasangiz, uni ko‘rib chiqish va sizga javob berish uchun ismingizni, emailingizni, yozganlaringizni va kontent manzilini saqlaymiz hamda so‘rov yopilganidan 180 kun keyin ularni o‘chiramiz. Resend so‘rovni jamoamizga email orqali yetkazadi. So‘rovlar to‘lib ketishining oldini olish uchun tarmog‘ingizning shifrlangan kodini ko‘pi bilan ikki kun saqlaymiz.
+Huquqlaringiz
+Sozlamalarda ma’lumotlaringizni tuzatishingiz, siz haqingizda saqlaydigan hamma narsani yuklab olishingiz va hisobingizni ichidagi hamma narsa bilan o‘chirishingiz mumkin. Shuningdek, aflaak-community@googlegroups.com manziliga yozishingiz va mamlakatingizdagi ma’lumotlarni himoya qilish idorasiga shikoyat qilishingiz mumkin.
+Yoshlar
+Jamoa 16 yosh va undan kattalar uchun. Agar undan kichik bolaning hisobi borligini bilsangiz, bizga ayting, biz uni olib tashlaymiz.
+YouTube
+Ijro tugmasini bosmaguningizcha YouTube’dan hech narsa yuklanmaydi. Shundan boshlab YouTube’ning maxfiylik siyosati amal qiladi.
+Birinchi til
+aflaak.tv saytini manzilda tilsiz ochganingizda, serverimiz birinchi tilni tanlash uchun IP manzilingizdan ulanishingiz mamlakatini o‘qiydi. Na manzilni, na mamlakatni saqlaymiz va o‘zingiz tanlagan til doim ustun turadi.
+Qurilmangizda
+Siz tanlagan til brauzeringizda eslab qolinadi. Uni istalgan vaqtda brauzeringizdagi sayt ma’lumotlari bilan birga tozalashingiz mumkin. “Topilmani toping” o‘yini javoblaringiz, ballaringiz va ketma-ket kunlaringizni brauzeringizda saqlaydi. U ovozlaringizni ham eslab qoladi. O‘yindagi taxminlaringiz qurilmangizda qoladi; kun buyumini tugatganingizda, o‘sha kungi o‘yinchilar orasidagi o‘rningizni ko‘rsatish uchun bizga faqat ballaringiz yuboriladi.
+Ovoz berishlar va kundalik o‘yin
+Har bir javob nechta ovoz olganini va o‘yinning har bir kuni uchun nechta o‘yinchi qaysi ballga yetganini saqlaymiz. Kim ovoz bergani yoki kim o‘ynaganini, shuningdek, bunga bog‘liq ism yoki hisobni saqlamaymiz. Ovoz yoki ball bir marta sanalishi uchun tarmoqning va brauzeringizdagi tasodifiy sonning shifrlangan kodlarini ertasi kungacha saqlaymiz.
+Ma’lumotlar qayerda saqlanadi
+Sayt texnik jurnallar yuritadigan GitHub Pages’da joylashgan. Tashriflar soni kanalga tegishli Google jadvalida, sahifalarda ko‘rsatilgan raqamlar esa Supabase’da saqlanadi.

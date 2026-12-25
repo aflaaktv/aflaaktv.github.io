@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Prywatność
+Konto tylko wtedy, gdy go chcesz.
+Odwiedziny
+Liczymy wyświetlenia stron, żeby wiedzieć, które artykuły są czytane. Dla każdego wyświetlenia zapisujemy stronę, język, witrynę, z której do nas trafiasz, strefę czasową twojego urządzenia (na jej podstawie domyślamy się kraju), jak długo strona była otwarta i jak daleko ją przewinięto. Nie zapisujemy twojego adresu IP, nazwiska ani identyfikatora, który by za tobą podążał. Przy każdym artykule widać, ile razy go otwarto, a przy każdym wpisie w społeczności, ile razy pojawił się na ekranach odwiedzających. Żeby jedna osoba liczyła się raz dziennie, do następnego dnia przechowujemy zaszyfrowane kody sieci, przeglądarki i strony. Nie pokazują one, które strony czytasz.
+Twoje konto
+Jeśli zakładasz konto, przechowujemy twój adres e-mail, zaszyfrowaną postać twojego hasła, której nie możemy odczytać, twoją nazwę użytkownika, wybrane przez ciebie imię oraz dzień, w którym zaakceptowano warunki. Twój adres e-mail nigdy nie jest pokazywany innym członkom. Jeśli wchodzisz przez Google, Google podaje nam twój adres e-mail i numer twojego konta Google, nic więcej: ani hasła, ani kontaktów, ani plików. Google wie wtedy, że korzystasz z tej witryny. Potrzebujemy tych danych, żeby twoje konto działało.
+Co robisz w społeczności
+Przechowujemy twoje wpisy, komentarze, zdjęcia i polubienia, członków, których obserwujesz, wyciszasz lub blokujesz, tematy, które obserwujesz, wpisy, które zapisujesz, twoje powiadomienia i zgłoszenia. Wpisy, komentarze, zdjęcia i twoja strona są publiczne: każdy może je przeczytać. Kogo i co obserwujesz, kogo wyciszasz lub blokujesz i co zapisujesz, widzisz tylko ty. Zanim zapiszemy zdjęcie, usuwamy ukryte w nim miejsce, aparat i czas. Twój dorobek zbiera na jednej stronie twój publiczny wkład i dzień dołączenia. Nikt poza tobą go nie widzi, dopóki nie włączysz jego linku; wtedy każdy, kto ma link, widzi wybrane przez ciebie części, dopóki go nie wyłączysz.
+Bezpieczeństwo
+Aby powstrzymać roboty, przechowujemy najwyżej przez dwa dni zaszyfrowany kod sieci, z której założono nowe konto, i liczymy, jak często konto pisze. To, co usuwamy, przechowujemy do 180 dni na wypadek sprzeciwu lub gdy wymaga tego prawo, a potem kasujemy.
+Cotygodniowy list
+Nowe filmy, odkrycia i artykuły wysyłamy ci e-mailem tylko wtedy, gdy o to poprosisz: polem wyboru na swoim koncie albo formularzem na stronie. Przy formularzu najpierw wysyłamy ci jedną wiadomość z linkiem, a list zaczyna przychodzić dopiero po jego naciśnięciu. Adres, który nie zostanie potwierdzony, jest usuwany po dwóch dniach. W każdym liście jest link do rezygnacji. Jeśli nie masz konta, twój adres jest usuwany, gdy go naciśniesz. Aby zapobiec zalewowi próśb, przechowujemy najwyżej przez dwa dni zaszyfrowany kod twojej sieci.
+Powiadomienia na twoim urządzeniu
+Tylko jeśli naciśniesz odpowiedni przycisk, to urządzenie da ci znać, gdy ktoś ci odpowie, wspomni o tobie lub cię zacytuje. W tym celu przechowujemy adres, który twoja przeglądarka podaje nam dla tego urządzenia, oraz twój język. Wiadomość przechodzi przez usługę producenta twojej przeglądarki, na przykład Google, Apple, Mozilla lub Microsoft, zamknięta tak, że może ją odczytać tylko twoje urządzenie. Zawiera imię członka i to, co się stało, a nie tekst. Usuwamy adres, gdy wyłączysz powiadomienia, wylogujesz się lub usuniesz konto.
+Kto nam pomaga
+Konta, wpisy i zdjęcia przechowuje Supabase na serwerach w Unii Europejskiej. Wiadomości wysyła Resend, firma ze Stanów Zjednoczonych, która w tym celu otrzymuje twój adres e-mail. Obie pracują dla nas i nie mogą używać twoich danych dla siebie. Nikomu nie sprzedajemy twoich danych. Obie prowadzą krótkie dzienniki techniczne, w których może znaleźć się twój adres IP. Aby przetłumaczyć to, co piszesz, na język czytelnika, wysyłamy sam tekst, bez twojego imienia, do Cloudflare, firmy ze Stanów Zjednoczonych, która nie może używać go do trenowania swoich modeli.
+Prośby o usunięcie
+Jeśli prosisz nas o usunięcie czegoś, przechowujemy twoje imię i nazwisko, twój e-mail, to, co zostało napisane, i adres treści, abyśmy mogli to rozpatrzyć i ci odpowiedzieć, a usuwamy je 180 dni po zamknięciu prośby. Resend przekazuje prośbę naszemu zespołowi e-mailem. Aby zapobiec zalewowi próśb, przechowujemy najwyżej przez dwa dni zaszyfrowany kod twojej sieci.
+Twoje prawa
+W ustawieniach możesz poprawić swoje dane, pobrać wszystko, co o tobie przechowujemy, i usunąć konto ze wszystkim, co zawiera. Możesz też napisać na aflaak-community@googlegroups.com i możesz złożyć skargę do organu ochrony danych w swoim kraju.
+Młodzi ludzie
+Społeczność jest dla osób, które mają co najmniej 16 lat. Jeśli wiesz, że konto ma młodsze dziecko, powiedz nam, a usuniemy to konto.
+YouTube
+Nic nie jest wczytywane z YouTube, dopóki nie naciśniesz odtwarzania. Od tej chwili obowiązuje polityka prywatności YouTube.
+Pierwszy język
+Gdy otwierasz aflaak.tv bez języka w adresie, nasz serwer odczytuje z twojego adresu IP kraj połączenia, aby wybrać pierwszy język. Nie przechowujemy ani adresu, ani kraju, a język, który wybierzesz samodzielnie, zawsze ma pierwszeństwo.
+Na twoim urządzeniu
+Wybrany przez ciebie język zapamiętuje twoja przeglądarka. Możesz go usunąć w każdej chwili razem z danymi witryn w przeglądarce. Gra „Odgadnij zabytek” przechowuje w twojej przeglądarce twoje odpowiedzi, punkty i dni z rzędu. Pamięta też twoje głosy. Twoje próby w grze zostają na twoim urządzeniu; gdy skończysz przedmiot dnia, wysyłane są do nas tylko twoje punkty, aby pokazać, jak wypadasz na tle graczy z tego dnia.
+Głosowania i codzienna gra
+Przechowujemy, ile głosów dostała każda odpowiedź, a dla każdego dnia gry, ilu graczy osiągnęło dany wynik. Nie przechowujemy, kto głosował ani kto grał, ani powiązanego z tym imienia czy konta. Aby głos lub wynik liczył się raz, do następnego dnia przechowujemy zaszyfrowane kody sieci i losowej liczby z twojej przeglądarki.
+Gdzie przechowywane są dane
+Witrynę hostuje GitHub Pages, który prowadzi dzienniki techniczne. Liczby odwiedzin są przechowywane w arkuszu Google należącym do kanału, a liczby pokazywane na stronach przechowuje Supabase.

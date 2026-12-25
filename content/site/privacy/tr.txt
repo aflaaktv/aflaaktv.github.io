@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Gizlilik
+Yalnızca istersen bir hesap.
+Ziyaretler
+Hangi makalelerin okunduğunu öğrenmek için sayfa görüntülemelerini sayıyoruz. Her görüntüleme için sayfayı, dili, geldiğin siteyi, cihazının saat dilimini (ülkeyi bundan tahmin ediyoruz), sayfanın ne kadar süre açık kaldığını ve ne kadar kaydırıldığını saklıyoruz. IP adresini, bir adı ya da seni takip eden bir tanımlayıcıyı saklamıyoruz. Her makale kaç kez açıldığını, her topluluk gönderisi de ziyaretçilerin ekranında kaç kez göründüğünü gösterir. Bir ziyaretçi günde bir kez sayılsın diye ağın, tarayıcının ve sayfanın şifrelenmiş kodlarını ertesi güne kadar tutuyoruz. Bunlar hangi sayfaları okuduğunu göstermez.
+Hesabın
+Hesap açarsan e-postanı, parolanın bizim okuyamadığımız şifrelenmiş bir biçimini, kullanıcı adını, seçtiğin adı ve koşulları kabul ettiğin günü saklıyoruz. E-postan diğer üyelere asla gösterilmez. Google ile girersen Google bize e-posta adresini ve Google hesabının numarasını verir, başka hiçbir şey vermez: ne parolanı, ne kişilerini, ne dosyalarını. Google o zaman bu siteyi kullandığını bilir. Bunlara hesabını çalıştırmak için ihtiyacımız var.
+Toplulukta yaptıkların
+Gönderilerini, yorumlarını, fotoğraflarını, beğenilerini, takip ettiğin, sessize aldığın ya da engellediğin üyeleri, takip ettiğin konuları, kaydettiğin gönderileri, bildirimlerini ve şikâyetlerini saklıyoruz. Gönderiler, yorumlar, fotoğraflar ve sayfan herkese açıktır: herkes okuyabilir. Kimi ve neyi takip ettiğini, kimi sessize aldığını ya da engellediğini ve neyi kaydettiğini yalnızca sen görürsün. Bir fotoğrafı saklamadan önce içinde gizli olan yeri, kamerayı ve zamanı siliyoruz. Kaydın, herkese açık katkılarını ve katıldığın günü tek sayfada toplar. Bağlantısını açana kadar onu senden başka kimse görmez; açtıktan sonra bağlantıya sahip olan herkes, sen kapatana kadar seçtiğin bölümleri görür.
+Güvenlik
+Robotları durdurmak için yeni bir hesabın geldiği ağın şifrelenmiş kodunu en fazla iki gün tutuyor ve bir hesabın ne sıklıkta yazdığını sayıyoruz. Kaldırdıklarımız, itiraz edersen ya da yasa gerektirirse diye en fazla 180 gün saklanır, sonra silinir.
+Haftalık mektup
+Yeni filmleri, keşifleri ve makaleleri yalnızca istersen e-postayla gönderiyoruz: hesabındaki kutuyla ya da sitedeki formla. Formda sana önce içinde bağlantı olan tek bir ileti gönderiyoruz ve mektup ancak sen ona bastıktan sonra başlıyor. Onaylanmayan adres iki gün sonra silinir. Her mektupta durdurmak için bir bağlantı var. Hesabın yoksa ona bastığında adresin silinir. İstek yağmurunu önlemek için ağının şifrelenmiş kodunu en fazla iki gün tutuyoruz.
+Cihazındaki bildirimler
+Yalnızca bunun için olan düğmeye basarsan, bu cihaz biri sana yanıt verdiğinde, senden bahsettiğinde ya da seni alıntıladığında haber verir. Bunun için tarayıcının bize bu cihaz için verdiği adresi ve dilini saklıyoruz. İleti, tarayıcını yapan şirketin, örneğin Google, Apple, Mozilla ya da Microsoft’un hizmetinden geçer ve yalnızca senin cihazının okuyabileceği biçimde kilitlidir. İçinde üyenin adı ve ne olduğu vardır, metin yoktur. Bildirimleri durdurduğunda, çıkış yaptığında ya da hesabını sildiğinde adresi siliyoruz.
+Bize kim yardım ediyor
+Hesapları, gönderileri ve fotoğrafları Supabase, Avrupa Birliği’ndeki sunucularda saklıyor. İletileri, bunun için e-posta adresini alan Resend adlı bir ABD şirketi gönderiyor. İkisi de bizim için çalışıyor ve verilerini kendileri için kullanamaz. Verilerini kimseye satmıyoruz. İkisi de IP adresini içerebilen kısa teknik kayıtlar tutuyor. Yazdıklarını okurun diline çevirmek için yalnızca metni, adın olmadan, onu modellerini eğitmek için kullanamayan Cloudflare adlı bir ABD şirketine gönderiyoruz.
+Kaldırma istekleri
+Bizden bir şeyi kaldırmamızı istersen, inceleyip sana yanıt verebilmek için adını, e-postanı, yazdıklarını ve içeriğin adresini saklıyor, istek kapandıktan 180 gün sonra siliyoruz. Resend isteği ekibimize e-postayla iletir. İstek yağmurunu önlemek için ağının şifrelenmiş kodunu en fazla iki gün tutuyoruz.
+Hakların
+Ayarlarda bilgilerini düzeltebilir, hakkında tuttuğumuz her şeyi indirebilir ve hesabını içindeki her şeyle birlikte silebilirsin. Ayrıca aflaak-community@googlegroups.com adresine yazabilir ve ülkendeki veri koruma kurumuna şikâyette bulunabilirsin.
+Gençler
+Topluluk 16 yaşında ya da daha büyük kişiler içindir. Daha küçük bir çocuğun hesabı olduğunu biliyorsan bize söyle, kaldıralım.
+YouTube
+Sen oynat düğmesine basana kadar YouTube’dan hiçbir şey yüklenmez. O andan itibaren YouTube’un gizlilik politikası geçerlidir.
+İlk dil
+aflaak.tv adresini dil olmadan açtığında, sunucumuz ilk dili seçmek için bağlantının ülkesini IP adresinden okur. Ne adresi ne de ülkeyi saklarız ve kendi seçtiğin dil her zaman önce gelir.
+Cihazında
+Seçtiğin dil tarayıcında hatırlanır. Onu tarayıcının site verileriyle birlikte istediğin zaman silebilirsin. Eseri tahmin et oyunu yanıtlarını, puanlarını ve art arda günlerini tarayıcında tutar. Oylarını da hatırlar. Oyundaki tahminlerin cihazında kalır; günün eserini bitirdiğinde, o günün oyuncuları arasında nerede olduğunu göstermek için bize yalnızca puanların gönderilir.
+Oylamalar ve günlük oyun
+Her yanıtın kaç oy aldığını ve oyunun her günü için kaç oyuncunun hangi puana ulaştığını saklıyoruz. Kimin oy verdiğini ya da oynadığını, bununla birlikte bir ad ya da hesap saklamıyoruz. Bir oy ya da puan bir kez sayılsın diye ağın ve tarayıcından gelen rastgele bir sayının şifrelenmiş kodlarını ertesi güne kadar tutuyoruz.
+Veriler nerede tutuluyor
+Site, teknik kayıtlar tutan GitHub Pages’ta barındırılıyor. Ziyaret sayıları kanala ait bir Google e-tablosunda, sayfalarda gösterilen sayılar ise Supabase’de tutuluyor.

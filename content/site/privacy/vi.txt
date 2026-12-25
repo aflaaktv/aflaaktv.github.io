@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Quyền riêng tư
+Chỉ có tài khoản nếu bạn muốn.
+Lượt truy cập
+Chúng tôi đếm lượt xem trang để biết bài nào được đọc. Với mỗi lượt xem, chúng tôi lưu trang, ngôn ngữ, trang web nơi bạn đến từ, múi giờ của thiết bị (từ đó chúng tôi đoán quốc gia), trang được mở bao lâu và được cuộn đến đâu. Chúng tôi không lưu địa chỉ IP của bạn, tên hay một mã định danh theo dõi bạn. Mỗi bài viết cho thấy nó đã được mở bao nhiêu lần, và mỗi bài đăng trong cộng đồng cho thấy nó đã xuất hiện trên màn hình người truy cập bao nhiêu lần. Để mỗi người truy cập chỉ được tính một lần mỗi ngày, chúng tôi giữ mã đã xáo trộn của mạng, trình duyệt và trang cho đến ngày hôm sau. Chúng không cho biết bạn đọc những trang nào.
+Tài khoản của bạn
+Nếu bạn mở tài khoản, chúng tôi giữ email của bạn, một dạng đã xáo trộn của mật khẩu mà chúng tôi không đọc được, tên người dùng, tên bạn đã chọn và ngày bạn chấp nhận điều khoản. Email của bạn không bao giờ được hiển thị cho thành viên khác. Nếu bạn vào bằng Google, Google cho chúng tôi địa chỉ email và số tài khoản Google của bạn, không gì khác: không mật khẩu, danh bạ hay tệp của bạn. Khi đó Google biết rằng bạn dùng trang web này. Chúng tôi cần những thông tin này để tài khoản của bạn hoạt động.
+Những gì bạn làm trong cộng đồng
+Chúng tôi giữ bài đăng, bình luận, ảnh, lượt thích, những thành viên bạn theo dõi, tắt tiếng hoặc chặn, những chủ đề bạn theo dõi, những bài đăng bạn lưu, thông báo và báo cáo của bạn. Bài đăng, bình luận, ảnh và trang của bạn là công khai: ai cũng có thể đọc. Bạn theo dõi ai và điều gì, tắt tiếng hoặc chặn ai và lưu những gì thì chỉ mình bạn thấy. Chúng tôi xóa địa điểm, máy ảnh và thời gian ẩn trong ảnh trước khi lưu ảnh. Hồ sơ đóng góp của bạn tập hợp trên một trang những đóng góp công khai và ngày bạn tham gia. Không ai ngoài bạn thấy nó cho đến khi bạn bật liên kết của nó; khi đó bất cứ ai có liên kết đều thấy những phần bạn đã chọn, cho đến khi bạn tắt liên kết.
+An toàn
+Để ngăn robot, chúng tôi giữ tối đa hai ngày một mã đã xáo trộn của mạng nơi tài khoản mới đến từ, và đếm xem một tài khoản viết thường xuyên đến mức nào. Những gì chúng tôi gỡ bỏ được giữ tối đa 180 ngày phòng khi bạn phản đối hoặc pháp luật yêu cầu, rồi bị xóa.
+Thư hằng tuần
+Chúng tôi chỉ gửi email về phim, khám phá và bài viết mới nếu bạn yêu cầu: bằng ô chọn trong tài khoản hoặc bằng biểu mẫu trên trang web. Với biểu mẫu, trước tiên chúng tôi gửi bạn một tin nhắn duy nhất có liên kết, và thư chỉ bắt đầu sau khi bạn bấm vào đó. Địa chỉ không được xác nhận sẽ bị xóa sau hai ngày. Mỗi thư đều có liên kết để dừng. Nếu bạn không có tài khoản, địa chỉ của bạn bị xóa khi bạn bấm vào đó. Để ngăn yêu cầu dồn dập, chúng tôi giữ tối đa hai ngày một mã đã xáo trộn của mạng bạn dùng.
+Thông báo trên thiết bị của bạn
+Chỉ khi bạn bấm nút dành cho việc đó, thiết bị này mới báo cho bạn khi có người trả lời, nhắc đến hoặc trích dẫn bạn. Để làm việc đó, chúng tôi giữ địa chỉ mà trình duyệt cho chúng tôi đối với thiết bị này, và ngôn ngữ của bạn. Thông báo đi qua dịch vụ của hãng làm trình duyệt, chẳng hạn Google, Apple, Mozilla hoặc Microsoft, được khóa để chỉ thiết bị của bạn đọc được. Nó chứa tên thành viên và điều đã xảy ra, không chứa nội dung chữ. Chúng tôi xóa địa chỉ khi bạn bấm dừng, đăng xuất hoặc xóa tài khoản.
+Ai giúp chúng tôi
+Tài khoản, bài đăng và ảnh được Supabase lưu trên máy chủ ở Liên minh châu Âu. Thư được gửi bởi Resend, một công ty ở Hoa Kỳ, nhận địa chỉ email của bạn để làm việc đó. Cả hai làm việc cho chúng tôi và không được dùng dữ liệu của bạn cho riêng mình. Chúng tôi không bán dữ liệu của bạn cho ai. Cả hai giữ nhật ký kỹ thuật ngắn, có thể có địa chỉ IP của bạn. Để dịch những gì bạn viết sang ngôn ngữ của người đọc, chúng tôi chỉ gửi phần chữ, không kèm tên bạn, đến Cloudflare, một công ty ở Hoa Kỳ, không được dùng nó để huấn luyện mô hình của mình.
+Yêu cầu gỡ bỏ
+Nếu bạn yêu cầu chúng tôi gỡ bỏ điều gì, chúng tôi giữ tên, email, những gì bạn viết và địa chỉ của nội dung để có thể xem xét và trả lời bạn, và xóa chúng 180 ngày sau khi yêu cầu được đóng. Resend chuyển yêu cầu đến nhóm của chúng tôi qua email. Để ngăn yêu cầu dồn dập, chúng tôi giữ tối đa hai ngày một mã đã xáo trộn của mạng bạn dùng.
+Quyền của bạn
+Trong phần cài đặt, bạn có thể sửa thông tin của mình, tải về mọi thứ chúng tôi giữ về bạn và xóa tài khoản cùng tất cả những gì trong đó. Bạn cũng có thể viết đến aflaak-community@googlegroups.com, và có thể khiếu nại với cơ quan bảo vệ dữ liệu của nước mình.
+Người trẻ
+Cộng đồng dành cho người từ 16 tuổi trở lên. Nếu bạn biết một trẻ nhỏ hơn có tài khoản, hãy cho chúng tôi biết và chúng tôi sẽ gỡ bỏ.
+YouTube
+Không có gì được tải từ YouTube cho đến khi bạn bấm phát. Từ lúc đó, chính sách quyền riêng tư của YouTube được áp dụng.
+Ngôn ngữ đầu tiên
+Khi bạn mở aflaak.tv mà địa chỉ không có ngôn ngữ, máy chủ của chúng tôi đọc quốc gia của kết nối từ địa chỉ IP của bạn để chọn ngôn ngữ đầu tiên. Chúng tôi không giữ địa chỉ cũng không giữ quốc gia, và ngôn ngữ bạn tự chọn luôn được ưu tiên.
+Trên thiết bị của bạn
+Ngôn ngữ bạn chọn được ghi nhớ trong trình duyệt. Bạn có thể xóa nó bất cứ lúc nào cùng với dữ liệu trang web của trình duyệt. Trò chơi Đoán cổ vật giữ câu trả lời, điểm và số ngày liên tiếp của bạn trong trình duyệt. Nó cũng nhớ các phiếu bầu của bạn. Những lần đoán của bạn trong trò chơi ở lại trên thiết bị; khi bạn hoàn thành cổ vật trong ngày, chỉ có điểm của bạn được gửi đến chúng tôi, để cho thấy bạn đứng ở đâu so với người chơi ngày hôm đó.
+Bỏ phiếu và trò chơi hằng ngày
+Chúng tôi giữ số phiếu mỗi câu trả lời nhận được và, với mỗi ngày của trò chơi, số người chơi đạt từng mức điểm. Chúng tôi không giữ ai đã bỏ phiếu hay ai đã chơi, cũng không giữ tên hay tài khoản đi kèm. Để một phiếu hay một điểm số chỉ được tính một lần, chúng tôi giữ mã đã xáo trộn của mạng và của một số ngẫu nhiên từ trình duyệt của bạn cho đến ngày hôm sau.
+Dữ liệu được giữ ở đâu
+Trang web được lưu trữ bởi GitHub Pages, nơi giữ nhật ký kỹ thuật. Số lượt truy cập được giữ trong một bảng tính Google thuộc về kênh, còn các con số hiển thị trên trang được Supabase lưu giữ.

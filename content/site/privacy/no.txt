@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Personvern
+En konto bare hvis du vil ha en.
+Besøk
+Vi teller sidevisninger for å vite hvilke artikler som blir lest. For hver visning lagrer vi siden, språket, nettstedet du kom fra, tidssonen til enheten din (som vi gjetter landet ut fra), hvor lenge siden var åpen, og hvor langt den ble rullet. Vi lagrer ikke IP-adressen din, et navn eller en identifikator som følger deg. Hver artikkel viser hvor mange ganger den er åpnet, og hvert innlegg i fellesskapet hvor mange ganger det har vært på skjermen hos besøkende. For at en besøkende skal telles én gang om dagen, beholder vi krypterte koder for nettverket, nettleseren og siden til neste dag. De viser ikke hvilke sider du leser.
+Kontoen din
+Hvis du åpner en konto, lagrer vi e-postadressen din, en kryptert form av passordet ditt som vi ikke kan lese, brukernavnet ditt, navnet du valgte, og dagen du godtok vilkårene. E-postadressen din vises aldri til andre medlemmer. Hvis du kommer inn med Google, gir Google oss e-postadressen din og nummeret på Google-kontoen din, ikke noe annet: verken passord, kontakter eller filer. Google vet da at du bruker dette nettstedet. Vi trenger dette for at kontoen din skal fungere.
+Hva du gjør i fellesskapet
+Vi lagrer innleggene, kommentarene, bildene og likerklikkene dine, medlemmene du følger, demper eller blokkerer, emnene du følger, innleggene du lagrer, varslene dine og rapportene dine. Innlegg, kommentarer, bilder og siden din er offentlige: alle kan lese dem. Hvem og hva du følger, hvem du demper eller blokkerer, og hva du lagrer, er synlig bare for deg. Vi fjerner stedet, kameraet og tidspunktet som er skjult i et bilde, før vi lagrer det. Oversikten din samler de offentlige bidragene dine og dagen du ble med på én side. Ingen andre enn du ser den før du slår på lenken til den; da ser alle med lenken delene du har valgt, til du slår den av.
+Sikkerhet
+For å stoppe roboter beholder vi i opptil to dager en kryptert kode for nettverket en ny konto kom fra, og vi teller hvor ofte en konto skriver. Det vi fjerner, beholdes i opptil 180 dager i tilfelle du protesterer eller loven krever det, og slettes så.
+Det ukentlige brevet
+Vi sender deg nye filmer, oppdagelser og artikler på e-post bare hvis du ber om det: med avkrysningsboksen i kontoen din eller med skjemaet på nettstedet. Med skjemaet sender vi deg først én melding med en lenke, og brevet begynner først etter at du har trykket på den. En adresse som ikke blir bekreftet, slettes etter to dager. Hvert brev har en lenke for å stoppe. Hvis du ikke har konto, slettes adressen din når du trykker på den. For å hindre flommer av henvendelser beholder vi en kryptert kode for nettverket ditt i opptil to dager.
+Varsler på enheten din
+Bare hvis du trykker på knappen for det, sier denne enheten fra når noen svarer deg, nevner deg eller siterer deg. Til det lagrer vi adressen nettleseren din gir oss for denne enheten, og språket ditt. Meldingen går gjennom tjenesten til den som lager nettleseren din, for eksempel Google, Apple, Mozilla eller Microsoft, låst slik at bare enheten din kan lese den. Den inneholder navnet på medlemmet og hva som skjedde, ikke teksten. Vi sletter adressen når du stopper varslene, logger ut eller sletter kontoen din.
+Hvem som hjelper oss
+Kontoer, innlegg og bilder lagres av Supabase på servere i Den europeiske union. Meldinger sendes av Resend, et selskap i USA, som får e-postadressen din til det. Begge arbeider for oss og har ikke lov til å bruke opplysningene dine for seg selv. Vi selger ikke opplysningene dine til noen. Begge fører korte tekniske logger, som kan inneholde IP-adressen din. For å oversette det du skriver, til leserens språk sender vi bare teksten, uten navnet ditt, til Cloudflare, et selskap i USA, som ikke har lov til å bruke den til å trene modellene sine.
+Henvendelser om fjerning
+Hvis du ber oss om å fjerne noe, lagrer vi navnet ditt, e-postadressen din, det du skrev, og adressen til innholdet, så vi kan se på det og svare deg, og vi sletter dem 180 dager etter at henvendelsen er avsluttet. Resend bringer henvendelsen til teamet vårt på e-post. For å hindre flommer av henvendelser beholder vi en kryptert kode for nettverket ditt i opptil to dager.
+Rettighetene dine
+I innstillingene kan du rette opplysningene dine, laste ned alt vi har om deg, og slette kontoen din med alt den inneholder. Du kan også skrive til aflaak-community@googlegroups.com, og du kan klage til datatilsynsmyndigheten i landet ditt.
+Unge
+Fellesskapet er for personer som er 16 år eller eldre. Hvis du vet at et yngre barn har konto, si fra, så fjerner vi den.
+YouTube
+Ingenting lastes fra YouTube før du trykker på spill av. Fra da av gjelder personvernreglene til YouTube.
+Det første språket
+Når du åpner aflaak.tv uten et språk i adressen, leser serveren vår landet for tilkoblingen din fra IP-adressen din for å velge det første språket. Vi beholder verken adressen eller landet, og et språk du selv velger, går alltid først.
+På enheten din
+Språket du velger, huskes i nettleseren din. Du kan slette det når som helst sammen med nettleserens nettstedsdata. Spillet Gjett gjenstanden lagrer svarene, poengene og dagene dine på rad i nettleseren din. Det husker også stemmene dine. Gjetningene dine i spillet blir på enheten din; når du er ferdig med dagens gjenstand, sendes bare poengene dine til oss, for å vise hvordan du ligger an sammenlignet med spillerne den dagen.
+Avstemninger og det daglige spillet
+Vi lagrer hvor mange stemmer hvert svar fikk, og for hver dag i spillet hvor mange spillere som nådde hver poengsum. Vi lagrer ikke hvem som stemte eller spilte, og heller ikke et navn eller en konto sammen med det. For at en stemme eller en poengsum skal telle én gang, beholder vi krypterte koder for nettverket og for et tilfeldig tall fra nettleseren din til neste dag.
+Hvor opplysningene lagres
+Nettstedet ligger hos GitHub Pages, som fører tekniske logger. Besøkstallene ligger i et Google-regneark som tilhører kanalen, og tallene som vises på sidene, lagres av Supabase.

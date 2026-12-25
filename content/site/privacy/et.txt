@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privaatsus
+Konto ainult siis, kui sa seda tahad.
+Külastused
+Loendame lehevaatamisi, et teada, milliseid artikleid loetakse. Iga vaatamise kohta salvestame lehe, keele, saidi, kust sa tulid, sinu seadme ajavööndi (mille järgi oletame riiki), kui kaua leht avatud oli ja kui kaugele seda keriti. Me ei salvesta sinu IP-aadressi, nime ega tunnust, mis sind jälitaks. Iga artikli juures on näha, mitu korda see on avatud, ja iga kogukonna postituse juures, mitu korda see on külastajate ekraanidele ilmunud. Et üks külastaja läheks arvesse kord päevas, hoiame võrgu, brauseri ja lehe krüpteeritud koode järgmise päevani. Need ei näita, milliseid lehti sa loed.
+Sinu konto
+Kui avad konto, hoiame alles sinu e-posti aadressi, sinu parooli krüpteeritud kuju, mida me lugeda ei saa, sinu kasutajanime, nime, mille valisid, ja päeva, mil tingimustega nõustusid. Sinu e-posti aadressi ei näidata kunagi teistele liikmetele. Kui sisened Google’i kaudu, annab Google meile sinu e-posti aadressi ja sinu Google’i konto numbri, ei midagi muud: ei parooli, kontakte ega faile. Google teab siis, et sa seda saiti kasutad. Meil on neid vaja, et sinu konto töötaks.
+Mida sa kogukonnas teed
+Hoiame alles sinu postitused, kommentaarid, fotod ja meeldimised, liikmed, keda jälgid, vaigistad või blokeerid, teemad, mida jälgid, postitused, mida salvestad, sinu teavitused ja sinu teated rikkumistest. Postitused, kommentaarid, fotod ja sinu leht on avalikud: neid võib lugeda igaüks. Keda ja mida sa jälgid, keda vaigistad või blokeerid ja mida salvestad, näed ainult sina. Eemaldame fotosse peidetud koha, kaamera ja kellaaja enne, kui foto salvestame. Sinu ülevaade koondab ühele lehele sinu avaliku panuse ja liitumispäeva. Keegi peale sinu ei näe seda enne, kui lülitad selle lingi sisse; siis näeb igaüks, kellel on link, sinu valitud osi, kuni selle välja lülitad.
+Turvalisus
+Robotite peatamiseks hoiame kuni kaks päeva selle võrgu krüpteeritud koodi, kust uus konto tuli, ja loendame, kui sageli konto kirjutab. Mida eemaldame, seda hoiame kuni 180 päeva juhuks, kui esitad vastuväite või seadus seda nõuab, ja siis kustutame.
+Iganädalane kiri
+Saadame sulle uued filmid, avastused ja artiklid e-postiga ainult siis, kui seda palud: märkeruuduga oma kontol või saidil oleva vormiga. Vormi puhul saadame sulle esmalt ühe sõnumi lingiga ja kiri algab alles pärast seda, kui oled seda vajutanud. Kinnitamata aadress kustutatakse kahe päeva pärast. Igas kirjas on link lõpetamiseks. Kui sul kontot ei ole, kustutatakse sinu aadress, kui seda vajutad. Et vältida taotluste tulva, hoiame sinu võrgu krüpteeritud koodi kuni kaks päeva.
+Teavitused sinu seadmes
+Ainult siis, kui vajutad selleks mõeldud nuppu, annab see seade sulle teada, kui keegi sulle vastab, sind mainib või sind tsiteerib. Selleks hoiame aadressi, mille sinu brauser meile selle seadme jaoks annab, ja sinu keelt. Sõnum liigub läbi sinu brauseri tegija teenuse, näiteks Google, Apple, Mozilla või Microsoft, lukustatuna nii, et ainult sinu seade saab seda lugeda. Selles on liikme nimi ja see, mis juhtus, mitte tekst. Kustutame aadressi, kui lõpetad teavitused, logid välja või kustutad oma konto.
+Kes meid aitavad
+Kontosid, postitusi ja fotosid hoiab Supabase Euroopa Liidus asuvates serverites. Sõnumeid saadab Resend, Ameerika Ühendriikide ettevõte, kes saab selleks sinu e-posti aadressi. Mõlemad töötavad meie heaks ega tohi sinu andmeid enda jaoks kasutada. Me ei müü sinu andmeid kellelegi. Mõlemad peavad lühikesi tehnilisi logisid, milles võib olla sinu IP-aadress. Et tõlkida sinu kirjutatu lugeja keelde, saadame ainult teksti, ilma sinu nimeta, Ameerika Ühendriikide ettevõttele Cloudflare, kes ei tohi seda oma mudelite treenimiseks kasutada.
+Eemaldamistaotlused
+Kui palud meil midagi eemaldada, hoiame alles sinu nime, e-posti aadressi, sinu kirjutatu ja sisu aadressi, et saaksime seda vaadata ja sulle vastata, ning kustutame need 180 päeva pärast taotluse sulgemist. Resend toob taotluse meie meeskonnani e-postiga. Et vältida taotluste tulva, hoiame sinu võrgu krüpteeritud koodi kuni kaks päeva.
+Sinu õigused
+Seadetes saad parandada oma andmeid, laadida alla kõik, mida me sinu kohta hoiame, ja kustutada oma konto koos kõige selles olevaga. Võid ka kirjutada aadressil aflaak-community@googlegroups.com ja võid kaevata oma riigi andmekaitseasutusele.
+Noored
+Kogukond on mõeldud 16-aastastele ja vanematele. Kui tead, et nooremal lapsel on konto, ütle meile ja me eemaldame selle.
+YouTube
+YouTube’ist ei laadita midagi enne, kui vajutad esitamist. Sealtpeale kehtivad YouTube’i privaatsuseeskirjad.
+Esimene keel
+Kui avad aflaak.tv ilma keeleta aadressis, loeb meie server sinu IP-aadressist sinu ühenduse riigi, et valida esimene keel. Me ei hoia ei aadressi ega riiki ning keel, mille ise valid, on alati eespool.
+Sinu seadmes
+Valitud keel jääb meelde sinu brauserisse. Võid selle igal ajal kustutada koos brauseri saidiandmetega. Mäng „Arva ära ese“ hoiab sinu vastuseid, punkte ja järjestikuseid päevi sinu brauseris. See mäletab ka sinu hääli. Sinu arvamised mängus jäävad sinu seadmesse; kui lõpetad päeva eseme, saadetakse meile ainult sinu punktid, et näidata, kuidas sul selle päeva mängijate seas läks.
+Hääletused ja igapäevane mäng
+Hoiame alles, mitu häält iga vastus sai, ja mängu iga päeva kohta, mitu mängijat iga punktisummani jõudis. Me ei hoia, kes hääletas või mängis, ega sellega seotud nime või kontot. Et hääl või tulemus läheks arvesse üks kord, hoiame võrgu ja sinu brauserist pärit juhuarvu krüpteeritud koode järgmise päevani.
+Kus andmeid hoitakse
+Saiti majutab GitHub Pages, mis peab tehnilisi logisid. Külastuste arve hoitakse kanalile kuuluvas Google’i tabelis ja lehtedel näidatavaid arve hoiab Supabase.

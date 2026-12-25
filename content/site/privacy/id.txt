@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privasi
+Akun hanya jika Anda mau.
+Kunjungan
+Kami menghitung tampilan halaman untuk mengetahui artikel mana yang dibaca. Untuk setiap tampilan kami menyimpan halaman, bahasa, situs asal Anda, zona waktu perangkat Anda (yang kami pakai untuk memperkirakan negara), berapa lama halaman terbuka, dan seberapa jauh digulir. Kami tidak menyimpan alamat IP Anda, nama, atau pengenal yang mengikuti Anda. Setiap artikel menunjukkan berapa kali dibuka, dan setiap kiriman di komunitas menunjukkan berapa kali muncul di layar pengunjung. Agar satu pengunjung dihitung sekali sehari, kami menyimpan kode teracak dari jaringan, peramban, dan halaman hingga hari berikutnya. Kode itu tidak menunjukkan halaman mana yang Anda baca.
+Akun Anda
+Jika Anda membuka akun, kami menyimpan email Anda, bentuk teracak dari kata sandi Anda yang tidak dapat kami baca, nama pengguna Anda, nama yang Anda pilih, dan hari Anda menyetujui ketentuan. Email Anda tidak pernah ditampilkan kepada anggota lain. Jika Anda masuk dengan Google, Google memberi kami alamat email Anda dan nomor akun Google Anda, tidak ada yang lain: bukan kata sandi, kontak, atau berkas Anda. Google lalu tahu bahwa Anda memakai situs ini. Kami memerlukannya untuk menjalankan akun Anda.
+Yang Anda lakukan di komunitas
+Kami menyimpan kiriman, komentar, foto, suka, anggota yang Anda ikuti, bisukan, atau blokir, topik yang Anda ikuti, kiriman yang Anda simpan, notifikasi, dan laporan Anda. Kiriman, komentar, foto, dan halaman Anda bersifat publik: siapa pun dapat membacanya. Siapa dan apa yang Anda ikuti, siapa yang Anda bisukan atau blokir, dan apa yang Anda simpan hanya terlihat oleh Anda. Kami menghapus tempat, kamera, dan waktu yang tersembunyi dalam foto sebelum menyimpannya. Catatan Anda mengumpulkan sumbangan publik Anda dan hari Anda bergabung di satu halaman. Tak seorang pun selain Anda melihatnya sampai Anda menyalakan tautannya; setelah itu siapa pun yang memiliki tautan melihat bagian yang Anda pilih, sampai Anda mematikannya.
+Keamanan
+Untuk menghentikan robot, kami menyimpan kode teracak dari jaringan asal akun baru paling lama dua hari, dan kami menghitung seberapa sering sebuah akun menulis. Yang kami hapus disimpan paling lama 180 hari, seandainya Anda keberatan atau hukum mengharuskannya, lalu dimusnahkan.
+Surat mingguan
+Kami mengirimkan film, penemuan, dan artikel baru lewat email hanya jika Anda memintanya: dengan kotak di akun Anda atau dengan formulir di situs. Dengan formulir, kami lebih dulu mengirim satu pesan berisi tautan, dan surat baru dimulai setelah Anda menekannya. Alamat yang tidak dikonfirmasi dihapus setelah dua hari. Setiap surat memuat tautan untuk berhenti. Jika Anda tidak punya akun, alamat Anda dihapus saat Anda menekannya. Untuk mencegah banjir permintaan, kami menyimpan kode teracak dari jaringan Anda paling lama dua hari.
+Notifikasi di perangkat Anda
+Hanya jika Anda menekan tombol untuk itu, perangkat ini memberi tahu Anda ketika seseorang membalas, menyebut, atau mengutip Anda. Untuk itu kami menyimpan alamat yang diberikan peramban Anda kepada kami untuk perangkat ini, dan bahasa Anda. Pesan melewati layanan pembuat peramban Anda, seperti Google, Apple, Mozilla, atau Microsoft, terkunci sehingga hanya perangkat Anda yang dapat membacanya. Isinya nama anggota dan apa yang terjadi, bukan teksnya. Kami menghapus alamat itu ketika Anda menekan berhenti, keluar, atau menghapus akun Anda.
+Siapa yang membantu kami
+Akun, kiriman, dan foto disimpan oleh Supabase di server di Uni Eropa. Pesan dikirim oleh Resend, perusahaan di Amerika Serikat, yang menerima alamat email Anda untuk itu. Keduanya bekerja untuk kami dan tidak boleh memakai data Anda untuk diri mereka sendiri. Kami tidak menjual data Anda kepada siapa pun. Keduanya menyimpan log teknis singkat, yang dapat memuat alamat IP Anda. Untuk menerjemahkan tulisan Anda ke bahasa pembaca, kami mengirim teksnya saja, tanpa nama Anda, ke Cloudflare, perusahaan di Amerika Serikat, yang tidak boleh memakainya untuk melatih modelnya.
+Permintaan penghapusan
+Jika Anda meminta kami menghapus sesuatu, kami menyimpan nama Anda, email Anda, apa yang Anda tulis, dan alamat konten itu, agar kami dapat memeriksanya dan menjawab Anda, dan kami menghapusnya 180 hari setelah permintaan ditutup. Resend membawa permintaan itu ke tim kami lewat email. Untuk mencegah banjir permintaan, kami menyimpan kode teracak dari jaringan Anda paling lama dua hari.
+Hak Anda
+Di pengaturan Anda dapat memperbaiki data Anda, mengunduh semua yang kami simpan tentang Anda, dan menghapus akun Anda beserta seluruh isinya. Anda juga dapat menulis ke aflaak-community@googlegroups.com, dan dapat mengadu kepada otoritas perlindungan data di negara Anda.
+Anak muda
+Komunitas ini untuk orang berusia 16 tahun ke atas. Jika Anda tahu ada anak yang lebih muda memiliki akun, beri tahu kami dan kami akan menghapusnya.
+YouTube
+Tidak ada yang dimuat dari YouTube sampai Anda menekan putar. Sejak saat itu berlaku kebijakan privasi YouTube.
+Bahasa pertama
+Saat Anda membuka aflaak.tv tanpa bahasa di alamatnya, server kami membaca negara koneksi Anda dari alamat IP Anda untuk memilih bahasa pertama. Kami tidak menyimpan alamat itu maupun negaranya, dan bahasa yang Anda pilih sendiri selalu didahulukan.
+Di perangkat Anda
+Bahasa yang Anda pilih diingat di peramban Anda. Anda dapat menghapusnya kapan saja bersama data situs peramban Anda. Permainan Tebak artefak menyimpan jawaban, poin, dan hari berturut-turut Anda di peramban Anda. Permainan ini juga mengingat suara Anda dalam pemungutan suara. Tebakan Anda dalam permainan tetap di perangkat Anda; ketika Anda menyelesaikan benda hari ini, hanya poin Anda yang dikirim kepada kami, untuk menunjukkan posisi Anda di antara pemain hari itu.
+Pemungutan suara dan permainan harian
+Kami menyimpan berapa suara yang diperoleh setiap jawaban dan, untuk setiap hari permainan, berapa pemain yang mencapai setiap skor. Kami tidak menyimpan siapa yang memberi suara atau siapa yang bermain, maupun nama atau akun yang menyertainya. Agar satu suara atau skor dihitung sekali, kami menyimpan kode teracak dari jaringan dan dari sebuah angka acak di peramban Anda hingga hari berikutnya.
+Tempat data disimpan
+Situs ini ditempatkan di GitHub Pages, yang menyimpan log teknis. Jumlah kunjungan disimpan di spreadsheet Google milik saluran, dan angka yang ditampilkan di halaman disimpan oleh Supabase.

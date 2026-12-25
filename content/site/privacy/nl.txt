@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privacy
+Alleen een account als je er een wilt.
+Bezoeken
+We tellen paginaweergaven om te weten welke artikelen gelezen worden. Per weergave bewaren we de pagina, de taal, de site waar je vandaan kwam, de tijdzone van je apparaat (waaruit we het land afleiden), hoelang de pagina open was en hoe ver er is gescrold. We bewaren niet je IP-adres, een naam of een kenmerk dat je volgt. Elk artikel laat zien hoe vaak het is geopend, en elk bericht in de community hoe vaak het op de schermen van bezoekers is verschenen. Om een bezoeker één keer per dag te tellen, bewaren we tot de volgende dag versleutelde codes van het netwerk, de browser en de pagina. Ze laten niet zien welke pagina’s je leest.
+Je account
+Als je een account opent, bewaren we je e-mailadres, een versleutelde vorm van je wachtwoord die we niet kunnen lezen, je gebruikersnaam, de naam die je hebt gekozen en de dag waarop je de voorwaarden hebt aanvaard. Je e-mailadres wordt nooit aan andere leden getoond. Als je met Google binnenkomt, geeft Google ons je e-mailadres en het nummer van je Google-account, verder niets: niet je wachtwoord, contacten of bestanden. Google weet dan dat je deze site gebruikt. We hebben deze gegevens nodig om je account te laten werken.
+Wat je in de community doet
+We bewaren je berichten, reacties, foto’s en likes, de leden die je volgt, dempt of blokkeert, de onderwerpen die je volgt, de berichten die je opslaat, je meldingen en wat je bij ons meldt. Berichten, reacties, foto’s en je pagina zijn openbaar: iedereen kan ze lezen. Wie en wat je volgt, wie je dempt of blokkeert en wat je opslaat, zie alleen jij. We verwijderen de plaats, de camera en de tijd die in een foto verborgen zitten voordat we hem bewaren. Je overzicht verzamelt je openbare bijdragen en de dag waarop je lid werd op één pagina. Niemand behalve jij ziet het totdat je de link ervan aanzet; daarna ziet iedereen met de link de delen die je hebt gekozen, totdat je hem uitzet.
+Veiligheid
+Om robots tegen te houden bewaren we maximaal twee dagen een versleutelde code van het netwerk waar een nieuw account vandaan kwam, en we tellen hoe vaak een account schrijft. Wat we verwijderen, bewaren we maximaal 180 dagen voor het geval je bezwaar maakt of de wet het eist, en daarna wissen we het.
+De wekelijkse brief
+We mailen je nieuwe films, ontdekkingen en artikelen alleen als je erom vraagt: met het vakje in je account of met het formulier op de site. Bij het formulier sturen we je eerst één bericht met een link, en de brief begint pas nadat je daarop hebt geklikt. Een adres dat niet wordt bevestigd, wordt na twee dagen gewist. In elke brief staat een link om te stoppen. Als je geen account hebt, wordt je adres gewist zodra je daarop klikt. Om een stortvloed van aanvragen te voorkomen bewaren we maximaal twee dagen een versleutelde code van je netwerk.
+Meldingen op je apparaat
+Alleen als je op de knop daarvoor drukt, laat dit apparaat het je weten wanneer iemand je antwoordt, noemt of citeert. Daarvoor bewaren we het adres dat je browser ons voor dit apparaat geeft, en je taal. Het bericht loopt via de dienst van de maker van je browser, zoals Google, Apple, Mozilla of Microsoft, en is zo vergrendeld dat alleen jouw apparaat het kan lezen. Het bevat de naam van het lid en wat er gebeurde, niet de tekst. We wissen het adres wanneer je op stoppen drukt, uitlogt of je account verwijdert.
+Wie ons helpt
+Accounts, berichten en foto’s worden door Supabase bewaard op servers in de Europese Unie. Berichten per e-mail worden verstuurd door Resend, een bedrijf in de Verenigde Staten, dat daarvoor je e-mailadres ontvangt. Beide werken voor ons en mogen je gegevens niet voor zichzelf gebruiken. We verkopen je gegevens aan niemand. Beide houden korte technische logboeken bij, waarin je IP-adres kan staan. Om wat je schrijft te vertalen naar de taal van de lezer, sturen we alleen de tekst, zonder je naam, naar Cloudflare, een bedrijf in de Verenigde Staten, dat hem niet mag gebruiken om zijn modellen te trainen.
+Verzoeken om verwijdering
+Als je ons vraagt iets te verwijderen, bewaren we je naam, je e-mailadres, wat je hebt geschreven en het adres van de inhoud, zodat we ernaar kunnen kijken en je kunnen antwoorden, en we wissen ze 180 dagen nadat het verzoek is afgesloten. Resend brengt het verzoek per e-mail naar ons team. Om een stortvloed van aanvragen te voorkomen bewaren we maximaal twee dagen een versleutelde code van je netwerk.
+Je rechten
+In de instellingen kun je je gegevens verbeteren, alles downloaden wat we over je bewaren en je account verwijderen met alles wat erin zit. Je kunt ook schrijven naar aflaak-community@googlegroups.com, en je kunt een klacht indienen bij de gegevensbeschermingsautoriteit van je land.
+Jongeren
+De community is voor mensen van 16 jaar of ouder. Als je weet dat een jonger kind een account heeft, laat het ons weten en we verwijderen het.
+YouTube
+Er wordt niets van YouTube geladen totdat je op afspelen drukt. Vanaf dat moment geldt het privacybeleid van YouTube.
+De eerste taal
+Als je aflaak.tv opent zonder een taal in het adres, leest onze server uit je IP-adres het land van je verbinding om de eerste taal te kiezen. We bewaren noch het adres, noch het land, en een taal die je zelf kiest gaat altijd voor.
+Op je apparaat
+De taal die je kiest, wordt in je browser onthouden. Je kunt haar op elk moment wissen met de sitegegevens van je browser. Het spel Raad het voorwerp bewaart je antwoorden, je punten en je dagen op rij in je browser. Het onthoudt ook je stemmen. Je gokken in het spel blijven op je apparaat; als je het voorwerp van de dag hebt afgerond, worden alleen je punten naar ons gestuurd, om te laten zien hoe je het doet vergeleken met de spelers van die dag.
+Stemmen en het dagelijkse spel
+We bewaren hoeveel stemmen elk antwoord kreeg en, voor elke dag van het spel, hoeveel spelers elke score haalden. We bewaren niet wie er stemde of speelde, en ook geen naam of account erbij. Om een stem of een score één keer te laten tellen, bewaren we tot de volgende dag versleutelde codes van het netwerk en van een willekeurig getal uit je browser.
+Waar de gegevens worden bewaard
+De site wordt gehost door GitHub Pages, dat technische logboeken bijhoudt. De bezoekcijfers staan in een Google-spreadsheet die van het kanaal is, en de getallen die op de pagina’s staan, worden bewaard door Supabase.

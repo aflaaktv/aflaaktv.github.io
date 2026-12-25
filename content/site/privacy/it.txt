@@ -1,0 +1,33 @@
+# 46d36bfcf4
+Privacy
+Un account solo se lo vuoi.
+Visite
+Contiamo le visualizzazioni delle pagine per sapere quali articoli vengono letti. Per ogni visualizzazione conserviamo la pagina, la lingua, il sito da cui arrivi, il fuso orario del tuo dispositivo (da cui deduciamo il Paese), per quanto tempo la pagina è rimasta aperta e fin dove è stata fatta scorrere. Non conserviamo il tuo indirizzo IP, un nome o un identificativo che ti segua. Ogni articolo mostra quante volte è stato aperto, e ogni post della community quante volte è apparso sugli schermi dei visitatori. Perché un visitatore conti una volta al giorno, conserviamo fino al giorno dopo codici cifrati della rete, del browser e della pagina. Non mostrano quali pagine leggi.
+Il tuo account
+Se apri un account conserviamo la tua email, una forma cifrata della tua password che non possiamo leggere, il tuo nome utente, il nome che hai scelto e il giorno in cui hai accettato le condizioni. La tua email non viene mai mostrata agli altri membri. Se entri con Google, Google ci dà il tuo indirizzo email e il numero del tuo account Google, nient’altro: non la password, i contatti o i file. Google sa allora che usi questo sito. Questi dati ci servono per far funzionare il tuo account.
+Quello che fai nella community
+Conserviamo i tuoi post, i commenti, le foto, i Mi piace, i membri che segui, silenzi o blocchi, gli argomenti che segui, i post che salvi, le tue notifiche e le tue segnalazioni. I post, i commenti, le foto e la tua pagina sono pubblici: chiunque può leggerli. Chi e che cosa segui, chi silenzi o blocchi e che cosa salvi lo vedi solo tu. Togliamo il luogo, la fotocamera e l’ora nascosti in una foto prima di conservarla. Il tuo registro raccoglie in una pagina i tuoi contributi pubblici e il giorno in cui ti sei unito. Nessuno tranne te lo vede finché non ne attivi il link; da quel momento chiunque abbia il link vede le parti che hai scelto, finché non lo disattivi.
+Sicurezza
+Per fermare i robot conserviamo per un massimo di due giorni un codice cifrato della rete da cui è arrivato un nuovo account, e contiamo quanto spesso un account scrive. Quello che rimuoviamo viene conservato fino a 180 giorni nel caso tu ti opponga o la legge lo richieda, e poi cancellato.
+La lettera settimanale
+Ti mandiamo per email i nuovi film, le scoperte e gli articoli solo se lo chiedi: con la casella nel tuo account o con il modulo sul sito. Con il modulo ti mandiamo prima un solo messaggio con un link, e la lettera comincia solo dopo che lo hai premuto. Un indirizzo non confermato viene cancellato dopo due giorni. Ogni lettera ha un link per smettere. Se non hai un account, il tuo indirizzo viene cancellato quando lo premi. Per evitare ondate di richieste conserviamo un codice cifrato della tua rete per un massimo di due giorni.
+Notifiche sul tuo dispositivo
+Solo se premi il pulsante apposito, questo dispositivo ti avvisa quando qualcuno ti risponde, ti menziona o ti cita. Per farlo conserviamo l’indirizzo che il tuo browser ci dà per questo dispositivo, e la tua lingua. Il messaggio passa per il servizio di chi produce il tuo browser, come Google, Apple, Mozilla o Microsoft, chiuso in modo che solo il tuo dispositivo possa leggerlo. Contiene il nome del membro e che cosa è successo, non il testo. Cancelliamo l’indirizzo quando premi il pulsante per smettere, esci o elimini il tuo account.
+Chi ci aiuta
+Gli account, i post e le foto sono conservati da Supabase su server nell’Unione europea. I messaggi sono spediti da Resend, un’azienda degli Stati Uniti, che per questo riceve il tuo indirizzo email. Entrambe lavorano per noi e non possono usare i tuoi dati per sé. Non vendiamo i tuoi dati a nessuno. Entrambe tengono brevi registri tecnici, che possono includere il tuo indirizzo IP. Per tradurre quello che scrivi nella lingua di chi legge mandiamo solo il testo, senza il tuo nome, a Cloudflare, un’azienda degli Stati Uniti, che non può usarlo per addestrare i suoi modelli.
+Richieste di rimozione
+Se ci chiedi di rimuovere qualcosa conserviamo il tuo nome, la tua email, quello che hai scritto e l’indirizzo del contenuto, per poterlo esaminare e risponderti, e li cancelliamo 180 giorni dopo la chiusura della richiesta. Resend porta la richiesta al nostro team per email. Per evitare ondate di richieste conserviamo un codice cifrato della tua rete per un massimo di due giorni.
+I tuoi diritti
+Nelle impostazioni puoi correggere i tuoi dati, scaricare tutto quello che conserviamo su di te ed eliminare il tuo account con tutto quello che contiene. Puoi anche scrivere a aflaak-community@googlegroups.com, e puoi presentare un reclamo all’autorità per la protezione dei dati del tuo Paese.
+I più giovani
+La community è per persone di almeno 16 anni. Se sai che un bambino più piccolo ha un account, diccelo e lo rimuoveremo.
+YouTube
+Nulla viene caricato da YouTube finché non premi play. Da quel momento vale l’informativa sulla privacy di YouTube.
+La prima lingua
+Quando apri aflaak.tv senza una lingua nell’indirizzo, il nostro server legge dal tuo indirizzo IP il Paese della tua connessione per scegliere la prima lingua. Non conserviamo né l’indirizzo né il Paese, e una lingua scelta da te viene sempre prima.
+Sul tuo dispositivo
+La lingua che scegli viene ricordata nel tuo browser. Puoi cancellarla in qualsiasi momento con i dati dei siti del browser. Il gioco Indovina il reperto conserva nel tuo browser le tue risposte, i tuoi punti e i tuoi giorni di fila. Ricorda anche i tuoi voti. I tuoi tentativi nel gioco restano sul tuo dispositivo; quando finisci l’oggetto del giorno, ci vengono inviati solo i tuoi punti, per mostrare come ti collochi tra i giocatori di quel giorno.
+I voti e il gioco quotidiano
+Conserviamo quanti voti ha ricevuto ogni risposta e, per ogni giorno del gioco, quanti giocatori hanno raggiunto ogni punteggio. Non conserviamo chi ha votato o chi ha giocato, né un nome o un account collegato. Perché un voto o un punteggio conti una volta sola, conserviamo fino al giorno dopo codici cifrati della rete e di un numero casuale del tuo browser.
+Dove sono conservati i dati
+Il sito è ospitato da GitHub Pages, che tiene registri tecnici. I conteggi delle visite sono conservati in un foglio di calcolo Google che appartiene al canale, e i numeri mostrati sulle pagine sono conservati da Supabase.
