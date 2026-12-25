@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Wie wurden die Pyramiden wirklich gebaut?
+D Ein Arbeitstagebuch, ein verschwundener Fluss und ein Haufen nasser Sand beantworten mehr von der Frage als jede verlorene Technologie. Ein Teil ist noch offen.
+C Organisierte Trupps mit Unterkunft und Verpflegung bauten die Große Pyramide | Merers Tagebuch und die Arbeiterstadt in Gizeh zeigen, wie die Arbeit organisiert war.
+C Der Stein der Pyramide kam auf dem Wasserweg | Das Tagebuch, Pollen und Bohrkerne weisen alle auf einen Nilarm bei Gizeh hin.
+C Nasser Sand machte die Schlitten leichter zu ziehen | Die Physik ist gemessen. Eine Grabmalerei zeigt, wie Flüssigkeit ausgegossen wird.
+C Rampen brachten die Blöcke der Pyramide nach oben | Rampen sind die einzige Methode mit materiellen Spuren. Der genaue Aufbau ist unbekannt.
+C In der Großen Pyramide gibt es einen großen verborgenen Hohlraum | Drei Myonen-Verfahren stimmen überein. Sein Zweck ist nicht bekannt.
+C Satelliten sahen ein verborgenes Netz unter den Pyramiden | Der Artikel wurde im August 2026 zurückgezogen.
+C Die Blöcke der Pyramide wurden wie Beton gegossen | Geologen finden natürlichen, geschichteten Kalkstein.
+C Die Große Pyramide war ein Kraftwerk | Keine Leitungen, kein Brennstoff, kein Abfall und kein Text sprechen dafür.
+F In der Quellenliste waren Essays von Fachautoren als Studien bezeichnet. Sie haben jetzt eine eigene Bezeichnung.
+===
+Ein Bauplan ist nicht erhalten. Dafür gibt es etwas fast Besseres: das Arbeitstagebuch eines Mannes, der Steine zur Großen Pyramide verschiffte. Darum herum haben sich Belege aus Flussschlamm, Steinbruchwänden und Teilchenphysik angesammelt. Der Film ordnet sie in vier Stufen, von bewiesen bis unbelegt. Hier ist die Akte.
+
+## Die Männer, die sie bauten
+
+2013 fand ein französisch-ägyptisches Team unter Leitung von Pierre Tallet Papyri in Wadi al-Dscharf, einem Hafen am Roten Meer. Es sind die ältesten bekannten beschriebenen Papyri. Darin hält ein Inspektor namens Merer halbtagsweise fest, wie sein Trupp Kalkstein von Tura nach Gizeh verschiffte, unter der Aufsicht von Anchhaf, dem Halbbruder des Königs [smith]. Tallets Ausgabe schätzt den Trupp auf etwa 40 Mann und datiert das Tagebuch in das 26. Regierungsjahr des Cheops, das letzte bekannte [merer].
+
+Südlich der Sphinx hat das Team von Mark Lehner die Stadt ausgegraben, in der solche Menschen lebten: Bäckereien, Unterkünfte und große Mengen Rinderknochen [smith]. Das war organisierte Arbeit, deren Kräfte untergebracht und verpflegt wurden.
+
+## Der Fluss, den es nicht mehr gibt
+
+Die Pyramiden stehen am Rand der Wüste, weit vom heutigen Nil. Zwei Studien erklären, warum das kein Problem war. Pollen aus der Schwemmebene von Gizeh zeigen, dass ein Flussarm während der Regierungszeiten von Cheops, Chephren und Mykerinos durchgehend viel Wasser führte [sheisha]. 2024 ließ sich mit Radarbildern und Bohrkernen ein längst versiegter Arm namens Ahramat am Fuß des Plateaus verfolgen, auf dem die meisten Pyramiden stehen, mit Aufwegen, die an seinem Ufer enden [ahramat].
+
+## Den Stein bewegen
+
+Eine ägyptische Grabmalerei zeigt einen Mann, der vor einem Schlitten mit einer riesigen Statue Flüssigkeit ausgießt. 2014 prüften Physiker in Amsterdam die Idee. Ein wenig Wasser macht Sand steifer und senkt die Reibung deutlich. Zu viel Wasser verdirbt den Effekt [sand].
+
+Im Alabastersteinbruch von Hatnub legten Archäologen eine steile Rampe aus der Zeit des Cheops frei, gesäumt von Treppen und Pfostenlöchern, gebaut, um Blöcke Steigungen von 20 Prozent und mehr hinaufzuziehen [hatnub]. Sie beweist, dass Cheops' Arbeiter schwere Lasten steile Rampen hinaufziehen konnten. Sie beweist nicht, dass dasselbe System in Gizeh stand.
+
+## Das Anheben
+
+Das ist der offene Teil. Vorgeschlagen wurden gerade, im Zickzack geführte, spiralförmige und innere Rampen. 2026 zeigte ein Computermodell, dass sich die Steine mit einer Rampe, die entlang der Pyramidenkanten ausgespart und am Ende aufgefüllt wird, innerhalb der Regierungszeit des Cheops setzen ließen [edge]. Ein Modell, das funktioniert, ist eine Möglichkeit, kein Fund. Die Rampe, mit der die Große Pyramide vollendet wurde, hat noch niemand freigelegt.
+
+## Die Hohlräume und die Radarbehauptung
+
+Kosmische Strahlung durchdringt Stein und wird dabei schwächer. Mit ihrer Hilfe fand das ScanPyramids-Team 2017 über der Großen Galerie einen mindestens 30 Meter langen Hohlraum [void], und 2023 vermaß es hinter der Nordseite einen etwa neun Meter langen Gang [corridor]. Beim ersten stimmten drei Nachweismethoden überein. Wozu die Räume dienten, ist unbekannt.
+
+Eine andere Arbeit von 2022 behauptete, Satellitenradar habe im Inneren der Pyramide ein Netz von Strukturen gesehen. Die Zeitschrift zog sie am 10. August 2026 zurück und verwies auf schwerwiegende methodische Mängel und statistische Fehler. Die Autoren widersprechen [retraction].
+
+## Beton, Orion und ein Kraftwerk
+
+Die Idee, die Blöcke seien wie Beton gegossen worden, haben Geologen untersucht und beantwortet: Sie finden natürlichen Kalkstein, dessen Fossilien und Schichten an ihrem Platz sind [concrete]. Die Übereinstimmung mit dem Orion braucht eine auf den Kopf gestellte Karte [krupp]. Für das Kraftwerk gibt es keine Leitungen, keinen Brennstoff, keinen Abfall und keinen Text. Eine Idee ohne Spur ist eine Geschichte.

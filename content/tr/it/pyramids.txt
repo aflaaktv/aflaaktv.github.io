@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Come furono costruite davvero le piramidi?
+D Un diario di lavoro, un fiume scomparso e un mucchio di sabbia bagnata rispondono alla domanda più di qualsiasi tecnologia perduta. Una parte è ancora aperta.
+C Squadre organizzate, con alloggio e cibo, costruirono la Grande Piramide | Il diario di Merer e la città degli operai a Giza mostrano come era gestito il lavoro.
+C La pietra della piramide arrivò via acqua | Il diario, i pollini e i carotaggi indicano tutti un ramo del Nilo presso Giza.
+C La sabbia bagnata rendeva più facile trainare le slitte | La fisica è stata misurata. Un dipinto tombale mostra un liquido che viene versato.
+C I blocchi della piramide furono sollevati con rampe | Le rampe sono l'unico metodo che ha lasciato tracce materiali. Il progetto esatto è ignoto.
+C Nella Grande Piramide c'è un grande vuoto nascosto | Tre tecniche basate sui muoni concordano. La sua funzione non è nota.
+C I satelliti hanno visto una rete nascosta sotto le piramidi | L'articolo è stato ritirato nell'agosto 2026.
+C I blocchi della piramide furono colati come calcestruzzo | I geologi trovano calcare naturale, a strati.
+C La Grande Piramide era una centrale elettrica | Non la sostengono né cavi, né combustibile, né scorie, né testi.
+F Nell'elenco delle fonti i saggi di specialisti erano indicati come studi. Ora hanno un'etichetta propria.
+===
+Non è sopravvissuto alcun progetto. C'è però qualcosa di quasi migliore: il diario di lavoro di un uomo che trasportava pietra per la Grande Piramide. Intorno a esso si sono raccolte prove dal fango del fiume, dalle pareti delle cave e dalla fisica delle particelle. Il film le ordina in quattro livelli, da dimostrato a privo di sostegno. Ecco il fascicolo.
+
+## Gli uomini che la costruirono
+
+Nel 2013 una squadra franco-egiziana guidata da Pierre Tallet trovò dei papiri a Wadi al-Jarf, un porto sul Mar Rosso. Sono i più antichi papiri scritti conosciuti. Un ispettore di nome Merer vi annota, mezza giornata alla volta, come la sua squadra trasportava calcare da Tura a Giza, agli ordini di Ankhhaf, fratellastro del re [smith]. L'edizione di Tallet stima la squadra in circa 40 uomini e data il diario al ventiseiesimo anno di regno di Cheope, l'ultimo noto [merer].
+
+A sud della Sfinge la squadra di Mark Lehner ha scavato la città in cui vivevano persone come queste: panifici, dormitori e grandi quantità di ossa di bovini [smith]. Era lavoro organizzato, con operai alloggiati e nutriti.
+
+## Il fiume che non c'è più
+
+Le piramidi sorgono al margine del deserto, lontano dal Nilo di oggi. Due studi spiegano perché non fosse un problema. I pollini della piana alluvionale di Giza mostrano che in un ramo del fiume l'acqua rimase alta per tutti i regni di Cheope, Chefren e Micerino [sheisha]. Nel 2024 immagini radar e carotaggi hanno tracciato un ramo estinto da tempo, chiamato Ahramat, lungo il piede dell'altopiano su cui sorge la maggior parte delle piramidi, con rampe processionali che terminano sulla sua riva [ahramat].
+
+## Spostare la pietra
+
+Un dipinto tombale egizio mostra un uomo che versa un liquido davanti a una slitta con una statua gigantesca. Nel 2014 alcuni fisici di Amsterdam hanno verificato l'idea. Un po' d'acqua irrigidisce la sabbia e riduce nettamente l'attrito. Troppa acqua rovina l'effetto [sand].
+
+Nella cava di alabastro di Hatnub gli archeologi hanno portato alla luce una ripida rampa dell'epoca di Cheope, fiancheggiata da scale e fori per pali, costruita per trainare blocchi su pendenze del 20 per cento o più [hatnub]. Dimostra che gli operai di Cheope sapevano trainare carichi pesanti su rampe ripide. Non dimostra che lo stesso sistema fosse a Giza.
+
+## Sollevarla
+
+Questa è la parte aperta. Sono state proposte rampe dritte, a zigzag, a spirale e interne. Nel 2026 un modello al computer ha mostrato che una rampa lasciata lungo gli spigoli della piramide e riempita alla fine permetterebbe di collocare le pietre entro il regno di Cheope [edge]. Un modello che funziona è una possibilità, non un ritrovamento. Nessuno ha ancora portato alla luce la rampa che completò la Grande Piramide.
+
+## I vuoti e l'affermazione sul radar
+
+I raggi cosmici attraversano la pietra e lungo il percorso si diradano. Con il loro aiuto la squadra di ScanPyramids ha trovato nel 2017 un vuoto lungo almeno 30 metri sopra la Grande Galleria [void] e nel 2023 ha misurato un corridoio lungo circa nove metri dietro la facciata nord [corridor]. Sul primo concordano tre metodi di rilevamento. A che cosa servissero questi spazi non si sa.
+
+Un altro articolo, del 2022, sosteneva che il radar satellitare avesse visto una rete di strutture dentro la piramide. La rivista lo ha ritirato il 10 agosto 2026, citando gravi difetti metodologici ed errori statistici. Gli autori non sono d'accordo [retraction].
+
+## Calcestruzzo, Orione e una centrale elettrica
+
+L'idea che i blocchi siano stati colati come calcestruzzo è stata studiata dai geologi, che hanno risposto: trovano calcare naturale, con fossili e strati al loro posto [concrete]. La corrispondenza con Orione richiede una mappa capovolta [krupp]. Per la centrale elettrica non ci sono cavi, combustibile, scorie né testi. Un'idea senza traccia è un racconto.

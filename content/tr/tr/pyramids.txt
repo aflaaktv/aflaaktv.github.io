@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Piramitler gerçekte nasıl yapıldı?
+D Bir çalışma günlüğü, kayıp bir nehir ve bir yığın ıslak kum, sorunun büyük bölümünü herhangi bir kayıp teknolojiden daha iyi yanıtlıyor. Bir bölümü hâlâ açık.
+C Büyük Piramit'i barındırılan ve beslenen örgütlü ekipler yaptı | Merer'in günlüğü ve Gize'deki işçi kasabası işin nasıl yürütüldüğünü gösteriyor.
+C Piramidin taşı su yoluyla geldi | Günlük, polenler ve toprak karotları Gize'deki bir Nil koluna işaret ediyor.
+C Islak kum kızakları çekmeyi kolaylaştırdı | Fiziği ölçüldü. Bir mezar resmi sıvı döküldüğünü gösteriyor.
+C Piramidin blokları rampalarla yükseltildi | Rampalar, maddi izi olan tek yöntem. Kesin tasarımı bilinmiyor.
+C Büyük Piramit'in içinde büyük, gizli bir boşluk var | Üç müon tekniği aynı sonucu veriyor. Amacı bilinmiyor.
+C Uydular piramitlerin altında gizli bir ağ gördü | Makale Ağustos 2026'da geri çekildi.
+C Piramidin blokları beton gibi döküldü | Jeologlar doğal, katmanlı kireçtaşı buluyor.
+C Büyük Piramit bir enerji santraliydi | Bunu destekleyen kablo, yakıt, atık ya da metin yok.
+F Kaynak listesinde uzman yazıları araştırma olarak işaretlenmişti. Artık kendi etiketleri var.
+===
+Günümüze ulaşan bir plan yok. Ondan neredeyse daha iyi bir şey var: Büyük Piramit'e taş taşıyan bir adamın iş günlüğü. Onun çevresinde nehir çamurundan, taş ocağı duvarlarından ve parçacık fiziğinden kanıtlar toplandı. Film bunları kanıtlanmıştan desteksize dört düzeye ayırıyor. İşte dosya.
+
+## Onu yapan insanlar
+
+2013'te Pierre Tallet yönetimindeki bir Fransız-Mısırlı ekip, Kızıldeniz kıyısında bir liman olan Vadi el-Carf'ta papirüsler buldu. Bunlar bilinen en eski yazılı papirüslerdir. İçlerinde Merer adlı bir denetçi, kralın üvey kardeşi Ankhhaf'a bağlı ekibinin Tura'dan Gize'ye kireçtaşını nasıl taşıdığını yarım gün yarım gün not eder [smith]. Tallet'nin yayını ekibi yaklaşık 40 kişi olarak hesaplar ve günlüğü Khufu'nun saltanatının bilinen son yılı olan 26. yıla tarihler [merer].
+
+Sfenks'in güneyinde Mark Lehner'in ekibi böyle insanların yaşadığı kasabayı kazdı: fırınlar, koğuşlar ve bol miktarda sığır kemiği [smith]. Bu, çalışanların barındırıldığı ve beslendiği örgütlü bir emekti.
+
+## Yok olan nehir
+
+Piramitler çölün kıyısında, bugünkü Nil'den uzakta durur. İki çalışma bunun neden sorun olmadığını açıklıyor. Gize taşkın ovasından alınan polenler, nehrin bir kolunda suyun Khufu, Khafre ve Menkaure'nin saltanatları boyunca yüksek kaldığını gösteriyor [sheisha]. 2024'te radar görüntüleri ve toprak karotları, piramitlerin çoğunun bulunduğu platonun eteği boyunca çoktan yok olmuş, Ahramat adı verilen bir kolu ortaya çıkardı; geçit yolları bu kolun kıyısında bitiyor [ahramat].
+
+## Taşı hareket ettirmek
+
+Bir Mısır mezar resmi, dev bir heykel taşıyan kızağın önüne sıvı döken bir adamı gösterir. 2014'te Amsterdam'daki fizikçiler bu fikri sınadı. Biraz su kumu sertleştirir ve sürtünmeyi büyük ölçüde azaltır. Fazla su ise etkiyi bozar [sand].
+
+Hatnub kaymaktaşı ocağında arkeologlar Khufu döneminden kalma, iki yanında merdivenler ve direk delikleri olan, blokları yüzde 20 ve üzeri eğimlerden yukarı çekmek için yapılmış dik bir rampa ortaya çıkardı [hatnub]. Bu, Khufu'nun işçilerinin ağır yükleri dik rampalardan çekmeyi bildiğini kanıtlar. Aynı düzenin Gize'de de bulunduğunu kanıtlamaz.
+
+## Yükseltmek
+
+Açık kalan bölüm bu. Düz, zikzak, sarmal ve iç rampaların hepsi önerildi. 2026'da bir bilgisayar modeli, piramidin kenarları boyunca bırakılıp sonunda doldurulan bir rampayla taşların Khufu'nun saltanatı içinde yerleştirilebileceğini gösterdi [edge]. Çalışan bir model bir olasılıktır, buluntu değil. Büyük Piramit'i tamamlayan rampayı henüz kimse ortaya çıkarmadı.
+
+## Boşluklar ve radar iddiası
+
+Kozmik ışınlar taşın içinden geçer ve ilerledikçe seyrelir. ScanPyramids ekibi bunları kullanarak 2017'de Büyük Galeri'nin üzerinde en az 30 metre uzunluğunda bir boşluk buldu [void], 2023'te de kuzey yüzünün arkasında yaklaşık dokuz metre uzunluğunda bir koridoru ölçtü [corridor]. İlkinde üç algılama yöntemi aynı sonucu verdi. Bu mekânların ne işe yaradığı bilinmiyor.
+
+2022 tarihli ayrı bir makale, uydu radarının piramidin içinde bir yapılar ağı gördüğünü ileri sürdü. Dergisi makaleyi ciddi yöntem kusurları ve istatistik hataları gerekçesiyle 10 Ağustos 2026'da geri çekti. Yazarlar buna katılmıyor [retraction].
+
+## Beton, Orion ve bir enerji santrali
+
+Blokların beton gibi döküldüğü fikrini jeologlar inceledi ve yanıtladı: fosilleri ve katmanları yerinde duran doğal kireçtaşı buluyorlar [concrete]. Orion eşleşmesi haritayı ters çevirmeyi gerektiriyor [krupp]. Enerji santrali için ise kablo yok, yakıt yok, atık yok, metin yok. İzi olmayan bir fikir yalnızca bir öyküdür.

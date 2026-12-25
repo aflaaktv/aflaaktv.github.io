@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Jak naprawdę budowano piramidy?
+D Dziennik pracy, zaginiona rzeka i sterta mokrego piasku wyjaśniają więcej niż jakakolwiek utracona technologia. Jedna część pytania wciąż jest otwarta.
+C Wielką Piramidę zbudowały zorganizowane brygady, którym zapewniono dach nad głową i jedzenie | Dziennik Merera i miasto robotników w Gizie pokazują, jak kierowano pracą.
+C Kamień do piramidy przybywał wodą | Dziennik, pyłki i rdzenie gruntu wskazują na odnogę Nilu przy Gizie.
+C Po mokrym piasku łatwiej było ciągnąć sanie | Fizykę tego zjawiska zmierzono. Malowidło w grobowcu pokazuje wylewanie płynu.
+C Bloki piramidy podnoszono po rampach | Rampy to jedyna metoda, po której zostały ślady materialne. Dokładny układ jest nieznany.
+C Wewnątrz Wielkiej Piramidy jest duża ukryta pustka | Trzy techniki mionowe dają ten sam wynik. Jej przeznaczenie nie jest znane.
+C Satelity zobaczyły ukrytą sieć pod piramidami | Artykuł wycofano w sierpniu 2026 roku.
+C Bloki piramidy odlewano jak beton | Geolodzy znajdują naturalny, warstwowy wapień.
+C Wielka Piramida była elektrownią | Nie potwierdzają tego żadne przewody, paliwo, odpady ani teksty.
+F Na liście źródeł eseje specjalistów oznaczono jako badania. Teraz mają własne oznaczenie.
+===
+Żaden plan budowy się nie zachował. Jest jednak coś niemal lepszego: dziennik pracy człowieka, który dowoził kamień do Wielkiej Piramidy. Wokół niego zgromadziły się dowody z mułu rzecznego, ze ścian kamieniołomów i z fizyki cząstek. Film dzieli je na cztery poziomy, od udowodnionych po bezpodstawne. Oto akta sprawy.
+
+## Ludzie, którzy ją zbudowali
+
+W 2013 roku francusko-egipski zespół kierowany przez Pierre’a Talleta znalazł papirusy w Wadi al-Dżarf, porcie nad Morzem Czerwonym. To najstarsze znane zapisane papirusy. Inspektor imieniem Merer notuje w nich, pół dnia po pół dnia, jak jego brygada przewoziła wapień z Tury do Gizy, podlegając Anchhafowi, przyrodniemu bratu króla [smith]. Wydanie Talleta ocenia brygadę na około 40 ludzi, a dziennik datuje na 26. rok panowania Chufu, ostatni znany [merer].
+
+Na południe od Sfinksa zespół Marka Lehnera odkopał miasto, w którym żyli tacy ludzie: piekarnie, koszary i duże ilości wołowych kości [smith]. Była to praca zorganizowana, a robotnicy mieli zapewniony nocleg i wyżywienie.
+
+## Rzeka, której już nie ma
+
+Piramidy stoją na skraju pustyni, daleko od dzisiejszego Nilu. Dwa badania wyjaśniają, dlaczego nie był to problem. Pyłki z równiny zalewowej przy Gizie pokazują, że w jednej z odnóg rzeki woda utrzymywała się wysoko przez całe panowanie Chufu, Chefrena i Mykerinosa [sheisha]. W 2024 roku zdjęcia radarowe i rdzenie gruntu pozwoliły prześledzić dawno wyschniętą odnogę, nazwaną Ahramat, wzdłuż podnóża płaskowyżu, na którym stoi większość piramid, z drogami procesyjnymi kończącymi się na jej brzegu [ahramat].
+
+## Przemieszczanie kamienia
+
+Malowidło w egipskim grobowcu pokazuje człowieka wylewającego płyn przed saniami, na których jedzie ogromny posąg. W 2014 roku fizycy z Amsterdamu sprawdzili ten pomysł. Odrobina wody usztywnia piasek i mocno zmniejsza tarcie. Zbyt duża ilość wody psuje efekt [sand].
+
+W kamieniołomie alabastru Hatnub archeolodzy odsłonili stromą rampę z czasów Chufu, obramowaną schodami i otworami po słupach, zbudowaną do wciągania bloków po zboczach o nachyleniu 20 procent i większym [hatnub]. Dowodzi ona, że robotnicy Chufu umieli ciągnąć ciężkie ładunki po stromych rampach. Nie dowodzi, że taki sam system stał w Gizie.
+
+## Podnoszenie
+
+To jest część otwarta. Proponowano rampy proste, zygzakowate, spiralne i wewnętrzne. W 2026 roku model komputerowy pokazał, że rampa pozostawiona wzdłuż krawędzi piramidy i wypełniona na końcu pozwoliłaby ułożyć kamienie w czasie panowania Chufu [edge]. Działający model to możliwość, a nie znalezisko. Rampy, z której ukończono Wielką Piramidę, nikt jeszcze nie odsłonił.
+
+## Pustki i twierdzenie o radarze
+
+Promieniowanie kosmiczne przechodzi przez kamień i po drodze słabnie. Dzięki niemu zespół ScanPyramids znalazł w 2017 roku pustkę o długości co najmniej 30 metrów nad Wielką Galerią [void], a w 2023 roku zmierzył korytarz długości około dziewięciu metrów za północną ścianą [corridor]. Co do pierwszej zgodziły się trzy metody detekcji. Do czego służyły te przestrzenie, nie wiadomo.
+
+Inny artykuł, z 2022 roku, twierdził, że radar satelitarny zobaczył wewnątrz piramidy sieć konstrukcji. Czasopismo wycofało go 10 sierpnia 2026 roku, wskazując na poważne wady metodologiczne i błędy statystyczne. Autorzy się z tym nie zgadzają [retraction].
+
+## Beton, Orion i elektrownia
+
+Pomysł, że bloki odlewano jak beton, zbadali geolodzy i odpowiedzieli na niego: znajdują naturalny wapień ze skamieniałościami i warstwami na swoim miejscu [concrete]. Zgodność z Orionem wymaga odwrócenia mapy do góry nogami [krupp]. W przypadku elektrowni nie ma przewodów, paliwa, odpadów ani tekstu. Pomysł bez śladu jest tylko opowieścią.

@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Hogyan épültek valójában a piramisok?
+D Egy munkanapló, egy eltűnt folyó és egy halom nedves homok többet árul el, mint bármilyen elveszett technológia. A kérdés egy része még nyitott.
+C A nagy piramist szervezett, elszállásolt és élelmezett csapatok építették | Merer naplója és a gízai munkásváros megmutatja, hogyan szervezték a munkát.
+C A piramis köve vízi úton érkezett | A napló, a virágpor és a talajfuratok egyaránt a Nílus egyik gízai ágára utalnak.
+C A nedves homokon könnyebb volt húzni a szánokat | A fizikáját megmérték. Egy sírfestményen látszik, hogy folyadékot öntenek.
+C A piramis köveit rámpákon emelték fel | A rámpa az egyetlen módszer, amelynek tárgyi nyoma maradt. A pontos kialakítás ismeretlen.
+C Nagy rejtett üreg van a nagy piramisban | Három müonos eljárás egyezik. A rendeltetése ismeretlen.
+C Műholdak rejtett hálózatot láttak a piramisok alatt | A tanulmányt 2026 augusztusában visszavonták.
+C A piramis tömbjeit betonként öntötték | A geológusok természetes, réteges mészkövet találnak.
+C A nagy piramis erőmű volt | Sem vezeték, sem üzemanyag, sem hulladék, sem szöveg nem támasztja alá.
+F A források listájában a szakértők esszéi tanulmányként szerepeltek. Most már külön megjelölésük van.
+===
+Tervrajz nem maradt fenn. Van viszont valami, ami majdnem jobb: annak az embernek a munkanaplója, aki követ szállított a nagy piramishoz. Körülötte folyami iszapból, kőfejtők falaiból és részecskefizikából gyűltek össze a bizonyítékok. A film négy szintre osztja őket, a bizonyítottól az alátámasztatlanig. Íme az akta.
+
+## Akik megépítették
+
+2013-ban a Pierre Tallet vezette francia–egyiptomi csapat papiruszokat talált a Vörös-tenger egyik kikötőjében, Vádi al-Dzsarfban. Ezek a legrégebbi ismert feliratos papiruszok. Egy Merer nevű felügyelő félnapról félnapra feljegyzi bennük, hogyan szállította hajón a csapata a mészkövet Turából Gízába, Anhaf, a király féltestvére alá rendelve [smith]. Tallet kiadása nagyjából 40 főre teszi a csapatot, a naplót pedig Hufu uralkodásának 26. évére, az utolsó ismert évére keltezi [merer].
+
+A szfinxtől délre Mark Lehner csapata feltárta azt a várost, ahol az ilyen emberek éltek: pékségeket, barakkokat és nagy mennyiségű marhacsontot [smith]. Szervezett munka volt ez, amelynek dolgozóit elszállásolták és élelmezték.
+
+## A folyó, amely eltűnt
+
+A piramisok a sivatag szélén állnak, messze a mai Nílustól. Két tanulmány magyarázza meg, miért nem okozott ez gondot. A gízai ártérből származó virágpor azt mutatja, hogy a folyó egyik ágában Hufu, Hafré és Menkauré uralkodása alatt végig magas volt a víz [sheisha]. 2024-ben radarfelvételek és talajfuratok egy régen kiszáradt, Ahramatnak nevezett ágat rajzoltak ki annak a fennsíknak a lábánál, ahol a legtöbb piramis áll, a feljáróutak pedig ennek a partján végződnek [ahramat].
+
+## A kő mozgatása
+
+Egy egyiptomi sírfestményen egy férfi folyadékot önt egy óriási szobrot szállító szán elé. 2014-ben amszterdami fizikusok kipróbálták az ötletet. Egy kevés víz megszilárdítja a homokot, és erősen csökkenti a súrlódást. A túl sok víz elrontja a hatást [sand].
+
+A hatnubi alabástrombányában a régészek egy Hufu korából származó meredek rámpát tártak fel, két oldalán lépcsőkkel és cölöplyukakkal, amelyet arra építettek, hogy 20 százalékos vagy még meredekebb lejtőkön húzzanak fel tömböket [hatnub]. Bizonyítja, hogy Hufu munkásai tudták, hogyan kell nehéz terheket meredek rámpán felhúzni. Azt nem bizonyítja, hogy Gízában ugyanilyen rendszer állt.
+
+## A kő felemelése
+
+Ez a nyitott rész. Felvetettek már egyenes, cikcakkos, csavarvonalú és belső rámpát is. 2026-ban egy számítógépes modell megmutatta, hogy a piramis élei mentén hagyott, a végén kitöltött rámpával a kövek Hufu uralkodása alatt a helyükre kerülhettek [edge]. Egy működő modell lehetőség, nem lelet. Azt a rámpát, amellyel a nagy piramist befejezték, még senki sem tárta fel.
+
+## Az üregek és a radaros állítás
+
+A kozmikus sugarak áthatolnak a kövön, és útközben megfogyatkoznak. Ezek segítségével a ScanPyramids csapata 2017-ben legalább 30 méter hosszú üreget talált a nagy galéria fölött [void], 2023-ban pedig egy nagyjából kilenc méter hosszú folyosót mért meg az északi oldal mögött [corridor]. Az elsőnél három észlelési módszer egyezett. Hogy mire szolgáltak ezek a terek, nem tudni.
+
+Egy másik, 2022-es tanulmány azt állította, hogy műholdas radar építmények hálózatát látta a piramis belsejében. A folyóirat 2026. augusztus 10-én visszavonta, súlyos módszertani hibákra és statisztikai tévedésekre hivatkozva. A szerzők ezzel nem értenek egyet [retraction].
+
+## Beton, Orion és egy erőmű
+
+Azt az elképzelést, hogy a tömböket betonként öntötték, geológusok vizsgálták meg és válaszolták meg: természetes mészkövet találnak, a helyükön lévő kövületekkel és rétegekkel [concrete]. Az Orionnal való egyezéshez fejjel lefelé kell fordítani a térképet [krupp]. Az erőműhöz nincs vezeték, nincs üzemanyag, nincs hulladék és nincs szöveg. A nyom nélküli ötlet csak történet.

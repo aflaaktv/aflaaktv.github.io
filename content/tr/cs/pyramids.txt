@@ -1,0 +1,44 @@
+# 7c0765e2ef
+T Jak se pyramidy doopravdy stavěly?
+D Pracovní deník, zmizelá řeka a hromada mokrého písku vysvětlují víc než jakákoli ztracená technologie. Jedna část je stále otevřená.
+C Velkou pyramidu postavily organizované čety, které měly ubytování a stravu | Mererův deník a město dělníků v Gíze ukazují, jak byla práce řízena.
+C Kámen na pyramidu přicházel po vodě | Deník, pyl i půdní vrty ukazují na rameno Nilu u Gízy.
+C Po mokrém písku se saně táhly snáz | Fyzika je změřená. Malba v hrobce ukazuje, jak se lije kapalina.
+C Bloky pyramidy se zvedaly po rampách | Rampy jsou jediná metoda, po níž zůstaly hmotné stopy. Přesné uspořádání není známo.
+C Uvnitř Velké pyramidy je velká skrytá dutina | Shodují se na ní tři mionové metody. Její účel není znám.
+C Družice spatřily pod pyramidami skrytou síť | Článek byl v srpnu 2026 stažen.
+C Bloky pyramidy se odlévaly jako beton | Geologové nacházejí přírodní vrstevnatý vápenec.
+C Velká pyramida byla elektrárna | Nepodporuje to žádné vedení, palivo, odpad ani text.
+F V seznamu zdrojů byly eseje odborníků označeny jako studie. Nyní mají vlastní označení.
+===
+Žádný stavební plán se nedochoval. Je tu však něco skoro lepšího: pracovní deník muže, který k Velké pyramidě dopravoval kámen. Kolem něj se shromáždily důkazy z říčního bahna, ze stěn lomů a z částicové fyziky. Film je třídí do čtyř úrovní, od prokázaných po nepodložené. Tady je spis.
+
+## Muži, kteří ji postavili
+
+V roce 2013 našel francouzsko-egyptský tým vedený Pierrem Talletem papyry ve Vádí al-Džarf, přístavu u Rudého moře. Jsou to nejstarší známé popsané papyry. Inspektor jménem Merer v nich půlden po půldni zaznamenává, jak jeho četa převážela vápenec z Tury do Gízy pod dohledem Anchhafa, králova nevlastního bratra [smith]. Talletovo vydání odhaduje četu asi na 40 mužů a deník datuje do 26. roku Chufuovy vlády, posledního známého [merer].
+
+Jižně od Sfingy odkryl tým Marka Lehnera město, kde takoví lidé žili: pekárny, ubytovny a velké množství hovězích kostí [smith]. Byla to organizovaná práce, jejíž dělníci měli střechu nad hlavou a jídlo.
+
+## Řeka, která zmizela
+
+Pyramidy stojí na okraji pouště, daleko od dnešního Nilu. Dvě studie vysvětlují, proč to nevadilo. Pyl z nivy u Gízy ukazuje, že v jednom rameni řeky se po celou dobu vlády Chufua, Rachefa a Menkaurea držela vysoká voda [sheisha]. V roce 2024 radarové snímky a půdní vrty odhalily dávno zaniklé rameno, nazvané Ahramat, podél úpatí plošiny, na níž stojí většina pyramid, s přístupovými cestami, které končí na jeho břehu [ahramat].
+
+## Přesun kamene
+
+Egyptská malba v hrobce ukazuje muže, jak lije kapalinu před saně s obří sochou. V roce 2014 tu myšlenku ověřili fyzici v Amsterdamu. Trocha vody písek zpevní a výrazně sníží tření. Příliš mnoho vody účinek zkazí [sand].
+
+V alabastrovém lomu Hatnub odkryli archeologové strmou rampu z Chufuovy doby, lemovanou schody a otvory po kůlech, postavenou k tažení bloků do svahů o sklonu 20 a více procent [hatnub]. Dokazuje, že Chufuovi dělníci uměli táhnout těžké náklady po strmých rampách. Nedokazuje, že stejný systém stál v Gíze.
+
+## Zvedání
+
+Tohle je otevřená část. Navrhovány byly rampy přímé, klikaté, spirálové i vnitřní. V roce 2026 ukázal počítačový model, že rampa ponechaná podél hran pyramidy a nakonec vyplněná by umožnila uložit kameny během Chufuovy vlády [edge]. Fungující model je možnost, ne nález. Rampu, po níž byla Velká pyramida dokončena, zatím nikdo neodkryl.
+
+## Dutiny a tvrzení o radaru
+
+Kosmické záření prochází kamenem a cestou slábne. S jeho pomocí našel tým ScanPyramids v roce 2017 nad Velkou galerií dutinu dlouhou nejméně 30 metrů [void] a v roce 2023 změřil asi devět metrů dlouhou chodbu za severní stěnou [corridor]. Na první z nich se shodly tři metody detekce. K čemu prostory sloužily, se neví.
+
+Jiný článek z roku 2022 tvrdil, že družicový radar viděl uvnitř pyramidy síť staveb. Časopis ho 10. srpna 2026 stáhl s odkazem na závažné metodologické nedostatky a statistické chyby. Autoři s tím nesouhlasí [retraction].
+
+## Beton, Orion a elektrárna
+
+Myšlenku, že bloky byly odlity jako beton, prozkoumali a zodpověděli geologové, kteří nacházejí přírodní vápenec se zkamenělinami a vrstvami na svém místě [concrete]. Shoda s Orionem vyžaduje otočit mapu vzhůru nohama [krupp]. Pro elektrárnu není žádné vedení, žádné palivo, žádný odpad a žádný text. Myšlenka beze stop je jen příběh.
