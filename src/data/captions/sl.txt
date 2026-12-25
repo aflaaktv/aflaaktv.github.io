@@ -40,3 +40,6 @@ whale|Kit grbavec. Kita z 52 herci ni še nihče nikoli fotografiral.
 whale2|Kit grbavec skače iz vode
 milky|Pod Rimsko cesto v času Perzeidov
 scribe|Sedeči pisar, poslikan apnenčast kip iz Sakare, star več kot 4500 let. Louvre
+houadmosaic|Izsek iz drugih bizantinskih cerkvenih tal iz province Idlib: mozaik iz cerkve sv. Jurija v Houadu, datiran v leto 568, danes v muzeju v Maarat al-Numanu. To ni nova najdba.
+hubblesm4|Vesoljski teleskop Hubble, fotografiran z raketoplana Atlantis leta 2009. To ni posnetek planeta ali njegove zvezde.
+haruna|Gora Haruna, kot jo vidimo iz Šibukave. Njen plovec iz 6. stoletja je zasul grobnice; grobnic samih na sliki ni.

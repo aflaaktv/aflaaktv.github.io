@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Mladá hviezda si priťahuje atmosféru svojej planéty
+D Hubble videl vodík z planéty DS Tucanae A b padať k hviezde, vedený jej magnetickým poľom.
+K Vodík z planéty sa pohybuje k hviezde rýchlosťou 100 až 400 km/s
+K Planéta veľkosti Neptúna obehne hviezdu za osem dní a je asi 140 svetelných rokov ďaleko
+K Štúdia vyšla v časopise Nature Astronomy
+U Či planéta príde o celú atmosféru
+U Aké bežné je magnetické odsávanie pri iných hviezdach
+===
+Mnohé planéty, ktoré obiehajú blízko svojich hviezd, strácajú plyn. Svetlo hviezdy zohrieva ich hornú atmosféru a hviezdny vietor zvyčajne odvieva unikajúci plyn do vesmíru. Pri mladej hviezde DS Tucanae A uvidel Hubbleov vesmírny ďalekohľad opak: vodík z planéty, ktorý sa pohybuje k hviezde rýchlosťou 100 až 400 kilometrov za sekundu [nasa].
+
+Planéta DS Tucanae A b je približne veľká ako Neptún. Hviezdu obehne každých osem dní vo vzdialenosti menšej ako 13 miliónov kilometrov. Hviezda sa podobá Slnku, no je mladá a leží asi 140 svetelných rokov ďaleko. Planétu objavil v roku 2019 ďalekohľad TESS agentúry NASA [nasa].
+
+## Zachytený na magnetických siločiarach
+
+Tím vedie Leonardo dos Santos zo Space Telescope Science Institute a modely vytvoril Andres Presa z Leidenskej univerzity. Tok vysvetľujú takto: plyn, ktorý opúšťa planétu, zachytia siločiary magnetického poľa hviezdy a vedú ho pozdĺž seba k jej magnetickým pólom, kde ho hviezda pohltí. Nazývajú to magnetické odsávanie, druh kontaktu medzi hviezdou a planétou, aký dosiaľ nikto nepozoroval [nasa] [paper]. Hubble našiel vodík aj pred planétou a za ňou [nasa].
+
+Mladá hviezda, ako je táto, je veľmi aktívna a jej magnetické pole je spletité: niektoré siločiary spájajú jej póly, iné tvoria malé slučky a ďalšie siahajú ďaleko do vesmíru [nasa].
+
+## Planéta, ktorá sa zmenšuje
+
+Planéta má menej ako 15-násobok hmotnosti Zeme a možno stráca viac ako štyri hmotnosti Zeme plynu za miliardu rokov. Týmto tempom by mohla prísť o celú atmosféru a skončiť ako husté kamenné jadro. Strata by sa mala spomaliť, keď hviezda zostarne a upokojí sa [nasa].
+
+Parke Loyd z Eureka Scientific, člen tímu, hovorí, že prvé výsledky stále prebiehajúcej prehliadky naznačujú, že veľa planét má podobne unikajúce atmosféry [nasa].

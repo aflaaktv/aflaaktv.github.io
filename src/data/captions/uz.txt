@@ -40,3 +40,6 @@ whale|Bukri kit. 52 gertsli kitni hali hech kim suratga olmagan.
 whale2|Suvdan sakrab chiqayotgan bukri kit
 milky|Perseidlar paytida Somon yo‘li ostida
 scribe|O‘tirgan mirza, Saqqaradan topilgan, yoshi 4500 yildan oshgan bo‘yalgan ohaktosh haykal. Luvr muzeyi
+houadmosaic|Idlib viloyatidagi boshqa bir Vizantiya cherkovi polidan parcha: Houaddagi Avliyo Georgiy cherkovining milodiy 568-yilga oid mozaikasi, hozir Maarrat an-Numon muzeyida. Bu yangi topilma emas.
+hubblesm4|Hubble kosmik teleskopi, 2009-yilda Atlantis kosmik kemasidan suratga olingan. Bu sayyora yoki uning yulduzi surati emas.
+haruna|Shibukavadan koʻrinadigan Haruna togʻi. Uning VI asrdagi pemzasi qabrlarni koʻmib yuborgan; qabrlarning oʻzi suratda yoʻq.

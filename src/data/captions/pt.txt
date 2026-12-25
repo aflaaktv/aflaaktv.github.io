@@ -40,3 +40,6 @@ whale|Uma baleia-jubarte. Ninguém jamais fotografou a baleia de 52 hertz.
 whale2|Uma baleia-jubarte saltando da água
 milky|Sob a Via Láctea durante as Perseidas
 scribe|O Escriba Sentado, estátua de calcário pintado de Saqqara, com mais de 4.500 anos. Museu do Louvre
+houadmosaic|Detalhe de outro piso de igreja bizantina da província de Idlib: o mosaico da igreja de São Jorge em Houad, datado de 568 d.C., hoje no museu de Maarat al-Numan. Não é a nova descoberta.
+hubblesm4|O Telescópio Espacial Hubble fotografado do ônibus espacial Atlantis em 2009. Não é uma imagem do planeta nem da sua estrela.
+haruna|O monte Haruna visto de Shibukawa. Sua pedra-pomes do século VI soterrou os túmulos; os túmulos não aparecem na foto.

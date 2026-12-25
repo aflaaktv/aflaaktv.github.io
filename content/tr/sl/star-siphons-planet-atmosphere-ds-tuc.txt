@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Mlada zvezda privlači k sebi atmosfero svojega planeta
+D Hubble je videl vodik s planeta DS Tucanae A b padati proti zvezdi, ki ga vodi njeno magnetno polje.
+K Vodik s planeta se giblje proti zvezdi s hitrostjo od 100 do 400 km/s
+K Planet velikosti Neptuna obkroži zvezdo v osmih dneh in je oddaljen približno 140 svetlobnih let
+K Študija je objavljena v reviji Nature Astronomy
+U Ali bo planet izgubil vso atmosfero
+U Kako pogosto je magnetno izsesavanje pri drugih zvezdah
+===
+Mnogi planeti, ki krožijo blizu svojih zvezd, izgubljajo plin. Zvezdna svetloba segreva njihovo zgornjo atmosfero, zvezdni veter pa uhajajoči plin navadno odpihne v vesolje. Okoli mlade zvezde DS Tucanae A je vesoljski teleskop Hubble videl nasprotno: vodik s planeta, ki se giblje proti zvezdi s hitrostjo od 100 do 400 kilometrov na sekundo [nasa].
+
+Planet DS Tucanae A b je približno velik kot Neptun. Svojo zvezdo obkroži vsakih osem dni na razdalji, manjši od 13 milijonov kilometrov. Zvezda je podobna Soncu, vendar mlada, in je oddaljena približno 140 svetlobnih let. Nasin teleskop TESS je planet odkril leta 2019 [nasa].
+
+## Ujet na magnetnih silnicah
+
+Skupino vodi Leonardo dos Santos z inštituta Space Telescope Science Institute, modele pa je izdelal Andres Presa z Univerze v Leidnu. Tok razlagajo takole: plin, ki zapusti planet, ujamejo silnice magnetnega polja zvezde in ga vodijo vzdolž sebe do njenih magnetnih polov, kjer ga zvezda pogoltne. Pojav imenujejo magnetno izsesavanje, vrsta stika med zvezdo in njenim planetom, ki ga še niso opazili [nasa] [paper]. Hubble je našel vodik tudi pred planetom in za njim [nasa].
+
+Mlada zvezda, kakršna je ta, je zelo dejavna, njeno magnetno polje pa je zapleteno: nekatere silnice povezujejo njena pola, druge tvorijo majhne zanke, tretje pa segajo daleč v vesolje [nasa].
+
+## Planet, ki se krči
+
+Planet ima manj kot 15-kratno maso Zemlje in morda izgubi več kot štiri Zemljine mase plina na milijardo let. S tem tempom bi lahko izgubil vso atmosfero in končal kot gosto kamnito jedro. Izguba naj bi se upočasnila, ko se bo zvezda starala in umirila [nasa].
+
+Parke Loyd iz podjetja Eureka Scientific, član skupine, pravi, da prvi rezultati pregleda, ki še poteka, kažejo, da ima veliko planetov takšne uhajajoče atmosfere [nasa].

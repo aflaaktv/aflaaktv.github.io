@@ -40,3 +40,6 @@ whale|O balenă cu cocoașă. Nimeni nu a fotografiat vreodată balena de 52 de 
 whale2|O balenă cu cocoașă sărind din apă
 milky|Sub Calea Lactee în timpul Perseidelor
 scribe|Scribul așezat, statuie din calcar pictat de la Saqqara, veche de peste 4.500 de ani. Muzeul Luvru
+houadmosaic|Detaliu dintr-o altă pardoseală de biserică bizantină din provincia Idlib: mozaicul bisericii Sfântul Gheorghe din Houad, datat în anul 568 d.Hr., astăzi la muzeul din Maarat al-Numan. Nu este noua descoperire.
+hubblesm4|Telescopul spațial Hubble, fotografiat de pe naveta Atlantis în 2009. Nu este o imagine a planetei sau a stelei ei.
+haruna|Muntele Haruna văzut din Shibukawa. Piatra lui ponce din secolul al VI-lea a îngropat mormintele; mormintele nu apar în fotografie.

@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Uma estrela jovem puxa para si a atmosfera do seu planeta
+D O Hubble viu hidrogênio do planeta DS Tucanae A b caindo em direção à sua estrela, guiado pelo campo magnético dela.
+K O hidrogênio do planeta se move em direção à estrela a 100 a 400 km/s
+K O planeta, do tamanho de Netuno, dá uma volta em torno da estrela a cada oito dias e fica a cerca de 140 anos-luz
+K O estudo foi publicado na Nature Astronomy
+U Se o planeta vai perder toda a atmosfera
+U Quão comum é a sucção magnética em torno de outras estrelas
+===
+Muitos planetas que orbitam perto de suas estrelas estão perdendo gás. A luz da estrela aquece sua atmosfera superior, e o vento estelar costuma soprar o gás que escapa para o espaço. Ao redor da jovem estrela DS Tucanae A, o Telescópio Espacial Hubble viu o contrário: hidrogênio do planeta se movendo em direção à estrela, a uma velocidade de 100 a 400 quilômetros por segundo [nasa].
+
+O planeta, DS Tucanae A b, tem mais ou menos o tamanho de Netuno. Ele dá uma volta em torno de sua estrela a cada oito dias, a menos de 13 milhões de quilômetros. A estrela é parecida com o Sol, mas jovem, e fica a cerca de 140 anos-luz. O telescópio TESS, da NASA, descobriu o planeta em 2019 [nasa].
+
+## Preso nas linhas magnéticas
+
+A equipe é liderada por Leonardo dos Santos, do Space Telescope Science Institute, e os modelos foram feitos por Andres Presa, da Universidade de Leiden. Eles explicam o fluxo assim: o gás que deixa o planeta é capturado pelas linhas do campo magnético da estrela e conduzido ao longo delas até os polos magnéticos da estrela, que o engole. Eles chamam isso de sucção magnética, um tipo de contato entre uma estrela e seu planeta que nunca havia sido observado [nasa] [paper]. O Hubble também encontrou hidrogênio à frente e atrás do planeta [nasa].
+
+Uma estrela jovem como esta é muito ativa, e seu campo magnético é emaranhado: algumas linhas ligam seus polos, outras formam pequenos laços e outras se estendem para longe no espaço [nasa].
+
+## Um planeta que encolhe
+
+O planeta tem menos de 15 vezes a massa da Terra e talvez perca mais de quatro massas terrestres de gás a cada bilhão de anos. Nesse ritmo, poderia perder toda a atmosfera e terminar como um núcleo rochoso e denso. A perda deve diminuir à medida que a estrela envelhecer e se acalmar [nasa].
+
+Parke Loyd, da Eureka Scientific, membro da equipe, diz que os primeiros resultados de um levantamento ainda em andamento sugerem que muitos planetas têm atmosferas escapando como esta [nasa].

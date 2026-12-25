@@ -1,0 +1,24 @@
+# cebf86ed4b
+T O stea tânără trage spre ea atmosfera planetei sale
+D Hubble a văzut hidrogenul planetei DS Tucanae A b căzând spre steaua sa, ghidat de câmpul magnetic al stelei.
+K Hidrogenul planetei se mișcă spre stea cu 100–400 km/s
+K Planeta, cât Neptun, înconjoară steaua în opt zile și se află la circa 140 de ani-lumină
+K Studiul a apărut în Nature Astronomy
+U Dacă planeta își va pierde întreaga atmosferă
+U Cât de des apare absorbția magnetică în jurul altor stele
+===
+Multe planete care orbitează aproape de stelele lor pierd gaz. Lumina stelei le încălzește atmosfera superioară, iar vântul stelar suflă de obicei gazul care scapă în spațiu. În jurul tinerei stele DS Tucanae A, telescopul spațial Hubble a văzut opusul: hidrogen de pe planetă mișcându-se spre stea, cu 100 până la 400 de kilometri pe secundă [nasa].
+
+Planeta, DS Tucanae A b, are cam mărimea lui Neptun. Își înconjoară steaua la fiecare opt zile, la mai puțin de 13 milioane de kilometri. Steaua seamănă cu Soarele, dar e tânără și se află la circa 140 de ani-lumină. Telescopul TESS al NASA a descoperit planeta în 2019 [nasa].
+
+## Prins pe liniile magnetice
+
+Echipa este condusă de Leonardo dos Santos de la Space Telescope Science Institute, iar modelele au fost realizate de Andres Presa de la Universitatea din Leiden. Ei explică fluxul astfel: gazul care părăsește planeta este prins de liniile câmpului magnetic al stelei și dus de-a lungul lor până la polii magnetici ai stelei, unde steaua îl înghite. Ei numesc fenomenul absorbție magnetică, un tip de contact între o stea și planeta ei care nu mai fusese observat [nasa] [paper]. Hubble a găsit hidrogen și în fața planetei, și în spatele ei [nasa].
+
+O stea tânără ca aceasta este foarte activă, iar câmpul ei magnetic e încâlcit: unele linii îi unesc polii, altele formează mici bucle, iar altele se întind departe în spațiu [nasa].
+
+## O planetă care se micșorează
+
+Planeta are mai puțin de 15 ori masa Pământului și poate pierde mai mult de patru mase terestre de gaz la fiecare miliard de ani. În acest ritm și-ar putea pierde întreaga atmosferă și ar ajunge un nucleu stâncos și dens. Pierderea ar trebui să încetinească pe măsură ce steaua îmbătrânește și se liniștește [nasa].
+
+Parke Loyd de la Eureka Scientific, membru al echipei, spune că primele rezultate ale unui studiu încă în desfășurare sugerează că multe planete au astfel de atmosfere care scapă [nasa].

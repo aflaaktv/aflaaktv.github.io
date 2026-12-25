@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Una estrella jove atreu cap a ella l’atmosfera del seu planeta
+D El Hubble va veure hidrogen del planeta DS Tucanae A b caient cap a la seva estrella, guiat pel camp magnètic de l’estrella.
+K L’hidrogen del planeta avança cap a l’estrella a entre 100 i 400 km/s
+K El planeta, de la mida de Neptú, fa la volta a l’estrella cada vuit dies i és a uns 140 anys llum
+K L’estudi s’ha publicat a Nature Astronomy
+U Si el planeta perdrà tota l’atmosfera
+U Fins a quin punt és comuna la succió magnètica al voltant d’altres estrelles
+===
+Molts planetes que orbiten a prop de les seves estrelles perden gas. La llum de l’estrella n’escalfa l’atmosfera superior, i el vent estel·lar sol empènyer el gas que s’escapa cap a l’espai. Al voltant de la jove estrella DS Tucanae A, el telescopi espacial Hubble va veure el contrari: hidrogen del planeta que avança cap a l’estrella, a entre 100 i 400 quilòmetres per segon [nasa].
+
+El planeta, DS Tucanae A b, té aproximadament la mida de Neptú. Fa la volta a la seva estrella cada vuit dies, a menys de 13 milions de quilòmetres. L’estrella s’assembla al Sol però és jove, i és a uns 140 anys llum. El telescopi TESS de la NASA va descobrir el planeta el 2019 [nasa].
+
+## Atrapat a les línies magnètiques
+
+L’equip el dirigeix Leonardo dos Santos, de l’Space Telescope Science Institute, i els models els va fer Andres Presa, de la Universitat de Leiden. Expliquen el flux així: el gas que abandona el planeta queda atrapat per les línies del camp magnètic de l’estrella i és conduït al llarg d’aquestes fins als pols magnètics de l’estrella, que se l’empassa. En diuen succió magnètica, un tipus de contacte entre una estrella i el seu planeta que no s’havia observat mai [nasa] [paper]. El Hubble també va trobar hidrogen davant i darrere del planeta [nasa].
+
+Una estrella jove com aquesta és molt activa, i el seu camp magnètic és embolicat: algunes línies uneixen els seus pols, d’altres formen petits bucles i d’altres s’estenen lluny cap a l’espai [nasa].
+
+## Un planeta que s’encongeix
+
+El planeta té menys de 15 vegades la massa de la Terra i potser perd més de quatre masses terrestres de gas cada mil milions d’anys. A aquest ritme podria perdre tota l’atmosfera i acabar com un nucli rocós i dens. La pèrdua s’hauria d’alentir a mesura que l’estrella envelleixi i es calmi [nasa].
+
+Parke Loyd, d’Eureka Scientific i membre de l’equip, diu que els primers resultats d’un estudi encara en curs indiquen que molts planetes tenen atmosferes que s’escapen com aquesta [nasa].

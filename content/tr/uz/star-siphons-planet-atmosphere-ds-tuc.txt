@@ -1,0 +1,24 @@
+# cebf86ed4b
+T Yosh yulduz sayyorasining atmosferasini oʻziga tortmoqda
+D Hubble DS Tucanae A b sayyorasidagi vodorod yulduzning magnit maydoni yoʻnaltirishi bilan yulduzga tushayotganini koʻrdi.
+K Sayyoradagi vodorod yulduz tomon sekundiga 100–400 km tezlikda harakatlanmoqda
+K Neptun kattaligidagi sayyora yulduzni sakkiz kunda aylanib chiqadi va taxminan 140 yorugʻlik yili uzoqlikda
+K Tadqiqot Nature Astronomy jurnalida chop etilgan
+U Sayyora butun atmosferasini yoʻqotadimi
+U Magnit soʻrilishi boshqa yulduzlar atrofida qanchalik koʻp uchraydi
+===
+Yulduzlariga yaqin aylanadigan koʻp sayyoralar gaz yoʻqotadi. Yulduz nuri ularning yuqori atmosferasini qizdiradi, yulduz shamoli esa qochayotgan gazni odatda koinotga uchirib yuboradi. Yosh DS Tucanae A yulduzi atrofida esa Hubble kosmik teleskopi buning aksini koʻrdi: sayyoradagi vodorod yulduz tomon sekundiga 100 dan 400 kilometrgacha tezlikda harakatlanmoqda [nasa].
+
+DS Tucanae A b sayyorasi taxminan Neptun kattaligida. U yulduzini har sakkiz kunda, 13 million kilometrdan kamroq masofada aylanib chiqadi. Yulduz Quyoshga oʻxshaydi, lekin yosh va taxminan 140 yorugʻlik yili uzoqlikda joylashgan. NASAning TESS teleskopi sayyorani 2019-yilda kashf etgan [nasa].
+
+## Magnit chiziqlarida tutilgan
+
+Jamoaga Space Telescope Science Institute’dan Leonardo dos Santos rahbarlik qiladi, modellarni esa Leyden universitetidan Andres Presa tuzgan. Ular oqimni shunday tushuntiradi: sayyoradan chiqayotgan gazni yulduz magnit maydonining chiziqlari tutib oladi va ular boʻylab yulduzning magnit qutblarigacha olib boradi, u yerda yulduz uni yutib yuboradi. Ular buni magnit soʻrilishi deb ataydi — yulduz va uning sayyorasi oʻrtasidagi ilgari hech kuzatilmagan aloqa turi [nasa] [paper]. Hubble sayyoraning oldida ham, ortida ham vodorod topdi [nasa].
+
+Bu kabi yosh yulduz juda faol, magnit maydoni esa chigal: baʼzi chiziqlar uning qutblarini tutashtiradi, baʼzilari kichik halqalar hosil qiladi, boshqalari esa koinotga uzoq choʻziladi [nasa].
+
+## Kichrayib borayotgan sayyora
+
+Sayyoraning massasi Yer massasining 15 baravaridan kam, va u har milliard yilda Yerning toʻrt massasidan koʻproq gaz yoʻqotayotgan boʻlishi mumkin. Shu surʼatda u butun atmosferasini yoʻqotib, zich, toshloq yadroga aylanib qolishi mumkin. Yulduz qarib, tinchlangani sari yoʻqotish sekinlashishi kerak [nasa].
+
+Jamoa aʼzosi, Eureka Scientific’dan Parke Loyd hali davom etayotgan kuzatuvning ilk natijalari koʻp sayyoralarda xuddi shunday qochayotgan atmosfera borligini koʻrsatayotganini aytadi [nasa].

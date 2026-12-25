@@ -40,3 +40,6 @@ whale|Grbavi kit. Kita od 52 herca još nitko nikada nije fotografirao.
 whale2|Grbavi kit iskače iz vode
 milky|Pod Mliječnom stazom za vrijeme Perzeida
 scribe|Sjedeći pisar, oslikani kip od vapnenca iz Sakare, star više od 4500 godina. Louvre
+houadmosaic|Detalj drugog bizantskog crkvenog poda iz provincije Idlib: mozaik crkve sv. Jurja u Houadu, datiran u 568. godinu, danas u muzeju u Maarat al-Numanu. To nije novi nalaz.
+hubblesm4|Svemirski teleskop Hubble, snimljen sa svemirske letjelice Atlantis 2009. To nije slika planeta ni njegove zvijezde.
+haruna|Planina Haruna gledana iz Shibukawe. Njezin plovućac iz 6. stoljeća zatrpao je grobnice; samih grobnica nema na slici.

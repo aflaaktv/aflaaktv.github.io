@@ -40,3 +40,6 @@ whale|Una balena geperuda. Ningú no ha fotografiat mai la balena de 52 hertz.
 whale2|Una balena geperuda saltant fora de l’aigua
 milky|Sota la Via Làctia durant els Perseids
 scribe|L’escriba assegut, estàtua de calcària pintada de Saqqara, de més de 4.500 anys. Museu del Louvre
+houadmosaic|Detall d’un altre paviment d’església bizantina de la província d’Idlib: el mosaic de l’església de Sant Jordi de Houad, datat el 568 dC, avui al museu de Maarat al-Numan. No és la nova troballa.
+hubblesm4|El telescopi espacial Hubble fotografiat des del transbordador Atlantis el 2009. No és una imatge del planeta ni de la seva estrella.
+haruna|El mont Haruna vist des de Shibukawa. La seva pedra tosca del segle VI va colgar les tombes; les tombes no surten a la foto.
