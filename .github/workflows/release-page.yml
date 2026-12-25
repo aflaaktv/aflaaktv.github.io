@@ -1,0 +1,37 @@
+name: Publish a prepared page when its film is out
+# A page can be prepared ahead: it waits as page.tgz in a draft release named "held-...", which only the owner can see.
+# This job waits until the film is public on YouTube, puts the page into the site and starts the publishing.
+# It runs no packages of other people, so nothing but the lines below ever holds the right to write.
+on:
+  workflow_dispatch:
+    inputs:
+      test:
+        description: Only look (what is waiting, is the film public); change nothing
+        type: boolean
+        default: true
+  schedule:
+    # GitHub often starts these late, so there are several; one at a time, and a page is added only once.
+    - cron: '7 9 26 12 *'
+    - cron: '23 10 26 12 *'
+    - cron: '11 11 26 12 *'
+    - cron: '41 11 26 12 *'
+    - cron: '3,13,28,48 12 26 12 *'
+    - cron: '18 13-20 26 12 *'
+permissions: {}
+concurrency:
+  group: release-page
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TEST: ${{ inputs.test }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - run: bash scripts/release-page.sh
