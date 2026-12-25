@@ -1,6 +1,5 @@
 // The newest community posts on the home page, read with the same tools and under the same server rules as the community's own pages.
 // Only posts that everyone may see are shown, and what people write enters the page as text only (h() in core.js).
-import { community } from '../community/config.js';
 import { h, icon, nf, time, face, base } from '../community/core.js';
 const SHOWN = 5;
 const first = (p) => p.photos?.find((f) => f.stored === 'photos' && f.src)?.src;
@@ -13,7 +12,7 @@ function tile(p, word) {
 export async function latest(el) {
   const box = el.querySelector('.mosaic');
   try {
-    const { api } = community.demo ? await import('../community/demo.js') : await import('../community/api.js');
+    const { api } = typeof __TRIAL__ !== 'undefined' && __TRIAL__ ? await import('../community/demo.js') : await import('../community/api.js');
     // api.feed brings a translation into the page's language in p.tr when there is one (src/community/tr.js).
     const posts = (await api.feed({ tab: 'new' })).filter((p) => p.status === 'live' && (p.title || p.body)).sort((a, b) => (a.created_at < b.created_at ? 1 : -1)).slice(0, SHOWN);
     if (!posts.length) return box.remove();

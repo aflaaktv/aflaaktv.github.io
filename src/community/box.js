@@ -7,4 +7,4 @@ export async function box(el) {
 }
 export async function service() {
   if (window.top !== window && !globalThis.AFLAAK_PREVIEW) throw new Error('framed'); // never inside another site's page, where a press could be stolen
-  const { community } = await import('./config.js'); return community.demo ? (await import('./demo.js')).api : (await import('./api.js')).api; }
+  return typeof __TRIAL__ !== 'undefined' && __TRIAL__ ? (await import('./demo.js')).api : (await import('./api.js')).api; }
