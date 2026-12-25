@@ -543,5 +543,21 @@
    "Looking down a ventilation shaft at Derinkuyu",
    "نظرة إلى أسفل بئر تهوية في ديرينكويو"
   ]
+ },
+ "derinkuyu3": {
+  "w": 1514,
+  "h": 1144,
+  "x": 55,
+  "y": 40,
+  "c": "#b08a3e",
+  "by": "Nevit Dilmen",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9910_Nevit.jpg",
+  "cap": [
+   "Steps and rooms cut into the rock at Derinkuyu (photo brightened)",
+   "درج وغرف محفورة في الصخر في ديرينكويو (زِيدت إضاءة الصورة)"
+  ],
+  "tall": 1120
  }
 }

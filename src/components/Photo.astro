@@ -1,7 +1,10 @@
 ---
-// A photo of the site in two sizes. The visible point (x, y) keeps the subject in view however the frame is cropped.
+// A photo of the site in several sizes. The visible point (x, y) keeps the subject in view however the frame is cropped.
+// hero: it fills the opening of a page. The frame is taller than the photo, so the browser is told how wide the photo is drawn, not how wide the screen is; a phone held upright gets the tall version when there is one (scripts/tall-photo.py).
 import { credit, caption } from '../data/pictures.js';
-const { name, lang = 'en', sizes = '100vw', eager = false, small = false, alt, class: c = '' } = Astro.props;
-const p = credit(name);
+const { name, lang = 'en', eager = false, small = false, hero = false, alt, class: c = '' } = Astro.props;
+const p = credit(name), r = (p.w / p.h).toFixed(3), tall = hero && p.tall;
+const sizes = Astro.props.sizes ?? (hero ? `(max-width:860px) max(100vw,calc(88svh*${r})), max(100vw,calc(min(100svh,1050px)*${r}))` : '100vw');
+const img = { class: ['ph', tall && 'up', c].filter(Boolean).join(' '), src: `/photo/${name}-${small ? 400 : 800}.webp`, srcset: `/photo/${name}-400.webp 400w, /photo/${name}-800.webp ${Math.min(800, p.w)}w, /photo/${name}-1500.webp ${Math.min(1500, p.w)}w`, sizes, width: p.w, height: p.h, style: `object-position:${p.x}% ${p.y}%`, alt: alt ?? caption(name, lang), loading: eager ? 'eager' : 'lazy', fetchpriority: eager && !small ? 'high' : small ? 'low' : undefined, decoding: 'async' };
 ---
-<img class:list={['ph', c]} src={`/photo/${name}-${small ? 400 : 800}.webp`} srcset={`/photo/${name}-400.webp 400w, /photo/${name}-800.webp ${Math.min(800, p.w)}w, /photo/${name}-1500.webp ${Math.min(1500, p.w)}w`} sizes={sizes} width={p.w} height={p.h} style={`object-position:${p.x}% ${p.y}%`} alt={alt ?? caption(name, lang)} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager && !small ? 'high' : small ? 'low' : undefined} decoding="async" />
+{tall ? <picture><source media="(max-width:860px) and (orientation:portrait)" srcset={`/photo/${name}-tall-s.webp ${Math.min(760, tall)}w, /photo/${name}-tall-l.webp ${tall}w`} sizes="100vw" /><img {...img} /></picture> : <img {...img} />}

@@ -27,7 +27,7 @@ const pc = credit(pic), figs = figsOf(n);
 ---
 <Base lang={lang} path={path} title={a.title} desc={a.dek} alts={tongues(n)} type="article" ld={ld} published={n.date} modified={n.updated} image={`${site}/photo/og-${pic}.jpg`}>
   <article class="film story" style={`--c:${pc.c}`}>
-    <header class="hero"><div class="cam"><Photo name={pic} lang={lang} eager /></div><div class="say"><h1>{a.title}</h1><p class="dek">{a.dek}</p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, `topics/${pathOf(n.topic).slug}/`)}>{topicName(lang, n.topic)}</a> · {date(lang, n.date)}<Views lang={lang} page={`news/${slug}`} /></span></p></div></header>
+    <header class="hero"><div class="cam"><Photo name={pic} lang={lang} eager hero /></div><div class="say"><h1>{a.title}</h1><p class="dek">{a.dek}</p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, `topics/${pathOf(n.topic).slug}/`)}>{topicName(lang, n.topic)}</a> · {date(lang, n.date)}<Views lang={lang} page={`news/${slug}`} /></span></p></div></header>
     <div class="body"><aside><details open><summary>{T[0]}</summary><ul>{a.known.map((k) => <li>{k}</li>)}</ul></details><details open><summary>{T[1]}</summary><ul>{a.unknown.map((k) => <li>{k}</li>)}</ul></details></aside>
     <div class="text"><Byline lang={lang} written={n.date} updated={n.updated ?? n.date} /><div class="prose">{art.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([x]) => <Fig name={x} lang={lang} />)}<Fragment set:html={h} /></>)}</div>
       <section class="pair"><h2>{u.films}</h2><div class="wall small">{filmsOf(n).map((v) => <Card v={v} lang={lang} sizes="(max-width:860px) 92vw, 360px" />)}</div></section>
