@@ -13,6 +13,7 @@ import { say } from '../community/words.js';
 import { write } from '../data/write.js';
 import Photo from '../components/Photo.astro';
 import * as early from '../data/first.js';
+import { foot } from '../data/foot.js';
 import arHead from '@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2?url';
 import arText from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2?url';
 import laHead from '@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-latin-wght-normal.woff2?url';
@@ -27,7 +28,9 @@ const nav = [['films/', u.films], ['news/', u.news], ...(articles.length ? [['ar
 const own = full.includes(lang) ? lang : 'en', club = community.open || path.startsWith('community/') ? say(lang) : null, cap = (s) => s[0].toUpperCase() + s.slice(1);
 // The bar at the bottom of phones: the places a thumb wants, on every page.
 const club2 = club && (u.community ?? club.community), dock = club && [['', u.home, 'M4 11.500 12 4.500l8 7V20h-5.500v-5h-5v5H4z'], ['films/', u.films, 'M4 5.500h16v13H4zM10 9v6l5-3z'], [`${href(lang, 'community/')}#/new`, u.toWrite, 'M4.500 19.500l1-4.200L16 4.800l3.200 3.200L8.700 18.500zM13.700 7.100l3.200 3.200'], ['map/', u.map, 'M12 21c4.300-4.700 6.500-8.200 6.500-11.200a6.500 6.500 0 0 0-13 0C5.500 12.800 7.700 16.300 12 21zM12 7.300a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z'], [href(lang, 'community/'), club2, 'M8.700 5.200a3.300 3.300 0 1 0 0 6.600 3.300 3.300 0 0 0 0-6.600zM2.500 19.500c.4-3.500 2.900-5.200 6.200-5.200s5.800 1.700 6.200 5.200M15.500 5.700a3 3 0 0 1 0 5.700M17.300 14.700c2.400.5 3.900 2.100 4.200 4.800']].map(([p, t, d], i) => ({ t, d, i, to: p.startsWith('/') ? p : href(lang, p), on: i === 0 ? path === '' : i === 4 ? path.startsWith('community/') : i !== 2 && path.startsWith(p) }));
-const about = { en: ['How we work', 'Privacy', 'Picture credits'], ar: ['كيف نعمل', 'الخصوصية', 'حقوق الصور'] };
+// The pages about the site exist in English and Arabic. Their names stand in the reader's language, with a small EN where the page behind is in English.
+const abroad = own === lang ? null : own.toUpperCase(), [credits, rules, terms] = foot[lang] ?? [{ en: 'Picture credits', ar: 'حقوق الصور' }[lang], cap(say(lang).rules), cap(say(lang).terms)];
+const pages = [['evidence/', u.evidence], ['about/', u.method], ['credits/', credits], ['privacy/', u.privacy]], club3 = club ? [['community/rules/', rules], ['community/terms/', terms]] : [];
 const org = { '@type': 'Organization', '@id': site + '/#org', name: 'AFLAAK', alternateName: ['أفلاك'], url: site + '/', logo: site + '/media/logo.png', sameAs: [channel, patreon], email: 'contact@aflaak.tv' };
 const graph = { '@context': 'https://schema.org', '@graph': [org, ...(home ? [{ '@type': 'WebSite', '@id': site + '/#site', url: site + '/', name: 'AFLAAK', alternateName: ['أفلاك', L.name], inLanguage: lang, publisher: { '@id': site + '/#org' } }] : []), ...ld] };
 const pageTitle = home ? `${L.name === 'AFLAAK' ? 'AFLAAK' : `${L.name} | AFLAAK`}: ${title}` : `${title} | ${L.name}`;
@@ -73,7 +76,7 @@ const canon = abs(lang, to);
   <main id="main"><slot /></main>
   <footer>
     <section class="scene"><Photo name="milky" alt="" /><div><p class="sign">{u.motto}</p><p class="sub">{u.proof}</p><p class="acts"><a class="btn go" href={subscribe}>{u.subscribe}</a></p></div></section>
-    <div class="fnav"><nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}<a href={href(own, 'evidence/')} hreflang={own} lang={own}>{ui[own].evidence}</a><a href={href(own, 'about/')} hreflang={own} lang={own}>{about[own][0]}</a><a href={href(own, 'credits/')} hreflang={own} lang={own}>{about[own][2]}</a><a href={href(own, 'privacy/')} hreflang={own} lang={own}>{about[own][1]}</a>{club && <><a href={href(lang, 'community/')}>{club2}</a><a href={href(own, 'community/rules/')} hreflang={own} lang={own}>{cap(say(own).rules)}</a><a href={href(own, 'community/terms/')} hreflang={own} lang={own}>{cap(say(own).terms)}</a></>}<a href={href(lang, 'write/')}>{write[lang].title}</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={patreon}>Patreon</a><a href={`/rss-${lang}.xml`}>RSS</a></nav>
+    <div class="fnav"><nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{pages.map(([p, t]) => <a href={href(own, p)} hreflang={own}>{t}{abroad && <small lang="en">{abroad}</small>}</a>)}{club && <a href={href(lang, 'community/')}>{club2}</a>}{club3.map(([p, t]) => <a href={href(own, p)} hreflang={own}>{t}{abroad && <small lang="en">{abroad}</small>}</a>)}<a href={href(lang, 'write/')}>{write[lang].title}</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={patreon}>Patreon</a><a href={`/rss-${lang}.xml`}>RSS</a></nav>
     <nav class="flangs" aria-label={u.language}>{langs.map((l) => <a href={abs(alts.includes(l.code) ? l.code : l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</nav>
     </div>
   </footer>

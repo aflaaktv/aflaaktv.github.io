@@ -11,7 +11,7 @@ Ogni salto della tecnologia ha atteso un materiale: il bronzo, l'acciaio, il sil
 
 ## Perché un materiale richiede tanto tempo
 
-La batteria del vostro telefono è una delle storie di successo, eppure ha richiesto due decenni. Stanley Whittingham costruì negli anni Settanta una batteria al litio che funzionava ma era troppo esplosiva per essere venduta. Nel 1980 John Goodenough mostrò che un ossido di cobalto poteva dare circa quattro volt. Nel 1985 Akira Yoshino realizzò la prima versione adatta al mercato, e batterie di quel tipo arrivarono nei negozi nel 1991 [nobel]. Il composto giusto era solo un passo. Andava trovato, prodotto, domato, portato su larga scala e pagato.
+La batteria del telefono è una delle storie di successo, eppure ha richiesto due decenni. Stanley Whittingham costruì negli anni Settanta una batteria al litio che funzionava ma era troppo esplosiva per essere venduta. Nel 1980 John Goodenough mostrò che un ossido di cobalto poteva dare circa quattro volt. Nel 1985 Akira Yoshino realizzò la prima versione adatta al mercato, e batterie di quel tipo arrivarono nei negozi nel 1991 [nobel]. Il composto giusto era solo un passo. Andava trovato, prodotto, domato, portato su larga scala e pagato.
 
 La maggior parte di tutto questo un computer non può farla. Può però suggerire dove cercare.
 
@@ -57,4 +57,4 @@ Nessuno ci cablerà una città, perché va tenuto a una temperatura inferiore a 
 
 Tra una previsione e un prodotto ci sono la sintesi, la scala, il costo e la sicurezza. Per la batteria al litio quel percorso è durato dagli anni Settanta al 1991, e molti materiali non arrivano mai in fondo.
 
-A cambiare è stato l'inizio della fila. Oggi gli scienziati possono partire da un lungo elenco di buone ipotesi e i robot possono provarne alcune giorno e notte. La parte lenta si è spostata dal trovare i candidati al produrli e al leggere con onestà che cosa è uscito dal forno. Quale finirà nel vostro telefono, ancora nessuno lo sa.
+A cambiare è stato l'inizio della fila. Oggi gli scienziati possono partire da un lungo elenco di buone ipotesi e i robot possono provarne alcune giorno e notte. La parte lenta si è spostata dal trovare i candidati al produrli e al leggere con onestà che cosa è uscito dal forno. Quale finirà un giorno in un telefono, ancora nessuno lo sa.

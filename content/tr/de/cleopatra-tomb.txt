@@ -2,7 +2,7 @@
 T Wo ist das Grab der Kleopatra?
 D Die antiken Autoren sind sich einig, dass sie neben Marcus Antonius bestattet wurde. Keiner von ihnen sagt, wo genau.
 C Kleopatra wurde im selben Grab wie Antonius bestattet | Plutarch, Sueton und Cassius Dio stimmen darin überein. Sie schrieben Generationen später, und kein Grab bestätigt es.
-C Kleopatra starb durch den Biss einer Aspis | Plutarch nennt mehrere Versionen und sagt, dass niemand die Wahrheit kennt.
+C Kleopatra starb durch den Biss einer Giftschlange (Aspis) | Plutarch nennt mehrere Versionen und sagt, dass niemand die Wahrheit kennt.
 C Octavian ließ Kleopatra ermorden | Kein erhaltener antiker Bericht sagt das. Mehrere berichten, dass er sie lebend wollte.
 C Ein Teil von Kleopatras Königsviertel liegt unter dem Hafen | Untersuchungen seit den 1990er Jahren haben Paläste, Tempel und Hafenanlagen am Meeresgrund kartiert.
 C Kleopatras Grab liegt in Taposiris Magna | Der Tempel und die Funde sind echt. Nichts, was dort gefunden wurde, nennt ihr Grab.
@@ -22,7 +22,7 @@ Die Schlange ist weniger sicher, als die Gemälde vermuten lassen. Plutarch nenn
 
 Heutige Fachleute haben eigene Zweifel hinzugefügt. Andrew Gray, der am Manchester Museum die Reptilien betreut, argumentierte 2015, dass eine Schlange von tödlicher Größe schwer zu verstecken gewesen wäre und dass drei Todesfälle hintereinander durch eine einzige Schlange nicht glaubhaft seien [gray]. Der Historiker Christoph Schäfer und der Toxikologe Dietrich Mebs schlugen 2010 stattdessen eine Mischung aus Opium, Eisenhut und Schierling vor [poison]. Es ist keine materielle Spur erhalten, an der sich eine der beiden Ideen prüfen ließe.
 
-Auch der Gedanke, Octavian habe sie töten lassen, ist modern. Die antiken Autoren sagen, er habe sie lebend für seinen Triumphzug gewollt und die Psyller holen lassen, ein für die Behandlung von Schlangenbissen bekanntes Volk, um sie zu retten [suetonius] [dio]. Durch Rom getragen wurde am Ende ihr Bild, mit einer Aspis [plutarch].
+Auch der Gedanke, Octavian habe sie töten lassen, ist modern. Die antiken Autoren sagen, er habe sie lebend für seinen Triumphzug gewollt und die Psyller holen lassen, ein für die Behandlung von Schlangenbissen bekanntes Volk, um sie zu retten [suetonius] [dio]. So führte er am Ende nur ihr Bildnis im Triumph durch Rom; es zeigte sie mit einer Giftschlange [plutarch].
 
 ## Die Königin, die Rom erfand
 

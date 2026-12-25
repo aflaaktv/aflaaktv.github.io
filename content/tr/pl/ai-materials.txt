@@ -57,4 +57,4 @@ Nikt nie okabluje nim miasta, bo trzeba go trzymać w temperaturze niższej niż
 
 Między przewidywaniem a produktem stoją synteza, skala, koszt i bezpieczeństwo. W przypadku baterii litowej ta droga trwała od lat 70. do 1991 roku, a wiele materiałów nigdy nie dociera do jej końca.
 
-Zmienił się początek kolejki. Naukowcy mogą teraz zaczynać od długiej listy dobrych przypuszczeń, a roboty mogą próbować niektórych z nich przez całą dobę. Powolna część przesunęła się ze znajdowania kandydatów na ich wytwarzanie i na uczciwe odczytywanie tego, co wyszło z pieca. Który z nich trafi do twojego telefonu, jeszcze nikt nie wie.
+Zmienił się początek kolejki. Naukowcy mogą teraz zaczynać od długiej listy dobrych przypuszczeń, a roboty mogą próbować niektórych z nich przez całą dobę. Powolna część przesunęła się ze znajdowania kandydatów na ich wytwarzanie i na uczciwe odczytywanie tego, co wyszło z pieca. Który z nich trafi kiedyś do telefonu, jeszcze nikt nie wie.

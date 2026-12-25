@@ -11,7 +11,7 @@ Jeder Sprung in der Technik hat auf ein Material gewartet: Bronze, Stahl, Silizi
 
 ## Warum ein Material so lange dauert
 
-Die Batterie in Ihrem Telefon gehört zu den Erfolgsgeschichten, und auch sie brauchte zwei Jahrzehnte. Stanley Whittingham baute in den 1970er Jahren eine Lithiumbatterie, die funktionierte, aber zu explosiv für den Verkauf war. 1980 zeigte John Goodenough, dass ein Kobaltoxid etwa vier Volt liefern kann. 1985 baute Akira Yoshino die erste markttaugliche Version, und 1991 kamen solche Batterien in die Läden [nobel]. Die richtige Verbindung war nur ein Schritt. Sie musste gefunden, hergestellt, gezähmt, in großem Maßstab produziert und bezahlt werden.
+Die Batterie im Telefon gehört zu den Erfolgsgeschichten, und auch sie brauchte zwei Jahrzehnte. Stanley Whittingham baute in den 1970er Jahren eine Lithiumbatterie, die funktionierte, aber zu explosiv für den Verkauf war. 1980 zeigte John Goodenough, dass ein Kobaltoxid etwa vier Volt liefern kann. 1985 baute Akira Yoshino die erste markttaugliche Version, und 1991 kamen solche Batterien in die Läden [nobel]. Die richtige Verbindung war nur ein Schritt. Sie musste gefunden, hergestellt, gezähmt, in großem Maßstab produziert und bezahlt werden.
 
 Das meiste davon kann ein Computer nicht. Er kann vorschlagen, wo man suchen soll.
 
@@ -57,4 +57,4 @@ Niemand wird damit eine Stadt verkabeln, denn sie muss kälter als minus 270 Gra
 
 Zwischen einer Vorhersage und einem Produkt stehen Synthese, Maßstab, Kosten und Sicherheit. Bei der Lithiumbatterie dauerte dieser Weg von den 1970er Jahren bis 1991, und viele Materialien erreichen sein Ende nie.
 
-Geändert hat sich der Anfang der Schlange. Forschende können nun mit einer langen Liste guter Vermutungen beginnen, und Roboter können einige davon rund um die Uhr ausprobieren. Der langsame Teil hat sich vom Finden der Kandidaten zu ihrer Herstellung verlagert und zum ehrlichen Lesen dessen, was aus dem Ofen kam. Welches davon in Ihrem Telefon landet, weiß noch niemand.
+Geändert hat sich der Anfang der Schlange. Forschende können nun mit einer langen Liste guter Vermutungen beginnen, und Roboter können einige davon rund um die Uhr ausprobieren. Der langsame Teil hat sich vom Finden der Kandidaten zu ihrer Herstellung verlagert und zum ehrlichen Lesen dessen, was aus dem Ofen kam. Welches davon einmal in einem Telefon landet, weiß noch niemand.

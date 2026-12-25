@@ -1,0 +1,43 @@
+#picture credits|community rules|terms of use: the names of pages in the footer. The pages themselves are in English and Arabic
+es|Créditos de las imágenes|Normas de la comunidad|Condiciones de uso
+pt|Créditos das imagens|Regras da comunidade|Termos de uso
+fr|Crédits des images|Règles de la communauté|Conditions d’utilisation
+de|Bildnachweis|Community-Regeln|Nutzungsbedingungen
+it|Crediti delle immagini|Regole della comunità|Condizioni d’uso
+nl|Fotoverantwoording|Communityregels|Gebruiksvoorwaarden
+ca|Crèdits de les imatges|Normes de la comunitat|Condicions d’ús
+ru|Источники изображений|Правила сообщества|Условия использования
+uk|Джерела зображень|Правила спільноти|Умови користування
+bg|Източници на изображенията|Правила на общността|Условия за ползване
+sr|Извори фотографија|Правила заједнице|Услови коришћења
+hr|Izvori slika|Pravila zajednice|Uvjeti korištenja
+sl|Viri slik|Pravila skupnosti|Pogoji uporabe
+sk|Zdroje obrázkov|Pravidlá komunity|Podmienky používania
+cs|Zdroje obrázků|Pravidla komunity|Podmínky používání
+pl|Źródła zdjęć|Zasady społeczności|Warunki korzystania
+hu|Képek forrása|Közösségi szabályok|Felhasználási feltételek
+ro|Sursele imaginilor|Regulile comunității|Condiții de utilizare
+sq|Burimet e figurave|Rregullat e komunitetit|Kushtet e përdorimit
+el|Πηγές εικόνων|Κανόνες της κοινότητας|Όροι χρήσης
+tr|Görsel kaynakları|Topluluk kuralları|Kullanım koşulları
+uz|Rasmlar manbalari|Hamjamiyat qoidalari|Foydalanish shartlari
+ka|სურათების წყაროები|საზოგადოების წესები|გამოყენების პირობები
+he|קרדיטים לתמונות|כללי הקהילה|תנאי השימוש
+fa|منابع تصویرها|قوانین انجمن|شرایط استفاده
+hi|चित्रों का श्रेय|समुदाय के नियम|उपयोग की शर्तें
+th|ที่มาของภาพ|กฎของชุมชน|ข้อกำหนดการใช้งาน
+vi|Nguồn ảnh|Quy tắc cộng đồng|Điều khoản sử dụng
+id|Sumber gambar|Aturan komunitas|Ketentuan penggunaan
+ms|Sumber gambar|Peraturan komuniti|Terma penggunaan
+fil|Pinagmulan ng mga larawan|Mga tuntunin ng komunidad|Mga kondisyon sa paggamit
+zh-Hans|图片来源|社区规则|使用条款
+zh-Hant|圖片來源|社群規則|使用條款
+ja|画像クレジット|コミュニティのルール|利用規約
+ko|이미지 출처|커뮤니티 규칙|이용 약관
+sv|Bildkällor|Communityns regler|Användarvillkor
+no|Bildekilder|Regler for fellesskapet|Bruksvilkår
+da|Billedkilder|Fællesskabets regler|Brugsvilkår
+fi|Kuvien lähteet|Yhteisön säännöt|Käyttöehdot
+is|Uppruni mynda|Reglur samfélagsins|Notkunarskilmálar
+et|Pildiallikad|Kogukonna reeglid|Kasutustingimused
+lt|Vaizdų šaltiniai|Bendruomenės taisyklės|Naudojimo sąlygos

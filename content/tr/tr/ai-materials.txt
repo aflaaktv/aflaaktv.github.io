@@ -11,7 +11,7 @@ Teknolojideki her sıçrama bir malzemeyi bekledi: tunç, çelik, silisyum, pild
 
 ## Bir malzeme neden bu kadar uzun sürer
 
-Telefonunuzdaki pil başarı öykülerinden biri, yine de yirmi yıl aldı. Stanley Whittingham 1970'lerde çalışan ama satılamayacak kadar patlayıcı olan bir lityum pil yaptı. 1980'de John Goodenough bir kobalt oksidin yaklaşık dört volt verebildiğini gösterdi. 1985'te Akira Yoshino piyasaya uygun ilk sürümü yaptı ve bu piller 1991'de mağazalara ulaştı [nobel]. Doğru bileşik yalnızca bir adımdı. Bulunması, yapılması, ehlileştirilmesi, büyük ölçekte üretilmesi ve parasının ödenmesi gerekiyordu.
+Telefonlardaki pil başarı öykülerinden biri, yine de yirmi yıl aldı. Stanley Whittingham 1970'lerde çalışan ama satılamayacak kadar patlayıcı olan bir lityum pil yaptı. 1980'de John Goodenough bir kobalt oksidin yaklaşık dört volt verebildiğini gösterdi. 1985'te Akira Yoshino piyasaya uygun ilk sürümü yaptı ve bu piller 1991'de mağazalara ulaştı [nobel]. Doğru bileşik yalnızca bir adımdı. Bulunması, yapılması, ehlileştirilmesi, büyük ölçekte üretilmesi ve parasının ödenmesi gerekiyordu.
 
 Bir bilgisayar bunların çoğunu yapamaz. Yapabildiği, nereye bakılacağını önermektir.
 
@@ -31,7 +31,7 @@ Yöntemi reddetmediler. Önerilen bileşimleri inandırıcı buldular ve içine 
 
 ## Bir özellik istemek
 
-GNoME eler. Microsoft'un MatterGen'i ise öteki uçtan başlar: istediğiniz özelliği tarif edin, o da buna uyan bir yapı çizsin. Yaklaşık 608.000 kararlı malzemeden öğrendi. Rastgele dağılmış atomlarla başlar ve onları adım adım bir kristale taşır [msr].
+GNoME eler. Microsoft'un MatterGen'i ise öteki uçtan başlar: istenen özellik ona tarif edilir, o da buna uyan bir yapı çizer. Yaklaşık 608.000 kararlı malzemeden öğrendi. Rastgele dağılmış atomlarla başlar ve onları adım adım bir kristale taşır [msr].
 
 Tasarımlardan biri Şenzen'deki bir laboratuvarda yapıldı. Modelden, sıkıştırılmaya 200 gigapascal değeriyle direnen bir malzeme istenmişti. Ölçülen değer 169 oldu; hedefin yüzde 20 yakınında [mattergen] [msr]. Gerçek örnekte tantal ve krom atomları rastgele yer değiştirmişti, tasarım bunu göstermiyordu [msr].
 
@@ -57,4 +57,4 @@ Kimse onunla bir kente kablo döşemeyecek, çünkü eksi 270 santigrat derecede
 
 Bir öngörüyle bir ürün arasında sentez, ölçek, maliyet ve güvenlik durur. Lityum pilde bu yol 1970'lerden 1991'e kadar sürdü ve pek çok malzeme yolun sonuna hiç ulaşamaz.
 
-Değişen, kuyruğun başı. Bilim insanları artık uzun bir iyi tahminler listesinden başlayabiliyor, robotlar da bunların bazılarını gece gündüz deneyebiliyor. Yavaş bölüm, adayları bulmaktan onları yapmaya ve fırından ne çıktığını dürüstçe okumaya kaydı. Hangisinin telefonunuza gireceğini henüz kimse bilmiyor.
+Değişen, kuyruğun başı. Bilim insanları artık uzun bir iyi tahminler listesinden başlayabiliyor, robotlar da bunların bazılarını gece gündüz deneyebiliyor. Yavaş bölüm, adayları bulmaktan onları yapmaya ve fırından ne çıktığını dürüstçe okumaya kaydı. Hangisinin bir gün telefonlara gireceğini henüz kimse bilmiyor.

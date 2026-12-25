@@ -2,7 +2,7 @@
 T "2,2 milyon yeni malzeme" ne demek?
 D Başlık doğru ve kolayca yanlış okunabilir. Sayının neyi saydığı burada.
 C Yapay zekâ 2,2 milyon yeni malzeme yaptı | Yapıları öngördü. Onları yapmak ayrı bir adım.
-C Yapay zekâ 800 yıllık malzeme keşfini bir seferde yaptı | Bu, DeepMind'ın kendi karşılaştırması ve nasıl saydığınıza bağlı.
+C Yapay zekâ 800 yıllık malzeme keşfini bir seferde yaptı | Bu, DeepMind'ın kendi karşılaştırması ve nasıl sayıldığına bağlı.
 ===
 Kasım 2023'te Nature'daki bir makale, Google DeepMind'ın eğittiği yapay zekâ GNoME'u anlattı. GNoME, fizik hesaplarına göre aynı elementlerin bilinen birleşimlerinden daha kararlı olan 2,2 milyon kristal yapısı buldu [gnome]. DeepMind bunu, önceki hızla neredeyse 800 yıllık bilgiye benzetti [deepmind].
 

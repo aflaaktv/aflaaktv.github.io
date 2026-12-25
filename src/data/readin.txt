@@ -18,10 +18,10 @@ sk|Celý text si prečítajte v jazykoch:
 cs|Celý text si přečtěte v jazycích:
 pl|Przeczytaj cały tekst w językach:
 hu|A teljes szöveg ezeken a nyelveken olvasható:
-ro|Citiți textul complet în:
-sq|Lexojeni tekstin e plotë në:
-el|Διαβάστε ολόκληρο το κείμενο στα:
-tr|Metnin tamamını şu dillerde okuyun:
+ro|Citește textul complet în:
+sq|Lexoje tekstin e plotë në:
+el|Διάβασε ολόκληρο το κείμενο στα:
+tr|Metnin tamamını şu dillerde oku:
 uz|To‘liq matnni quyidagi tillarda o‘qing:
 ka|სრული ტექსტი ხელმისაწვდომია ენებზე:
 he|לקריאת הטקסט המלא בשפות:
@@ -42,4 +42,4 @@ da|Læs hele teksten på:
 fi|Lue koko teksti näillä kielillä:
 is|Lestu allan textann á:
 et|Loe kogu teksti neis keeltes:
-lt|Visą tekstą skaitykite šiomis kalbomis:
+lt|Visą tekstą skaityk šiomis kalbomis:
