@@ -1,5 +1,5 @@
 export default {
-  id: 'EX68mMur9wc', slug: 'wombat-cubes', code: 'wombat', kind: 'short', topic: 'nature', date: '2026-12-08', dur: 58, year: 2021, place: [-41.65, 145.95],
+  id: 'EX68mMur9wc', slug: 'wombat-cubes', code: 'wombat', kind: 'short', topic: 'nature', cat: ['earth', 'discoveries'], state: 'strong', date: '2026-12-08', dur: 58, year: 2021, place: [-41.65, 145.95],
   shape: '4,54,2 9,40,1 18,34,0 21,24,1 28,33,0 48,26,1 68,30,1 78,46,1 78,64,1 70,68,0 69,80,1 60,80,0 58,68,0 32,68,0 31,80,1 21,80,0 19,66,0 8,63,0 14,44,2 88,70,1 97,74,1 97,84,1 88,88,2 80,84,1 80,74,1 88,78,0|0-1 1-2 2-3 3-4 4-5 5-6 6-7 7-8 8-9 9-10 10-11 11-12 12-13 13-14 14-15 15-16 16-17 17-0 19-20 20-21 21-22 22-23 23-24 24-19 25-20 25-24 25-22',
   en: {
     title: 'Why does the wombat poop cubes?',

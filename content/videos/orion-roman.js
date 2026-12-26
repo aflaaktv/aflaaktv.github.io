@@ -1,5 +1,5 @@
 export default {
-  id: 'Qj-CDDdImNw', slug: 'orion-roman', code: 'orion', kind: 'short', topic: 'space', date: '2026-12-10', dur: 50, year: 2026, place: null,
+  id: 'Qj-CDDdImNw', slug: 'orion-roman', code: 'orion', kind: 'short', topic: 'space', cat: ['space', 'discoveries'], state: 'established', date: '2026-12-10', dur: 50, year: 2026, place: null,
   shape: '28,16,3 68,20,2 60,50,2 52,53,2 44,56,2 36,90,2 78,84,3 54,66,1 56,73,3 57,80,1 48,6,1 92,30,1 95,44,1 92,58,1|0-1 0-4 1-2 2-3 3-4 4-5 2-6 5-6 3-7 7-8 8-9 0-10 10-1 1-12 11-12 12-13',
   en: {
     title: 'NASA’s Roman telescope opens its eyes on Orion',

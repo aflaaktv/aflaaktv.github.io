@@ -1,5 +1,5 @@
 export default {
-  slug: 'byzantine-mosaic-ghassaniyah-idlib', date: '2026-12-25', event: '2026-12-24', rank: 1, topic: 'arch', year: 500, place: [35.815, 36.261],
+  slug: 'byzantine-mosaic-ghassaniyah-idlib', date: '2026-12-25', event: '2026-12-24', rank: 1, topic: 'arch', cat: ['civilizations'], state: 'active', year: 500, place: [35.815, 36.261],
   pic: 'houadmosaic',
   en: {
     title: 'A Byzantine mosaic floor comes to light in a village in western Idlib',

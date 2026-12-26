@@ -1,5 +1,5 @@
 export default {
-  slug: 'storm-58-candidate-moons', films: ['orion-roman'], date: '2026-12-24', event: '2026-12-09', topic: 'space', year: 526, place: null,
+  slug: 'storm-58-candidate-moons', films: ['orion-roman'], date: '2026-12-24', event: '2026-12-09', topic: 'space', cat: ['space', 'discoveries'], state: 'active', year: 526, place: null,
   shape: '50,50,3 34,40,1 40,66,0 66,38,0 64,62,1 24,50,1 76,50,2 50,18,1 50,84,1 8,30,2 94,72,1 12,78,1 88,20,1|1-3 3-4 4-2 2-1 5-7 7-6 6-8 8-5 9-5 10-6',
   en: {
     title: 'Three possible moons cross a young planet in Orion',

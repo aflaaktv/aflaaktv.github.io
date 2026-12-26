@@ -1,5 +1,5 @@
 export default {
-  id: 'y-wSgkiMtnU', slug: 'sphinx-age', code: 'sphinx', kind: 'film', topic: 'egypt', date: '2026-12-12', updated: '2026-12-25', dur: 1363, year: -2500, place: [29.9753, 31.1376],
+  id: 'y-wSgkiMtnU', slug: 'sphinx-age', code: 'sphinx', kind: 'film', topic: 'egypt', cat: ['claims', 'civilizations'], state: 'fringe', date: '2026-12-12', updated: '2026-12-25', dur: 1363, year: -2500, place: [29.9753, 31.1376],
   shape: '97,80,2 70,79,0 67,60,1 72,45,1 76,34,2 73,21,1 60,14,3 47,25,1 43,50,1 28,46,0 9,52,2 3,74,1 12,81,1 44,81,0 69,31,2|0-1 1-2 2-3 3-4 4-5 5-6 6-7 7-8 8-9 9-10 10-11 11-12 12-13 13-1 8-2 4-14',
   en: {
     title: 'Is the Sphinx older than Egypt?',

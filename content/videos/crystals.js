@@ -1,5 +1,5 @@
 export default {
-  id: 'ER9w5ke8t1M', slug: 'crystals', code: 'crystals', kind: 'short', topic: 'sci', date: '2026-11-29', dur: 38, year: 2023, place: null,
+  id: 'ER9w5ke8t1M', slug: 'crystals', code: 'crystals', kind: 'short', topic: 'sci', cat: ['discoveries', 'engineering'], state: 'strong', date: '2026-11-29', dur: 38, year: 2023, place: null,
   shape: '26,14,1 50,14,2 74,14,1 95,40,2 50,94,3 5,40,2 36,40,1 64,40,1|0-1 1-2 2-3 3-4 4-5 5-0 5-6 6-7 7-3 0-6 1-6 1-7 2-7 6-4 7-4',
   en: {
     title: '48,000 crystals, and then 380,000 more',

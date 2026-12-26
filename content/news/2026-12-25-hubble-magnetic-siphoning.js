@@ -1,5 +1,5 @@
 export default {
-  slug: 'star-siphons-planet-atmosphere-ds-tuc', films: ['orion-roman'], date: '2026-12-25', event: '2026-12-24', rank: 2, topic: 'space', year: 2026, place: null,
+  slug: 'star-siphons-planet-atmosphere-ds-tuc', films: ['orion-roman'], date: '2026-12-25', event: '2026-12-24', rank: 2, topic: 'space', cat: ['space', 'discoveries'], state: 'strong', year: 2026, place: null,
   pic: 'hubblesm4',
   en: {
     title: 'A young star is pulling a planet\'s atmosphere onto itself',

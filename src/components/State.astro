@@ -1,0 +1,7 @@
+---
+// The state of the evidence for the main question of a page. It leads to everything else in the same state.
+import { atlas } from '../data/atlas.js';
+import { href } from '../data/langs.js';
+const { s, lang, link = false } = Astro.props, t = atlas(lang).states[s], to = `${href(lang, 'encyclopedia/')}#${s}`;
+---
+{link ? <a class={`st ${s}`} href={to} title={atlas(lang).state}>{t}</a> : <span class={`st ${s}`}>{t}</span>}

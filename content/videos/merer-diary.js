@@ -1,5 +1,5 @@
 export default {
-  id: 'c8rV63l_IRc', slug: 'merer-diary', code: 'merer', kind: 'short', topic: 'egypt', date: '2026-12-07', dur: 52, year: -2563, place: [28.8908, 32.6783],
+  id: 'c8rV63l_IRc', slug: 'merer-diary', code: 'merer', kind: 'short', topic: 'egypt', cat: ['civilizations', 'engineering'], state: 'established', date: '2026-12-07', dur: 52, year: -2563, place: [28.8908, 32.6783],
   shape: '3,52,1 14,72,1 86,72,1 97,48,2 88,50,0 50,72,1 50,10,3 26,20,1 74,20,1 70,56,1 30,56,1 58,72,0 58,62,2 74,62,2 74,72,0|0-1 1-2 2-3 3-4 5-6 7-6 6-8 8-9 9-10 10-7 11-12 12-13 13-14',
   en: {
     title: 'The diary of a man who helped build the Great Pyramid',

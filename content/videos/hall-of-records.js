@@ -1,5 +1,5 @@
 export default {
-  id: 'XXSPECjdw1U', slug: 'hall-of-records', code: 'hall', kind: 'short', topic: 'egypt', date: '2026-12-21', dur: 53, year: 1933, place: [29.9750, 31.1380],
+  id: 'XXSPECjdw1U', slug: 'hall-of-records', code: 'hall', kind: 'short', topic: 'egypt', cat: ['claims', 'civilizations'], state: 'debunked', date: '2026-12-21', dur: 53, year: 1933, place: [29.9750, 31.1380],
   shape: '3,36,1 97,36,1 22,36,0 26,18,2 44,18,1 44,36,0 56,36,0 56,18,1 74,18,2 78,36,0 50,36,0 50,58,1 20,58,2 80,58,2 80,93,2 20,93,2 20,76,0 80,76,0 50,76,3|0-1 2-3 3-4 4-5 6-7 7-8 8-9 10-11 11-12 11-13 13-14 14-15 15-12 16-17',
   en: {
     title: 'Is there a lost library under the Sphinx?',

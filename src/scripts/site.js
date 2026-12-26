@@ -76,16 +76,15 @@ function quiz() {
   next();
   $$('.filter button').forEach((b) => (b.onclick = () => { $$('.filter button').forEach((x) => x.setAttribute('aria-pressed', x === b)); $$('.claims.index li').forEach((l) => (l.hidden = b.dataset.f !== '' && l.dataset.n !== b.dataset.f)); }));
 }
-function search(lang) {
-  const d = $('#search'), q = $('#q'), hits = $('.hits', d); let rows;
-  const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
-  const around = (t, k) => { // where the word stands in the text as written, letter by letter, since norm() can make it shorter or longer
-    let n = '', at = -1; const from = []; if (k) for (let i = 0; i < t.length && at < 0; i++) { const c = norm(t[i]); for (let j = 0; j < c.length; j++) from.push(i); n += c; if (n.endsWith(k)) at = from[n.length - k.length]; }
-    let a = Math.max(0, at - 50), b = Math.min(t.length, a + 150); if (a) { const x = t.slice(a, at).search(/\s/); if (x >= 0) a += x + 1; } if (b < t.length) { const x = t.slice(Math.max(at + k.length, a), b).search(/\s\S*$/); if (x > 0) b = Math.max(at + k.length, a) + x; }
-    return `${a ? '…' : ''}${t.slice(a, b).trim()}${b < t.length ? '…' : ''}`; };
-  q.oninput = async () => { rows ||= (await fetch(`${globalThis.AFLAAK_BASE ?? '/'}search/${lang}.json`).then((r) => r.json())).map((r) => [...r, norm(r[0]), norm(r[3])]); const w = norm(q.value).split(/\s+/).filter(Boolean); if (!w.length) return (hits.innerHTML = '');
-    const f = rows.map((r) => [w.every((k) => r[4].includes(k)) ? 3 : w.every((k) => r[4].includes(k) || r[5].includes(k)) ? 1 : 0, r]).filter((x) => x[0]).sort((a, b) => b[0] - a[0]).slice(0, 14);
-    hits.innerHTML = f.map(([, r]) => { const k = w.find((x) => r[5].includes(x)); return `<li><a href="${r[1]}"><b>${esc(r[0])}</b><span>${esc(r[2])} · ${esc(around(r[3], k ?? ''))}</span></a></li>`; }).join(''); };
+// The search loads with its first opening (search.js).
+function search(lang) { const b = $('[data-open=search]'); let on; if (b) b.addEventListener('click', () => (on ??= import('./search.js').then((m) => m.open(lang)).catch(() => (on = null)))); }
+// The encyclopedia: one state of the evidence at a time (also from an address such as #debunked), and a piece picked by chance.
+function atlas() {
+  const all = $$('.entries li'), box = $('[data-states]'), go = $('[data-lucky]'); if (!all.length) return;
+  const pick = (s) => { const on = box && $$('button', box).some((b) => b.dataset.s === s) ? s : ''; if (box) $$('button', box).forEach((b) => b.setAttribute('aria-pressed', b.dataset.s === on)); all.forEach((l) => (l.hidden = !!on && l.dataset.s !== on)); };
+  if (box) $$('button', box).forEach((b) => (b.onclick = () => { pick(b.dataset.s); history.replaceState(null, '', b.dataset.s ? `#${b.dataset.s}` : location.pathname); }));
+  const look = () => pick(location.hash.slice(1)); addEventListener('hashchange', look); if (location.hash) look();
+  if (go) go.onclick = () => { const l = all.filter((x) => !x.hidden); $('a', l[Math.floor(Math.random() * l.length)]).click(); };
 }
 // The sign-in button of the header turns into the member's own letter and name, and back after signing out.
 function account(path) {
@@ -112,7 +111,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); opening(); player(); quiz(); search(lang); account(path); bar(); dock(path); mailme(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
+  stage(); halls(); opening(); player(); quiz(); search(lang); atlas(); account(path); bar(); dock(path); mailme(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
   if (k) {
     // The sources address of a film (/s/): the page is built in English and turns into the reader's language here. What it says about the film stands in the page itself.
     const v = m[k], text = (q, d) => { const a = $(q), b = d.querySelector(q); if (a && b) a.innerHTML = b.innerHTML; }, attrs = (q, names, d) => { const a = $(q), b = d.querySelector(q); if (a && b) for (const n of names) b.hasAttribute(n) ? a.setAttribute(n, b.getAttribute(n)) : a.removeAttribute(n); };

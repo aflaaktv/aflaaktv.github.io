@@ -1,5 +1,5 @@
 export default {
-  id: '_sPnK-My5TY', slug: 'pyramids', code: 'pyramids', kind: 'film', topic: 'egypt', date: '2026-12-05', updated: '2026-12-25', dur: 1715, year: -2560, place: [29.9792, 31.1342],
+  id: '_sPnK-My5TY', slug: 'pyramids', code: 'pyramids', kind: 'film', topic: 'egypt', cat: ['civilizations', 'engineering'], state: 'strong', date: '2026-12-05', updated: '2026-12-25', dur: 1715, year: -2560, place: [29.9792, 31.1342],
   shape: '36,14,3 3,82,1 52,88,2 68,80,1 74,42,2 97,80,1 86,60,1 44,51,1 19,48,0|0-1 0-2 0-3 1-2 2-3 4-3 4-5 3-5 4-6 7-8',
   en: {
     title: 'How were the pyramids really built?',

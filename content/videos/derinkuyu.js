@@ -1,5 +1,5 @@
 export default {
-  id: '3yBWPiHkAw4', slug: 'derinkuyu', code: 'derinkuyu', kind: 'short', topic: 'arch', date: '2026-12-25', dur: 46, year: 1963, place: [38.3735, 34.7351],
+  id: '3yBWPiHkAw4', slug: 'derinkuyu', code: 'derinkuyu', kind: 'short', topic: 'arch', cat: ['civilizations', 'claims'], state: 'debunked', date: '2026-12-25', dur: 46, year: 1963, place: [38.3735, 34.7351],
   en: {
     title: 'Was Derinkuyu really unknown before 1963?',
     dek: 'A man broke through a wall and came upon a city under his town. A book printed in 1916 had already described it.',

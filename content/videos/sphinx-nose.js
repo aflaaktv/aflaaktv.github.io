@@ -1,5 +1,5 @@
 export default {
-  id: 'gEE_nUZ3r7Q', slug: 'sphinx-nose', code: 'nose', kind: 'short', topic: 'hist', date: '2026-12-11', dur: 95, year: 1378, place: [29.9753, 31.1378],
+  id: 'gEE_nUZ3r7Q', slug: 'sphinx-nose', code: 'nose', kind: 'short', topic: 'hist', cat: ['claims', 'civilizations'], state: 'debunked', date: '2026-12-11', dur: 95, year: 1378, place: [29.9753, 31.1378],
   shape: '24,94,1 14,56,1 24,18,2 52,8,2 70,18,1 72,32,2 64,40,3 66,54,2 74,58,1 70,64,0 73,70,1 64,80,1 56,94,1 84,36,3 95,50,1 80,54,1 54,34,2|0-1 1-2 2-3 3-4 4-5 5-6 6-7 7-8 8-9 9-10 10-11 11-12 13-14 14-15 15-13',
   en: {
     title: 'Did Napoleon break the nose of the Sphinx?',

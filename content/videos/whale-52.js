@@ -1,5 +1,5 @@
 export default {
-  id: 't1XY6yxCaeM', slug: 'whale-52', code: 'whale', kind: 'short', topic: 'nature', date: '2026-11-28', dur: 61, year: 1989, place: [47.0, -135.0],
+  id: 't1XY6yxCaeM', slug: 'whale-52', code: 'whale', kind: 'short', topic: 'nature', cat: ['unexplained', 'earth'], state: 'active', date: '2026-11-28', dur: 61, year: 1989, place: [47.0, -135.0],
   shape: '4,50,1 13,37,1 34,30,2 60,36,1 78,46,0 88,34,1 98,30,2 93,44,0 98,58,1 86,54,0 64,64,1 38,68,1 14,63,1 18,50,3 40,68,0 48,84,1 54,66,0 22,18,1 30,10,1 40,6,0|0-1 1-2 2-3 3-4 4-5 5-6 6-7 7-8 8-9 9-10 10-11 11-12 12-0 14-15 15-16 17-18 18-19',
   en: {
     title: 'Is the loneliest whale really alone?',

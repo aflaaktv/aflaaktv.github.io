@@ -1,5 +1,5 @@
 export default {
-  id: 'OogqT3ilP_w', slug: 'hidden-rooms', code: 'rooms', kind: 'short', topic: 'egypt', date: '2026-12-05', dur: 55, year: 2022, place: [29.9792, 31.1342],
+  id: 'OogqT3ilP_w', slug: 'hidden-rooms', code: 'rooms', kind: 'short', topic: 'egypt', cat: ['claims', 'civilizations'], state: 'debunked', date: '2026-12-05', dur: 55, year: 2022, place: [29.9792, 31.1342],
   shape: '50,18,3 4,90,2 96,90,2 40,58,1 58,50,2 62,56,1 44,64,1 46,80,0 56,80,1 14,4,1 90,4,1 50,4,0|0-1 1-2 2-0 3-4 4-5 5-6 6-3 7-8 9-3 10-5',
   en: {
     title: 'The hidden rooms that were taken back',

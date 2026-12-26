@@ -1,5 +1,5 @@
 export default {
-  id: '773xpMCzNvw', slug: 'ocean-floor', code: 'ocean', kind: 'film', topic: 'nature', date: '2026-12-01', updated: '2026-12-25', dur: 1562, year: 2026, place: [11.35, 142.2],
+  id: '773xpMCzNvw', slug: 'ocean-floor', code: 'ocean', kind: 'film', topic: 'nature', cat: ['earth'], state: 'established', date: '2026-12-01', updated: '2026-12-25', dur: 1562, year: 2026, place: [11.35, 142.2],
   shape: '3,24,0 18,18,1 34,25,0 50,18,1 66,25,0 82,18,1 97,24,0 3,60,1 22,56,0 36,70,1 47,95,3 57,72,1 76,58,0 97,64,1 50,48,2 44,44,0 56,44,0|0-1 1-2 2-3 3-4 4-5 5-6 7-8 8-9 9-10 10-11 11-12 12-13 3-14 14-15 14-16 15-16',
   en: {
     title: 'What lies on the unmapped ocean floor?',

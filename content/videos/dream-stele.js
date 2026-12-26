@@ -1,5 +1,5 @@
 export default {
-  id: 'JX-hO_7ZUw4', slug: 'dream-stele', code: 'dream', kind: 'short', topic: 'egypt', date: '2026-12-15', dur: 44, year: -1401, place: [29.9751, 31.1379],
+  id: 'JX-hO_7ZUw4', slug: 'dream-stele', code: 'dream', kind: 'short', topic: 'egypt', cat: ['civilizations'], state: 'debated', date: '2026-12-15', dur: 44, year: -1401, place: [29.9751, 31.1379],
   shape: '22,94,2 22,34,1 32,16,1 50,8,3 68,16,1 78,34,1 78,94,2 50,30,3 38,30,0 62,30,0 50,18,0 50,42,0 34,58,1 66,58,1 34,70,0 66,70,0 34,82,0 66,82,0|0-1 1-2 2-3 3-4 4-5 5-6 6-0 8-7 7-9 10-7 7-11 12-13 14-15 16-17',
   en: {
     title: 'The prince who dreamed that the Sphinx spoke',

@@ -1,5 +1,5 @@
 export default {
-  slug: 'gunma-stone-tombs-haruna-pumice', date: '2026-12-25', event: '2026-12-22', rank: 3, topic: 'arch', year: 530, place: [36.52, 139.03],
+  slug: 'gunma-stone-tombs-haruna-pumice', date: '2026-12-25', event: '2026-12-22', rank: 3, topic: 'arch', cat: ['civilizations', 'earth'], state: 'strong', year: 530, place: [36.52, 139.03],
   pic: 'haruna',
   en: {
     title: 'A volcano sealed four stone tombs in Japan, with the funeral pots still on top',

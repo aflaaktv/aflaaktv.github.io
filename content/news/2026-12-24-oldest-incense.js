@@ -1,5 +1,5 @@
 export default {
-  slug: 'oldest-known-incense-arabia', films: ['merer-diary'], date: '2026-12-24', event: '2026-12-07', topic: 'arch', year: -4800, place: [27.5, 40.0],
+  slug: 'oldest-known-incense-arabia', films: ['merer-diary'], date: '2026-12-24', event: '2026-12-07', topic: 'arch', cat: ['civilizations', 'discoveries'], state: 'strong', year: -4800, place: [27.5, 40.0],
   shape: '4,84,1 96,84,1 88,66,1 12,66,1 30,66,0 30,50,2 70,50,2 70,66,0 50,58,3 46,40,1 54,30,1 46,20,1 54,8,2|0-1 1-2 2-3 3-0 4-5 5-6 6-7 8-9 9-10 10-11 11-12',
   en: {
     title: 'The oldest known incense was burned by herders in Arabia, about 6,800 years ago',

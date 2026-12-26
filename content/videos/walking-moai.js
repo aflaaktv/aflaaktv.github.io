@@ -1,5 +1,5 @@
 export default {
-  id: 'zzUPRb2DJzY', slug: 'walking-moai', code: 'moai', kind: 'short', topic: 'arch', date: '2026-12-23', dur: 55, year: 1400, place: [-27.1258, -109.2769],
+  id: 'zzUPRb2DJzY', slug: 'walking-moai', code: 'moai', kind: 'short', topic: 'arch', cat: ['engineering', 'civilizations'], state: 'strong', date: '2026-12-23', dur: 55, year: 1400, place: [-27.1258, -109.2769],
   shape: '34,8,2 64,8,1 68,28,1 78,42,2 70,46,0 72,56,1 66,60,0 70,68,1 60,72,1 66,94,2 26,94,2 32,70,0 26,46,1 30,30,1 48,32,3 4,40,1 97,30,1|0-1 1-2 2-3 3-4 4-5 5-6 6-7 7-8 8-9 9-10 10-11 11-12 12-13 13-0 13-14 14-2 13-15 2-16',
   en: {
     title: 'Did the statues of Easter Island walk?',

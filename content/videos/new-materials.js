@@ -1,5 +1,5 @@
 export default {
-  id: 'y0Gj_PoSL5Q', slug: 'new-materials', code: 'gnome', kind: 'short', topic: 'sci', date: '2026-11-29', dur: 35, year: 2023, place: null,
+  id: 'y0Gj_PoSL5Q', slug: 'new-materials', code: 'gnome', kind: 'short', topic: 'sci', cat: ['discoveries', 'engineering'], state: 'strong', date: '2026-11-29', dur: 35, year: 2023, place: null,
   shape: '10,24,1 10,50,2 10,76,1 38,12,1 38,37,2 38,62,1 38,88,1 66,24,1 66,50,3 66,76,1 93,50,3|0-3 0-4 0-5 1-3 1-4 1-5 1-6 2-4 2-5 2-6 3-7 3-8 4-7 4-8 4-9 5-7 5-8 5-9 6-8 6-9 7-10 8-10 9-10',
   en: {
     title: 'What does "2.2 million new materials" mean?',

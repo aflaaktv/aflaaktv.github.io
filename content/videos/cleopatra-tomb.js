@@ -1,5 +1,5 @@
 export default {
-  id: 'YJci4V0uOYI', slug: 'cleopatra-tomb', code: 'cleopatra', kind: 'film', topic: 'egypt', date: '2026-12-26', opens: '2026-12-26T12:00:00Z', written: '2026-12-25', dur: 1458, year: -30, place: [30.946, 29.519],
+  id: 'YJci4V0uOYI', slug: 'cleopatra-tomb', code: 'cleopatra', kind: 'film', topic: 'egypt', cat: ['civilizations', 'mysteries'], state: 'active', date: '2026-12-26', opens: '2026-12-26T12:00:00Z', written: '2026-12-25', dur: 1458, year: -30, place: [30.946, 29.519],
   shape: '16,88,1 48,93,1 82,87,2 64,77,0 36,75,1 45,61,1 27,43,1 34,22,1 50,11,2 66,22,1 73,43,1 57,61,1 50,24,3 50,42,0|0-1 1-2 2-3 3-4 4-5 5-6 6-7 7-8 8-9 9-10 10-11 11-3 8-12 12-13',
   en: {
     title: "Where is Cleopatra's tomb?",

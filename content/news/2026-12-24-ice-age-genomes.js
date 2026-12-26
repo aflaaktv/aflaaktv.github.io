@@ -1,5 +1,5 @@
 export default {
-  slug: 'ice-age-genomes-france', films: ['sphinx-age'], date: '2026-12-24', event: '2026-12-02', topic: 'arch', year: -21000, place: [44.49, 1.55],
+  slug: 'ice-age-genomes-france', films: ['sphinx-age'], date: '2026-12-24', event: '2026-12-02', topic: 'arch', cat: ['humans', 'discoveries'], state: 'strong', year: -21000, place: [44.49, 1.55],
   shape: '30,6,1 70,14,2 30,24,1 70,34,2 30,44,1 70,54,2 30,64,1 70,74,2 30,84,1 70,94,2 70,6,1 30,14,2 70,24,1 30,34,2 70,44,1 30,54,2 70,64,1 30,74,2 70,84,1 30,94,2|0-1 1-2 2-3 3-4 4-5 5-6 6-7 7-8 8-9 10-11 11-12 12-13 13-14 14-15 15-16 16-17 17-18 18-19 2-12 6-16 4-14',
   en: {
     title: 'A woman from Ice Age France had relatives as far away as Siberia',

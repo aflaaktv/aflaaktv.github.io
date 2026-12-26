@@ -1,5 +1,5 @@
 export default {
-  id: 'GDJ2RfBwQ7I', slug: 'timothy-dexter', code: 'dexter', kind: 'short', topic: 'hist', date: '2026-12-09', dur: 50, year: 1791, place: [42.8126, -70.8773],
+  id: 'GDJ2RfBwQ7I', slug: 'timothy-dexter', code: 'dexter', kind: 'short', topic: 'hist', cat: ['mysteries'], state: 'debated', date: '2026-12-09', dur: 50, year: 1791, place: [42.8126, -70.8773],
   shape: '6,68,2 94,68,2 78,88,1 24,88,1 50,68,1 50,6,3 82,58,1 52,58,0 20,54,1 48,54,0 58,12,1 58,20,0|0-1 1-2 2-3 3-0 4-5 5-6 6-7 5-8 8-9 5-10 10-11',
   en: {
     title: 'Timothy Dexter, the man who could not lose',

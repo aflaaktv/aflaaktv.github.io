@@ -1,5 +1,5 @@
 export default {
-  id: 'lpi2-QBCae8', slug: 'ai-materials', code: 'materials', kind: 'film', topic: 'sci', date: '2026-11-29', updated: '2026-12-25', dur: 902, year: 2023, place: [37.8765, -122.2506],
+  id: 'lpi2-QBCae8', slug: 'ai-materials', code: 'materials', kind: 'film', topic: 'sci', cat: ['engineering', 'discoveries'], state: 'active', date: '2026-11-29', updated: '2026-12-25', dur: 902, year: 2023, place: [37.8765, -122.2506],
   shape: '50,6,2 88,28,2 88,72,2 50,94,2 12,72,2 12,28,2 50,50,3 31,39,0 69,39,0 50,72,0|0-1 1-2 2-3 3-4 4-5 5-0 6-0 6-2 6-4 7-5 7-6 8-1 8-6 9-3 9-6',
   en: {
     title: 'AI predicted millions of materials. Can we make them?',

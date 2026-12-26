@@ -1,5 +1,5 @@
 export default {
-  id: 'tvra3wcPnXA', slug: 'king-tut', code: 'tut', kind: 'film', topic: 'egypt', date: '2026-12-19', updated: '2026-12-25', dur: 3360, year: -1323, place: [25.7402, 32.6014],
+  id: 'tvra3wcPnXA', slug: 'king-tut', code: 'tut', kind: 'film', topic: 'egypt', cat: ['civilizations', 'mysteries'], state: 'active', date: '2026-12-19', updated: '2026-12-25', dur: 3360, year: -1323, place: [25.7402, 32.6014],
   shape: '50,5,2 28,16,1 14,52,1 20,84,2 80,84,2 86,52,1 72,16,1 36,30,0 64,30,0 38,58,0 62,58,0 50,70,1 50,94,2 42,43,2 58,43,2 50,18,3|0-1 1-2 2-3 3-9 0-6 6-5 5-4 4-10 7-9 8-10 9-11 10-11 11-12 7-15 8-15 0-15 7-13 8-14',
   en: {
     title: "Tutankhamun's tomb: what is still unsolved",
