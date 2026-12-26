@@ -2,7 +2,11 @@
 // Who wrote a page and when. The dates come from the content files: `written` is the day the article went online, `updated` the day its text or sources were last checked and changed.
 import { date } from '../data/ui.js';
 import { art } from '../data/art.js';
-const { lang, written, updated } = Astro.props;
+import { atlas } from '../data/atlas.js';
+import { href } from '../data/langs.js';
+import State from './State.astro';
+const { lang, written, updated, x } = Astro.props;
 const { team, pub, rev } = art(lang);
 ---
 <p class="byline"><b>{team}</b><span>{pub} <time datetime={written}>{date(lang, written)}</time></span><span>{rev} <time datetime={updated}>{date(lang, updated)}</time></span></p>
+{x?.state && <p class="kinds"><State s={x.state} lang={lang} link />{x.cat.map((c) => <a href={href(lang, `encyclopedia/${c}/`)}>{atlas(lang).cats[c]}</a>)}</p>}

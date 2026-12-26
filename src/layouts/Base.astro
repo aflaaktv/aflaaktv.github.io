@@ -15,6 +15,7 @@ import { support } from '../data/support.js';
 import Photo from '../components/Photo.astro';
 import Letter from '../components/Letter.astro';
 import * as early from '../data/first.js';
+import { atlas } from '../data/atlas.js';
 import { foot } from '../data/foot.js';
 import { pageIn } from '../data/pages.js';
 import arHead from '@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2?url';
@@ -80,7 +81,7 @@ const canon = abs(lang, to);
   <main id="main"><slot /></main>
   <footer>
     <section class="scene"><Photo name="milky" alt="" /><div><p class="sign">{u.motto}</p><p class="sub">{u.proof}</p><p class="acts"><a class="btn go" href={subscribe}>{u.subscribe}</a></p></div></section>
-    <div class="fnav">{path !== 'letter/' && <Letter lang={lang} class="foot" head="h3" />}<nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{pages.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}{club && <a href={href(lang, 'community/')}>{club2}</a>}{club3.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}<a href={href(lang, 'write/')}>{write[lang].title}</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={href(support[lang] ? lang : 'en', 'support/')} hreflang={support[lang] ? lang : 'en'}>{(support[lang] ?? support.en).title}{!support[lang] && <small lang="en">EN</small>}</a><a href={`/rss-${lang}.xml`}>RSS</a></nav>
+    <div class="fnav">{path !== 'letter/' && <Letter lang={lang} class="foot" head="h3" />}<nav aria-label={u.about}><a href={href(lang, 'encyclopedia/')}>{atlas(lang).title}</a>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{pages.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}{club && <a href={href(lang, 'community/')}>{club2}</a>}{club3.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}<a href={href(lang, 'write/')}>{write[lang].title}</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={href(support[lang] ? lang : 'en', 'support/')} hreflang={support[lang] ? lang : 'en'}>{(support[lang] ?? support.en).title}{!support[lang] && <small lang="en">EN</small>}</a><a href={`/rss-${lang}.xml`}>RSS</a></nav>
     <nav class="flangs" aria-label={u.language}>{langs.map((l) => <a href={abs(alts.includes(l.code) ? l.code : l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</nav>
     </div>
   </footer>

@@ -11,13 +11,13 @@ import { credit } from '../../../data/pictures.js';
 import '../../../styles/atlas.css';
 export const getStaticPaths = () => langPaths().flatMap((p) => [undefined, ...used].map((cat) => ({ params: { ...p.params, cat }, props: { ...p.props, cat } })));
 const { lang, cat } = Astro.props;
-const u = ui[lang], A = atlas(lang), list = entries(lang, cat), title = cat ? A.cats[cat] : A.title, path = `encyclopedia/${cat ? `${cat}/` : ''}`, pic = cat ? list[0].pic : 'milky', states = usedStates.filter((s) => list.some((e) => e.state === s));
+const u = ui[lang], A = atlas(lang), list = entries(lang, cat), title = cat ? A.cats[cat] : A.title, path = `encyclopedia/${cat ? `${cat}/` : ''}`, pic = cat ? list[0].pic : 'lascaux', states = usedStates.filter((s) => list.some((e) => e.state === s));
 const crumbs = [[u.home, ''], [A.title, 'encyclopedia/'], ...(cat ? [[title, path]] : [])];
 const ld = [{ '@type': 'CollectionPage', name: title, url: abs(lang, path), inLanguage: lang, mainEntity: { '@type': 'ItemList', itemListElement: list.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(e.lang, e.path), name: e.title })) } }, { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, x], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: abs(lang, x) })) }];
 ---
 <Base lang={lang} path={path} title={title} desc={cat ? list.map((e) => e.title).join(' · ') : A.lead} ld={ld} noindex={!!cat && thin(cat)} image={`https://aflaak.tv/photo/og-${pic}.jpg`}>
   <header class="hero slim" style={`--c:${credit(pic).c}`}><div class="cam"><Photo name={pic} alt="" eager /></div><div class="say"><h1>{title}</h1><p class="acts" style="margin-top:22px"><button class="btn" data-lucky>{u.random}</button></p></div></header>
-  <section class="band atlas" style="padding-top:10px">
+  <section class="band atlas" style="padding-top:34px">
     {!cat && <p class="lede">{A.lead}</p>}
     <nav class="subjects" aria-label={A.subject}><a href={href(lang, 'encyclopedia/')} aria-current={cat ? undefined : 'page'}>{pages.evidence[lang].every} <small>{num(lang, entries(lang).length)}</small></a>{used.map((c) => <a href={href(lang, `encyclopedia/${c}/`)} aria-current={c === cat ? 'page' : undefined}>{A.cats[c]} <small>{num(lang, count(c))}</small></a>)}</nav>
     {states.length > 1 && <><h2 class="small">{A.state}</h2><div class="filter" role="group" aria-label={A.state} data-states><button data-s="" aria-pressed="true">{pages.evidence[lang].every}</button>{states.map((s) => <button data-s={s} aria-pressed="false"><State s={s} lang={lang} /></button>)}</div></>}
