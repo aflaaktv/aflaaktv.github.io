@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Mire szolgált az antikythérai szerkezet?
+D Egy bronz fogaskerekekkel teli doboz mintegy 2100 éve elsüllyedt egy hajóval. Az időt mutatókká alakította: a Hold, a fogyatkozások és a játékok éve.
+S Fogaskerekes égboltmodell volt, amelyet valószínűleg kézzel hajtottak, nagyjából a Kr. e. 2. századból vagy az 1. század elejéről.
+S A hátoldalát jól értjük: egy 19 éves naptár, egy fogyatkozásokat előre jelző ciklus és egy kis számlap a görög játékokhoz.
+S Az eleje a Napot és a Holdat mutatta, saját feliratai szerint pedig öt bolygót is. A bolygókat mozgató kerekek elvesztek.
+S Készítője ismeretlen. A naptár Északnyugat-Görögországra utal, az egyik játék pedig Rodoszra.
+S Vitatott, milyen jól járt. Egy 2025-ös szimuláció szerint a korrodált fémen mért foghibák miatt beszorult volna.
+K 82 töredék maradt fenn, a gép körülbelül harmada, 30 bronz fogaskerékkel.
+K A hátsó számlapok 235 hónapot követnek 19 év alatt, valamint a fogyatkozások 223 hónapos ciklusát.
+K Egy résben mozgó csap gyorsította és lassította a Hold mutatóját, ahogy az igazi Hold teszi.
+K Kr. e. 60 körül süllyedt el egy hajóval, tíz év eltéréssel bármelyik irányban.
+U Ki tervezte, melyik műhelyben és kinek.
+U Hogyan mozogtak az elülső oldal bolygói. Több modell létezik, és egyik sem bizonyítható.
+U Milyen pontosan járt új korában.
+U Volt-e sok hasonló. Másodikat sosem találtak.
+===
+1901-ben búvárok szobrokat hoztak fel egy ókori hajóroncsból a kis görög sziget, Antikythéra közelében. Korrodált bronzrögök is felkerültek, és az athéni múzeumban senki sem tudta, mik azok. 1902 májusában egy látogató, Spyridon Stais volt miniszter fogaskerekeket és írást vett észre rajtuk [jones].
+
+Több mint egy évszázad munkája tette ezeket a rögöket a legbonyolultabb géppé, amelyet az ókori világból ismerünk. A csapat, amely a kerekeit leolvasta, „műszakilag összetettebbnek” nevezi „minden ismert eszköznél legalább egy évezredig azután” [decoding].
+
+## Ami megmaradt belőle
+
+A gép ma 82 darabban van. Az eredetinek csak körülbelül a harmada maradt fenn, 30 fogaskerékkel. A legnagyobb darab 27-et tartalmaz közülük [model]. Egykor egy fakeretes dobozban ült, amely nagyjából 32-szer 19-szer 10 centiméteres volt, akkora, mint egy vastag könyv, és valószínűleg kézzel forgatták [decoding].
+
+A darabokat senki sem szedheti szét, ezért a kutatók átnéztek rajtuk. 2005-ben egy csapat sok szögből röntgennel vizsgálta őket, és változó fényben fényképezte a felszínüket. Olvashatóvá váltak a fém belsejében rejlő betűk, és láthatóvá a kerekek fogai is [decoding] [model]. A következők nagy része ezekből a felvételekből származik.
+
+## A hátoldal: hónapok és fogyatkozások
+
+A hátoldal nagy felső számlapja öt menetes spirál, 235 hónapra osztva. Ez szinte pontosan 19 év, az az idő, amely után a Hold ugyanazon fázisa ugyanarra a napra tér vissza [decoding]. A tizenkét hónap nevét 2008-ban olvasták el. Egy korinthoszi típusú naptárhoz tartoznak [games].
+
+Az alsó számlap négy menetes spirál, 223 hónappal. A fogyatkozások ilyen hosszúságú mintát követnek: 223 hónap után visszatér egy hasonló. A számlapon kis jelek mutatják azokat a hónapokat, amelyekben nap- vagy holdfogyatkozás lehetséges volt [decoding].
+
+A mellettük lévő kis számlap mindenkit meglepett. Eleinte úgy gondolták, 76 éves ciklust követ. 2008-ban kiderült, hogy négyet számol, körülötte pedig a nagy sportjátékok nevei állnak, köztük Olympiáé [games]. A gép tehát nem csak a csillagászatot szolgálta. Összekötötte az eget azzal a naptárral, amely szerint az emberek éltek.
+
+## Egy Hold, amely sebességet vált
+
+A Hold nem egyenletesen halad át az égen. Pályája egyik részén kicsit gyorsabban fut, a másikon lassabban. A készítő ezt beépítette. Az egyik keréken kis csap van, amely a szomszédos kerékbe vágott résben csúszik. Mivel a kettőnek nem közös a középpontja, a második hol előreszalad, hol lemarad [decoding].
+
+Hipparkhosz görög csillagász nagyjából Kr. e. 146 és 128 között foglalkozott ezzel a mozgással [decoding]. A gép fémbe önti a gondolatot.
+
+## Az elülső oldal: Nap, Hold és bolygók
+
+Elöl volt egy gyűrű az állatövnek és egy a naptárnak. A naptárgyűrű eltört, és az apró lyukak sorának csak egy része maradt meg. 2024-ben két glasgow-i kutató a gravitációs hullámok kereséséből kölcsönzött statisztikával becsülte meg a lyukak számát. A válasz 354 vagy 355 volt, egy holdév napjai. A sokáig feltételezett 365 lyukú gyűrű nem illik rá [ring].
+
+A feliratok a bolygókról is szólnak. Hosszú periódusokat adnak meg hozzájuk: a 462-es szám a Vénuszról szóló részben áll, a 442-es a Szaturnuszról szólóban [model]. 2021-ben egy londoni csapat ezekkel a számokkal tervezett elülső oldalt a görögök által ismert mind az öt bolygóval. Tagjai világosan megmondják, hol ér véget a tudás: annyi minden hiányzik, hogy „nem állíthatjuk, hogy a modellünk az eredeti másolata” [model].
+
+## Mikor és hol
+
+A hajó a kerámiák és a pénzérmék alapján Kr. e. 60 körül süllyedt el, tíz év eltéréssel bármelyik irányban [epoch]. A gép ennél régebbi, de hogy mennyivel, az vitatott. A 2006-os csapat a betűit Kr. e. 150 és 100 közé tette [decoding]. Más szakértők óvatosabban olvassák ugyanazokat a betűket, és hosszabb időt engednek meg, a Kr. e. 3. század végétől az 1. századig [jones].
+
+Van még egy nyom. A fogyatkozások számlapját olyan ciklusra számították ki, amely Kr. e. 205 májusában kezdődött [epoch]. Ez a számítás kiindulópontja, nem pedig a gép készítésének éve. Egy tervező még röviddel a hajó elsüllyedése előtt is használhatta [epoch].
+
+A hellyel sem könnyebb. A hónapok korinthoszi gyarmatokra utalnak. 2008-ban Szürakuszai, Arkhimédész városa volt a két jelölt egyike [games]. Egy 2017-es tanulmány ellene érvelt, és az északnyugat-görögországi Épeirosz mellett. Ugyanez a tanulmány egy rodoszi helyi ünnep nevét olvasta ki a játékok közül, és azt vetette fel, hogy a gépet azon a szigeten építették egy épeiroszi megrendelőnek [iversen]. Ez két szóra épülő érv, és jó érv, de a műhelyt senki sem találta meg.
+
+## Működött?
+
+A korrodált fémen mérve a kerekek fogai egyenetlenek. 2011-ben egy ezekre a mérésekre épülő szimuláció szerint a naptármutató átlagosan körülbelül két napot tévedett volna, a fogyatkozásmutató pedig körülbelül ötöt. Olykor egy fogyatkozás rossz hónapra eshetett [edmunds]. A szerző azt gyanítja, hogy az eszköz inkább bemutatásra készült, mint pontos számításra [edmunds].
+
+2025-ben két argentínai kutató továbbment. A mértekkel azonos nagyságú hibákkal a szimulált kerekeik beszorultak vagy elváltak egymástól. Vagy a gép sosem járt rendesen, vagy a valódi hibák kisebbek voltak annál, amit ma, kétezer tengerben töltött év után mérünk. Maguk a szerzők is óvatosságra intenek, mert az eredmény olyan értékektől függ, amelyeket senki sem ellenőrizhet [teeth].
+
+## Ez volt az egyetlen?
+
+Valószínűleg nem. Több ókori szerző említ gömböket, amelyek úgy mozogtak, mint az ég, és legalább négyen egymástól függetlenül teszik ezt [edmunds]. Cicero egy Arkhimédész készítette gömböt ír le, amely a Napot, a Holdat és az öt bolygót mutatta, mindegyiket a maga sebességével, és azt mondja, hogy Szürakuszaiból vitték el, amikor a rómaiak Kr. e. 212-ben bevették a várost [cicero]. A leírását nem ellenőrizhetjük, és ilyen gömb nem maradt fenn. De egy ennyire átgondolt gépet nehéz első próbálkozásnak elképzelni.
+
+Ami utána jött, abból kevés van. A következő általunk ismert fogaskerekes műszer egy bizánci napóra Kr. u. 520 körülről. A bolygókat mutató nagy csillagászati órák a 14. században jelennek meg Európában [edmunds]. Ha volt több hasonló, talán beolvasztották őket, hiszen a bronz mindig újra felhasználható. Az antikythérai szerkezet azért jutott el hozzánk, mert a hajója sosem érkezett meg.

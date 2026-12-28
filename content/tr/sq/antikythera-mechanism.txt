@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Për çfarë shërbente mekanizmi i Antikiterës?
+D Një kuti me rrota të dhëmbëzuara prej bronzi u mbyt me një anije rreth 2100 vjet më parë. Ajo e kthente kohën në akrepa: Hëna, eklipset dhe viti i Lojërave.
+S Ishte një model i qiellit me rrota të dhëmbëzuara, që me gjasë lëvizej me dorë, afërsisht nga shekulli II ose fillimi i shekullit I p.e.s.
+S Pjesa e pasme kuptohet mirë: një kalendar 19-vjeçar, një cikël që parashikon eklipset dhe një fushë e vogël për lojërat greke.
+S Pjesa e përparme tregonte Diellin dhe Hënën dhe, sipas mbishkrimeve të veta, pesë planetë. Rrotat që lëviznin planetët kanë humbur.
+S Nuk dihet kush e bëri. Kalendari drejton nga Greqia veriperëndimore, dhe një nga lojërat e tij drejton nga Rodosi.
+S Diskutohet sa mirë punonte. Një simulim i vitit 2025 gjeti se gabimet e dhëmbëve të matura në metalin e gërryer do ta kishin bllokuar.
+K Kanë mbetur 82 copa, rreth një e treta e makinës, me 30 rrota të dhëmbëzuara prej bronzi.
+K Fushat e pasme ndjekin 235 muaj në 19 vjet dhe ciklin e eklipseve prej 223 muajsh.
+K Një kunj që lëvizte në një të çarë bënte që akrepi i Hënës të shpejtonte e të ngadalësonte, siç bën Hëna e vërtetë.
+K U mbyt me një anije rreth vitit 60 p.e.s., dhjetë vjet më herët ose më vonë.
+U Kush e projektoi, në cilën punishte dhe për kë.
+U Si lëviznin planetët e pjesës së përparme. Ka disa modele, dhe asnjë nuk mund të provohet.
+U Sa saktë punonte kur ishte i ri.
+U Nëse kishte shumë si ai. Një i dytë nuk është gjetur kurrë.
+===
+Në vitin 1901 disa zhytës po nxirrnin statuja nga një anije e lashtë e mbytur pranë ishullit të vogël grek të Antikiterës. Dolën edhe copa bronzi të gërryer, dhe askush në muzeun e Athinës nuk e dinte ç’ishin. Në maj 1902 një vizitor, ish-ministri Spyridon Stais, vuri re në to rrota të dhëmbëzuara dhe shkrim [jones].
+
+Më shumë se një shekull punë i ka kthyer ato copa në makinën më të ndërlikuar që kemi nga bota e lashtë. Ekipi që lexoi rrotat e saj e quan “teknikisht më të ndërlikuar se çdo pajisje e njohur për të paktën një mijëvjeçar më pas” [decoding].
+
+## Çfarë ka mbetur prej tij
+
+Makina sot është në 82 copa. Ka shpëtuar vetëm rreth një e treta e origjinalit, me 30 rrota të dhëmbëzuara. Copa më e madhe mban 27 prej tyre [model]. Ajo rrinte në një kuti me kornizë druri, rreth 32 me 19 me 10 centimetra, afërsisht sa një libër i trashë, dhe me gjasë rrotullohej me dorë [decoding].
+
+Askush nuk mund t’i çmontojë copat, ndaj studiuesit panë përmes tyre. Në vitin 2005 një ekip i skanoi me rreze X nga shumë kënde dhe i fotografoi sipërfaqet nën dritë të ndryshueshme. Shkronja që kishin qenë të fshehura brenda metalit u bënë të lexueshme, po ashtu edhe dhëmbët e rrotave [decoding] [model]. Pjesa më e madhe e asaj që vijon vjen nga ato pamje.
+
+## Pjesa e pasme: muajt dhe eklipset
+
+Fusha e madhe e sipërme prapa është një spirale me pesë rrotullime, e ndarë në 235 muaj. Janë pothuajse saktësisht 19 vjet, koha pas së cilës e njëjta fazë e Hënës kthehet në të njëjtën datë [decoding]. Emrat e dymbëdhjetë muajve u lexuan në vitin 2008. Ata i përkasin një kalendari të tipit korintik [games].
+
+Fusha e poshtme është një spirale me katër rrotullime dhe 223 muaj. Eklipset ndjekin një model me atë gjatësi: pas 223 muajsh kthehet një i ngjashëm. Shenja të vogla në fushë tregojnë muajt kur ishte i mundur një eklips i Diellit ose i Hënës [decoding].
+
+Një fushë e vogël pranë tyre i habiti të gjithë. Në fillim mendohej se ndiqte një cikël 76-vjeçar. Në vitin 2008 doli se numëron katër, me emrat e lojërave të mëdha atletike të shkruar përreth, mes tyre Olimpia [games]. Pra makina nuk i shërbente vetëm astronomisë. Ajo e lidhte qiellin me kalendarin sipas të cilit jetonin njerëzit.
+
+## Një Hënë që ndryshon shpejtësi
+
+Hëna nuk e përshkon qiellin me ritëm të njëtrajtshëm. Ajo ecën pak më shpejt në një pjesë të orbitës dhe më ngadalë në një tjetër. Ndërtuesi e futi këtë në makinë. Një rrotë mban një kunj të vogël, që rrëshqet në një të çarë të prerë në rrotën ngjitur. Meqë të dyja nuk kanë të njëjtën qendër, e dyta herë del përpara, herë mbetet pas [decoding].
+
+Astronomi grek Hipark e studioi këtë lëvizje afërsisht mes viteve 146 dhe 128 p.e.s. [decoding]. Makina e kthen idenë në metal.
+
+## Pjesa e përparme: Dielli, Hëna dhe planetët
+
+Përpara kishte një unazë për zodiakun dhe një unazë për kalendarin. Unaza e kalendarit është e thyer, dhe nga radha e vrimave të saj të vockla ka mbetur vetëm një pjesë. Në vitin 2024 dy studiues në Glasgow përdorën statistikë të huazuar nga kërkimi i valëve gravitacionale për të vlerësuar sa vrima kishte. Përgjigjja ishte 354 ose 355, ditët e një viti hënor. Një unazë me 365 vrima, siç u mendua gjatë, nuk përshtatet [ring].
+
+Mbishkrimet flasin edhe për planetët. Ato përmendin për ta periudha të gjata: numri 462 qëndron në pjesën për Venusin, dhe 442 në pjesën për Saturnin [model]. Në vitin 2021 një ekip në Londër i përdori këta numra për të projektuar një pjesë të përparme me të pesë planetët që njihnin grekët. Anëtarët e tij e thonë qartë ku mbaron dija: mungon aq shumë sa “nuk mund të pretendojmë se modeli ynë është kopje e origjinalit” [model].
+
+## Kur dhe ku
+
+Anija u mbyt rreth vitit 60 p.e.s., dhjetë vjet më herët ose më vonë, duke gjykuar nga qeramika dhe monedhat [epoch]. Makina është më e vjetër, por sa, diskutohet. Ekipi i vitit 2006 e vendosi shkrimin e saj mes viteve 150 dhe 100 p.e.s. [decoding]. Specialistë të tjerë i lexojnë të njëjtat shkronja me më shumë kujdes dhe pranojnë një hark më të gjatë, nga fundi i shekullit III p.e.s. deri në të parin [jones].
+
+Ka edhe një gjurmë tjetër. Fusha e eklipseve u llogarit për një cikël që nisi në maj 205 p.e.s. [epoch]. Ajo është pika e nisjes së llogaritjes, dhe jo viti kur u bë makina. Një projektues mund ta kishte përdorur ende pak para se të mbytej anija [epoch].
+
+Vendi nuk është më i lehtë. Muajt drejtojnë nga kolonitë e Korintit. Në vitin 2008 Sirakuza, qyteti i Arkimedit, ishte një nga dy kandidatët [games]. Një studim i vitit 2017 argumentoi kundër saj dhe në favor të Epirit, në Greqinë veriperëndimore. I njëjti studim lexoi mes lojërave emrin e një feste vendore të Rodosit dhe sugjeroi se makina u ndërtua në atë ishull për një klient nga Epiri [iversen]. Është një argument nga dy fjalë, dhe i mirë, por punishten nuk e ka gjetur askush.
+
+## A punonte?
+
+Të matur në metalin e gërryer, dhëmbët e rrotave janë të pabarabartë. Në vitin 2011 një simulim i bazuar në ato matje gjeti se akrepi i kalendarit do të gabonte mesatarisht rreth dy ditë, dhe ai i eklipseve rreth pesë. Në disa çaste një eklips mund të binte në muajin e gabuar [edmunds]. Autori i tij dyshon se pajisja u bë më shumë për të treguar sesa për llogaritje të sakta [edmunds].
+
+Në vitin 2025 dy studiues në Argjentinë shkuan më tej. Me gabime aq të mëdha sa ato të matura, rrotat e tyre të simuluara bllokoheshin ose shkëputeshin. Ose makina nuk punoi kurrë si duhet, ose gabimet e vërteta ishin më të vogla se ato që matim sot, pas dy mijë vjetësh në det. Vetë autorët kërkojnë kujdes, sepse rezultati varet nga vlera që askush nuk mund t’i kontrollojë [teeth].
+
+## Ishte i vetmi?
+
+Me gjasë jo. Disa shkrimtarë të lashtë përmendin sfera që lëviznin si qielli, dhe të paktën katër prej tyre e bëjnë këtë pavarësisht nga njëri-tjetri [edmunds]. Ciceroni përshkruan një sferë të bërë nga Arkimedi që tregonte Diellin, Hënën dhe pesë planetët, secilin me shpejtësinë e vet, dhe thotë se u mor nga Sirakuza kur romakët e pushtuan qytetin në vitin 212 p.e.s. [cicero]. Përshkrimin e tij nuk mund ta kontrollojmë, dhe asnjë sferë e tillë nuk ka shpëtuar. Por një makinë kaq e menduar mirë vështirë të përfytyrohet si provë e parë.
+
+Ajo që erdhi më pas është e paktë. Instrumenti tjetër me rrota të dhëmbëzuara që njohim është një orë diellore bizantine e rreth vitit 520 e.s. Orë të mëdha astronomike që tregonin planetët shfaqen në Evropë në shekullin XIV [edmunds]. Nëse kishte të tjera si ai, ndoshta u shkrinë, sepse bronzi mund të përdoret gjithmonë sërish. Mekanizmi i Antikiterës arriti te ne sepse anija e tij nuk mbërriti kurrë.

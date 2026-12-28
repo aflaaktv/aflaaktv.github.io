@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Antikythera düzeneği ne işe yarıyordu?
+D Bronz dişlilerle dolu bir kutu yaklaşık 2.100 yıl önce bir gemiyle battı. Zamanı ibrelere çeviriyordu: Ay, tutulmalar ve oyunların yılı.
+S Muhtemelen elle çalıştırılan, dişli çarklı bir gökyüzü modeliydi ve yaklaşık olarak MÖ 2. yüzyıldan ya da 1. yüzyılın başından kalmaydı.
+S Arka yüzü iyi anlaşılıyor: 19 yıllık bir takvim, tutulmaları öngören bir döngü ve Yunan oyunları için küçük bir kadran.
+S Ön yüzü Güneş’i ve Ay’ı, kendi yazıtlarına göre de beş gezegeni gösteriyordu. Gezegenleri döndüren dişliler kayıp.
+S Kimin yaptığı bilinmiyor. Takvim Yunanistan’ın kuzeybatısına, oyunlardan biri de Rodos’a işaret ediyor.
+S Ne kadar iyi çalıştığı tartışmalı. 2025 tarihli bir simülasyon, aşınmış metalde ölçülen diş hatalarının onu kilitleyeceğini buldu.
+K Geriye 82 parça kaldı. Bu, makinenin yaklaşık üçte biri ve içinde 30 bronz dişli var.
+K Arka kadranlar 19 yılda 235 ayı ve 223 aylık tutulma döngüsünü izliyor.
+K Bir yarıkta hareket eden pim, Ay ibresini gerçek Ay gibi hızlandırıp yavaşlatıyordu.
+K MÖ 60 dolaylarında, on yıl önce ya da sonra, bir gemiyle battı.
+U Kimin, hangi atölyede ve kimin için tasarladığı.
+U Ön yüzdeki gezegenlerin nasıl döndürüldüğü. Birkaç model var ve hiçbiri kanıtlanamıyor.
+U Yeniyken ne kadar doğru çalıştığı.
+U Benzerlerinin çok olup olmadığı. İkincisi hiç bulunmadı.
+===
+1901’de dalgıçlar küçük Yunan adası Antikythera açıklarındaki antik bir batıktan heykeller çıkarıyordu. Aşınmış bronz topakları da yüzeye çıktı ve Atina’daki müzede kimse bunların ne olduğunu bilmiyordu. Mayıs 1902’de bir ziyaretçi, eski bakan Spyridon Stais, üzerlerinde dişli çarklar ve yazı fark etti [jones].
+
+Bir yüzyılı aşan çalışma, o topakları antik dünyadan elimizde kalan en karmaşık makineye dönüştürdü. Dişlilerini okuyan ekip onu “sonraki en az bin yıl boyunca bilinen her aygıttan teknik olarak daha karmaşık” diye niteliyor [decoding].
+
+## Ondan geriye kalan
+
+Makine bugün 82 parça halinde. Aslının yalnızca yaklaşık üçte biri, 30 dişliyle birlikte günümüze ulaştı. En büyük parçada bunların 27’si var [model]. Bir zamanlar yaklaşık 32’ye 19’a 10 santimetrelik, ahşap çerçeveli, kabaca kalın bir kitap boyunda bir kutunun içindeydi ve muhtemelen elle çevriliyordu [decoding].
+
+Parçaları kimse sökemez, bu yüzden araştırmacılar içlerinden baktı. 2005’te bir ekip onları birçok açıdan X ışınlarıyla taradı ve yüzeylerini değişen ışık altında fotoğrafladı. Metalin içinde gizli kalmış harfler okunur hale geldi, çarkların dişleri de öyle [decoding] [model]. Aşağıdakilerin çoğu o görüntülerden geliyor.
+
+## Arka yüz: aylar ve tutulmalar
+
+Arkadaki büyük üst kadran, 235 aya bölünmüş beş turlu bir sarmal. Bu neredeyse tam 19 yıl eder. Ay’ın aynı evresi bu süreden sonra aynı tarihe döner [decoding]. On iki ayın adları 2008’de okundu. Korint tipi bir takvime aitler [games].
+
+Alt kadran, 223 aylık dört turlu bir sarmal. Tutulmalar bu uzunlukta bir düzen izler: 223 ay sonra benzeri geri gelir. Kadrandaki küçük işaretler, Güneş ya da Ay tutulmasının mümkün olduğu ayları gösteriyor [decoding].
+
+Yanlarındaki küçük bir kadran herkesi şaşırttı. Önce 76 yıllık bir döngüyü izlediği sanılıyordu. 2008’de dört yılı saydığı ortaya çıktı. Çevresinde büyük atletizm oyunlarının adları yazılı, Olympia da bunların arasında [games]. Demek ki makine yalnızca gökbilime hizmet etmiyordu. Gökyüzünü insanların yaşadığı takvime bağlıyordu.
+
+## Hız değiştiren bir Ay
+
+Ay gökyüzünü sabit bir hızla geçmez. Yörüngesinin bir bölümünde biraz daha hızlı, başka bir bölümünde daha yavaş gider. Yapan kişi bunu makineye kattı. Bir dişli küçük bir pim taşır ve bu pim yanındaki dişliye açılmış bir yarıkta kayar. İkisinin merkezi aynı olmadığı için ikincisi kâh öne geçer kâh geride kalır [decoding].
+
+Yunan gökbilimci Hipparkhos bu hareket üzerinde yaklaşık MÖ 146 ile 128 arasında çalıştı [decoding]. Makine bu düşünceyi metale döküyor.
+
+## Ön yüz: Güneş, Ay ve gezegenler
+
+Önde zodyak için bir halka, takvim için bir halka vardı. Takvim halkası kırık ve minicik deliklerinin sırasından yalnızca bir bölüm kalmış. 2024’te Glasgow’da iki araştırmacı, kütleçekim dalgalarının aranmasından ödünç alınan istatistiklerle kaç delik olduğunu tahmin etti. Yanıt 354 ya da 355’ti, yani bir ay yılının günleri. Uzun süre varsayılan 365 delikli halka uymuyor [ring].
+
+Yazıtlar gezegenlerden de söz ediyor. Onlar için uzun dönemler veriyorlar: 462 sayısı Venüs’le ilgili bölümde, 442 ise Satürn’le ilgili bölümde duruyor [model]. 2021’de Londra’da bir ekip bu sayılarla, Yunanların bildiği beş gezegenin hepsini taşıyan bir ön yüz tasarladı. Üyeleri bilginin nerede bittiğini açıkça söylüyor: o kadar çok şey eksik ki “modelimizin aslının bir kopyası olduğunu ileri süremeyiz” [model].
+
+## Ne zaman ve nerede
+
+Gemi, çanak çömleğine ve sikkelerine bakılırsa MÖ 60 dolaylarında, on yıl önce ya da sonra battı [epoch]. Makine bundan eski, ama ne kadar eski olduğu tartışmalı. 2006’daki ekip yazısını MÖ 150 ile 100 arasına koydu [decoding]. Başka uzmanlar aynı harfleri daha temkinli okuyor ve MÖ 3. yüzyılın sonundan 1. yüzyıla uzanan daha geniş bir aralığa izin veriyor [jones].
+
+Bir ipucu daha var. Tutulma kadranı, MÖ 205’in mayıs ayında başlayan bir döngü için hesaplanmıştı [epoch]. Bu, hesabın başlangıç noktasıdır, makinenin yapıldığı yıl değil. Bir tasarımcı onu gemi batmadan kısa süre önce hâlâ kullanmış olabilir [epoch].
+
+Yer sorusu da kolay değil. Aylar Korint kolonilerine işaret ediyor. 2008’de Arkhimedes’in kenti Siraküza iki adaydan biriydi [games]. 2017 tarihli bir çalışma buna karşı çıktı ve Yunanistan’ın kuzeybatısındaki Epir’i savundu. Aynı çalışma oyunların arasında Rodos’taki yerel bir şenliğin adını okudu ve makinenin o adada Epirli bir müşteri için yapıldığını öne sürdü [iversen]. Bu, iki sözcüğe dayanan bir sav, hem de iyi bir sav, ama atölyeyi kimse bulamadı.
+
+## Çalışıyor muydu?
+
+Aşınmış metalde ölçüldüğünde çarkların dişleri düzensiz. 2011’de bu ölçümlere dayanan bir simülasyon, takvim ibresinin ortalama iki gün kadar, tutulma ibresinin ise beş gün kadar şaşacağını buldu. Kimi anlarda bir tutulma yanlış aya düşebiliyordu [edmunds]. Yazarı, aygıtın kesin hesaptan çok gösterim için yapıldığından şüpheleniyor [edmunds].
+
+2025’te Arjantin’deki iki araştırmacı daha ileri gitti. Ölçülenler kadar büyük hatalarla, simülasyondaki dişliler kilitleniyor ya da birbirinden ayrılıyordu. Ya makine hiçbir zaman doğru dürüst çalışmadı ya da gerçek hatalar, denizde geçen iki bin yıldan sonra bugün ölçtüklerimizden küçüktü. Yazarların kendileri de temkin istiyor, çünkü sonuç kimsenin denetleyemeyeceği değerlere bağlı [teeth].
+
+## Tek miydi?
+
+Muhtemelen hayır. Birkaç antik yazar gökyüzü gibi hareket eden kürelerden söz ediyor ve en az dördü bunu birbirinden bağımsız olarak yapıyor [edmunds]. Cicero, Arkhimedes’in yaptığı ve Güneş’i, Ay’ı ve beş gezegeni, her birini kendi hızıyla gösteren bir küreyi anlatıyor ve Romalılar MÖ 212’de kenti alınca Siraküza’dan götürüldüğünü söylüyor [cicero]. Anlattıklarını denetleyemeyiz ve böyle bir küre günümüze ulaşmadı. Ama bu kadar iyi düşünülmüş bir makineyi ilk deneme olarak hayal etmek zor.
+
+Ondan sonra gelen azdır. Bildiğimiz bir sonraki dişli alet, yaklaşık MS 520’den bir Bizans güneş saati. Gezegenleri gösteren büyük astronomik saatler Avrupa’da 14. yüzyılda ortaya çıkıyor [edmunds]. Benzerleri varsa eritilmiş olabilirler, çünkü bronz her zaman yeniden kullanılabilir. Antikythera düzeneği bize ulaştı, çünkü gemisi yerine hiç varamadı.
