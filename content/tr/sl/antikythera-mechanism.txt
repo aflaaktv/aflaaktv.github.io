@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Čemu je služil mehanizem z Antikitere?
+D Škatla bronastih zobnikov je pred približno 2100 leti potonila z ladjo. Čas je spreminjala v kazalce: Luno, mrke in leto iger.
+S Bil je model neba z zobniki, ki so ga verjetno poganjali ročno, približno iz 2. ali začetka 1. stoletja pr. n. št.
+S Njegova zadnja stran je dobro razumljena: koledar za 19 let, cikel, ki napoveduje mrke, in majhna številčnica za grške igre.
+S Sprednja stran je kazala Sonce in Luno ter, po lastnih napisih, pet planetov. Zobniki, ki so premikali planete, so izgubljeni.
+S Kdo ga je izdelal, ni znano. Koledar kaže na severozahodno Grčijo, ene od iger pa na Rodos.
+S O tem, kako dobro je deloval, se razpravlja. Simulacija iz leta 2025 je ugotovila, da bi ga napake zob, izmerjene v korodirani kovini, zagozdile.
+K Ohranjenih je 82 kosov, približno tretjina stroja, s 30 bronastimi zobniki.
+K Zadnji številčnici sledita 235 mesecem v 19 letih in 223-mesečnemu ciklu mrkov.
+K Zatič, ki se je premikal v reži, je kazalec Lune pospeševal in upočasnjeval, kakor to počne prava Luna.
+K Z ladjo je potonil okoli leta 60 pr. n. št., deset let gor ali dol.
+U Kdo ga je zasnoval, v kateri delavnici in za koga.
+U Kako so se gibali planeti na sprednji strani. Obstaja več modelov in nobenega ni mogoče dokazati.
+U Kako natančno je deloval, ko je bil nov.
+U Ali jih je bilo veliko. Drugega niso nikoli našli.
+===
+Leta 1901 so potapljači ob majhnem grškem otoku Antikitera iz antične razbitine dvigovali kipe. Na površje so prišle tudi grude korodiranega brona in nihče v atenskem muzeju ni vedel, kaj so. Maja 1902 je obiskovalec, nekdanji minister Spyridon Stais, na njih opazil zobnike in pisavo [jones].
+
+Več kot stoletje dela je iz teh grud naredilo najbolj zapleten stroj, kar jih imamo iz antičnega sveta. Skupina, ki je prebrala njegove zobnike, ga imenuje »tehnično bolj zapleten od katere koli znane naprave vsaj še tisočletje zatem« [decoding].
+
+## Kaj je od njega ostalo
+
+Stroj je danes v 82 kosih. Ohranila se je le približno tretjina izvirnika s 30 zobniki. Največji kos jih vsebuje 27 [model]. Bil je v ohišju z lesenim okvirom, velikem približno 32 krat 19 krat 10 centimetrov, torej kot debela knjiga, in verjetno so ga vrteli ročno [decoding].
+
+Kosov nihče ne more razstaviti, zato so raziskovalci pogledali skoznje. Leta 2005 jih je skupina presvetlila z rentgenskimi žarki z mnogih kotov in fotografirala njihove površine v spreminjajoči se svetlobi. Črke, skrite v notranjosti kovine, so postale berljive, prav tako zobje koles [decoding] [model]. Velik del tega, kar sledi, izvira iz teh posnetkov.
+
+## Zadnja stran: meseci in mrki
+
+Velika zgornja številčnica na zadnji strani je spirala s petimi zavoji, razdeljena na 235 mesecev. To je skoraj natanko 19 let, obdobje, po katerem se ista Lunina mena vrne na isti datum [decoding]. Imena dvanajstih mesecev so prebrali leta 2008. Pripadajo koledarju korintskega tipa [games].
+
+Spodnja številčnica je spirala s štirimi zavoji in 223 meseci. Mrki sledijo vzorcu te dolžine: po 223 mesecih se vrne podoben. Majhna znamenja na številčnici označujejo mesece, v katerih je bil mogoč Sončev ali Lunin mrk [decoding].
+
+Majhna številčnica ob njiju je presenetila vse. Sprva so mislili, da sledi ciklu 76 let. Leta 2008 se je izkazalo, da šteje štiri, okoli nje pa so zapisana imena velikih atletskih iger, med njimi Olimpije [games]. Stroj torej ni služil le astronomiji. Nebo je povezoval s koledarjem, po katerem so ljudje živeli.
+
+## Luna, ki spreminja hitrost
+
+Luna ne potuje čez nebo enakomerno. V enem delu tira teče nekoliko hitreje, v drugem počasneje. Izdelovalec je to vgradil. En zobnik nosi majhen zatič, ki drsi v reži, izrezani v sosednjem zobniku. Ker zobnika nimata istega središča, drugi zdaj prehiteva, zdaj zaostaja [decoding].
+
+Grški astronom Hiparh se je s tem gibanjem ukvarjal približno med letoma 146 in 128 pr. n. št. [decoding]. Stroj to zamisel prelije v kovino.
+
+## Sprednja stran: Sonce, Luna in planeti
+
+Spredaj sta bila obroč za živalski krog in obroč za koledar. Koledarski obroč je zlomljen in od njegove vrste drobnih luknjic je ostal le del. Leta 2024 sta raziskovalca v Glasgowu uporabila statistiko, izposojeno iz iskanja gravitacijskih valov, da bi ocenila število luknjic. Odgovor je bil 354 ali 355, kolikor je dni v luninem letu. Obroč s 365 luknjicami, kot so dolgo domnevali, se ne ujema [ring].
+
+Napisi govorijo tudi o planetih. Zanje navajajo dolga obdobja: število 462 stoji v delu o Veneri, 442 pa v delu o Saturnu [model]. Leta 2021 je londonska skupina s temi števili zasnovala sprednjo stran z vsemi petimi planeti, ki so jih poznali Grki. Njeni člani jasno povedo, kje se vednost konča: manjka toliko, da »ne moremo trditi, da je naš model replika izvirnika« [model].
+
+## Kdaj in kje
+
+Ladja je potonila okoli leta 60 pr. n. št., deset let gor ali dol, sodeč po lončenini in novcih [epoch]. Stroj je starejši, a za koliko, je sporno. Skupina iz leta 2006 je njegovo pisavo postavila med leti 150 in 100 pr. n. št. [decoding]. Drugi strokovnjaki iste črke berejo previdneje in dopuščajo daljši razpon, od konca 3. stoletja pr. n. št. do 1. [jones].
+
+Obstaja še en namig. Številčnica mrkov je bila izračunana za cikel, ki se je začel maja 205 pr. n. št. [epoch]. To je izhodišče računa, ne pa leto izdelave stroja. Načrtovalec bi ga lahko uporabil še tik pred potopom ladje [epoch].
+
+S krajem ni nič lažje. Meseci kažejo na korintske kolonije. Leta 2008 so bile Sirakuze, Arhimedovo mesto, eden od dveh kandidatov [games]. Študija iz leta 2017 je govorila proti njim in za Epir v severozahodni Grčiji. Ista študija je med igrami prebrala ime krajevnega praznika na Rodosu in predlagala, da so stroj izdelali na tem otoku za naročnika iz Epira [iversen]. To je sklep iz dveh besed, in to dober, a delavnice ni našel nihče.
+
+## Je deloval?
+
+Izmerjeni na korodirani kovini so zobje koles neenakomerni. Leta 2011 je simulacija na podlagi teh meritev pokazala, da bi se kazalec koledarja v povprečju motil za približno dva dni, kazalec mrkov pa za približno pet. V nekaterih trenutkih bi mrk lahko padel v napačen mesec [edmunds]. Njen avtor sumi, da je bila naprava narejena bolj za prikazovanje kot za natančno računanje [edmunds].
+
+Leta 2025 sta raziskovalca v Argentini šla dlje. Pri napakah, velikih toliko kot izmerjene, so se njuni simulirani zobniki zagozdili ali ločili drug od drugega. Ali stroj nikoli ni zares tekel ali pa so bile prave napake manjše od tistih, ki jih merimo danes, po dva tisoč letih v morju. Avtorja sama pozivata k previdnosti, ker je izid odvisen od vrednosti, ki jih nihče ne more preveriti [teeth].
+
+## Je bil edini?
+
+Verjetno ne. Več antičnih piscev omenja krogle, ki so se gibale kakor nebo, in vsaj štirje med njimi to počnejo neodvisno drug od drugega [edmunds]. Ciceron opisuje kroglo, ki jo je izdelal Arhimed in je kazala Sonce, Luno in pet planetov, vsakega z lastno hitrostjo, ter pravi, da so jo odnesli iz Sirakuz, ko so Rimljani leta 212 pr. n. št. zavzeli mesto [cicero]. Njegovega opisa ne moremo preveriti in nobena taka krogla se ni ohranila. Vendar si je tako premišljen stroj težko predstavljati kot prvi poskus.
+
+Tega, kar je prišlo pozneje, je malo. Naslednja naprava z zobniki, ki jo poznamo, je bizantinska sončna ura iz približno leta 520 n. št. Velike astronomske ure, ki so kazale planete, se v Evropi pojavijo v 14. stoletju [edmunds]. Če je bilo podobnih več, so jih morda pretopili, saj je bron vedno mogoče znova uporabiti. Mehanizem z Antikitere je prišel do nas, ker njegova ladja nikoli ni prispela.

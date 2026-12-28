@@ -1,0 +1,66 @@
+# bc179f0bbe
+T K čemu sloužil mechanismus z Antikythéry?
+D Skříňka bronzových ozubených kol se potopila s lodí asi před 2 100 lety. Proměňovala čas v ručičky: Měsíc, zatmění a rok her.
+S Byl to model nebe s ozubenými koly, pravděpodobně poháněný rukou, přibližně z 2. nebo začátku 1. století př. n. l.
+S Jeho zadní strana je dobře pochopena: kalendář na 19 let, cyklus předpovídající zatmění a malý číselník pro řecké hry.
+S Přední strana ukazovala Slunce a Měsíc a podle vlastních nápisů pět planet. Kola, která planetami pohybovala, jsou ztracena.
+S Kdo ho vyrobil, není známo. Kalendář ukazuje na severozápadní Řecko a jedny z her ukazují na Rhodos.
+S O tom, jak dobře běžel, se vedou spory. Simulace z roku 2025 zjistila, že chyby zubů naměřené ve zkorodovaném kovu by ho zasekly.
+K Zachovalo se 82 úlomků, asi třetina stroje, s 30 bronzovými ozubenými koly.
+K Zadní číselníky sledují 235 měsíců v 19 letech a 223měsíční cyklus zatmění.
+K Kolík pohybující se v drážce způsoboval, že ručička Měsíce zrychlovala a zpomalovala, jako to dělá skutečný Měsíc.
+K Potopil se s lodí kolem roku 60 př. n. l., plus minus deset let.
+U Kdo ho navrhl, v jaké dílně a pro koho.
+U Jak byly poháněny planety na přední straně. Existuje několik modelů a žádný nelze dokázat.
+U Jak přesně běžel, když byl nový.
+U Zda jich bylo mnoho. Druhý se nikdy nenašel.
+===
+V roce 1901 vyzvedávali potápěči sochy ze starověkého vraku u malého řeckého ostrova Antikythéra. Vynesli i hroudy zkorodovaného bronzu a nikdo v athénském muzeu nevěděl, co to je. V květnu 1902 si na nich návštěvník, bývalý ministr Spyridon Stais, všiml ozubených kol a písma [jones].
+
+Více než sto let práce udělalo z těch hrud nejsložitější stroj, který ze starověkého světa máme. Tým, který jeho kola přečetl, ho označuje za „technicky složitější než jakékoli známé zařízení po dobu nejméně tisíce let poté“ [decoding].
+
+## Co z něj zbylo
+
+Stroj je dnes v 82 kusech. Zachovala se jen asi třetina originálu s 30 ozubenými koly. Největší kus jich obsahuje 27 [model]. Byl ve skříňce s dřevěným rámem o rozměrech asi 32 krát 19 krát 10 centimetrů, tedy zhruba jako tlustá kniha, a pravděpodobně se jím otáčelo rukou [decoding].
+
+Kusy nikdo nemůže rozebrat, a tak se badatelé podívali skrz ně. V roce 2005 je tým prosvítil rentgenem z mnoha úhlů a vyfotografoval jejich povrchy v měnícím se světle. Písmena ukrytá uvnitř kovu se stala čitelnými a zuby kol také [decoding] [model]. Velká část toho, co následuje, pochází z těchto snímků.
+
+## Zadní strana: měsíce a zatmění
+
+Velký horní číselník na zadní straně je spirála o pěti závitech, rozdělená na 235 měsíců. To je téměř přesně 19 let, doba, po níž se stejná fáze Měsíce vrátí na stejné datum [decoding]. Názvy dvanácti měsíců byly přečteny v roce 2008. Patří ke kalendáři korintského typu [games].
+
+Dolní číselník je spirála o čtyřech závitech s 223 měsíci. Zatmění se řídí vzorem této délky: po 223 měsících se vrátí podobné. Malé značky na číselníku označují měsíce, kdy bylo možné zatmění Slunce nebo Měsíce [decoding].
+
+Malý číselník vedle nich všechny překvapil. Nejprve se myslelo, že sleduje cyklus 76 let. V roce 2008 se ukázalo, že počítá čtyři a kolem něj jsou napsána jména velkých sportovních her, mezi nimi Olympie [games]. Stroj tedy nesloužil jen astronomii. Spojoval nebe s kalendářem, podle něhož lidé žili.
+
+## Měsíc, který mění rychlost
+
+Měsíc nepřechází oblohu stálým tempem. V jedné části dráhy běží o něco rychleji, v jiné pomaleji. Výrobce to do stroje zabudoval. Jedno kolo nese malý kolík, který klouže v drážce vyříznuté v sousedním kole. Protože obě nemají stejný střed, druhé je tu napřed, tu pozadu [decoding].
+
+Řecký astronom Hipparchos se tímto pohybem zabýval přibližně mezi lety 146 a 128 př. n. l. [decoding]. Stroj tu myšlenku převádí do kovu.
+
+## Přední strana: Slunce, Měsíc a planety
+
+Vpředu byl prstenec pro zvěrokruh a prstenec pro kalendář. Kalendářní prstenec je zlomený a z jeho řady drobných otvorů zbyla jen část. V roce 2024 použili dva badatelé v Glasgow statistiku vypůjčenou z hledání gravitačních vln, aby odhadli počet otvorů. Odpověď zněla 354 nebo 355, tedy dny lunárního roku. Prstenec s 365 otvory, jak se dlouho předpokládalo, nesedí [ring].
+
+Nápisy mluví i o planetách. Uvádějí pro ně dlouhá období: číslo 462 stojí v části o Venuši a 442 v části o Saturnu [model]. V roce 2021 použil londýnský tým tato čísla k návrhu přední strany se všemi pěti planetami, které Řekové znali. Jeho členové jasně říkají, kde poznání končí: chybí toho tolik, že „nemůžeme tvrdit, že náš model je replikou originálu“ [model].
+
+## Kdy a kde
+
+Loď se potopila kolem roku 60 př. n. l., plus minus deset let, soudě podle keramiky a mincí [epoch]. Stroj je starší, ale o kolik, je sporné. Tým z roku 2006 zařadil jeho písmo mezi roky 150 a 100 př. n. l. [decoding]. Jiní odborníci čtou stejná písmena opatrněji a připouštějí delší rozpětí, od konce 3. století př. n. l. do 1. [jones].
+
+Existuje ještě jedna stopa. Číselník zatmění byl vypočten pro cyklus, který začal v květnu 205 př. n. l. [epoch]. To je výchozí bod výpočtu, a ne rok, kdy byl stroj vyroben. Konstruktér ho mohl použít ještě krátce před potopením lodi [epoch].
+
+S místem to není snazší. Měsíce ukazují na korintské kolonie. V roce 2008 byly Syrakusy, město Archimédovo, jedním ze dvou kandidátů [games]. Studie z roku 2017 argumentovala proti nim a pro Épeiros v severozápadním Řecku. Táž studie přečetla mezi hrami jméno místní slavnosti na Rhodu a navrhla, že stroj byl postaven na tomto ostrově pro zákazníka z Épeiru [iversen]. Je to argument ze dvou slov, a dobrý, ale dílnu nikdo nenašel.
+
+## Fungoval?
+
+Měřeno na zkorodovaném kovu jsou zuby kol nerovnoměrné. V roce 2011 simulace založená na těchto měřeních zjistila, že ručička kalendáře by se mýlila v průměru asi o dva dny a ručička zatmění asi o pět. V některých okamžicích mohlo zatmění padnout do špatného měsíce [edmunds]. Její autor se domnívá, že zařízení bylo vyrobeno spíše k předvádění než k přesným výpočtům [edmunds].
+
+V roce 2025 šli dva badatelé v Argentině dál. Při chybách tak velkých, jako jsou naměřené, se jejich simulovaná kola zasekávala nebo se od sebe oddělila. Buď stroj nikdy neběžel pořádně, nebo byly skutečné chyby menší než ty, které měříme dnes, po dvou tisících letech v moři. Sami autoři vyzývají k opatrnosti, protože výsledek závisí na hodnotách, které nikdo nemůže ověřit [teeth].
+
+## Byl jediný?
+
+Pravděpodobně ne. Několik starověkých autorů zmiňuje koule, které se pohybovaly jako nebe, a nejméně čtyři z nich nezávisle na sobě [edmunds]. Cicero popisuje kouli vyrobenou Archimédem, která ukazovala Slunce, Měsíc a pět planet, každou její vlastní rychlostí, a říká, že byla odvezena ze Syrakus, když Římané roku 212 př. n. l. město dobyli [cicero]. Jeho popis nemůžeme ověřit a žádná taková koule se nezachovala. Tak promyšlený stroj si však lze těžko představit jako první pokus.
+
+Toho, co přišlo potom, je málo. Dalším přístrojem s ozubenými koly, který známe, jsou byzantské sluneční hodiny asi z roku 520 n. l. Velké orloje ukazující planety se v Evropě objevují ve 14. století [edmunds]. Pokud existovaly další podobné, možná byly roztaveny, protože bronz lze vždy použít znovu. Mechanismus z Antikythéry se k nám dostal proto, že jeho loď nikdy nedoplula.

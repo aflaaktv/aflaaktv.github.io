@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Do czego służył mechanizm z Antykithiry?
+D Skrzynka z zębatkami z brązu zatonęła ze statkiem około 2100 lat temu. Zamieniała czas we wskazówki: Księżyc, zaćmienia i rok igrzysk.
+S Był to model nieba na kołach zębatych, prawdopodobnie poruszany ręcznie, mniej więcej z II lub początku I wieku p.n.e.
+S Jego tył jest dobrze zrozumiany: kalendarz na 19 lat, cykl przewidujący zaćmienia i mała tarcza dla greckich igrzysk.
+S Przód pokazywał Słońce i Księżyc oraz, według jego własnych napisów, pięć planet. Koła poruszające planety zaginęły.
+S Nie wiadomo, kto go zrobił. Kalendarz wskazuje na północno-zachodnią Grecję, a jedne z igrzysk wskazują na Rodos.
+S To, jak dobrze działał, jest sporne. Symulacja z 2025 roku wykazała, że błędy zębów zmierzone w skorodowanym metalu by go zablokowały.
+K Zachowały się 82 fragmenty, około jednej trzeciej maszyny, z 30 kołami zębatymi z brązu.
+K Tarcze z tyłu śledzą 235 miesięcy w 19 latach oraz cykl zaćmień liczący 223 miesiące.
+K Kołek przesuwający się w szczelinie sprawiał, że wskazówka Księżyca przyspieszała i zwalniała, tak jak prawdziwy Księżyc.
+K Zatonął ze statkiem około 60 roku p.n.e., z dokładnością do dziesięciu lat.
+U Kto go zaprojektował, w jakim warsztacie i dla kogo.
+U Jak napędzano planety z przodu. Istnieje kilka modeli i żadnego nie da się udowodnić.
+U Jak dokładnie działał, gdy był nowy.
+U Czy było wiele podobnych. Drugiego nigdy nie znaleziono.
+===
+W 1901 roku nurkowie wydobywali posągi ze starożytnego wraku u brzegów małej greckiej wyspy Antykithira. Wydobyto też bryły skorodowanego brązu i nikt w muzeum w Atenach nie wiedział, czym są. W maju 1902 roku zwiedzający, były minister Spyridon Stais, zauważył na nich koła zębate i pismo [jones].
+
+Ponad sto lat pracy zmieniło te bryły w najbardziej skomplikowaną maszynę, jaką mamy ze starożytnego świata. Zespół, który odczytał jej koła, nazywa ją „technicznie bardziej złożoną niż jakiekolwiek znane urządzenie przez co najmniej tysiąc lat później” [decoding].
+
+## Co z niego zostało
+
+Maszyna jest dziś w 82 kawałkach. Zachowała się tylko około jedna trzecia oryginału, z 30 kołami zębatymi. Największy kawałek zawiera 27 z nich [model]. Mieściła się w obudowie z drewnianą ramą o wymiarach około 32 na 19 na 10 centymetrów, mniej więcej wielkości grubej książki, i prawdopodobnie obracano ją ręcznie [decoding].
+
+Nikt nie może rozebrać tych kawałków, więc badacze zajrzeli przez nie. W 2005 roku zespół prześwietlił je promieniami rentgenowskimi pod wieloma kątami i sfotografował powierzchnie w zmiennym świetle. Litery ukryte wewnątrz metalu stały się czytelne, podobnie jak zęby kół [decoding] [model]. Wiele z tego, co następuje, pochodzi z tych obrazów.
+
+## Tył: miesiące i zaćmienia
+
+Duża górna tarcza z tyłu to spirala o pięciu zwojach, podzielona na 235 miesięcy. To prawie dokładnie 19 lat, okres, po którym ta sama faza Księżyca wraca do tej samej daty [decoding]. Nazwy dwunastu miesięcy odczytano w 2008 roku. Należą do kalendarza typu korynckiego [games].
+
+Dolna tarcza to spirala o czterech zwojach z 223 miesiącami. Zaćmienia układają się we wzór tej długości: po 223 miesiącach wraca podobne. Małe znaki na tarczy oznaczają miesiące, w których możliwe było zaćmienie Słońca lub Księżyca [decoding].
+
+Mała tarcza obok zaskoczyła wszystkich. Najpierw sądzono, że śledzi cykl 76 lat. W 2008 roku okazało się, że odlicza cztery, a wokół niej wypisano nazwy wielkich igrzysk sportowych, wśród nich Olimpię [games]. Maszyna nie służyła więc samej astronomii. Łączyła niebo z kalendarzem, według którego żyli ludzie.
+
+## Księżyc, który zmienia prędkość
+
+Księżyc nie przemierza nieba w stałym tempie. W jednej części orbity biegnie trochę szybciej, w innej wolniej. Twórca to uwzględnił. Jedno koło ma mały kołek, który przesuwa się w szczelinie wyciętej w kole obok. Ponieważ nie mają wspólnego środka, drugie raz wyprzedza, raz zostaje w tyle [decoding].
+
+Grecki astronom Hipparch zajmował się tym ruchem między mniej więcej 146 a 128 rokiem p.n.e. [decoding]. Maszyna przekłada tę myśl na metal.
+
+## Przód: Słońce, Księżyc i planety
+
+Z przodu był pierścień zodiaku i pierścień kalendarza. Pierścień kalendarza jest złamany i z rzędu maleńkich otworów została tylko część. W 2024 roku dwoje badaczy z Glasgow użyło statystyki zapożyczonej z poszukiwań fal grawitacyjnych, by oszacować liczbę otworów. Odpowiedź brzmiała 354 lub 355, czyli dni roku księżycowego. Pierścień z 365 otworami, jak długo zakładano, nie pasuje [ring].
+
+Napisy mówią też o planetach. Podają dla nich długie okresy: liczba 462 stoi w części o Wenus, a 442 w części o Saturnie [model]. W 2021 roku zespół z Londynu użył tych liczb, by zaprojektować przód ze wszystkimi pięcioma planetami znanymi Grekom. Jego członkowie mówią jasno, gdzie kończy się wiedza: brakuje tak wiele, że „nie możemy twierdzić, że nasz model jest repliką oryginału” [model].
+
+## Kiedy i gdzie
+
+Statek zatonął około 60 roku p.n.e., z dokładnością do dziesięciu lat, sądząc po ceramice i monetach [epoch]. Maszyna jest starsza, ale o ile, to sprawa sporna. Zespół z 2006 roku umieścił jej pismo między 150 a 100 rokiem p.n.e. [decoding]. Inni specjaliści czytają te same litery ostrożniej i dopuszczają dłuższy przedział, od końca III wieku p.n.e. do I [jones].
+
+Jest jeszcze jedna wskazówka. Tarczę zaćmień obliczono dla cyklu, który zaczął się w maju 205 roku p.n.e. [epoch]. To punkt wyjścia obliczeń, a nie rok zbudowania maszyny. Projektant mógł go używać jeszcze krótko przed zatonięciem statku [epoch].
+
+Z miejscem nie jest łatwiej. Miesiące wskazują na kolonie Koryntu. W 2008 roku Syrakuzy, miasto Archimedesa, były jednym z dwóch kandydatów [games]. Badanie z 2017 roku opowiedziało się przeciw nim, a za Epirem w północno-zachodniej Grecji. To samo badanie odczytało wśród igrzysk nazwę lokalnego święta na Rodos i zasugerowało, że maszynę zbudowano na tej wyspie dla klienta z Epiru [iversen]. To argument z dwóch słów, i to dobry, ale warsztatu nikt nie znalazł.
+
+## Czy działał?
+
+Zmierzone w skorodowanym metalu zęby kół są nierówne. W 2011 roku symulacja oparta na tych pomiarach wykazała, że wskazówka kalendarza myliłaby się średnio o około dwa dni, a wskazówka zaćmień o około pięć. W pewnych momentach zaćmienie mogło wypaść w złym miesiącu [edmunds]. Jej autor podejrzewa, że urządzenie zrobiono bardziej na pokaz niż do dokładnych obliczeń [edmunds].
+
+W 2025 roku dwoje badaczy z Argentyny poszło dalej. Przy błędach tak dużych jak zmierzone ich symulowane koła blokowały się lub rozłączały. Albo maszyna nigdy nie działała jak należy, albo prawdziwe błędy były mniejsze niż te, które mierzymy dziś, po dwóch tysiącach lat w morzu. Sami autorzy proszą o ostrożność, bo wynik zależy od wartości, których nikt nie może sprawdzić [teeth].
+
+## Czy był jedyny?
+
+Prawdopodobnie nie. Kilku starożytnych autorów wspomina o kulach poruszających się jak niebo, a co najmniej czterech z nich robi to niezależnie od siebie [edmunds]. Cyceron opisuje kulę wykonaną przez Archimedesa, która pokazywała Słońce, Księżyc i pięć planet, każdą z jej własną prędkością, i mówi, że wywieziono ją z Syrakuz, gdy Rzymianie zdobyli miasto w 212 roku p.n.e. [cicero]. Jego opisu nie możemy sprawdzić i żadna taka kula się nie zachowała. Trudno jednak wyobrazić sobie tak przemyślaną maszynę jako pierwszą próbę.
+
+To, co przyszło później, jest skąpe. Następny znany nam przyrząd z kołami zębatymi to bizantyjski zegar słoneczny z około 520 roku n.e. Wielkie zegary astronomiczne pokazujące planety pojawiają się w Europie w XIV wieku [edmunds]. Jeśli były inne podobne, może je przetopiono, bo brąz zawsze można użyć ponownie. Mechanizm z Antykithiry dotarł do nas, ponieważ jego statek nigdy nie dopłynął.

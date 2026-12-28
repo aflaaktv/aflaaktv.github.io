@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Hvad blev Antikythera-mekanismen brugt til?
+D En kasse med tandhjul af bronze gik ned med et skib for omkring 2.100 år siden. Den gjorde tid til visere: månen, formørkelserne og legenes år.
+S Det var en model af himlen med tandhjul, formentlig drevet med hånden, fra omkring det andet eller det tidlige første århundrede f.Kr.
+S Bagsiden er godt forstået: en kalender på 19 år, en cyklus, der forudsiger formørkelser, og en lille skive til de græske lege.
+S Forsiden viste solen og månen og, ifølge maskinens egne indskrifter, fem planeter. Tandhjulene, der bevægede planeterne, er gået tabt.
+S Hvem der lavede den, er ukendt. Kalenderen peger mod det nordvestlige Grækenland, og en af legene peger mod Rhodos.
+S Hvor godt den gik, er omstridt. En simulering fra 2025 fandt, at fejlene i tænderne, målt i det korroderede metal, ville have fået den til at sætte sig fast.
+K 82 brudstykker er bevaret, omkring en tredjedel af maskinen, med 30 tandhjul af bronze.
+K Skiverne på bagsiden følger 235 måneder på 19 år og formørkelsescyklussen på 223 måneder.
+K En stift, der bevægede sig i en rille, fik måneviseren til at sætte farten op og ned, som den virkelige måne gør.
+K Den gik ned med et skib omkring 60 f.Kr., plus eller minus ti år.
+U Hvem der konstruerede den, i hvilket værksted og til hvem.
+U Hvordan planeterne på forsiden blev drevet. Der findes flere modeller, og ingen kan bevises.
+U Hvor nøjagtigt den gik, da den var ny.
+U Om der var mange som den. Der er aldrig fundet en nummer to.
+===
+I 1901 hentede dykkere statuer op fra et antikt vrag ved den lille græske ø Antikythera. Der kom også klumper af korroderet bronze op, og ingen på museet i Athen vidste, hvad de var. I maj 1902 lagde en besøgende, den tidligere minister Spyridon Stais, mærke til tandhjul og skrift på dem [jones].
+
+Mere end hundrede års arbejde har gjort klumperne til den mest komplicerede maskine, vi har fra oldtiden. Holdet, der læste tandhjulene, kalder den »teknisk mere kompleks end nogen kendt indretning i mindst et årtusinde derefter« [decoding].
+
+## Hvad der er tilbage
+
+Maskinen er nu i 82 stykker. Kun omkring en tredjedel af originalen er bevaret, med 30 tandhjul. Det største stykke rummer 27 af dem [model]. Den sad i en kasse med træramme på omkring 32 gange 19 gange 10 centimeter, nogenlunde som en tyk bog, og blev formentlig drejet med hånden [decoding].
+
+Ingen kan skille stykkerne ad, så forskerne så igennem dem. I 2005 scannede et hold dem med røntgen fra mange vinkler og fotograferede overfladerne under skiftende lys. Bogstaver, der havde været skjult inde i metallet, blev læselige, og det gjorde hjulenes tænder også [decoding] [model]. Meget af det følgende kommer fra de billeder.
+
+## Bagsiden: måneder og formørkelser
+
+Den store øverste skive på bagsiden er en spiral med fem omgange, delt i 235 måneder. Det er næsten præcis 19 år, den tid, der går, før samme månefase vender tilbage til samme dato [decoding]. Navnene på de tolv måneder blev læst i 2008. De hører til en kalender af korintisk type [games].
+
+Den nederste skive er en spiral med fire omgange og 223 måneder. Formørkelser følger et mønster af den længde: Efter 223 måneder kommer en lignende igen. Små tegn på skiven markerer de måneder, hvor en sol- eller måneformørkelse var mulig [decoding].
+
+En lille skive ved siden af overraskede alle. Først troede man, at den fulgte en cyklus på 76 år. I 2008 viste det sig, at den tæller fire, med navnene på de store idrætslege skrevet rundt om, blandt dem Olympia [games]. Maskinen tjente altså ikke kun astronomien. Den bandt himlen sammen med den kalender, folk levede efter.
+
+## En måne, der skifter fart
+
+Månen krydser ikke himlen i et jævnt tempo. Den går lidt hurtigere i én del af sin bane og langsommere i en anden. Det byggede konstruktøren ind. Et tandhjul bærer en lille stift, der glider i en rille skåret i hjulet ved siden af. Fordi de to ikke har samme centrum, er det andet snart foran, snart bagud [decoding].
+
+Den græske astronom Hipparchos arbejdede med denne bevægelse mellem omkring 146 og 128 f.Kr. [decoding]. Maskinen sætter idéen i metal.
+
+## Forsiden: sol, måne og planeter
+
+Forsiden havde en ring til dyrekredsen og en ring til kalenderen. Kalenderringen er brækket, og kun en del af dens række af bittesmå huller er tilbage. I 2024 brugte to forskere i Glasgow statistik lånt fra jagten på gravitationsbølger til at anslå, hvor mange huller der var. Svaret var 354 eller 355, dagene i et måneår. En ring med 365 huller, som man længe antog, passer ikke [ring].
+
+Indskrifterne taler også om planeterne. De nævner lange perioder for dem: Tallet 462 står i delen om Venus og 442 i delen om Saturn [model]. I 2021 brugte et hold i London disse tal til at udforme en forside med alle de fem planeter, grækerne kendte. Medlemmerne siger tydeligt, hvor det stopper: Der mangler så meget, at de »ikke kan hævde, at vores model er en kopi af originalen« [model].
+
+## Hvornår, og hvor
+
+Skibet sank omkring 60 f.Kr., plus eller minus ti år, at dømme efter keramikken og mønterne [epoch]. Maskinen er ældre, men hvor meget er omstridt. Holdet fra 2006 satte skriften til mellem 150 og 100 f.Kr. [decoding]. Andre specialister læser de samme bogstaver mere forsigtigt og tillader et længere tidsrum, fra slutningen af det tredje århundrede f.Kr. til det første [jones].
+
+Der er endnu et spor. Formørkelsesskiven blev beregnet til en cyklus, der begyndte i maj 205 f.Kr. [epoch]. Det er beregningens udgangspunkt og ikke det år, maskinen blev lavet. En konstruktør kunne stadig have brugt den kort før, skibet sank [epoch].
+
+Stedet er ikke lettere. Månederne peger mod kolonier af Korinth. I 2008 var Syrakus, Arkimedes’ by, en af to kandidater [games]. En undersøgelse fra 2017 argumenterede imod den og for Epirus i det nordvestlige Grækenland. Samme undersøgelse læste navnet på en lokal fest på Rhodos blandt legene og foreslog, at maskinen blev bygget på den ø til en kunde fra Epirus [iversen]. Det er et argument ud fra to ord, og et godt et, men ingen har fundet værkstedet.
+
+## Virkede den?
+
+Målt på det korroderede metal er hjulenes tænder ujævne. I 2011 fandt en simulering baseret på de målinger, at kalenderviseren i gennemsnit ville ramme omkring to dage forkert og formørkelsesviseren omkring fem. På visse tidspunkter kunne en formørkelse falde i den forkerte måned [edmunds]. Forfatteren har mistanke om, at apparatet blev lavet mere til fremvisning end til præcis beregning [edmunds].
+
+I 2025 gik to forskere i Argentina videre. Med fejl så store som de målte satte deres simulerede tandhjul sig fast eller gled fra hinanden. Enten gik maskinen aldrig ordentligt, eller også var de virkelige fejl mindre end det, vi måler i dag, efter to tusind år i havet. Forfatterne beder selv om forsigtighed, fordi resultatet afhænger af værdier, ingen kan efterprøve [teeth].
+
+## Var den den eneste?
+
+Formentlig ikke. Flere antikke forfattere nævner kugler, der bevægede sig som himlen, og mindst fire af dem gør det uafhængigt af hinanden [edmunds]. Cicero beskriver en kugle lavet af Arkimedes, der viste solen, månen og de fem planeter, hver med sin egen fart, og siger, at den blev bragt væk fra Syrakus, da romerne indtog byen i 212 f.Kr. [cicero]. Vi kan ikke efterprøve hans beskrivelse, og ingen sådan kugle er bevaret. Men så gennemtænkt en maskine er svær at forestille sig som et første forsøg.
+
+Det, der kom efter, er sparsomt. Det næste instrument med tandhjul, vi kender, er et byzantinsk solur fra omkring 520 e.Kr. Store astronomiske ure, der viste planeterne, dukker op i Europa i 1300-tallet [edmunds]. Hvis der var andre som den, blev de måske smeltet om, for bronze kan altid bruges igen. Antikythera-mekanismen nåede os, fordi dens skib aldrig kom frem.

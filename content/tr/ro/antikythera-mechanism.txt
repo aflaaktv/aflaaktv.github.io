@@ -1,0 +1,66 @@
+# bc179f0bbe
+T La ce folosea mecanismul de la Antikythera?
+D O cutie cu roți dințate din bronz s-a scufundat odată cu o corabie acum circa 2.100 de ani. Transforma timpul în ace indicatoare: Luna, eclipsele și anul Jocurilor.
+S Era un model al cerului cu roți dințate, acționat probabil cu mâna, din secolul al II-lea sau de la începutul secolului I î.Hr., aproximativ.
+S Partea din spate este bine înțeleasă: un calendar de 19 ani, un ciclu care prevede eclipsele și un mic cadran pentru jocurile grecești.
+S Partea din față arăta Soarele și Luna și, potrivit propriilor inscripții, cinci planete. Roțile care mișcau planetele s-au pierdut.
+S Nu se știe cine l-a făcut. Calendarul indică nord-vestul Greciei, iar unul dintre jocurile sale indică Rodosul.
+S Se discută cât de bine mergea. O simulare din 2025 a găsit că erorile roților măsurate în metalul corodat l-ar fi blocat.
+K S-au păstrat 82 de fragmente, cam o treime din mașină, cu 30 de roți dințate din bronz.
+K Cadranele din spate urmează 235 de luni în 19 ani și ciclul eclipselor de 223 de luni.
+K Un știft care aluneca într-o fantă făcea acul Lunii să accelereze și să încetinească, așa cum face Luna adevărată.
+K S-a scufundat cu o corabie în jurul anului 60 î.Hr., cu o marjă de zece ani.
+U Cine l-a proiectat, în ce atelier și pentru cine.
+U Cum erau mișcate planetele din față. Există mai multe modele și niciunul nu poate fi dovedit.
+U Cât de precis mergea când era nou.
+U Dacă existau multe ca el. Nu s-a găsit niciodată un al doilea.
+===
+În 1901, niște scafandri scoteau statui dintr-o epavă antică de lângă mica insulă grecească Antikythera. Au ieșit la suprafață și bucăți de bronz corodat, iar la muzeul din Atena nimeni nu știa ce sunt. În mai 1902 un vizitator, fostul ministru Spyridon Stais, a observat pe ele roți dințate și scris [jones].
+
+Peste un secol de muncă a transformat acele bucăți în cea mai complicată mașină pe care o avem din lumea antică. Echipa care i-a citit roțile o numește „tehnic mai complexă decât orice dispozitiv cunoscut timp de cel puțin un mileniu după aceea” [decoding].
+
+## Ce a rămas din el
+
+Mașina este astăzi în 82 de bucăți. Doar cam o treime din original s-a păstrat, cu 30 de roți dințate. Cea mai mare bucată conține 27 dintre ele [model]. Stătea într-o cutie cu ramă de lemn de circa 32 pe 19 pe 10 centimetri, aproximativ cât o carte groasă, și era învârtită probabil cu mâna [decoding].
+
+Nimeni nu poate desface bucățile, așa că cercetătorii s-au uitat prin ele. În 2005 o echipă le-a scanat cu raze X din multe unghiuri și le-a fotografiat suprafețele sub lumină schimbătoare. Litere care fuseseră ascunse în interiorul metalului au devenit lizibile, la fel și dinții roților [decoding] [model]. O mare parte din ce urmează vine din acele imagini.
+
+## Spatele: luni și eclipse
+
+Cadranul mare de sus, din spate, este o spirală de cinci ture, împărțită în 235 de luni. Înseamnă aproape exact 19 ani, perioada după care aceeași fază a Lunii revine la aceeași dată [decoding]. Numele celor douăsprezece luni au fost citite în 2008. Ele aparțin unui calendar de tip corintian [games].
+
+Cadranul de jos este o spirală de patru ture cu 223 de luni. Eclipsele urmează un tipar de această lungime: după 223 de luni revine una asemănătoare. Semne mici pe cadran marchează lunile în care era posibilă o eclipsă de Soare sau de Lună [decoding].
+
+Un cadran mic de lângă ele a surprins pe toată lumea. La început s-a crezut că urmează un ciclu de 76 de ani. În 2008 s-a dovedit că numără patru, cu numele marilor jocuri atletice scrise în jur, printre ele Olympia [games]. Așadar, mașina nu servea doar astronomiei. Ea lega cerul de calendarul după care trăiau oamenii.
+
+## O Lună care își schimbă viteza
+
+Luna nu traversează cerul cu pas constant. Merge puțin mai repede într-o parte a orbitei și mai încet în alta. Constructorul a ținut cont de asta. O roată poartă un știft mic, care alunecă într-o fantă tăiată în roata vecină. Fiindcă cele două nu au același centru, a doua o ia când înainte, când rămâne în urmă [decoding].
+
+Astronomul grec Hiparh a studiat această mișcare între circa 146 și 128 î.Hr. [decoding]. Mașina pune ideea în metal.
+
+## Fața: Soarele, Luna și planetele
+
+Fața avea un inel pentru zodiac și unul pentru calendar. Inelul calendarului este rupt, iar din șirul său de găuri minuscule a rămas doar o parte. În 2024 doi cercetători din Glasgow au folosit o statistică împrumutată din căutarea undelor gravitaționale ca să estimeze câte găuri erau. Răspunsul a fost 354 sau 355, zilele unui an lunar. Un inel de 365 de găuri, cum s-a presupus mult timp, nu se potrivește [ring].
+
+Inscripțiile vorbesc și despre planete. Dau pentru ele perioade lungi: numărul 462 apare în partea despre Venus, iar 442 în partea despre Saturn [model]. În 2021 o echipă din Londra a folosit aceste numere ca să proiecteze o față cu toate cele cinci planete cunoscute de greci. Membrii ei spun limpede unde se oprește: lipsește atât de mult, încât „nu putem pretinde că modelul nostru este o replică a originalului” [model].
+
+## Când și unde
+
+Corabia s-a scufundat în jurul anului 60 î.Hr., cu o marjă de zece ani, judecând după ceramică și monede [epoch]. Mașina este mai veche, dar cu cât, se discută. Echipa din 2006 i-a plasat scrisul între 150 și 100 î.Hr. [decoding]. Alți specialiști citesc aceleași litere cu mai multă prudență și admit un interval mai lung, de la sfârșitul secolului al III-lea î.Hr. până în secolul I [jones].
+
+Mai există un indiciu. Cadranul eclipselor a fost calculat pentru un ciclu care începea în mai 205 î.Hr. [epoch]. Acesta este punctul de plecare al calculului, și nu anul în care a fost făcută mașina. Un proiectant l-ar fi putut folosi încă și cu puțin înainte ca nava să se scufunde [epoch].
+
+Locul nu este mai ușor. Lunile indică colonii ale Corintului. În 2008 Siracuza, orașul lui Arhimede, era una dintre cele două candidate [games]. Un studiu din 2017 a argumentat împotriva ei și în favoarea Epirului, în nord-vestul Greciei. Același studiu a citit printre jocuri numele unei sărbători locale din Rodos și a propus că mașina a fost construită pe acea insulă pentru un client din Epir [iversen]. Este un argument din două cuvinte, și unul bun, dar nimeni nu a găsit atelierul.
+
+## Mergea?
+
+Măsurați în metalul corodat, dinții roților sunt inegali. În 2011 o simulare bazată pe acele măsurători a găsit că acul calendarului ar fi greșit în medie cu circa două zile, iar cel al eclipselor cu circa cinci. În unele momente o eclipsă putea cădea în luna greșită [edmunds]. Autorul ei bănuiește că aparatul a fost făcut mai mult pentru a arăta decât pentru calcule exacte [edmunds].
+
+În 2025 doi cercetători din Argentina au mers mai departe. Cu erori la fel de mari ca cele măsurate, roțile simulate se blocau sau se desprindeau una de alta. Ori mașina nu a mers niciodată cum trebuie, ori erorile reale erau mai mici decât cele pe care le măsurăm azi, după două mii de ani în mare. Autorii înșiși cer prudență, pentru că rezultatul depinde de valori pe care nimeni nu le poate verifica [teeth].
+
+## Era singurul?
+
+Probabil că nu. Mai mulți autori antici pomenesc sfere care se mișcau precum cerul, iar cel puțin patru dintre ei o fac independent unii de alții [edmunds]. Cicero descrie o sferă făcută de Arhimede care arăta Soarele, Luna și cele cinci planete, fiecare cu viteza ei, și spune că a fost luată din Siracuza când romanii au cucerit orașul în 212 î.Hr. [cicero]. Nu îi putem verifica descrierea, și nicio asemenea sferă nu s-a păstrat. Dar o mașină atât de bine gândită e greu de imaginat ca o primă încercare.
+
+Ce a venit după este puțin. Următorul instrument cu roți dințate pe care îl cunoaștem este un ceas solar bizantin din jurul anului 520 d.Hr. Marile ceasuri astronomice care arătau planetele apar în Europa în secolul al XIV-lea [edmunds]. Dacă au existat altele ca el, poate au fost topite, fiindcă bronzul poate fi mereu refolosit. Mecanismul de la Antikythera a ajuns la noi pentru că nava lui nu a ajuns niciodată.

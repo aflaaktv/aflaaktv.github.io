@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Milleks oli Antikythera mehhanism?
+D Kast pronksist hammasrattaid läks umbes 2100 aastat tagasi koos laevaga põhja. See muutis aja osutiteks: Kuu, varjutused ja mängude aasta.
+S See oli hammasratastega taevamudel, mida tõenäoliselt liigutati käsitsi, umbes teisest või esimese sajandi algusest eKr.
+S Selle tagakülge mõistetakse hästi: 19-aastane kalender, varjutusi ennustav tsükkel ja väike sihverplaat Kreeka mängude jaoks.
+S Esikülg näitas Päikest ja Kuud ning omaenda kirjade järgi viit planeeti. Planeete liigutanud rattad on kadunud.
+S Valmistaja on teadmata. Kalender viitab Loode-Kreekale ja üks mängudest viitab Rhodosele.
+S Vaieldakse, kui hästi see käis. 2025. aasta simulatsioon leidis, et korrodeerunud metallist mõõdetud hambavead oleksid selle kinni kiilunud.
+K Alles on 82 kildu, umbes kolmandik masinast, 30 pronksist hammasrattaga.
+K Tagumised sihverplaadid järgivad 235 kuud 19 aastas ja 223-kuulist varjutustsüklit.
+K Pilus liikuv tihvt pani Kuu osuti kiirenema ja aeglustuma, nagu teeb päris Kuu.
+K See läks koos laevaga põhja umbes 60 eKr, kümme aastat siia-sinna.
+U Kes selle kavandas, millises töökojas ja kelle jaoks.
+U Kuidas esikülje planeete liigutati. Mudeleid on mitu ja ühtki ei saa tõestada.
+U Kui täpselt see uuena käis.
+U Kas selliseid oli palju. Teist pole leitud.
+===
+1901. aastal tõid tuukrid väikese Kreeka saare Antikythera lähedal antiikaja vrakist üles kujusid. Üles tuli ka korrodeerunud pronksi tükke ja keegi Ateena muuseumis ei teadnud, mis need on. 1902. aasta mais märkas külastaja, endine minister Spyridon Stais, neil hammasrattaid ja kirja [jones].
+
+Enam kui sajandi pikkune töö on teinud neist tükkidest kõige keerulisema masina, mis meil antiikmaailmast on. Selle rattaid lugenud töörühm nimetab seda „tehniliselt keerukamaks kui ükski teadaolev seade vähemalt aastatuhande jooksul pärast seda“ [decoding].
+
+## Mis sellest alles on
+
+Masin on praegu 82 tükis. Algsest on säilinud ainult umbes kolmandik, 30 hammasrattaga. Suurimas tükis on neid 27 [model]. See asus puitraamiga korpuses, umbes 32 korda 19 korda 10 sentimeetrit ehk paksu raamatu suurune, ja seda pöörati tõenäoliselt käsitsi [decoding].
+
+Keegi ei saa tükke lahti võtta, nii et teadlased vaatasid neist läbi. 2005. aastal skaneeris töörühm neid paljude nurkade alt röntgenkiirtega ja pildistas pindu muutuvas valguses. Metalli sisse peitunud tähed said loetavaks ja rataste hambad samuti [decoding] [model]. Suur osa järgnevast pärineb neist piltidest.
+
+## Tagakülg: kuud ja varjutused
+
+Tagakülje suur ülemine sihverplaat on viie keeruga spiraal, mis on jagatud 235 kuuks. See on peaaegu täpselt 19 aastat, aeg, mille järel sama Kuu faas naaseb samale kuupäevale [decoding]. Kaheteistkümne kuu nimed loeti välja 2008. aastal. Need kuuluvad korintose tüüpi kalendrisse [games].
+
+Alumine sihverplaat on nelja keeruga spiraal 223 kuuga. Varjutused järgivad sellise pikkusega mustrit: 223 kuu pärast tuleb sarnane tagasi. Väikesed märgid sihverplaadil tähistavad kuid, mil Päikese- või Kuuvarjutus oli võimalik [decoding].
+
+Väike sihverplaat nende kõrval üllatas kõiki. Algul arvati, et see järgib 76-aastast tsüklit. 2008. aastal selgus, et see loeb nelja ja selle ümber on kirjas suurte spordimängude nimed, nende seas Olümpia [games]. Masin ei teeninud seega ainult astronoomiat. See sidus taeva kalendriga, mille järgi inimesed elasid.
+
+## Kuu, mis muudab kiirust
+
+Kuu ei liigu üle taeva ühtlase kiirusega. Ta käib ühes orbiidi osas veidi kiiremini ja teises aeglasemalt. Valmistaja ehitas selle sisse. Ühel rattal on väike tihvt, mis libiseb kõrvalolevasse rattasse lõigatud pilus. Et neil kahel pole sama keskpunkti, on teine kord ees, kord taga [decoding].
+
+Kreeka astronoom Hipparchos tegeles selle liikumisega umbes aastail 146–128 eKr [decoding]. Masin paneb selle mõtte metalli.
+
+## Esikülg: Päike, Kuu ja planeedid
+
+Esiküljel oli rõngas sodiaagi ja rõngas kalendri jaoks. Kalendrirõngas on murdunud ja selle tillukeste aukude reast on alles vaid osa. 2024. aastal kasutasid kaks Glasgow teadlast gravitatsioonilainete otsingust laenatud statistikat, et hinnata, mitu auku seal oli. Vastus oli 354 või 355, kuuaasta päevad. Kaua oletatud 365 auguga rõngas ei sobi [ring].
+
+Kirjad räägivad ka planeetidest. Need nimetavad neile pikki perioode: arv 462 on Veenust käsitlevas osas ja 442 Saturni osas [model]. 2021. aastal kavandas Londoni töörühm nende arvude abil esikülje kõigi viie planeediga, mida kreeklased tundsid. Selle liikmed ütlevad selgelt, kus teadmine lõpeb: puudu on nii palju, et nad „ei saa väita, et meie mudel on originaali koopia“ [model].
+
+## Millal ja kus
+
+Laev uppus umbes 60 eKr, kümme aastat siia-sinna, otsustades selle keraamika ja müntide järgi [epoch]. Masin on sellest vanem, aga kui palju, selle üle vaieldakse. 2006. aasta töörühm paigutas selle kirja aastate 150 ja 100 eKr vahele [decoding]. Teised asjatundjad loevad samu tähti ettevaatlikumalt ja lubavad pikemat vahemikku, kolmanda sajandi lõpust eKr esimese sajandini [jones].
+
+On veel üks vihje. Varjutuste sihverplaat arvutati tsükli jaoks, mis algas mais 205 eKr [epoch]. See on arvutuse lähtepunkt, mitte masina valmistamise aasta. Kavandaja võis seda kasutada veel veidi enne laeva uppumist [epoch].
+
+Kohaga pole lihtsam. Kuud viitavad Korintose kolooniatele. 2008. aastal oli Sürakuusa, Archimedese linn, üks kahest kandidaadist [games]. 2017. aasta uurimus vaidles sellele vastu ja toetas Epeirost Loode-Kreekas. Sama uurimus luges mängude seast välja Rhodose kohaliku peo nime ja pakkus, et masin ehitati sellel saarel Epeirose tellijale [iversen]. See on kahele sõnale toetuv argument, ja hea argument, aga keegi pole töökoda leidnud.
+
+## Kas see töötas?
+
+Korrodeerunud metallilt mõõdetuna on rataste hambad ebaühtlased. 2011. aastal leidis neile mõõtmistele tuginev simulatsioon, et kalendri osuti eksiks keskmiselt umbes kahe päevaga ja varjutuste osuti umbes viiega. Mõnel hetkel võis varjutus sattuda valesse kuusse [edmunds]. Selle autor kahtlustab, et seade tehti rohkem näitamiseks kui täpseks arvutamiseks [edmunds].
+
+2025. aastal läksid kaks Argentina teadlast kaugemale. Kui vead olid sama suured kui mõõdetud, kiilusid nende simuleeritud rattad kinni või libisesid lahku. Kas masin ei käinud kunagi korralikult või olid tegelikud vead väiksemad kui need, mida mõõdame praegu, pärast kaht tuhandet aastat meres. Autorid ise paluvad ettevaatust, sest tulemus sõltub väärtustest, mida keegi ei saa kontrollida [teeth].
+
+## Kas see oli ainus?
+
+Tõenäoliselt mitte. Mitu antiikautorit mainib kerasid, mis liikusid nagu taevas, ja vähemalt neli neist teeb seda üksteisest sõltumatult [edmunds]. Cicero kirjeldab Archimedese tehtud kera, mis näitas Päikest, Kuud ja viit planeeti, igaüht oma kiirusega, ja ütleb, et see viidi Sürakuusast ära, kui roomlased linna 212 eKr vallutasid [cicero]. Me ei saa tema kirjeldust kontrollida ja ühtki sellist kera pole säilinud. Kuid nii hästi läbi mõeldud masinat on raske ette kujutada esimese katsena.
+
+Pärast seda on vähe teada. Järgmine meile tuntud hammasratastega riist on Bütsantsi päikesekell umbes aastast 520 pKr. Suured astronoomilised kellad, mis näitasid planeete, ilmuvad Euroopas 14. sajandil [edmunds]. Kui selliseid oli veel, võidi need üles sulatada, sest pronksi saab alati uuesti kasutada. Antikythera mehhanism jõudis meieni, sest selle laev ei jõudnud kunagi kohale.

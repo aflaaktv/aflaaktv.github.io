@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Kam buvo skirtas Antikiteros mechanizmas?
+D Dėžė su bronziniais krumpliaračiais nuskendo kartu su laivu maždaug prieš 2 100 metų. Ji laiką vertė rodyklėmis: Mėnulis, užtemimai ir žaidynių metai.
+S Tai buvo krumpliaratinis dangaus modelis, veikiausiai sukamas ranka, maždaug iš II arba I a. pr. Kr. pradžios.
+S Jo galinė pusė gerai suprasta: 19 metų kalendorius, užtemimus nuspėjantis ciklas ir mažas ciferblatas graikų žaidynėms.
+S Priekis rodė Saulę ir Mėnulį, o pagal jo paties įrašus ir penkias planetas. Planetas judinę krumpliaračiai dingę.
+S Kas jį pagamino, nežinoma. Kalendorius rodo į šiaurės vakarų Graikiją, o vienos iš žaidynių rodo į Rodą.
+S Ginčijamasi, kaip gerai jis veikė. 2025 m. modeliavimas parodė, kad surūdijusiame metale išmatuotos krumplių paklaidos būtų jį užstrigdžiusios.
+K Išliko 82 fragmentai, apie trečdalis mašinos, su 30 bronzinių krumpliaračių.
+K Galiniai ciferblatai seka 235 mėnesius per 19 metų ir 223 mėnesių užtemimų ciklą.
+K Griovelyje judantis kaištis vertė Mėnulio rodyklę greitėti ir lėtėti, kaip daro tikrasis Mėnulis.
+K Jis nuskendo su laivu apie 60 m. pr. Kr., dešimčia metų anksčiau ar vėliau.
+U Kas jį suprojektavo, kokiose dirbtuvėse ir kam.
+U Kaip buvo judinamos planetos priekyje. Yra keli modeliai, ir nė vieno neįmanoma įrodyti.
+U Kaip tiksliai jis veikė, kai buvo naujas.
+U Ar tokių buvo daug. Antro niekada nerasta.
+===
+1901 metais narai kėlė statulas iš senovinio laivo nuolaužų prie mažos Graikijos salos Antikiteros. Iškilo ir surūdijusios bronzos gabalų, ir niekas Atėnų muziejuje nežinojo, kas tai. 1902 m. gegužę lankytojas, buvęs ministras Spyridon Stais, pastebėjo juose krumpliaračius ir raštą [jones].
+
+Daugiau nei šimtmečio darbas tuos gabalus pavertė sudėtingiausia mašina, kokią turime iš senovės pasaulio. Jos krumpliaračius perskaičiusi komanda vadina ją „techniškai sudėtingesne už bet kokį žinomą įtaisą bent tūkstantmetį po to“ [decoding].
+
+## Kas iš jo liko
+
+Mašina dabar yra 82 gabaluose. Išliko tik apie trečdalis originalo, su 30 krumpliaračių. Didžiausiame gabale jų yra 27 [model]. Ji buvo dėžėje su mediniu rėmu, maždaug 32 x 19 x 10 centimetrų, panašaus dydžio kaip stora knyga, ir veikiausiai buvo sukama ranka [decoding].
+
+Niekas negali išardyti gabalų, todėl tyrėjai pažvelgė kiaurai. 2005 metais komanda peršvietė juos rentgeno spinduliais iš daugybės kampų ir nufotografavo paviršius kintančioje šviesoje. Metalo viduje slypėjusios raidės tapo įskaitomos, kaip ir krumpliaračių dantys [decoding] [model]. Didelė dalis to, kas toliau, paimta iš tų vaizdų.
+
+## Galinė pusė: mėnesiai ir užtemimai
+
+Didelis viršutinis galinės pusės ciferblatas yra penkių vijų spiralė, padalyta į 235 mėnesius. Tai beveik tiksliai 19 metų, laikas, po kurio ta pati Mėnulio fazė grįžta į tą pačią datą [decoding]. Dvylikos mėnesių vardai perskaityti 2008 metais. Jie priklauso korintiško tipo kalendoriui [games].
+
+Apatinis ciferblatas yra keturių vijų spiralė su 223 mėnesiais. Užtemimai kartojasi tokio ilgio tvarka: po 223 mėnesių grįžta panašus. Maži ženklai ciferblate žymi mėnesius, kai buvo galimas Saulės ar Mėnulio užtemimas [decoding].
+
+Mažas ciferblatas šalia nustebino visus. Iš pradžių manyta, kad jis seka 76 metų ciklą. 2008 metais paaiškėjo, kad jis skaičiuoja keturis, o aplink surašyti didžiųjų atletikos žaidynių vardai, tarp jų Olimpija [games]. Taigi mašina tarnavo ne vien astronomijai. Ji siejo dangų su kalendoriumi, pagal kurį žmonės gyveno.
+
+## Mėnulis, keičiantis greitį
+
+Mėnulis nekeliauja dangumi tolygiai. Vienoje savo orbitos dalyje jis juda šiek tiek greičiau, kitoje lėčiau. Meistras tai įmontavo. Vienas krumpliaratis turi mažą kaištį, kuris slysta gretimame krumpliaratyje išpjautu grioveliu. Kadangi abiejų centrai nesutampa, antrasis tai pralenkia, tai atsilieka [decoding].
+
+Graikų astronomas Hiparchas šį judėjimą tyrė maždaug 146–128 m. pr. Kr. [decoding]. Mašina tą mintį paverčia metalu.
+
+## Priekis: Saulė, Mėnulis ir planetos
+
+Priekyje buvo žiedas zodiakui ir žiedas kalendoriui. Kalendoriaus žiedas sulūžęs, ir iš jo mažyčių skylučių eilės likusi tik dalis. 2024 metais du tyrėjai Glazge pasitelkė statistiką iš gravitacinių bangų paieškos, kad įvertintų, kiek skylučių buvo. Atsakymas buvo 354 arba 355, mėnulio metų dienos. Ilgai spėtas 365 skylučių žiedas netinka [ring].
+
+Įrašai kalba ir apie planetas. Juose minimi ilgi jų periodai: skaičius 462 yra dalyje apie Venerą, o 442 dalyje apie Saturną [model]. 2021 metais Londono komanda pagal šiuos skaičius suprojektavo priekį su visomis penkiomis graikams žinomomis planetomis. Jos nariai aiškiai sako, kur baigiasi žinojimas: trūksta tiek daug, kad jie „negali teigti, jog mūsų modelis yra originalo kopija“ [model].
+
+## Kada ir kur
+
+Laivas nuskendo apie 60 m. pr. Kr., dešimčia metų anksčiau ar vėliau, sprendžiant iš jo keramikos ir monetų [epoch]. Mašina senesnė, bet kiek, ginčijamasi. 2006 metų komanda jos raštą priskyrė laikui tarp 150 ir 100 m. pr. Kr. [decoding]. Kiti specialistai tas pačias raides skaito atsargiau ir leidžia ilgesnį tarpą, nuo III a. pr. Kr. pabaigos iki I [jones].
+
+Yra dar viena užuomina. Užtemimų ciferblatas apskaičiuotas ciklui, prasidėjusiam 205 m. pr. Kr. gegužę [epoch]. Tai skaičiavimo atskaitos taškas, o ne mašinos pagaminimo metai. Kūrėjas galėjo juo naudotis dar prieš pat laivui nuskęstant [epoch].
+
+Dėl vietos ne lengviau. Mėnesiai rodo į Korinto kolonijas. 2008 metais Sirakūzai, Archimedo miestas, buvo viena iš dviejų kandidačių [games]. 2017 metų tyrimas pasisakė prieš juos ir už Epyrą šiaurės vakarų Graikijoje. Tas pats tyrimas tarp žaidynių perskaitė vietinės Rodo šventės vardą ir pasiūlė, kad mašina pagaminta toje saloje klientui iš Epyro [iversen]. Tai argumentas iš dviejų žodžių, ir geras, bet dirbtuvių niekas nerado.
+
+## Ar jis veikė?
+
+Matuojant surūdijusiame metale, krumpliaračių dantys nelygūs. 2011 metais tais matavimais paremtas modeliavimas parodė, kad kalendoriaus rodyklė vidutiniškai klystų maždaug dviem dienomis, o užtemimų rodyklė maždaug penkiomis. Kartais užtemimas galėjo patekti į ne tą mėnesį [edmunds]. Autorius įtaria, kad įtaisas pagamintas labiau rodyti nei tiksliai skaičiuoti [edmunds].
+
+2025 metais du tyrėjai Argentinoje žengė toliau. Kai paklaidos buvo tokios didelės kaip išmatuotosios, jų modeliuojami krumpliaračiai užstrigdavo arba atsiskirdavo. Arba mašina niekada tinkamai neveikė, arba tikrosios paklaidos buvo mažesnės už tas, kurias matuojame šiandien, po dviejų tūkstančių metų jūroje. Patys autoriai ragina būti atsargius, nes rezultatas priklauso nuo dydžių, kurių niekas negali patikrinti [teeth].
+
+## Ar jis buvo vienintelis?
+
+Veikiausiai ne. Keli senovės autoriai mini rutulius, judėjusius kaip dangus, ir bent keturi iš jų tai daro nepriklausomai vienas nuo kito [edmunds]. Ciceronas aprašo Archimedo pagamintą rutulį, rodžiusį Saulę, Mėnulį ir penkias planetas, kiekvieną savo greičiu, ir sako, kad jis išgabentas iš Sirakūzų, kai romėnai 212 m. pr. Kr. užėmė miestą [cicero]. Jo aprašymo patikrinti negalime, ir joks toks rutulys neišliko. Tačiau taip gerai apgalvotą mašiną sunku įsivaizduoti kaip pirmą bandymą.
+
+Kas buvo po to, žinoma mažai. Kitas mums žinomas krumpliaratinis prietaisas yra Bizantijos saulės laikrodis, maždaug iš 520 m. po Kr. Dideli astronominiai laikrodžiai, rodę planetas, Europoje pasirodo XIV amžiuje [edmunds]. Jei tokių buvo daugiau, juos galėjo išlydyti, nes bronzą visada galima panaudoti iš naujo. Antikiteros mechanizmas mus pasiekė, nes jo laivas taip ir neatplaukė.

@@ -1,0 +1,66 @@
+# bc179f0bbe
+T À quoi servait la machine d’Anticythère ?
+D Une boîte d’engrenages en bronze a sombré avec un navire il y a environ 2 100 ans. Elle transformait le temps en aiguilles : la Lune, les éclipses et l’année des Jeux.
+S C’était un modèle du ciel à engrenages, probablement actionné à la main, datant environ du IIe siècle ou du début du Ier siècle av. J.-C.
+S Sa face arrière est bien comprise : un calendrier de 19 ans, un cycle qui prévoit les éclipses et un petit cadran pour les jeux grecs.
+S Sa face avant montrait le Soleil, la Lune et, d’après ses propres inscriptions, cinq planètes. Les engrenages qui faisaient bouger les planètes sont perdus.
+S On ignore qui l’a fabriquée. Le calendrier oriente vers le nord-ouest de la Grèce, et l’un de ses jeux vers Rhodes.
+S Son bon fonctionnement est discuté. Une simulation de 2025 a trouvé que les erreurs d’engrenage mesurées dans le métal corrodé l’auraient bloquée.
+K Il reste 82 fragments, environ un tiers de la machine, avec 30 roues dentées en bronze.
+K Les cadrans arrière suivent 235 mois en 19 ans et le cycle d’éclipses de 223 mois.
+K Un ergot glissant dans une fente faisait accélérer et ralentir l’aiguille de la Lune, comme le fait la vraie Lune.
+K Elle a sombré avec un navire vers 60 av. J.-C., à dix ans près.
+U Qui l’a conçue, dans quel atelier et pour qui.
+U Comment étaient entraînées les planètes de la face avant. Plusieurs modèles existent, et aucun ne peut être prouvé.
+U Avec quelle précision elle fonctionnait quand elle était neuve.
+U S’il en existait beaucoup d’autres. On n’en a jamais trouvé d’autre.
+===
+En 1901, des plongeurs remontaient des statues d’une épave antique près de la petite île grecque d’Anticythère. Des blocs de bronze corrodé remontèrent aussi, et personne au musée d’Athènes ne savait ce que c’était. En mai 1902, un visiteur, l’ancien ministre Spyridon Stais, y remarqua des roues dentées et des lettres [jones].
+
+Plus d’un siècle de travail a fait de ces blocs la machine la plus compliquée que nous ayons du monde antique. L’équipe qui a lu ses engrenages la dit « techniquement plus complexe que tout dispositif connu pendant au moins un millénaire par la suite » [decoding].
+
+## Ce qu’il en reste
+
+La machine est aujourd’hui en 82 morceaux. Seul un tiers environ de l’original a survécu, avec 30 roues dentées. Le plus grand morceau en contient 27 [model]. Elle se trouvait dans un boîtier à cadre de bois d’environ 32 sur 19 sur 10 centimètres, à peu près la taille d’un livre épais, et on la faisait probablement tourner à la main [decoding].
+
+Personne ne peut démonter les morceaux ; les chercheurs ont donc regardé à travers. En 2005, une équipe les a radiographiés sous de nombreux angles et a photographié leurs surfaces sous un éclairage changeant. Des lettres cachées à l’intérieur du métal sont devenues lisibles, tout comme les dents des roues [decoding] [model]. Une grande partie de ce qui suit vient de ces images.
+
+## L’arrière : les mois et les éclipses
+
+Le grand cadran supérieur de l’arrière est une spirale de cinq tours, divisée en 235 mois. Cela fait presque exactement 19 ans, la durée au bout de laquelle la même phase de la Lune revient à la même date [decoding]. Les noms des douze mois ont été lus en 2008. Ils appartiennent à un calendrier de type corinthien [games].
+
+Le cadran inférieur est une spirale de quatre tours avec 223 mois. Les éclipses suivent un motif de cette longueur : après 223 mois, une éclipse semblable revient. De petits signes sur le cadran marquent les mois où une éclipse de Soleil ou de Lune était possible [decoding].
+
+Un petit cadran à côté a surpris tout le monde. On pensait d’abord qu’il suivait un cycle de 76 ans. En 2008, on a découvert qu’il en compte quatre, avec autour les noms des grands jeux athlétiques, dont Olympie [games]. La machine ne servait donc pas seulement à l’astronomie. Elle reliait le ciel au calendrier selon lequel les gens vivaient.
+
+## Une Lune qui change de vitesse
+
+La Lune ne traverse pas le ciel à une allure constante. Elle va un peu plus vite dans une partie de son orbite et un peu plus lentement dans une autre. Le fabricant en a tenu compte. Une roue porte un petit ergot, qui glisse dans une fente taillée dans la roue voisine. Comme les deux n’ont pas le même centre, la seconde est tantôt en avance, tantôt en retard [decoding].
+
+L’astronome grec Hipparque a étudié ce mouvement entre 146 et 128 av. J.-C. environ [decoding]. La machine met l’idée en métal.
+
+## L’avant : le Soleil, la Lune et les planètes
+
+L’avant avait un anneau pour le zodiaque et un anneau pour le calendrier. L’anneau du calendrier est brisé, et il ne reste qu’une partie de sa rangée de trous minuscules. En 2024, deux chercheurs de Glasgow ont utilisé des statistiques empruntées à la recherche des ondes gravitationnelles pour estimer le nombre de trous. Leur réponse : 354 ou 355, les jours d’une année lunaire. Un anneau de 365 trous, longtemps supposé, ne convient pas [ring].
+
+Les inscriptions parlent aussi des planètes. Elles leur attribuent de longues périodes : le nombre 462 figure dans la partie sur Vénus, et 442 dans la partie sur Saturne [model]. En 2021, une équipe de Londres s’est servie de ces nombres pour concevoir une face avant avec les cinq planètes connues des Grecs. Ses membres disent clairement où cela s’arrête : il manque tant de choses, écrivent-ils, que « nous ne pouvons pas affirmer que notre modèle est une réplique de l’original » [model].
+
+## Quand, et où
+
+Le navire a coulé vers 60 av. J.-C., à dix ans près, d’après sa céramique et ses monnaies [epoch]. La machine est plus ancienne, mais de combien, on en discute. L’équipe de 2006 a placé son écriture entre 150 et 100 av. J.-C. [decoding]. D’autres spécialistes lisent les mêmes lettres avec plus de prudence et admettent une durée plus longue, de la fin du IIIe siècle av. J.-C. au Ier [jones].
+
+Il y a un autre indice. Le cadran des éclipses a été calculé pour un cycle qui commençait en mai 205 av. J.-C. [epoch]. C’est le point de départ du calcul, et non l’année de fabrication de la machine. Un concepteur a encore pu l’utiliser peu avant le naufrage [epoch].
+
+Le lieu n’est pas plus simple. Les mois orientent vers des colonies de Corinthe. En 2008, Syracuse, la ville d’Archimède, était l’une des deux candidates [games]. Une étude de 2017 a plaidé contre elle, et pour l’Épire, au nord-ouest de la Grèce. La même étude a lu parmi les jeux le nom d’une fête locale de Rhodes, et proposé que la machine ait été construite sur cette île pour un client d’Épire [iversen]. C’est un argument tiré de deux mots, et un bon, mais personne n’a trouvé l’atelier.
+
+## Fonctionnait-elle ?
+
+Mesurées sur le métal corrodé, les dents des roues sont irrégulières. En 2011, une simulation fondée sur ces mesures a trouvé que l’aiguille du calendrier se tromperait d’environ deux jours en moyenne, et celle des éclipses d’environ cinq. À certains moments, une éclipse pouvait tomber le mauvais mois [edmunds]. Son auteur soupçonne que l’appareil a été fait pour la démonstration plus que pour le calcul exact [edmunds].
+
+En 2025, deux chercheurs en Argentine sont allés plus loin. Avec des erreurs aussi grandes que celles mesurées, leurs engrenages simulés se bloquaient ou se séparaient. Soit la machine n’a jamais bien tourné, soit les vraies erreurs étaient plus petites que ce que nous mesurons aujourd’hui, après deux mille ans dans la mer. Les auteurs eux-mêmes appellent à la prudence, car le résultat dépend de valeurs que personne ne peut vérifier [teeth].
+
+## Était-elle la seule ?
+
+Probablement pas. Plusieurs auteurs antiques mentionnent des sphères qui bougeaient comme le ciel, et au moins quatre d’entre eux le font indépendamment les uns des autres [edmunds]. Cicéron décrit une sphère faite par Archimède qui montrait le Soleil, la Lune et les cinq planètes, chacune à sa vitesse, et dit qu’elle fut emportée de Syracuse quand les Romains prirent la ville en 212 av. J.-C. [cicero]. Nous ne pouvons pas vérifier sa description, et aucune sphère de ce genre n’a survécu. Mais une machine aussi bien pensée est difficile à imaginer comme un premier essai.
+
+Ce qui vient après est mince. L’instrument à engrenages suivant que nous connaissons est un cadran solaire byzantin d’environ 520 apr. J.-C. De grandes horloges astronomiques montrant les planètes apparaissent en Europe au XIVe siècle [edmunds]. S’il y en a eu d’autres comme elle, elles ont peut-être été fondues, car le bronze peut toujours resservir. La machine d’Anticythère nous est parvenue parce que son navire n’est jamais arrivé.

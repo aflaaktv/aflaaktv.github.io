@@ -1,0 +1,66 @@
+# bc179f0bbe
+T ¿Para qué servía el mecanismo de Anticitera?
+D Una caja de engranajes de bronce se hundió con un barco hace unos 2100 años. Convertía el tiempo en agujas: la Luna, los eclipses y el año de los Juegos.
+S Era un modelo del cielo con engranajes, probablemente movido a mano, de hacia el siglo II o principios del I a. C.
+S Su parte trasera se entiende bien: un calendario de 19 años, un ciclo que predice eclipses y una pequeña esfera para los juegos griegos.
+S Su parte delantera mostraba el Sol y la Luna y, según sus propias inscripciones, cinco planetas. Los engranajes que movían los planetas se han perdido.
+S No se sabe quién lo hizo. El calendario apunta al noroeste de Grecia, y uno de sus juegos, a Rodas.
+S Se discute lo bien que funcionaba. Una simulación de 2025 halló que los errores de los dientes medidos en el metal corroído lo habrían atascado.
+K Quedan 82 fragmentos, alrededor de un tercio de la máquina, con 30 engranajes de bronce.
+K Las esferas traseras siguen 235 meses en 19 años y el ciclo de eclipses de 223 meses.
+K Un pasador que se movía en una ranura hacía que la aguja de la Luna acelerara y frenara, como hace la Luna real.
+K Se hundió con un barco hacia el 60 a. C., diez años arriba o abajo.
+U Quién lo diseñó, en qué taller y para quién.
+U Cómo se movían los planetas de la parte delantera. Existen varios modelos y ninguno puede demostrarse.
+U Con qué precisión funcionaba cuando era nuevo.
+U Si hubo muchos parecidos. No se ha encontrado un segundo.
+===
+En 1901 unos buzos sacaban estatuas de un pecio antiguo frente a la pequeña isla griega de Anticitera. También salieron bloques de bronce corroído, y en el museo de Atenas nadie sabía qué eran. En mayo de 1902 un visitante, el exministro Spyridon Stais, vio en ellos ruedas dentadas y escritura [jones].
+
+Más de un siglo de trabajo ha convertido esos bloques en la máquina más complicada que tenemos del mundo antiguo. El equipo que leyó sus engranajes la llama «técnicamente más compleja que cualquier dispositivo conocido durante al menos un milenio después» [decoding].
+
+## Lo que queda
+
+La máquina está hoy en 82 trozos. Solo sobrevive alrededor de un tercio del original, con 30 engranajes. El trozo más grande contiene 27 de ellos [model]. Estaba dentro de una caja con marco de madera de unos 32 por 19 por 10 centímetros, más o menos el tamaño de un libro grueso, y probablemente se giraba a mano [decoding].
+
+Nadie puede desmontar los trozos, así que los investigadores miraron a través de ellos. En 2005 un equipo los examinó con rayos X desde muchos ángulos y fotografió sus superficies con luz cambiante. Letras que habían estado ocultas dentro del metal se volvieron legibles, y también los dientes de los engranajes [decoding] [model]. Gran parte de lo que sigue procede de esas imágenes.
+
+## La parte trasera: meses y eclipses
+
+La gran esfera superior de la parte trasera es una espiral de cinco vueltas dividida en 235 meses. Son casi exactamente 19 años, el periodo tras el cual la misma fase de la Luna vuelve a la misma fecha [decoding]. Los nombres de los doce meses se leyeron en 2008. Pertenecen a un calendario de tipo corintio [games].
+
+La esfera inferior es una espiral de cuatro vueltas con 223 meses. Los eclipses siguen un patrón de esa longitud: al cabo de 223 meses vuelve uno parecido. Pequeños signos en la esfera marcan los meses en que era posible un eclipse de Sol o de Luna [decoding].
+
+Una pequeña esfera junto a ellas sorprendió a todos. Al principio se pensó que seguía un ciclo de 76 años. En 2008 resultó que cuenta cuatro, con los nombres de los grandes juegos atléticos escritos alrededor, entre ellos Olimpia [games]. Así que la máquina no servía solo a la astronomía. Unía el cielo con el calendario por el que vivía la gente.
+
+## Una Luna que cambia de velocidad
+
+La Luna no cruza el cielo a ritmo constante. Va un poco más rápido en una parte de su órbita y más despacio en otra. El fabricante lo incorporó. Un engranaje lleva un pequeño pasador que se desliza por una ranura cortada en el engranaje vecino. Como los dos no comparten el mismo centro, el segundo unas veces se adelanta y otras se retrasa [decoding].
+
+El astrónomo griego Hiparco estudió este movimiento entre el 146 y el 128 a. C. aproximadamente [decoding]. La máquina pone la idea en metal.
+
+## La parte delantera: Sol, Luna y planetas
+
+La parte delantera tenía un anillo para el zodiaco y otro para el calendario. El anillo del calendario está roto, y solo queda parte de su fila de agujeros diminutos. En 2024 dos investigadores de Glasgow usaron una estadística tomada de la búsqueda de ondas gravitacionales para estimar cuántos agujeros había. Su respuesta fue 354 o 355, los días de un año lunar. Un anillo de 365 agujeros, como se supuso durante mucho tiempo, no encaja [ring].
+
+Las inscripciones hablan también de los planetas. Mencionan para ellos periodos largos: el número 462 está en la parte sobre Venus, y el 442 en la parte sobre Saturno [model]. En 2021 un equipo de Londres usó estos números para diseñar una parte delantera con los cinco planetas que conocían los griegos. Sus miembros dicen con claridad dónde termina lo que saben: falta tanto que «no podemos afirmar que nuestro modelo sea una réplica del original» [model].
+
+## Cuándo y dónde
+
+El barco se hundió hacia el 60 a. C., diez años arriba o abajo, a juzgar por su cerámica y sus monedas [epoch]. La máquina es más antigua, pero se discute cuánto. El equipo de 2006 situó su escritura entre el 150 y el 100 a. C. [decoding]. Otros especialistas leen las mismas letras con más cautela y admiten un intervalo mayor, desde finales del siglo III a. C. hasta el I [jones].
+
+Hay una pista más. La esfera de los eclipses se calculó para un ciclo que empezó en mayo del 205 a. C. [epoch]. Ese es el punto de partida del cálculo, y no el año en que se hizo la máquina. Un diseñador aún podía haberlo usado poco antes de que el barco se hundiera [epoch].
+
+El lugar no es más fácil. Los meses apuntan a colonias de Corinto. En 2008 Siracusa, la ciudad de Arquímedes, era una de las dos candidatas [games]. Un estudio de 2017 argumentó en contra de ella y a favor de Epiro, en el noroeste de Grecia. El mismo estudio leyó entre los juegos el nombre de una fiesta local de Rodas, y propuso que la máquina se construyó en esa isla para un cliente de Epiro [iversen]. Es un argumento a partir de dos palabras, y bueno, pero nadie ha encontrado el taller.
+
+## ¿Funcionaba?
+
+Medidos en el metal corroído, los dientes de los engranajes son irregulares. En 2011 una simulación basada en esas medidas halló que la aguja del calendario se desviaría unos dos días de media, y la de los eclipses, unos cinco. En algunos momentos un eclipse podía caer en el mes equivocado [edmunds]. Su autor sospecha que el aparato se hizo más para mostrar que para calcular con exactitud [edmunds].
+
+En 2025 dos investigadores de Argentina fueron más lejos. Con errores tan grandes como los medidos, los engranajes de su simulación se atascaban o se separaban. O la máquina nunca funcionó bien, o los errores reales eran menores que los que medimos hoy, tras dos mil años en el mar. Los propios autores piden cautela, porque el resultado depende de valores que nadie puede comprobar [teeth].
+
+## ¿Era la única?
+
+Probablemente no. Varios autores antiguos mencionan esferas que se movían como el cielo, y al menos cuatro de ellos lo hacen de forma independiente [edmunds]. Cicerón describe una esfera hecha por Arquímedes que mostraba el Sol, la Luna y los cinco planetas, cada uno a su velocidad, y dice que se la llevaron de Siracusa cuando los romanos tomaron la ciudad en el 212 a. C. [cicero]. No podemos comprobar su descripción, y no ha sobrevivido ninguna esfera así. Pero cuesta imaginar una máquina tan bien pensada como un primer intento.
+
+Lo que vino después es escaso. El siguiente instrumento con engranajes que conocemos es un reloj de sol bizantino de hacia el 520 d. C. Los grandes relojes astronómicos que mostraban los planetas aparecen en Europa en el siglo XIV [edmunds]. Si hubo otras como ella, quizá las fundieron, porque el bronce siempre puede volver a usarse. El mecanismo de Anticitera llegó hasta nosotros porque su barco nunca llegó a puerto.

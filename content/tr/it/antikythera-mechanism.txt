@@ -1,0 +1,66 @@
+# bc179f0bbe
+T A che cosa serviva la macchina di Anticitera?
+D Una scatola di ingranaggi di bronzo affondò con una nave circa 2100 anni fa. Trasformava il tempo in lancette: la Luna, le eclissi e l’anno dei Giochi.
+S Era un modello del cielo a ingranaggi, probabilmente mosso a mano, del II o dell’inizio del I secolo a.C. circa.
+S Il retro è ben compreso: un calendario di 19 anni, un ciclo che prevede le eclissi e un piccolo quadrante per i giochi greci.
+S Il fronte mostrava il Sole e la Luna e, secondo le sue stesse iscrizioni, cinque pianeti. Gli ingranaggi che muovevano i pianeti sono perduti.
+S Non si sa chi l’abbia costruita. Il calendario indica la Grecia nord-occidentale, e uno dei suoi giochi indica Rodi.
+S Si discute di quanto funzionasse bene. Una simulazione del 2025 ha trovato che gli errori degli ingranaggi misurati nel metallo corroso l’avrebbero bloccata.
+K Restano 82 frammenti, circa un terzo della macchina, con 30 ingranaggi di bronzo.
+K I quadranti sul retro seguono 235 mesi in 19 anni e il ciclo delle eclissi di 223 mesi.
+K Un perno che scorreva in una fessura faceva accelerare e rallentare la lancetta della Luna, come fa la Luna vera.
+K Affondò con una nave intorno al 60 a.C., dieci anni in più o in meno.
+U Chi l’abbia progettata, in quale officina e per chi.
+U Come si muovessero i pianeti sul fronte. Esistono diversi modelli, e nessuno può essere dimostrato.
+U Con quale precisione funzionasse da nuova.
+U Se ce ne fossero molte simili. Non ne è mai stata trovata una seconda.
+===
+Nel 1901 dei sommozzatori recuperavano statue da un antico relitto al largo della piccola isola greca di Anticitera. Vennero su anche blocchi di bronzo corroso, e al museo di Atene nessuno sapeva che cosa fossero. Nel maggio 1902 un visitatore, l’ex ministro Spyridon Stais, vi notò ruote dentate e scritte [jones].
+
+Più di un secolo di lavoro ha fatto di quei blocchi la macchina più complicata che abbiamo del mondo antico. Il gruppo che ne ha letto gli ingranaggi la definisce «tecnicamente più complessa di qualsiasi dispositivo conosciuto per almeno un millennio dopo» [decoding].
+
+## Che cosa ne resta
+
+La macchina è oggi in 82 pezzi. Sopravvive solo circa un terzo dell’originale, con 30 ingranaggi. Il pezzo più grande ne contiene 27 [model]. Stava in una custodia con cornice di legno di circa 32 per 19 per 10 centimetri, più o meno le dimensioni di un libro spesso, e probabilmente si girava a mano [decoding].
+
+Nessuno può smontare i pezzi, perciò i ricercatori ci hanno guardato attraverso. Nel 2005 un gruppo li ha esaminati ai raggi X da molte angolazioni e ne ha fotografato le superfici sotto una luce variabile. Lettere rimaste nascoste dentro il metallo sono diventate leggibili, e così i denti delle ruote [decoding] [model]. Gran parte di ciò che segue viene da quelle immagini.
+
+## Il retro: mesi ed eclissi
+
+Il grande quadrante superiore del retro è una spirale di cinque giri, divisa in 235 mesi. Sono quasi esattamente 19 anni, il periodo dopo il quale la stessa fase della Luna torna alla stessa data [decoding]. I nomi dei dodici mesi sono stati letti nel 2008. Appartengono a un calendario di tipo corinzio [games].
+
+Il quadrante inferiore è una spirale di quattro giri con 223 mesi. Le eclissi seguono uno schema di quella durata: dopo 223 mesi ne torna una simile. Piccoli segni sul quadrante indicano i mesi in cui era possibile un’eclissi di Sole o di Luna [decoding].
+
+Un piccolo quadrante accanto a questi ha sorpreso tutti. All’inizio si pensava che seguisse un ciclo di 76 anni. Nel 2008 si è scoperto che ne conta quattro, con i nomi dei grandi giochi atletici scritti intorno, fra cui Olimpia [games]. La macchina quindi non serviva solo all’astronomia. Legava il cielo al calendario secondo cui la gente viveva.
+
+## Una Luna che cambia velocità
+
+La Luna non attraversa il cielo a passo costante. Corre un po’ più veloce in una parte dell’orbita e più lenta in un’altra. Il costruttore ne tenne conto. Un ingranaggio porta un piccolo perno, che scorre in una fessura tagliata nell’ingranaggio vicino. Poiché i due non hanno lo stesso centro, il secondo è ora in anticipo, ora in ritardo [decoding].
+
+L’astronomo greco Ipparco studiò questo moto fra il 146 e il 128 a.C. circa [decoding]. La macchina mette l’idea nel metallo.
+
+## Il fronte: Sole, Luna e pianeti
+
+Il fronte aveva un anello per lo zodiaco e uno per il calendario. L’anello del calendario è spezzato, e della sua fila di fori minuscoli resta solo una parte. Nel 2024 due ricercatori di Glasgow hanno usato una statistica presa dalla ricerca delle onde gravitazionali per stimare quanti fori ci fossero. La risposta è stata 354 o 355, i giorni di un anno lunare. Un anello di 365 fori, come si è a lungo supposto, non torna [ring].
+
+Le iscrizioni parlano anche dei pianeti. Ne indicano periodi lunghi: il numero 462 si trova nella parte su Venere, e 442 nella parte su Saturno [model]. Nel 2021 un gruppo di Londra ha usato questi numeri per progettare un fronte con tutti e cinque i pianeti noti ai Greci. I suoi membri dicono con chiarezza dove ci si ferma: manca così tanto che «non possiamo affermare che il nostro modello sia una replica dell’originale» [model].
+
+## Quando, e dove
+
+La nave affondò intorno al 60 a.C., dieci anni in più o in meno, a giudicare dalla ceramica e dalle monete [epoch]. La macchina è più antica, ma di quanto è discusso. Il gruppo del 2006 ne ha collocato la scrittura fra il 150 e il 100 a.C. [decoding]. Altri specialisti leggono le stesse lettere con più cautela e ammettono un arco più lungo, dalla fine del III secolo a.C. al I [jones].
+
+C’è un altro indizio. Il quadrante delle eclissi fu calcolato per un ciclo che cominciava nel maggio del 205 a.C. [epoch]. È il punto di partenza del calcolo, e non l’anno in cui la macchina fu costruita. Un progettista poteva ancora usarlo poco prima che la nave affondasse [epoch].
+
+Il luogo non è più facile. I mesi indicano colonie di Corinto. Nel 2008 Siracusa, la città di Archimede, era una delle due candidate [games]. Uno studio del 2017 ha argomentato contro di essa e a favore dell’Epiro, nella Grecia nord-occidentale. Lo stesso studio ha letto fra i giochi il nome di una festa locale di Rodi, e ha proposto che la macchina sia stata costruita su quell’isola per un cliente dell’Epiro [iversen]. È un argomento basato su due parole, ed è buono, ma nessuno ha trovato l’officina.
+
+## Funzionava?
+
+Misurati sul metallo corroso, i denti delle ruote sono irregolari. Nel 2011 una simulazione basata su quelle misure ha trovato che la lancetta del calendario avrebbe sbagliato in media di circa due giorni, e quella delle eclissi di circa cinque. In certi momenti un’eclissi poteva cadere nel mese sbagliato [edmunds]. Il suo autore sospetta che l’apparecchio fosse fatto per mostrare più che per calcolare con esattezza [edmunds].
+
+Nel 2025 due ricercatori in Argentina sono andati oltre. Con errori grandi quanto quelli misurati, i loro ingranaggi simulati si bloccavano o si staccavano. O la macchina non ha mai girato bene, o gli errori reali erano più piccoli di quelli che misuriamo oggi, dopo duemila anni nel mare. Gli stessi autori invitano alla cautela, perché il risultato dipende da valori che nessuno può verificare [teeth].
+
+## Era l’unica?
+
+Probabilmente no. Diversi autori antichi parlano di sfere che si muovevano come il cielo, e almeno quattro di loro lo fanno indipendentemente l’uno dall’altro [edmunds]. Cicerone descrive una sfera fatta da Archimede che mostrava il Sole, la Luna e i cinque pianeti, ciascuno alla propria velocità, e dice che fu portata via da Siracusa quando i Romani presero la città nel 212 a.C. [cicero]. Non possiamo verificare la sua descrizione, e nessuna sfera simile è sopravvissuta. Ma è difficile immaginare una macchina così ben pensata come un primo tentativo.
+
+Ciò che venne dopo è poco. Il successivo strumento a ingranaggi che conosciamo è una meridiana bizantina del 520 d.C. circa. Grandi orologi astronomici che mostravano i pianeti compaiono in Europa nel XIV secolo [edmunds]. Se ce ne furono altre simili, forse furono fuse, perché il bronzo si può sempre riutilizzare. La macchina di Anticitera è giunta fino a noi perché la sua nave non arrivò mai.

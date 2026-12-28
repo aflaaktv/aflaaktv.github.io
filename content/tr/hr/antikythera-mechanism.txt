@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Čemu je služio mehanizam iz Antikitere?
+D Kutija brončanih zupčanika potonula je s brodom prije otprilike 2100 godina. Vrijeme je pretvarala u kazaljke: Mjesec, pomrčine i godinu igara.
+S Bio je model neba sa zupčanicima, vjerojatno pokretan rukom, otprilike iz 2. ili s početka 1. stoljeća pr. Kr.
+S Njegova je stražnja strana dobro shvaćena: kalendar od 19 godina, ciklus koji predviđa pomrčine i mali brojčanik za grčke igre.
+S Prednja je strana pokazivala Sunce i Mjesec te, prema vlastitim natpisima, pet planeta. Zupčanici koji su pokretali planete izgubljeni su.
+S Tko ga je izradio, nije poznato. Kalendar upućuje na sjeverozapadnu Grčku, a jedne od igara upućuju na Rodos.
+S Koliko je dobro radio, sporno je. Simulacija iz 2025. pokazala je da bi ga pogreške zubaca izmjerene u korodiranom metalu zaglavile.
+K Sačuvana su 82 ulomka, otprilike trećina stroja, s 30 brončanih zupčanika.
+K Stražnji brojčanici prate 235 mjeseci u 19 godina i ciklus pomrčina od 223 mjeseca.
+K Klin koji se kretao u prorezu ubrzavao je i usporavao kazaljku Mjeseca, kao što čini pravi Mjesec.
+K Potonuo je s brodom oko 60. pr. Kr., deset godina gore ili dolje.
+U Tko ga je osmislio, u kojoj radionici i za koga.
+U Kako su se pokretali planeti na prednjoj strani. Postoji nekoliko modela i nijedan se ne može dokazati.
+U Koliko je točno radio kad je bio nov.
+U Je li bilo mnogo sličnih. Drugi nikada nije pronađen.
+===
+Godine 1901. ronioci su vadili kipove iz antičke olupine kraj malog grčkog otoka Antikitere. Izvučene su i grude korodirane bronce, a nitko u atenskom muzeju nije znao što su. U svibnju 1902. posjetitelj, bivši ministar Spyridon Stais, primijetio je na njima zupčanike i pismo [jones].
+
+Više od stoljeća rada pretvorilo je te grude u najsloženiji stroj koji imamo iz antičkog svijeta. Tim koji je pročitao njegove zupčanike naziva ga „tehnički složenijim od bilo koje poznate naprave barem tisućljeće poslije” [decoding].
+
+## Što je od njega ostalo
+
+Stroj je danas u 82 komada. Sačuvala se samo otprilike trećina izvornika, s 30 zupčanika. Najveći komad sadrži ih 27 [model]. Bio je u kućištu s drvenim okvirom od otprilike 32 puta 19 puta 10 centimetara, približno veličine debele knjige, i vjerojatno se okretao rukom [decoding].
+
+Nitko ne može rastaviti te komade, pa su istraživači pogledali kroz njih. Godine 2005. tim ih je snimio rendgenskim zrakama iz mnogo kutova i fotografirao njihove površine pod promjenjivim svjetlom. Slova skrivena unutar metala postala su čitljiva, kao i zupci kotača [decoding] [model]. Velik dio onoga što slijedi potječe s tih snimki.
+
+## Stražnja strana: mjeseci i pomrčine
+
+Veliki gornji brojčanik na stražnjoj strani spirala je od pet zavoja, podijeljena na 235 mjeseci. To je gotovo točno 19 godina, razdoblje nakon kojeg se ista Mjesečeva mijena vraća na isti datum [decoding]. Imena dvanaest mjeseci pročitana su 2008. Pripadaju kalendaru korintskog tipa [games].
+
+Donji brojčanik spirala je od četiri zavoja s 223 mjeseca. Pomrčine slijede obrazac te duljine: nakon 223 mjeseca vraća se slična. Mali znakovi na brojčaniku označuju mjesece u kojima je bila moguća pomrčina Sunca ili Mjeseca [decoding].
+
+Mali brojčanik pokraj njih iznenadio je sve. Isprva se mislilo da prati ciklus od 76 godina. Godine 2008. pokazalo se da broji četiri, a oko njega su ispisana imena velikih atletskih igara, među njima Olimpije [games]. Stroj, dakle, nije služio samo astronomiji. Povezivao je nebo s kalendarom po kojem su ljudi živjeli.
+
+## Mjesec koji mijenja brzinu
+
+Mjesec ne prelazi nebo stalnim tempom. U jednom dijelu putanje ide malo brže, u drugom sporije. Izrađivač je to ugradio. Jedan zupčanik nosi mali klin koji klizi u prorezu izrezanom u susjednom zupčaniku. Budući da nemaju isto središte, drugi čas prednjači, čas zaostaje [decoding].
+
+Grčki astronom Hiparh bavio se tim gibanjem otprilike između 146. i 128. pr. Kr. [decoding]. Stroj tu zamisao pretvara u metal.
+
+## Prednja strana: Sunce, Mjesec i planeti
+
+Sprijeda su bili prsten za zodijak i prsten za kalendar. Kalendarski je prsten slomljen, a od njegova niza sićušnih rupica ostao je samo dio. Godine 2024. dvoje istraživača u Glasgowu upotrijebilo je statistiku posuđenu iz potrage za gravitacijskim valovima da procijeni koliko je rupica bilo. Odgovor je bio 354 ili 355, broj dana lunarne godine. Prsten s 365 rupica, kako se dugo pretpostavljalo, ne odgovara [ring].
+
+Natpisi govore i o planetima. Navode za njih duga razdoblja: broj 462 stoji u dijelu o Veneri, a 442 u dijelu o Saturnu [model]. Godine 2021. londonski je tim s tim brojevima osmislio prednju stranu sa svih pet planeta koje su Grci poznavali. Njegovi članovi jasno kažu gdje znanje prestaje: nedostaje toliko da „ne možemo tvrditi da je naš model replika izvornika” [model].
+
+## Kada i gdje
+
+Brod je potonuo oko 60. pr. Kr., deset godina gore ili dolje, sudeći po keramici i novcu [epoch]. Stroj je stariji, ali koliko, o tome se raspravlja. Tim iz 2006. smjestio je njegovo pismo između 150. i 100. pr. Kr. [decoding]. Drugi stručnjaci ista slova čitaju opreznije i dopuštaju dulji raspon, od kraja 3. stoljeća pr. Kr. do 1. [jones].
+
+Postoji još jedan trag. Brojčanik pomrčina izračunat je za ciklus koji je počeo u svibnju 205. pr. Kr. [epoch]. To je polazište računa, a ne godina izrade stroja. Konstruktor ga je mogao upotrijebiti i malo prije nego što je brod potonuo [epoch].
+
+S mjestom nije ništa lakše. Mjeseci upućuju na korintske kolonije. Godine 2008. Sirakuza, Arhimedov grad, bila je jedan od dvaju kandidata [games]. Studija iz 2017. zastupala je suprotno i zauzela se za Epir u sjeverozapadnoj Grčkoj. Ista je studija među igrama pročitala ime mjesne svečanosti na Rodosu i predložila da je stroj izrađen na tom otoku za naručitelja iz Epira [iversen]. To je argument iz dviju riječi, i to dobar, ali radionicu nitko nije pronašao.
+
+## Je li radio?
+
+Izmjereni na korodiranom metalu, zupci kotača su nejednaki. Godine 2011. simulacija utemeljena na tim mjerenjima pokazala je da bi kazaljka kalendara u prosjeku griješila oko dva dana, a kazaljka pomrčina oko pet. U nekim je trenucima pomrčina mogla pasti u pogrešan mjesec [edmunds]. Njezin autor sumnja da je naprava izrađena više za pokazivanje nego za točan izračun [edmunds].
+
+Godine 2025. dvoje istraživača u Argentini otišlo je dalje. S pogreškama velikima kao izmjerene, njihovi su se simulirani zupčanici zaglavljivali ili razdvajali. Ili stroj nikada nije radio kako treba ili su stvarne pogreške bile manje od onih koje mjerimo danas, nakon dvije tisuće godina u moru. Sami autori traže oprez, jer ishod ovisi o vrijednostima koje nitko ne može provjeriti [teeth].
+
+## Je li bio jedini?
+
+Vjerojatno nije. Nekoliko antičkih pisaca spominje kugle koje su se kretale poput neba, a najmanje četvorica to čine neovisno jedan o drugome [edmunds]. Ciceron opisuje kuglu koju je izradio Arhimed i koja je pokazivala Sunce, Mjesec i pet planeta, svaki svojom brzinom, i kaže da je odnesena iz Sirakuze kad su Rimljani 212. pr. Kr. zauzeli grad [cicero]. Njegov opis ne možemo provjeriti i nijedna takva kugla nije sačuvana. No tako promišljen stroj teško je zamisliti kao prvi pokušaj.
+
+Onoga što je došlo poslije malo je. Sljedeći nama poznati instrument sa zupčanicima bizantski je sunčani sat iz otprilike 520. po Kr. Veliki astronomski satovi koji su pokazivali planete pojavljuju se u Europi u 14. stoljeću [edmunds]. Ako je bilo drugih sličnih, možda su pretaljeni, jer se bronca uvijek može ponovno upotrijebiti. Mehanizam iz Antikitere došao je do nas zato što njegov brod nikada nije stigao.

@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Per a què servia el mecanisme d’Anticitera?
+D Una caixa d’engranatges de bronze es va enfonsar amb un vaixell fa uns 2.100 anys. Convertia el temps en agulles: la Lluna, els eclipsis i l’any dels Jocs.
+S Era un model del cel amb engranatges, probablement mogut a mà, d’entorn del segle II o principis de l’I aC.
+S La part del darrere s’entén bé: un calendari de 19 anys, un cicle que preveu eclipsis i un petit quadrant per als jocs grecs.
+S La part del davant mostrava el Sol i la Lluna i, segons les seves pròpies inscripcions, cinc planetes. Els engranatges que movien els planetes s’han perdut.
+S No se sap qui el va fer. El calendari apunta al nord-oest de Grècia, i un dels seus jocs apunta a Rodes.
+S Es discuteix com de bé funcionava. Una simulació del 2025 va trobar que els errors dels engranatges mesurats en el metall corroït l’haurien encallat.
+K En queden 82 fragments, cap a un terç de la màquina, amb 30 engranatges de bronze.
+K Els quadrants del darrere segueixen 235 mesos en 19 anys i el cicle d’eclipsis de 223 mesos.
+K Un passador que es movia en una ranura feia accelerar i frenar l’agulla de la Lluna, com fa la Lluna de debò.
+K Es va enfonsar amb un vaixell cap al 60 aC, deu anys amunt o avall.
+U Qui el va dissenyar, en quin taller i per a qui.
+U Com es movien els planetes del davant. Hi ha diversos models i cap no es pot demostrar.
+U Amb quina precisió funcionava quan era nou.
+U Si n’hi havia molts de semblants. No se n’ha trobat cap altre.
+===
+El 1901 uns bussos treien estàtues d’un derelicte antic davant la petita illa grega d’Anticitera. També van sortir blocs de bronze corroït, i al museu d’Atenes ningú no sabia què eren. El maig del 1902 un visitant, l’exministre Spyridon Stais, hi va veure rodes dentades i escriptura [jones].
+
+Més d’un segle de feina ha convertit aquells blocs en la màquina més complicada que tenim del món antic. L’equip que en va llegir els engranatges la descriu com a «tècnicament més complexa que cap altre dispositiu conegut durant almenys un mil·lenni després» [decoding].
+
+## Què en queda
+
+La màquina és avui en 82 trossos. Només en sobreviu cap a un terç de l’original, amb 30 engranatges. El tros més gran en conté 27 [model]. Era dins d’una caixa amb marc de fusta d’uns 32 per 19 per 10 centímetres, més o menys la mida d’un llibre gruixut, i probablement es feia girar a mà [decoding].
+
+Ningú no pot desmuntar els trossos, de manera que els investigadors hi van mirar a través. El 2005 un equip els va examinar amb raigs X des de molts angles i en va fotografiar les superfícies amb una llum canviant. Lletres que havien estat amagades dins del metall es van fer llegibles, i també les dents dels engranatges [decoding] [model]. Bona part del que segueix ve d’aquelles imatges.
+
+## El darrere: mesos i eclipsis
+
+El gran quadrant superior del darrere és una espiral de cinc voltes, dividida en 235 mesos. Són gairebé exactament 19 anys, el període després del qual la mateixa fase de la Lluna torna a la mateixa data [decoding]. Els noms dels dotze mesos es van llegir el 2008. Pertanyen a un calendari de tipus corinti [games].
+
+El quadrant inferior és una espiral de quatre voltes amb 223 mesos. Els eclipsis segueixen un patró d’aquesta llargada: al cap de 223 mesos en torna un de semblant. Petits signes al quadrant marquen els mesos en què era possible un eclipsi de Sol o de Lluna [decoding].
+
+Un petit quadrant al costat va sorprendre tothom. Primer es pensava que seguia un cicle de 76 anys. El 2008 va resultar que en compta quatre, amb els noms dels grans jocs atlètics escrits al voltant, entre ells Olímpia [games]. Així doncs, la màquina no servia només a l’astronomia. Lligava el cel amb el calendari pel qual vivia la gent.
+
+## Una Lluna que canvia de velocitat
+
+La Lluna no travessa el cel a un ritme constant. Va una mica més de pressa en una part de la seva òrbita i més a poc a poc en una altra. El constructor ho va incorporar. Un engranatge porta un petit passador, que llisca per una ranura tallada a l’engranatge del costat. Com que tots dos no comparteixen el mateix centre, el segon ara s’avança, ara s’endarrereix [decoding].
+
+L’astrònom grec Hiparc va estudiar aquest moviment entre el 146 i el 128 aC aproximadament [decoding]. La màquina posa la idea en metall.
+
+## El davant: Sol, Lluna i planetes
+
+El davant tenia un anell per al zodíac i un anell per al calendari. L’anell del calendari està trencat, i només queda part de la seva filera de forats minúsculs. El 2024 dos investigadors de Glasgow van fer servir una estadística manllevada de la cerca d’ones gravitacionals per estimar quants forats hi havia. La resposta va ser 354 o 355, els dies d’un any lunar. Un anell de 365 forats, com es va suposar durant molt de temps, no encaixa [ring].
+
+Les inscripcions també parlen dels planetes. En donen períodes llargs: el número 462 és a la part sobre Venus, i el 442 a la part sobre Saturn [model]. El 2021 un equip de Londres va fer servir aquests números per dissenyar un davant amb els cinc planetes que coneixien els grecs. Els seus membres diuen clarament on s’acaba: hi falta tant que «no podem afirmar que el nostre model sigui una rèplica de l’original» [model].
+
+## Quan i on
+
+El vaixell es va enfonsar cap al 60 aC, deu anys amunt o avall, a jutjar per la ceràmica i les monedes [epoch]. La màquina és més antiga, però es discuteix quant. L’equip del 2006 en va situar l’escriptura entre el 150 i el 100 aC [decoding]. Altres especialistes llegeixen les mateixes lletres amb més cautela i admeten un interval més llarg, des de finals del segle III aC fins a l’I [jones].
+
+Hi ha una altra pista. El quadrant dels eclipsis es va calcular per a un cicle que començava el maig del 205 aC [epoch]. Aquest és el punt de partida del càlcul, i no l’any en què es va fer la màquina. Un dissenyador encara el podia haver fet servir poc abans que el vaixell s’enfonsés [epoch].
+
+El lloc no és més fàcil. Els mesos apunten a colònies de Corint. El 2008 Siracusa, la ciutat d’Arquimedes, era una de les dues candidates [games]. Un estudi del 2017 hi va argumentar en contra, i a favor de l’Epir, al nord-oest de Grècia. El mateix estudi va llegir entre els jocs el nom d’una festa local de Rodes, i va proposar que la màquina es va construir en aquella illa per a un client de l’Epir [iversen]. És un argument a partir de dues paraules, i un de bo, però ningú no ha trobat el taller.
+
+## Funcionava?
+
+Mesurades en el metall corroït, les dents dels engranatges són irregulars. El 2011 una simulació basada en aquelles mesures va trobar que l’agulla del calendari s’equivocaria uns dos dies de mitjana, i la dels eclipsis, uns cinc. En alguns moments un eclipsi podia caure en el mes equivocat [edmunds]. El seu autor sospita que l’aparell es va fer més per mostrar que no pas per calcular amb exactitud [edmunds].
+
+El 2025 dos investigadors de l’Argentina van anar més enllà. Amb errors tan grans com els mesurats, els seus engranatges simulats s’encallaven o se separaven. O la màquina no va anar mai bé, o els errors reals eren més petits que els que mesurem avui, després de dos mil anys al mar. Els mateixos autors demanen cautela, perquè el resultat depèn de valors que ningú no pot comprovar [teeth].
+
+## Era l’única?
+
+Probablement no. Diversos autors antics esmenten esferes que es movien com el cel, i almenys quatre ho fan de manera independent [edmunds]. Ciceró descriu una esfera feta per Arquimedes que mostrava el Sol, la Lluna i els cinc planetes, cadascun a la seva velocitat, i diu que se la van endur de Siracusa quan els romans van prendre la ciutat el 212 aC [cicero]. No podem comprovar la seva descripció, i no ha sobreviscut cap esfera així. Però costa d’imaginar una màquina tan ben pensada com un primer intent.
+
+El que va venir després és poca cosa. El següent instrument amb engranatges que coneixem és un rellotge de sol bizantí de cap al 520 dC. Els grans rellotges astronòmics que mostraven els planetes apareixen a Europa al segle XIV [edmunds]. Si n’hi va haver d’altres com ell, potser els van fondre, perquè el bronze sempre es pot tornar a fer servir. El mecanisme d’Anticitera ens ha arribat perquè el seu vaixell no va arribar mai.

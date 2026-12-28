@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Wozu diente der Mechanismus von Antikythera?
+D Ein Kasten voller Bronzezahnräder ging vor etwa 2.100 Jahren mit einem Schiff unter. Er verwandelte Zeit in Zeiger: den Mond, die Finsternisse und das Jahr der Spiele.
+S Er war ein Modell des Himmels aus Zahnrädern, wahrscheinlich von Hand bewegt, etwa aus dem 2. oder frühen 1. Jahrhundert v. Chr.
+S Seine Rückseite ist gut verstanden: ein Kalender über 19 Jahre, ein Zyklus, der Finsternisse vorhersagt, und ein kleines Zifferblatt für die griechischen Spiele.
+S Seine Vorderseite zeigte Sonne und Mond und, nach den eigenen Inschriften, fünf Planeten. Die Zahnräder, die die Planeten bewegten, sind verloren.
+S Wer ihn gebaut hat, ist unbekannt. Der Kalender weist nach Nordwestgriechenland, eines der Spiele weist nach Rhodos.
+S Wie gut er lief, ist umstritten. Eine Simulation von 2025 ergab, dass die im korrodierten Metall gemessenen Zahnfehler ihn blockiert hätten.
+K 82 Bruchstücke sind erhalten, etwa ein Drittel der Maschine, mit 30 Zahnrädern aus Bronze.
+K Die Zifferblätter der Rückseite folgen 235 Monaten in 19 Jahren und dem Finsterniszyklus von 223 Monaten.
+K Ein Stift, der in einem Schlitz gleitet, ließ den Mondzeiger schneller und langsamer werden, wie es der wirkliche Mond tut.
+K Er ging um 60 v. Chr. mit einem Schiff unter, plus oder minus zehn Jahre.
+U Wer ihn entworfen hat, in welcher Werkstatt und für wen.
+U Wie die Planeten auf der Vorderseite angetrieben wurden. Es gibt mehrere Modelle, und keines lässt sich beweisen.
+U Wie genau er lief, als er neu war.
+U Ob es viele solche Geräte gab. Ein zweites wurde nie gefunden.
+===
+1901 holten Taucher Statuen aus einem antiken Wrack vor der kleinen griechischen Insel Antikythera. Auch Klumpen aus korrodierter Bronze kamen herauf, und im Museum in Athen wusste niemand, was sie waren. Im Mai 1902 bemerkte ein Besucher, der frühere Minister Spyridon Stais, daran Zahnräder und Schrift [jones].
+
+Mehr als ein Jahrhundert Arbeit hat aus diesen Klumpen die komplizierteste Maschine gemacht, die wir aus der Antike haben. Das Team, das ihre Zahnräder gelesen hat, nennt sie „technisch komplexer als jedes bekannte Gerät für mindestens ein Jahrtausend danach“ [decoding].
+
+## Was davon übrig ist
+
+Die Maschine liegt heute in 82 Stücken vor. Nur etwa ein Drittel des Originals ist erhalten, mit 30 Zahnrädern. Das größte Stück enthält 27 davon [model]. Sie saß in einem Gehäuse mit Holzrahmen von etwa 32 mal 19 mal 10 Zentimetern, ungefähr so groß wie ein dickes Buch, und wurde wahrscheinlich von Hand gedreht [decoding].
+
+Niemand kann die Stücke zerlegen, also haben Forschende durch sie hindurchgesehen. 2005 durchleuchtete ein Team sie aus vielen Winkeln mit Röntgenstrahlen und fotografierte ihre Oberflächen unter wechselndem Licht. Buchstaben, die im Metall verborgen gewesen waren, wurden lesbar, und die Zähne der Räder ebenso [decoding] [model]. Vieles von dem, was folgt, stammt aus diesen Aufnahmen.
+
+## Die Rückseite: Monate und Finsternisse
+
+Das große obere Zifferblatt der Rückseite ist eine Spirale mit fünf Windungen, geteilt in 235 Monate. Das sind fast genau 19 Jahre, die Zeit, nach der dieselbe Mondphase auf dasselbe Datum zurückkehrt [decoding]. Die Namen der zwölf Monate wurden 2008 gelesen. Sie gehören zu einem Kalender korinthischer Art [games].
+
+Das untere Zifferblatt ist eine Spirale mit vier Windungen und 223 Monaten. Finsternisse folgen einem Muster dieser Länge: Nach 223 Monaten kehrt eine ähnliche wieder. Kleine Zeichen auf dem Zifferblatt markieren die Monate, in denen eine Sonnen- oder Mondfinsternis möglich war [decoding].
+
+Ein kleines Zifferblatt daneben überraschte alle. Zuerst dachte man, es folge einem Zyklus von 76 Jahren. 2008 stellte sich heraus, dass es vier zählt, ringsum stehen die Namen der großen athletischen Spiele, darunter Olympia [games]. Die Maschine diente also nicht nur der Astronomie. Sie verband den Himmel mit dem Kalender, nach dem die Menschen lebten.
+
+## Ein Mond, der sein Tempo ändert
+
+Der Mond zieht nicht gleichmäßig über den Himmel. In einem Teil seiner Bahn läuft er etwas schneller, in einem anderen langsamer. Der Erbauer hat das eingebaut. Ein Zahnrad trägt einen kleinen Stift, der in einem Schlitz des benachbarten Rades gleitet. Weil die beiden nicht denselben Mittelpunkt haben, läuft das zweite mal voraus, mal hinterher [decoding].
+
+Der griechische Astronom Hipparchos beschäftigte sich zwischen etwa 146 und 128 v. Chr. mit dieser Bewegung [decoding]. Die Maschine setzt die Idee in Metall um.
+
+## Die Vorderseite: Sonne, Mond und Planeten
+
+Die Vorderseite hatte einen Ring für den Tierkreis und einen für den Kalender. Der Kalenderring ist zerbrochen, und von seiner Reihe winziger Löcher ist nur ein Teil übrig. 2024 nutzten zwei Forschende in Glasgow Statistik aus der Suche nach Gravitationswellen, um die Zahl der Löcher zu schätzen. Ihre Antwort war 354 oder 355, die Tage eines Mondjahres. Ein Ring mit 365 Löchern, wie lange angenommen, passt nicht [ring].
+
+Auch von den Planeten sprechen die Inschriften. Sie nennen lange Perioden für sie: Die Zahl 462 steht im Teil über die Venus, 442 im Teil über den Saturn [model]. 2021 entwarf ein Team in London mit diesen Zahlen eine Vorderseite mit allen fünf Planeten, die die Griechen kannten. Seine Mitglieder sagen klar, wo die Grenze liegt: Es fehlt so viel, dass sie „nicht behaupten können, dass unser Modell eine Nachbildung des Originals ist“ [model].
+
+## Wann und wo
+
+Das Schiff sank um 60 v. Chr., plus oder minus zehn Jahre, nach seiner Keramik und seinen Münzen zu urteilen [epoch]. Die Maschine ist älter, aber um wie viel, ist umstritten. Das Team von 2006 setzte ihre Schrift zwischen 150 und 100 v. Chr. an [decoding]. Andere Fachleute lesen dieselben Buchstaben vorsichtiger und lassen eine längere Spanne zu, vom späten 3. Jahrhundert v. Chr. bis ins 1. [jones].
+
+Es gibt noch einen Hinweis. Das Finsterniszifferblatt wurde für einen Zyklus berechnet, der im Mai 205 v. Chr. begann [epoch]. Das ist der Ausgangspunkt der Rechnung und nicht das Jahr, in dem die Maschine gebaut wurde. Ein Konstrukteur konnte ihn noch kurz vor dem Untergang des Schiffes verwenden [epoch].
+
+Der Ort ist nicht einfacher. Die Monate weisen auf Kolonien von Korinth. 2008 war Syrakus, die Stadt des Archimedes, einer von zwei Kandidaten [games]. Eine Studie von 2017 sprach sich dagegen aus und für Epirus in Nordwestgriechenland. Dieselbe Studie las unter den Spielen den Namen eines lokalen Festes auf Rhodos und schlug vor, dass die Maschine auf dieser Insel für einen Kunden aus Epirus gebaut wurde [iversen]. Das ist ein Argument aus zwei Wörtern, und ein gutes, aber die Werkstatt hat niemand gefunden.
+
+## Hat er funktioniert?
+
+Am korrodierten Metall gemessen sind die Zähne der Räder ungleichmäßig. 2011 ergab eine Simulation auf Grundlage dieser Messungen, dass der Kalenderzeiger im Schnitt etwa zwei Tage danebenläge und der Finsterniszeiger etwa fünf. Zu manchen Zeiten konnte eine Finsternis in den falschen Monat fallen [edmunds]. Der Autor vermutet, dass das Gerät eher zum Zeigen als zum genauen Rechnen gemacht war [edmunds].
+
+2025 gingen zwei Forschende in Argentinien weiter. Bei Fehlern so groß wie den gemessenen verklemmten sich ihre simulierten Zahnräder oder griffen nicht mehr ineinander. Entweder lief die Maschine nie richtig, oder die wirklichen Fehler waren kleiner als das, was wir heute messen, nach zweitausend Jahren im Meer. Die Autoren mahnen selbst zur Vorsicht, weil das Ergebnis von Werten abhängt, die niemand prüfen kann [teeth].
+
+## War er der einzige?
+
+Wahrscheinlich nicht. Mehrere antike Autoren erwähnen Kugeln, die sich wie der Himmel bewegten, und mindestens vier von ihnen tun es unabhängig voneinander [edmunds]. Cicero beschreibt eine von Archimedes gebaute Kugel, die Sonne, Mond und die fünf Planeten zeigte, jeden mit eigener Geschwindigkeit, und sagt, sie sei aus Syrakus fortgebracht worden, als die Römer die Stadt 212 v. Chr. einnahmen [cicero]. Wir können seine Beschreibung nicht prüfen, und keine solche Kugel ist erhalten. Aber eine so durchdachte Maschine kann man sich schwer als ersten Versuch vorstellen.
+
+Was danach kam, ist wenig. Das nächste Instrument mit Zahnrädern, das wir kennen, ist eine byzantinische Sonnenuhr von etwa 520 n. Chr. Große astronomische Uhren, die die Planeten zeigten, erscheinen in Europa im 14. Jahrhundert [edmunds]. Falls es weitere solche Geräte gab, wurden sie vielleicht eingeschmolzen, denn Bronze lässt sich immer wieder verwenden. Der Mechanismus von Antikythera hat uns erreicht, weil sein Schiff nie ankam.

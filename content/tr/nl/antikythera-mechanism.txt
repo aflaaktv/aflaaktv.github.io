@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Waar diende het mechanisme van Antikythera voor?
+D Een kist met bronzen tandwielen verging zo’n 2100 jaar geleden met een schip. Ze zette tijd om in wijzers: de maan, de verduisteringen en het jaar van de Spelen.
+S Het was een model van de hemel met tandwielen, waarschijnlijk met de hand bediend, uit ongeveer de tweede of het begin van de eerste eeuw v.Chr.
+S De achterkant is goed begrepen: een kalender van 19 jaar, een cyclus die verduisteringen voorspelt en een kleine wijzerplaat voor de Griekse spelen.
+S De voorkant toonde de zon en de maan en, volgens de eigen inscripties, vijf planeten. De tandwielen die de planeten bewogen zijn verloren.
+S Wie het maakte is onbekend. De kalender wijst naar het noordwesten van Griekenland, en een van de spelen wijst naar Rhodos.
+S Hoe goed het liep is omstreden. Een simulatie uit 2025 vond dat de fouten in de tanden, gemeten in het aangetaste metaal, het zouden hebben laten vastlopen.
+K Er zijn 82 fragmenten over, ongeveer een derde van de machine, met 30 bronzen tandwielen.
+K De wijzerplaten achterop volgen 235 maanden in 19 jaar en de verduisteringscyclus van 223 maanden.
+K Een pen die in een sleuf bewoog liet de maanwijzer versnellen en vertragen, zoals de echte maan doet.
+K Het verging met een schip rond 60 v.Chr., met een marge van tien jaar.
+U Wie het ontwierp, in welke werkplaats en voor wie.
+U Hoe de planeten op de voorkant werden aangedreven. Er bestaan verschillende modellen, en geen ervan is te bewijzen.
+U Hoe nauwkeurig het liep toen het nieuw was.
+U Of er veel van zulke machines waren. Er is nooit een tweede gevonden.
+===
+In 1901 haalden duikers beelden omhoog uit een oud wrak bij het kleine Griekse eiland Antikythera. Er kwamen ook klompen aangetast brons mee, en in het museum van Athene wist niemand wat het waren. In mei 1902 zag een bezoeker, oud-minister Spyridon Stais, er tandwielen en schrift op [jones].
+
+Ruim een eeuw werk heeft van die klompen de ingewikkeldste machine gemaakt die we uit de oudheid hebben. Het team dat de tandwielen las noemt haar ‘technisch complexer dan enig bekend apparaat gedurende minstens een millennium daarna’ [decoding].
+
+## Wat ervan over is
+
+De machine ligt nu in 82 stukken. Slechts zo’n derde van het origineel is bewaard, met 30 tandwielen. Het grootste stuk bevat er 27 [model]. Ze zat in een kast met een houten rand van ongeveer 32 bij 19 bij 10 centimeter, ruwweg zo groot als een dik boek, en werd waarschijnlijk met de hand rondgedraaid [decoding].
+
+Niemand kan de stukken uit elkaar halen, dus keken onderzoekers erdoorheen. In 2005 maakte een team röntgenscans vanuit vele hoeken en fotografeerde het de oppervlakken onder wisselend licht. Letters die in het metaal verborgen zaten werden leesbaar, en de tanden van de wielen ook [decoding] [model]. Veel van wat volgt komt uit die scans.
+
+## De achterkant: maanden en verduisteringen
+
+De grote bovenste wijzerplaat achterop is een spiraal van vijf windingen, verdeeld in 235 maanden. Dat is bijna precies 19 jaar, de periode waarna dezelfde maanfase op dezelfde datum terugkeert [decoding]. De namen van de twaalf maanden werden in 2008 gelezen. Ze horen bij een kalender van Korinthisch type [games].
+
+De onderste wijzerplaat is een spiraal van vier windingen met 223 maanden. Verduisteringen volgen een patroon van die lengte: na 223 maanden komt er een vergelijkbare terug. Kleine tekens op de plaat geven de maanden aan waarin een zons- of maansverduistering mogelijk was [decoding].
+
+Een klein wijzerplaatje ernaast verraste iedereen. Eerst dacht men dat het een cyclus van 76 jaar volgde. In 2008 bleek het er vier te tellen, met de namen van de grote atletische spelen eromheen, waaronder Olympia [games]. De machine diende dus niet alleen de sterrenkunde. Ze verbond de hemel met de kalender waarnaar mensen leefden.
+
+## Een maan die van snelheid verandert
+
+De maan trekt niet in een gelijkmatig tempo langs de hemel. Ze gaat iets sneller in het ene deel van haar baan en langzamer in het andere. De maker bouwde dat in. Eén tandwiel draagt een kleine pen, die schuift in een sleuf in het wiel ernaast. Omdat de twee niet hetzelfde middelpunt hebben, loopt het tweede nu eens voor en dan weer achter [decoding].
+
+De Griekse sterrenkundige Hipparchus werkte aan deze beweging tussen ongeveer 146 en 128 v.Chr. [decoding]. De machine zet het idee om in metaal.
+
+## De voorkant: zon, maan en planeten
+
+De voorkant had een ring voor de dierenriem en een ring voor de kalender. De kalenderring is gebroken, en van de rij piepkleine gaatjes is maar een deel over. In 2024 gebruikten twee onderzoekers in Glasgow statistiek uit de speurtocht naar zwaartekrachtgolven om te schatten hoeveel gaatjes er waren. Hun antwoord was 354 of 355, de dagen van een maanjaar. Een ring van 365 gaatjes, zoals lang werd aangenomen, past niet [ring].
+
+De inscripties spreken ook over de planeten. Ze noemen er lange perioden voor: het getal 462 staat in het deel over Venus en 442 in het deel over Saturnus [model]. In 2021 gebruikte een team in Londen deze getallen om een voorkant te ontwerpen met alle vijf de planeten die de Grieken kenden. De leden zeggen duidelijk waar het ophoudt: er ontbreekt zo veel dat ze ‘niet kunnen beweren dat ons model een replica van het origineel is’ [model].
+
+## Wanneer, en waar
+
+Het schip zonk rond 60 v.Chr., met een marge van tien jaar, te oordelen naar het aardewerk en de munten [epoch]. De machine is ouder, maar hoeveel ouder is omstreden. Het team van 2006 plaatste de letters tussen 150 en 100 v.Chr. [decoding]. Andere specialisten lezen dezelfde letters voorzichtiger en laten een langere periode toe, van het einde van de derde eeuw v.Chr. tot de eerste [jones].
+
+Er is nog een aanwijzing. De verduisteringswijzerplaat werd berekend voor een cyclus die begon in mei 205 v.Chr. [epoch]. Dat is het beginpunt van de berekening, en niet het jaar waarin de machine werd gemaakt. Een ontwerper kon hem nog gebruiken kort voordat het schip zonk [epoch].
+
+De plaats is niet makkelijker. De maanden wijzen naar kolonies van Korinthe. In 2008 was Syracuse, de stad van Archimedes, een van twee kandidaten [games]. Een studie uit 2017 pleitte daartegen, en voor Epirus in het noordwesten van Griekenland. Dezelfde studie las tussen de spelen de naam van een plaatselijk feest op Rhodos, en opperde dat de machine op dat eiland werd gebouwd voor een klant uit Epirus [iversen]. Dat is een redenering op basis van twee woorden, en een goede, maar niemand heeft de werkplaats gevonden.
+
+## Werkte het?
+
+Gemeten aan het aangetaste metaal zijn de tanden van de wielen ongelijk. In 2011 vond een simulatie op basis van die metingen dat de kalenderwijzer er gemiddeld zo’n twee dagen naast zou zitten, en de verduisteringswijzer zo’n vijf. Op sommige momenten kon een verduistering in de verkeerde maand vallen [edmunds]. De auteur vermoedt dat het apparaat meer gemaakt is om te tonen dan om precies te rekenen [edmunds].
+
+In 2025 gingen twee onderzoekers in Argentinië verder. Bij fouten zo groot als de gemeten fouten liepen hun gesimuleerde tandwielen vast of raakten ze los van elkaar. Of de machine liep nooit goed, of de echte fouten waren kleiner dan wat we nu meten, na tweeduizend jaar in zee. De auteurs vragen zelf om voorzichtigheid, omdat het resultaat afhangt van waarden die niemand kan controleren [teeth].
+
+## Was het de enige?
+
+Waarschijnlijk niet. Verschillende antieke schrijvers noemen bollen die bewogen als de hemel, en minstens vier van hen doen dat onafhankelijk van elkaar [edmunds]. Cicero beschrijft een bol van Archimedes die de zon, de maan en de vijf planeten toonde, elk met een eigen snelheid, en zegt dat hij uit Syracuse werd meegenomen toen de Romeinen de stad in 212 v.Chr. innamen [cicero]. We kunnen zijn beschrijving niet controleren, en zo’n bol is niet bewaard. Maar een machine die zo goed doordacht is, laat zich moeilijk voorstellen als eerste poging.
+
+Wat erna kwam is schaars. Het volgende instrument met tandwielen dat we kennen is een Byzantijnse zonnewijzer van rond 520 n.Chr. Grote astronomische klokken die de planeten toonden verschijnen in Europa in de 14e eeuw [edmunds]. Als er meer van zulke machines waren, zijn ze misschien omgesmolten, want brons is altijd opnieuw te gebruiken. Het mechanisme van Antikythera heeft ons bereikt omdat zijn schip nooit aankwam.

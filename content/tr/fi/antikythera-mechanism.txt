@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Mihin Antikytheran konetta käytettiin?
+D Pronssisia hammaspyöriä täynnä ollut laatikko upposi laivan mukana noin 2 100 vuotta sitten. Se muutti ajan osoittimiksi: kuu, pimennykset ja kisojen vuosi.
+S Se oli hammaspyörillä toimiva taivaan malli, jota luultavasti käytettiin käsin, noin toiselta tai ensimmäisen vuosisadan alusta eaa.
+S Sen takapuoli ymmärretään hyvin: 19 vuoden kalenteri, pimennyksiä ennustava jakso ja pieni taulu kreikkalaisia kisoja varten.
+S Etupuoli näytti auringon ja kuun sekä omien kirjoitustensa mukaan viisi planeettaa. Planeettoja liikuttaneet pyörät ovat kadonneet.
+S Tekijää ei tunneta. Kalenteri viittaa Luoteis-Kreikkaan, ja yksi kisoista viittaa Rhodokseen.
+S Sen toimivuudesta kiistellään. Vuoden 2025 simulaation mukaan syöpyneestä metallista mitatut hammasvirheet olisivat jumittaneet sen.
+K Jäljellä on 82 kappaletta, noin kolmasosa koneesta, ja niissä 30 pronssista hammaspyörää.
+K Takapuolen taulut seuraavat 235 kuukautta 19 vuodessa ja 223 kuukauden pimennysjaksoa.
+K Urassa liikkuva tappi sai kuun osoittimen kiihtymään ja hidastumaan, kuten oikea kuu tekee.
+K Se upposi laivan mukana noin vuonna 60 eaa., kymmenen vuotta suuntaan tai toiseen.
+U Kuka sen suunnitteli, missä pajassa ja kenelle.
+U Miten etupuolen planeettoja liikutettiin. Malleja on useita, eikä yhtäkään voi todistaa.
+U Kuinka tarkasti se kävi uutena.
+U Oliko samanlaisia paljon. Toista ei ole löydetty.
+===
+Vuonna 1901 sukeltajat nostivat patsaita antiikin aikaisesta hylystä pienen kreikkalaisen Antikytheran saaren edustalla. Ylös tuli myös syöpyneen pronssin möhkäleitä, eikä kukaan Ateenan museossa tiennyt, mitä ne olivat. Toukokuussa 1902 vierailija, entinen ministeri Spyridon Stais, huomasi niissä hammaspyöriä ja kirjoitusta [jones].
+
+Yli sadan vuoden työ on tehnyt noista möhkäleistä mutkikkaimman koneen, joka meillä on antiikin maailmasta. Sen pyörät lukenut ryhmä kutsuu sitä ”teknisesti monimutkaisemmaksi kuin mikään tunnettu laite ainakin tuhanteen vuoteen sen jälkeen” [decoding].
+
+## Mitä siitä on jäljellä
+
+Kone on nyt 82 kappaleena. Alkuperäisestä on säilynyt vain noin kolmasosa, ja siinä 30 hammaspyörää. Suurimmassa kappaleessa niitä on 27 [model]. Kone oli puukehyksisessä kotelossa, jonka koko oli noin 32 x 19 x 10 senttimetriä eli suunnilleen paksun kirjan verran, ja sitä luultavasti pyöritettiin käsin [decoding].
+
+Kukaan ei voi purkaa kappaleita, joten tutkijat katsoivat niiden läpi. Vuonna 2005 ryhmä kuvasi ne röntgensäteillä monesta kulmasta ja valokuvasi pinnat vaihtuvassa valossa. Metallin sisään kätkeytyneet kirjaimet tulivat luettaviksi, ja samoin pyörien hampaat [decoding] [model]. Suuri osa seuraavasta perustuu noihin kuviin.
+
+## Takapuoli: kuukaudet ja pimennykset
+
+Takapuolen suuri ylempi taulu on viisikierroksinen spiraali, joka on jaettu 235 kuukauteen. Se on lähes tarkalleen 19 vuotta, aika, jonka jälkeen sama kuun vaihe palaa samaan päivään [decoding]. Kahdentoista kuukauden nimet luettiin vuonna 2008. Ne kuuluvat korinttilaistyyppiseen kalenteriin [games].
+
+Alempi taulu on nelikierroksinen spiraali, jossa on 223 kuukautta. Pimennykset noudattavat sen pituista kaavaa: 223 kuukauden kuluttua samankaltainen toistuu. Pienet merkit taulussa osoittavat kuukaudet, jolloin auringon- tai kuunpimennys oli mahdollinen [decoding].
+
+Pieni taulu niiden vieressä yllätti kaikki. Ensin sen luultiin seuraavan 76 vuoden jaksoa. Vuonna 2008 selvisi, että se laskee neljää ja että sen ympärille on kirjoitettu suurten urheilukisojen nimet, niiden joukossa Olympia [games]. Kone ei siis palvellut vain tähtitiedettä. Se sitoi taivaan kalenteriin, jonka mukaan ihmiset elivät.
+
+## Kuu, joka vaihtaa vauhtia
+
+Kuu ei kulje taivaan poikki tasaista vauhtia. Se kulkee hieman nopeammin yhdessä radan osassa ja hitaammin toisessa. Tekijä rakensi tämän koneeseen. Yhdessä pyörässä on pieni tappi, joka liukuu viereiseen pyörään leikatussa urassa. Koska pyörillä ei ole samaa keskipistettä, toinen kulkee milloin edellä, milloin jäljessä [decoding].
+
+Kreikkalainen tähtitieteilijä Hipparkhos tutki tätä liikettä noin vuosina 146–128 eaa. [decoding]. Kone muuttaa ajatuksen metalliksi.
+
+## Etupuoli: aurinko, kuu ja planeetat
+
+Etupuolella oli rengas eläinradalle ja rengas kalenterille. Kalenterirengas on rikki, ja sen pienten reikien rivistä on jäljellä vain osa. Vuonna 2024 kaksi glasgow’laista tutkijaa käytti gravitaatioaaltojen etsinnästä lainattua tilastotiedettä arvioidakseen reikien määrän. Vastaus oli 354 tai 355, kuuvuoden päivät. Pitkään oletettu 365 reiän rengas ei sovi [ring].
+
+Kirjoitukset puhuvat myös planeetoista. Ne mainitsevat niille pitkiä jaksoja: luku 462 on Venusta koskevassa osassa ja 442 Saturnusta koskevassa [model]. Vuonna 2021 lontoolainen ryhmä suunnitteli näiden lukujen avulla etupuolen, jossa on kaikki viisi kreikkalaisten tuntemaa planeettaa. Ryhmä sanoo selvästi, mihin tieto loppuu: niin paljon puuttuu, että he ”eivät voi väittää mallimme olevan alkuperäisen jäljennös” [model].
+
+## Milloin ja missä
+
+Laiva upposi noin vuonna 60 eaa., kymmenen vuotta suuntaan tai toiseen, sen keramiikasta ja rahoista päätellen [epoch]. Kone on sitä vanhempi, mutta kuinka paljon, siitä kiistellään. Vuoden 2006 ryhmä ajoitti sen kirjoituksen vuosien 150 ja 100 eaa. välille [decoding]. Muut asiantuntijat lukevat samoja kirjaimia varovaisemmin ja sallivat pidemmän välin, kolmannen vuosisadan lopusta eaa. ensimmäiselle [jones].
+
+On vielä yksi vihje. Pimennystaulu laskettiin jaksolle, joka alkoi toukokuussa 205 eaa. [epoch]. Se on laskun lähtökohta eikä koneen valmistusvuosi. Suunnittelija olisi voinut käyttää sitä vielä vähän ennen laivan uppoamista [epoch].
+
+Paikka ei ole helpompi. Kuukaudet viittaavat Korintin siirtokuntiin. Vuonna 2008 Syrakusa, Arkhimedeen kaupunki, oli toinen kahdesta ehdokkaasta [games]. Vuoden 2017 tutkimus puhui sitä vastaan ja Luoteis-Kreikan Epeiroksen puolesta. Sama tutkimus luki kisojen joukosta rhodoslaisen paikallisjuhlan nimen ja ehdotti, että kone rakennettiin tuolla saarella epeiroslaiselle asiakkaalle [iversen]. Perustelu nojaa kahteen sanaan, ja se on hyvä, mutta kukaan ei ole löytänyt pajaa.
+
+## Toimiko se?
+
+Syöpyneestä metallista mitattuina pyörien hampaat ovat epätasaisia. Vuonna 2011 näihin mittauksiin perustuva simulaatio osoitti, että kalenterin osoitin olisi keskimäärin noin kaksi päivää väärässä ja pimennysten osoitin noin viisi. Toisinaan pimennys saattoi osua väärään kuukauteen [edmunds]. Tekijä epäilee, että laite tehtiin enemmän näytettäväksi kuin tarkkaan laskentaan [edmunds].
+
+Vuonna 2025 kaksi tutkijaa Argentiinassa meni pidemmälle. Kun virheet olivat mitattujen suuruisia, heidän simuloidut pyöränsä jumittuivat tai irtosivat toisistaan. Joko kone ei koskaan toiminut kunnolla tai todelliset virheet olivat pienempiä kuin ne, joita nyt mittaamme kahdentuhannen merivuoden jälkeen. Tekijät itse kehottavat varovaisuuteen, sillä tulos riippuu arvoista, joita kukaan ei voi tarkistaa [teeth].
+
+## Oliko se ainoa?
+
+Luultavasti ei. Useat antiikin kirjoittajat mainitsevat palloja, jotka liikkuivat kuin taivas, ja ainakin neljä heistä tekee sen toisistaan riippumatta [edmunds]. Cicero kuvaa Arkhimedeen tekemää palloa, joka näytti auringon, kuun ja viisi planeettaa, kunkin omalla nopeudellaan, ja sanoo, että se vietiin Syrakusasta, kun roomalaiset valtasivat kaupungin vuonna 212 eaa. [cicero]. Emme voi tarkistaa hänen kuvaustaan, eikä yhtään sellaista palloa ole säilynyt. Näin hyvin harkittua konetta on kuitenkin vaikea kuvitella ensimmäiseksi yritykseksi.
+
+Sen jälkeistä aineistoa on vähän. Seuraava tuntemamme hammaspyörillä toimiva väline on bysanttilainen aurinkokello noin vuodelta 520 jaa. Suuria tähtitieteellisiä kelloja, jotka näyttivät planeetat, ilmestyy Eurooppaan 1300-luvulla [edmunds]. Jos muita vastaavia oli, ne on ehkä sulatettu, sillä pronssin voi aina käyttää uudelleen. Antikytheran kone päätyi meille, koska sen laiva ei koskaan päässyt perille.

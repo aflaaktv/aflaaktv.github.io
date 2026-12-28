@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Vad användes Antikythera-mekanismen till?
+D En låda med kugghjul av brons gick under med ett skepp för omkring 2 100 år sedan. Den gjorde tid till visare: månen, förmörkelserna och spelens år.
+S Den var en modell av himlen med kugghjul, troligen driven för hand, från ungefär det andra eller tidiga första århundradet f.Kr.
+S Baksidan är väl förstådd: en kalender på 19 år, en cykel som förutsäger förmörkelser och en liten tavla för de grekiska spelen.
+S Framsidan visade solen och månen och, enligt maskinens egna inskrifter, fem planeter. Kugghjulen som rörde planeterna är förlorade.
+S Vem som gjorde den är okänt. Kalendern pekar mot nordvästra Grekland, och ett av spelen pekar mot Rhodos.
+S Hur väl den gick är omstritt. En simulering från 2025 fann att kuggfelen som uppmätts i den korroderade metallen skulle ha låst den.
+K 82 fragment finns kvar, ungefär en tredjedel av maskinen, med 30 kugghjul av brons.
+K Tavlorna på baksidan följer 235 månader på 19 år och förmörkelsecykeln på 223 månader.
+K Ett stift som rörde sig i en skåra fick månvisaren att öka och minska farten, som den verkliga månen gör.
+K Den gick under med ett skepp omkring 60 f.Kr., tio år upp eller ned.
+U Vem som konstruerade den, i vilken verkstad och för vem.
+U Hur planeterna på framsidan drevs. Det finns flera modeller, och ingen kan bevisas.
+U Hur noggrant den gick när den var ny.
+U Om det fanns många som den. Någon andra har aldrig hittats.
+===
+År 1901 bärgade dykare statyer från ett antikt vrak utanför den lilla grekiska ön Antikythera. Klumpar av korroderad brons kom också upp, och ingen på museet i Aten visste vad de var. I maj 1902 lade en besökare, den tidigare ministern Spyridon Stais, märke till kugghjul och skrift på dem [jones].
+
+Mer än hundra års arbete har gjort klumparna till den mest komplicerade maskin vi har från antiken. Gruppen som läste kugghjulen kallar den ”tekniskt mer komplex än någon känd anordning under åtminstone ett årtusende därefter” [decoding].
+
+## Vad som är kvar
+
+Maskinen är nu i 82 bitar. Bara ungefär en tredjedel av originalet finns kvar, med 30 kugghjul. Den största biten rymmer 27 av dem [model]. Den satt i en låda med träram på ungefär 32 gånger 19 gånger 10 centimeter, ungefär som en tjock bok, och vreds troligen för hand [decoding].
+
+Ingen kan plocka isär bitarna, så forskarna såg igenom dem. År 2005 röntgade en grupp dem från många vinklar och fotograferade ytorna i skiftande ljus. Bokstäver som hade varit dolda inne i metallen blev läsliga, och det blev hjulens kuggar också [decoding] [model]. Mycket av det som följer kommer från de bilderna.
+
+## Baksidan: månader och förmörkelser
+
+Den stora övre tavlan på baksidan är en spiral med fem varv, delad i 235 månader. Det är nästan exakt 19 år, tiden som går innan samma månfas återkommer på samma datum [decoding]. Namnen på de tolv månaderna lästes 2008. De hör till en kalender av korintisk typ [games].
+
+Den nedre tavlan är en spiral med fyra varv och 223 månader. Förmörkelser följer ett mönster av den längden: efter 223 månader kommer en liknande tillbaka. Små tecken på tavlan markerar de månader då en sol- eller månförmörkelse var möjlig [decoding].
+
+En liten tavla bredvid överraskade alla. Först trodde man att den följde en cykel på 76 år. År 2008 visade det sig att den räknar fyra, med namnen på de stora idrottsspelen skrivna runt om, bland dem Olympia [games]. Maskinen tjänade alltså inte bara astronomin. Den band himlen till den kalender som människor levde efter.
+
+## En måne som byter fart
+
+Månen korsar inte himlen i jämn takt. Den går lite fortare i en del av sin bana och långsammare i en annan. Det byggde konstruktören in. Ett kugghjul bär ett litet stift som glider i en skåra i hjulet bredvid. Eftersom de två inte har samma mittpunkt ligger det andra än före, än efter [decoding].
+
+Den grekiske astronomen Hipparchos arbetade med den här rörelsen mellan ungefär 146 och 128 f.Kr. [decoding]. Maskinen omsätter idén i metall.
+
+## Framsidan: sol, måne och planeter
+
+Framsidan hade en ring för djurkretsen och en ring för kalendern. Kalenderringen är bruten, och bara en del av dess rad av mycket små hål finns kvar. År 2024 använde två forskare i Glasgow statistik lånad från sökandet efter gravitationsvågor för att uppskatta hur många hål det fanns. Svaret blev 354 eller 355, dagarna i ett månår. En ring med 365 hål, som man länge antog, stämmer inte [ring].
+
+Inskrifterna talar också om planeterna. De nämner långa perioder för dem: talet 462 står i delen om Venus och 442 i delen om Saturnus [model]. År 2021 använde en grupp i London dessa tal för att utforma en framsida med alla de fem planeter som grekerna kände till. Medlemmarna säger tydligt var det tar slut: så mycket saknas att de ”inte kan påstå att vår modell är en kopia av originalet” [model].
+
+## När, och var
+
+Skeppet sjönk omkring 60 f.Kr., tio år upp eller ned, att döma av keramiken och mynten [epoch]. Maskinen är äldre, men hur mycket är omstritt. Gruppen från 2006 placerade skriften mellan 150 och 100 f.Kr. [decoding]. Andra specialister läser samma bokstäver försiktigare och tillåter ett längre spann, från slutet av det tredje århundradet f.Kr. till det första [jones].
+
+Det finns ytterligare en ledtråd. Förmörkelsetavlan räknades ut för en cykel som började i maj 205 f.Kr. [epoch]. Det är beräkningens startpunkt, och inte året då maskinen gjordes. En konstruktör kunde fortfarande ha använt den strax innan skeppet sjönk [epoch].
+
+Platsen är inte lättare. Månaderna pekar mot kolonier till Korinth. År 2008 var Syrakusa, Arkimedes stad, en av två kandidater [games]. En studie från 2017 argumenterade mot den och för Epirus i nordvästra Grekland. Samma studie läste namnet på en lokal fest på Rhodos bland spelen och föreslog att maskinen byggdes på den ön för en kund från Epirus [iversen]. Det är ett argument utifrån två ord, och ett bra sådant, men ingen har hittat verkstaden.
+
+## Fungerade den?
+
+Mätta på den korroderade metallen är hjulens kuggar ojämna. År 2011 fann en simulering byggd på de mätningarna att kalendervisaren skulle slå fel med ungefär två dagar i snitt och förmörkelsevisaren med ungefär fem. Vid vissa tidpunkter kunde en förmörkelse hamna i fel månad [edmunds]. Författaren misstänker att apparaten gjordes mer för att visa upp än för exakta beräkningar [edmunds].
+
+År 2025 gick två forskare i Argentina längre. Med fel så stora som de uppmätta låste sig deras simulerade kugghjul eller gled isär. Antingen gick maskinen aldrig ordentligt, eller så var de verkliga felen mindre än det vi mäter i dag, efter två tusen år i havet. Författarna ber själva om försiktighet, eftersom resultatet beror på värden som ingen kan kontrollera [teeth].
+
+## Var den den enda?
+
+Troligen inte. Flera antika författare nämner klot som rörde sig som himlen, och minst fyra av dem gör det oberoende av varandra [edmunds]. Cicero beskriver ett klot gjort av Arkimedes som visade solen, månen och de fem planeterna, var och en med sin egen fart, och säger att det fördes bort från Syrakusa när romarna intog staden 212 f.Kr. [cicero]. Vi kan inte kontrollera hans beskrivning, och inget sådant klot finns kvar. Men en så genomtänkt maskin är svår att föreställa sig som ett första försök.
+
+Det som kom efteråt är magert. Nästa instrument med kugghjul som vi känner till är ett bysantinskt solur från omkring 520 e.Kr. Stora astronomiska ur som visade planeterna dyker upp i Europa på 1300-talet [edmunds]. Om det fanns andra som den kan de ha smälts ned, för brons går alltid att använda igen. Antikythera-mekanismen nådde oss för att dess skepp aldrig kom fram.

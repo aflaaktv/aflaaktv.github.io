@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Para que servia o mecanismo de Anticítera?
+D Uma caixa de engrenagens de bronze afundou com um navio há cerca de 2.100 anos. Ela transformava o tempo em ponteiros: a Lua, os eclipses e o ano dos Jogos.
+S Era um modelo do céu com engrenagens, provavelmente movido à mão, de por volta do século II ou início do século I a.C.
+S A parte de trás é bem compreendida: um calendário de 19 anos, um ciclo que prevê eclipses e um pequeno mostrador para os jogos gregos.
+S A frente mostrava o Sol e a Lua e, segundo suas próprias inscrições, cinco planetas. As engrenagens que moviam os planetas se perderam.
+S Não se sabe quem o fez. O calendário aponta para o noroeste da Grécia, e um de seus jogos aponta para Rodes.
+S Discute-se quão bem ele funcionava. Uma simulação de 2025 concluiu que os erros das engrenagens medidos no metal corroído o teriam travado.
+K Restam 82 fragmentos, cerca de um terço da máquina, com 30 engrenagens de bronze.
+K Os mostradores de trás seguem 235 meses em 19 anos e o ciclo de eclipses de 223 meses.
+K Um pino que se movia numa fenda fazia o ponteiro da Lua acelerar e desacelerar, como faz a Lua de verdade.
+K Afundou com um navio por volta de 60 a.C., com margem de dez anos.
+U Quem o projetou, em que oficina e para quem.
+U Como os planetas da frente eram movidos. Existem vários modelos, e nenhum pode ser provado.
+U Com que precisão funcionava quando era novo.
+U Se havia muitos como ele. Nunca se encontrou um segundo.
+===
+Em 1901, mergulhadores retiravam estátuas de um naufrágio antigo perto da pequena ilha grega de Anticítera. Blocos de bronze corroído também subiram, e ninguém no museu de Atenas sabia o que eram. Em maio de 1902 um visitante, o ex-ministro Spyridon Stais, notou neles rodas dentadas e escrita [jones].
+
+Mais de um século de trabalho transformou aqueles blocos na máquina mais complicada que temos do mundo antigo. A equipe que leu suas engrenagens a chama de “tecnicamente mais complexa do que qualquer dispositivo conhecido por pelo menos um milênio depois” [decoding].
+
+## O que resta
+
+A máquina está hoje em 82 pedaços. Só cerca de um terço do original sobreviveu, com 30 engrenagens. O maior pedaço guarda 27 delas [model]. Ela ficava numa caixa com moldura de madeira de cerca de 32 por 19 por 10 centímetros, mais ou menos o tamanho de um livro grosso, e provavelmente era girada à mão [decoding].
+
+Ninguém pode desmontar os pedaços, então os pesquisadores olharam através deles. Em 2005 uma equipe os examinou com raios X de muitos ângulos e fotografou suas superfícies sob luz variável. Letras que estavam escondidas dentro do metal ficaram legíveis, assim como os dentes das engrenagens [decoding] [model]. Boa parte do que segue vem dessas imagens.
+
+## A parte de trás: meses e eclipses
+
+O grande mostrador superior de trás é uma espiral de cinco voltas, dividida em 235 meses. São quase exatamente 19 anos, o período após o qual a mesma fase da Lua volta à mesma data [decoding]. Os nomes dos doze meses foram lidos em 2008. Pertencem a um calendário de tipo coríntio [games].
+
+O mostrador inferior é uma espiral de quatro voltas com 223 meses. Os eclipses seguem um padrão dessa duração: depois de 223 meses, um parecido retorna. Pequenos sinais no mostrador marcam os meses em que um eclipse do Sol ou da Lua era possível [decoding].
+
+Um pequeno mostrador ao lado deles surpreendeu a todos. Primeiro se pensou que seguia um ciclo de 76 anos. Em 2008 descobriu-se que conta quatro, com os nomes dos grandes jogos atléticos escritos em volta, entre eles Olímpia [games]. Portanto a máquina não servia só à astronomia. Ela ligava o céu ao calendário pelo qual as pessoas viviam.
+
+## Uma Lua que muda de velocidade
+
+A Lua não atravessa o céu em ritmo constante. Ela anda um pouco mais depressa numa parte da órbita e mais devagar em outra. O construtor incluiu isso. Uma engrenagem leva um pequeno pino, que desliza numa fenda cortada na engrenagem ao lado. Como as duas não têm o mesmo centro, a segunda ora se adianta, ora se atrasa [decoding].
+
+O astrônomo grego Hiparco estudou esse movimento entre cerca de 146 e 128 a.C. [decoding]. A máquina põe a ideia em metal.
+
+## A frente: Sol, Lua e planetas
+
+A frente tinha um anel para o zodíaco e um anel para o calendário. O anel do calendário está quebrado, e só resta parte de sua fileira de furos minúsculos. Em 2024 dois pesquisadores de Glasgow usaram uma estatística emprestada da busca por ondas gravitacionais para estimar quantos furos havia. A resposta foi 354 ou 355, os dias de um ano lunar. Um anel de 365 furos, como se supôs por muito tempo, não se encaixa [ring].
+
+As inscrições falam também dos planetas. Citam para eles períodos longos: o número 462 está na parte sobre Vênus, e 442 na parte sobre Saturno [model]. Em 2021 uma equipe de Londres usou esses números para projetar uma frente com os cinco planetas conhecidos pelos gregos. Seus membros dizem com clareza onde isso termina: falta tanta coisa que “não podemos afirmar que nosso modelo é uma réplica do original” [model].
+
+## Quando e onde
+
+O navio afundou por volta de 60 a.C., com margem de dez anos, a julgar por sua cerâmica e suas moedas [epoch]. A máquina é mais antiga, mas quanto, é discutido. A equipe de 2006 situou sua escrita entre 150 e 100 a.C. [decoding]. Outros especialistas leem as mesmas letras com mais cautela e admitem um intervalo maior, do fim do século III a.C. ao século I [jones].
+
+Há mais uma pista. O mostrador dos eclipses foi calculado para um ciclo que começou em maio de 205 a.C. [epoch]. Esse é o ponto de partida do cálculo, e não o ano em que a máquina foi feita. Um projetista ainda poderia tê-lo usado pouco antes de o navio afundar [epoch].
+
+O lugar não é mais fácil. Os meses apontam para colônias de Corinto. Em 2008 Siracusa, a cidade de Arquimedes, era uma das duas candidatas [games]. Um estudo de 2017 argumentou contra ela e a favor do Epiro, no noroeste da Grécia. O mesmo estudo leu entre os jogos o nome de um festival local de Rodes e sugeriu que a máquina foi construída nessa ilha para um cliente do Epiro [iversen]. É um argumento a partir de duas palavras, e um bom argumento, mas ninguém encontrou a oficina.
+
+## Funcionava?
+
+Medidos no metal corroído, os dentes das engrenagens são irregulares. Em 2011 uma simulação baseada nessas medidas concluiu que o ponteiro do calendário erraria cerca de dois dias em média, e o dos eclipses, cerca de cinco. Em alguns momentos um eclipse podia cair no mês errado [edmunds]. Seu autor suspeita que o aparelho foi feito mais para mostrar do que para calcular com exatidão [edmunds].
+
+Em 2025 dois pesquisadores da Argentina foram além. Com erros tão grandes quanto os medidos, as engrenagens simuladas travavam ou se separavam. Ou a máquina nunca funcionou direito, ou os erros reais eram menores do que os que medimos hoje, depois de dois mil anos no mar. Os próprios autores pedem cautela, porque o resultado depende de valores que ninguém pode verificar [teeth].
+
+## Era a única?
+
+Provavelmente não. Vários autores antigos mencionam esferas que se moviam como o céu, e pelo menos quatro deles o fazem de forma independente [edmunds]. Cícero descreve uma esfera feita por Arquimedes que mostrava o Sol, a Lua e os cinco planetas, cada um em sua velocidade, e diz que ela foi levada de Siracusa quando os romanos tomaram a cidade em 212 a.C. [cicero]. Não podemos conferir sua descrição, e nenhuma esfera assim sobreviveu. Mas é difícil imaginar uma máquina tão bem pensada como primeira tentativa.
+
+O que veio depois é pouco. O próximo instrumento com engrenagens que conhecemos é um relógio de sol bizantino de cerca de 520 d.C. Grandes relógios astronômicos que mostravam os planetas aparecem na Europa no século XIV [edmunds]. Se houve outros como ele, talvez tenham sido derretidos, já que o bronze sempre pode ser reutilizado. O mecanismo de Anticítera chegou até nós porque seu navio nunca chegou.
