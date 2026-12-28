@@ -46,3 +46,7 @@ haruna|El monte Haruna visto desde Shibukawa. Su piedra pómez del siglo VI sepu
 derinkuyu|Una puerta de piedra en su hueco, junto a una escalera, Derinkuyu
 derinkuyu2|Un pozo de ventilación de Derinkuyu visto desde arriba
 derinkuyu3|Escalones y salas excavados en la roca, Derinkuyu (foto aclarada)
+gunmapots|Cerámica funeraria entre las piedras del yacimiento de Shibukawa: una vasija rota y un cuenco pequeño
+gunmatombs|Dos de las cuatro tumbas cuadradas de piedra durante la excavación
+antikythera|El fragmento más grande del mecanismo de Anticitera, con su rueda dentada principal. Museo Arqueológico Nacional de Atenas
+antikythera2|La otra cara del mismo fragmento: es la que miraba hacia la parte trasera de la máquina

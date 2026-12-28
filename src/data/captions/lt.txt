@@ -46,3 +46,7 @@ haruna|Harunos kalnas iš Shibukawos. Jo 6 amžiaus pemza užpylė kapus; pači�
 derinkuyu|Akmeninės durys nišoje prie laiptų, Derinkuju
 derinkuyu2|Žvilgsnis žemyn į Derinkuju vėdinimo šachtą
 derinkuyu3|Uoloje iškalti laiptai ir patalpos, Derinkuju (nuotrauka pašviesinta)
+gunmapots|Laidotuvių keramika tarp akmenų Šibukavos radimvietėje: sudužęs puodas ir mažas dubenėlis
+gunmatombs|Du iš keturių kvadratinių akmeninių kapų kasinėjimų metu
+antikythera|Didžiausias Antikiteros mechanizmo gabalas su pagrindiniu krumpliaračiu. Nacionalinis archeologijos muziejus Atėnuose
+antikythera2|Kita to paties gabalo pusė: ji buvo atsukta į mašinos galą

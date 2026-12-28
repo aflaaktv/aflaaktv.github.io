@@ -46,3 +46,7 @@ haruna|Sopka Haruna při pohledu ze Šibukawy. Její pemza ze 6. století zasypa
 derinkuyu|Kamenné dveře ve výklenku vedle schodiště, Derinkuyu
 derinkuyu2|Pohled dolů větrací šachtou v Derinkuyu
 derinkuyu3|Schody a místnosti vytesané ve skále, Derinkuyu (snímek je zesvětlený)
+gunmapots|Pohřební keramika mezi kameny na nalezišti v Šibukawě: rozbitá nádoba a malá miska
+gunmatombs|Dvě ze čtyř čtvercových kamenných hrobek během výkopu
+antikythera|Největší úlomek mechanismu z Antikythéry s hlavním ozubeným kolem. Národní archeologické muzeum v Athénách
+antikythera2|Druhá strana téhož úlomku: směřovala k zadní části stroje

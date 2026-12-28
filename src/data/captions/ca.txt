@@ -46,3 +46,7 @@ haruna|El mont Haruna vist des de Shibukawa. La seva pedra tosca del segle VI va
 derinkuyu|Una porta de pedra al seu entrant, al costat d’una escala, Derinkuyu
 derinkuyu2|Un pou de ventilació de Derinkuyu vist des de dalt
 derinkuyu3|Graons i cambres excavats a la roca, Derinkuyu (foto aclarida)
+gunmapots|Ceràmica funerària entre les pedres del jaciment de Shibukawa: un vas trencat i un bol petit
+gunmatombs|Dues de les quatre tombes quadrades de pedra durant l’excavació
+antikythera|El fragment més gran del mecanisme d’Anticitera, amb la seva roda dentada principal. Museu Arqueològic Nacional d’Atenes
+antikythera2|L’altra cara del mateix fragment: era la que mirava cap a la part de darrere de la màquina

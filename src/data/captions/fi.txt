@@ -46,3 +46,7 @@ haruna|Haruna-vuori Shibukawasta nähtynä. Sen 500-luvun hohkakivi hautasi haud
 derinkuyu|Kiviovi syvennyksessään portaikon vieressä, Derinkuyu
 derinkuyu2|Näkymä alas tuuletuskuiluun Derinkuyussa
 derinkuyu3|Kallioon hakattuja portaita ja huoneita, Derinkuyu (kuvaa on vaalennettu)
+gunmapots|Hautajaisten keramiikkaa kivien välissä Shibukawan löytöpaikalla: rikkoutunut ruukku ja pieni kulho
+gunmatombs|Kaksi neljästä neliönmuotoisesta kivihaudasta kaivausten aikana
+antikythera|Antikytheran koneen suurin kappale, jossa on sen päähammaspyörä. Kansallinen arkeologinen museo, Ateena
+antikythera2|Saman kappaleen toinen puoli: tämä puoli osoitti koneen taakse

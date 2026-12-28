@@ -1,6 +1,6 @@
 export default {
   slug: 'gunma-stone-tombs-haruna-pumice', date: '2026-12-25', event: '2026-12-22', rank: 3, topic: 'arch', cat: ['civilizations', 'earth'], state: 'strong', year: 530, place: [36.52, 139.03],
-  pic: 'haruna',
+  pic: 'gunmapots', figs: [['gunmatombs', 1], ['haruna', 2]],
   en: {
     title: 'A volcano sealed four stone tombs in Japan, with the funeral pots still on top',
     dek: 'Pumice from Mount Haruna buried them in the sixth century. Under it, pottery left at the burials stood where the mourners had put it.',

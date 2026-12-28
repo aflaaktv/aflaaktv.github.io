@@ -46,3 +46,7 @@ haruna|O monte Haruna visto de Shibukawa. Sua pedra-pomes do século VI soterrou
 derinkuyu|Uma porta de pedra em seu nicho, ao lado de uma escada, Derinkuyu
 derinkuyu2|Um poço de ventilação de Derinkuyu visto de cima
 derinkuyu3|Degraus e salas escavados na rocha, Derinkuyu (foto clareada)
+gunmapots|Cerâmica funerária entre as pedras do sítio de Shibukawa: um pote quebrado e uma tigela pequena
+gunmatombs|Dois dos quatro túmulos quadrados de pedra durante a escavação
+antikythera|O maior fragmento do mecanismo de Anticítera, com sua roda dentada principal. Museu Arqueológico Nacional de Atenas
+antikythera2|O outro lado do mesmo fragmento: era o lado voltado para a parte de trás da máquina

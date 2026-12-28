@@ -46,3 +46,7 @@ haruna|Shibukavadan koʻrinadigan Haruna togʻi. Uning VI asrdagi pemzasi qabrla
 derinkuyu|Zina yonidagi tokchasida turgan tosh eshik, Derinkuyu
 derinkuyu2|Derinkuyudagi shamollatish qudug‘iga yuqoridan nazar
 derinkuyu3|Qoyaga oʻyib ishlangan zinapoya va xonalar, Derinkuyu (surat yoritilgan)
+gunmapots|Shibukavadagi qazishma joyida toshlar orasidagi dafn sopollari: singan idish va kichik kosa
+gunmatombs|Toʻrtta kvadrat tosh qabrdan ikkitasi qazish paytida
+antikythera|Antikitera mexanizmining eng katta boʻlagi va uning asosiy tishli gʻildiragi. Milliy arxeologiya muzeyi, Afina
+antikythera2|Oʻsha boʻlakning boshqa tomoni: u mashinaning orqa tomoniga qaragan

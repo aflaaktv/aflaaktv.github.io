@@ -1,0 +1,6 @@
+---
+// Who made a photo and under what licence. A photo given to us by its owner for one page has no licence and no link: `only` names that page, `byJa` is the owner's own wording for the Japanese page.
+import { credit, licence } from '../data/pictures.js';
+const { name, lang, link = false } = Astro.props, p = credit(name);
+---
+{lang === 'ja' && p.byJa ? p.byJa : p.by}{p.lic && <>, {p.licUrl ? <a href={p.licUrl} rel="license noopener">{licence(p, lang)}</a> : licence(p, lang)}</>}{link && p.src && <>, <a href={p.src} rel="noopener">Wikimedia Commons</a></>}

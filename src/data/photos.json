@@ -585,5 +585,65 @@
    "درج وغرف محفورة في الصخر في ديرينكويو (زِيدت إضاءة الصورة)"
   ],
   "tall": 1120
+ },
+ "antikythera": {
+  "w": 1897,
+  "h": 1262,
+  "x": 56,
+  "y": 42,
+  "c": "#5f7a5c",
+  "by": "Zde",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera,_150-100_BC,_NAMA,_191435.jpg",
+  "cap": [
+   "The largest piece of the Antikythera mechanism, with its main gear wheel. National Archaeological Museum, Athens",
+   "أكبر قطعة من آلة أنتيكيثيرا وفيها ترسها الرئيسي. المتحف الأثري الوطني في أثينا"
+  ],
+  "tall": 1116
+ },
+ "antikythera2": {
+  "w": 1897,
+  "h": 1262,
+  "x": 49,
+  "y": 48,
+  "c": "#a8894f",
+  "by": "Aleksandr Zykov",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Archaeological_museum,_Athens_(4975918047).jpg",
+  "cap": [
+   "The other side of the same piece: this side faced the back of the machine",
+   "الجانب الآخر من القطعة نفسها، وهو الجانب المتجه إلى ظهر الآلة"
+  ]
+ },
+ "gunmapots": {
+  "w": 2000,
+  "h": 1333,
+  "x": 56,
+  "y": 52,
+  "c": "#8a5a3c",
+  "by": "Gunma Archaeological Research Foundation",
+  "cap": [
+   "Funeral pottery among the stones at the site in Shibukawa: a broken pot and a small bowl",
+   "أوانٍ جنائزية بين الحجارة في موقع شيبوكاوا: إناء مكسور ووعاء صغير"
+  ],
+  "tall": 637,
+  "byJa": "群馬県埋蔵文化財調査事業団提供",
+  "only": "gunma-stone-tombs-haruna-pumice"
+ },
+ "gunmatombs": {
+  "w": 2000,
+  "h": 1333,
+  "x": 50,
+  "y": 58,
+  "c": "#7a6a55",
+  "by": "Gunma Archaeological Research Foundation",
+  "cap": [
+   "Two of the four square stone tombs during the excavation",
+   "اثنان من القبور الحجرية المربعة الأربعة أثناء التنقيب"
+  ],
+  "byJa": "群馬県埋蔵文化財調査事業団提供",
+  "only": "gunma-stone-tombs-haruna-pumice"
  }
 }
