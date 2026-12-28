@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Para saan ang mekanismong Antikythera?
+D Isang kahon ng mga gear na bronse ang lumubog kasama ng barko mga 2,100 taon na ang nakalipas. Ginagawa nitong kamay ng orasan ang panahon: ang Buwan, ang mga eklipse at ang taon ng mga palaro.
+S Isa itong modelo ng langit na pinaaandar ng mga gear, malamang na pinaiikot ng kamay, mula humigit-kumulang ika-2 o unang bahagi ng ika-1 siglo BCE.
+S Nauunawaan nang mabuti ang likod nito: isang kalendaryong 19 na taon, isang siklong humuhula ng mga eklipse at isang maliit na dial para sa mga palarong Griyego.
+S Ipinakita ng harap ang Araw at Buwan at, ayon sa sarili nitong mga nakaukit na sulat, limang planeta. Nawala na ang mga gear na nagpapagalaw sa mga planeta.
+S Hindi alam kung sino ang gumawa nito. Itinuturo ng kalendaryo ang hilagang-kanlurang Gresya, at itinuturo ng isa sa mga palaro ang Rhodes.
+S Pinagtatalunan kung gaano ito kahusay umandar. Natuklasan ng isang simulasyon noong 2025 na ang mga mali sa ngipin na nasukat sa kinalawang na metal ay magpapabara rito.
+K 82 piraso ang natira, mga isang-katlo ng makina, na may 30 gear na bronse.
+K Sinusubaybayan ng mga dial sa likod ang 235 buwan sa 19 na taon at ang 223-buwang siklo ng eklipse.
+K Isang pin na gumagalaw sa isang hiwa ang nagpabilis at nagpabagal sa kamay ng Buwan, gaya ng ginagawa ng tunay na Buwan.
+K Lumubog ito kasama ng barko bandang 60 BCE, mas maaga o mas huli nang sampung taon.
+U Kung sino ang nagdisenyo nito, sa aling pagawaan at para kanino.
+U Kung paano pinagalaw ang mga planeta sa harap. May ilang modelo, at walang mapapatunayan sa mga ito.
+U Kung gaano ito katumpak umandar noong bago pa.
+U Kung marami bang katulad nito. Wala pang natatagpuang ikalawa.
+===
+Noong 1901, nag-aahon ng mga estatwa ang mga maninisid mula sa isang sinaunang lumubog na barko malapit sa maliit na pulong Griyego ng Antikythera. May mga kimpal ng kinalawang na bronse ring naiahon, at walang sinuman sa museo sa Athens ang nakaalam kung ano ang mga iyon. Noong Mayo 1902, isang bisita, ang dating ministrong si Spyridon Stais, ang nakapansin ng mga gulong na may ngipin at ng sulat sa mga ito [jones].
+
+Mahigit isang siglong pag-aaral ang gumawa sa mga kimpal na iyon na pinakamasalimuot na makinang mayroon tayo mula sa sinaunang mundo. Tinatawag ito ng pangkat na bumasa sa mga gear nito na “mas masalimuot sa teknikal na paraan kaysa alinmang kilalang aparato sa loob ng hindi bababa sa isang milenyo pagkatapos nito” [decoding].
+
+## Ang natira rito
+
+Nasa 82 piraso na ngayon ang makina. Mga isang-katlo lamang ng orihinal ang natira, na may 30 gear. Nasa pinakamalaking piraso ang 27 sa mga ito [model]. Dati itong nasa kahong may balangkas na kahoy na mga 32 por 19 por 10 sentimetro, halos kasinlaki ng makapal na aklat, at malamang na pinaiikot ng kamay [decoding].
+
+Walang makakakalas sa mga piraso, kaya sumilip ang mga mananaliksik sa loob ng mga ito. Noong 2005, in-X-ray ng isang pangkat ang mga ito mula sa maraming anggulo at kinunan ng larawan ang mga ibabaw sa ilalim ng nagbabagong liwanag. Nabasa ang mga titik na nakatago sa loob ng metal, at nakita rin ang mga ngipin ng mga gulong [decoding] [model]. Mula sa mga larawang iyon ang marami sa mga susunod.
+
+## Ang likod: mga buwan at eklipse
+
+Ang malaking dial sa itaas ng likod ay isang spiral na may limang ikot, hinati sa 235 buwan. Halos eksaktong 19 na taon iyon, ang tagal bago bumalik ang parehong anyo ng Buwan sa parehong petsa [decoding]. Nabasa ang mga pangalan ng labindalawang buwan noong 2008. Kabilang ang mga ito sa isang kalendaryong uring Corinto [games].
+
+Ang dial sa ibaba ay isang spiral na may apat na ikot at 223 buwan. Sumusunod ang mga eklipse sa isang padrong ganoon kahaba: pagkalipas ng 223 buwan, may bumabalik na katulad. Minamarkahan ng maliliit na tanda sa dial ang mga buwan kung kailan posible ang eklipse ng Araw o ng Buwan [decoding].
+
+Ikinagulat ng lahat ang isang maliit na dial sa tabi ng mga ito. Noong una, inakalang sinusubaybayan nito ang isang siklong 76 na taon. Noong 2008, lumabas na bumibilang ito ng apat, at nakasulat sa paligid nito ang mga pangalan ng malalaking palarong pang-atleta, kabilang ang Olympia [games]. Kaya hindi lamang astronomiya ang pinaglingkuran ng makina. Iniugnay nito ang langit sa kalendaryong sinusunod ng mga tao sa kanilang pamumuhay.
+
+## Isang Buwan na nagbabago ng bilis
+
+Hindi pantay ang bilis ng Buwan sa pagtawid nito sa langit. Mas mabilis ito nang kaunti sa isang bahagi ng orbit nito at mas mabagal sa iba. Isinama iyon ng gumawa sa makina. May maliit na pin ang isang gear na dumudulas sa isang hiwa sa katabing gear. Dahil hindi iisa ang gitna ng dalawa, minsan ay nauuna ang ikalawa, minsan ay nahuhuli [decoding].
+
+Pinag-aralan ng astronomong Griyego na si Hipparchus ang galaw na ito sa pagitan ng humigit-kumulang 146 at 128 BCE [decoding]. Ginagawang metal ng makina ang ideya.
+
+## Ang harap: Araw, Buwan at mga planeta
+
+Sa harap ay may isang singsing para sa zodiac at isang singsing para sa kalendaryo. Basag ang singsing ng kalendaryo, at bahagi na lamang ng hanay ng maliliit na butas nito ang natira. Noong 2024, gumamit ang dalawang mananaliksik sa Glasgow ng estadistikang hiniram mula sa paghahanap ng mga gravitational wave upang tantiyahin kung ilan ang mga butas. Ang sagot ay 354 o 355, ang mga araw ng isang taong lunar. Hindi tugma ang singsing na may 365 butas, na matagal na ipinalagay [ring].
+
+Binabanggit din ng mga nakaukit na sulat ang mga planeta. Nagbibigay ang mga ito ng mahahabang panahon para sa mga planeta: ang bilang na 462 ay nasa bahaging tungkol sa Venus, at ang 442 ay nasa bahaging tungkol sa Saturn [model]. Noong 2021, ginamit ng isang pangkat sa London ang mga bilang na ito upang magdisenyo ng harap na may lahat ng limang planetang kilala ng mga Griyego. Malinaw na sinasabi ng mga miyembro nito kung saan nagtatapos ang kaalaman: napakarami ng nawawala kaya “hindi namin maaangkin na ang aming modelo ay replika ng orihinal” [model].
+
+## Kailan, at saan
+
+Lumubog ang barko bandang 60 BCE, mas maaga o mas huli nang sampung taon, batay sa mga palayok at barya nito [epoch]. Mas matanda ang makina, ngunit pinagtatalunan kung gaano. Inilagay ng pangkat noong 2006 ang sulat nito sa pagitan ng 150 at 100 BCE [decoding]. Mas maingat na binabasa ng ibang espesyalista ang parehong mga titik at tumatanggap sila ng mas mahabang saklaw, mula sa dulo ng ika-3 siglo BCE hanggang sa una [jones].
+
+May isa pang palatandaan. Kinalkula ang dial ng eklipse para sa isang siklong nagsimula noong Mayo 205 BCE [epoch]. Iyon ang simula ng kalkulasyon, at hindi ang taon kung kailan ginawa ang makina. Maaaring ginamit pa rin iyon ng isang tagadisenyo hindi nagtagal bago lumubog ang barko [epoch].
+
+Hindi mas madali ang tanong kung saan. Itinuturo ng mga buwan ang mga kolonya ng Corinto. Noong 2008, isa sa dalawang kandidato ang Syracuse, ang lungsod ni Archimedes [games]. Tinutulan ito ng isang pag-aaral noong 2017, na pumabor sa Epirus sa hilagang-kanlurang Gresya. Nabasa ng parehong pag-aaral sa mga palaro ang pangalan ng isang lokal na pista ng Rhodes, at iminungkahi nitong ginawa ang makina sa pulong iyon para sa isang kliyente mula sa Epirus [iversen]. Argumento iyon mula sa dalawang salita, at mahusay na argumento, ngunit wala pang nakakahanap sa pagawaan.
+
+## Gumana ba ito?
+
+Kapag sinukat sa kinalawang na metal, hindi pantay ang mga ngipin ng mga gulong. Noong 2011, natuklasan ng isang simulasyong batay sa mga sukat na iyon na magkakamali ang kamay ng kalendaryo nang mga dalawang araw sa karaniwan at ang kamay ng eklipse nang mga lima. Sa ilang sandali, maaaring mapunta ang isang eklipse sa maling buwan [edmunds]. Hinala ng may-akda na mas ginawa ang aparato para ipakita kaysa para sa tumpak na pagkalkula [edmunds].
+
+Noong 2025, mas malayo ang narating ng dalawang mananaliksik sa Argentina. Sa mga maling kasinlaki ng mga nasukat, bumara o naghiwalay ang mga gear sa kanilang simulasyon. Maaaring hindi kailanman umandar nang maayos ang makina, o mas maliit ang tunay na mga mali kaysa sa nasusukat natin ngayon, pagkaraan ng dalawang libong taon sa dagat. Ang mga may-akda mismo ang humihiling ng pag-iingat, dahil nakasalalay ang resulta sa mga halagang walang makapagsusuri [teeth].
+
+## Ito lang ba ang isa?
+
+Malamang na hindi. Binabanggit ng ilang sinaunang manunulat ang mga globong gumagalaw na parang langit, at hindi bababa sa apat sa kanila ang gumawa nito nang hiwalay sa isa’t isa [edmunds]. Inilalarawan ni Cicero ang isang globong gawa ni Archimedes na nagpakita ng Araw, Buwan at limang planeta, bawat isa sa sarili nitong bilis, at sinasabi niyang kinuha iyon mula sa Syracuse nang sakupin ng mga Romano ang lungsod noong 212 BCE [cicero]. Hindi natin masusuri ang kanyang paglalarawan, at walang ganoong globong natira. Ngunit mahirap isiping unang subok ang isang makinang ganito kahusay ang pagkakaisip.
+
+Kakaunti ang sumunod dito. Ang susunod na kasangkapang may gear na alam natin ay isang Byzantine na orasang pang-araw mula mga 520 CE. Lumitaw sa Europa noong ika-14 na siglo ang malalaking orasang astronomikal na nagpapakita ng mga planeta [edmunds]. Kung may iba pang katulad nito, maaaring tinunaw ang mga iyon, dahil laging magagamit muli ang bronse. Nakarating sa atin ang mekanismong Antikythera dahil hindi kailanman nakarating ang barko nito.

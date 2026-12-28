@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Cỗ máy Antikythera dùng để làm gì?
+D Một chiếc hộp bánh răng bằng đồng đã chìm cùng con tàu khoảng 2.100 năm trước. Nó biến thời gian thành kim chỉ: Mặt Trăng, nhật nguyệt thực và năm của các đại hội.
+S Đó là một mô hình bầu trời chạy bằng bánh răng, có lẽ được quay bằng tay, vào khoảng thế kỷ 2 hoặc đầu thế kỷ 1 TCN.
+S Mặt sau của nó đã được hiểu rõ: một bộ lịch 19 năm, một chu kỳ dự báo nhật nguyệt thực và một mặt số nhỏ cho các đại hội Hy Lạp.
+S Mặt trước cho thấy Mặt Trời, Mặt Trăng và, theo chính các dòng khắc của nó, năm hành tinh. Những bánh răng làm các hành tinh chuyển động đã mất.
+S Không rõ ai đã làm ra nó. Bộ lịch chỉ về phía tây bắc Hy Lạp, còn một trong các đại hội chỉ về Rhodes.
+S Nó chạy tốt đến đâu vẫn còn tranh cãi. Một mô phỏng năm 2025 cho thấy sai số răng đo được trên kim loại bị ăn mòn sẽ làm nó kẹt.
+K Còn lại 82 mảnh, khoảng một phần ba cỗ máy, với 30 bánh răng bằng đồng.
+K Các mặt số phía sau theo dõi 235 tháng trong 19 năm và chu kỳ thực 223 tháng.
+K Một chốt chuyển động trong khe làm kim Mặt Trăng nhanh lên và chậm lại, như Mặt Trăng thật.
+K Nó chìm cùng con tàu vào khoảng năm 60 TCN, xê dịch mười năm.
+U Ai đã thiết kế nó, trong xưởng nào và cho ai.
+U Các hành tinh ở mặt trước được dẫn động ra sao. Có vài mô hình, và không mô hình nào chứng minh được.
+U Khi còn mới nó chạy chính xác đến đâu.
+U Có nhiều chiếc như nó hay không. Chưa từng tìm thấy chiếc thứ hai.
+===
+Năm 1901, các thợ lặn đang vớt tượng từ một xác tàu cổ ngoài khơi hòn đảo nhỏ Antikythera của Hy Lạp. Những cục đồng bị ăn mòn cũng được đưa lên, và không ai ở bảo tàng Athens biết chúng là gì. Tháng 5 năm 1902, một vị khách, cựu bộ trưởng Spyridon Stais, nhận thấy trên đó có bánh răng và chữ viết [jones].
+
+Hơn một thế kỷ nghiên cứu đã biến những cục ấy thành cỗ máy phức tạp nhất mà chúng ta có từ thế giới cổ đại. Nhóm đã đọc các bánh răng của nó gọi nó là “phức tạp về mặt kỹ thuật hơn mọi thiết bị được biết đến trong ít nhất một thiên niên kỷ sau đó” [decoding].
+
+## Những gì còn lại
+
+Cỗ máy hiện ở trong 82 mảnh. Chỉ khoảng một phần ba bản gốc còn lại, với 30 bánh răng. Mảnh lớn nhất chứa 27 bánh trong số đó [model]. Nó từng nằm trong một hộp khung gỗ khoảng 32 x 19 x 10 centimet, cỡ một cuốn sách dày, và có lẽ được quay bằng tay [decoding].
+
+Không ai có thể tháo rời các mảnh, nên các nhà nghiên cứu đã nhìn xuyên qua chúng. Năm 2005, một nhóm quét chúng bằng tia X từ nhiều góc và chụp bề mặt dưới ánh sáng thay đổi. Những chữ cái ẩn trong lòng kim loại trở nên đọc được, và răng của các bánh cũng hiện ra [decoding] [model]. Phần lớn những gì dưới đây đến từ các hình ảnh ấy.
+
+## Mặt sau: tháng và nhật nguyệt thực
+
+Mặt số lớn phía trên ở mặt sau là một đường xoắn ốc năm vòng, chia thành 235 tháng. Đó gần đúng bằng 19 năm, khoảng thời gian để cùng một pha Mặt Trăng trở lại cùng một ngày [decoding]. Tên của mười hai tháng được đọc ra năm 2008. Chúng thuộc về một bộ lịch kiểu Corinth [games].
+
+Mặt số phía dưới là một đường xoắn ốc bốn vòng với 223 tháng. Nhật nguyệt thực tuân theo một khuôn mẫu dài như vậy: sau 223 tháng, một lần tương tự trở lại. Những ký hiệu nhỏ trên mặt số đánh dấu các tháng có thể xảy ra nhật thực hoặc nguyệt thực [decoding].
+
+Một mặt số nhỏ bên cạnh khiến mọi người bất ngờ. Ban đầu người ta nghĩ nó theo dõi một chu kỳ 76 năm. Năm 2008 hóa ra nó đếm bốn năm, với tên các đại hội thể thao lớn viết xung quanh, trong đó có Olympia [games]. Vậy cỗ máy không chỉ phục vụ thiên văn học. Nó gắn bầu trời với bộ lịch mà con người sống theo.
+
+## Một Mặt Trăng đổi tốc độ
+
+Mặt Trăng không băng qua bầu trời với nhịp đều. Nó đi nhanh hơn một chút ở một phần quỹ đạo và chậm hơn ở phần khác. Người chế tạo đã đưa điều đó vào máy. Một bánh răng mang một chốt nhỏ, trượt trong cái khe cắt ở bánh bên cạnh. Vì hai bánh không cùng tâm, bánh thứ hai lúc vượt lên trước, lúc tụt lại sau [decoding].
+
+Nhà thiên văn Hy Lạp Hipparchus nghiên cứu chuyển động này trong khoảng từ năm 146 đến 128 TCN [decoding]. Cỗ máy biến ý tưởng ấy thành kim loại.
+
+## Mặt trước: Mặt Trời, Mặt Trăng và các hành tinh
+
+Phía trước có một vòng cho hoàng đạo và một vòng cho lịch. Vòng lịch đã vỡ, và hàng lỗ tí hon của nó chỉ còn một phần. Năm 2024, hai nhà nghiên cứu ở Glasgow dùng phép thống kê mượn từ việc tìm kiếm sóng hấp dẫn để ước tính có bao nhiêu lỗ. Câu trả lời là 354 hoặc 355, số ngày của một năm âm lịch. Một vòng 365 lỗ, như người ta giả định từ lâu, không khớp [ring].
+
+Các dòng khắc cũng nói về các hành tinh. Chúng nêu những chu kỳ dài cho các hành tinh: con số 462 nằm trong phần về Sao Kim, còn 442 nằm trong phần về Sao Thổ [model]. Năm 2021, một nhóm ở London dùng các con số này để thiết kế một mặt trước có đủ năm hành tinh mà người Hy Lạp biết. Các thành viên nói rõ hiểu biết dừng ở đâu: thiếu nhiều đến mức “chúng tôi không thể khẳng định mô hình của mình là bản sao của bản gốc” [model].
+
+## Khi nào, và ở đâu
+
+Con tàu chìm vào khoảng năm 60 TCN, xê dịch mười năm, xét theo đồ gốm và tiền xu của nó [epoch]. Cỗ máy cổ hơn thế, nhưng cổ hơn bao nhiêu thì còn tranh cãi. Nhóm năm 2006 đặt chữ viết của nó vào khoảng từ năm 150 đến 100 TCN [decoding]. Các chuyên gia khác đọc cùng những chữ ấy thận trọng hơn và chấp nhận một khoảng dài hơn, từ cuối thế kỷ 3 TCN đến thế kỷ 1 [jones].
+
+Còn một manh mối nữa. Mặt số thực được tính cho một chu kỳ bắt đầu vào tháng 5 năm 205 TCN [epoch]. Đó là điểm khởi đầu của phép tính, không phải năm chế tạo cỗ máy. Một người thiết kế vẫn có thể đã dùng nó không lâu trước khi con tàu chìm [epoch].
+
+Địa điểm cũng chẳng dễ hơn. Các tháng chỉ về những thuộc địa của Corinth. Năm 2008, Syracuse, thành phố của Archimedes, là một trong hai ứng viên [games]. Một nghiên cứu năm 2017 lập luận chống lại nó và ủng hộ Epirus ở tây bắc Hy Lạp. Cũng nghiên cứu ấy đọc thấy tên một lễ hội địa phương của Rhodes trong số các đại hội và gợi ý rằng cỗ máy được làm trên đảo đó cho một khách hàng từ Epirus [iversen]. Đó là một lập luận từ hai từ, và là lập luận hay, nhưng chưa ai tìm thấy xưởng.
+
+## Nó có chạy được không?
+
+Đo trên kim loại bị ăn mòn, răng của các bánh không đều. Năm 2011, một mô phỏng dựa trên các số đo ấy cho thấy kim lịch sẽ sai trung bình khoảng hai ngày và kim thực khoảng năm ngày. Có những lúc một lần thực có thể rơi vào sai tháng [edmunds]. Tác giả ngờ rằng thiết bị được làm để trưng bày hơn là để tính toán chính xác [edmunds].
+
+Năm 2025, hai nhà nghiên cứu ở Argentina đi xa hơn. Với sai số lớn như đo được, các bánh răng mô phỏng của họ bị kẹt hoặc rời nhau ra. Hoặc cỗ máy chưa bao giờ chạy đúng, hoặc sai số thật nhỏ hơn những gì ta đo hôm nay, sau hai nghìn năm dưới biển. Chính các tác giả kêu gọi thận trọng, vì kết quả phụ thuộc vào những giá trị không ai kiểm tra được [teeth].
+
+## Nó có phải là chiếc duy nhất?
+
+Có lẽ không. Nhiều tác giả cổ đại nhắc đến những quả cầu chuyển động như bầu trời, và ít nhất bốn người trong số họ làm vậy độc lập với nhau [edmunds]. Cicero mô tả một quả cầu do Archimedes làm, cho thấy Mặt Trời, Mặt Trăng và năm hành tinh, mỗi thiên thể với tốc độ riêng, và nói rằng nó bị mang khỏi Syracuse khi người La Mã chiếm thành phố năm 212 TCN [cicero]. Chúng ta không thể kiểm tra lời mô tả của ông, và không quả cầu nào như vậy còn lại. Nhưng khó hình dung một cỗ máy được nghĩ kỹ đến thế lại là lần thử đầu tiên.
+
+Những gì đến sau thì ít ỏi. Dụng cụ có bánh răng tiếp theo mà chúng ta biết là một đồng hồ mặt trời Byzantine khoảng năm 520 CN. Những đồng hồ thiên văn lớn cho thấy các hành tinh xuất hiện ở châu Âu vào thế kỷ 14 [edmunds]. Nếu từng có những chiếc khác như nó, có thể chúng đã bị nấu chảy, vì đồng luôn có thể dùng lại. Cỗ máy Antikythera đến được với chúng ta vì con tàu của nó chưa bao giờ tới nơi.

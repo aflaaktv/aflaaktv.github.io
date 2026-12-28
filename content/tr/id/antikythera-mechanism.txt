@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Untuk apa mekanisme Antikythera dibuat?
+D Sebuah kotak berisi roda gigi perunggu tenggelam bersama kapal sekitar 2.100 tahun lalu. Kotak itu mengubah waktu menjadi jarum penunjuk: Bulan, gerhana, dan tahun pertandingan.
+S Ini adalah model langit dengan roda gigi, kemungkinan digerakkan dengan tangan, kira-kira dari abad ke-2 atau awal abad ke-1 SM.
+S Sisi belakangnya sudah dipahami dengan baik: kalender 19 tahun, siklus yang meramalkan gerhana, dan piringan kecil untuk pertandingan Yunani.
+S Sisi depannya menunjukkan Matahari dan Bulan dan, menurut tulisannya sendiri, lima planet. Roda gigi yang menggerakkan planet-planet itu sudah hilang.
+S Pembuatnya tidak diketahui. Kalendernya menunjuk ke Yunani barat laut, dan salah satu pertandingannya menunjuk ke Rodos.
+S Seberapa baik kerjanya masih diperdebatkan. Sebuah simulasi tahun 2025 menemukan bahwa galat gigi yang diukur pada logam berkarat akan membuatnya macet.
+K Tersisa 82 pecahan, sekitar sepertiga mesin, dengan 30 roda gigi perunggu.
+K Piringan belakang mengikuti 235 bulan dalam 19 tahun dan siklus gerhana 223 bulan.
+K Sebuah pasak yang bergerak di dalam celah membuat jarum Bulan melaju dan melambat, seperti Bulan yang sebenarnya.
+K Mesin ini tenggelam bersama kapal sekitar tahun 60 SM, lebih awal atau lebih lambat sepuluh tahun.
+U Siapa yang merancangnya, di bengkel mana, dan untuk siapa.
+U Bagaimana planet-planet di sisi depan digerakkan. Ada beberapa model, dan tidak satu pun dapat dibuktikan.
+U Seberapa tepat kerjanya ketika masih baru.
+U Apakah ada banyak yang serupa. Yang kedua tidak pernah ditemukan.
+===
+Pada tahun 1901 para penyelam mengangkat patung-patung dari bangkai kapal kuno di dekat pulau kecil Yunani, Antikythera. Gumpalan perunggu berkarat ikut terangkat, dan tak seorang pun di museum Athena tahu benda apa itu. Pada Mei 1902 seorang pengunjung, mantan menteri Spyridon Stais, melihat roda gigi dan tulisan di sana [jones].
+
+Kerja selama lebih dari satu abad telah mengubah gumpalan itu menjadi mesin paling rumit yang kita miliki dari dunia kuno. Tim yang membaca roda giginya menyebutnya “secara teknis lebih rumit daripada alat mana pun yang diketahui selama sedikitnya seribu tahun sesudahnya” [decoding].
+
+## Apa yang tersisa
+
+Mesin itu kini terdiri atas 82 potongan. Hanya sekitar sepertiga dari aslinya yang bertahan, dengan 30 roda gigi. Potongan terbesar memuat 27 di antaranya [model]. Dahulu mesin ini berada dalam kotak berbingkai kayu berukuran sekitar 32 kali 19 kali 10 sentimeter, kira-kira sebesar buku tebal, dan kemungkinan diputar dengan tangan [decoding].
+
+Tak seorang pun dapat membongkar potongan-potongan itu, jadi para peneliti melihat menembusnya. Pada tahun 2005 sebuah tim memindainya dengan sinar-X dari banyak sudut dan memotret permukaannya dalam cahaya yang berubah-ubah. Huruf yang tersembunyi di dalam logam menjadi terbaca, begitu pula gigi roda-rodanya [decoding] [model]. Banyak dari uraian berikut berasal dari citra tersebut.
+
+## Sisi belakang: bulan dan gerhana
+
+Piringan besar di bagian atas belakang adalah spiral lima putaran yang dibagi menjadi 235 bulan. Itu hampir tepat 19 tahun, waktu yang diperlukan agar fase Bulan yang sama kembali pada tanggal yang sama [decoding]. Nama kedua belas bulan itu terbaca pada tahun 2008. Nama-nama itu berasal dari kalender bertipe Korintus [games].
+
+Piringan bawah adalah spiral empat putaran dengan 223 bulan. Gerhana mengikuti pola sepanjang itu: setelah 223 bulan, gerhana yang mirip kembali. Tanda-tanda kecil pada piringan menunjukkan bulan-bulan ketika gerhana Matahari atau Bulan mungkin terjadi [decoding].
+
+Sebuah piringan kecil di sampingnya mengejutkan semua orang. Mulanya piringan itu dikira mengikuti siklus 76 tahun. Pada tahun 2008 ternyata piringan itu menghitung empat, dengan nama pertandingan atletik besar tertulis di sekelilingnya, termasuk Olimpia [games]. Jadi mesin ini tidak hanya melayani astronomi. Mesin ini mengaitkan langit dengan kalender yang dipakai orang dalam hidup mereka.
+
+## Bulan yang berganti kecepatan
+
+Bulan tidak melintasi langit dengan laju tetap. Bulan bergerak sedikit lebih cepat di satu bagian orbitnya dan lebih lambat di bagian lain. Pembuatnya memasukkan hal itu ke dalam mesin. Satu roda gigi membawa pasak kecil yang meluncur di celah yang dipotong pada roda di sebelahnya. Karena keduanya tidak memiliki pusat yang sama, roda kedua kadang mendahului, kadang tertinggal [decoding].
+
+Astronom Yunani Hipparkhos menggarap gerak ini kira-kira antara tahun 146 dan 128 SM [decoding]. Mesin ini mewujudkan gagasan itu dalam logam.
+
+## Sisi depan: Matahari, Bulan, dan planet
+
+Di depan terdapat satu cincin untuk zodiak dan satu cincin untuk kalender. Cincin kalendernya patah, dan dari deretan lubangnya yang mungil hanya tersisa sebagian. Pada tahun 2024 dua peneliti di Glasgow memakai statistik yang dipinjam dari pencarian gelombang gravitasi untuk memperkirakan jumlah lubangnya. Jawabannya 354 atau 355, jumlah hari dalam satu tahun Bulan. Cincin dengan 365 lubang, seperti yang lama diduga, tidak cocok [ring].
+
+Tulisannya juga berbicara tentang planet. Di situ disebutkan periode panjang untuk planet-planet: angka 462 berada di bagian tentang Venus, dan 442 di bagian tentang Saturnus [model]. Pada tahun 2021 sebuah tim di London memakai angka-angka ini untuk merancang sisi depan dengan kelima planet yang dikenal orang Yunani. Para anggotanya mengatakan dengan jelas di mana pengetahuan itu berhenti: begitu banyak yang hilang sehingga “kami tidak dapat menyatakan bahwa model kami adalah replika dari aslinya” [model].
+
+## Kapan, dan di mana
+
+Kapal itu tenggelam sekitar tahun 60 SM, lebih awal atau lebih lambat sepuluh tahun, dilihat dari tembikar dan koinnya [epoch]. Mesinnya lebih tua, tetapi seberapa tua masih diperdebatkan. Tim tahun 2006 menempatkan tulisannya antara tahun 150 dan 100 SM [decoding]. Para ahli lain membaca huruf yang sama dengan lebih hati-hati dan menerima rentang yang lebih panjang, dari akhir abad ke-3 SM hingga abad ke-1 [jones].
+
+Ada satu petunjuk lagi. Piringan gerhana dihitung untuk siklus yang dimulai pada Mei 205 SM [epoch]. Itu titik awal perhitungannya, bukan tahun pembuatan mesin. Seorang perancang masih mungkin memakainya tidak lama sebelum kapal itu tenggelam [epoch].
+
+Tempatnya pun tidak lebih mudah. Bulan-bulannya menunjuk ke koloni Korintus. Pada tahun 2008 Sirakusa, kota Archimedes, adalah salah satu dari dua calon [games]. Sebuah kajian tahun 2017 menentangnya dan mendukung Epirus di Yunani barat laut. Kajian yang sama membaca nama sebuah perayaan setempat di Rodos di antara pertandingan itu dan mengusulkan bahwa mesin ini dibuat di pulau tersebut untuk pelanggan dari Epirus [iversen]. Itu argumen dari dua kata, dan argumen yang baik, tetapi belum ada yang menemukan bengkelnya.
+
+## Apakah alat ini bekerja?
+
+Jika diukur pada logam berkarat, gigi roda-rodanya tidak rata. Pada tahun 2011 sebuah simulasi berdasarkan pengukuran itu menemukan bahwa jarum kalender akan meleset rata-rata sekitar dua hari dan jarum gerhana sekitar lima hari. Pada saat tertentu gerhana bisa jatuh di bulan yang salah [edmunds]. Penulisnya menduga alat ini dibuat lebih untuk dipertunjukkan daripada untuk perhitungan yang tepat [edmunds].
+
+Pada tahun 2025 dua peneliti di Argentina melangkah lebih jauh. Dengan galat sebesar yang terukur, roda gigi dalam simulasi mereka macet atau terlepas satu sama lain. Entah mesin itu tidak pernah berjalan dengan benar, atau galat yang sebenarnya lebih kecil daripada yang kita ukur sekarang, setelah dua ribu tahun di laut. Para penulisnya sendiri meminta kehati-hatian, sebab hasilnya bergantung pada nilai yang tidak dapat diperiksa siapa pun [teeth].
+
+## Apakah ini satu-satunya?
+
+Kemungkinan tidak. Beberapa penulis kuno menyebut bola yang bergerak seperti langit, dan sedikitnya empat di antaranya melakukannya tanpa bergantung satu sama lain [edmunds]. Cicero menggambarkan bola buatan Archimedes yang menunjukkan Matahari, Bulan, dan kelima planet, masing-masing dengan kecepatannya sendiri, dan mengatakan bahwa bola itu dibawa dari Sirakusa ketika orang Romawi merebut kota itu pada tahun 212 SM [cicero]. Kita tidak dapat memeriksa gambarannya, dan tidak ada bola seperti itu yang bertahan. Namun mesin yang dipikirkan sematang ini sulit dibayangkan sebagai percobaan pertama.
+
+Yang datang sesudahnya hanya sedikit. Alat beroda gigi berikutnya yang kita kenal adalah jam matahari Bizantium dari sekitar tahun 520 M. Jam astronomi besar yang menunjukkan planet-planet muncul di Eropa pada abad ke-14 [edmunds]. Jika ada yang lain seperti itu, mungkin sudah dilebur, sebab perunggu selalu dapat dipakai lagi. Mekanisme Antikythera sampai kepada kita karena kapalnya tidak pernah tiba.

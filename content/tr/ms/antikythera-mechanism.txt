@@ -1,0 +1,66 @@
+# bc179f0bbe
+T Untuk apakah mekanisme Antikythera digunakan?
+D Sebuah kotak gear gangsa tenggelam bersama sebuah kapal kira-kira 2,100 tahun lalu. Kotak itu menukar masa kepada jarum penunjuk: Bulan, gerhana dan tahun temasya.
+S Ia ialah model langit bergear, berkemungkinan digerakkan dengan tangan, kira-kira dari abad ke-2 atau awal abad ke-1 SM.
+S Bahagian belakangnya difahami dengan baik: kalendar 19 tahun, kitaran yang meramalkan gerhana dan piring kecil untuk temasya Yunani.
+S Bahagian hadapannya menunjukkan Matahari dan Bulan serta, menurut tulisannya sendiri, lima planet. Gear yang menggerakkan planet itu telah hilang.
+S Pembuatnya tidak diketahui. Kalendarnya menunjuk ke barat laut Greece, dan salah satu temasyanya menunjuk ke Rhodes.
+S Sejauh mana ia berjalan dengan baik masih dipertikaikan. Satu simulasi pada 2025 mendapati ralat gigi yang diukur pada logam berkarat akan menyebabkannya tersekat.
+K Sebanyak 82 serpihan masih ada, kira-kira satu pertiga mesin, dengan 30 gear gangsa.
+K Piring belakang menjejaki 235 bulan dalam 19 tahun dan kitaran gerhana 223 bulan.
+K Sebatang pin yang bergerak dalam alur membuat jarum Bulan melaju dan perlahan, seperti Bulan yang sebenar.
+K Ia tenggelam bersama sebuah kapal sekitar tahun 60 SM, lebih awal atau lebih lewat sepuluh tahun.
+U Siapa yang mereka bentuknya, di bengkel mana dan untuk siapa.
+U Bagaimana planet di bahagian hadapan digerakkan. Ada beberapa model, dan tiada satu pun dapat dibuktikan.
+U Setepat mana ia berjalan semasa masih baharu.
+U Sama ada terdapat banyak yang serupa. Yang kedua tidak pernah ditemui.
+===
+Pada tahun 1901, penyelam mengangkat patung dari bangkai kapal purba berhampiran pulau kecil Yunani, Antikythera. Gumpalan gangsa berkarat turut dinaikkan, dan tiada sesiapa di muzium Athens tahu apakah bendanya. Pada Mei 1902 seorang pengunjung, bekas menteri Spyridon Stais, ternampak roda bergigi dan tulisan padanya [jones].
+
+Kerja selama lebih satu abad telah mengubah gumpalan itu menjadi mesin paling rumit yang kita miliki dari dunia purba. Pasukan yang membaca gearnya menyebutnya “lebih rumit dari segi teknikal berbanding mana-mana alat yang diketahui selama sekurang-kurangnya seribu tahun selepasnya” [decoding].
+
+## Apa yang tinggal
+
+Mesin itu kini dalam 82 serpihan. Hanya kira-kira satu pertiga daripada yang asal masih ada, dengan 30 gear. Serpihan terbesar mengandungi 27 daripadanya [model]. Dahulu ia berada dalam kotak berbingkai kayu kira-kira 32 kali 19 kali 10 sentimeter, lebih kurang sebesar buku tebal, dan berkemungkinan diputar dengan tangan [decoding].
+
+Tiada sesiapa dapat meleraikan serpihan itu, jadi para penyelidik melihat menembusinya. Pada 2005 satu pasukan mengimbasnya dengan sinar-X dari banyak sudut dan mengambil gambar permukaannya di bawah cahaya yang berubah-ubah. Huruf yang tersembunyi di dalam logam menjadi boleh dibaca, begitu juga gigi rodanya [decoding] [model]. Banyak daripada yang berikut datang daripada imej tersebut.
+
+## Bahagian belakang: bulan dan gerhana
+
+Piring besar di bahagian atas belakang ialah lingkaran lima pusingan, dibahagikan kepada 235 bulan. Itu hampir tepat 19 tahun, tempoh sebelum fasa Bulan yang sama kembali pada tarikh yang sama [decoding]. Nama dua belas bulan itu dibaca pada 2008. Nama-nama itu daripada kalendar jenis Corinth [games].
+
+Piring bawah ialah lingkaran empat pusingan dengan 223 bulan. Gerhana mengikut corak sepanjang itu: selepas 223 bulan, gerhana yang serupa kembali. Tanda-tanda kecil pada piring menunjukkan bulan apabila gerhana Matahari atau Bulan mungkin berlaku [decoding].
+
+Sebuah piring kecil di sebelahnya mengejutkan semua orang. Pada mulanya ia disangka menjejaki kitaran 76 tahun. Pada 2008 ternyata ia mengira empat, dengan nama temasya olahraga besar tertulis di sekelilingnya, termasuk Olympia [games]. Jadi mesin ini bukan hanya untuk astronomi. Ia mengaitkan langit dengan kalendar yang menjadi panduan hidup manusia.
+
+## Bulan yang bertukar kelajuan
+
+Bulan tidak merentasi langit pada kadar yang tetap. Ia bergerak sedikit lebih laju di satu bahagian orbitnya dan lebih perlahan di bahagian lain. Pembuatnya memasukkan hal ini ke dalam mesin. Satu gear membawa pin kecil yang menggelongsor dalam alur yang dipotong pada gear di sebelahnya. Oleh sebab kedua-duanya tidak berkongsi pusat yang sama, gear kedua kadangkala mendahului, kadangkala ketinggalan [decoding].
+
+Ahli astronomi Yunani, Hipparchus, mengkaji gerakan ini kira-kira antara tahun 146 dan 128 SM [decoding]. Mesin ini menjadikan idea itu logam.
+
+## Bahagian hadapan: Matahari, Bulan dan planet
+
+Di hadapan terdapat satu gelang untuk zodiak dan satu gelang untuk kalendar. Gelang kalendar itu patah, dan daripada barisan lubangnya yang halus hanya sebahagian yang tinggal. Pada 2024 dua penyelidik di Glasgow menggunakan statistik yang dipinjam daripada pencarian gelombang graviti untuk menganggarkan bilangan lubangnya. Jawapannya 354 atau 355, iaitu hari dalam satu tahun Bulan. Gelang dengan 365 lubang, seperti yang lama diandaikan, tidak sepadan [ring].
+
+Tulisannya juga menyebut tentang planet. Tulisan itu memberikan tempoh yang panjang bagi planet: nombor 462 terdapat dalam bahagian tentang Zuhrah, dan 442 dalam bahagian tentang Zuhal [model]. Pada 2021 satu pasukan di London menggunakan nombor ini untuk mereka bentuk bahagian hadapan dengan kelima-lima planet yang dikenali orang Yunani. Ahli-ahlinya menyatakan dengan jelas di mana pengetahuan itu terhenti: begitu banyak yang hilang sehingga “kami tidak boleh mendakwa bahawa model kami ialah replika yang asal” [model].
+
+## Bila, dan di mana
+
+Kapal itu tenggelam sekitar tahun 60 SM, lebih awal atau lebih lewat sepuluh tahun, berdasarkan tembikar dan syilingnya [epoch]. Mesin itu lebih tua, tetapi berapa lebih tua masih dipertikaikan. Pasukan tahun 2006 meletakkan tulisannya antara tahun 150 dan 100 SM [decoding]. Pakar lain membaca huruf yang sama dengan lebih berhati-hati dan menerima julat yang lebih panjang, dari akhir abad ke-3 SM hingga abad ke-1 [jones].
+
+Ada satu lagi petunjuk. Piring gerhana dikira untuk kitaran yang bermula pada Mei 205 SM [epoch]. Itu titik mula pengiraannya, bukan tahun mesin itu dibuat. Seorang pereka masih mungkin menggunakannya tidak lama sebelum kapal itu tenggelam [epoch].
+
+Tempatnya pun tidak lebih mudah. Bulan-bulannya menunjuk ke koloni Corinth. Pada 2008 Syracuse, kota Archimedes, ialah salah satu daripada dua calon [games]. Satu kajian pada 2017 menentangnya dan menyokong Epirus di barat laut Greece. Kajian yang sama membaca nama satu perayaan tempatan di Rhodes dalam kalangan temasya itu dan mencadangkan bahawa mesin itu dibina di pulau tersebut untuk pelanggan dari Epirus [iversen]. Itu hujah daripada dua perkataan, dan hujah yang baik, tetapi belum ada sesiapa menemui bengkelnya.
+
+## Adakah ia berfungsi?
+
+Apabila diukur pada logam berkarat, gigi rodanya tidak sekata. Pada 2011 satu simulasi berdasarkan ukuran itu mendapati jarum kalendar akan tersasar secara purata kira-kira dua hari dan jarum gerhana kira-kira lima hari. Pada saat tertentu gerhana boleh jatuh pada bulan yang salah [edmunds]. Penulisnya mengesyaki alat itu dibuat lebih untuk dipertontonkan daripada untuk pengiraan yang tepat [edmunds].
+
+Pada 2025 dua penyelidik di Argentina pergi lebih jauh. Dengan ralat sebesar yang diukur, gear simulasi mereka tersekat atau terpisah antara satu sama lain. Sama ada mesin itu tidak pernah berjalan dengan betul, atau ralat sebenar lebih kecil daripada yang kita ukur hari ini, selepas dua ribu tahun di dalam laut. Para penulisnya sendiri meminta supaya berhati-hati, kerana hasilnya bergantung pada nilai yang tidak dapat disemak oleh sesiapa [teeth].
+
+## Adakah ia satu-satunya?
+
+Mungkin tidak. Beberapa penulis purba menyebut sfera yang bergerak seperti langit, dan sekurang-kurangnya empat daripada mereka berbuat demikian secara bebas antara satu sama lain [edmunds]. Cicero menggambarkan sebuah sfera buatan Archimedes yang menunjukkan Matahari, Bulan dan lima planet, masing-masing pada kelajuannya sendiri, dan berkata bahawa ia dibawa dari Syracuse apabila orang Rom menawan kota itu pada tahun 212 SM [cicero]. Kita tidak dapat menyemak gambarannya, dan tiada sfera seperti itu yang masih ada. Namun mesin yang difikirkan sebaik ini sukar dibayangkan sebagai percubaan pertama.
+
+Apa yang datang selepasnya sedikit sahaja. Alat bergear berikutnya yang kita ketahui ialah jam matahari Byzantine dari sekitar tahun 520 M. Jam astronomi besar yang menunjukkan planet muncul di Eropah pada abad ke-14 [edmunds]. Jika ada yang lain seperti itu, mungkin ia telah dileburkan, kerana gangsa sentiasa boleh digunakan semula. Mekanisme Antikythera sampai kepada kita kerana kapalnya tidak pernah tiba.
