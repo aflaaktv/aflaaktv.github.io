@@ -80,7 +80,7 @@ function quiz() {
 function search(lang) { const b = $('[data-open=search]'); let on; if (b) b.addEventListener('click', () => (on ??= import('./search.js').then((m) => m.open(lang)).catch(() => (on = null)))); }
 // The encyclopedia: one state of the evidence at a time (also from an address such as #debunked), and a piece picked by chance.
 function atlas() {
-  const all = $$('.entries li'), box = $('[data-states]'), go = $('[data-lucky]'); if (!all.length) return;
+  const all = $$('.entries li[data-s]'), box = $('[data-states]'), go = $('[data-lucky]'); if (!all.length) return;
   const pick = (s) => { const on = box && $$('button', box).some((b) => b.dataset.s === s) ? s : ''; if (box) $$('button', box).forEach((b) => b.setAttribute('aria-pressed', b.dataset.s === on)); all.forEach((l) => (l.hidden = !!on && l.dataset.s !== on)); };
   if (box) $$('button', box).forEach((b) => (b.onclick = () => { pick(b.dataset.s); history.replaceState(null, '', b.dataset.s ? `#${b.dataset.s}` : location.pathname); }));
   const look = () => pick(location.hash.slice(1)); addEventListener('hashchange', look); if (location.hash) look();
@@ -103,6 +103,12 @@ function bar() {
 function dock(path) { const d = $$('.dock a'); if (d.length < 5 || !path.startsWith('community/')) return; const look = () => { const w = location.hash.startsWith('#/new'); [[2, w], [4, !w]].forEach(([i, on]) => (on ? d[i].setAttribute('aria-current', 'page') : d[i].removeAttribute('aria-current'))); }; addEventListener('hashchange', look); look(); }
 // The letter's form and page (src/scripts/letter.js) load their code with the first press.
 function mailme(path) { $$('.mailme').forEach((f) => f.addEventListener('submit', (e) => { e.preventDefault(); import('./letter.js').then((m) => m.ask(f)); })); if (path === 'letter/' && location.hash) import('./letter.js').then((m) => m.confirm()); }
+// Home: other pieces of the encyclopedia at every visit and at every press. Nothing is kept on the device.
+function discover() {
+  const all = $$('.discover .entries li'), go = $('[data-shuffle]'); if (!go || all.length < 5) return; let last = [];
+  const next = () => { const rest = all.filter((l) => !last.includes(l)).sort(() => Math.random() - 0.5); last = rest.slice(0, 4); all.forEach((l) => (l.hidden = !last.includes(l))); };
+  go.onclick = next; next();
+}
 export function init() {
   const b = document.body, { api = '', path = '' } = b.dataset, sl = $('#sloc'), m = sl && JSON.parse(sl.textContent), pick = m && (store.get('lang') || wanted((x) => m[x])), k = m?.[pick] && pick !== 'en' ? pick : null, lang = k ?? b.dataset.lang;
   $$('[data-open]').forEach((x) => (x.onclick = () => $('#' + x.dataset.open).showModal())); $$('dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('a')) d.close(); }));
@@ -111,7 +117,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); opening(); player(); quiz(); search(lang); atlas(); account(path); bar(); dock(path); mailme(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
+  stage(); halls(); opening(); player(); quiz(); search(lang); atlas(); discover(); account(path); bar(); dock(path); mailme(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
   if (k) {
     // The sources address of a film (/s/): the page is built in English and turns into the reader's language here. What it says about the film stands in the page itself.
     const v = m[k], text = (q, d) => { const a = $(q), b = d.querySelector(q); if (a && b) a.innerHTML = b.innerHTML; }, attrs = (q, names, d) => { const a = $(q), b = d.querySelector(q); if (a && b) for (const n of names) b.hasAttribute(n) ? a.setAttribute(n, b.getAttribute(n)) : a.removeAttribute(n); };
