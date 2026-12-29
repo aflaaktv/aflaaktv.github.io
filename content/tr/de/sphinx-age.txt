@@ -1,6 +1,6 @@
-# a0055dc462
-T Ist die Sphinx älter als Ägypten?
-D Fünf berühmte Theorien sagen, das Denkmal verberge ein verlorenes Zeitalter. Jede bekommt hier ihre stärksten Argumente und trifft dann auf den Stein.
+# d304390df7
+T Wer baute die Große Sphinx, und wie alt ist sie?
+D Die Beweise weisen auf König Chephren aus der 4. Dynastie, vor etwa 4.500 Jahren. Keine Inschrift aus seiner Regierungszeit sagt das, also hier sind die Beweise, und was sie nicht beweisen.
 C Die Sphinx wurde in der Regierungszeit des Chephren gemeißelt | Der Steinbruch, die Tempelblöcke und der Aufweg verbinden sie. Kein Text aus seiner Zeit bestätigt es.
 C Regenerosion beweist, dass die Sphinx Jahrtausende älter ist | Dieselbe Verwitterung zeigt sich an nahen Gräbern des Alten Reiches.
 C Die Sphinx markiert den Himmel von 10.500 v. Chr. | Die Sternpositionen stimmen. Nichts in Gizeh stammt aus dieser Zeit.
@@ -9,34 +9,56 @@ C Unter der Sphinx ist eine Bibliothek aus Atlantis verborgen | Die Idee stammt 
 C Der Kopf der Sphinx war einst der eines Löwen | Der kleine Kopf ist ungewöhnlich, aber niemand hat Spuren einer Umarbeitung nachgewiesen.
 F In der Quellenliste waren Essays von Fachautoren als Studien bezeichnet. Sie haben jetzt eine eigene Bezeichnung.
 ===
-Keine Inschrift aus der Entstehungszeit sagt, wer die Große Sphinx gemeißelt hat. Dieses Schweigen haben Theorien gefüllt: eine verlorene Zivilisation, eine begrabene Bibliothek, ein Löwe, älter als die Pharaonen. Der Film stellt fünf davon vor Gericht. Diese Seite führt das Protokoll.
+Die Große Sphinx wurde höchstwahrscheinlich für König Chephren gemeißelt, den Erbauer der zweiten Pyramide von Gizeh, während der 4. Dynastie, vor etwa 4.500 Jahren [ministry] [harvard]. Das ist die kurze Antwort. Sie ist ein starker Schluss aus der Archäologie, keine Tatsache, die man in einer Inschrift liest: Kein Text aus Chephrens eigener Zeit nennt die Sphinx oder ihren Schöpfer.
+
+Dieses Schweigen haben Theorien gefüllt: eine verlorene Zivilisation, eine begrabene Bibliothek, ein Löwe, älter als die Pharaonen. Der Film stellt fünf davon vor Gericht. Diese Seite führt das Protokoll.
 
 ## Was der Stein selbst sagt
 
-Die Sphinx wurde nicht gebaut. Sie blieb stehen, als Arbeiter um sie herum einen U-förmigen Graben ausbrachen. Mark Lehner kartierte sie von 1979 bis 1983 Stein für Stein, und mit dem Geologen Tom Aigner führte er die riesigen Blöcke des Tempels vor ihr Schicht für Schicht auf diesen Graben zurück [aera]. Tempel und Statue gehören zu ein und derselben Arbeit.
+Die Sphinx wurde nicht gebaut. Sie blieb stehen, als Arbeiter einen U-förmigen Graben um sie herum aus dem Fels brachen. Mark Lehner kartierte sie von 1979 bis 1983 Stein für Stein und führte mit dem Geologen Tom Aigner die riesigen Blöcke des Tempels vor ihr Schicht für Schicht auf diesen Graben zurück [aera]. Tempel und Statue gehören zu derselben Arbeit.
 
-Der Tempel steht neben dem Taltempel des Chephren und teilt dessen Grundriss, und Chephrens Aufweg verläuft am Rand des Grabens [smith]. 1978 fanden die Ausgräber in der Nähe drei zurückgelassene Blöcke, daneben Steinhämmer und einen zerbrochenen Krug, als hätte der Trupp nur Feierabend gemacht [smith]. Lehner nennt die Zuordnung zu Chephren höchst wahrscheinlich, nicht bewiesen [aera]. Das ist die ehrliche Formulierung.
+Der Tempel steht neben Chephrens Taltempel und teilt dessen Grundriss, und Chephrens Aufweg verläuft am Rand des Grabens entlang [smith]. 1978 fanden die Ausgräber in der Nähe drei verlassene Blöcke, mit Steinhämmern und einem zerbrochenen Krug daneben, als wäre die Mannschaft für den Tag gegangen [smith]. Lehner nennt den Fall für Chephren höchst wahrscheinlich, nicht bewiesen [aera]. Das ist die ehrliche Formulierung.
+
+Die Statue selbst ist eine einzige Masse aus gewachsenem Fels, 73,5 Meter lang, 19 Meter breit und 20 Meter hoch, mit dem Körper eines Löwen und dem Kopf eines Königs mit dem königlichen Nemes-Kopftuch [harvard]. Eine Sphinx dieser Art zeigte die Macht des Königs in Tiergestalt [ministry]. Ihre Größe steht nicht in Zweifel. Ihr genaues Jahr schon.
+
+## Bestätigt, wahrscheinlich, unbekannt
+
+Bestätigt: Die Sphinx, ihr Tempel und Chephrens Taltempel gehören zu einer einzigen bebauten Landschaft am Fuß seines Aufwegs, und der Taltempel war vollendet, bevor die Arbeit an der Sphinx und ihrem Tempel begann [ministry]. Die geologischen Schichten in den Kernblöcken des Sphinxtempels entsprechen den Schichten, die aus dem Graben um die Sphinx gebrochen wurden, also wurden Statue und Tempel in derselben Steinbrucharbeit geschaffen [aerakhafre].
+
+Wahrscheinlich: dass diese Arbeit Chephrens war, spät in seinem Bauprogramm. Die Südseite des Sphinxgrabens ist die Nordseite des Fundaments des Aufwegs, ein Entwässerungskanal des Aufwegs wurde durch den Aushub des Grabens nutzlos, und die Arbeit hörte mit unvollendetem Tempel und riesigen Blöcken auf, die auf dem Weg zu ihm verlassen wurden [aerakhafre]. Das Gesicht ähnelt auch Chephrens Statuen, obwohl Ähnlichkeit allein wenig beweisen würde [ministry].
+
+Unbekannt: das genaue Jahr, der Name, den die Erbauer der Statue gaben, und ob Cheops, Chephrens Vater, zuerst mit dem Steinbruch begann. Lehner lässt zu, dass Cheops damit begonnen haben könnte, während er daran festhält, dass Chephren den größten Teil der Sphinx schuf [aera]. Rainer Stadelmann argumentierte aus Kopftuch und Bart für Cheops selbst [stadelmann], und Vassil Dobrev schlug vor, dass Djedefre, ein anderer Sohn des Cheops, sie nach dem Bild seines Vaters schuf [dobrev]. Das sind echte wissenschaftliche Alternativen innerhalb der 4. Dynastie, kein Beweis für eine verlorene Zivilisation, und die Baufolge macht Chephren weiterhin zum wahrscheinlichsten Besitzer [aerakhafre].
+
+Sogar Chephrens Regierungszeit wird von verschiedenen Chronologien unterschiedlich datiert: etwa 2558–2532 v. Chr. in der Datierung des ägyptischen Ministeriums für Tourismus und Altertümer [ministry], etwa 2520–2494 v. Chr. in der von Harvards Giza Project und der von AERA [harvard] [aerakhafre]. Der Unterschied beträgt wenige Jahrzehnte. So oder so ist die Sphinx etwa viereinhalbtausend Jahre alt, und die relative Reihenfolge der Bauten in Gizeh ist fester als jedes absolute Jahr.
+
+## Der erste Text an der Sphinx
+
+Mehr als tausend Jahre nach der Meißelung, in der 18. Dynastie, wurde die Sphinx als Horemachet verehrt, „Horus am Horizont“, und Thutmosis IV. stellte seine Traumstele zwischen ihre Vorderpfoten, um 1400 v. Chr. [ministry] [harvard]. Die Stele erzählt, wie der Gott dem jungen Prinzen das Königtum versprach. Ihre unteren Zeilen sind zerbrochen, und eine beschädigte Erwähnung, die als Chephrens Name gelesen wurde, kann nicht genau genug gelesen werden, um zu entscheiden, wer die Statue schuf [dream]. Sie beweist, dass die Sphinx damals schon alt und heilig war. Sie beweist nicht, wer sie gemeißelt hat.
 
 ## Theorie 1: der Regen
 
-Der Geologe Robert Schoch argumentierte Anfang der 1990er Jahre, Regenwasser habe die Wände des Grabens abgetragen, und so viel Regen bedeute ein Datum Jahrtausende vor Chephren. Seine seismische Untersuchung mit Thomas Dobecki ergab, dass der Felsgrund ungleich tief verwittert war [dobecki].
+Der Geologe Robert Schoch argumentierte Anfang der 1990er Jahre, Regenwasser habe die Wände des Grabens abgenutzt, und so viel Regen bedeute ein Datum Tausende von Jahren vor Chephren. Seine seismische Untersuchung mit Thomas Dobecki fand, dass der Fels in ungleichen Tiefen verwittert war [dobecki].
 
-Ein anderer Geologe, James Harrell, entgegnete, dass dieselben gerundeten Profile an nahen Gräbern des Alten Reiches und an Steinbruchwänden vorkommen, dass am Stein feucht gehaltener Sand ihn schnell zersetzen würde und dass 4500 Jahre mehr als genug sind [harrell]. Das Gestein ist hier weich. Das Argument für ein höheres Alter beruht darauf, wie schnell es verwittert, und das ist nicht zu Schochs Gunsten entschieden.
+Ein anderer Geologe, James Harrell, antwortete, dieselben gerundeten Profile zeigten sich an nahen Gräbern des Alten Reiches und an Steinbruchwänden, feucht am Stein gehaltener Sand würde ihn schnell zersetzen, und 4.500 Jahre seien mehr als genug [harrell]. K. Lal Gauri und seine Kollegen zeigten, wie Verwitterung in einem trockenen Klima, die auf abwechselnd harten und weichen Kalksteinschichten arbeitet, das gerundete Profil hervorbringen kann, und dass die tiefen Kanäle ältere Karstformen sind, die durch den Aushub des Grabens freigelegt wurden [gauri]. Der Fels ist hier weich. Der Fall für ein älteres Datum beruht darauf, wie schnell er sich abnutzt, und das ist nicht zu Schochs Gunsten entschieden.
+
+Eine bescheidenere Fassung kam vom Ingenieurgeologen Colin Reader, der 2001 argumentierte, abfließendes Regenwasser, nicht der Regen selbst, habe die Umfassung erodiert, und das könne bedeuten, dass die Sphinx älter als Cheops ist [reader]. Das würde das Datum um Jahrhunderte verschieben, nicht um Jahrtausende, und es bleibt ein Schluss aus Erosionsmustern gegenüber der oben beschriebenen Baufolge.
 
 ## Theorie 2: die Sterne
 
-10.500 v. Chr., so das Argument, blickte die Sphinx auf ihr eigenes Abbild, das Sternbild Löwe, das zur Frühlings-Tagundnachtgleiche genau im Osten aufging, während der Oriongürtel den drei Pyramiden entsprach. Der Teil mit dem Himmel lässt sich prüfen. In jener Zeit geht der Löwe tatsächlich vor der Sonne der Tagundnachtgleiche auf.
+Im Jahr 10.500 v. Chr., so das Argument, wie Robert Bauval und Graham Hancock es darlegten, blickte die Sphinx auf ihr eigenes Bild, das Sternbild Löwe, das zur Frühlings-Tagundnachtgleiche genau im Osten aufging, während der Gürtel des Orion den drei Pyramiden entsprach [genesis]. Der Teil über den Himmel lässt sich prüfen. Der Löwe geht in jenem Zeitalter tatsächlich vor der Sonne der Tagundnachtgleiche auf.
 
-Schwierig ist der Rest. Nichts auf dem Plateau stammt aus dieser Zeit. Der Astronom E. C. Krupp wies darauf hin, dass man die Karte auf den Kopf stellen muss, damit der Orion zu den Pyramiden passt [krupp]. Eine Übereinstimmung, die man im Nachhinein auswählt, ist keine Datierung.
+Das Problem ist der Rest. Nichts auf dem Plateau stammt aus jener Zeit. Der Astronom E. C. Krupp wies darauf hin, dass die Karte umgedreht werden muss, damit Orion zu den Pyramiden passt [krupp]. Eine Übereinstimmung, die du wählst, nachdem du das Ergebnis gesehen hast, ist kein Datum.
 
 ## Theorien 3 und 4: die Halle und die Tunnel
 
-Der Hellseher Edgar Cayce sagte, Flüchtlinge aus Atlantis hätten ihre Aufzeichnungen nahe der Sphinx versteckt. 1991 meldete die seismische Untersuchung tatsächlich Hohlräume neben dem Denkmal und zwischen seinen Pranken [dobecki]. Natürliche Hohlräume sind in diesem Kalkstein häufig. Niemand hat gezeigt, dass einer davon von Menschenhand stammt, und niemand hat eine Aufzeichnung gefunden. Lehner kam über Cayces Stiftung nach Gizeh, und seine eigene Kartierung machte ihn zum Skeptiker [smith].
+Der Hellseher Edgar Cayce sagte, Flüchtlinge aus Atlantis hätten ihre Aufzeichnungen nahe der Sphinx versteckt. 1991 meldete die seismische Untersuchung tatsächlich Hohlräume neben dem Denkmal und zwischen seinen Pfoten [dobecki]. Natürliche Hohlräume sind in diesem Kalkstein häufig. Niemand hat gezeigt, dass einer von ihnen von Hand gemacht wurde, und niemand hat eine Aufzeichnung gefunden. Lehner kam durch Cayces Stiftung nach Gizeh, und seine eigene Kartierung machte ihn zum Skeptiker [smith].
 
 ## Theorie 5: der Kopf
 
-Der Kopf ist klein im Verhältnis zum Körper und besser erhalten. Manche sehen darin ein Zeichen, dass ein Löwengesicht umgearbeitet wurde. Die Geologie bietet einen einfacheren Grund: Der Kopf liegt in einer härteren Schicht als der Körper [aera]. Eine Umarbeitung wurde nie nachgewiesen.
+Der Kopf ist klein für den Körper, und er ist in besserem Zustand. Manche, darunter Robert und Olivia Temple, die argumentieren, der ursprüngliche Kopf sei der eines Schakals gewesen, des Tieres des Anubis, nehmen das als Zeichen, dass ein älteres Gesicht umgearbeitet wurde [temple]. Die Geologie bietet einen einfacheren Grund: Der Kopf steht in einer härteren Schicht als der Körper [aera]. Eine Umarbeitung wurde nie nachgewiesen.
 
 ## Das Urteil
 
-Fünf Theorien, und keine bringt ein Objekt, eine Schicht oder einen Text aus einem früheren Ägypten. Der Steinbruch, der Tempel und der Aufweg liefern Belege, und sie weisen auf die Regierungszeit des Chephren, um 2500 v. Chr. Was das ändern würde, ist leicht zu benennen: ein datierter Fund unter dem Denkmal. Bisher gibt es keinen.
+Fünf Theorien, und keine bringt einen Gegenstand, eine Schicht oder einen Text aus einem älteren Ägypten. Der Steinbruch, der Tempel und der Aufweg bringen Beweise, und sie weisen auf Chephrens Regierungszeit, um 2500 v. Chr. Was das ändern würde, ist leicht zu benennen: ein datierter Fund unter dem Denkmal. Bis jetzt gibt es keinen.
+
+Also: Wer baute die Große Sphinx? Höchstwahrscheinlich Chephrens Arbeiter, für Chephren, spät in seiner Regierungszeit. Wie alt ist sie? Etwa 4.500 Jahre. Die erste Antwort ist eher wahrscheinlich als eingeschrieben, die zweite steht innerhalb weniger Jahrzehnte fest, und die ehrliche Lücke zwischen diesen beiden Arten von Gewissheit ist genau der Ort, an dem die Theorien leben.

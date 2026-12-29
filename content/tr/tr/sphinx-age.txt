@@ -1,6 +1,6 @@
-# a0055dc462
-T Sfenks Mısır'dan daha mı eski?
-D Beş ünlü kuram, anıtın kayıp bir çağı gizlediğini söylüyor. Her biri burada en güçlü savunmasını yapıyor, sonra taşla yüzleşiyor.
+# d304390df7
+T Büyük Sfenks'i kim yaptı ve kaç yaşında?
+D Kanıtlar, yaklaşık 4.500 yıl önce, Dördüncü Hanedan'dan Kral Khafre'yi gösteriyor. Saltanatından hiçbir yazıt bunu söylemiyor; işte kanıtlar ve kanıtlamadıkları.
 C Sfenks, Khafre'nin saltanatında oyuldu | Taş ocağı, tapınak blokları ve geçit yolu bunları birbirine bağlıyor. Onun döneminden hiçbir metin bunu doğrulamıyor.
 C Yağmur aşınması Sfenks'in binlerce yıl daha eski olduğunu kanıtlıyor | Aynı aşınma yakındaki Eski Krallık mezarlarında da görülüyor.
 C Sfenks MÖ 10.500'ün gökyüzünü işaret ediyor | Yıldızların konumları gerçek. Gize'de o döneme tarihlenen hiçbir şey yok.
@@ -9,7 +9,9 @@ C Sfenks'in altında Atlantis'ten kalma bir kütüphane gizli | Fikir, trans hâ
 C Sfenks'in başı bir zamanlar aslan başıydı | Küçük baş alışılmadık, ama yeniden oyma izini kimse göstermedi.
 F Kaynak listesinde uzman yazıları araştırma olarak işaretlenmişti. Artık kendi etiketleri var.
 ===
-Yapıldığı döneme ait hiçbir yazıt Büyük Sfenks'i kimin oyduğunu söylemiyor. Bu sessizliği kuramlar doldurdu: kayıp bir uygarlık, gömülü bir kütüphane, firavunlardan eski bir aslan. Film bunlardan beşini mahkemeye çıkarıyor. Bu sayfa tutanağı tutuyor.
+Büyük Sfenks, büyük olasılıkla, Gize'deki ikinci piramidin yapımcısı Kral Khafre için, Dördüncü Hanedan döneminde, yaklaşık 4.500 yıl önce oyuldu [ministry] [harvard]. Kısa cevap budur. Bu, arkeolojinin güçlü bir sonucudur, bir yazıttan okunmuş bir olgu değildir: Khafre'nin kendi döneminden hiçbir metin Sfenks'i ya da yapımcısını adıyla anmaz.
+
+Bu sessizliği kuramlar doldurdu: kayıp bir uygarlık, gömülü bir kütüphane, firavunlardan eski bir aslan. Film bunlardan beşini mahkemeye çıkarıyor. Bu sayfa tutanağı tutuyor.
 
 ## Taşın kendisi ne söylüyor
 
@@ -17,17 +19,35 @@ Sfenks inşa edilmedi. İşçiler çevresinden U biçimli bir hendek açınca ay
 
 Tapınak, Khafre'nin vadi tapınağının yanında durur ve aynı planı paylaşır; Khafre'nin geçit yolu da hendeğin kenarı boyunca uzanır [smith]. 1978'de kazıcılar yakında, yanlarında taş çekiçler ve kırık bir testiyle bırakılmış üç blok buldu; ekip sanki o günlük işi bırakıp gitmişti [smith]. Lehner, Khafre lehindeki savı kanıtlanmış değil, yüksek olasılıklı diye niteliyor [aera]. Dürüst ifade budur.
 
+Heykelin kendisi tek bir ana kaya kütlesidir; 73,5 metre uzunluğunda, 19 metre genişliğinde ve 20 metre yüksekliğindedir, gövdesi aslan, başı kral başlığı nemesi takan bir kral başıdır [harvard]. Bu tür bir sfenks, kralın gücünü hayvan biçiminde gösterirdi [ministry]. Boyutunda kuşku yok. Kesin yılında var.
+
+## Doğrulanan, olası, bilinmeyen
+
+Doğrulanan: Sfenks, tapınağı ve Khafre'nin vadi tapınağı, geçit yolunun eteğindeki tek bir yapı manzarasına aittir ve vadi tapınağı, Sfenks ile tapınağında işe başlanmadan önce tamamlanmıştır [ministry]. Sfenks Tapınağı'nın çekirdek bloklarındaki jeolojik katmanlar, Sfenks çevresindeki hendekten kesilen katmanlarla eşleşir; demek ki heykel ile tapınak aynı taş çıkarma işinde yapılmıştır [aerakhafre].
+
+Olası: bu iş, Khafre'nin yapı programının sonlarına doğru, onun işiydi. Sfenks hendeğinin güney yanı, geçit yolunun temelinin kuzey yanıdır; geçit yolundan gelen bir drenaj kanalı, hendeğin açılmasıyla işe yaramaz hâle gelmiştir ve iş, tapınak bitmeden, dev bloklar ona giden yolda bırakılmışken durmuştur [aerakhafre]. Yüz de Khafre'nin heykellerine benzer, gerçi benzerlik tek başına pek az şey kanıtlardı [ministry].
+
+Bilinmeyen: kesin yıl, yapımcıların heykele verdiği ad ve Khafre'nin babası Khufu'nun taş çıkarmaya önce başlayıp başlamadığı. Lehner, Khufu'nun başlamış olabileceğini kabul ederken Sfenks'in çoğunu Khafre'nin yarattığını savunur [aera]. Rainer Stadelmann, başlık ve sakaldan yola çıkarak Khufu'nun kendisini savundu [stadelmann]; Vassil Dobrev ise Khufu'nun başka bir oğlu Djedefre'nin onu babasının görüntüsünde yaptığını önerdi [dobrev]. Bunlar Dördüncü Hanedan içinde gerçek bilimsel seçeneklerdir, kayıp bir uygarlığın kanıtı değildir ve yapı sırası Khafre'yi hâlâ en olası sahibi yapar [aerakhafre].
+
+Khafre'nin saltanatı bile farklı kronolojilerde farklı tarihlenir: Mısır Turizm ve Eski Eserler Bakanlığının tarihlemesinde yaklaşık MÖ 2558–2532 [ministry], Harvard'ın Gize Projesi ile AERA'nınkinde yaklaşık MÖ 2520–2494 [harvard] [aerakhafre]. Fark birkaç on yıldır. Her iki durumda da Sfenks yaklaşık dört bin beş yüz yaşındadır ve Gize'deki yapıların göreli sırası, herhangi bir mutlak yıldan daha sağlamdır.
+
+## Sfenks'teki ilk metin
+
+Oyulmasından bin yılı aşkın süre sonra, On Sekizinci Hanedan döneminde, Sfenks'e Horemakhet, “Ufuktaki Horus” olarak tapınılıyordu ve IV. Thutmose, Düş Steli'ni yaklaşık MÖ 1400'de ön pençelerinin arasına dikti [ministry] [harvard]. Stel, tanrının genç prense krallığı nasıl vaat ettiğini anlatır. Alt satırları kırıktır ve Khafre'nin adı diye okunan hasarlı bir anma, heykeli kimin yaptığını karara bağlayacak kadar kesin okunamaz [dream]. Bu, Sfenks'in o dönemde zaten eski ve kutsal olduğunu kanıtlar. Onu kimin oyduğunu kanıtlamaz.
+
 ## 1. kuram: yağmur
 
 Jeolog Robert Schoch, 1990'ların başında hendek duvarlarını yağmur suyunun aşındırdığını ve bu kadar yağmurun Khafre'den binlerce yıl önceki bir tarih anlamına geldiğini savundu. Thomas Dobecki ile yaptığı sismik araştırma, ana kayanın eşit olmayan derinliklere kadar ayrıştığını buldu [dobecki].
 
-Başka bir jeolog, James Harrell, aynı yuvarlanmış profillerin yakındaki Eski Krallık mezarlarında ve taş ocağı duvarlarında da görüldüğü, taşa yaslanıp nemli kalan kumun onu hızla çürüteceği ve 4.500 yılın fazlasıyla yettiği yanıtını verdi [harrell]. Buradaki kaya yumuşak. Daha eski bir tarih savı kayanın ne kadar hızlı aşındığına dayanıyor ve bu konu Schoch'un lehine çözülmüş değil.
+Başka bir jeolog, James Harrell, aynı yuvarlanmış profillerin yakındaki Eski Krallık mezarlarında ve taş ocağı duvarlarında da görüldüğü, taşa yaslanıp nemli kalan kumun onu hızla çürüteceği ve 4.500 yılın fazlasıyla yettiği yanıtını verdi [harrell]. K. Lal Gauri ve çalışma arkadaşları, kurak bir iklimdeki ayrışmanın, dönüşümlü sert ve yumuşak kireçtaşı katmanları üzerinde işleyerek yuvarlanmış profili nasıl üretebileceğini ve derin kanalların, hendeğin açılmasıyla ortaya çıkmış daha eski karst oluşumları olduğunu gösterdi [gauri]. Buradaki kaya yumuşak. Daha eski bir tarih savı kayanın ne kadar hızlı aşındığına dayanıyor ve bu konu Schoch'un lehine çözülmüş değil.
+
+Daha ölçülü bir sürüm, mühendislik jeoloğu Colin Reader'dan geldi; Reader 2001'de hendeği yağmurun kendisinin değil, yağmur suyu akışının aşındırdığını ve bunun Sfenks'in Khufu'dan önceye tarihlenmesi anlamına gelebileceğini savundu [reader]. Bu, tarihi bin yıllar değil, yüzyıllar kaydırırdı ve yukarıda anlatılan yapı sırasının karşısına konmuş, aşınma desenlerinden çıkarılan bir sonuç olarak kalır.
 
 ## 2. kuram: yıldızlar
 
-Sava göre MÖ 10.500'de Sfenks kendi görüntüsüne, ilkbahar ekinoksunda tam doğudan yükselen Aslan takımyıldızına bakıyordu; Orion Kuşağı da üç piramitle eşleşiyordu. İşin gökyüzü bölümü denetlenebilir. O çağda Aslan gerçekten ekinoks güneşinden önce doğuyor.
+Sava göre, Robert Bauval ile Graham Hancock'un ortaya koyduğu gibi, MÖ 10.500'de Sfenks kendi görüntüsüne, ilkbahar ekinoksunda tam doğudan yükselen Aslan takımyıldızına bakıyordu; Orion Kuşağı da üç piramitle eşleşiyordu [genesis]. İşin gökyüzü bölümü denetlenebilir. O çağda Aslan gerçekten ekinoks güneşinden önce doğuyor.
 
-Sorun geri kalanında. Platoda o döneme tarihlenen hiçbir şey yok. Gökbilimci E. C. Krupp, Orion'u piramitlere uydurmak için haritanın ters çevrilmesi gerektiğine dikkat çekti [krupp]. Sonradan seçilen bir eşleşme, tarihleme değildir.
+Sorun geri kalanında. Platoda o döneme tarihlenen hiçbir şey yok. Gökbilimci E. C. Krupp, Orion'u piramitlere uydurmak için haritanın ters çevrilmesi gerektiğine dikkat çekti [krupp]. Senin sonradan seçtiğin bir eşleşme, tarihleme değildir.
 
 ## 3. ve 4. kuram: salon ve tüneller
 
@@ -35,8 +55,10 @@ Durugörücü Edgar Cayce, Atlantis'ten kaçanların kayıtlarını Sfenks'in ya
 
 ## 5. kuram: baş
 
-Baş gövdeye göre küçük ve daha iyi durumda. Kimileri bunu bir aslan yüzünün yeniden oyulduğunun işareti sayıyor. Jeoloji daha basit bir neden sunuyor: Baş, gövdeden daha sert bir katmanda duruyor [aera]. Yeniden oyma hiçbir zaman gösterilmedi.
+Baş gövdeye göre küçük ve daha iyi durumda. Kimileri, aralarında asıl başın Anubis'in hayvanı çakalın başı olduğunu savunan Robert ve Olivia Temple da olmak üzere, bunu daha eski bir yüzün yeniden oyulduğunun işareti sayıyor [temple]. Jeoloji daha basit bir neden sunuyor: Baş, gövdeden daha sert bir katmanda duruyor [aera]. Yeniden oyma hiçbir zaman gösterilmedi.
 
 ## Karar
 
 Beş kuram var ve hiçbiri daha eski bir Mısır'dan bir nesne, katman ya da metin getirmiyor. Taş ocağı, tapınak ve geçit yolu ise kanıt getiriyor ve bunlar MÖ 2500 dolaylarına, Khafre'nin saltanatına işaret ediyor. Bunu neyin değiştireceğini söylemek kolay: anıtın altından çıkacak tarihlenmiş bir buluntu. Şimdilik böyle bir şey yok.
+
+Öyleyse: Büyük Sfenks'i kim yaptı? Büyük olasılıkla Khafre'nin işçileri, Khafre için, saltanatının sonlarına doğru. Kaç yaşında? Yaklaşık 4.500. İlk cevap yazıta kazınmış değil, olasıdır; ikincisi birkaç on yıl içinde sağlamdır ve bu iki kesinlik türü arasındaki dürüst uçurum, kuramların yaşadığı yerin tam kendisidir.

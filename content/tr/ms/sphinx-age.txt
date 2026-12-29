@@ -1,6 +1,6 @@
-# a0055dc462
-T Adakah Sphinx lebih tua daripada Mesir?
-D Lima teori terkenal mengatakan monumen itu menyembunyikan zaman yang hilang. Di sini setiap satu mendapat pembelaan terbaiknya, kemudian bertemu dengan batu.
+# d304390df7
+T Siapa membina Sphinx Agung, dan berapa usianya?
+D Bukti menunjukkan Raja Khafre daripada Dinasti Keempat, kira-kira 4,500 tahun dahulu. Tiada inskripsi dari pemerintahannya yang menyatakan demikian, jadi inilah buktinya, dan apa yang tidak dibuktikannya.
 C Sphinx dipahat pada zaman pemerintahan Khafre | Kuari, bongkah kuil dan jalan tambak mengaitkannya. Tiada teks dari zamannya yang mengesahkannya.
 C Hakisan hujan membuktikan Sphinx beribu tahun lebih tua | Luluhawa yang sama kelihatan pada makam Kerajaan Lama berhampiran.
 C Sphinx menandakan langit 10,500 SM | Kedudukan bintangnya nyata. Tiada apa-apa di Giza berasal dari zaman itu.
@@ -9,7 +9,9 @@ C Perpustakaan dari Atlantis tersembunyi di bawah Sphinx | Idea itu datang darip
 C Kepala Sphinx dahulunya kepala singa | Kepala yang kecil itu luar biasa, tetapi tiada siapa menunjukkan kesan pahatan semula.
 F Dalam senarai sumber, esei oleh pakar ditandakan sebagai kajian. Kini esei itu mempunyai label tersendiri.
 ===
-Tiada inskripsi dari zaman pembuatannya menyatakan siapa yang memahat Sphinx Agung. Kesunyian itu dipenuhi teori: tamadun yang hilang, perpustakaan yang tertimbus, singa yang lebih tua daripada firaun. Filem ini membicarakan lima daripadanya. Halaman ini menyimpan rekodnya.
+Sphinx Agung berkemungkinan besar dipahat untuk Raja Khafre, pembina piramid kedua di Giza, pada zaman Dinasti Keempat, kira-kira 4,500 tahun dahulu [ministry] [harvard]. Itulah jawapan ringkasnya. Ia kesimpulan yang kukuh daripada arkeologi, bukan fakta yang dibaca daripada inskripsi: tiada teks dari zaman Khafre sendiri menamakan Sphinx atau pembuatnya.
+
+Kesunyian itu dipenuhi teori: tamadun yang hilang, perpustakaan yang tertimbus, singa yang lebih tua daripada firaun. Filem ini membicarakan lima daripadanya. Halaman ini menyimpan rekodnya.
 
 ## Apa kata batu itu sendiri
 
@@ -17,15 +19,33 @@ Sphinx tidak dibina. Ia dibiarkan berdiri apabila pekerja mengorek batu dari par
 
 Kuil itu terletak di sebelah kuil lembah Khafre dan berkongsi pelannya, dan jalan tambak Khafre menyusuri tepi parit [smith]. Pada 1978, para penggali menemui tiga bongkah terbiar berhampiran, dengan tukul batu dan tempayan pecah di sebelahnya, seolah-olah kru sudah pulang selepas bekerja [smith]. Lehner menyebut hujah bagi Khafre sangat berkemungkinan, bukan terbukti [aera]. Itulah ungkapan yang jujur.
 
+Patung itu sendiri ialah satu jisim batuan dasar, panjangnya 73.5 meter, lebarnya 19 meter dan tingginya 20 meter, dengan badan singa dan kepala raja yang memakai penutup kepala diraja nemes [harvard]. Sphinx seperti ini menunjukkan kuasa raja dalam bentuk haiwan [ministry]. Saiznya tidak diragui. Tahun tepatnya diragui.
+
+## Yang disahkan, yang berkemungkinan, yang tidak diketahui
+
+Disahkan: Sphinx, kuilnya dan kuil lembah Khafre tergolong dalam satu landskap pembinaan di kaki jalan tambaknya, dan kuil lembah siap sebelum kerja bermula pada Sphinx dan kuilnya [ministry]. Lapisan geologi dalam bongkah teras Kuil Sphinx sepadan dengan lapisan yang dipotong dari parit di sekeliling Sphinx, jadi patung dan kuil dibuat dalam operasi kuari yang sama [aerakhafre].
+
+Berkemungkinan: operasi itu ialah operasi Khafre, pada penghujung program pembinaannya. Bahagian selatan parit Sphinx ialah bahagian utara asas jalan tambak, saluran saliran dari jalan tambak menjadi tidak berguna akibat pengorekan parit, dan kerja berhenti ketika kuil belum siap dan bongkah besar terbiar dalam perjalanan ke kuil [aerakhafre]. Mukanya juga menyerupai patung Khafre, walaupun persamaan semata-mata hanya membuktikan sedikit [ministry].
+
+Tidak diketahui: tahun tepatnya, nama yang diberikan pembina kepada patung itu, dan sama ada Khufu, bapa Khafre, yang mula-mula memulakan kerja kuari. Lehner mengakui Khufu mungkin memulakannya, sambil tetap berpendapat Khafre mencipta sebahagian besar Sphinx [aera]. Rainer Stadelmann berhujah berdasarkan penutup kepala dan janggut untuk Khufu sendiri [stadelmann], dan Vassil Dobrev mencadangkan Djedefre, seorang lagi anak Khufu, membuatnya menurut imej bapanya [dobrev]. Ini alternatif ilmiah yang sebenar dalam Dinasti Keempat, bukan bukti tamadun yang hilang, dan urutan pembinaan tetap menjadikan Khafre pemilik yang paling berkemungkinan [aerakhafre].
+
+Malah pemerintahan Khafre ditarikhkan secara berbeza oleh kronologi yang berbeza: kira-kira 2558–2532 SM dalam pentarikhan Kementerian Pelancongan dan Antikuiti Mesir [ministry], kira-kira 2520–2494 SM dalam Projek Giza Harvard dan AERA [harvard] [aerakhafre]. Perbezaannya beberapa dekad. Walau apa pun, Sphinx berusia kira-kira empat ribu lima ratus tahun, dan urutan relatif bangunan di Giza lebih kukuh daripada mana-mana tahun mutlak.
+
+## Teks pertama di Sphinx
+
+Lebih seribu tahun selepas dipahat, pada Dinasti Kelapan Belas, Sphinx disembah sebagai Horemakhet, “Horus di Ufuk”, dan Thutmose IV meletakkan Prasasti Mimpinya di antara cakar hadapannya, kira-kira 1400 SM [ministry] [harvard]. Prasasti itu menceritakan bagaimana dewa menjanjikan takhta kepada putera muda itu. Baris bawahnya pecah, dan sebutan rosak yang dibaca sebagai nama Khafre tidak dapat dibaca dengan cukup tepat untuk menentukan siapa yang membuat patung itu [dream]. Ia membuktikan Sphinx sudah purba dan suci pada masa itu. Ia tidak membuktikan siapa yang memahatnya.
+
 ## Teori 1: hujan
 
 Ahli geologi Robert Schoch berhujah pada awal 1990-an bahawa air hujan menghauskan dinding parit, dan hujan sebanyak itu bermaksud tarikh beribu tahun sebelum Khafre. Tinjauan seismiknya bersama Thomas Dobecki mendapati batuan dasar terluluhawa hingga kedalaman yang tidak sekata [dobecki].
 
-Ahli geologi lain, James Harrell, menjawab bahawa bentuk bulat yang sama muncul pada makam Kerajaan Lama dan dinding kuari berhampiran, bahawa pasir yang kekal basah pada batu akan mereputkannya dengan cepat, dan bahawa 4,500 tahun sudah lebih daripada mencukupi [harrell]. Batuan di sini lembut. Hujah bagi tarikh yang lebih tua bergantung pada betapa cepat ia haus, dan hal itu belum diputuskan memihak kepada Schoch.
+Ahli geologi lain, James Harrell, menjawab bahawa bentuk bulat yang sama muncul pada makam Kerajaan Lama dan dinding kuari berhampiran, bahawa pasir yang kekal basah pada batu akan mereputkannya dengan cepat, dan bahawa 4,500 tahun sudah lebih daripada mencukupi [harrell]. K. Lal Gauri dan rakan-rakannya menunjukkan bagaimana luluhawa dalam iklim gersang, yang bertindak pada lapisan batu kapur keras dan lembut berselang-seli, boleh menghasilkan bentuk bulat itu, dan bahawa saluran dalam ialah ciri karst yang lebih tua yang terdedah akibat pengorekan parit [gauri]. Batuan di sini lembut. Hujah bagi tarikh yang lebih tua bergantung pada betapa cepat ia haus, dan hal itu belum diputuskan memihak kepada Schoch.
+
+Versi yang lebih sederhana datang daripada ahli geologi kejuruteraan Colin Reader, yang berhujah pada 2001 bahawa aliran air hujan di permukaan, bukan hujan itu sendiri, menghakis kawasan itu, dan bahawa ini mungkin bermaksud Sphinx mendahului Khufu [reader]. Itu akan menganjak tarikhnya berabad-abad, bukan beribu-ribu tahun, dan ia kekal satu kesimpulan daripada corak hakisan yang berhadapan dengan urutan pembinaan yang diterangkan di atas.
 
 ## Teori 2: bintang
 
-Menurut hujah ini, pada 10,500 SM Sphinx memandang imejnya sendiri, buruj Leo, yang terbit tepat di timur pada ekuinoks musim bunga, manakala Tali Pinggang Orion sepadan dengan tiga piramid. Bahagian langit boleh diperiksa. Leo memang terbit sebelum matahari ekuinoks pada zaman itu.
+Menurut hujah ini, sebagaimana dikemukakan Robert Bauval dan Graham Hancock, pada 10,500 SM Sphinx memandang imejnya sendiri, buruj Leo, yang terbit tepat di timur pada ekuinoks musim bunga, manakala Tali Pinggang Orion sepadan dengan tiga piramid [genesis]. Bahagian langit boleh diperiksa. Leo memang terbit sebelum matahari ekuinoks pada zaman itu.
 
 Masalahnya ialah yang selebihnya. Tiada apa-apa di dataran tinggi itu berasal dari zaman tersebut. Ahli astronomi E. C. Krupp menyatakan bahawa untuk memadankan Orion dengan piramid, peta perlu diterbalikkan [krupp]. Padanan yang anda pilih selepas kejadian bukan satu tarikh.
 
@@ -35,8 +55,10 @@ Edgar Cayce, yang mendakwa mampu melihat perkara ghaib, berkata pelarian dari At
 
 ## Teori 5: kepala
 
-Kepalanya kecil bagi badannya, dan keadaannya lebih baik. Sesetengah orang menganggap ini tanda bahawa muka singa dipahat semula. Geologi menawarkan sebab yang lebih mudah: kepala itu berada dalam lapisan yang lebih keras daripada badan [aera]. Pahatan semula tidak pernah dibuktikan.
+Kepalanya kecil bagi badannya, dan keadaannya lebih baik. Sesetengah orang, termasuk Robert dan Olivia Temple, yang berhujah kepala asalnya ialah kepala jakal, haiwan Anubis, menganggap ini tanda bahawa muka yang lebih awal dipahat semula [temple]. Geologi menawarkan sebab yang lebih mudah: kepala itu berada dalam lapisan yang lebih keras daripada badan [aera]. Pahatan semula tidak pernah dibuktikan.
 
 ## Keputusan
 
 Lima teori, dan tiada satu pun membawa objek, lapisan atau teks dari Mesir yang lebih awal. Kuari, kuil dan jalan tambak memang membawa bukti, dan semuanya menunjuk ke pemerintahan Khafre, sekitar 2500 SM. Apa yang akan mengubahnya mudah dinamakan: penemuan bertarikh dari bawah monumen. Setakat ini tiada.
+
+Jadi: siapa membina Sphinx Agung? Berkemungkinan besar pekerja Khafre, untuk Khafre, pada penghujung pemerintahannya. Berapa usianya? Kira-kira 4,500 tahun. Jawapan pertama berkemungkinan, bukan terukir dalam inskripsi; jawapan kedua kukuh dalam lingkungan beberapa dekad, dan jurang jujur antara dua jenis kepastian itulah tempat teori-teori itu hidup.

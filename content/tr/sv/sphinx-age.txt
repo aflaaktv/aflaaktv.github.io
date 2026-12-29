@@ -1,6 +1,6 @@
-# a0055dc462
-T Är sfinxen äldre än Egypten?
-D Fem berömda teorier säger att monumentet döljer en förlorad tidsålder. Var och en får sitt starkaste argument här och möter sedan stenen.
+# d304390df7
+T Vem byggde den stora sfinxen, och hur gammal är den?
+D Bevisen pekar mot kung Chefren från 4:e dynastin, för omkring 4 500 år sedan. Ingen inskrift från hans regeringstid säger det, så här är bevisen, och vad de inte bevisar.
 C Sfinxen höggs ut under Chefrens regeringstid | Stenbrottet, tempelblocken och processionsvägen knyter ihop dem. Ingen text från hans tid bekräftar det.
 C Regnerosion bevisar att sfinxen är tusentals år äldre | Samma vittring syns på närliggande gravar från Gamla riket.
 C Sfinxen markerar himlen år 10 500 f.Kr. | Stjärnornas lägen stämmer. Ingenting i Giza kommer från den tiden.
@@ -9,34 +9,56 @@ C Ett bibliotek från Atlantis är gömt under sfinxen | Idén kommer från utta
 C Sfinxens huvud var en gång ett lejonhuvud | Det lilla huvudet är ovanligt, men ingen har visat spår av omhuggning.
 F I källförteckningen var essäer av specialister märkta som studier. De har nu fått en egen beteckning.
 ===
-Ingen inskrift från tillkomsttiden säger vem som högg ut den stora sfinxen. Den tystnaden har fyllts av teorier: en förlorad civilisation, ett begravt bibliotek, ett lejon äldre än faraonerna. Filmen ställer fem av dem inför rätta. Den här sidan för protokollet.
+Den stora sfinxen höggs högst sannolikt ut för kung Chefren, byggherren till den andra pyramiden i Giza, under 4:e dynastin, för omkring 4 500 år sedan [ministry] [harvard]. Det är det korta svaret. Det är en stark slutsats från arkeologin, inte ett faktum läst i en inskrift: ingen text från Chefrens egen tid nämner sfinxen eller dess skapare.
 
-## Vad stenen själv säger
+Den tystnaden har fyllts av teorier: en förlorad civilisation, ett begravt bibliotek, ett lejon äldre än faraonerna. Filmen ställer fem av dem inför rätta. Den här sidan för protokollet.
 
-Sfinxen byggdes inte. Den lämnades kvar när arbetare bröt ut en U-formad grav runt den. Mark Lehner kartlade den sten för sten från 1979 till 1983, och tillsammans med geologen Tom Aigner spårade han de väldiga blocken i templet framför den tillbaka till den graven, lager för lager [aera]. Tempel och staty hör till samma arbete.
+## Vad själva stenen säger
 
-Templet ligger intill Chefrens daltempel och har samma grundplan, och Chefrens processionsväg löper längs gravens kant [smith]. År 1978 hittade utgrävarna tre övergivna block i närheten, med stenhammare och en trasig kruka bredvid, som om laget hade gått hem för dagen [smith]. Lehner kallar argumenten för Chefren högst sannolika, inte bevisade [aera]. Det är den ärliga formuleringen.
+Sfinxen byggdes inte. Den blev stående när arbetare bröt ut ett U-format dike runt den. Mark Lehner kartlade den sten för sten från 1979 till 1983, och med geologen Tom Aigner spårade han de enorma blocken i templet framför den tillbaka till det diket, lager för lager [aera]. Templet och statyn hör till samma arbete.
+
+Templet ligger bredvid Chefrens daltempel och delar grundplan med det, och Chefrens processionsväg går längs kanten av diket [smith]. År 1978 fann utgrävarna tre övergivna block i närheten, med stenhamrar och en trasig kruka bredvid, som om laget hade gått för dagen [smith]. Lehner kallar fallet för Chefren högst sannolikt, inte bevisat [aera]. Det är den ärliga formuleringen.
+
+Själva statyn är en enda massa av fast berg, 73,5 meter lång, 19 meter bred och 20 meter hög, med en lejonkropp och ett kungahuvud med den kungliga nemeshuvudduken [harvard]. En sfinx av detta slag visade kungens makt i djurform [ministry]. Dess storlek är inte i tvivel. Dess exakta år är det.
+
+## Bekräftat, sannolikt, okänt
+
+Bekräftat: sfinxen, dess tempel och Chefrens daltempel hör till ett enda bebyggt landskap vid foten av hans processionsväg, och daltemplet var färdigt innan arbetet med sfinxen och dess tempel började [ministry]. De geologiska lagren i kärnblocken i sfinxtemplet motsvarar lagren som höggs ut ur diket runt sfinxen, så statyn och templet gjordes i samma stenbrottsarbete [aerakhafre].
+
+Sannolikt: att det arbetet var Chefrens, sent i hans byggprogram. Sydsidan av sfinxdiket är nordsidan av processionsvägens fundament, en dräneringskanal från processionsvägen gjordes obrukbar när diket höggs ut, och arbetet stannade med templet ofullbordat och enorma block övergivna på väg till det [aerakhafre]. Ansiktet liknar också Chefrens statyer, även om likhet ensam skulle bevisa lite [ministry].
+
+Okänt: det exakta året, namnet som byggarna gav statyn, och om Cheops, Chefrens far, först började utbrytningen. Lehner medger att Cheops kan ha börjat den, samtidigt som han håller fast vid att Chefren skapade det mesta av sfinxen [aera]. Rainer Stadelmann argumenterade utifrån huvudduken och skägget för Cheops själv [stadelmann], och Vassil Dobrev föreslog att Djedefre, en annan son till Cheops, gjorde den till sin fars avbild [dobrev]. Det är verkliga vetenskapliga alternativ inom 4:e dynastin, inte bevis för en förlorad civilisation, och byggordningen gör fortfarande Chefren till den mest sannolika ägaren [aerakhafre].
+
+Till och med Chefrens regeringstid dateras olika av olika kronologier: omkring 2558–2532 f.Kr. i dateringen från Egyptens ministerium för turism och antikviteter [ministry], omkring 2520–2494 f.Kr. i Harvards Giza-projekt och AERA:s [harvard] [aerakhafre]. Skillnaden är några årtionden. Hur som helst är sfinxen omkring fyra och ett halvt tusen år gammal, och den relativa ordningen mellan byggnaderna i Giza är fastare än något absolut år.
+
+## Den första texten vid sfinxen
+
+Mer än tusen år efter uthuggningen, under 18:e dynastin, dyrkades sfinxen som Horemakhet, ”Horus i horisonten”, och Thutmosis IV satte sin Drömstele mellan dess framtassar, omkring 1400 f.Kr. [ministry] [harvard]. Stelen berättar hur guden lovade den unge prinsen kungadömet. Dess nedre rader är trasiga, och ett skadat omnämnande läst som Chefrens namn kan inte läsas tillräckligt exakt för att avgöra vem som gjorde statyn [dream]. Den bevisar att sfinxen redan var gammal och helig då. Den bevisar inte vem som högg ut den.
 
 ## Teori 1: regnet
 
-Geologen Robert Schoch hävdade i början av 1990-talet att regnvatten hade nött gravens väggar, och att så mycket regn innebär en datering tusentals år före Chefren. Hans seismiska undersökning tillsammans med Thomas Dobecki visade att berggrunden hade vittrat till olika djup [dobecki].
+Geologen Robert Schoch hävdade i början av 1990-talet att regnvatten hade slitit ner dikets väggar, och att så mycket regn betyder en datering tusentals år före Chefren. Hans seismiska undersökning med Thomas Dobecki fann att berget hade vittrat till ojämna djup [dobecki].
 
-En annan geolog, James Harrell, svarade att samma rundade profiler finns på närliggande gravar från Gamla riket och på stenbrottsväggar, att sand som hålls våt mot stenen snabbt skulle bryta ned den, och att 4 500 år är mer än nog [harrell]. Berget är mjukt här. Argumentet för en äldre datering vilar på hur snabbt det nöts, och det är inte avgjort till Schochs fördel.
+En annan geolog, James Harrell, svarade att samma rundade profiler syns på närliggande gravar från Gamla riket och på stenbrottsväggar, att sand som hålls fuktig mot stenen snabbt skulle bryta ner den, och att 4 500 år är mer än nog [harrell]. K. Lal Gauri och hans kolleger visade hur vittring i ett torrt klimat, som arbetar på omväxlande hårda och mjuka kalkstenslager, kan ge den rundade profilen, och att de djupa kanalerna är äldre karstformer som blottades när diket höggs ut [gauri]. Berget här är mjukt. Fallet för en äldre datering vilar på hur snabbt det nöts, och det är inte avgjort till Schochs fördel.
+
+En mer blygsam version kom från ingenjörsgeologen Colin Reader, som 2001 hävdade att avrinning från regn, inte regnet självt, eroderade inhägnaden, och att detta kan betyda att sfinxen är äldre än Cheops [reader]. Det skulle flytta dateringen med århundraden, inte årtusenden, och det förblir en slutledning från erosionsmönster ställd mot byggordningen som beskrivits ovan.
 
 ## Teori 2: stjärnorna
 
-År 10 500 f.Kr., lyder argumentet, såg sfinxen mot sin egen bild, stjärnbilden Lejonet, som gick upp rakt i öster vid vårdagjämningen, medan Orions bälte motsvarade de tre pyramiderna. Delen om himlen går att kontrollera. Lejonet går faktiskt upp före dagjämningssolen i den tidsåldern.
+År 10 500 f.Kr., lyder argumentet, så som Robert Bauval och Graham Hancock lade fram det, såg sfinxen mot sin egen bild, stjärnbilden Lejonet, som gick upp rakt i öster vid vårdagjämningen, medan Orions bälte motsvarade de tre pyramiderna [genesis]. Delen om himlen går att kontrollera. Lejonet går faktiskt upp före dagjämningssolen i den tidsåldern.
 
-Problemet är resten. Ingenting på platån kommer från den tiden. Astronomen E. C. Krupp påpekade att kartan måste vändas upp och ned för att Orion ska stämma med pyramiderna [krupp]. En överensstämmelse som man väljer i efterhand är ingen datering.
+Problemet är resten. Ingenting på platån kommer från den tiden. Astronomen E. C. Krupp påpekade att kartan måste vändas upp och ned för att Orion ska stämma med pyramiderna [krupp]. En överensstämmelse som du väljer efter att du har sett resultatet är ingen datering.
 
 ## Teori 3 och 4: hallen och tunnlarna
 
-Den klärvoajante Edgar Cayce sade att flyktingar från Atlantis gömde sina uppteckningar nära sfinxen. År 1991 rapporterade den seismiska undersökningen faktiskt hålrum bredvid monumentet och mellan tassarna [dobecki]. Naturliga håligheter är vanliga i den här kalkstenen. Ingen har visat att någon av dem är gjord av människohand, och ingen har hittat någon uppteckning. Lehner kom till Giza genom Cayces stiftelse, och det var hans egen kartläggning som gjorde honom till skeptiker [smith].
+Den klärvoajante Edgar Cayce sade att flyktingar från Atlantis gömde sina uppteckningar nära sfinxen. År 1991 rapporterade den seismiska undersökningen faktiskt hålrum bredvid monumentet och mellan tassarna [dobecki]. Naturliga håligheter är vanliga i den här kalkstenen. Ingen har visat att någon av dem är gjord för hand, och ingen har hittat någon uppteckning. Lehner kom till Giza genom Cayces stiftelse, och det var hans egen kartläggning som gjorde honom till skeptiker [smith].
 
 ## Teori 5: huvudet
 
-Huvudet är litet i förhållande till kroppen, och det är i bättre skick. En del ser det som ett tecken på att ett lejonansikte höggs om. Geologin har en enklare förklaring: huvudet står i ett hårdare lager än kroppen [aera]. Någon omhuggning har aldrig påvisats.
+Huvudet är litet i förhållande till kroppen, och det är i bättre skick. En del, bland dem Robert och Olivia Temple, som hävdar att det ursprungliga huvudet var en schakals, Anubis djur, tar detta som tecken på att ett äldre ansikte höggs om [temple]. Geologin ger en enklare förklaring: huvudet står i ett hårdare lager än kroppen [aera]. Någon omhuggning har aldrig påvisats.
 
 ## Domen
 
-Fem teorier, och ingen av dem lägger fram ett föremål, ett lager eller en text från ett tidigare Egypten. Stenbrottet, templet och processionsvägen lägger fram bevis, och de pekar mot Chefrens regeringstid, omkring 2500 f.Kr. Vad som skulle ändra det är lätt att säga: ett daterat fynd från under monumentet. Hittills finns inget.
+Fem teorier, och ingen av dem lägger fram ett föremål, ett lager eller en text från ett tidigare Egypten. Stenbrottet, templet och processionsvägen lägger fram bevis, och de pekar mot Chefrens regeringstid, omkring 2500 f.Kr. Vad som skulle ändra det är lätt att säga: ett daterat fynd under monumentet. Hittills finns det inget.
+
+Så: vem byggde den stora sfinxen? Högst sannolikt Chefrens arbetare, för Chefren, sent i hans regeringstid. Hur gammal är den? Omkring 4 500 år. Det första svaret är sannolikt snarare än inskrivet, det andra är fast inom några årtionden, och det ärliga gapet mellan de två slagen av säkerhet är exakt där teorierna lever.

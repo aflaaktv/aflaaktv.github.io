@@ -1,6 +1,6 @@
-# a0055dc462
-T Ar Sfinksas senesnis už Egiptą?
-D Penkios garsios teorijos sako, kad paminklas slepia prarastą epochą. Čia kiekviena gauna geriausią gynybą, o paskui susitinka su akmeniu.
+# d304390df7
+T Kas pastatė Didįjį sfinksą ir kiek jam metų?
+D Įrodymai rodo į ketvirtosios dinastijos karalių Chefreną, maždaug prieš 4500 metų. Joks jo valdymo laikų įrašas to nesako, todėl štai įrodymai ir tai, ko jie neįrodo.
 C Sfinksas iškaltas valdant Chefrenui | Juos sieja karjeras, šventyklos blokai ir pylimo kelias. Joks jo valdymo laikų tekstas to nepatvirtina.
 C Lietaus erozija įrodo, kad Sfinksas tūkstančiais metų senesnis | Toks pat dūlėjimas matyti ant netoliese esančių Senosios karalystės kapų.
 C Sfinksas žymi 10 500 m. pr. Kr. dangų | Žvaigždžių padėtys tikros. Niekas Gizoje nėra iš to laiko.
@@ -9,7 +9,9 @@ C Po Sfinksu paslėpta Atlantidos biblioteka | Mintis kilo iš transo seansų, i
 C Sfinkso galva kadaise buvo liūto | Maža galva neįprasta, bet niekas neparodė perkalimo žymių.
 F Šaltinių sąraše specialistų esė buvo pažymėtos kaip tyrimai. Dabar jos turi savo žymą.
 ===
-Joks jo sukūrimo laikų įrašas nesako, kas iškalė Didįjį sfinksą. Ta tyla prisipildė teorijų: prarasta civilizacija, palaidota biblioteka, už faraonus senesnis liūtas. Filmas penkias iš jų paduoda į teismą. Šis puslapis saugo protokolą.
+Didysis sfinksas greičiausiai buvo iškaltas karaliui Chefrenui, antrosios Gizos piramidės statytojui, ketvirtosios dinastijos laikais, maždaug prieš 4500 metų [ministry] [harvard]. Tai trumpas atsakymas. Tai stipri archeologinė išvada, o ne iš įrašo perskaitytas faktas: joks paties Chefreno laikų tekstas neįvardija Sfinkso ar jo kūrėjo.
+
+Ta tyla prisipildė teorijų: prarasta civilizacija, palaidota biblioteka, už faraonus senesnis liūtas. Filmas penkias iš jų paduoda į teismą. Šis puslapis saugo protokolą.
 
 ## Ką sako pats akmuo
 
@@ -17,15 +19,33 @@ Sfinksas nebuvo pastatytas. Jis liko stovėti, kai darbininkai aplink jį iškir
 
 Šventykla stovi šalia Chefreno slėnio šventyklos ir yra tokio paties plano, o Chefreno pylimo kelias eina palei griovio kraštą [smith]. 1978 m. kasinėtojai netoliese rado tris paliktus blokus, o šalia jų akmeninius plaktukus ir sudužusį indą, tarsi įgula būtų baigusi dienos darbą [smith]. Lehneris argumentus už Chefreną vadina labai tikėtinais, o ne įrodytais [aera]. Tai sąžininga formuluotė.
 
+Pati statula yra vienas pamatinės uolos masyvas, 73,5 metro ilgio, 19 metrų pločio ir 20 metrų aukščio, liūto kūnu ir karaliaus galva su karališkuoju nemes galvos apdangalu [harvard]. Toks sfinksas rodė karaliaus galią gyvūno pavidalu [ministry]. Jo dydis nekelia abejonių. Tikslūs jo metai kelia.
+
+## Patvirtinta, tikėtina, nežinoma
+
+Patvirtinta: Sfinksas, jo šventykla ir Chefreno slėnio šventykla priklauso vienam statybų kraštovaizdžiui jo pylimo kelio papėdėje, o slėnio šventykla buvo baigta prieš pradedant Sfinkso ir jo šventyklos darbus [ministry]. Geologiniai sluoksniai Sfinkso šventyklos branduolio blokuose atitinka sluoksnius, iškirstus iš griovio aplink Sfinksą, todėl statula ir šventykla buvo padarytos per tą pačią akmens kirtimo operaciją [aerakhafre].
+
+Tikėtina: ta operacija buvo Chefreno, jo statybų programos pabaigoje. Pietinė Sfinkso griovio pusė yra šiaurinė pylimo kelio pamato pusė, drenažo kanalas nuo pylimo kelio tapo nenaudingas iškirtus griovį, o darbas sustojo šventyklai likus nebaigtai ir milžiniškiems blokams paliktiems pakeliui į ją [aerakhafre]. Veidas taip pat panašus į Chefreno statulas, nors vien panašumas mažai ką įrodytų [ministry].
+
+Nežinoma: tikslūs metai, vardas, kurį statytojai davė statulai, ir ar Chefreno tėvas Cheopsas pirmas pradėjo kirtimą. Lehneris leidžia, kad Cheopsas galėjo jį pradėti, bet laikosi to, kad Chefrenas sukūrė didžiąją Sfinkso dalį [aera]. Raineris Stadelmannas iš galvos apdangalo ir barzdos argumentavo už patį Cheopsą [stadelmann], o Vassilis Dobrevas pasiūlė, kad kitas Cheopso sūnus Džedefrė padarė jį tėvo atvaizdu [dobrev]. Tai tikros mokslinės alternatyvos ketvirtosios dinastijos viduje, o ne įrodymas apie prarastą civilizaciją, ir statybų seka Chefreną vis tiek daro tikėtiniausiu savininku [aerakhafre].
+
+Net Chefreno valdymas skirtingose chronologijose datuojamas skirtingai: maždaug 2558–2532 m. pr. Kr. Egipto turizmo ir senienų ministerijos datavime [ministry], maždaug 2520–2494 m. pr. Kr. Harvardo Gizos projekte ir AERA [harvard] [aerakhafre]. Skirtumas – keli dešimtmečiai. Bet kuriuo atveju Sfinksui maždaug keturi su puse tūkstančio metų, o santykinė Gizos statinių tvarka tvirtesnė už bet kuriuos tikslius metus.
+
+## Pirmasis tekstas prie Sfinkso
+
+Praėjus daugiau nei tūkstančiui metų po iškalimo, aštuonioliktosios dinastijos laikais, Sfinksas buvo garbinamas kaip Horemakhetas, „Horas horizonte“, o Tutmosis IV maždaug 1400 m. pr. Kr. tarp jo priekinių letenų pastatė savo Sapno stelą [ministry] [harvard]. Stela pasakoja, kaip dievas jaunajam princui pažadėjo karalystę. Apatinės jos eilutės sudaužytos, o apgadinto paminėjimo, perskaityto kaip Chefreno vardas, negalima perskaityti pakankamai tiksliai, kad būtų nuspręsta, kas padarė statulą [dream]. Ji įrodo, kad Sfinksas jau tada buvo senas ir šventas. Ji neįrodo, kas jį iškalė.
+
 ## 1 teorija: lietus
 
 Geologas Robertas Schochas 1990-ųjų pradžioje teigė, kad griovio sienas išgraužė lietaus vanduo ir kad tiek lietaus reiškia datą tūkstančiais metų iki Chefreno. Jo seisminis tyrimas su Thomasu Dobecki nustatė, kad pamatinė uola sudūlėjusi nevienodu gyliu [dobecki].
 
-Kitas geologas, Jamesas Harrellas, atsakė, kad tokie pat apvalūs profiliai matyti ant netoliese esančių Senosios karalystės kapų ir karjerų sienų, kad prie akmens nuolat drėgnas smėlis jį greitai suardytų ir kad 4500 metų daugiau nei pakanka [harrell]. Uola čia minkšta. Argumentas už senesnę datą remiasi tuo, kaip greitai ji dyla, ir tai neišspręsta Schocho naudai.
+Kitas geologas, Jamesas Harrellas, atsakė, kad tokie pat apvalūs profiliai matyti ant netoliese esančių Senosios karalystės kapų ir karjerų sienų, kad prie akmens nuolat drėgnas smėlis jį greitai suardytų ir kad 4500 metų daugiau nei pakanka [harrell]. K. Lalas Gauris su kolegomis parodė, kaip sauso klimato dūlėjimas, veikiantis pakaitomis kietus ir minkštus klinties sluoksnius, gali sukurti apvalų profilį, o gilūs kanalai yra senesni karstiniai dariniai, atidengti kertant griovį [gauri]. Uola čia minkšta. Argumentas už senesnę datą remiasi tuo, kaip greitai ji dyla, ir tai neišspręsta Schocho naudai.
+
+Kuklesnė versija atėjo iš inžinerinio geologo Colino Readerio, kuris 2001 m. teigė, kad teritoriją erodavo lietaus vandens nuotėkis, o ne pats lietus, ir kad tai gali reikšti, jog Sfinksas senesnis už Cheopsą [reader]. Tai datą pastumtų šimtmečiais, o ne tūkstantmečiais, ir lieka išvada iš erozijos raštų prieš anksčiau aprašytą statybų seką.
 
 ## 2 teorija: žvaigždės
 
-Teigiama, kad 10 500 m. pr. Kr. Sfinksas žiūrėjo į savo paties atvaizdą, Liūto žvaigždyną, per pavasario lygiadienį tekantį tiksliai rytuose, o Oriono juosta atitiko tris piramides. Dalį apie dangų galima patikrinti. Tuo amžiumi Liūtas iš tiesų teka prieš lygiadienio saulę.
+Teigiama, kaip tai išdėstė Robertas Bauvalis ir Grahamas Hancockas, kad 10 500 m. pr. Kr. Sfinksas žiūrėjo į savo paties atvaizdą, Liūto žvaigždyną, per pavasario lygiadienį tekantį tiksliai rytuose, o Oriono juosta atitiko tris piramides [genesis]. Dalį apie dangų galima patikrinti. Tuo amžiumi Liūtas iš tiesų teka prieš lygiadienio saulę.
 
 Bėda yra visa kita. Niekas plynaukštėje nėra iš tų laikų. Astronomas E. C. Kruppas atkreipė dėmesį, kad norint Orioną pritaikyti piramidėms, žemėlapį reikia apversti aukštyn kojomis [krupp]. Sutapimas, kurį pasirenki po fakto, nėra data.
 
@@ -35,8 +55,10 @@ Aiškiaregis Edgaras Cayce’as sakė, kad Atlantidos pabėgėliai savo įrašus
 
 ## 5 teorija: galva
 
-Galva palyginti su kūnu maža, ir jos būklė geresnė. Kai kas tai laiko ženklu, kad liūto veidas buvo perkaltas. Geologija siūlo paprastesnę priežastį: galva yra kietesniame sluoksnyje nei kūnas [aera]. Perkalimas niekada nebuvo parodytas.
+Galva palyginti su kūnu maža, ir jos būklė geresnė. Kai kurie, tarp jų Robertas ir Olivia Temple, teigiantys, kad pirminė galva buvo šakalo, Anubio gyvūno, tai laiko ženklu, kad ankstesnis veidas buvo perkaltas [temple]. Geologija siūlo paprastesnę priežastį: galva yra kietesniame sluoksnyje nei kūnas [aera]. Perkalimas niekada nebuvo parodytas.
 
 ## Nuosprendis
 
 Penkios teorijos, ir nė viena iš jų neatneša daikto, sluoksnio ar teksto iš ankstesnio Egipto. Karjeras, šventykla ir pylimo kelias įrodymų atneša, ir jie rodo į Chefreno valdymą, apie 2500 m. pr. Kr. Kas tai pakeistų, pasakyti lengva: datuotas radinys iš po paminklo. Kol kas tokio nėra.
+
+Taigi: kas pastatė Didįjį sfinksą? Greičiausiai Chefreno darbininkai, Chefrenui, jo valdymo pabaigoje. Kiek jam metų? Maždaug 4500. Pirmasis atsakymas tikėtinas, o ne įrašytas, antrasis tvirtas kelių dešimtmečių tikslumu, o sąžiningas tarpas tarp šių dviejų tikrumo rūšių yra būtent ten, kur gyvena teorijos.

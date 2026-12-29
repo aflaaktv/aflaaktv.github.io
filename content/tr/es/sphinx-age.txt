@@ -1,6 +1,6 @@
-# a0055dc462
-T ¿Es la Esfinge más antigua que Egipto?
-D Cinco teorías famosas dicen que el monumento esconde una edad perdida. Cada una recibe aquí su mejor argumento y después se enfrenta a la piedra.
+# d304390df7
+T ¿Quién construyó la Gran Esfinge y cuántos años tiene?
+D Las pruebas apuntan al rey Kefrén, de la IV dinastía, hace unos 4.500 años. Ninguna inscripción de su reinado lo dice, así que aquí están las pruebas, y lo que no demuestran.
 C La Esfinge se esculpió en el reinado de Kefrén | La cantera, los bloques del templo y la calzada los relacionan. Ningún texto de su reinado lo confirma.
 C La erosión por lluvia demuestra que la Esfinge es miles de años más antigua | El mismo desgaste se ve en tumbas cercanas del Reino Antiguo.
 C La Esfinge señala el cielo de 10 500 a. C. | Las posiciones de las estrellas son reales. Nada en Guiza es de esa época.
@@ -9,34 +9,56 @@ C Bajo la Esfinge se esconde una biblioteca de la Atlántida | La idea procede d
 C La cabeza de la Esfinge fue en su día la de un león | La cabeza pequeña es poco común, pero nadie ha mostrado marcas de un retallado.
 F En la lista de fuentes, los ensayos de especialistas figuraban como estudios. Ahora tienen su propia etiqueta.
 ===
-Ninguna inscripción de la época en que se hizo dice quién esculpió la Gran Esfinge. Ese silencio se ha llenado de teorías: una civilización perdida, una biblioteca enterrada, un león más antiguo que los faraones. La película sienta a cinco de ellas en el banquillo. Esta página levanta el acta.
+Lo más probable es que la Gran Esfinge se esculpiera para el rey Kefrén, constructor de la segunda pirámide de Guiza, durante la IV dinastía, hace unos 4.500 años [ministry] [harvard]. Esa es la respuesta breve. Es una conclusión sólida de la arqueología, no un hecho leído en una inscripción: ningún texto del propio tiempo de Kefrén nombra a la Esfinge ni a su autor.
+
+Ese silencio se ha llenado de teorías: una civilización perdida, una biblioteca enterrada, un león más antiguo que los faraones. La película sienta a cinco de ellas en el banquillo. Esta página levanta el acta.
 
 ## Lo que dice la propia piedra
 
-La Esfinge no se construyó. Quedó en pie cuando los trabajadores excavaron a su alrededor un foso en forma de U. Mark Lehner la cartografió piedra a piedra de 1979 a 1983 y, con el geólogo Tom Aigner, siguió el origen de los enormes bloques del templo que tiene delante hasta ese foso, capa por capa [aera]. El templo y la estatua pertenecen a la misma obra.
+La Esfinge no se construyó. Quedó en pie cuando los obreros excavaron a su alrededor una zanja en forma de U. Mark Lehner la cartografió piedra a piedra entre 1979 y 1983 y, con el geólogo Tom Aigner, rastreó los enormes bloques del templo situado frente a ella hasta esa zanja, capa a capa [aera]. El templo y la estatua pertenecen a la misma obra.
 
-El templo está junto al templo del valle de Kefrén y comparte su planta, y la calzada de Kefrén corre por el borde del foso [smith]. En 1978 los excavadores encontraron cerca tres bloques abandonados, con martillos de piedra y una vasija rota al lado, como si la cuadrilla hubiera terminado la jornada [smith]. Lehner califica la atribución a Kefrén de muy probable, no de demostrada [aera]. Esa es la forma honrada de decirlo.
+El templo está junto al templo del valle de Kefrén y comparte su planta, y la calzada de Kefrén discurre por el borde de la zanja [smith]. En 1978 los excavadores encontraron cerca tres bloques abandonados, con martillos de piedra y una jarra rota al lado, como si la cuadrilla se hubiera marchado al terminar la jornada [smith]. Lehner califica el caso de Kefrén de muy probable, no probado [aera]. Esa es la formulación honesta.
+
+La estatua misma es una sola masa de roca viva, de 73,5 metros de largo, 19 metros de ancho y 20 metros de alto, con cuerpo de león y cabeza de rey con el nemes real [harvard]. Una esfinge de este tipo mostraba el poder del rey en forma animal [ministry]. Su tamaño no está en duda. Su año exacto, sí.
+
+## Confirmado, probable, desconocido
+
+Confirmado: la Esfinge, su templo y el templo del valle de Kefrén pertenecen a un mismo paisaje construido al pie de su calzada, y el templo del valle se terminó antes de que empezara el trabajo en la Esfinge y su templo [ministry]. Las capas geológicas de los bloques del núcleo del templo de la Esfinge coinciden con las capas cortadas en la zanja que rodea a la Esfinge, de modo que estatua y templo se hicieron en la misma operación de cantera [aerakhafre].
+
+Probable: que esa operación fue de Kefrén, al final de su programa de construcción. El lado sur de la zanja de la Esfinge es el lado norte de los cimientos de la calzada, un canal de drenaje de la calzada quedó inútil al excavarse la zanja, y el trabajo se detuvo con el templo sin terminar y enormes bloques abandonados de camino a él [aerakhafre]. El rostro también se parece a las estatuas de Kefrén, aunque el parecido por sí solo probaría poco [ministry].
+
+Desconocido: el año exacto, el nombre que los constructores dieron a la estatua y si Keops, padre de Kefrén, empezó primero la extracción. Lehner admite que Keops pudo empezarla, aunque sostiene que Kefrén creó la mayor parte de la Esfinge [aera]. Rainer Stadelmann argumentó a partir del tocado y la barba a favor del propio Keops [stadelmann], y Vassil Dobrev propuso que Dyedefra, otro hijo de Keops, la hizo a imagen de su padre [dobrev]. Son alternativas académicas reales dentro de la IV dinastía, no pruebas de una civilización perdida, y la secuencia de construcción sigue haciendo de Kefrén el dueño más probable [aerakhafre].
+
+Incluso el reinado de Kefrén se fecha de forma distinta según la cronología: hacia 2558–2532 a. C. en la datación del Ministerio de Turismo y Antigüedades de Egipto [ministry], hacia 2520–2494 a. C. en la del Proyecto Guiza de Harvard y la de AERA [harvard] [aerakhafre]. La diferencia es de unas décadas. En cualquier caso, la Esfinge tiene unos cuatro mil quinientos años, y el orden relativo de los edificios de Guiza es más firme que cualquier año absoluto.
+
+## El primer texto en la Esfinge
+
+Más de mil años después de la talla, en la XVIII dinastía, la Esfinge era venerada como Horemakhet, «Horus en el Horizonte», y Tutmosis IV colocó su Estela del Sueño entre sus patas delanteras, hacia el 1400 a. C. [ministry] [harvard]. La estela cuenta cómo el dios prometió el reino al joven príncipe. Sus líneas inferiores están rotas, y una mención dañada leída como el nombre de Kefrén no puede leerse con la exactitud necesaria para decidir quién hizo la estatua [dream]. Prueba que la Esfinge ya era antigua y sagrada entonces. No prueba quién la esculpió.
 
 ## Teoría 1: la lluvia
 
-El geólogo Robert Schoch sostuvo a principios de los años noventa que el agua de lluvia había desgastado las paredes del foso, y que tanta lluvia implica una fecha miles de años anterior a Kefrén. Su estudio sísmico con Thomas Dobecki halló que la roca madre se había meteorizado a profundidades desiguales [dobecki].
+El geólogo Robert Schoch sostuvo a principios de los años noventa que el agua de lluvia había desgastado las paredes de la zanja, y que tanta lluvia significa una fecha miles de años anterior a Kefrén. Su estudio sísmico con Thomas Dobecki halló que la roca se había meteorizado a profundidades desiguales [dobecki].
 
-Otro geólogo, James Harrell, respondió que los mismos perfiles redondeados aparecen en tumbas cercanas del Reino Antiguo y en paredes de cantera, que la arena húmeda contra la piedra la descompondría con rapidez, y que 4500 años son más que suficientes [harrell]. La roca aquí es blanda. El argumento a favor de una fecha más antigua depende de lo rápido que se desgasta, y eso no está resuelto a favor de Schoch.
+Otro geólogo, James Harrell, respondió que los mismos perfiles redondeados aparecen en tumbas cercanas del Imperio Antiguo y en paredes de cantera, que la arena mantenida húmeda contra la piedra la degradaría deprisa, y que 4.500 años son más que suficientes [harrell]. K. Lal Gauri y sus colegas mostraron cómo la meteorización en un clima árido, actuando sobre capas de caliza duras y blandas alternas, puede producir el perfil redondeado, y que los canales profundos son rasgos kársticos más antiguos expuestos al excavar la zanja [gauri]. La roca aquí es blanda. El argumento de una fecha más antigua descansa en la rapidez con que se desgasta, y eso no está resuelto a favor de Schoch.
+
+Una versión más modesta vino del geólogo ingeniero Colin Reader, que sostuvo en 2001 que la escorrentía de la lluvia, no la lluvia misma, erosionó el recinto, y que eso puede significar que la Esfinge es anterior a Keops [reader]. Eso movería la fecha siglos, no milenios, y sigue siendo una inferencia a partir de los patrones de erosión frente a la secuencia de construcción descrita arriba.
 
 ## Teoría 2: las estrellas
 
-En 10 500 a. C., dice el argumento, la Esfinge miraba su propia imagen, la constelación de Leo, que salía justo por el este en el equinoccio de primavera, mientras el Cinturón de Orión coincidía con las tres pirámides. La parte del cielo se puede comprobar. Leo sale, en efecto, antes que el sol del equinoccio en aquella época.
+En el 10.500 a. C., según el argumento tal como lo expusieron Robert Bauval y Graham Hancock, la Esfinge miraba su propia imagen, la constelación de Leo, saliendo justo por el este en el equinoccio de primavera, mientras el Cinturón de Orión coincidía con las tres pirámides [genesis]. La parte del cielo puede comprobarse. Leo sí sale antes que el sol del equinoccio en esa época.
 
-El problema es lo demás. Nada en la meseta data de entonces. El astrónomo E. C. Krupp señaló que, para ajustar Orión a las pirámides, hay que poner el mapa al revés [krupp]. Una coincidencia elegida a posteriori no es una fecha.
+El problema es el resto. Nada en la meseta es de entonces. El astrónomo E. C. Krupp señaló que, para ajustar Orión a las pirámides, hay que darle la vuelta al mapa [krupp]. Una coincidencia que se elige después de ver el resultado no es una fecha.
 
 ## Teorías 3 y 4: la sala y los túneles
 
-El vidente Edgar Cayce decía que unos refugiados de la Atlántida escondieron sus registros cerca de la Esfinge. En 1991 el estudio sísmico sí informó de cavidades junto al monumento y entre sus patas [dobecki]. Los huecos naturales son frecuentes en esta caliza. Nadie ha demostrado que alguno esté hecho a mano, y nadie ha encontrado ningún registro. Lehner llegó a Guiza a través de la fundación de Cayce, y fue su propia cartografía la que lo convirtió en escéptico [smith].
+El vidente Edgar Cayce dijo que unos refugiados de la Atlántida escondieron sus registros cerca de la Esfinge. En 1991 el estudio sísmico sí informó de cavidades junto al monumento y entre sus patas [dobecki]. Los huecos naturales son frecuentes en esta caliza. Nadie ha demostrado que alguno de ellos fuera hecho a mano, y nadie ha encontrado un registro. Lehner llegó a Guiza a través de la fundación de Cayce, y fue su propia cartografía la que lo volvió escéptico [smith].
 
 ## Teoría 5: la cabeza
 
-La cabeza es pequeña para el cuerpo y está mejor conservada. Algunos lo toman como señal de que se retalló una cara de león. La geología ofrece una razón más sencilla: la cabeza está en una capa más dura que el cuerpo [aera]. Nunca se ha demostrado un retallado.
+La cabeza es pequeña para el cuerpo, y está en mejor estado. Algunos, entre ellos Robert y Olivia Temple, que sostienen que la cabeza original era de chacal, el animal de Anubis, lo toman como señal de que un rostro anterior fue retallado [temple]. La geología ofrece una razón más sencilla: la cabeza está en una capa más dura que el cuerpo [aera]. Un retallado nunca se ha demostrado.
 
 ## El veredicto
 
-Cinco teorías, y ninguna aporta un objeto, una capa o un texto de un Egipto anterior. La cantera, el templo y la calzada sí aportan pruebas, y apuntan al reinado de Kefrén, hacia 2500 a. C. Lo que cambiaría eso es fácil de decir: un hallazgo fechado procedente de debajo del monumento. Hasta ahora no hay ninguno.
+Cinco teorías, y ninguna aporta un objeto, una capa o un texto de un Egipto anterior. La cantera, el templo y la calzada sí aportan pruebas, y apuntan al reinado de Kefrén, hacia el 2500 a. C. Lo que cambiaría eso es fácil de nombrar: un hallazgo fechado bajo el monumento. Hasta ahora no hay ninguno.
+
+Así que: ¿quién construyó la Gran Esfinge? Lo más probable, los obreros de Kefrén, para Kefrén, al final de su reinado. ¿Cuántos años tiene? Unos 4.500. La primera respuesta es probable más que inscrita, la segunda es firme con un margen de unas décadas, y la brecha honesta entre esos dos tipos de certeza es exactamente donde viven las teorías.

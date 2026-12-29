@@ -1,6 +1,6 @@
-# a0055dc462
-T A është Sfinksi më i vjetër se Egjipti?
-D Pesë teori të famshme thonë se monumenti fsheh një epokë të humbur. Secila merr këtu mbrojtjen e saj më të mirë, dhe pastaj përballet me gurin.
+# d304390df7
+T Kush e ndërtoi Sfinksin e Madh dhe sa vjeç është?
+D Provat tregojnë mbretin Kefren të dinastisë së katërt, rreth 4.500 vjet më parë. Asnjë mbishkrim i mbretërimit të tij nuk e thotë, ndaj ja provat — dhe çfarë ato nuk provojnë.
 C Sfinksi u gdhend në mbretërimin e Kefrenit | I lidhin gurorja, blloqet e tempullit dhe rruga e shtruar. Asnjë tekst i mbretërimit të tij nuk e konfirmon.
 C Gërryerja nga shiu provon se Sfinksi është mijëra vjet më i vjetër | E njëjta gërryerje shihet në varre të afërta të Mbretërisë së Vjetër.
 C Sfinksi shënon qiellin e vitit 10.500 p.e.s. | Vendet e yjeve janë të vërteta. Asgjë në Gizë nuk daton nga ajo kohë.
@@ -9,7 +9,9 @@ C Nën Sfinks është fshehur një bibliotekë nga Atlantida | Ideja vjen nga se
 C Koka e Sfinksit dikur ishte e një luani | Koka e vogël është e pazakontë, por askush nuk ka treguar shenja rigdhendjeje.
 F Në listën e burimeve, esetë e specialistëve ishin shënuar si studime. Tani kanë një emërtim të tyrin.
 ===
-Asnjë mbishkrim i kohës kur u bë nuk thotë kush e gdhendi Sfinksin e Madh. Ajo heshtje është mbushur me teori: një qytetërim i humbur, një bibliotekë e varrosur, një luan më i vjetër se faraonët. Filmi vë pesë prej tyre në gjyq. Kjo faqe mban procesverbalin.
+Sfinksi i Madh, me shumë gjasë, u gdhend për mbretin Kefren, ndërtuesin e piramidës së dytë në Gizë, gjatë dinastisë së katërt, rreth 4.500 vjet më parë [ministry] [harvard]. Kjo është përgjigjja e shkurtër. Është një përfundim i fortë i arkeologjisë, jo një fakt i lexuar në një mbishkrim: asnjë tekst i kohës së vetë Kefrenit nuk e emërton Sfinksin apo krijuesin e tij.
+
+Ajo heshtje është mbushur me teori: një qytetërim i humbur, një bibliotekë e varrosur, një luan më i vjetër se faraonët. Filmi vë pesë prej tyre në gjyq. Kjo faqe mban procesverbalin.
 
 ## Çfarë thotë vetë guri
 
@@ -17,17 +19,35 @@ Sfinksi nuk u ndërtua. Mbeti në këmbë kur punëtorët nxorën gurë nga një
 
 Tempulli qëndron pranë tempullit të luginës të Kefrenit dhe ka të njëjtin plan, dhe rruga e shtruar e Kefrenit kalon buzë hendekut [smith]. Në vitin 1978 gërmuesit gjetën aty pranë tre blloqe të braktisura, me çekiçë guri dhe një qyp të thyer përbri, sikur ekipi të kishte mbaruar punën e ditës [smith]. Lehner e quan rastin për Kefrenin shumë të mundshëm, jo të provuar [aera]. Kjo është fjala e ndershme.
 
+Vetë statuja është një masë e vetme shkëmbi, 73,5 metra e gjatë, 19 metra e gjerë dhe 20 metra e lartë, me trupin e një luani dhe kokën e një mbreti me mbulesën mbretërore të kokës, nemesin [harvard]. Një sfinks i këtij lloji tregonte fuqinë e mbretit në formë kafshe [ministry]. Madhësia e tij nuk vihet në dyshim. Viti i saktë po.
+
+## E konfirmuar, e mundshme, e panjohur
+
+E konfirmuar: Sfinksi, tempulli i tij dhe tempulli i luginës i Kefrenit i përkasin një peizazhi të vetëm ndërtimi në këmbët e rrugës së tij të shtruar, dhe tempulli i luginës u përfundua para se të fillonte puna për Sfinksin dhe tempullin e tij [ministry]. Shtresat gjeologjike në blloqet e brendshme të tempullit të Sfinksit përputhen me shtresat e prera nga hendeku rreth Sfinksit, ndaj statuja dhe tempulli u bënë në të njëjtin veprim nxjerrjeje guri [aerakhafre].
+
+E mundshme: ai veprim ishte i Kefrenit, vonë në programin e tij të ndërtimit. Ana jugore e hendekut të Sfinksit është ana veriore e themelit të rrugës së shtruar, një kanal kullimi nga rruga e shtruar u bë i padobishëm kur u nxor guri i hendekut, dhe puna u ndal me tempullin të papërfunduar dhe blloqe të stërmëdha të braktisura rrugës për tek ai [aerakhafre]. Edhe fytyra u ngjan statujave të Kefrenit, ndonëse ngjashmëria vetëm do të provonte pak [ministry].
+
+E panjohur: viti i saktë, emri që ndërtuesit i dhanë statujës, dhe nëse Keopsi, i ati i Kefrenit, e filloi i pari nxjerrjen e gurit. Lehner pranon se Keopsi mund ta ketë filluar, duke mbajtur se Kefreni krijoi pjesën më të madhe të Sfinksit [aera]. Rainer Stadelmann, nga mbulesa e kokës dhe mjekra, argumentoi për vetë Keopsin [stadelmann], dhe Vassil Dobrev propozoi se Xhedefreja, një bir tjetër i Keopsit, e bëri sipas pamjes së të atit [dobrev]. Këto janë alternativa të vërteta shkencore brenda dinastisë së katërt, jo prova për një qytetërim të humbur, dhe rendi i ndërtimit e bën ende Kefrenin pronarin më të mundshëm [aerakhafre].
+
+Edhe mbretërimi i Kefrenit datohet ndryshe nga kronologji të ndryshme: rreth viteve 2558–2532 p.e.s. në datimin e Ministrisë egjiptiane të Turizmit dhe Antikiteteve [ministry], rreth viteve 2520–2494 p.e.s. në atë të Projektit të Gizës të Harvardit dhe të AERA-s [harvard] [aerakhafre]. Dallimi është disa dekada. Sidoqoftë, Sfinksi është rreth katër mijë e pesëqind vjeç, dhe rendi relativ i ndërtesave në Gizë është më i sigurt se çdo vit absolut.
+
+## Teksti i parë te Sfinksi
+
+Më shumë se një mijë vjet pas gdhendjes, në dinastinë e tetëmbëdhjetë, Sfinksi adhurohej si Horemakhet, «Horusi në horizont», dhe Tutmosi IV vuri stelën e tij të ëndrrës mes putrave të përparme, rreth vitit 1400 p.e.s. [ministry] [harvard]. Stela tregon si perëndia i premtoi princit të ri mbretërimin. Rreshtat e saj të poshtëm janë të thyer, dhe një përmendje e dëmtuar, e lexuar si emri i Kefrenit, nuk mund të lexohet aq saktë sa të vendosë kush e bëri statujën [dream]. Ajo provon se Sfinksi ishte tashmë i lashtë dhe i shenjtë atëherë. Nuk provon kush e gdhendi.
+
 ## Teoria 1: shiu
 
 Gjeologu Robert Schoch argumentoi në fillim të viteve 1990 se muret e hendekut i gërreu uji i shiut, dhe se kaq shumë shi do të thotë një datë mijëra vjet para Kefrenit. Kërkimi i tij sizmik me Thomas Dobecki-n gjeti se shkëmbi ishte prishur deri në thellësi të pabarabarta [dobecki].
 
-Një gjeolog tjetër, James Harrell, u përgjigj se të njëjtat profile të rrumbullakosura shfaqen në varre dhe mure guroresh të afërta të Mbretërisë së Vjetër, se rëra e mbajtur e lagësht pranë gurit do ta kalbte shpejt, dhe se 4.500 vjet janë më se të mjaftueshme [harrell]. Shkëmbi këtu është i butë. Argumenti për një datë më të vjetër mbështetet në shpejtësinë me të cilën konsumohet, dhe kjo nuk është zgjidhur në favor të Schoch-ut.
+Një gjeolog tjetër, James Harrell, u përgjigj se të njëjtat profile të rrumbullakosura shfaqen në varre dhe mure guroresh të afërta të Mbretërisë së Vjetër, se rëra e mbajtur e lagësht pranë gurit do ta kalbte shpejt, dhe se 4.500 vjet janë më se të mjaftueshme [harrell]. K. Lal Gauri dhe kolegët e tij treguan se si prishja në një klimë të thatë, duke vepruar mbi shtresa gëlqerori që ndërrohen të forta e të buta, mund të prodhojë profilin e rrumbullakosur, dhe se kanalet e thella janë formime më të vjetra karstike, të zbuluara nga nxjerrja e gurit të hendekut [gauri]. Shkëmbi këtu është i butë. Argumenti për një datë më të vjetër mbështetet në shpejtësinë me të cilën konsumohet, dhe kjo nuk është zgjidhur në favor të Schoch-ut.
+
+Një version më modest erdhi nga gjeologu inxhinier Colin Reader, i cili argumentoi në vitin 2001 se rrjedhja e ujit të shiut në sipërfaqe, jo vetë shiu, e gërreu hendekun, dhe se kjo mund të thotë se Sfinksi është më i vjetër se Keopsi [reader]. Kjo do ta zhvendoste datën me shekuj, jo me mijëvjeçarë, dhe mbetet një përfundim nga format e gërryerjes, i vënë përballë rendit të ndërtimit të përshkruar më sipër.
 
 ## Teoria 2: yjet
 
-Në vitin 10.500 p.e.s., thotë argumenti, Sfinksi shihte figurën e vet, yjësinë e Luanit, që lindte pikërisht në lindje në ekuinoksin e pranverës, ndërsa Brezi i Orionit përputhej me tri piramidat. Pjesa për qiellin mund të kontrollohet. Luani lind vërtet para diellit të ekuinoksit në atë epokë.
+Në vitin 10.500 p.e.s., thotë argumenti, siç e shtruan Robert Bauval dhe Graham Hancock, Sfinksi shihte figurën e vet, yjësinë e Luanit, që lindte pikërisht në lindje në ekuinoksin e pranverës, ndërsa Brezi i Orionit përputhej me tri piramidat [genesis]. Pjesa për qiellin mund të kontrollohet. Luani lind vërtet para diellit të ekuinoksit në atë epokë.
 
-Problemi është pjesa tjetër. Asgjë në rrafshnaltë nuk daton nga ajo kohë. Astronomi E. C. Krupp vuri në dukje se, që Orioni t’u përshtatet piramidave, harta duhet kthyer kokëposhtë [krupp]. Një përputhje që e zgjedh pas ngjarjes nuk është datë.
+Problemi është pjesa tjetër. Asgjë në rrafshnaltë nuk daton nga ajo kohë. Astronomi E. C. Krupp vuri në dukje se, që Orioni t’u përshtatet piramidave, harta duhet kthyer kokëposhtë [krupp]. Një përputhje që e zgjedh ti pas ngjarjes nuk është datë.
 
 ## Teoritë 3 dhe 4: salla dhe tunelet
 
@@ -35,8 +55,10 @@ Parashikuesi Edgar Cayce tha se refugjatë nga Atlantida i fshehën regjistrat e
 
 ## Teoria 5: koka
 
-Koka është e vogël për trupin, dhe është në gjendje më të mirë. Disa e marrin si shenjë se u rigdhend fytyra e një luani. Gjeologjia ofron një arsye më të thjeshtë: koka është në një shtresë më të fortë se trupi [aera]. Një rigdhendje nuk është provuar kurrë.
+Koka është e vogël për trupin, dhe është në gjendje më të mirë. Disa, ndër ta Robert dhe Olivia Temple, që argumentojnë se koka fillestare ishte ajo e një çakalli, kafsha e Anubisit, e marrin këtë si shenjë se një fytyrë më e hershme u rigdhend [temple]. Gjeologjia ofron një arsye më të thjeshtë: koka është në një shtresë më të fortë se trupi [aera]. Një rigdhendje nuk është provuar kurrë.
 
 ## Vendimi
 
 Pesë teori, dhe asnjëra nuk sjell një send, një shtresë a një tekst nga një Egjipt më i hershëm. Gurorja, tempulli dhe rruga e shtruar sjellin vërtet prova, dhe ato tregojnë mbretërimin e Kefrenit, rreth vitit 2500 p.e.s. Çfarë do ta ndryshonte këtë është e lehtë të thuhet: një gjetje e datuar nga poshtë monumentit. Deri tani nuk ka asnjë.
+
+Pra: kush e ndërtoi Sfinksin e Madh? Me shumë gjasë punëtorët e Kefrenit, për Kefrenin, vonë në mbretërimin e tij. Sa vjeç është? Rreth 4.500 vjet. Përgjigjja e parë është e mundshme, jo e gdhendur në mbishkrim, e dyta është e sigurt brenda disa dekadave, dhe hendeku i ndershëm mes këtyre dy llojeve të sigurisë është pikërisht atje ku jetojnë teoritë.

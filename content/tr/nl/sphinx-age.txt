@@ -1,6 +1,6 @@
-# a0055dc462
-T Is de Sfinx ouder dan Egypte?
-D Vijf beroemde theorieën zeggen dat het monument een verloren tijdperk verbergt. Elk krijgt hier zijn sterkste argument, en ontmoet daarna de steen.
+# d304390df7
+T Wie bouwde de Grote Sfinx en hoe oud is hij?
+D Het bewijs wijst naar koning Chefren van de 4e dynastie, ongeveer 4.500 jaar geleden. Geen inscriptie uit zijn regering zegt dat, dus hier is het bewijs, en wat het niet bewijst.
 C De Sfinx werd uitgehouwen tijdens de regering van Chefren | De steengroeve, de tempelblokken en de processieweg verbinden ze. Geen tekst uit zijn tijd bevestigt het.
 C Regenerosie bewijst dat de Sfinx duizenden jaren ouder is | Dezelfde verwering is te zien op nabije graven uit het Oude Rijk.
 C De Sfinx markeert de hemel van 10.500 v.Chr. | De sterposities kloppen. Niets in Gizeh komt uit die tijd.
@@ -9,34 +9,56 @@ C Onder de Sfinx is een bibliotheek uit Atlantis verborgen | Het idee komt uit u
 C De kop van de Sfinx was ooit die van een leeuw | De kleine kop is ongewoon, maar niemand heeft sporen van herbewerking aangetoond.
 F In de bronnenlijst stonden essays van specialisten vermeld als studies. Ze hebben nu een eigen aanduiding.
 ===
-Geen inscriptie uit de tijd van zijn ontstaan zegt wie de Grote Sfinx heeft uitgehouwen. Die stilte is gevuld met theorieën: een verloren beschaving, een begraven bibliotheek, een leeuw die ouder is dan de farao's. De film daagt er vijf voor het gerecht. Deze pagina houdt het verslag bij.
+De Grote Sfinx werd hoogstwaarschijnlijk uitgehouwen voor koning Chefren, bouwer van de tweede piramide van Gizeh, tijdens de 4e dynastie, ongeveer 4.500 jaar geleden [ministry] [harvard]. Dat is het korte antwoord. Het is een stevige conclusie uit de archeologie, geen feit dat in een inscriptie staat: geen tekst uit Chefrens eigen tijd noemt de Sfinx of zijn maker.
+
+Die stilte is gevuld met theorieën: een verloren beschaving, een begraven bibliotheek, een leeuw die ouder is dan de farao's. De film daagt er vijf voor het gerecht. Deze pagina houdt het verslag bij.
 
 ## Wat de steen zelf zegt
 
-De Sfinx is niet gebouwd. Hij bleef staan toen arbeiders er een U-vormige gracht omheen uithakten. Mark Lehner bracht hem van 1979 tot 1983 steen voor steen in kaart, en met de geoloog Tom Aigner herleidde hij de enorme blokken van de tempel ervoor laag voor laag tot die gracht [aera]. Tempel en beeld horen bij hetzelfde werk.
+De Sfinx werd niet gebouwd. Hij bleef staan toen arbeiders er een U-vormige greppel omheen uithieuwen. Mark Lehner bracht hem van 1979 tot 1983 steen voor steen in kaart en herleidde met de geoloog Tom Aigner de enorme blokken van de tempel ervoor tot die greppel, laag voor laag [aera]. Tempel en beeld horen bij dezelfde klus.
 
-De tempel ligt naast de daltempel van Chefren en heeft dezelfde plattegrond, en de processieweg van Chefren loopt langs de rand van de gracht [smith]. In 1978 vonden de opgravers in de buurt drie achtergelaten blokken, met stenen hamers en een gebroken kruik ernaast, alsof de ploeg net naar huis was gegaan [smith]. Lehner noemt de argumenten voor Chefren zeer waarschijnlijk, niet bewezen [aera]. Dat is de eerlijke formulering.
+De tempel staat naast de daltempel van Chefren en deelt diens plattegrond, en Chefrens processieweg loopt langs de rand van de greppel [smith]. In 1978 vonden de opgravers vlakbij drie verlaten blokken, met stenen hamers en een gebroken kruik ernaast, alsof de ploeg voor die dag was vertrokken [smith]. Lehner noemt de zaak voor Chefren hoogst waarschijnlijk, niet bewezen [aera]. Dat is de eerlijke formulering.
+
+Het beeld zelf is één massa levend gesteente, 73,5 meter lang, 19 meter breed en 20 meter hoog, met het lichaam van een leeuw en het hoofd van een koning met de koninklijke nemes [harvard]. Een sfinx van dit soort toonde de macht van de koning in diervorm [ministry]. Zijn grootte staat niet ter discussie. Zijn exacte jaar wel.
+
+## Bevestigd, waarschijnlijk, onbekend
+
+Bevestigd: de Sfinx, zijn tempel en Chefrens daltempel horen bij één bebouwd landschap aan de voet van zijn processieweg, en de daltempel was voltooid voordat het werk aan de Sfinx en zijn tempel begon [ministry]. De geologische lagen in de kernblokken van de Sfinxtempel komen overeen met de lagen die uit de greppel rond de Sfinx zijn gehakt, dus beeld en tempel werden in dezelfde steengroeveoperatie gemaakt [aerakhafre].
+
+Waarschijnlijk: dat die operatie van Chefren was, laat in zijn bouwprogramma. De zuidkant van de Sfinxgreppel is de noordkant van de fundering van de processieweg, een afwateringskanaal van de processieweg werd nutteloos door het uithakken van de greppel, en het werk stopte met de tempel onvoltooid en enorme blokken verlaten op weg ernaartoe [aerakhafre]. Het gezicht lijkt ook op Chefrens beelden, al zou gelijkenis alleen weinig bewijzen [ministry].
+
+Onbekend: het exacte jaar, de naam die de bouwers aan het beeld gaven, en of Cheops, Chefrens vader, als eerste met het uithakken begon. Lehner laat toe dat Cheops ermee begonnen kan zijn, terwijl hij volhoudt dat Chefren het grootste deel van de Sfinx schiep [aera]. Rainer Stadelmann pleitte op grond van de hoofdtooi en de baard voor Cheops zelf [stadelmann], en Vassil Dobrev stelde voor dat Djedefre, een andere zoon van Cheops, hem naar het beeld van zijn vader maakte [dobrev]. Dit zijn echte wetenschappelijke alternatieven binnen de 4e dynastie, geen bewijs voor een verloren beschaving, en de bouwvolgorde maakt Chefren nog altijd de waarschijnlijkste eigenaar [aerakhafre].
+
+Zelfs Chefrens regering wordt door verschillende chronologieën anders gedateerd: ongeveer 2558–2532 v.Chr. in de datering van het Egyptische ministerie van Toerisme en Oudheden [ministry], ongeveer 2520–2494 v.Chr. in die van Harvards Giza Project en die van AERA [harvard] [aerakhafre]. Het verschil is enkele decennia. Hoe dan ook is de Sfinx ongeveer vijfenveertighonderd jaar oud, en is de relatieve volgorde van de gebouwen in Gizeh steviger dan elk absoluut jaar.
+
+## De eerste tekst bij de Sfinx
+
+Meer dan duizend jaar na het uithakken, in de 18e dynastie, werd de Sfinx vereerd als Horemakhet, 'Horus aan de horizon', en zette Thoetmosis IV zijn Droomstele tussen zijn voorpoten, rond 1400 v.Chr. [ministry] [harvard]. De stele vertelt hoe de god de jonge prins het koningschap beloofde. Haar onderste regels zijn gebroken, en een beschadigde vermelding die als Chefrens naam is gelezen, kan niet exact genoeg worden gelezen om te beslissen wie het beeld maakte [dream]. Zij bewijst dat de Sfinx toen al oud en heilig was. Zij bewijst niet wie hem uithieuw.
 
 ## Theorie 1: de regen
 
-De geoloog Robert Schoch betoogde begin jaren negentig dat regenwater de wanden van de gracht had afgesleten, en dat zoveel regen een datering duizenden jaren vóór Chefren betekent. Uit zijn seismische onderzoek met Thomas Dobecki bleek dat het vaste gesteente tot ongelijke diepte was verweerd [dobecki].
+De geoloog Robert Schoch betoogde begin jaren negentig dat regenwater de wanden van de greppel had uitgesleten, en dat zoveel regen een datum duizenden jaren vóór Chefren betekent. Zijn seismisch onderzoek met Thomas Dobecki vond dat het gesteente tot ongelijke diepten was verweerd [dobecki].
 
-Een andere geoloog, James Harrell, antwoordde dat dezelfde afgeronde profielen voorkomen op nabije graven uit het Oude Rijk en op steengroevewanden, dat zand dat nat tegen de steen blijft liggen die snel zou aantasten, en dat 4500 jaar meer dan genoeg is [harrell]. Het gesteente is hier zacht. Het argument voor een oudere datering rust op hoe snel het slijt, en dat is niet in het voordeel van Schoch beslist.
+Een andere geoloog, James Harrell, antwoordde dat dezelfde afgeronde profielen voorkomen op nabije graven uit het Oude Rijk en op steengroevewanden, dat zand dat vochtig tegen de steen wordt gehouden hem snel zou aantasten, en dat 4.500 jaar meer dan genoeg is [harrell]. K. Lal Gauri en zijn collega's lieten zien hoe verwering in een droog klimaat, werkend op afwisselend harde en zachte kalksteenlagen, het afgeronde profiel kan voortbrengen, en dat de diepe kanalen oudere karstvormen zijn die door het uithakken van de greppel bloot kwamen te liggen [gauri]. Het gesteente is hier zacht. De zaak voor een oudere datum berust op hoe snel het slijt, en dat is niet in Schochs voordeel beslist.
+
+Een bescheidener versie kwam van de ingenieursgeoloog Colin Reader, die in 2001 betoogde dat afstromend regenwater, niet de regen zelf, de omheining erodeerde, en dat dit kan betekenen dat de Sfinx ouder is dan Cheops [reader]. Dat zou de datum met eeuwen verplaatsen, niet met millennia, en het blijft een gevolgtrekking uit erosiepatronen tegenover de hierboven beschreven bouwvolgorde.
 
 ## Theorie 2: de sterren
 
-In 10.500 v.Chr., zo luidt het argument, keek de Sfinx naar zijn eigen beeld, het sterrenbeeld Leeuw, dat bij de lente-equinox precies in het oosten opkwam, terwijl de Gordel van Orion overeenkwam met de drie piramides. Het deel over de hemel is te controleren. De Leeuw komt in dat tijdperk inderdaad vóór de zon van de equinox op.
+In 10.500 v.Chr., zo luidt het betoog, zoals Robert Bauval en Graham Hancock het uiteenzetten, keek de Sfinx naar zijn eigen beeld, het sterrenbeeld Leeuw, dat bij de lente-equinox pal in het oosten opkwam, terwijl de Gordel van Orion overeenkwam met de drie piramides [genesis]. Het deel over de hemel kan worden nagegaan. Leeuw komt in dat tijdperk inderdaad vóór de equinoxzon op.
 
-Het probleem is de rest. Niets op het plateau dateert uit die tijd. De astronoom E. C. Krupp wees erop dat de kaart ondersteboven moet worden gedraaid om Orion bij de piramides te laten passen [krupp]. Een overeenkomst die je achteraf kiest, is geen datering.
+Het probleem is de rest. Niets op het plateau komt uit die tijd. De astronoom E. C. Krupp wees erop dat de kaart ondersteboven moet worden gekeerd om Orion op de piramides te laten passen [krupp]. Een overeenkomst die je kiest nadat je de uitkomst hebt gezien, is geen datum.
 
-## Theorie 3 en 4: de zaal en de tunnels
+## Theorieën 3 en 4: de zaal en de tunnels
 
-De helderziende Edgar Cayce zei dat vluchtelingen uit Atlantis hun geschriften bij de Sfinx hadden verborgen. In 1991 meldde het seismische onderzoek inderdaad holtes naast het monument en tussen de poten [dobecki]. Natuurlijke holtes komen veel voor in deze kalksteen. Niemand heeft aangetoond dat er één door mensenhanden is gemaakt, en niemand heeft een geschrift gevonden. Lehner kwam via de stichting van Cayce naar Gizeh, en zijn eigen kartering maakte hem tot scepticus [smith].
+De helderziende Edgar Cayce zei dat vluchtelingen uit Atlantis hun archieven bij de Sfinx verborgen. In 1991 meldde het seismisch onderzoek inderdaad holtes naast het monument en tussen zijn poten [dobecki]. Natuurlijke holtes komen veel voor in deze kalksteen. Niemand heeft aangetoond dat een ervan met de hand is gemaakt, en niemand heeft een archief gevonden. Lehner kwam via Cayces stichting naar Gizeh, en het was zijn eigen kartering die hem sceptisch maakte [smith].
 
 ## Theorie 5: de kop
 
-De kop is klein voor het lichaam en is in betere staat. Sommigen zien daarin een teken dat een leeuwengezicht is herbewerkt. De geologie biedt een eenvoudiger verklaring: de kop zit in een hardere laag dan het lichaam [aera]. Een herbewerking is nooit aangetoond.
+De kop is klein voor het lichaam, en hij is in betere staat. Sommigen, onder wie Robert en Olivia Temple, die betogen dat de oorspronkelijke kop die van een jakhals was, het dier van Anubis, zien dit als teken dat een ouder gezicht opnieuw werd uitgehouwen [temple]. De geologie biedt een eenvoudiger reden: de kop staat in een hardere laag dan het lichaam [aera]. Een herbewerking is nooit aangetoond.
 
 ## Het oordeel
 
-Vijf theorieën, en geen ervan komt met een voorwerp, een laag of een tekst uit een eerder Egypte. De steengroeve, de tempel en de processieweg komen wel met bewijs, en dat wijst naar de regering van Chefren, omstreeks 2500 v.Chr. Wat dat zou veranderen is makkelijk te noemen: een gedateerde vondst van onder het monument. Tot nu toe is die er niet.
+Vijf theorieën, en geen ervan brengt een voorwerp, een laag of een tekst uit een ouder Egypte. De steengroeve, de tempel en de processieweg brengen wel bewijs, en zij wijzen naar Chefrens regering, rond 2500 v.Chr. Wat dat zou veranderen, is gemakkelijk te noemen: een gedateerde vondst onder het monument. Tot nu toe is er geen.
+
+Dus: wie bouwde de Grote Sfinx? Hoogstwaarschijnlijk Chefrens arbeiders, voor Chefren, laat in zijn regering. Hoe oud is hij? Ongeveer 4.500 jaar. Het eerste antwoord is eerder waarschijnlijk dan ingeschreven, het tweede staat vast binnen enkele decennia, en de eerlijke kloof tussen die twee soorten zekerheid is precies waar de theorieën leven.
