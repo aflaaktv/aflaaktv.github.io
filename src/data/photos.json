@@ -677,5 +677,52 @@
    "جنود رومان يبنون حصنًا، من نقوش عمود تراجان في روما. نسخة مصبوبة في المتحف الوطني لتاريخ رومانيا في بوخارست. ولا تُظهر الصورة معسكر هذا الخبر"
   ],
   "tall": 1091
+ },
+ "denderachurch": {
+  "w": 1786,
+  "h": 1337,
+  "x": 48,
+  "y": 42,
+  "c": "#b8935f",
+  "by": "Olaf Tausch",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Dendera_Basilika_04.JPG",
+  "cap": [
+   "The ruined church in the temple precinct at Dendera. The photo shows the site, not the newly found building",
+   "أطلال الكنيسة داخل حرم معبد دندرة. الصورة للموقع، ولا تُظهر المبنى المكتشف حديثًا"
+  ],
+  "tall": 1113
+ },
+ "tunguskaforest": {
+  "w": 1876,
+  "h": 1273,
+  "x": 62,
+  "y": 40,
+  "c": "#7d8387",
+  "by": "Leonid Kulik's expedition",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Tunguska_Ereignis-1.jpg",
+  "cap": [
+   "Fallen trees near the Tunguska, photographed by Leonid Kulik's expedition in May 1929, 21 years after the explosion",
+   "أشجار ساقطة قرب نهر تونغوسكا، من صور بعثة ليونيد كوليك في مايو 1929، بعد 21 عامًا من الانفجار"
+  ],
+  "tall": 1113
+ },
+ "chelyabinsktrail": {
+  "w": 1788,
+  "h": 986,
+  "x": 45,
+  "y": 50,
+  "c": "#2c5674",
+  "by": "Nikita Plekhanov",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Chelyabinsk_meteor_trace_15-02-2013.jpg",
+  "cap": [
+   "The trail left by the Chelyabinsk meteor, 15 February 2013. The photo does not show the Tunguska event",
+   "الأثر الذي تركه نيزك تشيليابينسك في السماء، 15 فبراير 2013. وليست الصورة لحدث تونغوسكا"
+  ]
  }
 }
