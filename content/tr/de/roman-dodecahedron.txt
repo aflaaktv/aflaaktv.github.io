@@ -1,4 +1,4 @@
-# eca20734d4
+# 7d0da4804b
 T Warum wurde das römische Dodekaeder hergestellt?
 D Niemand weiß es sicher. Eine heute vorgebrachte Idee ist, dass es ein religiöser oder ritueller Gegenstand war, wie die Gruppe nahelegt, die das Stück aus Norton Disney gefunden hat, doch kein römischer Text und kein römisches Bild erklärt diese hohlen, zwölfseitigen Bronzen.
 C Wir wissen, wozu das römische Dodekaeder diente | Kein antiker Text und kein Bild erwähnt es.
@@ -16,7 +16,7 @@ Sie stammen aus der Zeit von etwa 200 n. Chr. bis ins späte vierte Jahrhundert.
 
 ## Wo sie gefunden wurden
 
-Sie stammen fast nur aus den nordwestlichen Provinzen, aus Ländern keltischen Erbes. Etwa 70 Prozent kommen aus den gallischen und germanischen Provinzen, die meisten davon aus Gallien, und etwa 20 Prozent aus Britannien. Insgesamt stammen etwa 90 Prozent aus Ländern, die kurzzeitig zum Gallischen Reich der Jahre 260 bis 274 n. Chr. gehörten. Das östlichste stammt aus Brigetio in Ungarn, und eines aus Deonica in Serbien. Keines ist aus Italien, Spanien, dem römischen Afrika oder den östlichen Provinzen bekannt [gl]. Zu den modernen Ländern gehören Frankreich, Belgien, die Niederlande, Luxemburg, Deutschland, die Schweiz, Österreich, Ungarn und das Vereinigte Königreich [wiki].
+Sie stammen fast nur aus den nordwestlichen Provinzen, aus Ländern keltischen Erbes. Etwa 70 Prozent kommen aus den gallischen und germanischen Provinzen, die meisten davon aus Gallien, und etwa 20 Prozent aus Britannien. Insgesamt stammen etwa 90 Prozent aus Ländern, die kurzzeitig zum Gallischen Reich der Jahre 260 bis 274 n. Chr. gehörten. Ein Stück gelangte nach Brigetio in Ungarn und ein anderes nach Deonica in Serbien. Keines ist aus Italien, Spanien, dem römischen Afrika oder den östlichen Provinzen bekannt [gl]. Zu den modernen Ländern gehören Frankreich, Belgien, die Niederlande, Luxemburg, Deutschland, die Schweiz, Österreich, Ungarn, Serbien und das Vereinigte Königreich [wiki].
 
 Wo der Fundort aufgezeichnet wurde, kam mehr als die Hälfte aus Städten oder anderen Siedlungen, knapp ein Fünftel aus Militärlagern, etwa 8,5 Prozent von Orten mit plausiblen heiligen Bezügen, etwa 7 Prozent aus Gräbern oder Friedhöfen und kleinere Zahlen aus Brunnen, Abfallgruben, Münzhorten und Flüssen. Gräber von Männern wie von Frauen enthielten sie, was auf geschätzte Besitztümer schließen lässt. Weil die meisten von zivilen Orten stammen und weil Soldaten sich durch das Reich bewegten, diese Gegenstände aber nicht, lässt sich ein vorwiegend militärischer Zweck ausschließen [gl].
 
@@ -35,7 +35,7 @@ Mehr als fünfzig Erklärungen sind gedruckt [wiki]. Die meisten stoßen auf die
 - **Ein Werkzeug zum Stricken von Handschuhen:** Heute geht das, aber die erste bekannte Erwähnung dieser Art des Strickens stammt aus dem Jahr 1535. Es erklärt auch nicht die kostspielige Bronze oder das ähnliche Ikosaeder, dem die zum Stricken nötigen Löcher fehlen [wiki].
 - **Ein Kerzenhalter, ein Spielzeug oder eine Waffe:** Ton oder Holz hätten die ersten beiden Aufgaben mit viel weniger Arbeit erfüllt, und die Gegenstände sind zu leicht, um eine wirksame Waffe zu sein [ca] [wiki].
 - **Ein Probestück eines Handwerkers:** Der Guss ist schwierig, das ist also möglich. Nichts beweist es [ca].
-- **Ein ritueller Gegenstand:** Das Können, die geringe Abnutzung, die heiligen Orte, Gräber und Flüsse und die besondere Bedeutung der zwölfseitigen Form passen alle. Doch es gibt noch immer keinen direkten Beweis [ndg] [gl].
+- **Ein ritueller Gegenstand:** Das Können, die geringe Abnutzung, die heiligen Orte, Gräber und Flüsse und die besondere Bedeutung der zwölfseitigen Form passen alle. Doch es gibt noch immer keinen direkten Beweis [ndg] [gl]. Einige Forscher vermuten, dass er vielleicht zur Wahrsagung verwendet wurde [gl].
 
 Lorena Hitchens, die die Gegenstände für ihre Doktorarbeit untersucht, sagt, Belege stützten keine der üblichen Vorschläge [npr].
 

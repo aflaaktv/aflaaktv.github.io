@@ -1,4 +1,4 @@
-# eca20734d4
+# 7d0da4804b
 T Per què es va fer el dodecaedre romà?
 D Ningú no ho sap del cert. Una idea plantejada avui és que era un objecte religiós o ritual, com suggereix el grup que va trobar la peça de Norton Disney, però cap text ni cap imatge romana no explica aquests bronzes buits de dotze cares.
 C Sabem per a què servia el dodecaedre romà | Cap text ni cap imatge de l'antiguitat no l'esmenta.
@@ -16,7 +16,7 @@ Daten d'uns volts del 200 dC fins a finals del segle IV. El mapa és tan estrany
 
 ## On es van trobar
 
-Procedeixen gairebé només de les províncies del nord-oest, en terres d'herència celta. Al voltant del 70% procedeix de les províncies gal·les i germàniques, la majoria de la Gàl·lia, i al voltant del 20% de Britània. En total, al voltant del 90% procedeix de terres que van pertànyer breument a l'Imperi gal, del 260 al 274 dC. El més oriental procedeix de Brigetio, a Hongria, i un procedeix de Deonica, a Sèrbia. No se'n coneix cap d'Itàlia, d'Espanya, de l'Àfrica romana o de les províncies orientals [gl]. Els països actuals inclouen França, Bèlgica, els Països Baixos, Luxemburg, Alemanya, Suïssa, Àustria, Hongria i el Regne Unit [wiki].
+Procedeixen gairebé només de les províncies del nord-oest, en terres d'herència celta. Al voltant del 70% procedeix de les províncies gal·les i germàniques, la majoria de la Gàl·lia, i al voltant del 20% de Britània. En total, al voltant del 90% procedeix de terres que van pertànyer breument a l'Imperi gal, del 260 al 274 dC. Una peça va arribar a Brigetio, a Hongria, i una altra a Deonica, a Sèrbia. No se'n coneix cap d'Itàlia, d'Espanya, de l'Àfrica romana o de les províncies orientals [gl]. Els països actuals inclouen França, Bèlgica, els Països Baixos, Luxemburg, Alemanya, Suïssa, Àustria, Hongria, Sèrbia i el Regne Unit [wiki].
 
 On es va registrar el lloc de la troballa, més de la meitat procedia de ciutats o altres assentaments, una mica menys d'una cinquena part de campaments militars, al voltant del 8,5% de llocs amb vincles sagrats plausibles, al voltant del 7% de tombes o cementiris, i números menors de pous, fosses de deixalles, tresors de monedes i rius. Tombes tant d'homes com de dones els contenien, cosa que suggereix béns valuosos. Com que la majoria procedeix de llocs civils, i com que els soldats es desplaçaven per tot l'imperi mentre que aquests objectes no, es pot descartar una finalitat principalment militar [gl].
 
@@ -35,7 +35,7 @@ S'han publicat més de cinquanta explicacions [wiki]. La majoria s'enfronta a le
 - **Una eina per teixir guants:** avui es pot fer, però la primera menció coneguda d'aquest tipus de punt és del 1535. Tampoc no explica el bronze car, ni l'icosaedre similar, que no té els forats que el punt necessita [wiki].
 - **Un canelobre, una joguina o una arma:** l'argila o la fusta haurien complert les dues primeres funcions amb molt menys feina, i els objectes són massa lleugers per ser una arma eficaç [ca] [wiki].
 - **Una peça de prova d'un artesà:** la fosa és difícil, així que és possible. Res no ho prova [ca].
-- **Un objecte ritual:** l'habilitat, el poc desgast, els llocs sagrats, les tombes i els rius, i el significat especial de la forma de dotze cares, tot encaixa. Però encara no hi ha cap prova directa [ndg] [gl].
+- **Un objecte ritual:** l'habilitat, el poc desgast, els llocs sagrats, les tombes i els rius, i el significat especial de la forma de dotze cares, tot encaixa. Però encara no hi ha cap prova directa [ndg] [gl]. Alguns investigadors suggereixen que potser es va fer servir per a l'endevinació [gl].
 
 Lorena Hitchens, que estudia els objectes per al seu doctorat, diu que les proves no donen suport a cap de les propostes habituals [npr].
 

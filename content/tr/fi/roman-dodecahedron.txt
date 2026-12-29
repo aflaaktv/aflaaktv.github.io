@@ -1,4 +1,4 @@
-# eca20734d4
+# 7d0da4804b
 T Miksi roomalainen dodekaedri valmistettiin?
 D Kukaan ei tiedä sitä varmasti. Yksi nykyään esitetty ajatus on, että se oli uskonnollinen tai rituaalinen esine, kuten Norton Disneyn kappaleen löytänyt ryhmä ehdottaa, mutta mikään roomalainen teksti tai kuva ei selitä näitä onttoja, kaksitoistasivuisia pronssiesineitä.
 C Tiedämme, mihin roomalaista dodekaedria käytettiin | Yksikään antiikin teksti tai kuva ei mainitse sitä.
@@ -16,7 +16,7 @@ Ne ajoittuvat noin vuodesta 200 jaa. 300-luvun lopulle. Kartta on yhtä outo kui
 
 ## Mistä ne löytyivät
 
-Ne tulevat lähes vain luoteisista provinsseista, kelttiläisen perinnön maista. Noin 70 prosenttia on gallialaisista ja germaanisista provinsseista, useimmat niistä Galliasta, ja noin 20 prosenttia Britanniasta. Kaikkiaan noin 90 prosenttia tulee maista, jotka kuuluivat lyhyen aikaa vuosien 260–274 jaa. Gallian keisarikuntaan. Itäisin on Brigetiosta Unkarista, ja yksi on Deonicasta Serbiasta. Yhtäkään ei tunneta Italiasta, Espanjasta, roomalaisesta Afrikasta tai itäisistä provinsseista [gl]. Nykyisiin maihin kuuluvat Ranska, Belgia, Alankomaat, Luxemburg, Saksa, Sveitsi, Itävalta, Unkari ja Yhdistynyt kuningaskunta [wiki].
+Ne tulevat lähes vain luoteisista provinsseista, kelttiläisen perinnön maista. Noin 70 prosenttia on gallialaisista ja germaanisista provinsseista, useimmat niistä Galliasta, ja noin 20 prosenttia Britanniasta. Kaikkiaan noin 90 prosenttia tulee maista, jotka kuuluivat lyhyen aikaa vuosien 260–274 jaa. Gallian keisarikuntaan. Yksi kappale päätyi Brigetioon Unkarissa ja toinen Deonicaan Serbiassa. Yhtäkään ei tunneta Italiasta, Espanjasta, roomalaisesta Afrikasta tai itäisistä provinsseista [gl]. Nykyisiin maihin kuuluvat Ranska, Belgia, Alankomaat, Luxemburg, Saksa, Sveitsi, Itävalta, Unkari, Serbia ja Yhdistynyt kuningaskunta [wiki].
 
 Siellä missä löytöpaikka kirjattiin, yli puolet tuli kaupungeista tai muista asutuksista, hieman alle viidesosa sotilasleireistä, noin 8,5 prosenttia paikoista, joilla on uskottavia pyhiä yhteyksiä, noin 7 prosenttia haudoista tai hautausmailta ja pienempiä määriä kaivoista, jätekuopista, rahakätköistä ja joista. Sekä miesten että naisten haudat sisälsivät niitä, mikä viittaa arvostettuihin omaisuuksiin. Koska useimmat tulevat siviilipaikoista ja koska sotilaat liikkuivat ympäri keisarikuntaa, kun taas nämä esineet eivät, pääasiassa sotilaallinen tarkoitus voidaan sulkea pois [gl].
 
@@ -35,7 +35,7 @@ Yli viisikymmentä selitystä on painettu [wiki]. Useimmat kohtaavat samat harva
 - **Käsineiden neulontaväline:** Nykyään se onnistuu, mutta ensimmäinen tunnettu maininta sellaisesta neulonnasta on vuodelta 1535. Se ei myöskään selitä kallista pronssia tai samankaltaista ikosaedria, josta puuttuvat neulonnan tarvitsemat reiät [wiki].
 - **Kynttilänjalka, lelu tai ase:** Savella tai puulla kaksi ensimmäistä tehtävää olisi tehty paljon vähemmällä työllä, ja esineet ovat liian kevyitä tehokkaaksi aseeksi [ca] [wiki].
 - **Käsityöläisen koekappale:** Valaminen on vaikeaa, joten tämä on mahdollista. Mikään ei todista sitä [ca].
-- **Rituaalinen esine:** Taito, vähäinen kuluminen, pyhät paikat, haudat ja joet sekä kaksitoistasivuisen muodon erityinen merkitys sopivat kaikki. Mutta suoraa todistetta ei vieläkään ole [ndg] [gl].
+- **Rituaalinen esine:** Taito, vähäinen kuluminen, pyhät paikat, haudat ja joet sekä kaksitoistasivuisen muodon erityinen merkitys sopivat kaikki. Mutta suoraa todistetta ei vieläkään ole [ndg] [gl]. Jotkut tutkijat arvelevat, että sitä on ehkä käytetty ennustamiseen [gl].
 
 Lorena Hitchens, joka tutkii esineitä väitöskirjaansa varten, sanoo, etteivät todisteet tue mitään tavallisista ehdotuksista [npr].
 

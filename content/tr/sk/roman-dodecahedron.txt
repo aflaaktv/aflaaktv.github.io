@@ -1,4 +1,4 @@
-# eca20734d4
+# 7d0da4804b
 T Prečo bol vyrobený rímsky dodekaéder?
 D Nikto to nevie isto. Jednou z myšlienok predkladaných dnes je, že išlo o náboženský alebo rituálny predmet, ako naznačuje skupina, ktorá našla kus z Norton Disney, ale nijaký rímsky text ani obraz tieto duté dvanásťstenné bronzy nevysvetľuje.
 C Vieme, na čo slúžil rímsky dodekaéder | Nespomína ho nijaký staroveký text ani obraz.
@@ -16,7 +16,7 @@ Pochádzajú z obdobia od asi roku 200 n. l. do konca štvrtého storočia. Mapa
 
 ## Kde sa našli
 
-Pochádzajú takmer výlučne zo severozápadných provincií, z krajov s keltským dedičstvom. Asi 70 percent je z galských a germánskych provincií, väčšina z nich z Galie, a asi 20 percent z Británie. Spolu asi 90 percent pochádza z krajov, ktoré krátko patrili ku Galskému cisárstvu z rokov 260 až 274 n. l. Najvýchodnejší je z Brigetia v Maďarsku a jeden z Deoniky v Srbsku. Nijaký nie je známy z Talianska, Hispánie, rímskej Afriky ani východných provincií [gl]. Dnešné krajiny zahŕňajú Francúzsko, Belgicko, Holandsko, Luxembursko, Nemecko, Švajčiarsko, Rakúsko, Maďarsko a Spojené kráľovstvo [wiki].
+Pochádzajú takmer výlučne zo severozápadných provincií, z krajov s keltským dedičstvom. Asi 70 percent je z galských a germánskych provincií, väčšina z nich z Galie, a asi 20 percent z Británie. Spolu asi 90 percent pochádza z krajov, ktoré krátko patrili ku Galskému cisárstvu z rokov 260 až 274 n. l. Jeden kus sa dostal do Brigetia v Maďarsku a ďalší do Deoniky v Srbsku. Nijaký nie je známy z Talianska, Hispánie, rímskej Afriky ani východných provincií [gl]. Dnešné krajiny zahŕňajú Francúzsko, Belgicko, Holandsko, Luxembursko, Nemecko, Švajčiarsko, Rakúsko, Maďarsko, Srbsko a Spojené kráľovstvo [wiki].
 
 Kde bolo miesto nálezu zaznamenané, viac než polovica pochádzala z miest alebo iných sídiel, o niečo menej než pätina z vojenských táborov, asi 8,5 percenta z miest s pravdepodobnými posvätnými väzbami, asi 7 percent z hrobov alebo pohrebísk a menšie počty zo studní, odpadových jám, pokladov mincí a riek. Obsahovali ich hroby mužov aj žien, čo naznačuje cenené osobné predmety. Keďže väčšina pochádza z civilných miest a keďže vojaci sa pohybovali po celom cisárstve, zatiaľ čo tieto predmety nie, prevažne vojenský účel možno vylúčiť [gl].
 
@@ -35,7 +35,7 @@ Tlačou vyšlo viac než päťdesiat vysvetlení [wiki]. Väčšina naráža na 
 - **Nástroj na pletenie rukavíc:** dnes sa to dá, ale prvá známa zmienka o takomto pletení je z roku 1535. Nevysvetľuje to ani nákladný bronz, ani podobný ikosaéder, ktorému chýbajú otvory potrebné na pletenie [wiki].
 - **Svietnik, hračka alebo zbraň:** hlina alebo drevo by prvé dve úlohy splnili s oveľa menšou námahou a predmety sú príliš ľahké na to, aby boli účinnou zbraňou [ca] [wiki].
 - **Skúšobný kus remeselníka:** odliať ho je ťažké, takže je to možné. Nič to nedokazuje [ca].
-- **Rituálny predmet:** zručnosť, malé opotrebovanie, posvätné miesta, hroby a rieky aj osobitný význam dvanásťstenného tvaru – všetko do seba zapadá. Priamy dôkaz však stále chýba [ndg] [gl].
+- **Rituálny predmet:** zručnosť, malé opotrebovanie, posvätné miesta, hroby a rieky aj osobitný význam dvanásťstenného tvaru – všetko do seba zapadá. Priamy dôkaz však stále chýba [ndg] [gl]. Niektorí bádatelia sa domnievajú, že mohol slúžiť na veštenie [gl].
 
 Lorena Hitchensová, ktorá tieto predmety skúma v rámci doktorátu, hovorí, že dôkazy nepodporujú ani jeden z bežných návrhov [npr].
 

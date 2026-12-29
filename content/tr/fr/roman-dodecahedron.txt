@@ -1,4 +1,4 @@
-# eca20734d4
+# 7d0da4804b
 T Pourquoi le dodécaèdre romain a-t-il été fabriqué ?
 D Personne ne le sait avec certitude. Une idée avancée aujourd'hui est qu'il s'agissait d'un objet religieux ou rituel, comme le suggère le groupe qui a trouvé la pièce de Norton Disney, mais aucun texte ni aucune image romaine n'explique ces bronzes creux à douze faces.
 C Nous savons à quoi servait le dodécaèdre romain | Aucun texte ni aucune image antique n'en parle.
@@ -16,7 +16,7 @@ Ils datent d'environ 200 apr. J.-C. à la fin du IVe siècle. La carte est aussi
 
 ## Où ils ont été trouvés
 
-Ils proviennent presque uniquement des provinces du nord-ouest, dans des terres d'héritage celtique. Environ 70 % viennent des provinces gauloises et germaniques, la plupart de Gaule, et environ 20 % de Bretagne. Au total, environ 90 % viennent de terres qui ont brièvement appartenu à l'Empire gaulois, de 260 à 274 apr. J.-C. Le plus oriental vient de Brigetio, en Hongrie, et l'un vient de Deonica, en Serbie. On n'en connaît aucun d'Italie, d'Espagne, d'Afrique romaine ou des provinces orientales [gl]. Les pays actuels comprennent la France, la Belgique, les Pays-Bas, le Luxembourg, l'Allemagne, la Suisse, l'Autriche, la Hongrie et le Royaume-Uni [wiki].
+Ils proviennent presque uniquement des provinces du nord-ouest, dans des terres d'héritage celtique. Environ 70 % viennent des provinces gauloises et germaniques, la plupart de Gaule, et environ 20 % de Bretagne. Au total, environ 90 % viennent de terres qui ont brièvement appartenu à l'Empire gaulois, de 260 à 274 apr. J.-C. Une pièce est arrivée à Brigetio, en Hongrie, et une autre à Deonica, en Serbie. On n'en connaît aucun d'Italie, d'Espagne, d'Afrique romaine ou des provinces orientales [gl]. Les pays actuels comprennent la France, la Belgique, les Pays-Bas, le Luxembourg, l'Allemagne, la Suisse, l'Autriche, la Hongrie, la Serbie et le Royaume-Uni [wiki].
 
 Lorsque le lieu de découverte a été noté, plus de la moitié provenaient de villes ou d'autres habitats, un peu moins d'un cinquième de camps militaires, environ 8,5 % de lieux présentant des liens sacrés plausibles, environ 7 % de tombes ou de cimetières, et un nombre moindre de puits, de fosses à déchets, de trésors de monnaies et de rivières. Des tombes d'hommes comme de femmes en contenaient, ce qui suggère des biens de valeur. Comme la plupart proviennent de lieux civils, et que les soldats se déplaçaient dans tout l'empire alors que ces objets ne le faisaient pas, un usage principalement militaire peut être écarté [gl].
 
@@ -35,7 +35,7 @@ Plus de cinquante explications ont été publiées [wiki]. La plupart se heurten
 - **Un outil pour tricoter des gants :** on peut le faire aujourd'hui, mais la première mention connue de ce type de tricot date de 1535. Cela n'explique pas non plus le bronze coûteux, ni l'icosaèdre similaire, dépourvu des trous nécessaires au tricot [wiki].
 - **Un bougeoir, un jouet ou une arme :** l'argile ou le bois auraient rempli les deux premières fonctions avec beaucoup moins de travail, et les objets sont trop légers pour constituer une arme efficace [ca] [wiki].
 - **Une pièce d'épreuve d'artisan :** la coulée est difficile, c'est donc possible. Rien ne le prouve [ca].
-- **Un objet rituel :** le savoir-faire, la faible usure, les lieux sacrés, les tombes et les rivières, ainsi que la signification particulière de la forme à douze faces, tout concorde. Mais il n'y a toujours aucune preuve directe [ndg] [gl].
+- **Un objet rituel :** le savoir-faire, la faible usure, les lieux sacrés, les tombes et les rivières, ainsi que la signification particulière de la forme à douze faces, tout concorde. Mais il n'y a toujours aucune preuve directe [ndg] [gl]. Certains chercheurs suggèrent qu'il a peut-être servi à la divination [gl].
 
 Lorena Hitchens, qui étudie ces objets pour son doctorat, dit que les preuves ne confirment aucune des propositions habituelles [npr].
 

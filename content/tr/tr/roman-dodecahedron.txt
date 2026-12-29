@@ -1,4 +1,4 @@
-# eca20734d4
+# 7d0da4804b
 T Roma dodekahedronu neden yapıldı?
 D Kimse kesin olarak bilmiyor. Bugün öne sürülen bir düşünce, Norton Disney parçasını bulan grubun önerdiği gibi dinsel ya da törensel bir nesne olduğudur, ancak hiçbir Roma metni ya da resmi bu içi boş on iki yüzlü bronzları açıklamıyor.
 C Roma dodekahedronunun ne işe yaradığını biliyoruz | Hiçbir antik metin ya da resim ondan söz etmiyor.
@@ -16,7 +16,7 @@ Yaklaşık MS 200'den dördüncü yüzyılın sonlarına tarihleniyorlar. Harita
 
 ## Nerede bulundular
 
-Neredeyse yalnızca kuzeybatı eyaletlerinden, Kelt mirasına sahip topraklardan geliyorlar. Yaklaşık yüzde 70'i Galya ve Germen eyaletlerinden, bunların çoğu Galya'dan, yaklaşık yüzde 20'si ise Britanya'dan. Toplamda yaklaşık yüzde 90'ı, MS 260 ile 274 arasında kısa süreliğine Galya İmparatorluğu'na ait olan topraklardan geliyor. En doğudaki Macaristan'daki Brigetio'dan, biri de Sırbistan'daki Deonica'dan. İtalya'dan, İspanya'dan, Roma Afrikası'ndan ya da doğu eyaletlerinden bilinen hiçbiri yok [gl]. Modern ülkeler arasında Fransa, Belçika, Hollanda, Lüksemburg, Almanya, İsviçre, Avusturya, Macaristan ve Birleşik Krallık bulunuyor [wiki].
+Neredeyse yalnızca kuzeybatı eyaletlerinden, Kelt mirasına sahip topraklardan geliyorlar. Yaklaşık yüzde 70'i Galya ve Germen eyaletlerinden, bunların çoğu Galya'dan, yaklaşık yüzde 20'si ise Britanya'dan. Toplamda yaklaşık yüzde 90'ı, MS 260 ile 274 arasında kısa süreliğine Galya İmparatorluğu'na ait olan topraklardan geliyor. Bir parça Macaristan'daki Brigetio'ya, bir başkası da Sırbistan'daki Deonica'ya ulaştı. İtalya'dan, İspanya'dan, Roma Afrikası'ndan ya da doğu eyaletlerinden bilinen hiçbiri yok [gl]. Modern ülkeler arasında Fransa, Belçika, Hollanda, Lüksemburg, Almanya, İsviçre, Avusturya, Macaristan, Sırbistan ve Birleşik Krallık bulunuyor [wiki].
 
 Buluntu yerinin kaydedildiği durumlarda, yarıdan fazlası şehirlerden ya da diğer yerleşimlerden, beşte birinden biraz azı askeri kamplardan, yaklaşık yüzde 8,5'i kutsal bağlantıları makul olan yerlerden, yaklaşık yüzde 7'si mezarlardan ya da mezarlıklardan ve daha küçük sayılarda kuyulardan, çöp çukurlarından, sikke gömülerinden ve nehirlerden geldi. Hem erkeklerin hem de kadınların mezarlarında bulunuyorlardı; bu, değerli eşyalar olduklarını düşündürüyor. Çoğu sivil yerlerden geldiği ve askerler imparatorluk boyunca hareket ederken bu nesneler etmediği için, ağırlıklı olarak askeri bir amaç dışlanabilir [gl].
 
@@ -35,7 +35,7 @@ Elliden fazla açıklama yayımlandı [wiki]. Çoğu aynı birkaç itirazla kar�
 - **Eldiven örme aleti:** bugün yapılabiliyor, ancak bu tür örgünün bilinen ilk sözü 1535'ten. Bu aynı zamanda pahalı bronzu ya da örgünün ihtiyaç duyduğu deliklerden yoksun benzer ikosahedronu da açıklamıyor [wiki].
 - **Bir şamdan, bir oyuncak ya da bir silah:** kil ya da ahşap ilk iki işi çok daha az emekle yapardı ve nesneler etkili bir silah olmak için çok hafif [ca] [wiki].
 - **Bir ustanın deneme parçası:** döküm zor, bu yüzden bu mümkün. Hiçbir şey bunu kanıtlamıyor [ca].
-- **Törensel nesne:** ustalık, az aşınma, kutsal yerler, mezarlar ve nehirler ile on iki yüzlü şeklin özel anlamının hepsi uyuyor. Ancak hâlâ doğrudan kanıt yok [ndg] [gl].
+- **Törensel nesne:** ustalık, az aşınma, kutsal yerler, mezarlar ve nehirler ile on iki yüzlü şeklin özel anlamının hepsi uyuyor. Ancak hâlâ doğrudan kanıt yok [ndg] [gl]. Bazı araştırmacılar, onun belki de kehanet için kullanıldığını varsayıyor [gl].
 
 Nesneleri doktorası için inceleyen Lorena Hitchens, kanıtların olağan önerilerin hiçbirini desteklemediğini söylüyor [npr].
 

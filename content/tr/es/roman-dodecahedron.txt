@@ -1,4 +1,4 @@
-# eca20734d4
+# 7d0da4804b
 T ¿Por qué se fabricó el dodecaedro romano?
 D Nadie lo sabe con certeza. Una idea planteada hoy es que era un objeto religioso o ritual, como sugiere el grupo que encontró la pieza de Norton Disney, pero ningún texto ni imagen romana explica estos bronces huecos de doce caras.
 C Sabemos para qué servía el dodecaedro romano | Ningún texto ni imagen de la Antigüedad lo menciona.
@@ -16,7 +16,7 @@ Datan de alrededor del año 200 d. C. a finales del siglo IV. El mapa es tan ext
 
 ## Dónde se encontraron
 
-Proceden casi solo de las provincias del noroeste, en tierras de herencia celta. Alrededor del 70 % procede de las provincias galas y germánicas, la mayoría de la Galia, y alrededor del 20 % de Britania. En total, alrededor del 90 % procede de tierras que pertenecieron brevemente al Imperio galo, del 260 al 274 d. C. El más oriental procede de Brigetio, en Hungría, y uno procede de Deonica, en Serbia. No se conoce ninguno de Italia, España, el África romana o las provincias orientales [gl]. Los países actuales incluyen Francia, Bélgica, los Países Bajos, Luxemburgo, Alemania, Suiza, Austria, Hungría y el Reino Unido [wiki].
+Proceden casi solo de las provincias del noroeste, en tierras de herencia celta. Alrededor del 70 % procede de las provincias galas y germánicas, la mayoría de la Galia, y alrededor del 20 % de Britania. En total, alrededor del 90 % procede de tierras que pertenecieron brevemente al Imperio galo, del 260 al 274 d. C. Una pieza llegó a Brigetio, en Hungría, y otra a Deonica, en Serbia. No se conoce ninguno de Italia, España, el África romana o las provincias orientales [gl]. Los países actuales incluyen Francia, Bélgica, los Países Bajos, Luxemburgo, Alemania, Suiza, Austria, Hungría, Serbia y el Reino Unido [wiki].
 
 Donde se registró el lugar del hallazgo, más de la mitad procedía de ciudades u otros asentamientos, algo menos de una quinta parte de campamentos militares, alrededor del 8,5 % de lugares con vínculos sagrados plausibles, alrededor del 7 % de tumbas o cementerios, y números menores de pozos, fosas de desechos, tesoros de monedas y ríos. Tumbas tanto de hombres como de mujeres los contenían, lo que sugiere bienes valiosos. Como la mayoría procede de lugares civiles, y como los soldados se desplazaban por todo el imperio mientras que estos objetos no, puede descartarse un propósito principalmente militar [gl].
 
@@ -35,7 +35,7 @@ Se han publicado más de cincuenta explicaciones [wiki]. La mayoría se enfrenta
 - **Una herramienta para tejer guantes:** hoy se puede hacer, pero la primera mención conocida de ese tipo de tejido es de 1535. Tampoco explica el costoso bronce, ni el icosaedro similar que carece de los agujeros que necesita el tejido [wiki].
 - **Un candelabro, un juguete o un arma:** la arcilla o la madera habrían cumplido las dos primeras funciones con mucho menos trabajo, y los objetos son demasiado ligeros para ser un arma eficaz [ca] [wiki].
 - **Una pieza de prueba de un artesano:** la fundición es difícil, así que es posible. Nada lo prueba [ca].
-- **Un objeto ritual:** la destreza, el escaso desgaste, los lugares sagrados, las tumbas y los ríos, y el significado especial de la forma de doce caras, todo encaja. Pero sigue sin haber prueba directa [ndg] [gl].
+- **Un objeto ritual:** la destreza, el escaso desgaste, los lugares sagrados, las tumbas y los ríos, y el significado especial de la forma de doce caras, todo encaja. Pero sigue sin haber prueba directa [ndg] [gl]. Algunos investigadores sugieren que quizá se usó para la adivinación [gl].
 
 Lorena Hitchens, que estudia los objetos para su doctorado, dice que las pruebas no respaldan ninguna de las propuestas habituales [npr].
 

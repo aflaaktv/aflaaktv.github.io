@@ -1,4 +1,4 @@
-# eca20734d4
+# 7d0da4804b
 T Perché fu realizzato il dodecaedro romano?
 D Nessuno lo sa con certezza. Un'idea avanzata oggi è un oggetto religioso o rituale, come suggerisce il gruppo che ha trovato l'esemplare di Norton Disney, ma nessun testo o immagine romana spiega questi bronzi cavi a dodici facce.
 C Sappiamo a che cosa serviva il dodecaedro romano | Nessun testo e nessuna immagine antica ne parla.
@@ -16,7 +16,7 @@ Risalgono a circa il 200 d.C. fino alla fine del IV secolo. La mappa è strana q
 
 ## Dove sono stati trovati
 
-Provengono quasi solo dalle province nordoccidentali, in terre di eredità celtica. Circa il 70% proviene dalle province galliche e germaniche, la maggior parte dalla Gallia, e circa il 20% dalla Britannia. In tutto, circa il 90% proviene da terre che appartennero brevemente all'Impero gallico, dal 260 al 274 d.C. Il più orientale proviene da Brigetio, in Ungheria, e uno proviene da Deonica, in Serbia. Nessuno è noto dall'Italia, dalla Spagna, dall'Africa romana o dalle province orientali [gl]. I paesi attuali comprendono Francia, Belgio, Paesi Bassi, Lussemburgo, Germania, Svizzera, Austria, Ungheria e Regno Unito [wiki].
+Provengono quasi solo dalle province nordoccidentali, in terre di eredità celtica. Circa il 70% proviene dalle province galliche e germaniche, la maggior parte dalla Gallia, e circa il 20% dalla Britannia. In tutto, circa il 90% proviene da terre che appartennero brevemente all'Impero gallico, dal 260 al 274 d.C. Un pezzo arrivò a Brigetio, in Ungheria, e un altro a Deonica, in Serbia. Nessuno è noto dall'Italia, dalla Spagna, dall'Africa romana o dalle province orientali [gl]. I paesi attuali comprendono Francia, Belgio, Paesi Bassi, Lussemburgo, Germania, Svizzera, Austria, Ungheria, Serbia e Regno Unito [wiki].
 
 Dove il luogo del ritrovamento fu registrato, più della metà proveniva da città o altri insediamenti, poco meno di un quinto da accampamenti militari, circa l'8,5% da luoghi con plausibili legami sacri, circa il 7% da tombe o cimiteri, e numeri minori da pozzi, fosse di rifiuti, tesori di monete e fiumi. Tombe sia di uomini sia di donne li contenevano, il che suggerisce beni di valore. Poiché la maggior parte proviene da luoghi civili, e poiché i soldati si spostavano in tutto l'impero mentre questi oggetti no, uno scopo principalmente militare può essere escluso [gl].
 
@@ -35,7 +35,7 @@ Più di cinquanta spiegazioni sono state pubblicate [wiki]. La maggior parte inc
 - **Uno strumento per lavorare a maglia i guanti:** oggi si può fare, ma la prima menzione nota di quel tipo di maglia risale al 1535. Non spiega neppure il bronzo costoso, né l'icosaedro simile, privo dei fori di cui la maglia ha bisogno [wiki].
 - **Un candeliere, un giocattolo o un'arma:** argilla o legno avrebbero svolto i primi due compiti con molto meno lavoro, e gli oggetti sono troppo leggeri per costituire un'arma efficace [ca] [wiki].
 - **Un pezzo di prova di un artigiano:** la fusione è difficile, dunque è possibile. Niente lo prova [ca].
-- **Un oggetto rituale:** l'abilità, la scarsa usura, i luoghi sacri, le tombe e i fiumi, e il significato speciale della forma a dodici facce, tutto si adatta. Ma non c'è ancora alcuna prova diretta [ndg] [gl].
+- **Un oggetto rituale:** l'abilità, la scarsa usura, i luoghi sacri, le tombe e i fiumi, e il significato speciale della forma a dodici facce, tutto si adatta. Ma non c'è ancora alcuna prova diretta [ndg] [gl]. Alcuni studiosi ipotizzano che forse fosse usato per la divinazione [gl].
 
 Lorena Hitchens, che studia gli oggetti per il suo dottorato, dice che le prove non sostengono nessuna delle proposte consuete [npr].
 

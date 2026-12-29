@@ -14,7 +14,7 @@ They date from about AD 200 to the late fourth century. The map is as strange as
 
 ## Where they were found
 
-They come almost only from the north-western provinces, in lands of Celtic heritage. About 70 per cent are from the Gallic and Germanic provinces, most of them from Gaul, and about 20 per cent from Britain. In all, about 90 per cent come from lands that briefly belonged to the Gallic Empire of AD 260 to 274. The easternmost is from Brigetio in Hungary, and one is from Deonica in Serbia. None is known from Italy, Spain, Roman Africa or the eastern provinces [gl]. The modern countries include France, Belgium, the Netherlands, Luxembourg, Germany, Switzerland, Austria, Hungary and the United Kingdom [wiki].
+They come almost only from the north-western provinces, in lands of Celtic heritage. About 70 per cent are from the Gallic and Germanic provinces, most of them from Gaul, and about 20 per cent from Britain. In all, about 90 per cent come from lands that briefly belonged to the Gallic Empire of AD 260 to 274. One piece reached Brigetio in Hungary, and another reached Deonica in Serbia. None is known from Italy, Spain, Roman Africa or the eastern provinces [gl]. The modern countries include France, Belgium, the Netherlands, Luxembourg, Germany, Switzerland, Austria, Hungary, Serbia and the United Kingdom [wiki].
 
 Where the find place was recorded, more than half came from cities or other settlements, just under one-fifth from military camps, about 8.5 per cent from places with plausible sacred links, about 7 per cent from graves or cemeteries, and smaller numbers from wells, refuse pits, coin hoards and rivers. Graves of both men and women held them, which suggests valued possessions. Because most come from civilian places, and because soldiers moved across the empire while these objects did not, a mainly military purpose can be ruled out [gl].
 
@@ -33,7 +33,7 @@ More than fifty explanations are in print [wiki]. Most of them meet the same few
 - **A tool for knitting gloves:** it can be done today, but the first known mention of that kind of knitting is from 1535. It also does not explain the costly bronze, or the similar icosahedron that lacks the holes knitting needs [wiki].
 - **A candle holder, a toy or a weapon:** clay or wood would have done the first two jobs for much less work, and the objects are too light to make an effective weapon [ca] [wiki].
 - **A craftsman's test piece:** the casting is hard, so this is possible. Nothing proves it [ca].
-- **A ritual object:** the skill, the little wear, the sacred places, graves and rivers, and the special meaning of the twelve-sided shape all fit. But there is still no direct proof [ndg] [gl].
+- **A ritual object:** the skill, the little wear, the sacred places, graves and rivers, and the special meaning of the twelve-sided shape all fit. But there is still no direct proof [ndg] [gl]. Some researchers suggest that it may have been used in divination [gl].
 
 Lorena Hitchens, who studies the objects for her doctorate, says that evidence supports none of the usual proposals [npr].
 
@@ -65,7 +65,7 @@ Certain: the shape, the dates, the north-western map and the silence of Roman wr
 
 ## أين وُجدت القطع
 
-جاءت القطع من الأقاليم الشمالية الغربية وحدها تقريبًا، من أراضٍ ذات تراث كلتي. نحو 70 بالمئة منها من أقاليم الغال وجرمانيا، ومعظمها من بلاد الغال، ونحو 20 بالمئة من بريطانيا. وفي المجموع جاء نحو 90 بالمئة من أراضٍ كانت زمنًا قصيرًا جزءًا من إمبراطورية الغال بين عامي 260 و274. وأقصاها شرقًا قطعة من بريغيتيو في المجر، وواحدة من ديونيكا في صربيا. ولا تُعرف قطعة في إيطاليا ولا إسبانيا ولا أفريقيا الرومانية ولا الأقاليم الشرقية [gl]. وتشمل بلدانها اليوم فرنسا وبلجيكا وهولندا ولوكسمبورغ وألمانيا وسويسرا والنمسا والمجر والمملكة المتحدة [wiki].
+جاءت القطع من الأقاليم الشمالية الغربية وحدها تقريبًا، من أراضٍ ذات تراث كلتي. نحو 70 بالمئة منها من أقاليم الغال وجرمانيا، ومعظمها من بلاد الغال، ونحو 20 بالمئة من بريطانيا. وفي المجموع جاء نحو 90 بالمئة من أراضٍ كانت زمنًا قصيرًا جزءًا من إمبراطورية الغال بين عامي 260 و274. ووصلت قطعة إلى بريغيتيو في المجر، وأخرى إلى ديونيكا في صربيا. ولا تُعرف قطعة في إيطاليا ولا إسبانيا ولا أفريقيا الرومانية ولا الأقاليم الشرقية [gl]. وتشمل بلدانها اليوم فرنسا وبلجيكا وهولندا ولوكسمبورغ وألمانيا وسويسرا والنمسا والمجر وصربيا والمملكة المتحدة [wiki].
 
 وحيث سُجل مكان العثور، جاء أكثر من النصف من مدن أو مستوطنات أخرى، وأقل من الخمس بقليل من معسكرات عسكرية، ونحو 8.5 بالمئة من أماكن يُحتمل ارتباطها بالمقدس، ونحو 7 بالمئة من قبور أو مقابر، وأعداد أصغر من آبار وحفر نفايات وكنوز عملات وأنهار. ووُجدت في قبور رجال ونساء، فيدل ذلك على أنها كانت مقتنيات ثمينة. ولأن معظمها من أماكن مدنية، ولأن الجنود تنقلوا في الإمبراطورية بينما لم تتنقل هذه القطع، يمكن استبعاد غرض عسكري أساسي لها [gl].
 
@@ -84,7 +84,7 @@ Certain: the shape, the dates, the north-western map and the silence of Roman wr
 - **أداة لحياكة القفازات:** يمكن فعل ذلك اليوم، لكن أول ذكر معروف لهذا النوع من الحياكة يعود إلى عام 1535. ولا يفسر ذلك البرونز المكلف، ولا الجسم ذا العشرين وجهًا المشابه الذي تنقصه الثقوب اللازمة للحياكة [wiki].
 - **حامل شموع أو لعبة أو سلاح:** كان الطين أو الخشب يكفي للمهمتين الأوليين بجهد أقل كثيرًا، والقطع أخف من أن تكون سلاحًا فعالًا [ca] [wiki].
 - **قطعة اختبار لحرفي:** صبّها صعب، فالفكرة ممكنة، ولا شيء يثبتها [ca].
-- **قطعة طقسية:** تناسبها المهارة وقلة أثر الاستعمال والأماكن المقدسة والقبور والأنهار والمعنى الخاص للشكل ذي الاثني عشر وجهًا. لكن لا دليل مباشرًا حتى الآن [ndg] [gl].
+- **قطعة طقسية:** تناسبها المهارة وقلة أثر الاستعمال والأماكن المقدسة والقبور والأنهار والمعنى الخاص للشكل ذي الاثني عشر وجهًا. لكن لا دليل مباشرًا حتى الآن [ndg] [gl]. ويفترض بعض الباحثين أنها ربما استُخدمت في العرافة [gl].
 
 وتقول لورينا هيتشنز، التي تدرس هذه القطع في رسالتها للدكتوراه، إن الأدلة لا تدعم أيًا من المقترحات الشائعة [npr].
 

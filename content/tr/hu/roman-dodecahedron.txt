@@ -1,4 +1,4 @@
-# eca20734d4
+# 7d0da4804b
 T Miért készült a római dodekaéder?
 D Senki sem tudja biztosan. Egy ma felvetett elképzelés szerint vallási vagy szertartási tárgy volt, ahogyan a Norton Disney-i darabot megtaláló csoport javasolja, de egyetlen római szöveg vagy kép sem magyarázza meg ezeket az üreges, tizenkét lapú bronztárgyakat.
 C Tudjuk, mire való volt a római dodekaéder | Egyetlen ókori szöveg vagy kép sem említi.
@@ -16,7 +16,7 @@ Kr. u. 200 körül és a negyedik század vége között készültek. A térkép
 
 ## Hol találták őket
 
-Szinte kizárólag az északnyugati provinciákból, kelta örökségű földekről származnak. Mintegy 70 százalékuk a galliai és germániai provinciákból való, többségük Galliából, mintegy 20 százalékuk pedig Britanniából. Összesen mintegy 90 százalékuk olyan földekről származik, amelyek Kr. u. 260 és 274 között rövid ideig a Gall Birodalomhoz tartoztak. A legkeletibb a magyarországi Brigetióból, egy pedig a szerbiai Deonicából való. Itáliából, Hispániából, a római Afrikából vagy a keleti provinciákból egyet sem ismerünk [gl]. A mai országok közé tartozik Franciaország, Belgium, Hollandia, Luxemburg, Németország, Svájc, Ausztria, Magyarország és az Egyesült Királyság [wiki].
+Szinte kizárólag az északnyugati provinciákból, kelta örökségű földekről származnak. Mintegy 70 százalékuk a galliai és germániai provinciákból való, többségük Galliából, mintegy 20 százalékuk pedig Britanniából. Összesen mintegy 90 százalékuk olyan földekről származik, amelyek Kr. u. 260 és 274 között rövid ideig a Gall Birodalomhoz tartoztak. Egy darab a magyarországi Brigetióba, egy másik a szerbiai Deonicába jutott el. Itáliából, Hispániából, a római Afrikából vagy a keleti provinciákból egyet sem ismerünk [gl]. A mai országok közé tartozik Franciaország, Belgium, Hollandia, Luxemburg, Németország, Svájc, Ausztria, Magyarország, Szerbia és az Egyesült Királyság [wiki].
 
 Ahol a lelőhelyet feljegyezték, több mint felük városokból vagy más településekről, valamivel kevesebb mint egyötödük katonai táborokból, mintegy 8,5 százalékuk hihetően szent kötődésű helyekről, mintegy 7 százalékuk sírokból vagy temetőkből, kisebb számban pedig kutakból, hulladékgödrökből, éremkincsekből és folyókból került elő. Férfiak és nők sírjai egyaránt tartalmazták őket, ami értékes tulajdonra utal. Mivel többségük polgári helyekről származik, és mivel a katonák mozogtak a birodalomban, ezek a tárgyak viszont nem, a főként katonai cél kizárható [gl].
 
@@ -35,7 +35,7 @@ Több mint ötven magyarázat jelent meg nyomtatásban [wiki]. Többségük ugya
 - **Kesztyűkötő eszköz:** ma meg lehet csinálni, de az ilyen kötés első ismert említése 1535-ből való. Azt sem magyarázza meg, miért drága bronzból készült, vagy a hasonló ikozaédert, amelyen nincsenek meg a kötéshez szükséges lyukak [wiki].
 - **Gyertyatartó, játék vagy fegyver:** az első két feladatot agyagból vagy fából sokkal kevesebb munkával el lehetett volna végezni, a tárgyak pedig túl könnyűek ahhoz, hogy hatékony fegyverek legyenek [ca] [wiki].
 - **Mesterember vizsgadarabja:** az öntés nehéz, tehát ez lehetséges. Semmi sem bizonyítja [ca].
-- **Szertartási tárgy:** a mesterségbeli tudás, a kevés kopás, a szent helyek, sírok és folyók, valamint a tizenkét lapú forma különleges jelentése mind illik. Közvetlen bizonyíték azonban továbbra sincs [ndg] [gl].
+- **Szertartási tárgy:** a mesterségbeli tudás, a kevés kopás, a szent helyek, sírok és folyók, valamint a tizenkét lapú forma különleges jelentése mind illik. Közvetlen bizonyíték azonban továbbra sincs [ndg] [gl]. Egyes kutatók feltételezik, hogy talán jóslásra használták [gl].
 
 Lorena Hitchens, aki doktori munkájához tanulmányozza a tárgyakat, azt mondja, a bizonyítékok egyetlen szokásos javaslatot sem támasztanak alá [npr].
 
