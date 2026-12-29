@@ -1,42 +1,50 @@
-# 6426b9069c
-T Mihin roomalaista dodekaedria käytettiin?
-D Näitä onttoja, kaksitoistasivuisia pronssiesineitä on kaivettu esiin yli sata. Yksikään roomalainen ei kirjannut muistiin, mitä ne olivat.
+# 7d0da4804b
+T Miksi roomalainen dodekaedri valmistettiin?
+D Kukaan ei tiedä sitä varmasti. Yksi nykyään esitetty ajatus on, että se oli uskonnollinen tai rituaalinen esine, kuten Norton Disneyn kappaleen löytänyt ryhmä ehdottaa, mutta mikään roomalainen teksti tai kuva ei selitä näitä onttoja, kaksitoistasivuisia pronssiesineitä.
 C Tiedämme, mihin roomalaista dodekaedria käytettiin | Yksikään antiikin teksti tai kuva ei mainitse sitä.
 C Roomalainen dodekaedri oli käsineiden neulontaväline | Nykyään se onnistuu. Sellainen neulonta tunnetaan kuitenkin vasta paljon myöhemmin.
 C Roomalaisella dodekaedrilla oli rituaalinen käyttö | Se on kaivajien työhypoteesi ilman suoraa näyttöä.
 F Lähdeluettelossa Wikipedia oli merkitty reportaasiksi. Nyt se on merkitty tietosanakirjaksi.
 ===
-Se mahtuu yhteen käteen. Kaksitoista viisikulmaista sivua, jokaisessa pyöreä reikä, pieni nuppi joka kulmassa eikä mitään sisällä. Näitä esineitä tunnetaan noin 130, eikä yksikään roomalainen teksti selitä niitä [ca].
+Kukaan ei tiedä varmasti, miksi roomalainen dodekaedri valmistettiin. Yksi nykyään esitetty ajatus on, että se oli uskonnollinen tai rituaalinen esine, kuten Norton Disneyn kappaleen löytänyt ryhmä ehdottaa, ja se on työteoria, ei todistettu tosiasia [ndg] [gl]. Mikään roomalainen teksti eikä mikään roomalainen kuva mainitse sitä, eivätkä todisteet tue mitään tavallisista käytännön selityksistä [aru] [npr]. Se mahtuu yhteen käteen: kaksitoista viisisiivuista tahkoa, joissa kussakin on pyöreä reikä, pieni nuppi jokaisessa kulmassa eikä mitään sisällä. Tällaisia esineitä tunnetaan noin 130 [ca].
 
-## Mitä meillä on käsissämme
+## Mikä on varmaa
 
-Ne on valettu ontoiksi kupariseoksesta, ja useimpia koristavat renkaat ja pisteet reikien ympärillä. Pienimmät ovat noin 4 senttimetriä leveitä ja suurimmat noin 11. Kevyin painaa 35 grammaa, painavin kilon. Saman kappaleen reiät ovat yleensä erikokoisia. Kirjaimia tai numeroita niissä ei ole [wiki].
+Ne on tehty kupariseoksesta, valettu ontoiksi, ja useimmat on koristeltu renkailla ja pisteillä reikien ympärillä. Pienimmät ovat noin 4 senttimetriä leveitä ja suurimmat noin 11. Kevein painaa 35 grammaa, painavin kilon. Yhden kappaleen reiät ovat yleensä erikokoisia, 0,6–4 senttimetriä. Niissä ei ole kirjaimia eikä numeroita, ja ne osoittavat harvoin kulumisen merkkejä [wiki] [gl].
 
-Ne ovat peräisin ajalta toiselta vuosisadalta neljännelle. Kartta on yhtä outo kuin muoto. Ne tulevat luoteisista provinsseista, useimmat Galliasta, mutta myös Britanniasta, Saksasta ja idässä aina Unkarista asti. Italiasta ei tunneta yhtään, eikä myöskään roomalaisesta Afrikasta [ca] [wiki].
+Ne ajoittuvat noin vuodesta 200 jaa. 300-luvun lopulle. Kartta on yhtä outo kuin muoto, ja se on yksi vahvimmista vihjeistä, joita meillä on [gl].
 
-## Viime aikojen paras
+## Mistä ne löytyivät
 
-Kesäkuussa 2023 paikallisten vapaaehtoisten kaivaus Norton Disneyssä, Englannin Lincolnshiressä, oli viimeisissä päivissään. Viimeisestä kaivannosta yksi vapaaehtoisista nosti esiin ehjän kappaleen. Se on 8 senttimetriä korkea, painaa 245 grammaa ja kuuluu suurimpiin Britanniasta löydettyihin [ca] [aru].
+Ne tulevat lähes vain luoteisista provinsseista, kelttiläisen perinnön maista. Noin 70 prosenttia on gallialaisista ja germaanisista provinsseista, useimmat niistä Galliasta, ja noin 20 prosenttia Britanniasta. Kaikkiaan noin 90 prosenttia tulee maista, jotka kuuluivat lyhyen aikaa vuosien 260–274 jaa. Gallian keisarikuntaan. Yksi kappale päätyi Brigetioon Unkarissa ja toinen Deonicaan Serbiassa. Yhtäkään ei tunneta Italiasta, Espanjasta, roomalaisesta Afrikasta tai itäisistä provinsseista [gl]. Nykyisiin maihin kuuluvat Ranska, Belgia, Alankomaat, Luxemburg, Saksa, Sveitsi, Itävalta, Unkari, Serbia ja Yhdistynyt kuningaskunta [wiki].
 
-Se on tärkeä toisestakin syystä. Ensimmäinen kirjattu kappale tuli esiin Englannissa vuonna 1739, ja sen jälkeen keräilijät arvostivat niitä. Useimmat kappaleet nousivat siis maasta kauan ennen kuin kukaan merkitsi muistiin, missä ne olivat [ca] [npr]. Tämä löytyi paikaltaan. Se oli pantu vanhaan hiekanottokuoppaan yhdessä neljännen vuosisadan roomalaisen keramiikan kanssa [ndg]. Ryhmän sihteerin mukaan siinä ei näy minkäänlaisia kulumisen jälkiä [aru].
+Siellä missä löytöpaikka kirjattiin, yli puolet tuli kaupungeista tai muista asutuksista, hieman alle viidesosa sotilasleireistä, noin 8,5 prosenttia paikoista, joilla on uskottavia pyhiä yhteyksiä, noin 7 prosenttia haudoista tai hautausmailta ja pienempiä määriä kaivoista, jätekuopista, rahakätköistä ja joista. Sekä miesten että naisten haudat sisälsivät niitä, mikä viittaa arvostettuihin omaisuuksiin. Koska useimmat tulevat siviilipaikoista ja koska sotilaat liikkuivat ympäri keisarikuntaa, kun taas nämä esineet eivät, pääasiassa sotilaallinen tarkoitus voidaan sulkea pois [gl].
 
-## Viisikymmentä teoriaa
+## Paras viimeaikainen
 
-Selityksiä on julkaistu yli viisikymmentä [wiki]. Useimmat törmäävät samoihin muutamaan vastaväitteeseen.
+Kesäkuussa 2023 yhteisökaivaus Norton Disneyssä Lincolnshiressä Englannissa oli viimeisissä päivissään. Viimeisessä ojassa vapaaehtoinen nosti yhden esiin ehjänä. Se on 8 senttimetriä korkea, painaa 245 grammaa ja on yksi suurimmista Britanniasta löydetyistä [ca] [aru].
 
-- **Mittaväline:** koot eivät noudata mitään standardia, eikä niihin ole merkitty mitään [ca].
-- **Kynttilänjalka tai lelu:** savi tai puu olisi ajanut saman asian paljon vähemmällä työllä [ca].
-- **Käsineiden neulontaväline:** nykyään se onnistuu, mutta ensimmäinen tunnettu maininta sellaisesta neulonnasta on vuodelta 1535 [wiki].
-- **Käsityöläisen näytetyö:** valaminen on vaikeaa, joten se on mahdollista. Mikään ei todista sitä [ca].
+Se on tärkeä toisesta syystä. Ensimmäinen kirjattu esimerkki ilmestyi Englannissa vuonna 1739, ja keräilijät arvostivat niitä sen jälkeen. Niinpä useimmat kappaleet nousivat maasta kauan ennen kuin kukaan merkitsi muistiin, missä ne olivat maanneet [ca] [npr]. Tämä löytyi paikaltaan. Se oli pantu vanhaan hiekkakuoppaan yhdessä 300-luvun roomalaisen keramiikan kanssa [ndg]. Ryhmän sihteeri sanoi, ettei se osoita lainkaan kulumisen jälkiä [aru].
 
-Lorena Hitchens, joka tutkii esineitä väitöskirjaansa varten, sanoo, ettei näyttö tue yhtäkään tavallisista ehdotuksista [npr].
+## Kuuluisat hypoteesit ja mikä puhuu kutakin vastaan
 
-## Ajatus, joka jää jäljelle
+Yli viisikymmentä selitystä on painettu [wiki]. Useimmat kohtaavat samat harvat vastaväitteet.
 
-Norton Disneyn ryhmä työskentelee toisen ajatuksen varassa. Esineeseen on käytetty niin paljon taitoa ja siinä näkyy niin vähän käyttöä, että se on voinut kuulua uskontoon tai rituaaliin. Ryhmä kutsuu tätä työhypoteesiksi ja sanoo, että lisätyötä tarvitaan [ndg].
+- **Mittaus- tai etäisyystyökalu:** Koot eivät noudata mitään standardia, eikä niihin ole merkitty mitään. Etäisyyden mittaamisen ajatus hylättiin painettuna jo vuonna 1970 [ca] [gl].
+- **Mittari kolikoiden tarkistamiseen:** Useita löytyi rahakätköistä, joten ne olivat arvokkaita, tai ehkä käytettyjä tarkistamaan, että kolikoilla oli oikea halkaisija eivätkä ne olleet leikattuja. Mutta niihin ei ole merkitty kolikkokokoja, eivätkä niiden reiät noudata mitään standardia [wiki].
+- **Käsineiden neulontaväline:** Nykyään se onnistuu, mutta ensimmäinen tunnettu maininta sellaisesta neulonnasta on vuodelta 1535. Se ei myöskään selitä kallista pronssia tai samankaltaista ikosaedria, josta puuttuvat neulonnan tarvitsemat reiät [wiki].
+- **Kynttilänjalka, lelu tai ase:** Savella tai puulla kaksi ensimmäistä tehtävää olisi tehty paljon vähemmällä työllä, ja esineet ovat liian kevyitä tehokkaaksi aseeksi [ca] [wiki].
+- **Käsityöläisen koekappale:** Valaminen on vaikeaa, joten tämä on mahdollista. Mikään ei todista sitä [ca].
+- **Rituaalinen esine:** Taito, vähäinen kuluminen, pyhät paikat, haudat ja joet sekä kaksitoistasivuisen muodon erityinen merkitys sopivat kaikki. Mutta suoraa todistetta ei vieläkään ole [ndg] [gl]. Jotkut tutkijat arvelevat, että sitä on ehkä käytetty ennustamiseen [gl].
 
-Vuonna 2025 Michael Guggenberger ja Stephen Leach veivät ajatusta pidemmälle The Antiquaries Journalissa. Platonille ja Pythagoraan seuraajille kaksitoistasivuisella kappaleella oli erityinen paikka maailman järjestyksessä. Roomalaiset kirjoittajat kertoivat, että Gallian druideja veti puoleensa Pythagoras. Tekijät ehdottavat, että esineet saivat merkityksensä täältä. He sanovat myös selvästi, ettei yhtään kuvausta siltä ajalta ole säilynyt [gl].
+Lorena Hitchens, joka tutkii esineitä väitöskirjaansa varten, sanoo, etteivät todisteet tue mitään tavallisista ehdotuksista [npr].
+
+## Jäljelle jäävä ajatus
+
+Norton Disneyn ryhmä työskentelee toisen ajatuksen parissa. Esineeseen käytettiin niin paljon taitoa, ja se osoittaa niin vähän käyttöä, että se on voinut kuulua uskontoon tai rituaaliin. Ryhmä kutsuu tätä työteoriaksi ja sanoo sen tarvitsevan lisää työtä [ndg].
+
+Vuonna 2025 Michael Guggenberger ja Stephen Leach veivät ajatusta eteenpäin The Antiquaries Journal -lehdessä. Platonille ja Pythagoraan seuraajille kaksitoistasivuisella kappaleella oli erityinen paikka maailman järjestyksessä. Roomalaiset kirjoittajat sanoivat, että Gallian druidit olivat kiinnostuneita Pythagoraasta. Kaksi kirjoittajaa ehdottavat, että esineet saivat merkityksensä sieltä. He sanovat myös suoraan, ettei yhtään kuvausta tuolta ajalta ole säilynyt [gl].
 
 ## Miksi ”emme tiedä” on vastaus
 
-Se on hyvä perustelu, ja yhä pelkkä perustelu. Asian ratkaisisi jokin arkinen: dodekaedri haudassa tai pyhäkössä niin, että sen käyttö vielä näkyy, kuva tai yksi ainoa rivi tekstiä. Norton Disneyn kuoppa osoittaa, miksi huolellinen kaivaminen on tärkeää. Useimpien 130 esineen paikka maassa on menetetty, ja sen mukana paras johtolanka, joka meillä olisi voinut olla.
+Varmaa: muoto, ajoitus, luoteinen kartta ja roomalaisten kirjoittajien hiljaisuus. Todennäköistä, ei todistettua: rituaalinen merkitys. Se on hyvä argumentti, ja se on silti argumentti. Se, mikä ratkaisisi asian, on tavallista: dodekaedri haudassa tai pyhäkössä, jossa sen käyttö on vielä näkyvissä, kuva tai yksi rivi tekstiä. Norton Disneyn kuoppa osoittaa, miksi huolellinen kaivaminen on tärkeää. Useimmista 130:stä paikka maassa on kadonnut, ja sen mukana paras vihje, joka meillä olisi voinut olla.

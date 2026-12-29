@@ -1,42 +1,50 @@
-# 6426b9069c
-T Do czego służył rzymski dwunastościan?
-D Z ziemi wydobyto ponad sto tych pustych w środku, dwunastościennych brązów. Żaden Rzymianin nie zapisał, czym były.
+# 7d0da4804b
+T Dlaczego wykonano rzymski dwunastościan?
+D Nikt nie wie na pewno. Jedna wysuwana dziś idea to przedmiot religijny lub rytualny, jak sugeruje grupa, która znalazła egzemplarz z Norton Disney, ale żaden rzymski tekst ani obraz nie wyjaśnia tych pustych w środku, dwunastościennych brązów.
 C Wiemy, do czego służył rzymski dwunastościan | Nie wspomina o nim żaden starożytny tekst ani obraz.
 C Rzymski dwunastościan był narzędziem do robienia rękawiczek na drutach | Dziś da się to zrobić. Taką technikę znamy jednak dopiero ze znacznie późniejszych czasów.
 C Rzymski dwunastościan miał zastosowanie rytualne | To robocza hipoteza archeologów, bez bezpośredniego dowodu.
 F Na liście źródeł Wikipedia była oznaczona jako relacja. Teraz jest oznaczona jako encyklopedia.
 ===
-Mieści się w jednej dłoni. Dwanaście pięciokątnych ścian, w każdej okrągły otwór, mała kulka na każdym narożniku, a w środku nic. Znamy około 130 takich przedmiotów i nie wyjaśnia ich ani jeden rzymski tekst [ca].
+Nikt nie wie na pewno, dlaczego wykonano rzymski dwunastościan. Jedna wysuwana dziś idea brzmi, że był to przedmiot religijny lub rytualny, jak sugeruje grupa, która znalazła egzemplarz z Norton Disney, i jest to hipoteza robocza, a nie udowodniony fakt [ndg] [gl]. Nie wspomina o nim żaden rzymski tekst i żaden rzymski obraz, a dowody nie potwierdzają żadnego ze zwykłych praktycznych wyjaśnień [aru] [npr]. Mieści się w jednej dłoni: dwanaście pięciokątnych ścian, w każdej okrągły otwór, mała kulka na każdym narożniku, a w środku nic. Znamy około 130 takich przedmiotów [ca].
 
-## Co mamy w ręku
+## Co jest pewne
 
-Są ze stopu miedzi, odlane jako puste w środku, a większość zdobią kręgi i kropki wokół otworów. Najmniejsze mają około 4 centymetrów średnicy, największe około 11. Najlżejszy waży 35 gramów, najcięższy kilogram. Otwory w jednym egzemplarzu mają zwykle różną wielkość. Nie ma na nich liter ani cyfr [wiki].
+Są ze stopu miedzi, odlane jako puste w środku, a większość zdobią kręgi i kropki wokół otworów. Najmniejsze mają około 4 centymetrów średnicy, największe około 11. Najlżejszy waży 35 gramów, najcięższy kilogram. Otwory w jednym egzemplarzu mają zwykle różną wielkość, od 0,6 do 4 centymetrów. Nie ma na nich liter ani cyfr i rzadko noszą ślady zużycia [wiki] [gl].
 
-Pochodzą z okresu od drugiego do czwartego wieku. Mapa jest równie dziwna jak kształt. Trafiają się w północno-zachodnich prowincjach, większość w Galii, a także w Brytanii, w Niemczech i na wschodzie aż po Węgry. Żadnego nie znamy z Italii i żadnego z rzymskiej Afryki [ca] [wiki].
+Pochodzą z okresu od około 200 roku n.e. do końca czwartego wieku. Mapa jest równie dziwna jak kształt i jest jedną z najmocniejszych wskazówek, jakie mamy [gl].
+
+## Gdzie je znaleziono
+
+Pochodzą niemal wyłącznie z północno-zachodnich prowincji, z ziem o celtyckim dziedzictwie. Około 70 procent pochodzi z prowincji galijskich i germańskich, większość z nich z Galii, a około 20 procent z Brytanii. Łącznie około 90 procent pochodzi z ziem, które krótko należały do Cesarstwa Galijskiego z lat 260–274 n.e. Jeden egzemplarz dotarł do Brigetio na Węgrzech, a drugi do Deoniki w Serbii. Żadnego nie znamy z Italii, Hiszpanii, rzymskiej Afryki ani wschodnich prowincji [gl]. Współczesne kraje to Francja, Belgia, Holandia, Luksemburg, Niemcy, Szwajcaria, Austria, Węgry, Serbia i Wielka Brytania [wiki].
+
+Tam, gdzie miejsce znalezienia odnotowano, ponad połowa pochodziła z miast lub innych osad, nieco mniej niż jedna piąta z obozów wojskowych, około 8,5 procent z miejsc o prawdopodobnych związkach sakralnych, około 7 procent z grobów lub cmentarzysk, a mniejsze liczby ze studni, jam z odpadami, skarbów monet i rzek. Znajdowały się w grobach zarówno mężczyzn, jak i kobiet, co sugeruje cenne przedmioty osobiste. Ponieważ większość pochodzi z miejsc cywilnych, a żołnierze przemieszczali się po całym cesarstwie, podczas gdy te przedmioty nie, głównie wojskowe przeznaczenie można wykluczyć [gl].
 
 ## Najlepszy z ostatnich lat
 
-W czerwcu 2023 roku w Norton Disney w angielskim hrabstwie Lincolnshire dobiegały końca wykopaliska z udziałem miejscowych ochotników. W ostatnim wykopie ktoś z ochotników wyjął cały egzemplarz. Ma 8 centymetrów wysokości, waży 245 gramów i należy do największych znalezionych w Wielkiej Brytanii [ca] [aru].
+W czerwcu 2023 roku w Norton Disney w angielskim hrabstwie Lincolnshire dobiegały końca wykopaliska z udziałem miejscowej społeczności. W ostatnim wykopie ochotnik wyjął cały egzemplarz. Ma 8 centymetrów wysokości, waży 245 gramów i należy do największych znalezionych w Wielkiej Brytanii [ca] [aru].
 
 Jest ważny także z innego powodu. Pierwszy odnotowany egzemplarz pojawił się w Anglii w 1739 roku i odtąd cenili je kolekcjonerzy. Większość sztuk wyszła więc z ziemi na długo przedtem, zanim ktokolwiek zapisał, gdzie leżały [ca] [npr]. Ten znaleziono na swoim miejscu. Złożono go w starym wyrobisku po wydobyciu piasku razem z rzymską ceramiką z czwartego wieku [ndg]. Według sekretarza grupy nie ma na nim żadnych śladów zużycia [aru].
 
-## Pięćdziesiąt teorii
+## Słynne hipotezy i co przemawia przeciwko każdej
 
 W druku ukazało się ponad pięćdziesiąt wyjaśnień [wiki]. Większość napotyka te same nieliczne zastrzeżenia.
 
-- **Przyrząd pomiarowy:** rozmiary nie trzymają się żadnej normy i nic nie jest na nich zaznaczone [ca].
-- **Świecznik albo zabawka:** glina lub drewno wystarczyłyby przy znacznie mniejszym nakładzie pracy [ca].
-- **Narzędzie do robienia rękawiczek na drutach:** dziś da się to zrobić, ale pierwsza znana wzmianka o tej technice pochodzi z 1535 roku [wiki].
+- **Przyrząd do pomiaru lub wyznaczania odległości:** rozmiary nie trzymają się żadnej normy i nic nie jest na nich zaznaczone. Pomysł pomiaru odległości odrzucono w druku już w 1970 roku [ca] [gl].
+- **Sprawdzian do kontroli monet:** kilka znaleziono w skarbach monet, więc były cenne, albo może służyły do sprawdzania, czy monety mają właściwą średnicę i nie są obcięte. Ale nie zaznaczono na nich rozmiarów monet, a ich otwory nie trzymają się żadnej normy [wiki].
+- **Narzędzie do robienia rękawiczek na drutach:** dziś da się to zrobić, ale pierwsza znana wzmianka o tej technice pochodzi z 1535 roku. Nie wyjaśnia to też kosztownego brązu ani podobnego dwudziestościanu, któremu brakuje otworów potrzebnych do dziergania [wiki].
+- **Świecznik, zabawka albo broń:** glina lub drewno wystarczyłyby do pierwszych dwóch zadań przy znacznie mniejszym nakładzie pracy, a przedmioty są zbyt lekkie, by były skuteczną bronią [ca] [wiki].
 - **Próbna praca rzemieślnika:** odlew jest trudny, więc to możliwe. Nic tego nie dowodzi [ca].
+- **Przedmiot rytualny:** kunszt, niewielkie zużycie, miejsca sakralne, groby i rzeki oraz szczególne znaczenie dwunastościennego kształtu – wszystko pasuje. Ale nadal nie ma bezpośredniego dowodu [ndg] [gl]. Niektórzy badacze przypuszczają, że mógł służyć do wróżenia [gl].
 
 Lorena Hitchens, która bada te przedmioty w ramach doktoratu, mówi, że dowody nie potwierdzają żadnej ze zwykłych propozycji [npr].
 
 ## Pomysł, który zostaje
 
-Grupa z Norton Disney pracuje z inną myślą. W przedmiot włożono tyle umiejętności, a śladów używania jest na nim tak mało, że mógł należeć do religii albo rytuału. Grupa nazywa to roboczą hipotezą i mówi, że potrzeba dalszych badań [ndg].
+Grupa z Norton Disney pracuje z inną myślą. W przedmiot włożono tyle umiejętności, a śladów używania jest na nim tak mało, że mógł należeć do religii albo rytuału. Grupa nazywa to hipotezą roboczą i mówi, że potrzeba dalszych badań [ndg].
 
 W 2025 roku Michael Guggenberger i Stephen Leach rozwinęli ten pomysł w The Antiquaries Journal. Dla Platona i uczniów Pitagorasa dwunastościan miał szczególne miejsce w porządku świata. Rzymscy autorzy pisali, że galijskich druidów pociągał Pitagoras. Obaj autorzy sugerują, że właśnie stąd przedmioty wzięły swoje znaczenie. Mówią też wprost, że nie zachował się żaden opis z tamtych czasów [gl].
 
 ## Dlaczego „nie wiemy” jest odpowiedzią
 
-To dobry argument i nadal tylko argument. Sprawę rozstrzygnęłoby coś zwyczajnego: dwunastościan w grobie albo w świątyni, na którym widać jeszcze, jak go używano, rysunek albo jedna linijka tekstu. Jama w Norton Disney pokazuje, dlaczego liczy się staranne kopanie. W przypadku większości ze 130 sztuk miejsce w ziemi przepadło, a z nim najlepsza wskazówka, jaką mogliśmy mieć.
+Pewne: kształt, daty, północno-zachodnia mapa i milczenie rzymskich autorów. Prawdopodobne, nieudowodnione: znaczenie rytualne. To dobry argument i nadal tylko argument. Sprawę rozstrzygnęłoby coś zwyczajnego: dwunastościan w grobie albo w świątyni, na którym widać jeszcze, jak go używano, obraz albo jedna linijka tekstu. Jama w Norton Disney pokazuje, dlaczego liczy się staranne kopanie. W przypadku większości ze 130 sztuk miejsce w ziemi przepadło, a z nim najlepsza wskazówka, jaką mogliśmy mieć.

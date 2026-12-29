@@ -1,42 +1,50 @@
-# 6426b9069c
-T ¿Para qué servía el dodecaedro romano?
-D Se han desenterrado más de cien de estos bronces huecos de doce caras. Ningún romano dejó escrito qué eran.
+# 7d0da4804b
+T ¿Por qué se fabricó el dodecaedro romano?
+D Nadie lo sabe con certeza. Una idea planteada hoy es que era un objeto religioso o ritual, como sugiere el grupo que encontró la pieza de Norton Disney, pero ningún texto ni imagen romana explica estos bronces huecos de doce caras.
 C Sabemos para qué servía el dodecaedro romano | Ningún texto ni imagen de la Antigüedad lo menciona.
 C El dodecaedro romano era una herramienta para tejer guantes | Hoy se puede hacer. Pero esa forma de tejer no se conoce hasta mucho después.
 C El dodecaedro romano tenía un uso ritual | Es una hipótesis de trabajo de los excavadores, sin prueba directa.
 F En la lista de fuentes, Wikipedia figuraba como reportaje. Ahora figura como enciclopedia.
 ===
-Cabe en una mano. Doce caras pentagonales con un agujero redondo en cada una, una bolita en cada vértice y nada dentro. Se conocen unos 130 objetos así, y ni un solo texto romano los explica [ca].
+Nadie sabe con certeza por qué se fabricó el dodecaedro romano. Una idea planteada hoy es que era un objeto religioso o ritual, como sugiere el grupo que encontró la pieza de Norton Disney, y es una hipótesis de trabajo, no un hecho probado [ndg] [gl]. Ningún texto romano y ninguna imagen romana lo menciona, y las pruebas no respaldan ninguna de las explicaciones prácticas habituales [aru] [npr]. Cabe en una mano: doce caras de cinco lados, cada una con un agujero redondo, un pequeño saliente en cada vértice y nada dentro. Se conocen unos 130 de estos objetos [ca].
 
-## Lo que tenemos en la mano
+## Lo que es seguro
 
-Son de aleación de cobre, fundidos en hueco, y la mayoría lleva círculos y puntos alrededor de los agujeros. Los más pequeños miden unos 4 centímetros y los más grandes unos 11. El más ligero pesa 35 gramos, el más pesado un kilogramo. Los agujeros de una misma pieza suelen ser de distinto tamaño. No hay letras ni números [wiki].
+Son de aleación de cobre, fundidos en hueco, y la mayoría están decorados con anillos y puntos alrededor de los agujeros. Los más pequeños miden unos 4 centímetros de diámetro y los más grandes unos 11. El más ligero pesa 35 gramos, el más pesado un kilogramo. Los agujeros de una misma pieza suelen diferir en tamaño, de 0,6 a 4 centímetros. No hay letras ni números, y rara vez muestran signos de desgaste [wiki] [gl].
 
-Datan de entre el siglo segundo y el cuarto. El mapa es tan extraño como la forma. Proceden de las provincias del noroeste, la mayoría de la Galia, y también de Britania, de Alemania y, hacia el este, hasta Hungría. No se conoce ninguno en Italia ni en el África romana [ca] [wiki].
+Datan de alrededor del año 200 d. C. a finales del siglo IV. El mapa es tan extraño como la forma, y es una de las pistas más sólidas que tenemos [gl].
 
-## El mejor de los últimos años
+## Dónde se encontraron
 
-En junio de 2023, una excavación con vecinos en Norton Disney, en Lincolnshire, Inglaterra, estaba en sus últimos días. En la última zanja, una persona voluntaria sacó uno entero. Mide 8 centímetros de alto, pesa 245 gramos y es uno de los más grandes hallados en Gran Bretaña [ca] [aru].
+Proceden casi solo de las provincias del noroeste, en tierras de herencia celta. Alrededor del 70 % procede de las provincias galas y germánicas, la mayoría de la Galia, y alrededor del 20 % de Britania. En total, alrededor del 90 % procede de tierras que pertenecieron brevemente al Imperio galo, del 260 al 274 d. C. Una pieza llegó a Brigetio, en Hungría, y otra a Deonica, en Serbia. No se conoce ninguno de Italia, España, el África romana o las provincias orientales [gl]. Los países actuales incluyen Francia, Bélgica, los Países Bajos, Luxemburgo, Alemania, Suiza, Austria, Hungría, Serbia y el Reino Unido [wiki].
 
-Importa por otra razón más. El primer ejemplar registrado apareció en Inglaterra en 1739, y desde entonces los coleccionistas los apreciaron. Así, la mayoría de las piezas salió de la tierra mucho antes de que alguien anotara dónde estaban [ca] [npr]. Esta se encontró en su sitio. La habían colocado en una antigua fosa de extracción de arena junto con cerámica romana del siglo cuarto [ndg]. La secretaría del grupo dijo que no muestra ningún rastro de desgaste [aru].
+Donde se registró el lugar del hallazgo, más de la mitad procedía de ciudades u otros asentamientos, algo menos de una quinta parte de campamentos militares, alrededor del 8,5 % de lugares con vínculos sagrados plausibles, alrededor del 7 % de tumbas o cementerios, y números menores de pozos, fosas de desechos, tesoros de monedas y ríos. Tumbas tanto de hombres como de mujeres los contenían, lo que sugiere bienes valiosos. Como la mayoría procede de lugares civiles, y como los soldados se desplazaban por todo el imperio mientras que estos objetos no, puede descartarse un propósito principalmente militar [gl].
 
-## Cincuenta teorías
+## El mejor de los últimos tiempos
 
-Se han publicado más de cincuenta explicaciones [wiki]. La mayoría tropieza con las mismas pocas objeciones.
+En junio de 2023, una excavación comunitaria en Norton Disney, en Lincolnshire, Inglaterra, estaba en sus últimos días. En la última zanja, una persona voluntaria sacó uno entero. Mide 8 centímetros de alto, pesa 245 gramos y es uno de los más grandes hallados en Gran Bretaña [ca] [aru].
 
-- **Un instrumento de medida:** los tamaños no siguen ninguna norma y no llevan ninguna marca [ca].
-- **Un candelero o un juguete:** el barro o la madera habrían servido con mucho menos trabajo [ca].
-- **Una herramienta para tejer guantes:** hoy se puede hacer, pero la primera mención conocida de ese tipo de punto es de 1535 [wiki].
-- **La pieza de prueba de un artesano:** la fundición es difícil, así que es posible. Nada lo demuestra [ca].
+Importa por una segunda razón. El primer ejemplar registrado apareció en Inglaterra en 1739, y después los coleccionistas los apreciaron. Así, la mayoría de las piezas salieron de la tierra mucho antes de que alguien anotara dónde estaban [ca] [npr]. Este se encontró en su sitio. Había sido depositado en una antigua fosa de una cantera de arena junto con cerámica romana del siglo IV [ndg]. La secretaría del grupo dijo que no muestra ningún rastro de desgaste [aru].
 
-Lorena Hitchens, que estudia estos objetos para su doctorado, dice que las pruebas no respaldan ninguna de las propuestas habituales [npr].
+## Las hipótesis famosas, y qué cuenta en contra de cada una
+
+Se han publicado más de cincuenta explicaciones [wiki]. La mayoría se enfrenta a las mismas pocas objeciones.
+
+- **Una herramienta de medición o de distancia:** los tamaños no siguen ningún estándar y no hay nada marcado en ellos. La idea de medir distancias ya fue rechazada en una publicación en 1970 [ca] [gl].
+- **Un calibre para comprobar monedas:** varios se encontraron en tesoros de monedas, así que eran valiosos, o quizá se usaban para comprobar que las monedas tuvieran el diámetro correcto y no estuvieran recortadas. Pero no hay tamaños de monedas marcados en ellos, y sus agujeros no siguen ningún estándar [wiki].
+- **Una herramienta para tejer guantes:** hoy se puede hacer, pero la primera mención conocida de ese tipo de tejido es de 1535. Tampoco explica el costoso bronce, ni el icosaedro similar que carece de los agujeros que necesita el tejido [wiki].
+- **Un candelabro, un juguete o un arma:** la arcilla o la madera habrían cumplido las dos primeras funciones con mucho menos trabajo, y los objetos son demasiado ligeros para ser un arma eficaz [ca] [wiki].
+- **Una pieza de prueba de un artesano:** la fundición es difícil, así que es posible. Nada lo prueba [ca].
+- **Un objeto ritual:** la destreza, el escaso desgaste, los lugares sagrados, las tumbas y los ríos, y el significado especial de la forma de doce caras, todo encaja. Pero sigue sin haber prueba directa [ndg] [gl]. Algunos investigadores sugieren que quizá se usó para la adivinación [gl].
+
+Lorena Hitchens, que estudia los objetos para su doctorado, dice que las pruebas no respaldan ninguna de las propuestas habituales [npr].
 
 ## La idea que queda
 
-El grupo de Norton Disney trabaja con otra idea. El objeto exigió tanta habilidad y muestra tan poco uso que quizá perteneció a la religión o al ritual. El grupo la llama hipótesis de trabajo y dice que necesita más investigación [ndg].
+El grupo de Norton Disney trabaja con otra idea. Se puso tanta destreza en el objeto, y muestra tan poco uso, que pudo pertenecer a la religión o al ritual. El grupo lo llama una hipótesis de trabajo y dice que necesita más trabajo [ndg].
 
-En 2025, Michael Guggenberger y Stephen Leach llevaron la idea más lejos en The Antiquaries Journal. Para Platón y los seguidores de Pitágoras, el cuerpo de doce caras tenía un lugar especial en el orden del mundo. Autores romanos decían que los druidas de la Galia se sentían atraídos por Pitágoras. Los dos autores sugieren que de ahí tomaron los objetos su significado. También dicen con claridad que no se conserva ninguna descripción de la época [gl].
+En 2025, Michael Guggenberger y Stephen Leach llevaron la idea más lejos en The Antiquaries Journal. Para Platón y los seguidores de Pitágoras, el cuerpo de doce caras ocupaba un lugar especial en el orden del mundo. Escritores romanos decían que los druidas de la Galia se sentían atraídos por Pitágoras. Los dos autores sugieren que de ahí obtuvieron su significado los objetos. También dicen claramente que no sobrevive ninguna descripción de la época [gl].
 
 ## Por qué «no lo sabemos» es una respuesta
 
-Es un buen argumento, y sigue siendo un argumento. Lo que zanjaría la cuestión es algo corriente: un dodecaedro en una tumba o un santuario con su uso todavía visible, una imagen o una sola línea de texto. La fosa de Norton Disney muestra por qué importa excavar con cuidado. En la mayoría de los 130 se ha perdido el lugar en la tierra, y con él la mejor pista que podríamos haber tenido.
+Seguro: la forma, las fechas, el mapa del noroeste y el silencio de los escritores romanos. Probable, no probado: un significado ritual. Es un buen argumento, y sigue siendo un argumento. Lo que zanjaría el asunto es ordinario: un dodecaedro en una tumba o un santuario con su uso aún visible, una imagen, o una sola línea de texto. La fosa de Norton Disney muestra por qué importa excavar con cuidado. Para la mayoría de los 130, el lugar en la tierra se ha perdido, y con él la mejor pista que podríamos haber tenido.

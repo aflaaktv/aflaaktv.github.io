@@ -1,42 +1,50 @@
-# 6426b9069c
-T Roma dodekahedronu ne işe yarıyordu?
-D Bu içi boş, on iki yüzlü bronzlardan yüzden fazlası topraktan çıkarıldı. Hiçbir Romalı bunların ne olduğunu yazmadı.
+# 7d0da4804b
+T Roma dodekahedronu neden yapıldı?
+D Kimse kesin olarak bilmiyor. Bugün öne sürülen bir düşünce, Norton Disney parçasını bulan grubun önerdiği gibi dinsel ya da törensel bir nesne olduğudur, ancak hiçbir Roma metni ya da resmi bu içi boş on iki yüzlü bronzları açıklamıyor.
 C Roma dodekahedronunun ne işe yaradığını biliyoruz | Hiçbir antik metin ya da resim ondan söz etmiyor.
 C Roma dodekahedronu eldiven örme aletiydi | Bugün yapılabiliyor. Ama bu örgü türü ancak çok daha sonra biliniyor.
 C Roma dodekahedronunun törensel bir kullanımı vardı | Bu, kazıyı yapanların çalışma varsayımı; doğrudan kanıtı yok.
 F Kaynak listesinde Wikipedia haber olarak işaretlenmişti. Artık ansiklopedi olarak işaretli.
 ===
-Bir ele sığıyor. On iki beşgen yüz, her birinde yuvarlak bir delik, her köşede küçük bir topuz ve içinde hiçbir şey. Bu nesnelerden yaklaşık 130 tane biliniyor ve tek bir Roma metni bile onları açıklamıyor [ca].
+Roma dodekahedronunun neden yapıldığını kimse kesin olarak bilmiyor. Bugün öne sürülen bir düşünce, Norton Disney parçasını bulan grubun önerdiği gibi dinsel ya da törensel bir nesne olduğudur ve bu kanıtlanmış bir olgu değil, bir çalışma teorisidir [ndg] [gl]. Hiçbir Roma metni ve hiçbir Roma resmi ondan söz etmiyor ve kanıtlar olağan pratik açıklamaların hiçbirini desteklemiyor [aru] [npr]. Tek ele sığıyor: her birinde yuvarlak bir delik bulunan on iki beşgen yüz, her köşede küçük bir topuz ve içinde hiçbir şey yok. Bu nesnelerden yaklaşık 130 tanesi biliniyor [ca].
 
-## Elimizde ne var?
+## Kesin olan nedir
 
-Bakır alaşımından, içi boş olarak dökülmüşler; çoğu, deliklerin çevresinde halkalar ve noktalarla süslü. En küçükleri yaklaşık 4 santimetre, en büyükleri yaklaşık 11 santimetre genişliğinde. En hafifi 35 gram, en ağırı bir kilogram. Aynı parçadaki delikler genellikle farklı büyüklükte. Üzerlerinde harf de sayı da yok [wiki].
+Bakır alaşımından yapılmışlar, içi boş dökülmüşler ve çoğu deliklerin çevresinde halkalar ve noktalarla süslenmiş. En küçükleri yaklaşık 4 santimetre çapında, en büyükleri yaklaşık 11 santimetre. En hafifi 35 gram, en ağırı bir kilogram ağırlığında. Bir parçadaki delikler genellikle boyut bakımından farklıdır, 0,6 ile 4 santimetre arasında. Üzerlerinde harf de sayı da yok ve nadiren aşınma izi gösteriyorlar [wiki] [gl].
 
-İkinci yüzyıl ile dördüncü yüzyıl arasından kalmalar. Harita da biçimleri kadar tuhaf. Kuzeybatı eyaletlerinden geliyorlar; çoğu Galya'dan, ayrıca Britanya'dan, Almanya'dan ve doğuda Macaristan'a kadar uzanan yerlerden. İtalya'dan bilinen bir örnek yok, Roma Afrikası'ndan da yok [ca] [wiki].
+Yaklaşık MS 200'den dördüncü yüzyılın sonlarına tarihleniyorlar. Harita, şekil kadar tuhaf ve sahip olduğumuz en güçlü ipuçlarından biri [gl].
 
-## Son yılların en iyisi
+## Nerede bulundular
 
-Haziran 2023'te İngiltere'de, Lincolnshire'daki Norton Disney'de yöre halkının katıldığı bir kazı son günlerindeydi. Son açmada bir gönüllü, bütün hâlde bir tanesini çıkardı. Yüksekliği 8 santimetre, ağırlığı 245 gram ve Britanya'da bulunanların en büyüklerinden biri [ca] [aru].
+Neredeyse yalnızca kuzeybatı eyaletlerinden, Kelt mirasına sahip topraklardan geliyorlar. Yaklaşık yüzde 70'i Galya ve Germen eyaletlerinden, bunların çoğu Galya'dan, yaklaşık yüzde 20'si ise Britanya'dan. Toplamda yaklaşık yüzde 90'ı, MS 260 ile 274 arasında kısa süreliğine Galya İmparatorluğu'na ait olan topraklardan geliyor. Bir parça Macaristan'daki Brigetio'ya, bir başkası da Sırbistan'daki Deonica'ya ulaştı. İtalya'dan, İspanya'dan, Roma Afrikası'ndan ya da doğu eyaletlerinden bilinen hiçbiri yok [gl]. Modern ülkeler arasında Fransa, Belçika, Hollanda, Lüksemburg, Almanya, İsviçre, Avusturya, Macaristan, Sırbistan ve Birleşik Krallık bulunuyor [wiki].
 
-Başka bir nedenle de önemli. Kaydedilen ilk örnek 1739'da İngiltere'de ortaya çıktı ve sonrasında koleksiyoncular bunlara değer verdi. Bu yüzden parçaların çoğu, nerede durdukları not edilmeden çok önce topraktan çıktı [ca] [npr]. Bu ise yerinde bulundu. Eski bir kum ocağı çukuruna, dördüncü yüzyıldan Roma çanak çömleğiyle birlikte konmuştu [ndg]. Grubun sekreteri, üzerinde hiçbir aşınma izi olmadığını söyledi [aru].
+Buluntu yerinin kaydedildiği durumlarda, yarıdan fazlası şehirlerden ya da diğer yerleşimlerden, beşte birinden biraz azı askeri kamplardan, yaklaşık yüzde 8,5'i kutsal bağlantıları makul olan yerlerden, yaklaşık yüzde 7'si mezarlardan ya da mezarlıklardan ve daha küçük sayılarda kuyulardan, çöp çukurlarından, sikke gömülerinden ve nehirlerden geldi. Hem erkeklerin hem de kadınların mezarlarında bulunuyorlardı; bu, değerli eşyalar olduklarını düşündürüyor. Çoğu sivil yerlerden geldiği ve askerler imparatorluk boyunca hareket ederken bu nesneler etmediği için, ağırlıklı olarak askeri bir amaç dışlanabilir [gl].
 
-## Elli kuram
+## Son zamanların en iyisi
 
-Elliden fazla açıklama yayımlandı [wiki]. Çoğu aynı birkaç itiraza takılıyor.
+Haziran 2023'te İngiltere'nin Lincolnshire bölgesindeki Norton Disney'de bir topluluk kazısı son günlerindeydi. Son açmada bir gönüllü bir tanesini bütün olarak çıkardı. 8 santimetre yüksekliğinde, 245 gram ağırlığında ve Britanya'da bulunan en büyüklerden biri [ca] [aru].
 
-- **Ölçü aleti:** boyutlar hiçbir standarda uymuyor ve üzerlerinde hiçbir işaret yok [ca].
-- **Mumluk ya da oyuncak:** kil ya da ahşap çok daha az emekle aynı işi görürdü [ca].
-- **Eldiven örme aleti:** bugün yapılabiliyor, ama bu örgü türünden bilinen ilk söz 1535 tarihli [wiki].
-- **Bir zanaatkârın ustalık parçası:** dökümü zor, yani mümkün. Bunu kanıtlayan bir şey yok [ca].
+İkinci bir nedenle de önemli. Kaydedilen ilk örnek 1739'da İngiltere'de ortaya çıktı ve koleksiyoncular ondan sonra onlara değer verdi. Bu yüzden çoğu parça, kimse nerede yattıklarını not etmeden çok önce topraktan çıktı [ca] [npr]. Bu yerinde bulundu. Eski bir kum ocağı çukuruna, dördüncü yüzyıla ait Roma çömlekleriyle birlikte konulmuştu [ndg]. Grubun sekreteri, üzerinde hiç aşınma izi olmadığını söyledi [aru].
 
-Bu nesneleri doktorası için inceleyen Lorena Hitchens, kanıtların alışılmış önerilerin hiçbirini desteklemediğini söylüyor [npr].
+## Ünlü hipotezler ve her birine karşı olanlar
+
+Elliden fazla açıklama yayımlandı [wiki]. Çoğu aynı birkaç itirazla karşılaşıyor.
+
+- **Bir ölçme ya da mesafe aleti:** boyutlar hiçbir standardı izlemiyor ve üzerlerinde hiçbir şey işaretli değil. Mesafe ölçme fikri 1970'te basında zaten reddedilmişti [ca] [gl].
+- **Sikkeleri kontrol etmek için bir şablon:** birkaçı sikke gömülerinde bulundu, bu yüzden değerliydiler ya da belki sikkelerin doğru çapa sahip olduğunu ve kırpılmadığını kontrol etmek için kullanılıyorlardı. Ancak üzerlerinde sikke boyutları işaretli değil ve delikleri hiçbir standardı izlemiyor [wiki].
+- **Eldiven örme aleti:** bugün yapılabiliyor, ancak bu tür örgünün bilinen ilk sözü 1535'ten. Bu aynı zamanda pahalı bronzu ya da örgünün ihtiyaç duyduğu deliklerden yoksun benzer ikosahedronu da açıklamıyor [wiki].
+- **Bir şamdan, bir oyuncak ya da bir silah:** kil ya da ahşap ilk iki işi çok daha az emekle yapardı ve nesneler etkili bir silah olmak için çok hafif [ca] [wiki].
+- **Bir ustanın deneme parçası:** döküm zor, bu yüzden bu mümkün. Hiçbir şey bunu kanıtlamıyor [ca].
+- **Törensel nesne:** ustalık, az aşınma, kutsal yerler, mezarlar ve nehirler ile on iki yüzlü şeklin özel anlamının hepsi uyuyor. Ancak hâlâ doğrudan kanıt yok [ndg] [gl]. Bazı araştırmacılar, onun belki de kehanet için kullanıldığını varsayıyor [gl].
+
+Nesneleri doktorası için inceleyen Lorena Hitchens, kanıtların olağan önerilerin hiçbirini desteklemediğini söylüyor [npr].
 
 ## Geriye kalan fikir
 
-Norton Disney grubu başka bir düşünceyle çalışıyor. Nesneye o kadar çok beceri harcanmış ve üzerinde o kadar az kullanım izi var ki, dine ya da törene ait olmuş olabilir. Grup buna çalışma varsayımı diyor ve daha fazla araştırma gerektiğini söylüyor [ndg].
+Norton Disney grubu başka bir düşünceyle çalışıyor. Nesneye o kadar ustalık gitmiş ve o kadar az kullanım gösteriyor ki, dine ya da törene ait olmuş olabilir. Grup buna bir çalışma teorisi diyor ve daha fazla çalışma gerektiğini söylüyor [ndg].
 
-2025'te Michael Guggenberger ve Stephen Leach bu fikri The Antiquaries Journal'da ileri taşıdı. Platon ve Pisagor'un izleyicileri için on iki yüzlü cismin evrenin düzeninde özel bir yeri vardı. Romalı yazarlar Galya druidlerinin Pisagor'a ilgi duyduğunu söylüyordu. İki yazar, nesnelerin anlamını buradan almış olabileceğini öne sürüyor. O dönemden hiçbir tarifin kalmadığını da açıkça söylüyorlar [gl].
+2025'te Michael Guggenberger ve Stephen Leach, fikri The Antiquaries Journal'da daha ileri götürdü. Platon ve Pisagor'un takipçileri için on iki yüzlü cisim, dünyanın düzeninde özel bir yere sahipti. Roma yazarları, Galya Druidlerinin Pisagor'a çekildiğini söyledi. İki yazar, nesnelerin anlamlarını buradan aldığını öne sürüyor. Ayrıca o dönemden hiçbir betimlemenin günümüze ulaşmadığını açıkça söylüyorlar [gl].
 
-## “Bilmiyoruz” neden bir yanıttır?
+## Neden "bilmiyoruz" bir yanıttır
 
-Bu iyi bir sav, ama hâlâ yalnızca bir sav. Konuyu çözecek şey sıradan bir şey: bir mezarda ya da tapınakta, kullanımı hâlâ görülebilen bir dodekahedron, bir resim ya da tek bir satır yazı. Norton Disney'deki çukur, dikkatli kazının neden önemli olduğunu gösteriyor. 130 parçanın çoğunun topraktaki yeri kayboldu; onunla birlikte elimizde olabilecek en iyi ipucu da.
+Kesin olan: şekil, tarihler, kuzeybatı haritası ve Roma yazarlarının sessizliği. Olası ama kanıtlanmamış olan: törensel bir anlam. Bu iyi bir argüman ve hâlâ bir argüman. Konuyu çözecek olan şey sıradan: kullanımı hâlâ görünür olan, bir mezarda ya da tapınakta bir dodekahedron, bir resim ya da tek bir satır metin. Norton Disney'deki çukur, dikkatli kazının neden önemli olduğunu gösteriyor. 130'un çoğu için topraktaki yer kayboldu ve onunla birlikte sahip olabileceğimiz en iyi ipucu da.

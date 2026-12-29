@@ -1,42 +1,50 @@
-# 6426b9069c
-T Para que servia o dodecaedro romano?
-D Mais de cem destes bronzes ocos de doze faces foram desenterrados. Nenhum romano deixou escrito o que eram.
+# 7d0da4804b
+T Por que foi feito o dodecaedro romano?
+D Ninguém sabe ao certo. Uma ideia apresentada hoje é um objeto religioso ou ritual, como sugere o grupo que encontrou a peça de Norton Disney, mas nenhum texto ou imagem romana explica estes bronzes ocos de doze faces.
 C Sabemos para que servia o dodecaedro romano | Nenhum texto ou imagem da Antiguidade o menciona.
 C O dodecaedro romano era uma ferramenta de tricotar luvas | Hoje dá para fazer isso. Mas esse tipo de tricô só é conhecido muito mais tarde.
 C O dodecaedro romano tinha uso ritual | É uma hipótese de trabalho de quem fez a escavação, sem prova direta.
 F Na lista de fontes, a Wikipédia estava marcada como reportagem. Agora está marcada como enciclopédia.
 ===
-Cabe em uma mão. Doze faces pentagonais com um furo redondo em cada uma, uma bolinha em cada canto e nada dentro. Conhecem-se cerca de 130 desses objetos, e nem um único texto romano os explica [ca].
+Ninguém sabe ao certo por que o dodecaedro romano foi feito. Uma ideia apresentada hoje é que era um objeto religioso ou ritual, como sugere o grupo que encontrou a peça de Norton Disney, e isso é uma hipótese de trabalho, não um fato comprovado [ndg] [gl]. Nenhum texto romano e nenhuma imagem romana o menciona, e as evidências não sustentam nenhuma das explicações práticas habituais [aru] [npr]. Cabe em uma mão: doze faces de cinco lados, cada uma com um furo redondo, uma pequena saliência em cada canto e nada dentro. Conhecem-se cerca de 130 desses objetos [ca].
 
-## O que temos em mãos
+## O que é certo
 
-São de liga de cobre, fundidos ocos, e a maioria é decorada com anéis e pontos em volta dos furos. Os menores têm cerca de 4 centímetros e os maiores cerca de 11. O mais leve pesa 35 gramas, o mais pesado um quilo. Os furos de uma mesma peça costumam ter tamanhos diferentes. Não há letras nem números [wiki].
+São de liga de cobre, fundidos ocos, e a maioria é decorada com anéis e pontos ao redor dos furos. Os menores têm cerca de 4 centímetros de diâmetro e os maiores cerca de 11. O mais leve pesa 35 gramas, o mais pesado um quilo. Os furos de uma mesma peça costumam diferir de tamanho, de 0,6 a 4 centímetros. Não há letras nem números, e raramente mostram sinais de desgaste [wiki] [gl].
 
-Datam do século segundo ao quarto. O mapa é tão estranho quanto a forma. Vêm das províncias do noroeste, a maioria da Gália, e também da Britânia, da Alemanha e, a leste, até da Hungria. Não se conhece nenhum da Itália, nem da África romana [ca] [wiki].
+Datam de cerca de 200 d.C. até o fim do século IV. O mapa é tão estranho quanto a forma, e é uma das pistas mais fortes que temos [gl].
+
+## Onde foram encontrados
+
+Vêm quase só das províncias do noroeste, em terras de herança celta. Cerca de 70% vêm das províncias gaulesas e germânicas, a maioria da Gália, e cerca de 20% da Britânia. No total, cerca de 90% vêm de terras que pertenceram brevemente ao Império Gaulês, de 260 a 274 d.C. Uma peça chegou a Brigetio, na Hungria, e outra a Deonica, na Sérvia. Não se conhece nenhum da Itália, da Espanha, da África romana ou das províncias orientais [gl]. Os países atuais incluem França, Bélgica, Países Baixos, Luxemburgo, Alemanha, Suíça, Áustria, Hungria, Sérvia e Reino Unido [wiki].
+
+Onde o local do achado foi registrado, mais da metade veio de cidades ou outros assentamentos, pouco menos de um quinto de acampamentos militares, cerca de 8,5% de lugares com vínculos sagrados plausíveis, cerca de 7% de túmulos ou cemitérios, e números menores de poços, fossas de lixo, tesouros de moedas e rios. Túmulos tanto de homens quanto de mulheres os continham, o que sugere bens valiosos. Como a maioria vem de lugares civis, e como os soldados se deslocavam por todo o império enquanto esses objetos não, um propósito principalmente militar pode ser descartado [gl].
 
 ## O melhor dos últimos tempos
 
-Em junho de 2023, uma escavação com moradores em Norton Disney, em Lincolnshire, na Inglaterra, estava nos últimos dias. Na última trincheira, uma pessoa voluntária retirou um inteiro. Tem 8 centímetros de altura, pesa 245 gramas e é um dos maiores já encontrados na Grã-Bretanha [ca] [aru].
+Em junho de 2023, uma escavação comunitária em Norton Disney, em Lincolnshire, Inglaterra, estava em seus últimos dias. Na última trincheira, uma pessoa voluntária retirou um inteiro. Tem 8 centímetros de altura, pesa 245 gramas e é um dos maiores encontrados na Grã-Bretanha [ca] [aru].
 
-Ele importa por mais um motivo. O primeiro exemplar registrado apareceu na Inglaterra em 1739, e depois disso os colecionadores passaram a valorizá-los. Por isso a maioria das peças saiu da terra muito antes de alguém anotar onde estavam [ca] [npr]. Esta foi encontrada no lugar. Tinha sido colocada em uma antiga cova de extração de areia junto com cerâmica romana do século quarto [ndg]. A secretaria do grupo disse que ela não mostra nenhum sinal de desgaste [aru].
+Ele importa por uma segunda razão. O primeiro exemplar registrado apareceu na Inglaterra em 1739, e os colecionadores passaram a valorizá-los depois disso. Assim, a maioria das peças saiu da terra muito antes de alguém anotar onde estavam [ca] [npr]. Este foi encontrado no local. Havia sido colocado em uma antiga fossa de pedreira de areia junto com cerâmica romana do século IV [ndg]. A secretaria do grupo disse que ele não mostra nenhum sinal de desgaste [aru].
 
-## Cinquenta teorias
+## As hipóteses famosas, e o que conta contra cada uma
 
-Mais de cinquenta explicações já foram publicadas [wiki]. A maioria esbarra nas mesmas poucas objeções.
+Mais de cinquenta explicações estão publicadas [wiki]. A maioria enfrenta as mesmas poucas objeções.
 
-- **Um instrumento de medida:** os tamanhos não seguem nenhum padrão, e nada está marcado neles [ca].
-- **Um castiçal ou um brinquedo:** barro ou madeira teriam servido com muito menos trabalho [ca].
-- **Uma ferramenta para tricotar luvas:** hoje dá para fazer, mas a primeira menção conhecida desse tipo de tricô é de 1535 [wiki].
-- **A peça de prova de um artesão:** a fundição é difícil, então é possível. Nada prova isso [ca].
+- **Uma ferramenta de medição ou de distância:** os tamanhos não seguem nenhum padrão e nada está marcado neles. A ideia de medir distâncias já foi rejeitada em publicação em 1970 [ca] [gl].
+- **Um calibre para verificar moedas:** vários foram encontrados em tesouros de moedas, portanto eram valiosos, ou talvez fossem usados para verificar se as moedas tinham o diâmetro certo e não estavam cortadas. Mas nenhum tamanho de moeda está marcado neles, e seus furos não seguem nenhum padrão [wiki].
+- **Uma ferramenta para tricotar luvas:** hoje isso pode ser feito, mas a primeira menção conhecida desse tipo de tricô é de 1535. Também não explica o bronze caro, nem o icosaedro semelhante, que não tem os furos de que o tricô precisa [wiki].
+- **Um castiçal, um brinquedo ou uma arma:** argila ou madeira teriam cumprido as duas primeiras funções com muito menos trabalho, e os objetos são leves demais para serem uma arma eficaz [ca] [wiki].
+- **Uma peça de teste de artesão:** a fundição é difícil, portanto isso é possível. Nada o comprova [ca].
+- **Um objeto ritual:** a habilidade, o pouco desgaste, os lugares sagrados, os túmulos e os rios, e o significado especial da forma de doze faces, tudo se encaixa. Mas ainda não há prova direta [ndg] [gl]. Alguns investigadores sugerem que talvez fosse usado para adivinhação [gl].
 
-Lorena Hitchens, que estuda esses objetos no doutorado, diz que as evidências não sustentam nenhuma das propostas habituais [npr].
+Lorena Hitchens, que estuda os objetos para seu doutorado, diz que as evidências não sustentam nenhuma das propostas habituais [npr].
 
 ## A ideia que resta
 
-O grupo de Norton Disney trabalha com outro pensamento. O objeto exigiu tanta habilidade, e mostra tão pouco uso, que talvez pertencesse à religião ou ao ritual. O grupo chama isso de hipótese de trabalho e diz que é preciso pesquisar mais [ndg].
+O grupo de Norton Disney trabalha com outro pensamento. Tanta habilidade foi investida no objeto, e ele mostra tão pouco uso, que pode ter pertencido à religião ou ao ritual. O grupo chama isso de hipótese de trabalho e diz que ela precisa de mais trabalho [ndg].
 
-Em 2025, Michael Guggenberger e Stephen Leach levaram a ideia adiante em The Antiquaries Journal. Para Platão e os seguidores de Pitágoras, o corpo de doze faces tinha um lugar especial na ordem do mundo. Autores romanos diziam que os druidas da Gália se sentiam atraídos por Pitágoras. Os dois autores sugerem que foi daí que os objetos tiraram seu significado. Dizem também com clareza que nenhuma descrição da época sobreviveu [gl].
+Em 2025, Michael Guggenberger e Stephen Leach levaram a ideia adiante no The Antiquaries Journal. Para Platão e os seguidores de Pitágoras, o corpo de doze faces tinha um lugar especial na ordem do mundo. Escritores romanos diziam que os druidas da Gália eram atraídos por Pitágoras. Os dois autores sugerem que foi daí que os objetos obtiveram seu significado. Eles também dizem claramente que nenhuma descrição da época sobrevive [gl].
 
-## Por que “não sabemos” é uma resposta
+## Por que «não sabemos» é uma resposta
 
-É um bom argumento, e continua sendo um argumento. O que resolveria a questão é algo comum: um dodecaedro em um túmulo ou santuário com o uso ainda visível, uma imagem ou uma única linha de texto. A cova de Norton Disney mostra por que escavar com cuidado faz diferença. Para a maioria dos 130, o lugar na terra se perdeu, e com ele a melhor pista que poderíamos ter tido.
+Certo: a forma, as datas, o mapa do noroeste e o silêncio dos escritores romanos. Provável, não comprovado: um significado ritual. É um bom argumento, e continua sendo um argumento. O que resolveria a questão é comum: um dodecaedro em um túmulo ou santuário com seu uso ainda visível, uma imagem, ou uma única linha de texto. A fossa de Norton Disney mostra por que escavar com cuidado importa. Para a maioria dos 130, o lugar no solo está perdido, e com ele a melhor pista que poderíamos ter tido.
