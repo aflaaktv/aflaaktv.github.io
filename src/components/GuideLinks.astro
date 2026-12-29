@@ -1,0 +1,61 @@
+---
+import { href } from '../data/langs.js';
+const { lang, slug } = Astro.props;
+const guideLangs = ['ar','en','de','ru','pl','it','fr','es'];
+const words = {
+  ar: ['دليل زيارة أهرامات الجيزة وأبي الهول: التذاكر والمواعيد وما تراه','دليل مصر: المواقع الأثرية والسياحية','كيف بُنيت الأهرامات؟','هل في الهرم الأكبر غرف مخفية؟','ماذا كتب عامل الهرم في يومياته؟','كم عمر أبي الهول؟','من كسر أنف أبي الهول؟','ما قصة لوحة الحلم؟','هل تحت أبي الهول مكتبة؟'],
+  en: ['Visiting the Giza pyramids and the Sphinx: tickets, hours and what to see','Egypt: a guide to its ancient sites and sights','How were the pyramids built?','Are there hidden rooms in the Great Pyramid?','What did a pyramid worker write in his diary?','How old is the Sphinx?','Who broke the nose of the Sphinx?','What is the story of the Dream Stela?','Is there a library beneath the Sphinx?'],
+  de: ['Die Pyramiden von Gizeh und die Sphinx besuchen: Tickets, Zeiten und Sehenswertes','Ägypten: ein Führer zu seinen antiken Stätten','Wie wurden die Pyramiden gebaut?','Gibt es verborgene Räume in der Cheops-Pyramide?','Was schrieb ein Pyramidenarbeiter in sein Tagebuch?','Wie alt ist die Sphinx?','Wer brach der Sphinx die Nase ab?','Was ist die Geschichte der Traumstele?','Gibt es eine Bibliothek unter der Sphinx?'],
+  ru: ['Посещение пирамид Гизы и Сфинкса: билеты, часы и что посмотреть','Египет: гид по древним местам','Как строили пирамиды?','Есть ли скрытые комнаты в пирамиде Хеопса?','Что писал рабочий пирамиды в своём дневнике?','Сколько лет Сфинксу?','Кто отбил нос Сфинксу?','Какова история стелы сна?','Есть ли библиотека под Сфинксом?'],
+  pl: ['Zwiedzanie piramid w Gizie i Sfinksa: bilety, godziny i co zobaczyć','Egipt: przewodnik po starożytnych miejscach','Jak zbudowano piramidy?','Czy w Wielkiej Piramidzie są ukryte komnaty?','Co robotnik piramid zapisał w dzienniku?','Ile lat ma Sfinks?','Kto złamał nos Sfinksa?','Jaka jest historia steli snu?','Czy pod Sfinksem jest biblioteka?'],
+  it: ['Visitare le piramidi di Giza e la Sfinge: biglietti, orari e cosa vedere','Egitto: guida ai siti antichi','Come furono costruite le piramidi?','Ci sono stanze nascoste nella Grande Piramide?','Che cosa scrisse un operaio delle piramidi nel suo diario?','Quanti anni ha la Sfinge?','Chi ruppe il naso della Sfinge?','Qual è la storia della stele del sogno?','C’è una biblioteca sotto la Sfinge?'],
+  fr: ['Visiter les pyramides de Gizeh et le Sphinx : billets, horaires et à voir','Égypte : guide de ses sites antiques','Comment les pyramides ont-elles été construites ?','Y a-t-il des pièces cachées dans la Grande Pyramide ?','Qu’a écrit un ouvrier des pyramides dans son journal ?','Quel âge a le Sphinx ?','Qui a cassé le nez du Sphinx ?','Quelle est l’histoire de la stèle du Songe ?','Y a-t-il une bibliothèque sous le Sphinx ?'],
+  es: ['Visitar las pirámides de Guiza y la Esfinge: entradas, horarios y qué ver','Egipto: guía de sus sitios antiguos','¿Cómo se construyeron las pirámides?','¿Hay cámaras ocultas en la Gran Pirámide?','¿Qué escribió un obrero de las pirámides en su diario?','¿Cuántos años tiene la Esfinge?','¿Quién rompió la nariz de la Esfinge?','¿Cuál es la historia de la estela del Sueño?','¿Hay una biblioteca bajo la Esfinge?'],
+};
+const filmSlugs = ['pyramids','hidden-rooms','merer-diary','sphinx-age','sphinx-nose','dream-stele','hall-of-records'];
+const bookingSlugs = ['pyramids','sphinx-age','sphinx-nose','hidden-rooms','king-tut'];
+const show = guideLangs.includes(lang);
+const w = words[lang];
+const commission = {
+  ar: 'نحصل على عمولة إذا حجزت من الروابط في هذه الصفحة.',
+  en: 'We earn a commission if you book through the links on this page.',
+  de: 'Wir erhalten eine Provision, wenn du über die Links auf dieser Seite buchst.',
+  ru: 'Мы получаем комиссию, если вы бронируете по ссылкам на этой странице.',
+  pl: 'Otrzymujemy prowizję, jeśli zarezerwujesz przez linki na tej stronie.',
+  it: 'Riceviamo una commissione se prenoti tramite i link in questa pagina.',
+  fr: 'Nous recevons une commission si vous réservez via les liens de cette page.',
+  es: 'Recibimos una comisión si reserva a través de los enlaces de esta página.',
+};
+const visit = {
+  ar: 'زر المكان بنفسك', en: 'Visit the place yourself', de: 'Besuche den Ort selbst',
+  ru: 'Посетите место сами', pl: 'Odwiedź to miejsce sam', it: 'Visita il luogo di persona',
+  fr: 'Visitez le lieu vous-même', es: 'Visite el lugar usted mismo',
+};
+const tourWords = {
+  ar: ['الأهرامات والمتحف المصري الكبير في يوم','وادي الملوك ومعبد حتشبسوت','أبو سمبل من أسوان','نصف يوم في الأهرامات وأبي الهول','الأهرامات وسقارة وممفيس'],
+  en: ['Pyramids and Grand Egyptian Museum in a day','Valley of the Kings and Hatshepsut temple','Abu Simbel from Aswan','Half day at the pyramids and Sphinx','Pyramids, Saqqara and Memphis'],
+  de: ['Pyramiden und Großes Ägyptisches Museum an einem Tag','Tal der Könige und Hatschepsut-Tempel','Abu Simbel ab Assuan','Halber Tag bei Pyramiden und Sphinx','Pyramiden, Sakkara und Memphis'],
+  ru: ['Пирамиды и Большой Египетский музей за день','Долина царей и храм Хатшепсут','Абу-Симбел из Асуана','Полдня у пирамид и Сфинкса','Пирамиды, Саккара и Мемфис'],
+  pl: ['Piramidy i Wielkie Muzeum Egipskie w jeden dzień','Dolina Królów i świątynia Hatszepsut','Abu Simbel z Asuanu','Pół dnia przy piramidach i Sfinksie','Piramidy, Sakkara i Memfis'],
+  it: ['Piramidi e Grande Museo Egizio in un giorno','Valle dei Re e tempio di Hatshepsut','Abu Simbel da Assuan','Mezza giornata a piramidi e Sfinge','Piramidi, Saqqara e Menfi'],
+  fr: ['Pyramides et Grand Musée égyptien en un jour','Vallée des Rois et temple d’Hatchepsout','Abou Simbel depuis Assouan','Demi-journée aux pyramides et au Sphinx','Pyramides, Saqqarah et Memphis'],
+  es: ['Pirámides y Gran Museo Egipcio en un día','Valle de los Reyes y templo de Hatshepsut','Abu Simbel desde Asuán','Medio día en las pirámides y la Esfinge','Pirámides, Saqqara y Menfis'],
+};
+const tours = {
+  gem: 'cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104',
+  valley: 'luxor-l109/luxor-shared-full-day-tour-to-luxor-west-bank-t454032',
+  abusimbel: 'aswan-l543/from-aswan-abu-simbel-temple-day-trip-with-hotel-pickup-t431588',
+  half: 'cairo-l92/from-cairo-half-day-tour-to-pyramids-of-giza-and-the-sphinx-t281882',
+  saqqara: 'cairo-l92/giza-pyramids-sphinx-saqqara-and-dahshur-tour-from-cairo-t215709',
+};
+const booking = slug === 'egypt' ? [['gem',0,'egypt'],['valley',1,'egypt'],['abusimbel',2,'egypt']]
+  : slug === 'giza-guide' ? [['half',3,'eg-giza'],['saqqara',4,'eg-giza'],['gem',0,'eg-giza']]
+  : slug === 'king-tut' ? [['valley',1,'king-tut']]
+  : bookingSlugs.includes(slug) ? [['half',3,slug]] : [];
+const tourUrl = (key, cmp) => `https://www.getyourguide.com/${lang === 'ar' ? 'ar-eg/' : ''}${tours[key]}/?partner_id=RKVEMFD&utm_medium=online_publisher&cmp=${cmp}`;
+
+---
+{show && slug === 'giza-guide' && <nav class="pair"><ul>{filmSlugs.map((s, i) => <li><a href={href(lang, `films/${s}/`)}>{w[i + 2]}</a></li>)}<li><a href={href(lang, 'articles/egypt/')}>{w[1]}</a></li></ul></nav>}
+{show && slug === 'egypt' && <nav class="pair"><ul><li><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></li></ul></nav>}
+{show && filmSlugs.includes(slug) && <p class="note"><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></p>}
+{show && booking.length > 0 && <section><h2>{visit[lang]}</h2><p class="note">{commission[lang]}</p><ul>{booking.map(([key, i, cmp]) => <li><a href={tourUrl(key, cmp)} rel="sponsored">{tourWords[lang][i]}</a></li>)}</ul></section>}
