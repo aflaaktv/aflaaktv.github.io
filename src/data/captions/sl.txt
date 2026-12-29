@@ -52,3 +52,6 @@ antikythera|Največji kos mehanizma z Antikitere z glavnim zobnikom. Narodni arh
 antikythera2|Druga stran istega kosa: obrnjena je bila proti zadnjemu delu stroja
 teneakouros|Kuros iz Teneje, marmorni kip iz časa okoli leta 560 pr. n. št., najden blizu antičnega mesta leta 1846. Gliptoteka, München. Ne izvira iz odkritega templja
 trajancamp|Rimski vojaki gradijo utrdbo, Trajanov steber v Rimu. Odlitek v Narodnem muzeju zgodovine Romunije v Bukarešti. Ne prikazuje tabora iz te novice
+denderachurch|Ruševine cerkve v tempeljskem okrožju v Denderi. Fotografija kaže najdišče, ne novoodkrite stavbe
+tunguskaforest|Padla drevesa blizu Tunguske, ki jih je maja 1929, 21 let po eksploziji, fotografirala odprava Leonida Kulika
+chelyabinsktrail|Sled čeljabinskega meteorja 15. februarja 2013. Fotografija ne kaže tunguškega dogodka

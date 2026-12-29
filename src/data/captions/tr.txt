@@ -52,3 +52,6 @@ antikythera|Antikythera düzeneğinin en büyük parçası ve ana dişli çarkı
 antikythera2|Aynı parçanın öteki yüzü: bu yüz makinenin arkasına bakıyordu
 teneakouros|Tenea Kurosu, MÖ 560 dolaylarından mermer heykel, 1846'da antik kentin yakınında bulundu. Glyptothek, Münih. Bulunan tapınaktan çıkmamıştır
 trajancamp|Kale inşa eden Roma askerleri, Roma'daki Traianus Sütunu. Romanya Ulusal Tarih Müzesi'ndeki döküm kopya, Bükreş. Bu haberdeki kampı göstermez
+denderachurch|Dendera’daki tapınak alanında bulunan kilisenin kalıntıları. Fotoğraf alanı gösteriyor, yeni bulunan yapıyı değil
+tunguskaforest|Tunguska yakınında devrilmiş ağaçlar. Fotoğrafı, patlamadan 21 yıl sonra, Mayıs 1929’da Leonid Kulik’in seferi çekti
+chelyabinsktrail|Çelyabinsk meteorunun 15 Şubat 2013’te bıraktığı iz. Fotoğraf Tunguska olayını göstermiyor

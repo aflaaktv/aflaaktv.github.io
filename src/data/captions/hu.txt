@@ -52,3 +52,6 @@ antikythera|Az antikythérai szerkezet legnagyobb darabja a fő fogaskerékkel. 
 antikythera2|Ugyanannak a darabnak a másik oldala: ez az oldal nézett a gép hátulja felé
 teneakouros|A teneai kurosz, Kr. e. 560 körüli márványszobor, amelyet 1846-ban találtak az ókori város közelében. Glüptothek, München. Nem a feltárt templomból származik
 trajancamp|Erődöt építő római katonák, Traianus oszlopa Rómában. Öntvény a Román Nemzeti Történeti Múzeumban, Bukarest. Nem a hírben szereplő tábort mutatja
+denderachurch|A templom romjai a denderai szentélykörzetben. A képen a lelőhely látható, nem az újonnan feltárt épület
+tunguskaforest|Kidőlt fák a Tunguszka közelében, Leonyid Kulik expedíciójának felvétele 1929 májusából, 21 évvel a robbanás után
+chelyabinsktrail|A cseljabinszki meteor nyoma 2013. február 15-én. A képen nem a tunguszkai esemény látható

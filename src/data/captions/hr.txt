@@ -52,3 +52,6 @@ antikythera|Najveći ulomak mehanizma iz Antikitere s glavnim zupčanikom. Nacio
 antikythera2|Druga strana istog ulomka: bila je okrenuta prema stražnjoj strani stroja
 teneakouros|Kuros iz Teneje, mramorni kip iz vremena oko 560. pr. Kr., pronađen blizu drevnog grada 1846. Gliptoteka, München. Ne potječe iz otkrivenog hrama
 trajancamp|Rimski vojnici grade utvrdu, Trajanov stup u Rimu. Odljev u Nacionalnom muzeju povijesti Rumunjske u Bukureštu. Ne prikazuje tabor iz ove vijesti
+denderachurch|Ruševine crkve u krugu hrama u Denderi. Fotografija prikazuje nalazište, a ne novootkrivenu zgradu
+tunguskaforest|Srušena stabla blizu Tunguske, koja je snimila ekspedicija Leonida Kulika u svibnju 1929., 21 godinu nakon eksplozije
+chelyabinsktrail|Trag čeljabinskog meteora 15. veljače 2013. Fotografija ne prikazuje tunguski događaj

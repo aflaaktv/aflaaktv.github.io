@@ -52,3 +52,6 @@ antikythera|Antikitera mexanizmining eng katta boʻlagi va uning asosiy tishli g
 antikythera2|Oʻsha boʻlakning boshqa tomoni: u mashinaning orqa tomoniga qaragan
 teneakouros|Teneya kurosi, miloddan avvalgi 560-yillarga oid marmar haykal, 1846-yilda qadimiy shahar yaqinida topilgan. Gliptoteka, Myunxen. U ochilgan ibodatxonadan emas
 trajancamp|Rim askarlari qalʼa qurmoqda, Rimdagi Trayan ustuni. Ruminiya Milliy tarix muzeyidagi quyma nusxa, Buxarest. Unda ushbu xabardagi lagar tasvirlanmagan
+denderachurch|Dendera ibodatxonasi hududidagi cherkov xarobalari. Suratda yangi topilgan bino emas, joyning o‘zi ko‘rsatilgan
+tunguskaforest|Tunguska yaqinida qulagan daraxtlar, portlashdan 21 yil o‘tib, 1929-yil may oyida Leonid Kulik ekspeditsiyasi suratga olgan
+chelyabinsktrail|Chelyabinsk meteori 2013-yil 15-fevralda qoldirgan iz. Suratda Tunguska hodisasi emas
