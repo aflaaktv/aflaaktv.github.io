@@ -1,0 +1,62 @@
+# fae480bfb7
+T Ce este materia întunecată și ar putea fi o greșeală a teoriei?
+D Galaxiile se rotesc prea repede, lumina se curbează în jurul unei mase pe care nu o putem vedea, iar universul timpuriu se potrivește cu același ingredient lipsă. Din ce este făcută rămâne necunoscut.
+S Materia întunecată este numele unei mase cunoscute prin gravitația ei, nu prin lumina pe care o emite.
+S Roiurile de galaxii și galaxiile spirală se mișcă de parcă ar conține mult mai multă masă decât stelele și gazul lor.
+S Într-o pereche de roiuri aflate în coliziune, cea mai mare parte a masei este separată de cea mai mare parte a materiei obișnuite.
+S Măsurătorile universului timpuriu dau de aproximativ cinci ori mai multă materie întunecată decât materie obișnuită.
+S Niciun experiment nu a identificat încă particula, dacă este o particulă. Schimbarea legii gravitației rămâne o alternativă minoritară.
+K Părțile exterioare ale galaxiilor spirală nu încetinesc așa cum prezice doar masa vizibilă.
+K Lentilele gravitaționale pot cartografia masa acolo unde se vede puțină materie obișnuită.
+K Fondul cosmic de microunde se potrivește cu un univers cu mult mai multă materie întunecată decât materie obișnuită.
+U Din ce este făcută materia întunecată și dacă este un singur tip de particulă sau mai multe.
+U Cât de puternic interacționează cu materia obișnuită, dincolo de gravitație.
+U Dacă o teorie mai profundă a gravitației va înlocui într-o zi o parte a ideii.
+===
+Priviți o galaxie spirală și adunați stelele și gazul ei. Apoi urmăriți cât de repede se rotesc părțile ei exterioare. Cele două răspunsuri nu se potrivesc. Galaxia se comportă de parcă cea mai mare parte a masei ei ar fi în altă parte, într-o formă care nu emite nicio lumină pe care o putem detecta. Astronomii numesc această masă lipsă materie întunecată [nasa].
+
+Numele este o etichetă pentru o problemă, nu încă numele unei substanțe cunoscute. Poate fi o particulă care nu a fost niciodată prinsă într-un laborator. Poate fi mai multe lucruri. Un număr mai mic de cercetători susține că legea gravitației însăși se comportă diferit la scări galactice. Dovezile trebuie să decidă între aceste interpretări, iar ele vin din locuri foarte diferite.
+
+## Un roi care ar trebui să se destrame
+
+Primul indiciu clar a venit în 1933. Fritz Zwicky a studiat roiul Coma, o mulțime densă de galaxii, și a comparat vitezele membrilor săi cu masa sugerată de lumina lor. Diferențele de viteză erau de cel puțin 1,500 până la 2,000 de kilometri pe secundă [zwicky]. Dacă materia vizibilă ar fi fost toată masa existentă, roiul nu s-ar fi menținut unit mult timp. Zwicky a numit componenta nevăzută dunkle Materie, materie întunecată.
+
+Cifrele lui erau aproximative. Scara distanțelor din acea vreme era greșită, erau cunoscute puține viteze ale galaxiilor, iar cea mai mare parte a materiei obișnuite dintr-un roi nu se află deloc în stele. Este gaz fierbinte între galaxii, descoperit mai târziu cu telescoape cu raze X. Așadar, rezultatul din 1933 a fost un indiciu, nu o dovadă. Dar problema nu a dispărut când măsurătorile s-au îmbunătățit. Roiurile conțin încă mult mai multă masă gravitațională decât pot furniza stelele și gazul lor.
+
+## Galaxii care refuză să încetinească
+
+În Sistemul Solar, planetele mai îndepărtate de Soare se mișcă mai încet, deoarece cea mai mare parte a masei este concentrată în Soare. O galaxie spirală era de așteptat să se comporte similar dincolo de discul ei luminos: cu cât o stea sau un nor de gaz este mai departe, cu atât ar trebui să orbiteze mai încet.
+
+Vera Rubin, Kent Ford și Norbert Thonnard au măsurat 21 de galaxii spirală de mărimi foarte diferite și au publicat rezultatul în 1980. Curbele lor de rotație, grafice ale vitezei orbitale în funcție de distanța față de centru, nu scădeau în regiunile exterioare. Cele mai multe încă creșteau încet în punctul măsurat cel mai îndepărtat. Autorii au concluzionat că galaxiile de orice luminozitate din eșantionul lor trebuie să aibă o masă semnificativă dincolo de imaginea vizibilă [rubin].
+
+Acesta este miezul dovezilor privind galaxiile. Fie fiecare galaxie spirală se află în interiorul unui halou mare de masă nevăzută, fie gravitația nu slăbește odată cu distanța chiar așa cum spune teoria standard la aceste accelerații foarte mici. Curbele de rotație singure nu pot separa pe deplin aceste două explicații. Alte observații pot.
+
+## Masă separată de materie
+
+În 2006, Douglas Clowe și colegii săi au studiat două roiuri de galaxii care se ciocniseră și trecuseră unul prin celălalt, un sistem poreclit Bullet Cluster. Într-o astfel de coliziune, galaxiile trec în mare parte unele pe lângă altele, în timp ce gazul fierbinte care conține cea mai mare parte a materiei obișnuite se ciocnește, se încălzește și încetinește. Echipa a cartografiat masa totală prin lentile gravitaționale, curbarea luminii de la galaxii mai îndepărtate [clowe].
+
+Harta masei nu a urmat gazul fierbinte. A urmat galaxiile, deplasată față de concentrația principală de materie obișnuită cu o semnificație de 8 sigma, un nivel la care o aliniere întâmplătoare este extrem de improbabilă. Autorii au susținut că schimbarea doar a legii gravitației nu putea explica deplasarea, deoarece gravitația era centrată acolo unde nu se afla cea mai mare parte a materiei obișnuite [clowe].
+
+Aceasta nu dezvăluie ce este materia întunecată. Arată însă că, în acest sistem, cea mai mare parte a masei se comportă ca o substanță separată care a trecut prin coliziune, mai degrabă decât ca o mică corecție a atracției gazului vizibil.
+
+## Universul timpuriu păstrează aceeași socoteală
+
+O a patra linie de dovezi vine din fondul cosmic de microunde, lumina slabă eliberată când universul timpuriu a devenit transparent. Satelitul Planck al Agenției Spațiale Europene a cartografiat micile sale diferențe de temperatură pe cer. Modelul lor depinde de câtă materie obișnuită și câtă materie întunecată erau prezente pentru a trage de universul tânăr [planck].
+
+Analiza combinată a echipei Planck a dat o densitate a materiei întunecate de 0.120 și o densitate a materiei obișnuite de 0.0224, în unitățile folosite de cosmologi pentru aceste cantități. Materia întunecată depășește deci materia obișnuită cu mai mult de cinci la unu [planck]. În termeni rotunzi, NASA plasează materia obișnuită la aproximativ 5 la sută din univers, materia întunecată la aproximativ 27 la sută și energia întunecată, un mister separat legat de expansiunea accelerată, la aproximativ 68 la sută [nasa].
+
+Acordul contează. Rotația galaxiilor, coliziunile roiurilor și universul timpuriu sunt măsurate cu instrumente diferite și ipoteze diferite, dar indică totuși o masă lipsă similară.
+
+## Ar putea gravitația să fie greșeala?
+
+Alternativa cea mai cunoscută este dinamica newtoniană modificată, sau MOND, propusă de Mordehai Milgrom în 1983. Ea spune că sub o accelerație foarte mică, de aproximativ 1.2 × 10^-8 centimetri pe secundă la pătrat, gravitația devine mai puternică decât prezice legea lui Newton. Cu această singură schimbare, curbele plate de rotație ale galaxiilor spirală decurg în mod natural, fără un halou întunecat [mond].
+
+Punctul forte al MOND este că a prezis tipare strânse în rotația galaxiilor doar din materia vizibilă. Slăbiciunea ei este raza de acțiune. Are dificultăți, fără a adăuga oricum o masă nevăzută, cu roiurile de galaxii, cu deplasarea din Bullet Cluster și cu modelul fondului cosmic de microunde. Majoritatea cosmologilor păstrează deci materia întunecată și tratează MOND ca pe un indiciu pe care orice teorie finală trebuie să îl explice, nu ca pe răspunsul stabilit.
+
+## Particula care nu a fost prinsă
+
+Dacă materia întunecată este o particulă, ea interacționează cu materia obișnuită extrem de slab. Experimentul LUX-ZEPLIN, adânc sub pământ, a urmărit xenon lichid pentru reculuri rare pe care o particulă de materie întunecată aflată în trecere le-ar putea provoca. În 280 de zile active, o expunere de 4.2 tone-ani, nu a găsit niciun exces peste fondul așteptat [lz].
+
+Acest rezultat nul este totuși informație. El exclude un interval dintre candidații cei mai favorizați, numiți WIMP, pentru mase de 9 GeV/c^2 și mai mari, până la o tărie de interacțiune de 2.2 × 10^-48 centimetri pătrați la o masă de 40 GeV/c^2 [lz]. Alți candidați, precum axionii sau găurile negre primordiale, sunt căutați în alte moduri. Niciunul nu a fost confirmat.
+
+Așadar, răspunsul onest are două părți. Că ceva nevăzut trage de galaxii, de roiuri și de universul timpuriu este puternic susținut. Ce este acel ceva rămâne deschis. Materia întunecată este fie o parte nouă a naturii care așteaptă să fie identificată, fie semnul că gravitația are o regulă mai profundă pe care încă nu am scris-o corect. Oricare răspuns ar schimba fizica, motiv pentru care căutarea continuă în telescoape, în detectoare subterane și în matematica gravitației înseși.

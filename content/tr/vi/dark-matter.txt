@@ -1,0 +1,62 @@
+# fae480bfb7
+T Vật chất tối là gì, và liệu nó có thể là một sai lầm trong lý thuyết?
+D Các thiên hà quay quá nhanh, ánh sáng bị bẻ cong quanh khối lượng chúng ta không nhìn thấy, và vũ trụ sơ khai cũng khớp với cùng một thành phần còn thiếu ấy. Nó gồm những gì vẫn chưa được biết.
+S Vật chất tối là tên gọi của khối lượng được biết qua lực hấp dẫn của nó, chứ không qua ánh sáng nó phát ra.
+S Các cụm thiên hà và thiên hà xoắn ốc chuyển động như thể chúng chứa khối lượng lớn hơn nhiều so với các ngôi sao và khí của chúng.
+S Trong một cặp cụm đang va chạm, phần lớn khối lượng tách khỏi phần lớn vật chất thông thường.
+S Các phép đo vũ trụ sơ khai cho lượng vật chất tối gấp khoảng năm lần vật chất thông thường.
+S Chưa thí nghiệm nào xác định được hạt, nếu nó là một hạt. Việc thay đổi định luật hấp dẫn vẫn là lựa chọn thay thế của thiểu số.
+K Phần ngoài của các thiên hà xoắn ốc không chậm lại như riêng khối lượng nhìn thấy dự đoán.
+K Thấu kính hấp dẫn có thể lập bản đồ khối lượng ở nơi ít vật chất thông thường được nhìn thấy.
+K Bức xạ nền vi sóng vũ trụ khớp với một vũ trụ có vật chất tối nhiều hơn hẳn vật chất thông thường.
+U Vật chất tối gồm những gì, và nó là một loại hạt hay nhiều loại.
+U Nó tương tác với vật chất thông thường mạnh đến mức nào, ngoài lực hấp dẫn.
+U Liệu một lý thuyết hấp dẫn sâu hơn một ngày nào đó có thay thế một phần của ý tưởng này hay không.
+===
+Hãy nhìn một thiên hà xoắn ốc và cộng các ngôi sao cùng khí của nó lại. Rồi quan sát phần ngoài của nó quay nhanh đến đâu. Hai đáp án không khớp nhau. Thiên hà cư xử như thể phần lớn khối lượng của nó ở nơi khác, dưới một dạng không phát ra ánh sáng nào chúng ta phát hiện được. Các nhà thiên văn gọi khối lượng còn thiếu đó là vật chất tối [nasa].
+
+Cái tên là nhãn cho một vấn đề, chưa phải tên của một chất đã biết. Nó có thể là một hạt chưa từng bị bắt gặp trong phòng thí nghiệm. Nó có thể là nhiều thứ. Một số ít nhà nghiên cứu lập luận rằng chính định luật hấp dẫn cư xử khác đi ở quy mô thiên hà. Bằng chứng phải quyết định giữa các cách đọc đó, và nó đến từ những nơi rất khác nhau.
+
+## Một cụm lẽ ra phải tan rã
+
+Dấu hiệu rõ ràng đầu tiên xuất hiện năm 1933. Fritz Zwicky nghiên cứu cụm Coma, một đám thiên hà dày đặc, và so sánh tốc độ của các thành viên với khối lượng mà ánh sáng của chúng gợi ý. Chênh lệch vận tốc ít nhất là 1.500 đến 2.000 kilômét mỗi giây [zwicky]. Nếu vật chất nhìn thấy là toàn bộ khối lượng hiện có, cụm sẽ không gắn kết được lâu. Zwicky gọi thành phần không nhìn thấy là dunkle Materie, vật chất tối.
+
+Các con số của ông còn thô. Thang khoảng cách thời đó sai, ít tốc độ thiên hà được biết, và phần lớn vật chất thông thường trong một cụm hoàn toàn không nằm trong các ngôi sao. Đó là khí nóng giữa các thiên hà, được tìm thấy sau này bằng kính thiên văn tia X. Vì vậy kết quả năm 1933 là một dấu hiệu, không phải một chứng minh. Nhưng vấn đề không biến mất khi các phép đo cải thiện. Các cụm vẫn chứa khối lượng hấp dẫn lớn hơn nhiều so với những gì sao và khí của chúng có thể cung cấp.
+
+## Những thiên hà từ chối chậm lại
+
+Trong Hệ Mặt Trời, các hành tinh xa Mặt Trời hơn chuyển động chậm hơn, vì phần lớn khối lượng tập trung trong Mặt Trời. Một thiên hà xoắn ốc được kỳ vọng cư xử tương tự bên ngoài đĩa sáng của nó: một ngôi sao hay đám mây khí càng ở xa, nó càng nên quay chậm hơn.
+
+Vera Rubin, Kent Ford và Norbert Thonnard đo 21 thiên hà xoắn ốc có kích thước rất khác nhau và công bố kết quả năm 1980. Các đường cong quay của chúng, đồ thị tốc độ quỹ đạo theo khoảng cách từ tâm, không giảm ở các vùng ngoài. Phần lớn vẫn tăng chậm tại điểm đo xa nhất. Các tác giả kết luận rằng các thiên hà ở mọi độ sáng trong mẫu của họ phải có khối lượng đáng kể nằm ngoài hình ảnh nhìn thấy [rubin].
+
+Đó là cốt lõi của bằng chứng từ thiên hà. Hoặc mỗi thiên hà xoắn ốc nằm trong một quầng lớn khối lượng không nhìn thấy, hoặc lực hấp dẫn không yếu đi theo khoảng cách đúng như lý thuyết chuẩn nói ở những gia tốc rất thấp này. Riêng các đường cong quay không thể tách hoàn toàn hai cách giải thích đó. Các quan sát khác thì có thể.
+
+## Khối lượng tách khỏi vật chất
+
+Năm 2006, Douglas Clowe và các đồng nghiệp nghiên cứu hai cụm thiên hà đã va chạm và đi xuyên qua nhau, một hệ có biệt danh Bullet Cluster. Trong một vụ va chạm như vậy, các thiên hà phần lớn đi qua nhau, trong khi khí nóng chứa phần lớn vật chất thông thường va đập, nóng lên và chậm lại. Nhóm lập bản đồ tổng khối lượng bằng thấu kính hấp dẫn, sự bẻ cong ánh sáng từ các thiên hà xa hơn [clowe].
+
+Bản đồ khối lượng không đi theo khí nóng. Nó đi theo các thiên hà, lệch khỏi nơi tập trung chính của vật chất thông thường với ý nghĩa 8 sigma, một mức mà sự thẳng hàng do ngẫu nhiên là cực kỳ khó xảy ra. Các tác giả lập luận rằng chỉ thay đổi định luật hấp dẫn không thể giải thích độ lệch, vì lực hấp dẫn tập trung ở nơi phần lớn vật chất thông thường không ở đó [clowe].
+
+Điều này không tiết lộ vật chất tối là gì. Nó cho thấy rằng, trong hệ này, phần lớn khối lượng cư xử như một chất riêng biệt đã đi xuyên qua vụ va chạm, chứ không như một hiệu chỉnh nhỏ đối với lực kéo của khí nhìn thấy.
+
+## Vũ trụ sơ khai giữ cùng một sổ sách
+
+Một dòng bằng chứng thứ tư đến từ bức xạ nền vi sóng vũ trụ, ánh sáng mờ được giải phóng khi vũ trụ sơ khai trở nên trong suốt. Vệ tinh Planck của Cơ quan Vũ trụ Châu Âu lập bản đồ những chênh lệch nhiệt độ nhỏ bé của nó trên bầu trời. Mẫu hình của chúng phụ thuộc vào lượng vật chất thông thường và vật chất tối hiện diện để kéo vũ trụ trẻ [planck].
+
+Phân tích kết hợp của nhóm Planck cho mật độ vật chất tối là 0,120 và mật độ vật chất thông thường là 0,0224, theo các đơn vị các nhà vũ trụ học dùng cho những đại lượng này. Vật chất tối do đó nặng hơn vật chất thông thường hơn năm lần [planck]. Theo số tròn, NASA đặt vật chất thông thường ở khoảng 5 phần trăm của vũ trụ, vật chất tối khoảng 27 phần trăm và năng lượng tối, một bí ẩn riêng liên quan đến sự giãn nở đang tăng tốc, ở khoảng 68 phần trăm [nasa].
+
+Sự nhất quán này quan trọng. Sự quay của thiên hà, các vụ va chạm cụm và vũ trụ sơ khai được đo bằng các thiết bị khác nhau và các giả định khác nhau, nhưng chúng chỉ tới một khối lượng còn thiếu tương tự.
+
+## Lực hấp dẫn có thể là sai lầm không?
+
+Lựa chọn thay thế nổi tiếng nhất là Động lực học Newton sửa đổi, hay MOND, do Mordehai Milgrom đề xuất năm 1983. Nó nói rằng dưới một gia tốc rất nhỏ, khoảng 1,2 × 10^-8 centimét trên giây bình phương, lực hấp dẫn trở nên mạnh hơn định luật Newton dự đoán. Chỉ với một thay đổi đó, các đường cong quay phẳng của thiên hà xoắn ốc xuất hiện tự nhiên, không cần quầng tối [mond].
+
+Sức mạnh của MOND là nó dự đoán các mẫu hình chặt chẽ trong sự quay của thiên hà chỉ từ vật chất nhìn thấy. Điểm yếu của nó là phạm vi. Nó gặp khó khăn, nếu không thêm một ít khối lượng không nhìn thấy vào dù sao đi nữa, với các cụm thiên hà, với độ lệch của Bullet Cluster, và với mẫu hình của bức xạ nền vi sóng vũ trụ. Hầu hết các nhà vũ trụ học vì vậy giữ vật chất tối và coi MOND là một manh mối mà mọi lý thuyết cuối cùng phải giải thích, không phải đáp án đã ngã ngũ.
+
+## Hạt chưa bị bắt gặp
+
+Nếu vật chất tối là một hạt, nó tương tác với vật chất thông thường cực kỳ yếu. Thí nghiệm LUX-ZEPLIN, sâu dưới lòng đất, theo dõi xenon lỏng để tìm những giật lùi hiếm hoi mà một hạt vật chất tối đi qua có thể gây ra. Trong 280 ngày hoạt động, mức phơi nhiễm 4,2 tấn-năm, nó không tìm thấy phần dư nào trên nền dự kiến [lz].
+
+Kết quả trống đó vẫn là thông tin. Nó loại trừ một khoảng của các ứng viên được ưa chuộng nhất, gọi là WIMPs, đối với khối lượng từ 9 GeV/c^2 trở lên, xuống tới cường độ tương tác 2,2 × 10^-48 centimét vuông ở khối lượng 40 GeV/c^2 [lz]. Các ứng viên khác, như axion hay lỗ đen nguyên thủy, được tìm kiếm bằng những cách khác. Chưa ứng viên nào được xác nhận.
+
+Vậy đáp án trung thực có hai phần. Việc một thứ không nhìn thấy đang kéo các thiên hà, các cụm và vũ trụ sơ khai được hỗ trợ mạnh mẽ. Thứ đó là gì vẫn còn bỏ ngỏ. Vật chất tối hoặc là một phần mới của tự nhiên đang chờ được xác định, hoặc là dấu hiệu cho thấy lực hấp dẫn có một quy tắc sâu hơn mà chúng ta chưa viết đúng. Đáp án nào cũng sẽ thay đổi vật lý, đó là lý do cuộc tìm kiếm tiếp tục trong các kính thiên văn, trong các máy dò dưới lòng đất và trong chính toán học của lực hấp dẫn.

@@ -1,0 +1,62 @@
+# fae480bfb7
+T Mi a sötét anyag, és lehet-e hiba az elméletben?
+D A galaxisok túl gyorsan forognak, a fény olyan tömeg körül hajlik el, amelyet nem látunk, és a korai világegyetem ugyanazzal a hiányzó összetevővel illeszkedik. Hogy miből áll, még mindig ismeretlen.
+S A sötét anyag annak a tömegnek a neve, amelyet a gravitációjáról ismerünk, nem a kibocsátott fényéről.
+S A galaxishalmazok és a spirálgalaxisok úgy mozognak, mintha sokkal több tömeget tartalmaznának, mint a csillagaik és a gázuk.
+S A halmazok egy ütköző párjában a tömeg nagy része elkülönül a közönséges anyag nagy részétől.
+S A korai világegyetem mérései körülbelül ötször annyi sötét anyagot adnak, mint közönséges anyagot.
+S Egyetlen kísérlet sem azonosította még a részecskét, ha részecske. A gravitáció törvényének megváltoztatása kisebbségi alternatíva marad.
+K A spirálgalaxisok külső részei nem lassulnak le úgy, ahogyan azt a látható tömeg önmagában előre jelzi.
+K A gravitációs lencsézés feltérképezheti a tömeget ott, ahol kevés közönséges anyag látható.
+K A kozmikus mikrohullámú háttérsugárzás olyan világegyetemmel illeszkedik, amelyben sokkal több sötét anyag van, mint közönséges anyag.
+U Miből áll a sötét anyag, és egyféle részecske-e vagy több.
+U Milyen erősen hat kölcsön a közönséges anyaggal a gravitáción túl.
+U Hogy egy mélyebb gravitációs elmélet egy nap felváltja-e az elképzelés egy részét.
+===
+Nézz egy spirálgalaxisra, és add össze a csillagait és a gázát. Aztán figyeld, milyen gyorsan forognak a külső részei. A két válasz nem egyezik. A galaxis úgy viselkedik, mintha tömegének nagy része valahol máshol lenne, olyan formában, amely nem bocsát ki általunk észlelhető fényt. A csillagászok ezt a hiányzó tömeget sötét anyagnak nevezik [nasa].
+
+A név egy probléma címkéje, még nem egy ismert anyag neve. Lehet egy részecske, amelyet soha nem fogtak el laboratóriumban. Lehet több dolog. A kutatók kisebb száma azt állítja, hogy maga a gravitáció törvénye viselkedik másként galaktikus léptékben. A bizonyítékoknak kell dönteniük e értelmezések között, és azok nagyon különböző helyekről származnak.
+
+## Egy halmaz, amelynek szét kellene repülnie
+
+Az első világos utalás 1933-ban érkezett. Fritz Zwicky a Coma-halmazt, a galaxisok sűrű tömegét tanulmányozta, és tagjainak sebességét összehasonlította a fényük által sugallt tömeggel. A sebességkülönbségek legalább 1,500–2,000 kilométer per másodperc voltak [zwicky]. Ha a látható anyag lett volna az összes létező tömeg, a halmaz nem maradt volna sokáig együtt. Zwicky a láthatatlan összetevőt dunkle Materie-nak, sötét anyagnak nevezte.
+
+Számai durvák voltak. A kor távolságskálája hibás volt, kevés galaxis sebessége volt ismert, és egy halmaz közönséges anyagának nagy része egyáltalán nem csillagokban van. Ez a galaxisok közötti forró gáz, amelyet később röntgentávcsövekkel találtak meg. Az 1933-as eredmény tehát utalás volt, nem bizonyíték. De a probléma nem tűnt el, amikor a mérések javultak. A halmazok még mindig sokkal több gravitáló tömeget tartalmaznak, mint amennyit csillagaik és gázuk szolgáltatni tud.
+
+## Galaxisok, amelyek nem hajlandók lelassulni
+
+A Naprendszerben a Naptól távolabbi bolygók lassabban mozognak, mert a tömeg nagy része a Napban összpontosul. Azt várták, hogy egy spirálgalaxis fényes korongján túl hasonlóan viselkedik: minél távolabb van egy csillag vagy gázfelhő, annál lassabban kell keringenie.
+
+Vera Rubin, Kent Ford és Norbert Thonnard 21 nagyon különböző méretű spirálgalaxist mért meg, és az eredményt 1980-ban tette közzé. Rotációs görbéik, a keringési sebességnek a középponttól mért távolság függvényében ábrázolt grafikonjai, nem estek a külső tartományokban. A legtöbb még lassan emelkedett a legtávolabbi mért ponton. A szerzők arra következtettek, hogy mintájukban minden fényességű galaxisnak jelentős tömeggel kell rendelkeznie a látható képen túl [rubin].
+
+Ez a galaktikus bizonyíték szíve. Vagy minden spirálgalaxis láthatatlan tömeg nagy halójában ül, vagy a gravitáció nem gyengül a távolsággal pontosan úgy, ahogyan a standard elmélet mondja ezeknél a nagyon alacsony gyorsulásoknál. A rotációs görbék önmagukban nem tudják teljesen szétválasztani ezt a két magyarázatot. Más megfigyelések igen.
+
+## Tömeg elkülönítve az anyagtól
+
+2006-ban Douglas Clowe és kollégái két galaxishalmazt tanulmányoztak, amelyek összeütköztek és áthaladtak egymáson, egy Lövedék-halmaznak becézett rendszert. Egy ilyen ütközésben a galaxisok nagyrészt elhaladnak egymás mellett, míg a forró gáz, amely a közönséges anyag nagy részét tartalmazza, összeütközik, felmelegszik és lelassul. A csapat a teljes tömeget gravitációs lencsézéssel, a távolabbi galaxisok fényének elhajlásával térképezte fel [clowe].
+
+A tömegtérkép nem követte a forró gázt. A galaxisokat követte, 8 szigma jelentőséggel eltolódva a közönséges anyag fő koncentrációjától, olyan szinten, amelynél a véletlen egybeesés rendkívül valószínűtlen. A szerzők azzal érveltek, hogy a gravitáció törvényének megváltoztatása önmagában nem magyarázhatta az eltolódást, mert a gravitáció ott összpontosult, ahol a közönséges anyag nagy része nem volt [clowe].
+
+Ez nem tárja fel, mi a sötét anyag. Azt mutatja, hogy ebben a rendszerben a tömeg nagy része különálló anyagként viselkedik, amely áthaladt az ütközésen, nem pedig a látható gáz vonzásának kis korrekciójaként.
+
+## A korai világegyetem ugyanazt a számadást őrzi
+
+A bizonyítékok negyedik vonala a kozmikus mikrohullámú háttérsugárzásból származik, abból a halvány fényből, amely akkor szabadult fel, amikor a korai világegyetem átlátszóvá vált. Az Európai Űrügynökség Planck műholdja feltérképezte apró hőmérséklet-különbségeit az égen. Mintázatuk attól függ, mennyi közönséges anyag és mennyi sötét anyag volt jelen, hogy húzza a fiatal világegyetemet [planck].
+
+A Planck-csapat közös elemzése 0.120 sötétanyag-sűrűséget és 0.0224 közönségesanyag-sűrűséget adott, azokban az egységekben, amelyeket a kozmológusok használnak e mennyiségekre. A sötét anyag ezért több mint ötszörösen felülmúlja súlyban a közönséges anyagot [planck]. Kerek számokban a NASA a közönséges anyagot a világegyetem körülbelül 5 százalékára, a sötét anyagot körülbelül 27 százalékára, a sötét energiát, a gyorsuló táguláshoz kapcsolódó külön rejtélyt pedig körülbelül 68 százalékára teszi [nasa].
+
+Az egyezés számít. A galaxisok forgását, a halmazütközéseket és a korai világegyetemet különböző műszerekkel és különböző feltevésekkel mérik, mégis hasonló hiányzó tömegre mutatnak.
+
+## Lehet-e a gravitáció a hiba?
+
+A legismertebb alternatíva a módosított newtoni dinamika, vagyis a MOND, amelyet Mordehai Milgrom javasolt 1983-ban. Azt mondja, hogy egy nagyon kicsi gyorsulás, körülbelül 1.2 × 10^-8 centiméter per másodperc a négyzeten alatt a gravitáció erősebbé válik, mint amit Newton törvénye előre jelez. Ezzel az egy változtatással a spirálgalaxisok lapos rotációs görbéi természetesen következnek, sötét haló nélkül [mond].
+
+A MOND erőssége, hogy szoros mintázatokat jósolt meg a galaxisok forgásában egyedül a látható anyagból. Gyengesége az elérése. Nehézsége van, anélkül hogy mégis hozzáadna valamennyi láthatatlan tömeget, a galaxishalmazokkal, a Lövedék-halmaz eltolódásával és a kozmikus mikrohullámú háttérsugárzás mintázatával. A legtöbb kozmológus ezért megtartja a sötét anyagot, és a MOND-ot olyan nyomként kezeli, amelyet minden végső elméletnek meg kell magyaráznia, nem pedig eldöntött válaszként.
+
+## A részecske, amelyet nem fogtak el
+
+Ha a sötét anyag részecske, rendkívül gyengén hat kölcsön a közönséges anyaggal. A LUX-ZEPLIN kísérlet, mélyen a föld alatt, folyékony xenont figyelt ritka visszalökődésekért, amelyeket egy elhaladó sötétanyag-részecske okozhatna. 280 élő nap alatt, 4.2 tonna-év expozícióval, nem talált többletet a várt háttér felett [lz].
+
+Ez a nulla eredmény mégis információ. Kizárja a leginkább kedvelt jelöltek, a WIMPs egy tartományát, 9 GeV/c^2 és afeletti tömegekre, egészen 2.2 × 10^-48 négyzetcentiméter kölcsönhatási erősségig 40 GeV/c^2 tömegnél [lz]. Más jelölteket, például axionokat vagy ősi fekete lyukakat, más módokon keresnek. Egyiket sem erősítették meg.
+
+A becsületes válasz tehát két részből áll. Hogy valami láthatatlan húzza a galaxisokat, a halmazokat és a korai világegyetemet, erősen alátámasztott. Hogy mi ez a valami, nyitott marad. A sötét anyag vagy a természet új része, amely azonosításra vár, vagy annak jele, hogy a gravitációnak mélyebb szabálya van, amelyet még nem írtunk le helyesen. Bármelyik válasz megváltoztatná a fizikát, ezért folytatódik a keresés távcsövekben, föld alatti detektorokban és magának a gravitációnak a matematikájában.

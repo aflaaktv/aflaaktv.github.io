@@ -1,0 +1,62 @@
+# fae480bfb7
+T Karanlık madde nedir ve teorideki bir hata olabilir mi?
+D Galaksiler çok hızlı dönüyor, ışık göremediğimiz kütlenin çevresinde bükülüyor ve erken evren aynı eksik bileşene uyuyor. Neyden oluştuğu hâlâ bilinmiyor.
+S Karanlık madde, yaydığı ışıktan değil, kütleçekiminden bilinen kütlenin adıdır.
+S Galaksi kümeleri ve sarmal galaksiler, yıldızlarından ve gazlarından çok daha fazla kütle içeriyorlarmış gibi hareket eder.
+S Çarpışan bir küme çiftinde kütlenin çoğu, sıradan maddenin çoğundan ayrılmıştır.
+S Erken evren ölçümleri, sıradan maddeden yaklaşık beş kat fazla karanlık madde verir.
+S Hiçbir deney parçacığı henüz tanımlamadı, eğer parçacıksa. Kütleçekim yasasını değiştirmek azınlığın alternatifi olarak kalıyor.
+K Sarmal galaksilerin dış kısımları, görünür kütlenin tek başına öngördüğü gibi yavaşlamaz.
+K Kütleçekimsel merceklenme, az sıradan maddenin görüldüğü yerde kütleyi haritalayabilir.
+K Kozmik mikrodalga arka planı, sıradan maddeden çok daha fazla karanlık madde içeren bir evrene uyar.
+U Karanlık maddenin neyden oluştuğu ve tek tür parçacık mı yoksa birkaç tür mü olduğu.
+U Kütleçekimin ötesinde sıradan maddeyle ne kadar güçlü etkileştiği.
+U Daha derin bir kütleçekim teorisinin bir gün fikrin bir kısmının yerini alıp almayacağı.
+===
+Bir sarmal galaksiye bakın ve yıldızlarıyla gazını toplayın. Sonra dış kısımlarının ne kadar hızlı döndüğünü izleyin. İki cevap uyuşmaz. Galaksi, kütlesinin çoğu başka bir yerdeymiş gibi davranır, tespit edebileceğimiz ışık yaymayan bir biçimde. Gökbilimciler bu eksik kütleye karanlık madde der [nasa].
+
+Ad, bir sorunun etiketidir, henüz bilinen bir maddenin adı değildir. Laboratuvarda hiç yakalanmamış bir parçacık olabilir. Birkaç şey olabilir. Daha az sayıda araştırmacı, kütleçekim yasasının kendisinin galaksi ölçeklerinde farklı davrandığını savunur. Kanıtların bu yorumlar arasında karar vermesi gerekir ve kanıtlar çok farklı yerlerden gelir.
+
+## Dağılması gereken bir küme
+
+İlk açık ipucu 1933 yılında geldi. Fritz Zwicky, yoğun bir galaksi kalabalığı olan Coma kümesini inceledi ve üyelerinin hızlarını ışıklarının ima ettiği kütleyle karşılaştırdı. Hız farkları en az saniyede 1,500 ila 2,000 kilometreydi [zwicky]. Görünür madde var olan bütün kütle olsaydı, küme uzun süre bir arada kalmazdı. Zwicky görünmeyen bileşene dunkle Materie, karanlık madde dedi.
+
+Sayıları kabaydı. Dönemin uzaklık ölçeği yanlıştı, az sayıda galaksinin hızı biliniyordu ve bir kümedeki sıradan maddenin çoğu hiç yıldızlarda değildir. Galaksiler arasındaki sıcak gazdır, daha sonra X-ışını teleskoplarıyla bulunmuştur. Dolayısıyla 1933 sonucu bir ipucuydu, kanıt değildi. Ama ölçümler iyileştiğinde sorun ortadan kalkmadı. Kümeler hâlâ yıldızlarının ve gazlarının sağlayabileceğinden çok daha fazla kütleçekimsel kütle içerir.
+
+## Yavaşlamayı reddeden galaksiler
+
+Güneş Sistemi'nde Güneş'ten daha uzaktaki gezegenler daha yavaş hareket eder, çünkü kütlenin çoğu Güneş'te yoğunlaşmıştır. Bir sarmal galaksinin parlak diskinin ötesinde benzer şekilde davranması bekleniyordu: bir yıldız veya gaz bulutu ne kadar uzaktaysa, o kadar yavaş yörüngede dönmeliydi.
+
+Vera Rubin, Kent Ford ve Norbert Thonnard çok farklı büyüklüklerde 21 sarmal galaksiyi ölçtü ve sonucu 1980 yılında yayımladı. Dönme eğrileri, yörünge hızının merkezden uzaklığa karşı grafikleri, dış bölgelerde düşmedi. Çoğu en uzak ölçülen noktada hâlâ yavaşça yükseliyordu. Yazarlar, örneklemlerindeki her parlaklıktan galaksilerin görünür görüntünün ötesinde önemli kütleye sahip olması gerektiği sonucuna vardı [rubin].
+
+Galaksi kanıtlarının kalbi budur. Ya her sarmal galaksi görünmez kütleden büyük bir halenin içinde oturur ya da kütleçekim bu çok düşük ivmelerde standart teorinin söylediği gibi uzaklıkla tam olarak zayıflamaz. Dönme eğrileri tek başına bu iki açıklamayı tam olarak ayıramaz. Başka gözlemler ayırabilir.
+
+## Maddeden ayrılmış kütle
+
+2006 yılında Douglas Clowe ve meslektaşları, çarpışmış ve birbirinin içinden geçmiş iki galaksi kümesini, Mermi Kümesi lakaplı bir sistemi inceledi. Böyle bir çarpışmada galaksiler çoğunlukla birbirinin yanından geçer, sıradan maddenin çoğunu içeren sıcak gaz ise çarpışır, ısınır ve yavaşlar. Ekip toplam kütleyi kütleçekimsel merceklenmeyle, daha uzak galaksilerden gelen ışığın bükülmesiyle haritaladı [clowe].
+
+Kütle haritası sıcak gazı izlemedi. Galaksileri izledi, sıradan maddenin ana yoğunlaşmasından 8 sigma anlamlılığıyla kaymış olarak; bu, rastlantısal bir hizalanmanın son derece olasılık dışı olduğu bir düzeydir. Yazarlar, kütleçekim yasasını tek başına değiştirmenin kaymayı açıklayamayacağını savundu, çünkü kütleçekim sıradan maddenin çoğunun olmadığı yerde merkezlenmişti [clowe].
+
+Bu, karanlık maddenin ne olduğunu ortaya çıkarmaz. Bu sistemde kütlenin çoğunun, görünür gazın çekiminin küçük bir düzeltmesi gibi değil, çarpışmanın içinden geçmiş ayrı bir madde gibi davrandığını gösterir.
+
+## Erken evren aynı hesabı tutar
+
+Dördüncü kanıt çizgisi, erken evren saydamlaştığında salınan soluk ışık olan kozmik mikrodalga arka planından gelir. Avrupa Uzay Ajansı'nın Planck uydusu, gökyüzündeki küçük sıcaklık farklarını haritaladı. Desenleri, genç evreni çekmek için ne kadar sıradan madde ve ne kadar karanlık madde bulunduğuna bağlıdır [planck].
+
+Planck ekibinin birleşik analizi, kozmologların bu nicelikler için kullandığı birimlerle 0.120 karanlık madde yoğunluğu ve 0.0224 sıradan madde yoğunluğu verdi. Dolayısıyla karanlık madde sıradan maddeden beşe birden fazla ağır basar [planck]. Yuvarlak sayılarla NASA sıradan maddeyi evrenin yaklaşık yüzde 5'i, karanlık maddeyi yaklaşık yüzde 27'si ve hızlanan genişlemeyle bağlantılı ayrı bir gizem olan karanlık enerjiyi yaklaşık yüzde 68'i olarak koyar [nasa].
+
+Uyum önemlidir. Galaksi dönmesi, küme çarpışmaları ve erken evren farklı aletlerle ve farklı varsayımlarla ölçülür, yine de benzer bir eksik kütleye işaret eder.
+
+## Kütleçekim hata olabilir mi?
+
+En iyi bilinen alternatif, 1983 yılında Mordehai Milgrom tarafından önerilen Değiştirilmiş Newton Dinamiği, yani MOND'dur. Çok küçük bir ivmenin, saniye karede yaklaşık 1.2 × 10^-8 santimetrenin altında kütleçekimin Newton yasasının öngördüğünden daha güçlü hale geldiğini söyler. Bu tek değişiklikle sarmal galaksilerin düz dönme eğrileri, karanlık bir hale olmadan doğal olarak izler [mond].
+
+MOND'un gücü, yalnızca görünür maddeden galaksi dönmesinde sıkı desenler öngörmüş olmasıdır. Zayıflığı erişimidir. Yine de bir miktar görünmez kütle eklemeden galaksi kümeleriyle, Mermi Kümesi kaymasıyla ve kozmik mikrodalga arka planının deseniyle zorluk yaşar. Bu nedenle kozmologların çoğu karanlık maddeyi korur ve MOND'u yerleşmiş cevap olarak değil, her nihai teorinin açıklaması gereken bir ipucu olarak ele alır.
+
+## Yakalanmamış parçacık
+
+Karanlık madde bir parçacıksa, sıradan maddeyle son derece zayıf etkileşir. LUX-ZEPLIN deneyi, yerin derin altında, geçen bir karanlık madde parçacığının neden olabileceği nadir geri tepmeler için sıvı ksenonu izledi. 280 canlı günde, 4.2 ton-yıl maruziyette, beklenen arka planın üzerinde fazlalık bulmadı [lz].
+
+Bu sıfır sonucu yine de bilgidir. WIMPs denilen en gözde adayların bir aralığını, 9 GeV/c^2 ve üzeri kütleler için, 40 GeV/c^2 kütlede 2.2 × 10^-48 santimetre kare etkileşim gücüne kadar dışlar [lz]. Aksiyonlar veya ilksel kara delikler gibi başka adaylar başka yollarla aranır. Hiçbiri doğrulanmamıştır.
+
+Dolayısıyla dürüst cevabın iki kısmı vardır. Görünmez bir şeyin galaksileri, kümeleri ve erken evreni çektiği güçlü biçimde desteklenir. O şeyin ne olduğu açık kalır. Karanlık madde ya tanımlanmayı bekleyen yeni bir doğa parçasıdır ya da kütleçekimin henüz doğru yazmadığımız daha derin bir kuralı olduğunun işaretidir. İki cevap da fiziği değiştirirdi; bu yüzden arama teleskoplarda, yeraltı dedektörlerinde ve kütleçekimin kendisinin matematiğinde sürer.

@@ -1,0 +1,62 @@
+# fae480bfb7
+T Hvað er hulduefni og gæti það verið mistök í kenningunni?
+D Vetrarbrautir snúast of hratt, ljós beygist um massa sem við getum ekki séð og snemma alheimurinn passar við sama vantandi efnisþáttinn. Úr hverju það er gert er enn óþekkt.
+S Hulduefni er heiti yfir massa sem þekktur er af þyngdarafli sínu, ekki af ljósi sem hann gefur frá sér.
+S Vetrarbrautaþyrpingar og þyrilvetrarbrautir hreyfast eins og þær innihaldi miklu meiri massa en stjörnur þeirra og gas.
+S Í einu pari þyrpinga sem rekast á er mestur hluti massans aðskilinn frá mestum hluta venjulegs efnis.
+S Mælingar á snemma alheiminum gefa um fimm sinnum meira hulduefni en venjulegt efni.
+S Engin tilraun hefur enn greint ögnina, ef hún er ögn. Að breyta þyngdarlögmálinu er áfram minnihluta valkostur.
+K Ytri hlutar þyrilvetrarbrauta hægja ekki á sér eins og sýnilegi massinn einn spáir fyrir um.
+K Þyngdarlinsur geta kortlagt massa þar sem lítið venjulegt efni sést.
+K Örbylgjukliðurinn passar við alheim með miklu meira hulduefni en venjulegu efni.
+U Úr hverju hulduefni er gert og hvort það er ein tegund agna eða nokkrar.
+U Hversu sterklega það víxlverkar við venjulegt efni, umfram þyngdarafl.
+U Hvort dýpri kenning um þyngdarafl muni einn daginn leysa hluta hugmyndarinnar af hólmi.
+===
+Horfið á þyrilvetrarbraut og leggið saman stjörnur hennar og gas. Fylgist síðan með hversu hratt ytri hlutar hennar snúast. Svörin tvö stemma ekki. Vetrarbrautin hegðar sér eins og mestur hluti massa hennar sé annars staðar, í formi sem gefur frá sér ekkert ljós sem við getum greint. Stjörnufræðingar kalla þennan vantandi massa hulduefni [nasa].
+
+Heitið er merki á vandamál, ekki enn heiti þekkts efnis. Það gæti verið ögn sem aldrei hefur náðst á rannsóknarstofu. Það gæti verið nokkrir hlutir. Minni fjöldi vísindamanna heldur því fram að þyngdarlögmálið sjálft hegði sér öðruvísi á vetrarbrautarkvarða. Sönnunargögnin verða að skera úr um þessar túlkunir og þau koma frá mjög ólíkum stöðum.
+
+## Þyrping sem ætti að rifna í sundur
+
+Fyrsta skýra vísbendingin kom árið 1933. Fritz Zwicky rannsakaði Coma-þyrpinguna, þéttan hóp vetrarbrauta, og bar hraða meðlima hennar saman við massann sem ljós þeirra benti til. Hraðamunurinn var að minnsta kosti 1,500 til 2,000 kílómetrar á sekúndu [zwicky]. Ef sýnilega efnið væri allur massinn sem til var myndi þyrpingin ekki haldast saman lengi. Zwicky kallaði óséða þáttinn dunkle Materie, hulduefni.
+
+Tölur hans voru grófar. Fjarlægðarkvarði þess tíma var rangur, hraði fárra vetrarbrauta var þekktur og mestur hluti venjulegs efnis í þyrpingu er alls ekki í stjörnum. Það er heitt gas á milli vetrarbrautanna, fundið síðar með röntgengeislasjónaukum. Niðurstaðan frá 1933 var því vísbending, ekki sönnun. En vandamálið hvarf ekki þegar mælingarnar bötnuðu. Þyrpingar innihalda enn miklu meiri þyngdarmassa en stjörnur þeirra og gas geta lagt til.
+
+## Vetrarbrautir sem neita að hægja á sér
+
+Í sólkerfinu hreyfast reikistjörnur fjær sólinni hægar, vegna þess að mestur hluti massans er einbeittur í sólinni. Búist var við að þyrilvetrarbraut hegðaði sér á svipaðan hátt utan björtu skífunnar: því fjær sem stjarna eða gas ský væri, því hægar ætti það að snúast á braut.
+
+Vera Rubin, Kent Ford og Norbert Thonnard mældu 21 þyrilvetrarbraut af mjög ólíkum stærðum og birtu niðurstöðuna árið 1980. Snúningsferlar þeirra, gröf af brautarhraða á móti fjarlægð frá miðjunni, féllu ekki á ytri svæðunum. Flestir risu enn hægt á fjarlægasta mælda punktinum. Höfundarnir komust að þeirri niðurstöðu að vetrarbrautir af öllum birtustigum í úrtaki þeirra hlytu að hafa umtalsverðan massa utan sýnilegu myndarinnar [rubin].
+
+Þetta er kjarninn í sönnunargögnunum um vetrarbrautir. Annaðhvort situr hver þyrilvetrarbraut inni í stórri hjúp óséðs massa, eða þyngdarafl veikist ekki með fjarlægð alveg eins og staðalkenningin segir við þessar mjög lágu hröðunir. Snúningsferlar einir geta ekki að fullu aðskilið þessar tvær skýringar. Aðrar athuganir geta það.
+
+## Massi aðskilinn frá efni
+
+Árið 2006 rannsökuðu Douglas Clowe og samstarfsmenn tvær vetrarbrautaþyrpingar sem höfðu rekist á og farið í gegnum hvor aðra, kerfi sem fékk viðurnefnið Bullet Cluster. Í slíkum árekstri fara vetrarbrautirnar að mestu fram hjá hver annarri, á meðan heita gasið sem geymir mestan hluta venjulegs efnis rekst á, hitnar og hægir á sér. Teymið kortlagði heildarmassann með þyngdarlinsum, beygju ljóss frá fjarlægari vetrarbrautum [clowe].
+
+Massakortið fylgdi ekki heita gasinu. Það fylgdi vetrarbrautunum, fært frá meginsamþjöppun venjulegs efnis með marktækni upp á 8 sigma, stigi þar sem tilviljunarkennd röðun er afar ólíkleg. Höfundarnir héldu því fram að breyting á þyngdarlögmálinu einu gæti ekki skýrt færsluna, vegna þess að þyngdaraflinu var miðað þar sem mestur hluti venjulegs efnis var ekki [clowe].
+
+Þetta afhjúpar ekki hvað hulduefni er. Það sýnir að í þessu kerfi hegðar mestur hluti massans sér eins og aðskilið efni sem fór í gegnum áreksturinn, frekar en eins og lítil leiðrétting á togi sýnilega gassins.
+
+## Snemma alheimurinn heldur sama reikning
+
+Fjórða línan í sönnunargögnum kemur frá örbylgjukliðnum, daufu ljósinu sem losnaði þegar snemma alheimurinn varð gegnsær. Planck-gervihnöttur Geimferðastofnunar Evrópu kortlagði litlu hitamunina á honum um himininn. Mynstur þeirra fer eftir því hversu mikið venjulegt efni og hversu mikið hulduefni var til staðar til að toga í unga alheiminn [planck].
+
+Sameinuð greining Planck-teymisins gaf þéttleika hulduefnis upp á 0.120 og þéttleika venjulegs efnis upp á 0.0224, í einingunum sem heimsfræðingar nota fyrir þessi magn. Hulduefni vegur því þyngra en venjulegt efni um meira en fimm á móti einu [planck]. Í grófum dráttum setur NASA venjulegt efni við um 5 prósent af alheiminum, hulduefni við um 27 prósent og hulduorku, aðskilda ráðgátu tengda hraðari þenslu, við um 68 prósent [nasa].
+
+Samkomulagið skiptir máli. Snúningur vetrarbrauta, árekstrar þyrpinga og snemma alheimurinn eru mæld með ólíkum tækjum og ólíkum forsendum, en benda samt til svipaðs vantandi massa.
+
+## Gætu þyngdaraflið verið mistökin?
+
+Þekktasti valkosturinn er breytt hreyfifræði Newtons, eða MOND, sem Mordehai Milgrom lagði til árið 1983. Hún segir að undir mjög lítilli hröðun, um 1.2 × 10^-8 sentímetrum á sekúndu í öðru veldi, verði þyngdarafl sterkara en lögmál Newtons spáir fyrir um. Með þeirri einu breytingu fylgja flötu snúningsferlar þyrilvetrarbrauta náttúrulega, án hulduhjúps [mond].
+
+Styrkur MOND er að hún spáði fyrir um þétt mynstur í snúningi vetrarbrauta út frá sýnilega efninu einu. Veikleiki hennar er drægni. Hún á í erfiðleikum, án þess að bæta samt við einhverjum óséðum massa, með vetrarbrautaþyrpingar, með færsluna í Bullet Cluster og með mynstur örbylgjukliðsins. Flestir heimsfræðingar halda því í hulduefni og líta á MOND sem vísbendingu sem sérhver endanleg kenning verður að skýra, ekki sem útkljáða svarið.
+
+## Ögnin sem hefur ekki náðst
+
+Ef hulduefni er ögn víxlverkar það afar veikt við venjulegt efni. LUX-ZEPLIN-tilraunin, djúpt neðanjarðar, fylgdist með fljótandi xenoni eftir sjaldgæfum bakslögum sem hulduefnisögn á ferð gæti valdið. Á 280 virkum dögum, útsetningu upp á 4.2 tonn-ár, fann hún ekkert umfram væntan bakgrunn [lz].
+
+Þessi núllniðurstaða er samt upplýsingar. Hún útilokar svið vinsælustu frambjóðendanna, sem kallast WIMP, fyrir massa upp á 9 GeV/c^2 og þar yfir, niður í víxlverkunarstyrk upp á 2.2 × 10^-48 fersentímetra við massa upp á 40 GeV/c^2 [lz]. Aðrir frambjóðendur, svo sem axíónur eða frumstæð svarthol, eru leitaðir á annan hátt. Enginn hefur verið staðfestur.
+
+Heiðarlega svarið hefur því tvo hluta. Að eitthvað óséð togi í vetrarbrautir, þyrpingar og snemma alheiminn er sterklega stutt. Hvað það eitthvað er er áfram opið. Hulduefni er annaðhvort nýr hluti náttúrunnar sem bíður þess að verða greindur, eða merki um að þyngdarafl hafi dýpri reglu sem við höfum enn ekki skrifað rétt. Hvort svarið sem er myndi breyta eðlisfræðinni, og þess vegna heldur leitin áfram í sjónaukum, í neðanjarðarskynjurum og í stærðfræði þyngdaraflsins sjálfs.

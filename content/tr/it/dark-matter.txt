@@ -1,0 +1,62 @@
+# fae480bfb7
+T Che cos'è la materia oscura, e potrebbe essere un errore nella teoria?
+D Le galassie ruotano troppo in fretta, la luce si incurva attorno a massa che non possiamo vedere, e l'universo primordiale si accorda con lo stesso ingrediente mancante. Di che cosa sia fatta è ancora ignoto.
+S La materia oscura è il nome per massa conosciuta dalla sua gravità, non dalla luce che emette.
+S Gli ammassi di galassie e le galassie a spirale si muovono come se contenessero molta più massa delle loro stelle e del loro gas.
+S In una coppia di ammassi in collisione, la maggior parte della massa è separata dalla maggior parte della materia ordinaria.
+S Le misurazioni dell'universo primordiale danno circa cinque volte più materia oscura che materia ordinaria.
+S Nessun esperimento ha ancora identificato la particella, se è una particella. Cambiare la legge di gravità resta un'alternativa di minoranza.
+K Le parti esterne delle galassie a spirale non rallentano come prevede la sola massa visibile.
+K La lente gravitazionale può mappare massa dove si vede poca materia ordinaria.
+K La radiazione cosmica di fondo a microonde si accorda con un universo con molta più materia oscura che materia ordinaria.
+U Di che cosa è fatta la materia oscura, e se è un tipo di particella o diversi.
+U Quanto fortemente interagisce con la materia ordinaria, oltre la gravità.
+U Se una teoria più profonda della gravità un giorno sostituirà parte dell'idea.
+===
+Guardate una galassia a spirale e sommate le sue stelle e il suo gas. Poi osservate quanto in fretta ruotano le sue parti esterne. Le due risposte non concordano. La galassia si comporta come se la maggior parte della sua massa fosse altrove, in una forma che non emette luce che possiamo rilevare. Gli astronomi chiamano quella massa mancante materia oscura [nasa].
+
+Il nome è un'etichetta per un problema, non ancora il nome di una sostanza conosciuta. Potrebbe essere una particella che non è mai stata catturata in un laboratorio. Potrebbe essere diverse cose. Un numero minore di ricercatori sostiene che la legge di gravità stessa si comporti in modo diverso su scale galattiche. Le prove devono decidere tra queste letture, e provengono da luoghi molto diversi.
+
+## Un ammasso che dovrebbe disgregarsi
+
+Il primo indizio chiaro arrivò nel 1933. Fritz Zwicky studiò l'ammasso della Chioma, una densa folla di galassie, e confrontò le velocità dei suoi membri con la massa suggerita dalla loro luce. Le differenze di velocità erano almeno da 1.500 a 2.000 chilometri al secondo [zwicky]. Se la materia visibile fosse stata tutta la massa esistente, l'ammasso non sarebbe rimasto unito a lungo. Zwicky chiamò la componente invisibile dunkle Materie, materia oscura.
+
+I suoi numeri erano approssimativi. La scala delle distanze dell'epoca era sbagliata, si conoscevano poche velocità di galassie, e la maggior parte della materia ordinaria in un ammasso non è affatto nelle stelle. È gas caldo tra le galassie, trovato in seguito con telescopi a raggi X. Quindi il risultato del 1933 fu un indizio, non una prova. Ma il problema non scomparve quando le misurazioni migliorarono. Gli ammassi contengono ancora molta più massa gravitazionale di quanta le loro stelle e il loro gas possano fornire.
+
+## Galassie che si rifiutano di rallentare
+
+Nel Sistema Solare, i pianeti più lontani dal Sole si muovono più lentamente, perché la maggior parte della massa è concentrata nel Sole. Ci si aspettava che una galassia a spirale si comportasse in modo simile oltre il suo disco luminoso: più una stella o una nube di gas è lontana, più lentamente dovrebbe orbitare.
+
+Vera Rubin, Kent Ford e Norbert Thonnard misurarono 21 galassie a spirale di dimensioni molto diverse e pubblicarono il risultato nel 1980. Le loro curve di rotazione, grafici della velocità orbitale rispetto alla distanza dal centro, non scendevano nelle regioni esterne. La maggior parte saliva ancora lentamente nel punto misurato più lontano. Gli autori conclusero che le galassie di ogni luminosità nel loro campione devono avere massa significativa oltre l'immagine visibile [rubin].
+
+Questo è il cuore delle prove galattiche. O ogni galassia a spirale si trova dentro un grande alone di massa invisibile, oppure la gravità non si indebolisce con la distanza esattamente come dice la teoria standard a queste accelerazioni molto basse. Le curve di rotazione da sole non possono separare completamente queste due spiegazioni. Altre osservazioni possono.
+
+## Massa separata dalla materia
+
+Nel 2006, Douglas Clowe e colleghi studiarono due ammassi di galassie che si erano scontrati ed erano passati l'uno attraverso l'altro, un sistema soprannominato Ammasso Proiettile. In una simile collisione, le galassie per lo più si passano accanto, mentre il gas caldo che contiene la maggior parte della materia ordinaria si scontra, si riscalda e rallenta. Il gruppo mappò la massa totale mediante la lente gravitazionale, l'incurvamento della luce di galassie più distanti [clowe].
+
+La mappa della massa non seguiva il gas caldo. Seguiva le galassie, spostata rispetto alla concentrazione principale di materia ordinaria con una significatività di 8 sigma, un livello al quale un allineamento casuale è estremamente improbabile. Gli autori sostennero che cambiare la sola legge di gravità non poteva spiegare lo spostamento, perché la gravità era centrata dove la maggior parte della materia ordinaria non era [clowe].
+
+Questo non rivela che cos'è la materia oscura. Mostra però che, in questo sistema, la maggior parte della massa si comporta come una sostanza separata che è passata attraverso la collisione, piuttosto che come una piccola correzione all'attrazione del gas visibile.
+
+## L'universo primordiale tiene lo stesso conto
+
+Una quarta linea di prove viene dalla radiazione cosmica di fondo a microonde, la debole luce liberata quando l'universo primordiale divenne trasparente. Il satellite Planck dell'Agenzia Spaziale Europea ne mappò le minuscole differenze di temperatura in tutto il cielo. Il loro schema dipende da quanta materia ordinaria e quanta materia oscura erano presenti a tirare il giovane universo [planck].
+
+L'analisi combinata del gruppo Planck diede una densità di materia oscura di 0,120 e una densità di materia ordinaria di 0,0224, nelle unità che i cosmologi usano per queste quantità. La materia oscura supera quindi in peso la materia ordinaria di più di cinque a uno [planck]. In termini approssimativi, la NASA pone la materia ordinaria a circa il 5 per cento dell'universo, la materia oscura a circa il 27 per cento e l'energia oscura, un mistero separato legato all'espansione che accelera, a circa il 68 per cento [nasa].
+
+L'accordo conta. Rotazione galattica, collisioni di ammassi e universo primordiale sono misurati con strumenti diversi e assunzioni diverse, eppure indicano una massa mancante simile.
+
+## Potrebbe essere la gravità l'errore?
+
+L'alternativa più nota è la Dinamica Newtoniana Modificata, o MOND, proposta da Mordehai Milgrom nel 1983. Dice che sotto un'accelerazione molto piccola, circa 1,2 × 10^-8 centimetri al secondo quadrato, la gravità diventa più forte di quanto preveda la legge di Newton. Con quel solo cambiamento, le curve di rotazione piatte delle galassie a spirale seguono naturalmente, senza un alone oscuro [mond].
+
+La forza di MOND è che previde schemi stretti nella rotazione galattica dalla sola materia visibile. La sua debolezza è la portata. Ha difficoltà, senza aggiungere comunque massa invisibile, con gli ammassi di galassie, con lo spostamento dell'Ammasso Proiettile e con lo schema della radiazione cosmica di fondo a microonde. La maggior parte dei cosmologi conserva quindi la materia oscura e tratta MOND come un indizio che ogni teoria finale deve spiegare, non come la risposta stabilita.
+
+## La particella che non è stata catturata
+
+Se la materia oscura è una particella, interagisce con la materia ordinaria in modo estremamente debole. L'esperimento LUX-ZEPLIN, in profondità sottoterra, osservò xeno liquido in cerca di rari rinculi che una particella di materia oscura di passaggio potrebbe causare. In 280 giorni di attività, un'esposizione di 4,2 tonnellate-anno, non trovò alcun eccesso sopra il fondo atteso [lz].
+
+Quel risultato nullo è comunque informazione. Esclude una gamma dei candidati più favoriti, chiamati WIMP, per masse di 9 GeV/c^2 e oltre, fino a una forza di interazione di 2,2 × 10^-48 centimetri quadrati a una massa di 40 GeV/c^2 [lz]. Altri candidati, come gli assioni o i buchi neri primordiali, sono cercati in altri modi. Nessuno è stato confermato.
+
+La risposta onesta ha quindi due parti. Che qualcosa di invisibile tiri galassie, ammassi e universo primordiale è fortemente sostenuto. Che cosa sia quel qualcosa resta aperto. La materia oscura è o una nuova parte della natura in attesa di essere identificata, o il segno che la gravità ha una regola più profonda che non abbiamo ancora scritto correttamente. Entrambe le risposte cambierebbero la fisica, ed è per questo che la ricerca continua nei telescopi, nei rivelatori sotterranei e nella matematica della gravità stessa.

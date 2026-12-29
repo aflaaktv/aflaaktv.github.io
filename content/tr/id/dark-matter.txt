@@ -1,0 +1,62 @@
+# fae480bfb7
+T Apa itu materi gelap, dan mungkinkah ia kesalahan dalam teori?
+D Galaksi berputar terlalu cepat, cahaya membelok di sekitar massa yang tidak dapat kita lihat, dan alam semesta awal cocok dengan bahan yang hilang yang sama. Terbuat dari apa ia masih belum diketahui.
+S Materi gelap adalah nama bagi massa yang dikenal dari gravitasinya, bukan dari cahaya yang dipancarkannya.
+S Gugus galaksi dan galaksi spiral bergerak seolah-olah mengandung massa jauh lebih besar daripada bintang dan gasnya.
+S Dalam sepasang gugus yang bertabrakan, sebagian besar massa terpisah dari sebagian besar materi biasa.
+S Pengukuran alam semesta awal memberikan materi gelap sekitar lima kali materi biasa.
+S Belum ada eksperimen yang mengidentifikasi partikelnya, jika ia memang partikel. Mengubah hukum gravitasi tetap menjadi alternatif minoritas.
+K Bagian luar galaksi spiral tidak melambat seperti yang diramalkan massa tampak saja.
+K Pelensaan gravitasi dapat memetakan massa di tempat yang hanya sedikit materi biasa terlihat.
+K Radiasi latar gelombang mikro kosmik cocok dengan alam semesta yang materi gelapnya jauh lebih banyak daripada materi biasa.
+U Terbuat dari apa materi gelap, dan apakah ia satu jenis partikel atau beberapa jenis.
+U Seberapa kuat ia berinteraksi dengan materi biasa, selain melalui gravitasi.
+U Apakah teori gravitasi yang lebih dalam suatu hari akan menggantikan sebagian gagasan ini.
+===
+Lihatlah sebuah galaksi spiral dan jumlahkan bintang serta gasnya. Lalu perhatikan seberapa cepat bagian luarnya berputar. Kedua jawaban itu tidak cocok. Galaksi berperilaku seolah-olah sebagian besar massanya berada di tempat lain, dalam bentuk yang tidak memancarkan cahaya yang dapat kita deteksi. Para astronom menyebut massa yang hilang itu materi gelap [nasa].
+
+Nama itu adalah label bagi sebuah masalah, belum nama zat yang dikenal. Ia mungkin partikel yang belum pernah tertangkap di laboratorium. Ia mungkin beberapa hal. Sejumlah kecil peneliti berpendapat bahwa hukum gravitasi itu sendiri berperilaku berbeda pada skala galaksi. Bukti harus memutuskan di antara tafsiran-tafsiran itu, dan bukti itu datang dari tempat-tempat yang sangat berbeda.
+
+## Gugus yang seharusnya tercerai-berai
+
+Petunjuk jelas pertama datang pada 1933. Fritz Zwicky mempelajari gugus Coma, kerumunan galaksi yang padat, dan membandingkan kecepatan anggota-anggotanya dengan massa yang ditunjukkan cahayanya. Perbedaan kecepatannya setidaknya 1.500 hingga 2.000 kilometer per detik [zwicky]. Jika materi tampak adalah seluruh massa yang ada, gugus itu tidak akan bertahan lama. Zwicky menyebut komponen yang tak terlihat itu dunkle Materie, materi gelap.
+
+Angka-angkanya kasar. Skala jarak pada masa itu salah, hanya sedikit kecepatan galaksi yang diketahui, dan sebagian besar materi biasa dalam gugus sama sekali tidak berada di bintang. Ia adalah gas panas di antara galaksi-galaksi, yang ditemukan kemudian dengan teleskop sinar-X. Jadi hasil 1933 adalah petunjuk, bukan bukti. Tetapi masalahnya tidak hilang ketika pengukuran membaik. Gugus masih mengandung massa gravitasi jauh lebih besar daripada yang dapat disediakan bintang dan gasnya.
+
+## Galaksi yang menolak melambat
+
+Di Tata Surya, planet yang lebih jauh dari Matahari bergerak lebih lambat, karena sebagian besar massa terkonsentrasi di Matahari. Galaksi spiral diperkirakan berperilaku serupa di luar cakram terangnya: semakin jauh sebuah bintang atau awan gas, semakin lambat ia seharusnya mengorbit.
+
+Vera Rubin, Kent Ford, dan Norbert Thonnard mengukur 21 galaksi spiral yang ukurannya sangat berbeda dan menerbitkan hasilnya pada 1980. Kurva rotasinya, grafik kecepatan orbit terhadap jarak dari pusat, tidak menurun di wilayah luar. Sebagian besar masih naik perlahan pada titik ukur terjauh. Para penulis menyimpulkan bahwa galaksi dengan setiap luminositas dalam sampel mereka pasti memiliki massa yang signifikan di luar citra yang tampak [rubin].
+
+Itulah inti bukti dari galaksi. Entah setiap galaksi spiral berada di dalam halo besar massa tak terlihat, atau gravitasi tidak melemah terhadap jarak persis seperti yang dikatakan teori standar pada percepatan yang sangat rendah ini. Kurva rotasi saja tidak dapat sepenuhnya memisahkan kedua penjelasan itu. Pengamatan lain dapat.
+
+## Massa yang terpisah dari materi
+
+Pada 2006, Douglas Clowe dan rekan-rekannya mempelajari dua gugus galaksi yang telah bertabrakan dan saling menembus, sistem yang dijuluki Bullet Cluster. Dalam tabrakan semacam itu, galaksi-galaksi sebagian besar saling melewati, sedangkan gas panas yang menampung sebagian besar materi biasa bertabrakan, memanas, dan melambat. Tim itu memetakan massa total dengan pelensaan gravitasi, pembelokan cahaya dari galaksi yang lebih jauh [clowe].
+
+Peta massa itu tidak mengikuti gas panas. Ia mengikuti galaksi-galaksi, bergeser dari konsentrasi utama materi biasa dengan signifikansi 8 sigma, tingkat di mana keselarasan kebetulan sangat tidak mungkin. Para penulis berpendapat bahwa mengubah hukum gravitasi saja tidak dapat menjelaskan pergeseran itu, karena gravitasi berpusat di tempat sebagian besar materi biasa tidak berada [clowe].
+
+Ini tidak mengungkapkan apa itu materi gelap. Ini menunjukkan bahwa, dalam sistem ini, sebagian besar massa berperilaku seperti zat terpisah yang menembus tabrakan, bukan seperti koreksi kecil terhadap tarikan gas yang tampak.
+
+## Alam semesta awal menyimpan catatan yang sama
+
+Garis bukti keempat datang dari radiasi latar gelombang mikro kosmik, cahaya redup yang dilepaskan ketika alam semesta awal menjadi transparan. Satelit Planck milik Badan Antariksa Eropa memetakan perbedaan suhu kecilnya di seluruh langit. Polanya bergantung pada berapa banyak materi biasa dan materi gelap yang ada untuk menarik alam semesta muda [planck].
+
+Analisis gabungan tim Planck memberikan kerapatan materi gelap 0,120 dan kerapatan materi biasa 0,0224, dalam satuan yang dipakai kosmolog untuk besaran-besaran ini. Materi gelap karena itu lebih berat daripada materi biasa lebih dari lima banding satu [planck]. Dalam angka bulat, NASA menempatkan materi biasa sekitar 5 persen alam semesta, materi gelap sekitar 27 persen, dan energi gelap, misteri terpisah yang terkait dengan pengembangan yang makin cepat, sekitar 68 persen [nasa].
+
+Kesesuaian itu penting. Rotasi galaksi, tabrakan gugus, dan alam semesta awal diukur dengan instrumen berbeda dan asumsi berbeda, namun menunjuk pada massa hilang yang serupa.
+
+## Mungkinkah gravitasi yang salah?
+
+Alternatif yang paling dikenal adalah Dinamika Newton Termodifikasi, atau MOND, yang diusulkan Mordehai Milgrom pada 1983. Ia mengatakan bahwa di bawah percepatan yang sangat kecil, sekitar 1,2 × 10^-8 sentimeter per detik kuadrat, gravitasi menjadi lebih kuat daripada yang diramalkan hukum Newton. Dengan satu perubahan itu, kurva rotasi datar galaksi spiral mengikuti secara alami, tanpa halo gelap [mond].
+
+Kekuatan MOND adalah ia meramalkan pola-pola ketat dalam rotasi galaksi hanya dari materi tampak. Kelemahannya adalah jangkauan. Ia kesulitan, tanpa menambahkan sejumlah massa tak terlihat juga, dengan gugus galaksi, dengan pergeseran Bullet Cluster, dan dengan pola radiasi latar gelombang mikro kosmik. Karena itu kebanyakan kosmolog mempertahankan materi gelap dan memperlakukan MOND sebagai petunjuk yang harus dijelaskan teori akhir apa pun, bukan sebagai jawaban yang sudah tuntas.
+
+## Partikel yang belum tertangkap
+
+Jika materi gelap adalah partikel, ia berinteraksi dengan materi biasa sangat lemah. Eksperimen LUX-ZEPLIN, jauh di bawah tanah, mengamati xenon cair untuk pantulan langka yang mungkin ditimbulkan partikel materi gelap yang lewat. Dalam 280 hari hidup, paparan 4,2 ton-tahun, ia tidak menemukan kelebihan di atas latar yang diharapkan [lz].
+
+Hasil nol itu tetap merupakan informasi. Ia menyingkirkan rentang kandidat yang paling disukai, yang disebut WIMPs, untuk massa 9 GeV/c^2 ke atas, hingga kekuatan interaksi 2,2 × 10^-48 sentimeter persegi pada massa 40 GeV/c^2 [lz]. Kandidat lain, seperti aksion atau lubang hitam primordial, dicari dengan cara lain. Belum ada yang terkonfirmasi.
+
+Jadi jawaban jujurnya ada dua bagian. Bahwa sesuatu yang tak terlihat menarik galaksi, gugus, dan alam semesta awal didukung kuat. Apa sesuatu itu tetap terbuka. Materi gelap entah bagian baru alam yang menunggu untuk diidentifikasi, atau tanda bahwa gravitasi memiliki aturan lebih dalam yang belum kita tulis dengan benar. Jawaban mana pun akan mengubah fisika, itulah sebabnya pencarian berlanjut di teleskop, di detektor bawah tanah, dan dalam matematika gravitasi itu sendiri.

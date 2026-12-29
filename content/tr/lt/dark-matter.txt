@@ -1,0 +1,62 @@
+# fae480bfb7
+T Kas yra tamsioji medžiaga ir ar ji galėtų būti teorijos klaida?
+D Galaktikos sukasi per greitai, šviesa lenkiasi aplink masę, kurios negalime matyti, o ankstyvoji visata atitinka tą patį trūkstamą ingredientą. Iš ko ji sudaryta, vis dar nežinoma.
+S Tamsioji medžiaga yra masės, žinomos iš jos gravitacijos, o ne iš jos skleidžiamos šviesos, pavadinimas.
+S Galaktikų spiečiai ir spiralinės galaktikos juda taip, tarsi juose būtų daug daugiau masės nei jų žvaigždėse ir dujose.
+S Vienoje susiduriančių spiečių poroje didžioji masės dalis yra atskirta nuo didžiosios įprastos medžiagos dalies.
+S Ankstyvosios visatos matavimai duoda maždaug penkis kartus daugiau tamsiosios medžiagos nei įprastos medžiagos.
+S Joks eksperimentas dar nenustatė dalelės, jei tai dalelė. Gravitacijos dėsnio keitimas išlieka mažumos alternatyva.
+K Išorinės spiralinių galaktikų dalys nelėtėja taip, kaip numato vien matoma masė.
+K Gravitacinis lęšiavimas gali sudaryti masės žemėlapį ten, kur matoma mažai įprastos medžiagos.
+K Kosminis mikrobangų fonas atitinka visatą, kurioje tamsiosios medžiagos yra daug daugiau nei įprastos medžiagos.
+U Iš ko sudaryta tamsioji medžiaga ir ar tai viena dalelių rūšis, ar kelios.
+U Kaip stipriai ji sąveikauja su įprasta medžiaga, be gravitacijos.
+U Ar gilesnė gravitacijos teorija vieną dieną pakeis dalį šios idėjos.
+===
+Pažvelkite į spiralinę galaktiką ir sudėkite jos žvaigždes bei dujas. Tada stebėkite, kaip greitai sukasi jos išorinės dalys. Du atsakymai nesutampa. Galaktika elgiasi taip, tarsi didžioji jos masės dalis būtų kitur, tokia forma, kuri neskleidžia jokios šviesos, kurią galėtume aptikti. Astronomai šią trūkstamą masę vadina tamsiąja medžiaga [nasa].
+
+Pavadinimas yra problemos etiketė, dar ne žinomos medžiagos pavadinimas. Tai gali būti dalelė, kuri niekada nebuvo pagauta laboratorijoje. Tai gali būti keli dalykai. Mažesnis tyrėjų skaičius teigia, kad pats gravitacijos dėsnis galaktiniu mastu elgiasi kitaip. Įrodymai turi nuspręsti tarp šių aiškinimų, o jie ateina iš labai skirtingų vietų.
+
+## Spiečius, kuris turėtų iširti
+
+Pirmoji aiški užuomina atsirado 1933 m. Fritz Zwicky tyrinėjo Coma spiečių, tankų galaktikų būrį, ir palygino jo narių greičius su mase, kurią rodė jų šviesa. Greičių skirtumai buvo bent 1,500–2,000 kilometrų per sekundę [zwicky]. Jei matoma medžiaga būtų visa egzistavusi masė, spiečius ilgai neišsilaikytų. Zwicky nematomą sudedamąją dalį pavadino dunkle Materie, tamsiąja medžiaga.
+
+Jo skaičiai buvo apytikriai. Tuometinė atstumų skalė buvo klaidinga, buvo žinomi nedaugelio galaktikų greičiai, o didžioji įprastos medžiagos dalis spiečiuje visai nėra žvaigždėse. Tai karštos dujos tarp galaktikų, vėliau rastos rentgeno teleskopais. Taigi 1933 m. rezultatas buvo užuomina, o ne įrodymas. Tačiau problema nedingo pagerėjus matavimams. Spiečiuose vis dar yra daug daugiau gravituojančios masės, nei gali suteikti jų žvaigždės ir dujos.
+
+## Galaktikos, atsisakančios lėtėti
+
+Saulės sistemoje toliau nuo Saulės esančios planetos juda lėčiau, nes didžioji masės dalis sutelkta Saulėje. Tikėtasi, kad spiralinė galaktika už savo šviesaus disko elgsis panašiai: kuo toliau žvaigždė ar dujų debesis, tuo lėčiau turėtų skrieti.
+
+Vera Rubin, Kent Ford ir Norbert Thonnard išmatavo 21 labai skirtingo dydžio spiralinę galaktiką ir 1980 m. paskelbė rezultatą. Jų sukimosi kreivės, orbitinio greičio priklausomybės nuo atstumo nuo centro grafikai, išorinėse srityse nekrito. Dauguma tolimiausiame išmatuotame taške vis dar lėtai kilo. Autoriai padarė išvadą, kad jų imties galaktikose, kad ir kokio šviesio jos būtų, už matomo vaizdo turi būti reikšminga masė [rubin].
+
+Tai galaktikų įrodymų šerdis. Arba kiekviena spiralinė galaktika yra dideliame nematomos masės hale, arba gravitacija su atstumu silpnėja ne visai taip, kaip standartinė teorija sako esant šiems labai mažiems pagreičiams. Vien sukimosi kreivės negali visiškai atskirti šių dviejų paaiškinimų. Kiti stebėjimai gali.
+
+## Masė, atskirta nuo medžiagos
+
+2006 m. Douglas Clowe ir kolegos tyrinėjo du galaktikų spiečius, kurie buvo susidūrę ir perėję vienas per kitą, sistemą, pravardžiuojamą Bullet Cluster. Tokiame susidūrime galaktikos daugiausia prasilenkia, o karštos dujos, kuriose yra didžioji įprastos medžiagos dalis, susiduria, įkaista ir sulėtėja. Komanda sudarė bendros masės žemėlapį gravitaciniu lęšiavimu, tolimesnių galaktikų šviesos lenkimu [clowe].
+
+Masės žemėlapis nesekė karštų dujų. Jis sekė galaktikas, pasislinkęs nuo pagrindinės įprastos medžiagos sankaupos 8 sigma reikšmingumu, lygiu, kuriame atsitiktinis išsidėstymas yra itin mažai tikėtinas. Autoriai teigė, kad vien gravitacijos dėsnio keitimas negalėjo paaiškinti poslinkio, nes gravitacija buvo sutelkta ten, kur didžiosios įprastos medžiagos dalies nebuvo [clowe].
+
+Tai neatskleidžia, kas yra tamsioji medžiaga. Tai rodo, kad šioje sistemoje didžioji masės dalis elgiasi kaip atskira medžiaga, perėjusi per susidūrimą, o ne kaip maža matomų dujų traukos pataisa.
+
+## Ankstyvoji visata veda tą pačią apskaitą
+
+Ketvirta įrodymų kryptis ateina iš kosminio mikrobangų fono, silpnos šviesos, išsiskyrusios, kai ankstyvoji visata tapo skaidri. Europos kosmoso agentūros palydovas Planck sudarė jo mažų temperatūros skirtumų žemėlapį visame danguje. Jų raštas priklauso nuo to, kiek įprastos medžiagos ir kiek tamsiosios medžiagos buvo jaunajai visatai traukti [planck].
+
+Planck komandos jungtinė analizė davė tamsiosios medžiagos tankį 0.120 ir įprastos medžiagos tankį 0.0224 vienetais, kuriuos kosmologai naudoja šiems dydžiams. Tamsioji medžiaga todėl nusveria įprastą medžiagą daugiau nei penkiais prieš vieną [planck]. Apvaliais skaičiais NASA įprastą medžiagą vertina maždaug 5 procentais visatos, tamsiąją medžiagą maždaug 27 procentais, o tamsiąją energiją, atskirą mįslę, susijusią su greitėjančiu plėtimusi, maždaug 68 procentais [nasa].
+
+Sutapimas svarbus. Galaktikų sukimasis, spiečių susidūrimai ir ankstyvoji visata matuojami skirtingais instrumentais ir skirtingomis prielaidomis, tačiau vis tiek rodo panašią trūkstamą masę.
+
+## Ar gravitacija galėtų būti klaida?
+
+Geriausiai žinoma alternatyva yra modifikuota Niutono dinamika, arba MOND, kurią 1983 m. pasiūlė Mordehai Milgrom. Ji sako, kad žemiau labai mažo pagreičio, maždaug 1.2 × 10^-8 centimetrų per sekundę kvadratu, gravitacija tampa stipresnė, nei numato Niutono dėsnis. Su tuo vienu pakeitimu plokščios spiralinių galaktikų sukimosi kreivės natūraliai seka be tamsaus halo [mond].
+
+MOND stiprybė yra ta, kad ji numatė glaudžius galaktikų sukimosi raštus vien iš matomos medžiagos. Jos silpnybė yra aprėptis. Jai sunku, vis tiek nepridedant nematomos masės, su galaktikų spiečiais, su Bullet Cluster poslinkiu ir su kosminio mikrobangų fono raštu. Todėl dauguma kosmologų išlaiko tamsiąją medžiagą ir MOND laiko užuomina, kurią bet kuri galutinė teorija turi paaiškinti, o ne išspręstu atsakymu.
+
+## Dalelė, kuri nebuvo pagauta
+
+Jei tamsioji medžiaga yra dalelė, ji su įprasta medžiaga sąveikauja itin silpnai. Eksperimentas LUX-ZEPLIN, giliai po žeme, stebėjo skystą ksenoną ieškodamas retų atatrankų, kurias galėtų sukelti praskrendantis tamsiosios medžiagos dalelė. Per 280 aktyvių dienų, 4.2 tonos-metų ekspoziciją, jis nerado jokio pertekliaus virš laukiamo fono [lz].
+
+Tas nulinis rezultatas vis tiek yra informacija. Jis atmeta dalį labiausiai mėgstamų kandidatų, vadinamų WIMP, masėms nuo 9 GeV/c^2 ir didesnėms, iki sąveikos stiprumo 2.2 × 10^-48 kvadratinių centimetrų esant 40 GeV/c^2 masei [lz]. Kitų kandidatų, pavyzdžiui, aksionų ar pirmykščių juodųjų skylių, ieškoma kitais būdais. Nė vienas nebuvo patvirtintas.
+
+Taigi sąžiningas atsakymas turi dvi dalis. Kad kažkas nematomas traukia galaktikas, spiečius ir ankstyvąją visatą, yra tvirtai pagrįsta. Kas tas kažkas yra, lieka atvira. Tamsioji medžiaga yra arba nauja gamtos dalis, laukianti nustatymo, arba ženklas, kad gravitacija turi gilesnę taisyklę, kurios dar neužrašėme teisingai. Bet kuris atsakymas pakeistų fiziką, todėl paieška tęsiasi teleskopuose, požeminiuose detektoriuose ir pačios gravitacijos matematikoje.

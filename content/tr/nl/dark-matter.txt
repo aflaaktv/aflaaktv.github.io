@@ -1,0 +1,62 @@
+# fae480bfb7
+T Wat is donkere materie, en zou het een fout in de theorie kunnen zijn?
+D Sterrenstelsels draaien te snel, licht buigt om massa die we niet kunnen zien, en het vroege heelal past bij hetzelfde ontbrekende ingrediënt. Waaruit het bestaat, is nog onbekend.
+S Donkere materie is de naam voor massa die bekend is door haar zwaartekracht, niet door licht dat zij uitzendt.
+S Clusters van sterrenstelsels en spiraalstelsels bewegen alsof zij veel meer massa bevatten dan hun sterren en gas.
+S In een botsend paar clusters is het grootste deel van de massa gescheiden van het grootste deel van de gewone materie.
+S Metingen van het vroege heelal geven ongeveer vijf keer zoveel donkere materie als gewone materie.
+S Geen experiment heeft het deeltje nog geïdentificeerd, als het een deeltje is. De zwaartekrachtswet veranderen blijft een alternatief van een minderheid.
+K De buitenste delen van spiraalstelsels vertragen niet zoals de zichtbare massa alleen voorspelt.
+K Gravitatielenzen kunnen massa in kaart brengen waar weinig gewone materie wordt gezien.
+K De kosmische microgolfachtergrond past bij een heelal met veel meer donkere materie dan gewone materie.
+U Waaruit donkere materie bestaat, en of het één soort deeltje is of meerdere.
+U Hoe sterk het wisselwerkt met gewone materie, naast zwaartekracht.
+U Of een diepere theorie van zwaartekracht op een dag een deel van het idee zal vervangen.
+===
+Kijk naar een spiraalstelsel en tel zijn sterren en gas op. Kijk dan hoe snel de buitenste delen draaien. De twee antwoorden komen niet overeen. Het stelsel gedraagt zich alsof het grootste deel van zijn massa ergens anders is, in een vorm die geen licht uitzendt dat we kunnen detecteren. Astronomen noemen die ontbrekende massa donkere materie [nasa].
+
+De naam is een etiket voor een probleem, nog niet de naam van een bekende stof. Het kan een deeltje zijn dat nooit in een laboratorium is gevangen. Het kan meerdere dingen zijn. Een kleiner aantal onderzoekers stelt dat de zwaartekrachtswet zelf zich op galactische schalen anders gedraagt. Het bewijs moet tussen die lezingen beslissen, en het komt van zeer verschillende plaatsen.
+
+## Een cluster die uit elkaar zou moeten vliegen
+
+De eerste duidelijke aanwijzing kwam in 1933. Fritz Zwicky bestudeerde de Coma-cluster, een dichte menigte sterrenstelsels, en vergeleek de snelheden van haar leden met de massa die hun licht suggereerde. De snelheidsverschillen bedroegen minstens 1.500 tot 2.000 kilometer per seconde [zwicky]. Als de zichtbare materie alle massa was die er bestond, zou de cluster niet lang bijeen blijven. Zwicky noemde de onzichtbare component dunkle Materie, donkere materie.
+
+Zijn cijfers waren grof. De afstandsschaal van die tijd was verkeerd, weinig snelheden van sterrenstelsels waren bekend, en het grootste deel van de gewone materie in een cluster zit helemaal niet in sterren. Het is heet gas tussen de sterrenstelsels, later gevonden met röntgentelescopen. Het resultaat van 1933 was dus een aanwijzing, geen bewijs. Maar het probleem verdween niet toen de metingen beter werden. Clusters bevatten nog steeds veel meer graviterende massa dan hun sterren en gas kunnen leveren.
+
+## Sterrenstelsels die weigeren te vertragen
+
+In het zonnestelsel bewegen planeten verder van de zon langzamer, omdat het grootste deel van de massa in de zon is geconcentreerd. Van een spiraalstelsel werd verwacht dat het zich voorbij zijn heldere schijf op vergelijkbare wijze zou gedragen: hoe verder een ster of gaswolk naar buiten is, hoe langzamer zij zou moeten omwentelen.
+
+Vera Rubin, Kent Ford en Norbert Thonnard maten 21 spiraalstelsels van zeer verschillende grootte en publiceerden het resultaat in 1980. Hun rotatiecurven, grafieken van omwentelingssnelheid tegen afstand tot het centrum, daalden niet in de buitenste gebieden. De meeste stegen nog langzaam op het verste gemeten punt. De auteurs concludeerden dat sterrenstelsels van elke lichtsterkte in hun steekproef aanzienlijke massa voorbij het zichtbare beeld moeten hebben [rubin].
+
+Dat is de kern van het bewijs uit sterrenstelsels. Of elk spiraalstelsel zit in een grote halo van onzichtbare massa, of zwaartekracht verzwakt met de afstand niet helemaal zoals de standaardtheorie zegt bij deze zeer lage versnellingen. Rotatiecurven alleen kunnen die twee verklaringen niet volledig scheiden. Andere waarnemingen kunnen dat wel.
+
+## Massa gescheiden van materie
+
+In 2006 bestudeerden Douglas Clowe en collega's twee clusters van sterrenstelsels die waren gebotst en door elkaar heen waren gegaan, een systeem met de bijnaam Bullet Cluster. Bij zo'n botsing passeren de sterrenstelsels elkaar grotendeels, terwijl het hete gas dat het grootste deel van de gewone materie bevat, botst, opwarmt en vertraagt. Het team bracht de totale massa in kaart door gravitatielenzen, de buiging van licht van verder weg gelegen sterrenstelsels [clowe].
+
+De massakaart volgde het hete gas niet. Zij volgde de sterrenstelsels, verschoven ten opzichte van de hoofdconcentratie van gewone materie met een significantie van 8 sigma, een niveau waarop een toevallige uitlijning uiterst onwaarschijnlijk is. De auteurs stelden dat alleen de zwaartekrachtswet veranderen de verschuiving niet kon verklaren, omdat de zwaartekracht gecentreerd was waar het grootste deel van de gewone materie niet was [clowe].
+
+Dit onthult niet wat donkere materie is. Het laat wel zien dat in dit systeem het grootste deel van de massa zich gedraagt als een afzonderlijke stof die door de botsing ging, in plaats van als een kleine correctie op de aantrekking van het zichtbare gas.
+
+## Het vroege heelal houdt dezelfde rekening
+
+Een vierde bewijslijn komt van de kosmische microgolfachtergrond, het zwakke licht dat vrijkwam toen het vroege heelal doorzichtig werd. De Planck-satelliet van het Europees Ruimteagentschap bracht de minuscule temperatuurverschillen ervan over de hemel in kaart. Hun patroon hangt af van hoeveel gewone materie en hoeveel donkere materie aanwezig waren om aan het jonge heelal te trekken [planck].
+
+De gecombineerde analyse van het Planck-team gaf een dichtheid van donkere materie van 0,120 en een dichtheid van gewone materie van 0,0224, in de eenheden die kosmologen voor deze grootheden gebruiken. Donkere materie weegt daarom meer dan vijf tegen één zwaarder dan gewone materie [planck]. In ronde termen zet NASA gewone materie op ongeveer 5 procent van het heelal, donkere materie op ongeveer 27 procent en donkere energie, een afzonderlijk raadsel verbonden met de versnellende uitdijing, op ongeveer 68 procent [nasa].
+
+De overeenstemming doet ertoe. Rotatie van sterrenstelsels, botsingen van clusters en het vroege heelal worden met verschillende instrumenten en verschillende aannames gemeten, en toch wijzen zij naar een vergelijkbare ontbrekende massa.
+
+## Zou zwaartekracht de fout kunnen zijn?
+
+Het bekendste alternatief is Gemodificeerde Newtoniaanse Dynamica, of MOND, voorgesteld door Mordehai Milgrom in 1983. Het zegt dat onder een zeer kleine versnelling, ongeveer 1,2 × 10^-8 centimeter per seconde kwadraat, zwaartekracht sterker wordt dan Newtons wet voorspelt. Met die ene verandering volgen de vlakke rotatiecurven van spiraalstelsels vanzelf, zonder donkere halo [mond].
+
+MONDs kracht is dat het strakke patronen in de rotatie van sterrenstelsels voorspelde uit alleen de zichtbare materie. Zijn zwakte is het bereik. Het heeft moeite, zonder toch wat onzichtbare massa toe te voegen, met clusters van sterrenstelsels, met de verschuiving van de Bullet Cluster en met het patroon van de kosmische microgolfachtergrond. De meeste kosmologen behouden daarom donkere materie en behandelen MOND als een aanwijzing die elke definitieve theorie moet verklaren, niet als het vaststaande antwoord.
+
+## Het deeltje dat niet is gevangen
+
+Als donkere materie een deeltje is, wisselwerkt het uiterst zwak met gewone materie. Het LUX-ZEPLIN-experiment, diep onder de grond, bewaakte vloeibaar xenon op zeldzame terugstoten die een passerend deeltje donkere materie zou kunnen veroorzaken. In 280 livedagen, een blootstelling van 4,2 tonjaar, vond het geen overschot boven de verwachte achtergrond [lz].
+
+Dat nulresultaat is toch informatie. Het sluit een bereik uit van de meest begunstigde kandidaten, WIMP's genoemd, voor massa's van 9 GeV/c^2 en hoger, tot een wisselwerkingssterkte van 2,2 × 10^-48 vierkante centimeter bij een massa van 40 GeV/c^2 [lz]. Andere kandidaten, zoals axionen of primordiale zwarte gaten, worden op andere manieren gezocht. Geen enkele is bevestigd.
+
+Het eerlijke antwoord heeft dus twee delen. Dat iets onzichtbaars aan sterrenstelsels, clusters en het vroege heelal trekt, wordt sterk ondersteund. Wat dat iets is, blijft open. Donkere materie is óf een nieuw deel van de natuur dat wacht om geïdentificeerd te worden, óf het teken dat zwaartekracht een diepere regel heeft die we nog niet correct hebben opgeschreven. Elk antwoord zou de fysica veranderen, en daarom gaat de zoektocht door in telescopen, in ondergrondse detectoren en in de wiskunde van de zwaartekracht zelf.

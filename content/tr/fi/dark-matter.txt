@@ -1,0 +1,62 @@
+# fae480bfb7
+T Mitä pimeä aine on, ja voisiko se olla virhe teoriassa?
+D Galaksit pyörivät liian nopeasti, valo taipuu massan ympärillä, jota emme näe, ja varhainen maailmankaikkeus sopii samaan puuttuvaan ainesosaan. Mistä se koostuu, on yhä tuntematonta.
+S Pimeä aine on nimi massalle, joka tunnetaan sen painovoimasta, ei sen lähettämästä valosta.
+S Galaksijoukot ja kierteisgalaksit liikkuvat ikään kuin niissä olisi paljon enemmän massaa kuin niiden tähdissä ja kaasussa.
+S Yhdessä törmäävässä galaksijoukkojen parissa suurin osa massasta on erillään suurimmasta osasta tavallista ainetta.
+S Varhaisen maailmankaikkeuden mittaukset antavat pimeää ainetta noin viisi kertaa niin paljon kuin tavallista ainetta.
+S Mikään koe ei ole vielä tunnistanut hiukkasta, jos se on hiukkanen. Painovoimalain muuttaminen on edelleen vähemmistön vaihtoehto.
+K Kierteisgalaksien ulko-osat eivät hidastu niin kuin näkyvä massa yksin ennustaa.
+K Gravitaatiolinssi voi kartoittaa massaa siellä, missä tavallista ainetta nähdään vähän.
+K Kosminen mikroaaltotausta sopii maailmankaikkeuteen, jossa pimeää ainetta on paljon enemmän kuin tavallista ainetta.
+U Mistä pimeä aine koostuu ja onko se yhdenlaista hiukkasta vai useaa.
+U Kuinka voimakkaasti se vuorovaikuttaa tavallisen aineen kanssa painovoiman lisäksi.
+U Korvaako syvempi painovoimateoria jonakin päivänä osan ajatuksesta.
+===
+Katso kierteisgalaksia ja laske yhteen sen tähdet ja kaasu. Katso sitten, kuinka nopeasti sen ulko-osat kiertävät. Kaksi vastausta eivät täsmää. Galaksi käyttäytyy ikään kuin suurin osa sen massasta olisi jossakin muualla, muodossa, joka ei lähetä havaitsemaamme valoa. Tähtitieteilijät kutsuvat tuota puuttuvaa massaa pimeäksi aineeksi [nasa].
+
+Nimi on nimike ongelmalle, ei vielä tunnetun aineen nimi. Se voi olla hiukkanen, jota ei ole koskaan saatu kiinni laboratoriossa. Se voi olla useita asioita. Pienempi joukko tutkijoita väittää, että itse painovoimalaki käyttäytyy galaksien mittakaavassa toisin. Näyttöjen on ratkaistava näiden tulkintojen välillä, ja ne tulevat hyvin erilaisista paikoista.
+
+## Joukko, jonka pitäisi hajota
+
+Ensimmäinen selvä vihje tuli vuonna 1933. Fritz Zwicky tutki Coman galaksijoukkoa, tiheää galaksien joukkoa, ja vertasi sen jäsenten nopeuksia niiden valon viittaamaan massaan. Nopeuserot olivat vähintään 1 500–2 000 kilometriä sekunnissa [zwicky]. Jos näkyvä aine olisi kaikki massa, joukko ei pysyisi koossa pitkään. Zwicky kutsui näkymätöntä osaa nimellä dunkle Materie, pimeä aine.
+
+Hänen lukunsa olivat karkeita. Ajan etäisyysasteikko oli väärä, harvojen galaksien nopeudet tunnettiin, eikä suurin osa joukon tavallisesta aineesta ole lainkaan tähdissä. Se on galaksien välistä kuumaa kaasua, joka löydettiin myöhemmin röntgenteleskoopeilla. Vuoden 1933 tulos oli siis vihje, ei todiste. Mutta ongelma ei kadonnut mittausten parantuessa. Joukoissa on yhä paljon enemmän gravitoivaa massaa kuin niiden tähdet ja kaasu voivat tarjota.
+
+## Galaksit, jotka kieltäytyvät hidastumasta
+
+Aurinkokunnassa kauempana Auringosta olevat planeetat liikkuvat hitaammin, koska suurin osa massasta on keskittynyt Aurinkoon. Kierteisgalaksin odotettiin käyttäytyvän samoin kirkkaan kiekkonsa ulkopuolella: mitä kauempana tähti tai kaasupilvi on, sitä hitaammin sen pitäisi kiertää.
+
+Vera Rubin, Kent Ford ja Norbert Thonnard mittasivat 21 hyvin erikokoista kierteisgalaksia ja julkaisivat tuloksen vuonna 1980. Niiden rotaatiokäyrät, kuvaajat kiertoradan nopeudesta etäisyyden funktiona keskuksesta, eivät laskeneet ulkoalueilla. Useimmat nousivat yhä hitaasti kauimmaisessa mitatussa pisteessä. Tekijät päättelivät, että heidän otoksensa kaiken kirkkauden galakseilla täytyy olla merkittävää massaa näkyvän kuvan ulkopuolella [rubin].
+
+Tämä on galaksinäytön ydin. Joko jokainen kierteisgalaksi on suuren näkymättömän massan halon sisällä, tai painovoima ei heikkene etäisyyden mukana aivan niin kuin standarditeoria sanoo näillä hyvin pienillä kiihtyvyyksillä. Rotaatiokäyrät yksin eivät voi täysin erottaa näitä kahta selitystä. Muut havainnot voivat.
+
+## Massa erillään aineesta
+
+Vuonna 2006 Douglas Clowe kollegoineen tutki kahta galaksijoukkoa, jotka olivat törmänneet ja kulkeneet toistensa läpi, järjestelmää, jota kutsutaan Luotijoukoksi. Tällaisessa törmäyksessä galaksit kulkevat enimmäkseen toistensa ohi, kun taas kuuma kaasu, jossa on suurin osa tavallisesta aineesta, törmää, kuumenee ja hidastuu. Ryhmä kartoitti kokonaismassan gravitaatiolinssin avulla, kaukaisempien galaksien valon taipumisen perusteella [clowe].
+
+Massakartta ei seurannut kuumaa kaasua. Se seurasi galakseja ja oli siirtynyt tavallisen aineen pääkeskittymästä 8 sigman merkitsevyydellä, tasolla, jolla sattumanvarainen kohdistuminen on äärimmäisen epätodennäköistä. Tekijät väittivät, ettei pelkkä painovoimalain muuttaminen voinut selittää siirtymää, koska painovoima keskittyi sinne, missä suurin osa tavallisesta aineesta ei ollut [clowe].
+
+Tämä ei paljasta, mitä pimeä aine on. Se osoittaa, että tässä järjestelmässä suurin osa massasta käyttäytyy kuin erillinen aine, joka kulki törmäyksen läpi, eikä kuin pieni korjaus näkyvän kaasun vetoon.
+
+## Varhainen maailmankaikkeus pitää saman tilin
+
+Neljäs näyttölinja tulee kosmisesta mikroaaltotaustasta, himmeästä valosta, joka vapautui varhaisen maailmankaikkeuden muuttuessa läpinäkyväksi. Euroopan avaruusjärjestön Planck-satelliitti kartoitti sen pieniä lämpötilaeroja taivaalla. Niiden kuvio riippuu siitä, kuinka paljon tavallista ainetta ja kuinka paljon pimeää ainetta oli vetämässä nuorta maailmankaikkeutta [planck].
+
+Planck-ryhmän yhdistetty analyysi antoi pimeän aineen tiheydeksi 0,120 ja tavallisen aineen tiheydeksi 0,0224 niissä yksiköissä, joita kosmologit käyttävät näille suureille. Pimeä aine painaa siis enemmän kuin tavallinen aine yli viisi yhteen [planck]. Pyörein luvuin NASA asettaa tavallisen aineen noin 5 prosenttiin maailmankaikkeudesta, pimeän aineen noin 27 prosenttiin ja pimeän energian, laajenemisen kiihtymiseen liittyvän erillisen arvoituksen, noin 68 prosenttiin [nasa].
+
+Yksimielisyydellä on merkitystä. Galaksien pyöriminen, joukkojen törmäykset ja varhainen maailmankaikkeus mitataan eri laitteilla ja eri oletuksilla, mutta silti ne viittaavat samankaltaiseen puuttuvaan massaan.
+
+## Voisiko painovoima olla virhe?
+
+Tunnetuin vaihtoehto on modifioitu newtonilainen dynamiikka eli MOND, jonka Mordehai Milgrom ehdotti vuonna 1983. Sen mukaan hyvin pienen kiihtyvyyden, noin 1,2 × 10^-8 senttimetriä sekunnissa toiseen, alapuolella painovoima tulee vahvemmaksi kuin Newtonin laki ennustaa. Tuolla yhdellä muutoksella kierteisgalaksien tasaiset rotaatiokäyrät seuraavat luonnollisesti ilman pimeää haloa [mond].
+
+MONDin vahvuus on, että se ennusti tiukkoja kuvioita galaksien pyörimisessä pelkän näkyvän aineen perusteella. Sen heikkous on ulottuvuus. Sillä on vaikeuksia, ellei se silti lisää näkymätöntä massaa, galaksijoukkojen, Luotijoukon siirtymän ja kosmisen mikroaaltotaustan kuvion kanssa. Useimmat kosmologit pitävät siksi pimeän aineen ja kohtelevat MONDia vihjeenä, joka jokaisen lopullisen teorian on selitettävä, ei ratkaistuna vastauksena.
+
+## Hiukkanen, jota ei ole saatu kiinni
+
+Jos pimeä aine on hiukkanen, se vuorovaikuttaa tavallisen aineen kanssa äärimmäisen heikosti. Syvällä maan alla LUX-ZEPLIN-koe tarkkaili nestemäistä ksenonia harvinaisten rekyylien varalta, joita ohikulkeva pimeän aineen hiukkanen voisi aiheuttaa. 280 elävässä päivässä, 4,2 tonnivuoden altistuksella, se ei löytänyt ylimäärää odotetun taustan yläpuolella [lz].
+
+Tuo nollatulos on silti tietoa. Se sulkee pois joukon suosituimpia ehdokkaita, joita kutsutaan WIMP-hiukkasiksi, massoille 9 GeV/c^2 ja sitä suuremmille, vuorovaikutusvoimakkuuteen 2,2 × 10^-48 neliösenttimetriä asti massalla 40 GeV/c^2 [lz]. Muita ehdokkaita, kuten aksioneja tai alkuperäisiä mustia aukkoja, etsitään muilla tavoilla. Yhtäkään ei ole vahvistettu.
+
+Rehellisessä vastauksessa on siis kaksi osaa. Sitä, että jokin näkymätön vetää galakseja, joukkoja ja varhaista maailmankaikkeutta, tukee vahva näyttö. Se, mitä tuo jokin on, on yhä avoinna. Pimeä aine on joko uusi osa luontoa, joka odottaa tunnistamista, tai merkki siitä, että painovoimalla on syvempi sääntö, jota emme ole vielä kirjoittaneet oikein. Kumpi tahansa vastaus muuttaisi fysiikkaa, minkä vuoksi etsintä jatkuu teleskoopeissa, maanalaisissa ilmaisimissa ja itse painovoiman matematiikassa.

@@ -1,0 +1,62 @@
+# fae480bfb7
+T Što je tamna tvar i može li biti pogreška u teoriji?
+D Galaksije se vrte prebrzo, svjetlost se savija oko mase koju ne vidimo, a rani svemir odgovara istom nedostajućem sastojku. Od čega je sastavljena, još je nepoznato.
+S Tamna tvar naziv je za masu koja se poznaje po njezinoj gravitaciji, a ne po svjetlosti koju emitira.
+S Skupovi galaksija i spiralne galaksije kreću se kao da sadrže mnogo više mase od svojih zvijezda i plina.
+S U jednom paru skupova u sudaru većina je mase odvojena od većine obične tvari.
+S Mjerenja ranog svemira daju oko pet puta više tamne tvari nego obične tvari.
+S Nijedan pokus još nije identificirao česticu, ako je čestica. Promjena zakona gravitacije ostaje manjinska alternativa.
+K Vanjski dijelovi spiralnih galaksija ne usporavaju kako predviđa sama vidljiva masa.
+K Gravitacijska leća može mapirati masu ondje gdje se vidi malo obične tvari.
+K Kozmičko mikrovalno pozadinsko zračenje odgovara svemiru s mnogo više tamne tvari nego obične tvari.
+U Od čega je tamna tvar sastavljena i je li riječ o jednoj vrsti čestice ili nekoliko njih.
+U Koliko snažno djeluje s običnom tvari, osim gravitacije.
+U Hoće li dublja teorija gravitacije jednog dana zamijeniti dio te ideje.
+===
+Pogledajte spiralnu galaksiju i zbrojite njezine zvijezde i plin. Zatim promatrajte koliko se brzo okreću njezini vanjski dijelovi. Dva se odgovora ne slažu. Galaksija se ponaša kao da je većina njezine mase negdje drugdje, u obliku koji ne emitira svjetlost koju možemo otkriti. Astronomi tu nedostajuću masu nazivaju tamnom tvari [nasa].
+
+Naziv je oznaka za problem, a ne još naziv poznate tvari. Možda je čestica koja nikada nije uhvaćena u laboratoriju. Možda je nekoliko stvari. Manji broj istraživača tvrdi da se sam zakon gravitacije na galaktičkim razmjerima ponaša drukčije. Dokazi moraju odlučiti između tih tumačenja, a dolaze s vrlo različitih mjesta.
+
+## Skup koji bi se trebao raspasti
+
+Prvi jasan nagovještaj stigao je 1933. Fritz Zwicky proučavao je skup Coma, gustu gomilu galaksija, i usporedio brzine njegovih članova s masom koju je nagovještavala njihova svjetlost. Razlike u brzini iznosile su najmanje 1,500 do 2,000 kilometara u sekundi [zwicky]. Da je vidljiva tvar bila sva masa koja postoji, skup se ne bi dugo održao. Zwicky je nevidljivu sastavnicu nazvao dunkle Materie, tamna tvar.
+
+Njegovi su brojevi bili grubi. Ljestvica udaljenosti u to je vrijeme bila pogrešna, poznavalo se malo brzina galaksija, a većina obične tvari u skupu uopće nije u zvijezdama. To je vrući plin između galaksija, pronađen kasnije rendgenskim teleskopima. Rezultat iz 1933. bio je, dakle, nagovještaj, a ne dokaz. No problem nije nestao kada su se mjerenja poboljšala. Skupovi i dalje sadrže mnogo više gravitirajuće mase nego što njihove zvijezde i plin mogu pružiti.
+
+## Galaksije koje odbijaju usporiti
+
+U Sunčevu sustavu planeti dalje od Sunca kreću se sporije jer je većina mase koncentrirana u Suncu. Očekivalo se da će se spiralna galaksija izvan svojega svijetlog diska ponašati na sličan način: što je zvijezda ili oblak plina dalje, to bi sporije trebao kružiti.
+
+Vera Rubin, Kent Ford i Norbert Thonnard izmjerili su 21 spiralnu galaksiju vrlo različitih veličina i objavili rezultat 1980. Njihove rotacijske krivulje, grafikoni brzine kruženja u odnosu na udaljenost od središta, nisu padale u vanjskim područjima. Većina je na najudaljenijoj izmjerenoj točki još polako rasla. Autori su zaključili da galaksije svake luminoznosti u njihovu uzorku moraju imati znatnu masu izvan vidljive slike [rubin].
+
+To je srž dokaza iz galaksija. Ili svaka spiralna galaksija sjedi unutar velikog haloa nevidljive mase, ili gravitacija ne slabi s udaljenošću točno onako kako standardna teorija kaže pri ovim vrlo malim ubrzanjima. Same rotacijske krivulje ne mogu u potpunosti razdvojiti ta dva objašnjenja. Druga opažanja mogu.
+
+## Masa odvojena od tvari
+
+Godine 2006. Douglas Clowe i kolege proučavali su dva skupa galaksija koja su se sudarila i prošla jedan kroz drugi, sustav nadimkom Bullet Cluster. U takvu sudaru galaksije uglavnom prolaze jedna pokraj druge, dok se vrući plin koji sadrži većinu obične tvari sudara, zagrijava i usporava. Tim je ukupnu masu mapirao gravitacijskom lećom, savijanjem svjetlosti udaljenijih galaksija [clowe].
+
+Karta mase nije pratila vrući plin. Pratila je galaksije, pomaknuta od glavne koncentracije obične tvari sa značajnošću od 8 sigma, razinom na kojoj je slučajno poravnanje iznimno malo vjerojatno. Autori su tvrdili da sama promjena zakona gravitacije ne može objasniti pomak jer je gravitacija bila usredotočena ondje gdje većina obične tvari nije bila [clowe].
+
+To ne otkriva što je tamna tvar. Pokazuje da se u ovom sustavu većina mase ponaša kao zasebna tvar koja je prošla kroz sudar, a ne kao mala ispravka privlačenja vidljivog plina.
+
+## Rani svemir vodi isti račun
+
+Četvrta linija dokaza dolazi iz kozmičkog mikrovalnog pozadinskog zračenja, slabe svjetlosti oslobođene kada je rani svemir postao proziran. Satelit Planck Europske svemirske agencije mapirao je njegove sićušne temperaturne razlike diljem neba. Njihov uzorak ovisi o tome koliko je obične tvari i koliko tamne tvari bilo prisutno da vuče mladi svemir [planck].
+
+Zajednička analiza tima Planck dala je gustoću tamne tvari 0.120 i gustoću obične tvari 0.0224, u jedinicama koje kozmolozi koriste za te veličine. Tamna tvar stoga nadmašuje običnu tvar za više od pet prema jedan [planck]. U grubim iznosima NASA običnu tvar stavlja na oko 5 posto svemira, tamnu tvar na oko 27 posto, a tamnu energiju, zasebnu tajnu povezanu s ubrzavanjem širenja, na oko 68 posto [nasa].
+
+Slaganje je važno. Rotacija galaksija, sudari skupova i rani svemir mjere se različitim instrumentima i različitim pretpostavkama, a ipak upućuju na sličnu nedostajuću masu.
+
+## Može li gravitacija biti pogreška?
+
+Najpoznatija alternativa je modificirana Newtonova dinamika, ili MOND, koju je predložio Mordehai Milgrom 1983. Ona kaže da ispod vrlo malog ubrzanja, oko 1.2 × 10^-8 centimetara u sekundi na kvadrat, gravitacija postaje jača nego što Newtonov zakon predviđa. S tom jednom promjenom ravne rotacijske krivulje spiralnih galaksija slijede prirodno, bez tamnog haloa [mond].
+
+Snaga MOND-a je u tome što je predvidio čvrste uzorke u rotaciji galaksija samo iz vidljive tvari. Njegova je slabost doseg. Ima poteškoća, bez dodavanja neke nevidljive mase u svakom slučaju, sa skupovima galaksija, s pomakom Bullet Clustera i s uzorkom kozmičkog mikrovalnog pozadinskog zračenja. Većina kozmologa stoga zadržava tamnu tvar i MOND tretira kao trag koji svaka konačna teorija mora objasniti, a ne kao riješen odgovor.
+
+## Čestica koja nije uhvaćena
+
+Ako je tamna tvar čestica, s običnom tvari djeluje iznimno slabo. Pokus LUX-ZEPLIN, duboko pod zemljom, promatrao je tekući ksenon u potrazi za rijetkim odskocima koje bi prolazna čestica tamne tvari mogla izazvati. U 280 dana uživo, izlaganju od 4.2 tone-godine, nije pronašao višak iznad očekivane pozadine [lz].
+
+Taj nulti rezultat i dalje je informacija. Isključuje raspon najomiljenijih kandidata, zvanih WIMP-ovi, za mase od 9 GeV/c^2 i više, sve do jakosti djelovanja od 2.2 × 10^-48 četvornih centimetara pri masi od 40 GeV/c^2 [lz]. Drugi kandidati, poput aksiona ili primordijalnih crnih rupa, traže se na druge načine. Nijedan nije potvrđen.
+
+Pošten odgovor stoga ima dva dijela. Da nešto nevidljivo vuče galaksije, skupove i rani svemir, snažno je potkrijepljeno. Što je to nešto, ostaje otvoreno. Tamna tvar ili je novi dio prirode koji čeka da bude identificiran, ili znak da gravitacija ima dublje pravilo koje još nismo ispravno zapisali. Bilo koji odgovor promijenio bi fiziku, zbog čega se potraga nastavlja u teleskopima, u podzemnim detektorima i u matematici same gravitacije.

@@ -1,0 +1,62 @@
+# fae480bfb7
+T Çfarë është materia e errët dhe a mund të jetë një gabim në teori?
+D Galaktikat rrotullohen shumë shpejt, drita përkulet rreth masës që nuk e shohim dhe universi i hershëm përputhet me të njëjtin përbërës që mungon. Nga çfarë përbëhet, ende nuk dihet.
+S Materia e errët është emri për masën që njihet nga graviteti i saj, jo nga drita që lëshon.
+S Grumbullimet e galaktikave dhe galaktikat spirale lëvizin sikur përmbajnë shumë më tepër masë se yjet dhe gazi i tyre.
+S Në një çift grumbullimesh në përplasje, pjesa më e madhe e masës është e ndarë nga pjesa më e madhe e materies së zakonshme.
+S Matjet e universit të hershëm japin rreth pesë herë më shumë materie të errët se materie të zakonshme.
+S Asnjë eksperiment nuk e ka identifikuar ende grimcën, nëse është grimcë. Ndryshimi i ligjit të gravitetit mbetet një alternativë e pakicës.
+K Pjesët e jashtme të galaktikave spirale nuk ngadalësohen siç parashikon vetëm masa e dukshme.
+K Lentëzimi gravitacional mund të hartojë masën aty ku shihet pak materie e zakonshme.
+K Rrezatimi kozmik i sfondit me mikrovalë përputhet me një univers me shumë më tepër materie të errët se materie të zakonshme.
+U Nga çfarë përbëhet materia e errët dhe nëse është një lloj grimce apo disa.
+U Sa fort ndërvepron me materien e zakonshme, përtej gravitetit.
+U Nëse një teori më e thellë e gravitetit do të zëvendësojë një ditë një pjesë të idesë.
+===
+Shikoni një galaktikë spirale dhe mblidhni yjet dhe gazin e saj. Pastaj shikoni sa shpejt rrotullohen pjesët e saj të jashtme. Dy përgjigjet nuk pajtohen. Galaktika sillet sikur pjesa më e madhe e masës së saj është diku tjetër, në një formë që nuk lëshon dritë që mund ta zbulojmë. Astronomët e quajnë atë masë që mungon materie të errët [nasa].
+
+Emri është një etiketë për një problem, jo ende emri i një substance të njohur. Mund të jetë një grimcë që nuk është kapur kurrë në laborator. Mund të jetë disa gjëra. Një numër më i vogël kërkuesish argumentojnë se vetë ligji i gravitetit sillet ndryshe në shkallët galaktike. Provat duhet të vendosin midis këtyre leximeve dhe ato vijnë nga vende shumë të ndryshme.
+
+## Një grumbullim që do të duhej të shpërbëhej
+
+Shenja e parë e qartë erdhi në vitin 1933. Fritz Zwicky studioi grumbullimin Coma, një turmë të dendur galaktikash, dhe krahasoi shpejtësitë e anëtarëve të tij me masën që sugjeronte drita e tyre. Ndryshimet në shpejtësi ishin të paktën 1,500 deri në 2,000 kilometra në sekondë [zwicky]. Nëse materia e dukshme do të ishte e gjithë masa që ekzistonte, grumbullimi nuk do të mbahej bashkë për shumë kohë. Zwicky e quajti përbërësin e padukshëm dunkle Materie, materie të errët.
+
+Shifrat e tij ishin të përafërta. Shkalla e distancave e kohës ishte e gabuar, njiheshin pak shpejtësi galaktikash dhe pjesa më e madhe e materies së zakonshme në një grumbullim nuk është fare në yje. Është gaz i nxehtë midis galaktikave, i gjetur më vonë me teleskopë me rreze X. Pra rezultati i vitit 1933 ishte një shenjë, jo një provë. Por problemi nuk u zhduk kur matjet u përmirësuan. Grumbullimet ende përmbajnë shumë më tepër masë gravitacionale sesa mund të ofrojnë yjet dhe gazi i tyre.
+
+## Galaktika që refuzojnë të ngadalësohen
+
+Në Sistemin Diellor, planetët më larg Diellit lëvizin më ngadalë, sepse pjesa më e madhe e masës është e përqendruar në Diell. Një galaktikë spirale pritej të sillej në mënyrë të ngjashme përtej diskut të saj të ndritshëm: sa më larg të jetë një yll apo re gazi, aq më ngadalë duhet të orbitonte.
+
+Vera Rubin, Kent Ford dhe Norbert Thonnard matën 21 galaktika spirale me madhësi shumë të ndryshme dhe e botuan rezultatin në vitin 1980. Kurbat e tyre të rrotullimit, grafikët e shpejtësisë orbitale kundrejt distancës nga qendra, nuk binin në rajonet e jashtme. Shumica ende po rriteshin ngadalë në pikën më të largët të matur. Autorët arritën në përfundimin se galaktikat e çdo ndriçimi në kampionin e tyre duhet të kenë masë të konsiderueshme përtej imazhit të dukshëm [rubin].
+
+Kjo është zemra e provave nga galaktikat. Ose çdo galaktikë spirale qëndron brenda një haloje të madhe mase të padukshme, ose graviteti nuk dobësohet me distancën saktësisht siç thotë teoria standarde në këto përshpejtime shumë të vogla. Kurbat e rrotullimit vetëm nuk mund t'i ndajnë plotësisht këto dy shpjegime. Vëzhgime të tjera mund.
+
+## Masa e ndarë nga materia
+
+Në vitin 2006, Douglas Clowe dhe kolegët studiuan dy grumbullime galaktikash që ishin përplasur dhe kishin kaluar përmes njëri-tjetrit, një sistem me nofkën Bullet Cluster. Në një përplasje të tillë, galaktikat kryesisht kalojnë pranë njëra-tjetrës, ndërsa gazi i nxehtë që mban pjesën më të madhe të materies së zakonshme përplaset, nxehet dhe ngadalësohet. Ekipi hartoi masën totale me lentëzim gravitacional, përkuljen e dritës nga galaktika më të largëta [clowe].
+
+Harta e masës nuk ndoqi gazin e nxehtë. Ajo ndoqi galaktikat, e zhvendosur nga përqendrimi kryesor i materies së zakonshme me një rëndësi prej 8 sigma, një nivel në të cilin një rreshtim rastësor është jashtëzakonisht i pamundur. Autorët argumentuan se ndryshimi vetëm i ligjit të gravitetit nuk mund ta shpjegonte zhvendosjen, sepse graviteti ishte i përqendruar aty ku pjesa më e madhe e materies së zakonshme nuk ishte [clowe].
+
+Kjo nuk zbulon se çfarë është materia e errët. Ajo tregon se, në këtë sistem, pjesa më e madhe e masës sillet si një substancë e veçantë që kaloi përmes përplasjes, sesa si një korrigjim i vogël i tërheqjes së gazit të dukshëm.
+
+## Universi i hershëm mban të njëjtën llogari
+
+Një linjë e katërt provash vjen nga rrezatimi kozmik i sfondit me mikrovalë, drita e zbehtë e lëshuar kur universi i hershëm u bë transparent. Sateliti Planck i Agjencisë Evropiane të Hapësirës hartoi ndryshimet e tij të vogla të temperaturës nëpër qiell. Modeli i tyre varet nga sa materie e zakonshme dhe sa materie e errët ishin të pranishme për të tërhequr universin e ri [planck].
+
+Analiza e kombinuar e ekipit Planck dha një dendësi të materies së errët prej 0.120 dhe një dendësi të materies së zakonshme prej 0.0224, në njësitë që kozmologët përdorin për këto madhësi. Materia e errët prandaj e tejkalon materien e zakonshme me më shumë se pesë me një [planck]. Në shifra të rrumbullakosura, NASA e vendos materien e zakonshme në rreth 5 për qind të universit, materien e errët në rreth 27 për qind dhe energjinë e errët, një mister të veçantë të lidhur me përshpejtimin e zgjerimit, në rreth 68 për qind [nasa].
+
+Pajtimi ka rëndësi. Rrotullimi i galaktikave, përplasjet e grumbullimeve dhe universi i hershëm maten me instrumente të ndryshme dhe supozime të ndryshme, megjithatë tregojnë një masë të ngjashme që mungon.
+
+## A mund të jetë graviteti gabimi?
+
+Alternativa më e njohur është Dinamika Njutoniane e Modifikuar, ose MOND, e propozuar nga Mordehai Milgrom në vitin 1983. Ajo thotë se nën një përshpejtim shumë të vogël, rreth 1.2 × 10^-8 centimetra në sekondë në katror, graviteti bëhet më i fortë sesa parashikon ligji i Njutonit. Me atë një ndryshim, kurbat e sheshta të rrotullimit të galaktikave spirale ndjekin natyrshëm, pa një halo të errët [mond].
+
+Forca e MOND është se parashikoi modele të ngushta në rrotullimin e galaktikave vetëm nga materia e dukshme. Dobësia e saj është shtrirja. Ajo ka vështirësi, pa shtuar gjithsesi ndonjë masë të padukshme, me grumbullimet e galaktikave, me zhvendosjen e Bullet Cluster dhe me modelin e rrezatimit kozmik të sfondit me mikrovalë. Shumica e kozmologëve prandaj e mbajnë materien e errët dhe e trajtojnë MOND si një shenjë që çdo teori përfundimtare duhet ta shpjegojë, jo si përgjigjen e vendosur.
+
+## Grimca që nuk është kapur
+
+Nëse materia e errët është grimcë, ajo ndërvepron me materien e zakonshme jashtëzakonisht dobët. Eksperimenti LUX-ZEPLIN, thellë nën tokë, vëzhgoi ksenon të lëngshëm për zmbrapsje të rralla që një grimcë materie të errët që kalon mund të shkaktonte. Në 280 ditë aktive, një ekspozim prej 4.2 tonë-vitesh, ai nuk gjeti tepricë mbi sfondin e pritur [lz].
+
+Ai rezultat zero është ende informacion. Ai përjashton një gamë të kandidatëve më të preferuar, të quajtur WIMP, për masa prej 9 GeV/c^2 e lart, deri në një forcë ndërveprimi prej 2.2 × 10^-48 centimetrash katrorë në një masë prej 40 GeV/c^2 [lz]. Kandidatë të tjerë, si aksionet apo vrimat e zeza primordiale, kërkohen në mënyra të tjera. Asnjë nuk është konfirmuar.
+
+Pra përgjigja e ndershme ka dy pjesë. Që diçka e padukshme po tërheq galaktikat, grumbullimet dhe universin e hershëm mbështetet fuqishëm. Se çfarë është ajo diçka mbetet e hapur. Materia e errët është ose një pjesë e re e natyrës që pret të identifikohet, ose shenja se graviteti ka një rregull më të thellë që ende nuk e kemi shkruar saktë. Secila përgjigje do ta ndryshonte fizikën, prandaj kërkimi vazhdon në teleskopë, në detektorë nën tokë dhe në matematikën e vetë gravitetit.

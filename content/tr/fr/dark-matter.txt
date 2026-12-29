@@ -1,0 +1,62 @@
+# fae480bfb7
+T Qu'est-ce que la matière noire, et pourrait-elle être une erreur de la théorie ?
+D Les galaxies tournent trop vite, la lumière se courbe autour d'une masse que nous ne voyons pas, et l'univers primitif correspond au même ingrédient manquant. De quoi elle est faite reste inconnu.
+S La matière noire est le nom d'une masse connue par sa gravité, non par la lumière qu'elle émet.
+S Les amas de galaxies et les galaxies spirales se déplacent comme s'ils contenaient bien plus de masse que leurs étoiles et leur gaz.
+S Dans une paire d'amas en collision, la majeure partie de la masse est séparée de la majeure partie de la matière ordinaire.
+S Les mesures de l'univers primitif donnent environ cinq fois plus de matière noire que de matière ordinaire.
+S Aucune expérience n'a encore identifié la particule, si c'est une particule. Changer la loi de la gravité reste une alternative minoritaire.
+K Les parties externes des galaxies spirales ne ralentissent pas comme la masse visible seule le prédit.
+K Les lentilles gravitationnelles peuvent cartographier la masse là où l'on voit peu de matière ordinaire.
+K Le fond diffus cosmologique correspond à un univers avec beaucoup plus de matière noire que de matière ordinaire.
+U De quoi la matière noire est faite, et si elle est un type de particule ou plusieurs.
+U À quel point elle interagit fortement avec la matière ordinaire, au-delà de la gravité.
+U Si une théorie plus profonde de la gravité remplacera un jour une partie de l'idée.
+===
+Regardez une galaxie spirale et additionnez ses étoiles et son gaz. Puis observez à quelle vitesse ses parties externes tournent. Les deux réponses ne concordent pas. La galaxie se comporte comme si la majeure partie de sa masse se trouvait ailleurs, sous une forme qui n'émet aucune lumière que nous puissions détecter. Les astronomes appellent cette masse manquante matière noire [nasa].
+
+Le nom est une étiquette pour un problème, pas encore le nom d'une substance connue. Il peut s'agir d'une particule qui n'a jamais été capturée dans un laboratoire. Il peut s'agir de plusieurs choses. Un nombre plus restreint de chercheurs soutiennent que la loi de la gravité elle-même se comporte différemment à l'échelle des galaxies. Les preuves doivent trancher entre ces lectures, et elles viennent d'endroits très différents.
+
+## Un amas qui devrait se disperser
+
+Le premier indice clair est venu en 1933. Fritz Zwicky a étudié l'amas de Coma, une foule dense de galaxies, et comparé les vitesses de ses membres à la masse suggérée par leur lumière. Les différences de vitesse étaient d'au moins 1 500 à 2 000 kilomètres par seconde [zwicky]. Si la matière visible était toute la masse, l'amas ne tiendrait pas longtemps. Zwicky a appelé la composante invisible dunkle Materie, matière noire.
+
+Ses chiffres étaient approximatifs. L'échelle des distances de l'époque était fausse, peu de vitesses de galaxies étaient connues, et la majeure partie de la matière ordinaire d'un amas n'est pas du tout dans les étoiles. C'est du gaz chaud entre les galaxies, découvert plus tard avec des télescopes à rayons X. Le résultat de 1933 était donc un indice, pas une preuve. Mais le problème n'a pas disparu quand les mesures se sont améliorées. Les amas contiennent toujours bien plus de masse gravitante que leurs étoiles et leur gaz ne peuvent en fournir.
+
+## Des galaxies qui refusent de ralentir
+
+Dans le Système solaire, les planètes plus éloignées du Soleil se déplacent plus lentement, car la majeure partie de la masse est concentrée dans le Soleil. On s'attendait à ce qu'une galaxie spirale se comporte de manière semblable au-delà de son disque lumineux : plus une étoile ou un nuage de gaz est éloigné, plus son orbite devrait être lente.
+
+Vera Rubin, Kent Ford et Norbert Thonnard ont mesuré 21 galaxies spirales de tailles très différentes et publié le résultat en 1980. Leurs courbes de rotation, graphiques de la vitesse orbitale en fonction de la distance au centre, ne chutaient pas dans les régions externes. La plupart augmentaient encore lentement au point mesuré le plus éloigné. Les auteurs ont conclu que les galaxies de toutes luminosités de leur échantillon devaient avoir une masse importante au-delà de l'image visible [rubin].
+
+C'est le cœur des preuves galactiques. Soit chaque galaxie spirale se trouve à l'intérieur d'un grand halo de masse invisible, soit la gravité ne faiblit pas avec la distance tout à fait comme la théorie standard le dit à ces très faibles accélérations. Les courbes de rotation seules ne peuvent pas séparer complètement ces deux explications. D'autres observations le peuvent.
+
+## Une masse séparée de la matière
+
+En 2006, Douglas Clowe et ses collègues ont étudié deux amas de galaxies qui s'étaient heurtés et traversés, un système surnommé l'amas de la Balle. Dans une telle collision, les galaxies se croisent pour la plupart, tandis que le gaz chaud qui contient la majeure partie de la matière ordinaire se heurte, chauffe et ralentit. L'équipe a cartographié la masse totale par lentille gravitationnelle, la courbure de la lumière de galaxies plus lointaines [clowe].
+
+La carte de masse n'a pas suivi le gaz chaud. Elle a suivi les galaxies, décalée par rapport à la principale concentration de matière ordinaire avec une signification de 8 sigma, un niveau auquel un alignement fortuit est extrêmement improbable. Les auteurs ont soutenu que changer la seule loi de la gravité ne pouvait pas expliquer le décalage, car la gravité était centrée là où la majeure partie de la matière ordinaire ne se trouvait pas [clowe].
+
+Cela ne révèle pas ce qu'est la matière noire. Cela montre que, dans ce système, la majeure partie de la masse se comporte comme une substance séparée qui a traversé la collision, plutôt que comme une petite correction à l'attraction du gaz visible.
+
+## L'univers primitif tient le même compte
+
+Une quatrième ligne de preuves vient du fond diffus cosmologique, la faible lumière libérée quand l'univers primitif est devenu transparent. Le satellite Planck de l'Agence spatiale européenne a cartographié ses infimes différences de température à travers le ciel. Leur motif dépend de la quantité de matière ordinaire et de matière noire présentes pour tirer sur le jeune univers [planck].
+
+L'analyse combinée de l'équipe Planck a donné une densité de matière noire de 0,120 et une densité de matière ordinaire de 0,0224, dans les unités que les cosmologistes utilisent pour ces quantités. La matière noire l'emporte donc sur la matière ordinaire de plus de cinq contre un [planck]. En chiffres ronds, la NASA place la matière ordinaire à environ 5 pour cent de l'univers, la matière noire à environ 27 pour cent et l'énergie noire, un mystère distinct lié à l'accélération de l'expansion, à environ 68 pour cent [nasa].
+
+L'accord compte. La rotation des galaxies, les collisions d'amas et l'univers primitif sont mesurés avec des instruments différents et des hypothèses différentes, et pourtant ils pointent vers une masse manquante semblable.
+
+## La gravité pourrait-elle être l'erreur ?
+
+L'alternative la plus connue est la dynamique newtonienne modifiée, ou MOND, proposée par Mordehai Milgrom en 1983. Elle dit qu'en dessous d'une très faible accélération, environ 1,2 × 10^-8 centimètres par seconde carrée, la gravité devient plus forte que la loi de Newton ne le prédit. Avec ce seul changement, les courbes de rotation plates des galaxies spirales s'ensuivent naturellement, sans halo noir [mond].
+
+La force de MOND est d'avoir prédit des motifs étroits dans la rotation des galaxies à partir de la seule matière visible. Sa faiblesse est sa portée. Elle a des difficultés, sans ajouter quand même une masse invisible, avec les amas de galaxies, avec le décalage de l'amas de la Balle et avec le motif du fond diffus cosmologique. La plupart des cosmologistes gardent donc la matière noire et traitent MOND comme un indice que toute théorie finale doit expliquer, non comme la réponse établie.
+
+## La particule qui n'a pas été capturée
+
+Si la matière noire est une particule, elle interagit extrêmement faiblement avec la matière ordinaire. L'expérience LUX-ZEPLIN, profondément sous terre, a surveillé du xénon liquide à la recherche de rares reculs qu'une particule de matière noire de passage pourrait provoquer. En 280 jours de vie, une exposition de 4,2 tonne-années, elle n'a trouvé aucun excès au-dessus du fond attendu [lz].
+
+Ce résultat nul est quand même une information. Il exclut une gamme des candidats les plus favorisés, appelés WIMP, pour des masses de 9 GeV/c^2 et plus, jusqu'à une force d'interaction de 2,2 × 10^-48 centimètres carrés à une masse de 40 GeV/c^2 [lz]. D'autres candidats, comme les axions ou les trous noirs primordiaux, sont recherchés d'autres manières. Aucun n'a été confirmé.
+
+La réponse honnête a donc deux parties. Que quelque chose d'invisible tire sur les galaxies, les amas et l'univers primitif est fortement étayé. Ce qu'est ce quelque chose reste ouvert. La matière noire est soit une nouvelle partie de la nature en attente d'identification, soit le signe que la gravité a une règle plus profonde que nous n'avons pas encore écrite correctement. L'une ou l'autre réponse changerait la physique, et c'est pourquoi la recherche continue dans les télescopes, dans les détecteurs souterrains et dans les mathématiques de la gravité elle-même.
