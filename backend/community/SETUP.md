@@ -1,4 +1,4 @@
-# The community: setting up the live service
+# The community: setting up the live community service
 
 The pages are static. Accounts, posts, comments and photos live in a Supabase project; codes and the newsletter go out through Resend. Both on their free plans. No key of either may ever be written in this repository: the two values in `src/community/config.js` (project address and publishable key) are the only ones made to be public.
 
