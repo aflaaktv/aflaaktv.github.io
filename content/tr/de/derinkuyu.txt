@@ -1,12 +1,36 @@
-# cc82bc718c
-T War Derinkuyu vor 1963 wirklich unbekannt?
-D Ein Mann durchbrach eine Wand und stieß auf eine Stadt unter seinem Ort. Ein 1916 gedrucktes Buch hatte sie längst beschrieben.
+# e6b8078011
+T Warum wurde Derinkuyu unter der Erde gebaut, und wie lebten die Menschen dort?
+D Es war eine verteidigte Zuflucht unter dem Ort: Tiere, eingelagerte Lebensmittel, Brunnen, Lüftungsschächte, Küchen und Kirchen unten, gewöhnliches Leben oben.
 C Vor 1963 wusste niemand von der unterirdischen Stadt Derinkuyu | Ein 1916 in Cambridge gedrucktes Buch beschreibt einen Besuch in ihren Gängen.
 C Menschen nutzten die unterirdischen Räume von Derinkuyu als Zuflucht | Steintüren, die sich von innen schließen lassen, schützen sie, und die Dorfbewohner der Gegend nannten solche Orte Zufluchten.
 C Die unterirdische Stadt Derinkuyu konnte 20.000 Menschen aufnehmen | Die veröffentlichten Zahlen reichen von 3.000 bis 50.000. Hinter keiner haben wir eine Berechnung gefunden.
 C Die Hethiter gruben die unterirdische Stadt Derinkuyu | Manche Autoren sagen das. Wir haben kein datiertes Fundstück vom Ort gefunden, das es beweist.
 C Arbeiter legten 1995 Tunnel frei, die zur Sphinx führen | Die Behauptung geht auf eine kurze Passage von 2011 zurück. Einen Grabungsbericht haben wir nicht gefunden.
 ===
+Derinkuyu wurde als verteidigte Zuflucht unter dem Ort gebaut, nicht als gewöhnliche Stadt, die das ganze Jahr über bewohnt war. Kam Gefahr, konnten die Menschen mit ihren Tieren und eingelagerten Lebensmitteln hinabsteigen, schwere Steintüren hinter sich schließen, Wasser schöpfen, durch senkrechte Schächte atmen, kochen, beten und warten, bis die Angreifer abzogen [museum] [unesco] [bixio]. Wer die ersten Räume aushöhlte, wie viele Menschen es fassen konnte und wie lange sie bleiben konnten, ist noch immer unbekannt [survey].
+
+## Warum wurde es unter der Erde gebaut?
+
+Kappadokien hat zwischen 150 und 200 unterirdische Siedlungen unterschiedlicher Größe, von denen die meisten nach unten in weichen vulkanischen Tuff gehauen wurden. Das Ministerium für Kultur und Tourismus nennt zwei Gründe für ihren Bau: eine sichere Zuflucht bei einer Bedrohung oder einem Angriff und einen Ort, der im Sommer von Natur aus kühl und im Winter warm ist [museum]. Auch die UNESCO beschreibt Kaymaklı und Derinkuyu als unterirdische Städte, die als Zufluchten vor arabischen Invasionen dienten [unesco].
+
+Der deutlichste historische Zusammenhang für die Erweiterung dieser Zufluchten ist die Zeit der arabischen Überfälle auf das byzantinische Kappadokien, von der Mitte des siebten bis zum frühen elften Jahrhundert [bixio]. Das beweist nicht, dass jeder Raum in Derinkuyu damals ausgehöhlt wurde. Ältere Hohlräume können wiederverwendet worden sein, und spätere Generationen können sie erweitert haben [bixio].
+
+## Wie lebten die Menschen dort?
+
+Das Leben war nach der Tiefe geordnet. Die der Oberfläche nächsten Stockwerke waren überwiegend Ställe, weil Tiere schwer tiefer zu bringen waren, während Keller, Speisesäle, Kirchen und ein Ort zum Kochen von Melasse darunter lagen [museum]. Küchen und Orte zur Verarbeitung von Trauben befanden sich in den oberen Stockwerken, wo Vorräte leichter hineinzutragen waren, und die Zahl der Küchen deutet auf Kochen für eine Gemeinschaft statt für eine einzige Familie hin [museum].
+
+Auch das religiöse Leben ging nach unten. Das Ministerium benennt eine Missionsschule im zweiten Stockwerk [museum], und eine Kirche mit kreuzförmigem Grundriss wird über Treppen nach dem dritten und vierten Stockwerk erreicht [turkishmuseums]. Das ist eine Vorbereitung auf mehr als wenige Stunden des Versteckens, beweist aber nicht, dass jemand das ganze Jahr über unten lebte.
+
+Luft und Wasser waren eingebaut. Mehr als 50 Lüftungsschächte wurden gezählt [nyvlt], und ein etwa 55 Meter tiefer Schacht, der mit der Oberfläche verbunden war, wurde auch als Wasserbrunnen genutzt [museum]. Die Verteidigung beruhte auf versteckten Eingängen, engen Gängen und Steintüren von 1 bis 1,6 Metern Durchmesser, die sich von innen schließen ließen [survey] [dawkins]. Nicht jedes Stockwerk ließ sich verschließen: Auf der ersten Ebene wurden keine solchen Türen gefunden [survey].
+
+## Bestätigt, wahrscheinlich, unbekannt
+
+**Bestätigt:** Derinkuyu ist ein großer, in den Fels gehauener Komplex mit Ställen, Kellern, Küchen, Lagerräumen, Kirchen, Lüftungsschächten, Brunnen und rollenden Steintüren [museum] [survey], und er wurde 1916 gedruckt beschrieben [dawkins].
+
+**Wahrscheinlich:** Seine große Erweiterung als organisierte Zuflucht gehört in die byzantinischen Jahrhunderte der arabischen Überfälle, ungefähr von der Mitte des siebten bis zum frühen elften Jahrhundert [bixio] [unesco], und die Menschen nutzten ihn in Notfällen, während das gewöhnliche Leben an der Oberfläche blieb.
+
+**Unbekannt:** Wer den ersten Raum aushöhlte, der vollständige Plan, die tatsächliche Kapazität und wie lange Tausende unten hätten bleiben können [survey].
+
 Die Geschichte passt in einen Satz. 1963 riss ein Mann im türkischen Ort Derinkuyu eine Wand seines Hauses ein und fand einen Weg hinab in eine unterirdische Stadt. Die Stadt ist echt. Das Wort „fand“ verdient einen zweiten Blick.
 
 ## Der Mann ohne Namen

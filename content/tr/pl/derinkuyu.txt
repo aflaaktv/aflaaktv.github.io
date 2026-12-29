@@ -1,12 +1,36 @@
-# cc82bc718c
-T Czy przed 1963 rokiem naprawdę nikt nie znał Derinkuyu?
-D Mężczyzna przebił ścianę i natrafił na miasto pod swoim miasteczkiem. Książka wydrukowana w 1916 roku już je opisywała.
+# e6b8078011
+T Dlaczego Derinkuyu zbudowano pod ziemią i jak żyli tam ludzie?
+D Było to bronione schronienie pod miasteczkiem: zwierzęta, zapasy żywności, studnie, szyby wentylacyjne, kuchnie i kościoły w dole, zwykłe życie na powierzchni.
 C Przed 1963 rokiem nikt nie wiedział o podziemnym mieście Derinkuyu | Książka wydrukowana w Cambridge w 1916 roku opisuje wizytę w jego korytarzach.
 C Ludzie używali podziemnych pomieszczeń Derinkuyu jako schronienia | Chronią je kamienne drzwi zamykane od środka, a mieszkańcy okolicznych wsi nazywali takie miejsca schronieniami.
 C Podziemne miasto Derinkuyu mogło pomieścić 20 000 osób | Publikowane liczby wahają się od 3000 do 50 000. Za żadną z nich nie znaleźliśmy obliczeń.
 C Podziemne miasto Derinkuyu wykopali Hetyci | Tak twierdzą niektórzy autorzy. Nie znaleźliśmy datowanego przedmiotu z tego miejsca, który by tego dowodził.
 C W 1995 roku robotnicy odsłonili tunele prowadzące do Sfinksa | Twierdzenie pochodzi z krótkiego fragmentu z 2011 roku. Nie znaleźliśmy sprawozdania z wykopalisk.
 ===
+Derinkuyu zbudowano jako bronione schronienie pod miasteczkiem, a nie jako zwykłe miasto zamieszkane przez cały rok. Gdy nadchodziło niebezpieczeństwo, ludzie mogli zejść ze zwierzętami i zapasami żywności, zamknąć za sobą ciężkie kamienne drzwi, czerpać wodę, oddychać przez pionowe szyby, gotować, modlić się i czekać, aż napastnicy odejdą [museum] [unesco] [bixio]. Nadal nie wiadomo, kto wykuł pierwsze pomieszczenia, ilu ludzi mogło się tam zmieścić i jak długo mogli zostać [survey].
+
+## Dlaczego zbudowano je pod ziemią?
+
+W Kapadocji znajduje się od 150 do 200 podziemnych osiedli różnej wielkości, w większości wykutych w dół w miękkim tufie wulkanicznym. Ministerstwo Kultury i Turystyki podaje dwa powody ich budowy: bezpieczne schronienie podczas zagrożenia lub ataku oraz miejsce z natury chłodne latem i ciepłe zimą [museum]. UNESCO również opisuje Kaymaklı i Derinkuyu jako podziemne miasteczka służące za schronienie przed najazdami arabskimi [unesco].
+
+Najwyraźniejszym kontekstem historycznym rozbudowy tych schronień jest epoka arabskich najazdów na bizantyńską Kapadocję, od połowy siódmego do początku jedenastego wieku [bixio]. Nie dowodzi to, że każde pomieszczenie w Derinkuyu wykuto właśnie wtedy. Starsze pustki mogły zostać wykorzystane ponownie, a późniejsze pokolenia mogły je powiększyć [bixio].
+
+## Jak żyli tam ludzie?
+
+Życie układano według głębokości. Piętra najbliższe powierzchni były przeważnie stajniami, ponieważ zwierzęta trudno było sprowadzić niżej, natomiast piwnice, sale jadalne, kościoły i miejsce do gotowania melasy znajdowały się w dole [museum]. Kuchnie i miejsca przetwarzania winogron mieściły się na górnych piętrach, dokąd łatwiej było wnosić zapasy, a liczba kuchni wskazuje na gotowanie dla społeczności, a nie dla jednej rodziny [museum].
+
+Życie religijne także schodziło w dół. Ministerstwo wskazuje szkołę misyjną na drugim piętrze [museum], a do kościoła na planie krzyża schodzi się schodami za trzecim i czwartym piętrem [turkishmuseums]. To przygotowanie na więcej niż kilka godzin ukrywania się, ale nie dowodzi, że ktokolwiek mieszkał w dole przez cały rok.
+
+Powietrze i wodę wbudowano w układ. Policzono ponad 50 szybów wentylacyjnych [nyvlt], a jeden szyb o głębokości około 55 metrów, połączony z powierzchnią, służył także jako studnia [museum]. Obrona opierała się na ukrytych wejściach, wąskich przejściach i kamiennych drzwiach o średnicy od 1 do 1,6 metra, zamykanych od środka [survey] [dawkins]. Nie każde piętro dało się zamknąć: na pierwszym poziomie takich drzwi nie znaleziono [survey].
+
+## Potwierdzone, prawdopodobne, nieznane
+
+**Potwierdzone:** Derinkuyu to duży kompleks wykuty w skale, ze stajniami, piwnicami, kuchniami, magazynami, kościołami, szybami wentylacyjnymi, studniami i toczącymi się kamiennymi drzwiami [museum] [survey], opisany w druku w 1916 roku [dawkins].
+
+**Prawdopodobne:** jego wielka rozbudowa jako zorganizowanego schronienia przypada na bizantyńskie wieki arabskich najazdów, mniej więcej od połowy siódmego do początku jedenastego wieku [bixio] [unesco], a ludzie korzystali z niego w nagłych wypadkach, podczas gdy zwykłe życie toczyło się na powierzchni.
+
+**Nieznane:** kto wykuł pierwsze pomieszczenie, jaki jest pełny plan, jaka była prawdziwa pojemność i jak długo tysiące ludzi mogły zostać w dole [survey].
+
 Ta historia mieści się w jednym zdaniu. W 1963 roku mężczyzna w tureckim miasteczku Derinkuyu rozbił ścianę swojego domu i znalazł drogę w dół, do podziemnego miasta. Miasto jest prawdziwe. Słowu „znalazł” warto przyjrzeć się jeszcze raz.
 
 ## Człowiek bez nazwiska

@@ -1,12 +1,36 @@
-# cc82bc718c
-T Var Derinkuyu verkligen okänt före 1963?
-D En man bröt igenom en vägg och stötte på en stad under sin egen ort. En bok tryckt 1916 hade redan beskrivit den.
+# e6b8078011
+T Varför byggdes Derinkuyu under jorden, och hur levde människor där?
+D Det var en försvarad tillflykt under orten: djur, lagrad mat, brunnar, luftschakt, kök och kyrkor nedanför, vanligt liv ovanför.
 C Ingen kände till den underjordiska staden Derinkuyu före 1963 | En bok tryckt i Cambridge 1916 skildrar ett besök i dess gångar.
 C Människor använde de underjordiska rummen i Derinkuyu som tillflykt | Stendörrar som stängs inifrån skyddar dem, och byborna i trakten kallade sådana platser tillflykter.
 C Den underjordiska staden Derinkuyu kunde rymma 20 000 människor | De publicerade siffrorna går från 3 000 till 50 000. Vi har inte hittat någon beräkning bakom dem.
 C Hettiterna grävde den underjordiska staden Derinkuyu | Vissa författare säger det. Vi har inte hittat något daterat föremål från platsen som bevisar det.
 C Arbetare frilade 1995 tunnlar som leder till sfinxen | Påståendet går tillbaka till ett kort stycke från 2011. Vi har inte hittat någon utgrävningsrapport.
 ===
+Derinkuyu byggdes som en försvarad tillflykt under orten, inte som en vanlig stad där man bodde året om. När fara kom kunde människor gå ner med sina djur och lagrade mat, stänga tunga stendörrar bakom sig, hämta vatten, andas genom lodräta schakt, laga mat, be och vänta på att plundrarna skulle lämna platsen [museum] [unesco] [bixio]. Vem som högg ut de första rummen, hur många människor det kunde rymma och hur länge de kunde stanna där är fortfarande okänt [survey].
+
+## Varför byggdes det under jorden?
+
+Kappadokien har mellan 150 och 200 underjordiska bosättningar av olika storlek, de flesta uthuggna nedåt i mjuk vulkanisk tuff. Kultur- och turistministeriet anger två skäl till att de byggdes: en säker tillflykt vid hot eller angrepp och en plats som är naturligt sval på sommaren och varm på vintern [museum]. Unesco beskriver likaså Kaymaklı och Derinkuyu som underjordiska orter som tjänade som tillflykter mot arabiska invasioner [unesco].
+
+Den tydligaste historiska bakgrunden till att dessa tillflykter byggdes ut är tiden för de arabiska räderna in i det bysantinska Kappadokien, från mitten av 600-talet till början av 1000-talet [bixio]. Det bevisar inte att varje rum i Derinkuyu höggs ut då. Äldre håligheter kan ha återanvänts, och senare generationer kan ha vidgat dem [bixio].
+
+## Hur levde människor där?
+
+Livet var ordnat efter djup. Våningarna närmast ytan var mestadels stall, eftersom djuren var svåra att ta längre ner, medan källare, matsalar, kyrkor och en plats för att koka melass låg nedanför [museum]. Kök och platser för att bearbeta druvor låg på övre våningar, dit förråd var lättare att bära in, och antalet kök tyder på matlagning för ett samhälle snarare än för en enda familj [museum].
+
+Även det religiösa livet gick ner under jorden. Ministeriet identifierar en missionsskola på andra våningen [museum], och en kyrka med korsformad plan nås via trappor efter tredje och fjärde våningen [turkishmuseums]. Det är en förberedelse för mer än några timmars gömmande, men det bevisar inte att någon bodde nedanför året om.
+
+Luft och vatten var inbyggda. Mer än 50 luftschakt har räknats [nyvlt], och ett schakt omkring 55 meter djupt, förbundet med ytan, användes också som vattenbrunn [museum]. Försvaret vilade på dolda ingångar, smala gångar och stendörrar 1 till 1,6 meter tvärs över som stängdes inifrån [survey] [dawkins]. Inte varje våning kunde förseglas: inga sådana dörrar hittades på den första nivån [survey].
+
+## Bekräftat, sannolikt, okänt
+
+**Bekräftat:** Derinkuyu är ett stort komplex uthugget i berg med stall, källare, kök, förrådsrum, kyrkor, luftschakt, brunnar och rullande stendörrar [museum] [survey], och det beskrevs i tryck 1916 [dawkins].
+
+**Sannolikt:** dess stora utbyggnad som organiserad tillflykt hör till de bysantinska århundradena av arabiska räder, ungefär från mitten av 600-talet till början av 1000-talet [bixio] [unesco], och människor använde det i nödsituationer medan det vanliga livet stannade på ytan.
+
+**Okänt:** vem som högg ut det första rummet, den fullständiga planen, den verkliga kapaciteten och hur länge tusentals människor kunde ha stannat nedanför [survey].
+
 Historien ryms i en mening. År 1963 slog en man i den turkiska orten Derinkuyu hål på en vägg i sitt hus och hittade en väg ner till en underjordisk stad. Staden är verklig. Ordet ”hittade” behöver en andra blick.
 
 ## Mannen utan namn

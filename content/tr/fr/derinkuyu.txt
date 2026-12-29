@@ -1,12 +1,36 @@
-# cc82bc718c
-T Derinkuyu était-elle vraiment inconnue avant 1963 ?
-D Un homme a percé un mur et découvert une ville sous sa bourgade. Un livre imprimé en 1916 l’avait déjà décrite.
+# e6b8078011
+T Pourquoi Derinkuyu a-t-elle été construite sous terre, et comment y vivait-on ?
+D C’était un refuge défendu sous la bourgade : animaux, vivres stockés, puits, conduits d’air, cuisines et églises en bas, vie ordinaire en surface.
 C Personne ne connaissait la ville souterraine de Derinkuyu avant 1963 | Un livre de Cambridge imprimé en 1916 raconte une visite de ses galeries.
 C Les habitants se servaient des salles souterraines de Derinkuyu comme refuge | Des portes de pierre qui se ferment de l’intérieur les protègent, et les villageois de la région appelaient ces lieux des refuges.
 C La ville souterraine de Derinkuyu pouvait abriter 20 000 personnes | Les chiffres publiés vont de 3 000 à 50 000. Nous n’avons trouvé aucun calcul derrière eux.
 C Les Hittites ont creusé la ville souterraine de Derinkuyu | Certains auteurs le disent. Nous n’avons trouvé aucun objet daté du site qui le prouve.
 C Des ouvriers ont mis au jour en 1995 des tunnels menant au Sphinx | L’affirmation remonte à un court passage de 2011. Nous n’avons pas trouvé de rapport de fouilles.
 ===
+Derinkuyu a été construite comme un refuge défendu sous la bourgade, et non comme une ville ordinaire habitée toute l’année. En cas de danger, les habitants pouvaient descendre avec leurs animaux et leurs vivres stockés, refermer derrière eux de lourdes portes de pierre, puiser de l’eau, respirer par des conduits verticaux, cuisiner, prier et attendre le départ des pillards [museum] [unesco] [bixio]. On ignore toujours qui a creusé les premières salles, combien de personnes le lieu pouvait accueillir et combien de temps elles pouvaient y rester [survey].
+
+## Pourquoi a-t-elle été construite sous terre ?
+
+La Cappadoce compte entre 150 et 200 établissements souterrains de tailles diverses, pour la plupart creusés vers le bas dans un tuf volcanique tendre. Le ministère de la Culture et du Tourisme donne deux raisons à leur construction : un refuge sûr en cas de menace ou d’attaque, et un lieu naturellement frais en été et chaud en hiver [museum]. L’UNESCO décrit de même Kaymaklı et Derinkuyu comme des bourgades souterraines qui servaient de refuge contre les invasions arabes [unesco].
+
+Le contexte historique le plus clair de l’extension de ces refuges est l’époque des raids arabes en Cappadoce byzantine, du milieu du VIIe siècle au début du XIe [bixio]. Cela ne prouve pas que chaque salle de Derinkuyu ait été creusée à cette époque. Des cavités plus anciennes ont pu être réutilisées, et des générations ultérieures ont pu les agrandir [bixio].
+
+## Comment y vivait-on ?
+
+La vie était organisée selon la profondeur. Les étages les plus proches de la surface étaient surtout des étables, car il était difficile de faire descendre les animaux plus bas, tandis que les celliers, les réfectoires, les églises et un lieu pour faire bouillir la mélasse se trouvaient en dessous [museum]. Les cuisines et les lieux de traitement du raisin se trouvaient aux étages supérieurs, où les provisions étaient plus faciles à apporter, et le nombre de cuisines suggère une cuisine pour une communauté plutôt que pour une seule famille [museum].
+
+La vie religieuse descendait elle aussi. Le ministère identifie une école missionnaire au deuxième étage [museum], et l’on atteint par des escaliers, après les troisième et quatrième étages, une église au plan en croix [turkishmuseums]. C’est une préparation à plus que quelques heures de cachette, mais cela ne prouve pas que quiconque ait vécu en bas toute l’année.
+
+L’air et l’eau faisaient partie de la construction. On a compté plus de 50 conduits de ventilation [nyvlt], et un conduit d’environ 55 mètres de profondeur, relié à la surface, servait aussi de puits d’eau [museum]. La défense reposait sur des entrées cachées, des passages étroits et des portes de pierre de 1 à 1,6 mètre de large qui se fermaient de l’intérieur [survey] [dawkins]. Tous les étages ne pouvaient pas être fermés : aucune porte de ce genre n’a été trouvée au premier niveau [survey].
+
+## Confirmé, probable, inconnu
+
+**Confirmé :** Derinkuyu est un grand ensemble creusé dans la roche, avec étables, celliers, cuisines, réserves, églises, conduits de ventilation, puits et portes de pierre roulantes [museum] [survey], et elle a été décrite dans un texte imprimé en 1916 [dawkins].
+
+**Probable :** sa grande extension comme refuge organisé appartient aux siècles byzantins des raids arabes, environ du milieu du VIIe siècle au début du XIe [bixio] [unesco], et les habitants l’utilisaient en cas d’urgence tandis que la vie ordinaire restait en surface.
+
+**Inconnu :** qui a creusé la première salle, le plan complet, la capacité réelle et combien de temps des milliers de personnes auraient pu rester en bas [survey].
+
 L’histoire tient en une phrase. En 1963, dans la bourgade turque de Derinkuyu, un homme abat un mur de sa maison et trouve un passage qui descend vers une ville souterraine. La ville est réelle. Le mot « trouve » mérite un second regard.
 
 ## L’homme sans nom

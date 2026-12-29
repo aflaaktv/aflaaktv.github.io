@@ -1,12 +1,36 @@
-# cc82bc718c
-T Var Derinkuyu í raun óþekkt fyrir 1963?
-D Maður braut niður vegg og rakst á borg undir bænum sínum. Bók sem prentuð var 1916 hafði þá þegar lýst henni.
+# e6b8078011
+T Af hverju var Derinkuyu byggð neðanjarðar og hvernig lifði fólk þar?
+D Hún var varið athvarf undir bænum: dýr, geymdur matur, brunnar, loftræstistokkar, eldhús og kirkjur neðanjarðar, venjulegt líf ofanjarðar.
 C Enginn vissi af neðanjarðarborginni Derinkuyu fyrir 1963 | Bók sem prentuð var í Cambridge 1916 lýsir heimsókn í göng hennar.
 C Fólk notaði neðanjarðarherbergin í Derinkuyu sem athvarf | Steindyr sem lokast innan frá verja þau og þorpsbúar á svæðinu kölluðu slíka staði athvörf.
 C Neðanjarðarborgin Derinkuyu gat hýst 20.000 manns | Birtar tölur eru frá 3.000 upp í 50.000. Við höfum ekki fundið neinn útreikning að baki þeim.
 C Hettítar grófu neðanjarðarborgina Derinkuyu | Sumir höfundar segja það. Við höfum ekki fundið neinn aldursgreindan grip þaðan sem sannar það.
 C Verkamenn fundu árið 1995 göng sem liggja að Sfinxinum | Fullyrðingin á rætur í stuttri klausu frá 2011. Við höfum ekki fundið neina uppgraftarskýrslu.
 ===
+Derinkuyu var byggð sem varið athvarf undir bænum, ekki sem venjuleg borg sem búið var í allt árið. Þegar hætta steðjaði að gat fólk farið niður með dýrum sínum og geymdum mat, lokað þungum steindyrum á eftir sér, dregið vatn, andað gegnum lóðrétta stokka, eldað, haldið guðsþjónustu og beðið eftir að ræningjar færu [museum] [unesco] [bixio]. Enn er óþekkt hver hjó út fyrstu herbergin, hversu marga hún gat hýst og hversu lengi þeir gátu dvalið þar [survey].
+
+## Af hverju var hún byggð neðanjarðar?
+
+Í Kappadókíu eru á bilinu 150 til 200 neðanjarðarbyggðir af ýmsum stærðum, flestar höggvar niður í mjúkan eldfjallatúff. Menningarmála- og ferðamálaráðuneytið nefnir tvær ástæður fyrir byggingu þeirra: öruggt athvarf við ógn eða árás og stað sem er náttúrulega svalur á sumrin og hlýr á veturna [museum]. UNESCO lýsir Kaymaklı og Derinkuyu einnig sem neðanjarðarborgum sem þjónuðu sem athvörf gegn innrásum Araba [unesco].
+
+Skýrasta sögulega samhengið fyrir stækkun þessara athvarfa er tími árásarferða Araba inn í býsanska Kappadókíu, frá miðri sjöundu öld til upphafs þeirrar elleftu [bixio]. Það sannar ekki að hvert herbergi í Derinkuyu hafi verið höggvið þá. Eldri holrúm kunna að hafa verið notuð á ný og síðari kynslóðir kunna að hafa stækkað þau [bixio].
+
+## Hvernig lifði fólk þar?
+
+Lífinu var raðað eftir dýpt. Hæðirnar næst yfirborðinu voru að mestu gripahús, því erfitt var að fara með dýr neðar, en kjallarar, matsalir, kirkjur og staður til að sjóða melassa lágu neðar [museum]. Eldhús og staðir til að vinna úr þrúgum voru á efri hæðum, þangað sem auðveldara var að bera vistir inn, og fjöldi eldhúsa bendir til matreiðslu fyrir samfélag fremur en eina fjölskyldu [museum].
+
+Trúarlífið fór líka neðanjarðar. Ráðuneytið greinir trúboðsskóla á annarri hæð [museum] og kirkju með krosslaga grunnmynd er náð með stigum eftir þriðju og fjórðu hæð [turkishmuseums]. Það er undirbúningur fyrir lengri felu en nokkrar klukkustundir, en það sannar ekki að nokkur hafi búið neðanjarðar allt árið.
+
+Loft og vatn voru innbyggð. Talið hefur verið meira en 50 loftræstistokka [nyvlt] og einn stokkur, um 55 metra djúpur og tengdur yfirborðinu, var einnig notaður sem vatnsbrunnur [museum]. Varnirnar byggðust á földum inngöngum, þröngum göngum og steindyrum 1 til 1,6 metra á breidd sem lokuðust innan frá [survey] [dawkins]. Ekki var hægt að innsigla hverja hæð: engar slíkar dyr fundust á fyrsta stigi [survey].
+
+## Staðfest, líklegt, óþekkt
+
+**Staðfest:** Derinkuyu er stór berghöggvin heild með gripahúsum, kjöllurum, eldhúsum, geymsluherbergjum, kirkjum, loftræstistokkum, brunnnum og rúllandi steindyrum [museum] [survey], og henni var lýst á prenti árið 1916 [dawkins].
+
+**Líklegt:** mikil stækkun hennar sem skipulagt athvarf tilheyrir býsönsku öldum árásarferða Araba, um það bil frá miðri sjöundu öld til upphafs þeirrar elleftu [bixio] [unesco], og fólk notaði hana í neyð á meðan venjulegt líf hélt áfram á yfirborðinu.
+
+**Óþekkt:** hver hjó út fyrsta herbergið, heildargrunnmyndin, raunveruleg rýmd og hversu lengi þúsundir hefðu getað dvalið neðanjarðar [survey].
+
 Sagan kemst fyrir í einni setningu. Árið 1963 braut maður í tyrkneska bænum Derinkuyu niður vegg í húsi sínu og fann leið niður í neðanjarðarborg. Borgin er til í raun og veru. Orðið „fann“ þarf að skoða betur.
 
 ## Maðurinn án nafns

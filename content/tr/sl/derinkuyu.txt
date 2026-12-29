@@ -1,12 +1,36 @@
-# cc82bc718c
-T Ali pred letom 1963 za Derinkuyu res ni vedel nihče?
-D Moški je prebil steno in naletel na mesto pod svojim krajem. Knjiga, natisnjena leta 1916, ga je že opisala.
+# e6b8078011
+T Zakaj je bilo Derinkuyu zgrajeno pod zemljo in kako so ljudje tam živeli?
+D Bilo je branjeno zatočišče pod mestecem: živali, shranjena hrana, vodnjaki, zračni jaški, kuhinje in cerkve spodaj, običajno življenje zgoraj.
 C Pred letom 1963 za podzemno mesto Derinkuyu ni vedel nihče | Knjiga, natisnjena v Cambridgeu leta 1916, opisuje obisk njegovih rovov.
 C Ljudje so podzemne prostore v Derinkuyuju uporabljali kot zatočišče | Varujejo jih kamnita vrata, ki se zapirajo od znotraj, vaščani tega območja pa so take kraje imenovali zatočišča.
 C Podzemno mesto Derinkuyu je lahko sprejelo 20.000 ljudi | Objavljene številke segajo od 3.000 do 50.000. Za nobeno nismo našli izračuna.
 C Podzemno mesto Derinkuyu so izkopali Hetiti | Tako pravijo nekateri avtorji. Nismo našli datiranega predmeta s tega kraja, ki bi to dokazoval.
 C Delavci so leta 1995 odkrili predore, ki vodijo do Sfinge | Trditev izvira iz kratkega odlomka iz leta 2011. Poročila o izkopavanjih nismo našli.
 ===
+Derinkuyu je bilo zgrajeno kot branjeno zatočišče pod mestecem, ne kot običajno mesto, v katerem bi živeli vse leto. Ko je prišla nevarnost, so ljudje lahko šli dol s svojimi živalmi in shranjeno hrano, za seboj zaprli težka kamnita vrata, zajemali vodo, dihali skozi navpične jaške, kuhali, molili in čakali, da napadalci odidejo [museum] [unesco] [bixio]. Kdo je izklesal prve prostore, koliko ljudi je lahko sprejelo in kako dolgo so lahko ostali tam, še vedno ni znano [survey].
+
+## Zakaj je bilo zgrajeno pod zemljo?
+
+Kapadokija ima med 150 in 200 podzemnih naselij različnih velikosti, večina jih je izklesanih navzdol v mehak vulkanski tuf. Ministrstvo za kulturo in turizem navaja dva razloga za njihovo gradnjo: varno zatočišče ob grožnji ali napadu ter kraj, ki je poleti naravno hladen in pozimi topel [museum]. UNESCO prav tako opisuje Kaymaklı in Derinkuyu kot podzemni mesteci, ki sta služili kot zatočišči pred arabskimi vdori [unesco].
+
+Najjasnejši zgodovinski okvir širjenja teh zatočišč je doba arabskih vpadov v bizantinsko Kapadokijo, od srede 7. stoletja do začetka 11. stoletja [bixio]. To ne dokazuje, da je bil vsak prostor v Derinkuyuju izklesan takrat. Starejše votline so morda ponovno uporabili, poznejše generacije pa so jih morda povečale [bixio].
+
+## Kako so ljudje tam živeli?
+
+Življenje je bilo urejeno po globini. Nadstropja najbližje površju so bili večinoma hlevi, ker je bilo živali težko voditi nižje, spodaj pa so bile kleti, jedilnice, cerkve in prostor za kuhanje melase [museum]. Kuhinje in prostori za predelavo grozdja so bili v zgornjih nadstropjih, kamor je bilo lažje prinašati zaloge, število kuhinj pa kaže na kuhanje za skupnost in ne za eno družino [museum].
+
+Tudi versko življenje je šlo pod zemljo. Ministrstvo prepoznava misijonarsko šolo v drugem nadstropju [museum], do cerkve s tlorisom v obliki križa pa se pride po stopnicah za tretjim in četrtim nadstropjem [turkishmuseums]. To je priprava na več kot nekaj ur skrivanja, vendar ne dokazuje, da je kdo živel spodaj vse leto.
+
+Zrak in voda sta bila vgrajena. Preštetih je bilo več kot 50 zračnih jaškov [nyvlt], en jašek, globok okoli 55 metrov in povezan s površjem, pa je služil tudi kot vodnjak [museum]. Obramba je temeljila na skritih vhodih, ozkih hodnikih in kamnitih vratih, širokih od 1 do 1,6 metra, ki so se zapirala od znotraj [survey] [dawkins]. Ni bilo mogoče zapreti vsakega nadstropja: na prvi ravni takih vrat niso našli [survey].
+
+## Potrjeno, verjetno, neznano
+
+**Potrjeno:** Derinkuyu je velik v skalo izklesan kompleks s hlevi, kletmi, kuhinjami, skladiščnimi prostori, cerkvami, zračnimi jaški, vodnjaki in kotalnimi kamnitimi vrati [museum] [survey], opisan pa je bil v tisku leta 1916 [dawkins].
+
+**Verjetno:** njegova velika širitev kot organizirano zatočišče sodi v bizantinska stoletja arabskih vpadov, približno od srede 7. do začetka 11. stoletja [bixio] [unesco], ljudje pa so ga uporabljali v izrednih razmerah, medtem ko je običajno življenje ostalo na površju.
+
+**Neznano:** kdo je izklesal prvi prostor, celoten načrt, resnična zmogljivost in kako dolgo bi lahko tisoči ljudi ostali spodaj [survey].
+
 Zgodba gre v en stavek. Leta 1963 je moški v turškem mestecu Derinkuyu podrl steno svoje hiše in našel pot navzdol v podzemno mesto. Mesto je resnično. Beseda »našel« pa si zasluži še en pogled.
 
 ## Mož brez imena

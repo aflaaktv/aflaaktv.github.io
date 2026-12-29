@@ -1,12 +1,36 @@
-# cc82bc718c
-T Benarkah Derinkuyu tidak dikenal sebelum 1963?
-D Seorang pria menjebol dinding dan menemukan kota di bawah kotanya sendiri. Sebuah buku yang dicetak pada 1916 sudah lebih dulu menggambarkannya.
+# e6b8078011
+T Mengapa Derinkuyu dibangun di bawah tanah, dan bagaimana orang hidup di sana?
+D Tempat itu adalah tempat berlindung yang dapat dipertahankan di bawah kota kecil: hewan, makanan simpanan, sumur, lubang udara, dapur, dan gereja di bawah, kehidupan biasa di atas.
 C Tidak seorang pun mengetahui kota bawah tanah Derinkuyu sebelum 1963 | Sebuah buku yang dicetak di Cambridge pada 1916 menggambarkan kunjungan ke lorong-lorongnya.
 C Orang memakai ruang bawah tanah Derinkuyu sebagai tempat berlindung | Pintu batu yang ditutup dari dalam melindunginya, dan penduduk desa di kawasan itu menyebut tempat semacam ini tempat berlindung.
 C Kota bawah tanah Derinkuyu dapat menampung 20.000 orang | Angka yang diterbitkan berkisar dari 3.000 sampai 50.000. Kami tidak menemukan perhitungan di balik satu pun di antaranya.
 C Bangsa Het menggali kota bawah tanah Derinkuyu | Beberapa penulis berkata demikian. Kami tidak menemukan benda bertanggal dari situs itu yang membuktikannya.
 C Para pekerja menemukan terowongan menuju Sphinx pada 1995 | Klaim ini berpangkal pada satu bagian pendek dari 2011. Kami tidak menemukan laporan penggalian.
 ===
+Derinkuyu dibangun sebagai tempat berlindung yang dapat dipertahankan di bawah kota kecil, bukan sebagai kota biasa yang dihuni sepanjang tahun. Ketika bahaya datang, orang dapat turun bersama hewan dan makanan simpanan mereka, menutup pintu batu yang berat di belakang mereka, menimba air, bernapas melalui lubang vertikal, memasak, beribadah, dan menunggu para penyerbu pergi [museum] [unesco] [bixio]. Siapa yang memahat ruangan-ruangan pertama, berapa orang yang dapat ditampungnya, dan berapa lama mereka dapat tinggal masih belum diketahui [survey].
+
+## Mengapa dibangun di bawah tanah?
+
+Kapadokia memiliki antara 150 dan 200 permukiman bawah tanah dengan berbagai ukuran, sebagian besar dipahat ke bawah ke dalam tuf vulkanik yang lunak. Kementerian Kebudayaan dan Pariwisata memberikan dua alasan pembangunannya: tempat berlindung yang aman selama ancaman atau serangan, dan tempat yang secara alami sejuk pada musim panas dan hangat pada musim dingin [museum]. UNESCO juga menggambarkan Kaymaklı dan Derinkuyu sebagai kota bawah tanah yang berfungsi sebagai tempat berlindung dari invasi Arab [unesco].
+
+Konteks sejarah paling jelas bagi perluasan tempat-tempat berlindung ini adalah masa serangan-serangan Arab ke Kapadokia Bizantium, dari pertengahan abad ketujuh sampai awal abad kesebelas [bixio]. Itu tidak membuktikan bahwa setiap ruangan di Derinkuyu dipahat pada masa itu. Rongga-rongga yang lebih tua mungkin dipakai kembali, dan generasi-generasi berikutnya mungkin memperluasnya [bixio].
+
+## Bagaimana orang hidup di sana?
+
+Kehidupan diatur menurut kedalaman. Lantai-lantai yang paling dekat dengan permukaan sebagian besar adalah kandang, karena hewan sulit dibawa lebih ke bawah, sedangkan gudang bawah tanah, ruang makan, gereja, dan tempat merebus molase terletak di bawah [museum]. Dapur dan tempat mengolah anggur berada di lantai atas, tempat perbekalan lebih mudah dibawa masuk, dan jumlah dapur menunjukkan kegiatan memasak untuk sebuah komunitas, bukan untuk satu keluarga [museum].
+
+Kehidupan beragama juga turun ke bawah. Kementerian mengidentifikasi sebuah sekolah misionaris di lantai kedua [museum], dan sebuah gereja berdenah salib dicapai melalui tangga setelah lantai ketiga dan keempat [turkishmuseums]. Itu adalah persiapan untuk bersembunyi lebih dari beberapa jam, tetapi tidak membuktikan bahwa ada orang yang hidup di bawah sepanjang tahun.
+
+Udara dan air dibangun sebagai bagian darinya. Lebih dari 50 lubang ventilasi telah dihitung [nyvlt], dan satu lubang sedalam sekitar 55 meter, yang terhubung ke permukaan, juga dipakai sebagai sumur air [museum]. Pertahanan bertumpu pada pintu masuk tersembunyi, lorong sempit, dan pintu batu selebar 1 sampai 1,6 meter yang ditutup dari dalam [survey] [dawkins]. Tidak setiap lantai dapat ditutup rapat: pintu semacam itu tidak ditemukan di tingkat pertama [survey].
+
+## Terkonfirmasi, kemungkinan besar, tidak diketahui
+
+**Terkonfirmasi:** Derinkuyu adalah kompleks besar yang dipahat dari batu dengan kandang, gudang bawah tanah, dapur, ruang penyimpanan, gereja, lubang ventilasi, sumur, dan pintu batu bergulir [museum] [survey], dan tempat itu digambarkan dalam cetakan pada 1916 [dawkins].
+
+**Kemungkinan besar:** perluasan besarnya sebagai tempat berlindung yang terorganisasi termasuk dalam abad-abad Bizantium ketika serangan Arab terjadi, kira-kira dari pertengahan abad ketujuh sampai awal abad kesebelas [bixio] [unesco], dan orang memakainya dalam keadaan darurat sementara kehidupan biasa tetap di permukaan.
+
+**Tidak diketahui:** siapa yang memahat ruangan pertama, denah lengkapnya, daya tampung sebenarnya, dan berapa lama ribuan orang dapat tinggal di bawah [survey].
+
 Ceritanya muat dalam satu kalimat. Pada 1963 seorang pria di kota kecil Derinkuyu, Turki, menjebol dinding rumahnya dan menemukan jalan turun ke sebuah kota bawah tanah. Kota itu nyata. Kata “menemukan” perlu dilihat sekali lagi.
 
 ## Pria tanpa nama

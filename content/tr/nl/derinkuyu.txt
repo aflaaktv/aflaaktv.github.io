@@ -1,12 +1,36 @@
-# cc82bc718c
-T Was Derinkuyu echt onbekend vóór 1963?
-D Een man brak door een muur en stuitte op een stad onder zijn eigen stadje. Een boek uit 1916 had die al beschreven.
+# e6b8078011
+T Waarom werd Derinkuyu onder de grond gebouwd, en hoe leefden mensen daar?
+D Het was een verdedigde schuilplaats onder het stadje: dieren, opgeslagen voedsel, putten, luchtschachten, keukens en kerken beneden, het gewone leven boven.
 C Niemand kende de ondergrondse stad Derinkuyu vóór 1963 | Een boek dat in 1916 in Cambridge werd gedrukt, beschrijft een bezoek aan de gangen.
 C Mensen gebruikten de ondergrondse kamers van Derinkuyu als schuilplaats | Stenen deuren die van binnenuit sluiten beschermen ze, en de dorpelingen in de streek noemden zulke plekken schuilplaatsen.
 C De ondergrondse stad Derinkuyu kon 20.000 mensen herbergen | De gepubliceerde aantallen lopen van 3.000 tot 50.000. Wij hebben bij geen ervan een berekening gevonden.
 C De Hettieten groeven de ondergrondse stad Derinkuyu uit | Sommige schrijvers zeggen dat. Wij hebben geen gedateerd voorwerp van de vindplaats gevonden dat het bewijst.
 C Arbeiders legden in 1995 tunnels bloot die naar de Sfinx leiden | De bewering gaat terug op een korte passage uit 2011. Wij hebben geen opgravingsverslag gevonden.
 ===
+Derinkuyu werd gebouwd als een verdedigde schuilplaats onder het stadje, niet als een gewone stad waarin het hele jaar werd gewoond. Als er gevaar dreigde, konden mensen met hun dieren en opgeslagen voedsel naar beneden gaan, zware stenen deuren achter zich sluiten, water putten, ademen door verticale schachten, koken, erediensten houden en wachten tot de aanvallers vertrokken [museum] [unesco] [bixio]. Wie de eerste kamers uithakte, hoeveel mensen erin pasten en hoe lang zij konden blijven, is nog steeds onbekend [survey].
+
+## Waarom werd het onder de grond gebouwd?
+
+Cappadocië telt tussen de 150 en 200 ondergrondse nederzettingen van verschillende grootte, waarvan de meeste naar beneden zijn uitgehouwen in zachte vulkanische tufsteen. Het ministerie van Cultuur en Toerisme geeft twee redenen voor de aanleg ervan: een veilige schuilplaats bij een dreiging of aanval, en een plek die van nature koel is in de zomer en warm in de winter [museum]. UNESCO beschrijft Kaymaklı en Derinkuyu eveneens als ondergrondse stadjes die dienden als schuilplaats tegen Arabische invallen [unesco].
+
+De duidelijkste historische context voor de uitbreiding van deze schuilplaatsen is de tijd van de Arabische invallen in het Byzantijnse Cappadocië, van het midden van de zevende tot het begin van de elfde eeuw [bixio]. Dat bewijst niet dat elke kamer in Derinkuyu toen werd uitgehouwen. Oudere holten kunnen opnieuw zijn gebruikt, en latere generaties kunnen ze hebben vergroot [bixio].
+
+## Hoe leefden mensen daar?
+
+Het leven was naar diepte ingedeeld. De verdiepingen het dichtst bij de oppervlakte waren meestal stallen, omdat dieren moeilijk lager te brengen waren, terwijl kelders, eetzalen, kerken en een plek om melasse te koken beneden lagen [museum]. Keukens en plekken om druiven te verwerken bevonden zich op de bovenste verdiepingen, waar voorraden gemakkelijker naar binnen te dragen waren, en het aantal keukens wijst op koken voor een gemeenschap in plaats van voor één gezin [museum].
+
+Ook het religieuze leven ging naar beneden. Het ministerie wijst een missionarisschool aan op de tweede verdieping [museum], en een kerk met een kruisvormige plattegrond wordt via trappen bereikt na de derde en vierde verdieping [turkishmuseums]. Dat is een voorbereiding op meer dan een paar uur schuilen, maar het bewijst niet dat iemand het hele jaar beneden woonde.
+
+Lucht en water waren ingebouwd. Er zijn meer dan 50 ventilatieschachten geteld [nyvlt], en één schacht van ongeveer 55 meter diep, verbonden met de oppervlakte, werd ook als waterput gebruikt [museum]. De verdediging berustte op verborgen ingangen, smalle gangen en stenen deuren van 1 tot 1,6 meter doorsnee die van binnenuit sloten [survey] [dawkins]. Niet elke verdieping kon worden afgesloten: op het eerste niveau zijn zulke deuren niet gevonden [survey].
+
+## Bevestigd, waarschijnlijk, onbekend
+
+**Bevestigd:** Derinkuyu is een groot in de rots uitgehouwen complex met stallen, kelders, keukens, opslagkamers, kerken, ventilatieschachten, putten en rollende stenen deuren [museum] [survey], en het werd in 1916 in druk beschreven [dawkins].
+
+**Waarschijnlijk:** de grote uitbreiding ervan als georganiseerde schuilplaats behoort tot de Byzantijnse eeuwen van Arabische invallen, ongeveer van het midden van de zevende tot het begin van de elfde eeuw [bixio] [unesco], en mensen gebruikten het in noodgevallen terwijl het gewone leven aan de oppervlakte bleef.
+
+**Onbekend:** wie de eerste kamer uithakte, de volledige plattegrond, de werkelijke capaciteit, en hoe lang duizenden beneden hadden kunnen blijven [survey].
+
 Het verhaal past in één zin. In 1963 sloeg een man in het Turkse stadje Derinkuyu een muur van zijn huis door en vond een weg naar beneden, naar een ondergrondse stad. De stad is echt. Het woord 'vond' verdient een tweede blik.
 
 ## De man zonder naam

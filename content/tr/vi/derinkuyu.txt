@@ -1,12 +1,36 @@
-# cc82bc718c
-T Trước năm 1963, có thật là không ai biết đến Derinkuyu?
-D Một người đàn ông phá bức tường và gặp cả một thành phố dưới thị trấn của mình. Một cuốn sách in năm 1916 đã mô tả nó từ trước.
+# e6b8078011
+T Vì sao Derinkuyu được xây dưới lòng đất, và người ta đã sống ở đó như thế nào?
+D Đó là một nơi trú ẩn có phòng thủ dưới thị trấn: gia súc, lương thực dự trữ, giếng nước, giếng thông gió, nhà bếp và nhà thờ ở phía dưới, cuộc sống thường ngày ở phía trên.
 C Trước năm 1963 không ai biết đến thành phố ngầm Derinkuyu | Một cuốn sách in ở Cambridge năm 1916 kể về chuyến thăm các đường hầm của nó.
 C Người ta từng dùng các phòng ngầm ở Derinkuyu làm nơi trú ẩn | Những cánh cửa đá đóng từ bên trong bảo vệ chúng, và dân làng trong vùng gọi những nơi như vậy là nơi trú ẩn.
 C Thành phố ngầm Derinkuyu có thể chứa 20.000 người | Các con số đã công bố dao động từ 3.000 đến 50.000. Chúng tôi không tìm thấy phép tính nào đằng sau chúng.
 C Người Hittite đã đào thành phố ngầm Derinkuyu | Một số tác giả nói vậy. Chúng tôi không tìm thấy hiện vật nào ở đây đã xác định niên đại để chứng minh điều đó.
 C Năm 1995, công nhân phát hiện các đường hầm dẫn tới Nhân sư | Lời khẳng định này bắt nguồn từ một đoạn văn ngắn năm 2011. Chúng tôi không tìm thấy báo cáo khai quật nào.
 ===
+Derinkuyu được xây như một nơi trú ẩn có phòng thủ dưới thị trấn, chứ không phải một thành phố bình thường có người ở quanh năm. Khi nguy hiểm đến, người ta có thể xuống đó cùng gia súc và lương thực dự trữ, đóng những cánh cửa đá nặng sau lưng, lấy nước, thở qua các giếng dọc, nấu ăn, thờ phượng và chờ quân đột kích rút đi [museum] [unesco] [bixio]. Ai đã đục những căn phòng đầu tiên, nơi này chứa được bao nhiêu người và họ có thể ở lại bao lâu vẫn chưa được biết [survey].
+
+## Vì sao nó được xây dưới lòng đất?
+
+Cappadocia có từ 150 đến 200 khu định cư dưới lòng đất với kích thước khác nhau, phần lớn được đục sâu xuống lớp đá tuff núi lửa mềm. Bộ Văn hóa và Du lịch đưa ra hai lý do xây dựng chúng: một nơi trú ẩn an toàn khi có đe dọa hoặc tấn công, và một nơi tự nhiên mát vào mùa hè, ấm vào mùa đông [museum]. UNESCO cũng mô tả Kaymaklı và Derinkuyu là những thị trấn dưới lòng đất từng làm nơi trú ẩn trước các cuộc xâm lược của người Ả Rập [unesco].
+
+Bối cảnh lịch sử rõ ràng nhất cho sự mở rộng của những nơi trú ẩn này là thời kỳ người Ả Rập đột kích vào Cappadocia thuộc Byzantine, từ giữa thế kỷ thứ bảy đến đầu thế kỷ thứ mười một [bixio]. Điều đó không chứng minh mọi căn phòng ở Derinkuyu đều được đục vào thời ấy. Những khoang cũ hơn có thể đã được tái sử dụng, và các thế hệ sau có thể đã mở rộng chúng [bixio].
+
+## Người ta đã sống ở đó như thế nào?
+
+Cuộc sống được sắp xếp theo độ sâu. Những tầng gần mặt đất nhất phần lớn là chuồng gia súc, vì khó đưa gia súc xuống thấp hơn, trong khi hầm chứa, phòng ăn, nhà thờ và một nơi nấu mật đường nằm ở phía dưới [museum]. Nhà bếp và nơi chế biến nho nằm ở các tầng trên, nơi dễ mang lương thực vào hơn, và số lượng nhà bếp cho thấy việc nấu ăn là cho một cộng đồng chứ không phải cho một gia đình [museum].
+
+Đời sống tôn giáo cũng xuống phía dưới. Bộ này xác định có một trường truyền giáo ở tầng thứ hai [museum], và một nhà thờ có mặt bằng hình chữ thập được đến bằng cầu thang sau tầng thứ ba và thứ tư [turkishmuseums]. Đó là sự chuẩn bị cho việc ẩn náu hơn vài giờ, nhưng không chứng minh có ai sống ở phía dưới quanh năm.
+
+Không khí và nước được xây sẵn. Người ta đã đếm được hơn 50 giếng thông gió [nyvlt], và một giếng sâu khoảng 55 mét, nối với mặt đất, cũng được dùng làm giếng nước [museum]. Việc phòng thủ dựa vào các lối vào ẩn, những lối đi hẹp và những cánh cửa đá rộng từ 1 đến 1,6 mét đóng từ bên trong [survey] [dawkins]. Không phải tầng nào cũng đóng kín được: ở tầng đầu tiên không tìm thấy cánh cửa như vậy [survey].
+
+## Đã xác nhận, có khả năng, chưa biết
+
+**Đã xác nhận:** Derinkuyu là một quần thể lớn đục trong đá, có chuồng gia súc, hầm chứa, nhà bếp, phòng kho, nhà thờ, giếng thông gió, giếng nước và cửa đá lăn [museum] [survey], và nó đã được mô tả trong ấn phẩm in năm 1916 [dawkins].
+
+**Có khả năng:** sự mở rộng lớn của nó thành một nơi trú ẩn có tổ chức thuộc về những thế kỷ Byzantine có các cuộc đột kích của người Ả Rập, khoảng từ giữa thế kỷ thứ bảy đến đầu thế kỷ thứ mười một [bixio] [unesco], và người ta dùng nó trong trường hợp khẩn cấp trong khi cuộc sống thường ngày vẫn ở trên mặt đất.
+
+**Chưa biết:** ai đã đục căn phòng đầu tiên, bản đồ đầy đủ, sức chứa thật sự, và hàng nghìn người có thể ở phía dưới bao lâu [survey].
+
 Câu chuyện gói gọn trong một câu. Năm 1963, một người đàn ông ở thị trấn Derinkuyu của Thổ Nhĩ Kỳ phá một bức tường trong nhà mình và tìm thấy lối đi xuống một thành phố ngầm. Thành phố ấy có thật. Còn chữ “tìm thấy” thì cần xem lại.
 
 ## Người đàn ông không tên

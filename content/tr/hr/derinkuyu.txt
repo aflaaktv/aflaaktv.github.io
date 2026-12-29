@@ -1,12 +1,36 @@
-# cc82bc718c
-T Zar prije 1963. za Derinkuyu doista nitko nije znao?
-D Čovjek je probio zid i naišao na grad ispod svojega gradića. Knjiga tiskana 1916. već ga je opisala.
+# e6b8078011
+T Zašto je Derinkuyu izgrađen pod zemljom i kako su ljudi ondje živjeli?
+D Bilo je to utvrđeno sklonište ispod gradića: životinje, spremljena hrana, bunari, zračna okna, kuhinje i crkve dolje, običan život gore.
 C Prije 1963. nitko nije znao za podzemni grad Derinkuyu | Knjiga tiskana u Cambridgeu 1916. opisuje posjet njegovim hodnicima.
 C Ljudi su podzemne prostorije Derinkuyua koristili kao sklonište | Štite ih kamena vrata koja se zatvaraju iznutra, a seljani toga kraja takva su mjesta zvali skloništima.
 C Podzemni grad Derinkuyu mogao je primiti 20.000 ljudi | Objavljene brojke kreću se od 3.000 do 50.000. Ni iza jedne nismo našli izračun.
 C Podzemni grad Derinkuyu iskopali su Hetiti | Tako kažu neki autori. Nismo našli datiran predmet s toga mjesta koji bi to dokazao.
 C Radnici su 1995. otkrili tunele koji vode do Sfinge | Tvrdnja potječe iz kratkog odlomka iz 2011. Nismo našli izvještaj o iskapanju.
 ===
+Derinkuyu je izgrađen kao utvrđeno sklonište ispod gradića, a ne kao običan grad u kojem se živjelo cijele godine. Kad bi došla opasnost, ljudi su mogli sići sa životinjama i spremljenom hranom, zatvoriti za sobom teška kamena vrata, zahvatiti vodu, disati kroz okomita okna, kuhati, obavljati bogoslužje i čekati da pljačkaši odu [museum] [unesco] [bixio]. Tko je isklesao prve prostorije, koliko je ljudi mogao primiti i koliko su dugo mogli ostati, i dalje je nepoznato [survey].
+
+## Zašto je izgrađen pod zemljom?
+
+U Kapadokiji ima između 150 i 200 podzemnih naselja različitih veličina, od kojih je većina isklesana prema dolje u mekanom vulkanskom tufu. Ministarstvo kulture i turizma navodi dva razloga za njihovu izgradnju: sigurno sklonište tijekom prijetnje ili napada i mjesto koje je ljeti prirodno hladno, a zimi toplo [museum]. UNESCO Kaymaklı i Derinkuyu također opisuje kao podzemne gradove koji su služili kao skloništa od arapskih invazija [unesco].
+
+Najjasniji povijesni kontekst za širenje tih skloništa jest doba arapskih pljačkaških pohoda na bizantsku Kapadokiju, od sredine sedmoga do početka jedanaestoga stoljeća [bixio]. To ne dokazuje da je svaka prostorija u Derinkuyuu isklesana tada. Ranije šupljine mogle su biti ponovno upotrijebljene, a kasniji naraštaji mogli su ih proširiti [bixio].
+
+## Kako su ljudi ondje živjeli?
+
+Život je bio raspoređen po dubini. Katovi najbliži površini bili su uglavnom staje, jer je životinje bilo teško odvesti niže, dok su podrumi, blagovaonice, crkve i prostorija za kuhanje melase bili niže [museum]. Kuhinje i prostorije za preradu grožđa nalazile su se na gornjim katovima, kamo je zalihe bilo lakše unijeti, a broj kuhinja upućuje na kuhanje za zajednicu, a ne za jednu obitelj [museum].
+
+Vjerski život također je silazio dolje. Ministarstvo na drugom katu smješta misionarsku školu [museum], a do crkve križnoga tlocrta dolazi se stubama nakon trećega i četvrtoga kata [turkishmuseums]. To je priprema za više od nekoliko sati skrivanja, ali ne dokazuje da je itko dolje živio cijele godine.
+
+Zrak i voda bili su ugrađeni. Izbrojeno je više od 50 ventilacijskih okana [nyvlt], a jedno okno duboko oko 55 metara, povezano s površinom, služilo je i kao bunar [museum]. Obrana se temeljila na skrivenim ulazima, uskim prolazima i kamenim vratima širokim od 1 do 1,6 metara, koja su se zatvarala iznutra [survey] [dawkins]. Nije se mogao zapečatiti svaki kat: takva vrata nisu nađena na prvoj razini [survey].
+
+## Potvrđeno, vjerojatno, nepoznato
+
+**Potvrđeno:** Derinkuyu je velik kompleks isklesan u stijeni sa stajama, podrumima, kuhinjama, spremištima, crkvama, ventilacijskim oknima, bunarima i kotrljajućim kamenim vratima [museum] [survey], a opisan je u tisku 1916. [dawkins].
+
+**Vjerojatno:** njegovo veliko širenje kao organiziranoga skloništa pripada bizantskim stoljećima arapskih pljačkaških pohoda, otprilike od sredine sedmoga do početka jedanaestoga stoljeća [bixio] [unesco], a ljudi su ga upotrebljavali u izvanrednim situacijama, dok je običan život ostajao na površini.
+
+**Nepoznato:** tko je isklesao prvu prostoriju, cjelovit plan, pravi kapacitet i koliko je dugo tisuće ljudi moglo ostati dolje [survey].
+
 Priča stane u jednu rečenicu. Godine 1963. čovjek u turskom gradiću Derinkuyuu srušio je zid svoje kuće i našao put dolje u podzemni grad. Grad je stvaran. Riječ „našao” zaslužuje još jedan pogled.
 
 ## Čovjek bez imena

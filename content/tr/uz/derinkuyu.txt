@@ -1,12 +1,36 @@
-# cc82bc718c
-T 1963-yilgacha Derinkuyuni haqiqatan ham hech kim bilmaganmi?
-D Bir kishi devorni buzib, o‘z shaharchasi ostida shaharga duch keldi. 1916-yilda bosilgan kitob esa uni allaqachon tasvirlagan edi.
+# e6b8078011
+T Derinkuyu nima uchun yer ostida qurilgan va odamlar u yerda qanday yashagan?
+D U shaharcha ostidagi himoyalangan boshpana edi: hayvonlar, saqlangan oziq-ovqat, quduqlar, shamollatish quduqlari, oshxonalar va cherkovlar pastda, odatdagi hayot yuqorida bo‘lgan.
 C 1963-yilgacha Derinkuyu yer osti shahrini hech kim bilmagan | 1916-yilda Kembrijda bosilgan kitob uning yo‘laklariga qilingan tashrifni tasvirlaydi.
 C Odamlar Derinkuyuning yer osti xonalaridan boshpana sifatida foydalangan | Ularni ichkaridan yopiladigan tosh eshiklar himoya qiladi, shu hudud qishloqlari aholisi ham bunday joylarni boshpana deb atagan.
 C Derinkuyu yer osti shahriga 20 000 kishi sig‘gan | Nashr etilgan raqamlar 3000 dan 50 000 gacha. Ularning birortasi ortida hisob-kitob topmadik.
 C Derinkuyu yer osti shahrini xettlar qazigan | Ba’zi mualliflar shunday deydi. Buni isbotlaydigan, shu joydan chiqqan va yoshi aniqlangan buyumni topmadik.
 C 1995-yilda ishchilar Sfinksga olib boradigan tunnellarni ochgan | Bu da’vo 2011-yildagi qisqa parchaga borib taqaladi. Qazishma hisobotini topmadik.
 ===
+Derinkuyu shaharcha ostidagi himoyalangan boshpana sifatida qurilgan, yil bo‘yi yashaladigan odatdagi shahar sifatida emas. Xavf kelganda odamlar hayvonlari va saqlagan oziq-ovqatlari bilan pastga tushishi, ortlaridan og‘ir tosh eshiklarni yopishi, suv olishi, vertikal quduqlardan nafas olishi, ovqat pishirishi, ibodat qilishi va bosqinchilar ketishini kutishi mumkin edi [museum] [unesco] [bixio]. Birinchi xonalarni kim o‘ygani, unga qancha odam sig‘gani va ular qancha vaqt tura olgani hali ham noma’lum [survey].
+
+## Nima uchun yer ostida qurilgan?
+
+Kappadokiyada turli kattalikdagi 150 tadan 200 tagacha yer osti aholi punkti bor, ularning aksariyati yumshoq vulqon tufi ichiga pastga qarab o‘yilgan. Madaniyat va turizm vazirligi ularni qurishning ikki sababini keltiradi: tahdid yoki hujum paytidagi xavfsiz boshpana va yozda tabiiy salqin, qishda iliq joy [museum]. YuNESKO ham Kaymakli va Derinkuyuni arab bosqinlaridan boshpana vazifasini o‘tagan yer osti shaharchalari deb tasvirlaydi [unesco].
+
+Bu boshpanalarning kengayishining eng aniq tarixiy konteksti VII asr o‘rtalaridan XI asr boshlarigacha Vizantiya Kappadokiyasiga arab bosqinlari davridir [bixio]. Bu Derinkuyudagi har bir xona o‘shanda o‘yilganini isbotlamaydi. Eski bo‘shliqlar qayta ishlatilgan, keyingi avlodlar esa ularni kattalashtirgan bo‘lishi mumkin [bixio].
+
+## Odamlar u yerda qanday yashagan?
+
+Hayot chuqurlikka qarab tartibga solingan edi. Yuzaga eng yaqin qavatlar asosan otxonalar bo‘lgan, chunki hayvonlarni pastroqqa olib tushish qiyin edi, yerto‘lalar, ovqatlanish zallari, cherkovlar va shinni qaynatiladigan joy esa pastda joylashgan [museum]. Oshxonalar va uzum qayta ishlanadigan joylar yuqori qavatlarda bo‘lgan, u yerga oziq-ovqat olib kirish osonroq edi, oshxonalarning soni esa bitta oila uchun emas, jamoa uchun ovqat pishirilganini ko‘rsatadi [museum].
+
+Diniy hayot ham pastga tushgan. Vazirlik ikkinchi qavatdagi missionerlik maktabini ko‘rsatadi [museum], xochsimon rejali cherkovga esa uchinchi va to‘rtinchi qavatlardan keyin zinalar orqali boriladi [turkishmuseums]. Bu bir necha soat yashirinishdan ko‘prog‘iga tayyorgarlikdir, lekin kimdir pastda yil bo‘yi yashaganini isbotlamaydi.
+
+Havo va suv ham ichiga qurilgan edi. 50 dan ortiq shamollatish qudug‘i sanalgan [nyvlt], yuzaga ulangan, chuqurligi taxminan 55 metr bo‘lgan bir quduq suv qudug‘i sifatida ham ishlatilgan [museum]. Himoya yashirin kirish joylariga, tor yo‘laklarga va ichkaridan yopiladigan, eni 1 dan 1,6 metrgacha bo‘lgan tosh eshiklarga tayangan [survey] [dawkins]. Har bir qavatni yopib bo‘lmagan: birinchi darajada bunday eshiklar topilmagan [survey].
+
+## Tasdiqlangan, ehtimoliy, noma’lum
+
+**Tasdiqlangan:** Derinkuyu otxonalar, yerto‘lalar, oshxonalar, omborxonalar, cherkovlar, shamollatish quduqlari, quduqlar va g‘ildirab yopiladigan tosh eshiklari bor katta qoya o‘yma majmuadir [museum] [survey] va u 1916-yilda bosma nashrda tasvirlangan [dawkins].
+
+**Ehtimoliy:** uning tartibli boshpana sifatida katta kengayishi arab bosqinlarining Vizantiya asrlariga, taxminan VII asr o‘rtalaridan XI asr boshlarigacha bo‘lgan davrga to‘g‘ri keladi [bixio] [unesco] va odamlar undan favqulodda holatlarda foydalangan, odatdagi hayot esa yuzada davom etgan.
+
+**Noma’lum:** birinchi xonani kim o‘ygani, to‘liq chizma, haqiqiy sig‘imi va minglab odam pastda qancha vaqt tura olgani [survey].
+
 Bu voqea bitta gapga sig‘adi. 1963-yilda Turkiyaning Derinkuyu shaharchasida bir kishi uyining devorini buzib, yer osti shahriga tushadigan yo‘l topdi. Shahar haqiqiy. “Topdi” degan so‘zga esa yana bir bor qarash kerak.
 
 ## Ismi noma’lum odam

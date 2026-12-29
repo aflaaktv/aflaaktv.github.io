@@ -1,12 +1,36 @@
-# cc82bc718c
-T Chiar nu știa nimeni de Derinkuyu înainte de 1963?
-D Un om a spart un zid și a dat peste un oraș aflat sub orășelul său. O carte tipărită în 1916 îl descrisese deja.
+# e6b8078011
+T De ce a fost construit Derinkuyu sub pământ și cum trăiau oamenii acolo?
+D Era un refugiu apărat sub orășel: animale, hrană depozitată, fântâni, puțuri de aerisire, bucătării și biserici dedesubt, viața obișnuită deasupra.
 C Nimeni nu știa de orașul subteran Derinkuyu înainte de 1963 | O carte de la Cambridge tipărită în 1916 descrie o vizită în galeriile lui.
 C Oamenii au folosit încăperile subterane de la Derinkuyu ca refugiu | Le apără uși de piatră care se închid din interior, iar sătenii din regiune numeau asemenea locuri refugii.
 C Orașul subteran Derinkuyu putea adăposti 20.000 de oameni | Cifrele publicate merg de la 3.000 la 50.000. Nu am găsit un calcul în spatele niciuneia.
 C Hitiții au săpat orașul subteran Derinkuyu | Unii autori spun asta. Nu am găsit niciun obiect datat din sit care să o dovedească.
 C În 1995, niște muncitori au descoperit tuneluri care duc spre Sfinx | Afirmația provine dintr-un scurt pasaj din 2011. Nu am găsit un raport de săpătură.
 ===
+Derinkuyu a fost construit ca refugiu apărat sub orășel, nu ca un oraș obișnuit locuit tot anul. Când venea primejdia, oamenii puteau coborî cu animalele și hrana depozitată, închide în urma lor uși grele de piatră, scoate apă, respira prin puțuri verticale, găti, se ruga și aștepta plecarea atacatorilor [museum] [unesco] [bixio]. Cine a săpat primele încăperi, câți oameni putea adăposti și cât puteau rămâne acolo nu se știe încă [survey].
+
+## De ce a fost construit sub pământ?
+
+Capadocia are între 150 și 200 de așezări subterane de mărimi diferite, cele mai multe săpate în jos în tuf vulcanic moale. Ministerul Culturii și Turismului dă două motive pentru construirea lor: un refugiu sigur în caz de amenințare sau atac și un loc răcoros vara și cald iarna în mod natural [museum]. UNESCO descrie la rândul său Kaymaklı și Derinkuyu ca orășele subterane care au servit drept refugii împotriva invaziilor arabe [unesco].
+
+Cel mai clar context istoric al extinderii acestor refugii este epoca raidurilor arabe în Capadocia bizantină, de la mijlocul secolului al VII-lea până la începutul secolului al XI-lea [bixio]. Aceasta nu dovedește că fiecare încăpere de la Derinkuyu a fost săpată atunci. Cavități mai vechi ar fi putut fi refolosite, iar generațiile ulterioare le-ar fi putut mări [bixio].
+
+## Cum trăiau oamenii acolo?
+
+Viața era organizată după adâncime. Etajele cele mai apropiate de suprafață erau în cea mai mare parte grajduri, pentru că animalele erau greu de dus mai jos, în timp ce dedesubt se aflau pivnițe, săli de mese, biserici și un loc pentru fierberea melasei [museum]. Bucătăriile și locurile de prelucrare a strugurilor se aflau la etajele superioare, unde proviziile erau mai ușor de adus, iar numărul bucătăriilor sugerează gătitul pentru o comunitate, nu pentru o singură familie [museum].
+
+Și viața religioasă cobora sub pământ. Ministerul identifică o școală misionară la al doilea etaj [museum], iar la o biserică cu plan în cruce se ajunge pe scări după etajele al treilea și al patrulea [turkishmuseums]. Aceasta arată o pregătire pentru mai mult decât câteva ore de ascundere, dar nu dovedește că cineva locuia dedesubt tot anul.
+
+Aerul și apa erau integrate în construcție. Au fost numărate peste 50 de puțuri de aerisire [nyvlt], iar un puț adânc de circa 55 de metri, legat de suprafață, era folosit și ca fântână de apă [museum]. Apărarea se baza pe intrări ascunse, pasaje înguste și uși de piatră cu diametrul de 1 până la 1,6 metri, care se închideau din interior [survey] [dawkins]. Nu fiecare etaj putea fi sigilat: la primul nivel nu au fost găsite astfel de uși [survey].
+
+## Confirmat, probabil, necunoscut
+
+**Confirmat:** Derinkuyu este un mare complex săpat în stâncă, cu grajduri, pivnițe, bucătării, încăperi de depozitare, biserici, puțuri de aerisire, fântâni și uși de piatră rulante [museum] [survey], și a fost descris în tipar în 1916 [dawkins].
+
+**Probabil:** marea sa extindere ca refugiu organizat aparține secolelor bizantine ale raidurilor arabe, aproximativ de la mijlocul secolului al VII-lea până la începutul secolului al XI-lea [bixio] [unesco], iar oamenii îl foloseau în situații de urgență, în timp ce viața obișnuită rămânea la suprafață.
+
+**Necunoscut:** cine a săpat prima încăpere, planul complet, capacitatea adevărată și cât timp ar fi putut rămâne mii de oameni dedesubt [survey].
+
 Povestea încape într-o frază. În 1963, un om din orășelul turcesc Derinkuyu a dărâmat un zid al casei sale și a găsit o cale care cobora într-un oraș subteran. Orașul este real. Cuvântul „găsit” merită o a doua privire.
 
 ## Omul fără nume

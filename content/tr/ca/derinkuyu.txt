@@ -1,12 +1,36 @@
-# cc82bc718c
-T És cert que ningú no coneixia Derinkuyu abans del 1963?
-D Un home va foradar una paret i va topar amb una ciutat sota el seu poble. Un llibre imprès el 1916 ja l’havia descrita.
+# e6b8078011
+T Per què Derinkuyu es va construir sota terra i com hi vivia la gent?
+D Era un refugi defensat sota el poble: animals, aliments emmagatzemats, pous, pous de ventilació, cuines i esglésies a sota, i la vida ordinària a la superfície.
 C Ningú no coneixia la ciutat subterrània de Derinkuyu abans del 1963 | Un llibre de Cambridge imprès el 1916 descriu una visita a les seves galeries.
 C La gent feia servir les sales subterrànies de Derinkuyu com a refugi | Les protegeixen portes de pedra que es tanquen per dins, i els vilatans de la regió anomenaven refugis aquests llocs.
 C La ciutat subterrània de Derinkuyu podia acollir 20.000 persones | Les xifres publicades van de 3.000 a 50.000. No hem trobat cap càlcul al darrere de cap d’elles.
 C Els hitites van excavar la ciutat subterrània de Derinkuyu | Ho diuen alguns autors. No hem trobat cap objecte datat del jaciment que ho demostri.
 C El 1995 uns obrers van descobrir túnels que porten a l’Esfinx | L’afirmació ve d’un passatge breu del 2011. No hem trobat cap informe d’excavació.
 ===
+Derinkuyu es va construir com un refugi defensat sota el poble, no com una ciutat ordinària habitada tot l’any. Quan arribava el perill, la gent podia baixar amb els seus animals i els aliments emmagatzemats, tancar darrere seu pesades portes de pedra, treure aigua, respirar pels pous verticals, cuinar, resar i esperar que els assaltants marxessin [museum] [unesco] [bixio]. Qui va excavar les primeres sales, quanta gent hi cabia i quant de temps s’hi podien quedar encara no se sap [survey].
+
+## Per què es va construir sota terra?
+
+A la Capadòcia hi ha entre 150 i 200 assentaments subterranis de mides diferents, la majoria excavats cap avall en tova volcànica tova. El Ministeri de Cultura i Turisme dona dues raons per construir-los: un refugi segur durant una amenaça o un atac, i un lloc naturalment fresc a l’estiu i càlid a l’hivern [museum]. La UNESCO també descriu Kaymaklı i Derinkuyu com a ciutats subterrànies que servien de refugi contra les invasions àrabs [unesco].
+
+El context històric més clar de l’expansió d’aquests refugis és l’època de les incursions àrabs a la Capadòcia bizantina, de mitjan segle VII a principis de l’XI [bixio]. Això no demostra que totes les sales de Derinkuyu s’excavessin aleshores. Es poden haver reutilitzat cavitats anteriors, i generacions posteriors les poden haver ampliat [bixio].
+
+## Com hi vivia la gent?
+
+La vida s’organitzava segons la profunditat. Les plantes més properes a la superfície eren sobretot estables, perquè era difícil baixar els animals més avall, mentre que els cellers, els menjadors, les esglésies i un lloc per bullir melassa quedaven a sota [museum]. Les cuines i els llocs per processar el raïm eren a les plantes superiors, on era més fàcil entrar-hi les provisions, i el nombre de cuines suggereix que es cuinava per a una comunitat i no per a una sola família [museum].
+
+La vida religiosa també va baixar. El ministeri identifica una escola missionera a la segona planta [museum], i s’arriba per unes escales, després de la tercera i la quarta planta, a una església de planta en creu [turkishmuseums]. Això és una preparació per a més que unes poques hores d’amagatall, però no demostra que ningú visqués a sota tot l’any.
+
+L’aire i l’aigua hi eren incorporats. S’han comptat més de 50 pous de ventilació [nyvlt], i un pou d’uns 55 metres de profunditat, connectat amb la superfície, també s’utilitzava com a pou d’aigua [museum]. La defensa es basava en entrades amagades, passadissos estrets i portes de pedra d’1 a 1,6 metres de diàmetre que es tancaven per dins [survey] [dawkins]. No totes les plantes es podien segellar: al primer nivell no s’hi han trobat portes d’aquesta mena [survey].
+
+## Confirmat, probable, desconegut
+
+**Confirmat:** Derinkuyu és un gran complex excavat a la roca, amb estables, cellers, cuines, magatzems, esglésies, pous de ventilació, pous d’aigua i portes de pedra rodants [museum] [survey], i es va descriure en un llibre imprès el 1916 [dawkins].
+
+**Probable:** la seva gran expansió com a refugi organitzat pertany als segles bizantins de les incursions àrabs, aproximadament de mitjan segle VII a principis de l’XI [bixio] [unesco], i la gent l’utilitzava en emergències mentre la vida ordinària es mantenia a la superfície.
+
+**Desconegut:** qui va excavar la primera sala, el plànol complet, la capacitat real i quant de temps hi podien romandre milers de persones [survey].
+
 La història cap en una frase. El 1963, un home del poble turc de Derinkuyu va enderrocar una paret de casa seva i va trobar un pas que baixava a una ciutat subterrània. La ciutat és real. La paraula «trobar» demana una segona mirada.
 
 ## L’home sense nom

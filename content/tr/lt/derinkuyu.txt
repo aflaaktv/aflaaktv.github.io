@@ -1,12 +1,36 @@
-# cc82bc718c
-T Ar Derinkuju iki 1963 m. tikrai niekas nežinojo?
-D Vyras pralaužė sieną ir po savo miesteliu aptiko kitą miestą. 1916 m. išspausdinta knyga jį jau buvo aprašiusi.
+# e6b8078011
+T Kodėl Derinkuju iškirstas po žeme ir kaip žmonės ten gyveno?
+D Tai buvo ginama slėptuvė po miesteliu: apačioje – gyvuliai, maisto atsargos, šuliniai, ventiliacijos šachtos, virtuvės ir bažnyčios, viršuje – kasdienis gyvenimas.
 C Iki 1963 m. apie požeminį Derinkuju miestą niekas nežinojo | 1916 m. Kembridže išspausdinta knyga aprašo apsilankymą jo galerijose.
 C Žmonės naudojo Derinkuju požemines patalpas kaip slėptuvę | Jas saugo iš vidaus uždaromos akmeninės durys, o krašto kaimiečiai tokias vietas vadino slėptuvėmis.
 C Požeminiame Derinkuju mieste tilpo 20 000 žmonių | Skelbiami skaičiai svyruoja nuo 3000 iki 50 000. Nė vieno iš jų skaičiavimo neradome.
 C Požeminį Derinkuju miestą iškasė hetitai | Taip sako kai kurie autoriai. Neradome jokio datuoto daikto iš šios vietos, kuris tai įrodytų.
 C 1995 m. darbininkai atidengė tunelius, vedančius prie Sfinkso | Teiginys kilęs iš trumpos 2011 m. pastraipos. Kasinėjimų ataskaitos neradome.
 ===
+Derinkuju buvo įrengtas kaip ginama slėptuvė po miesteliu, o ne kaip įprastas miestas, kuriame gyventa ištisus metus. Kilus pavojui žmonės galėjo nusileisti su gyvuliais ir maisto atsargomis, užsidaryti už savęs sunkias akmenines duris, semti vandenį, kvėpuoti pro vertikalias šachtas, gaminti maistą, melstis ir laukti, kol užpuolikai pasitrauks [museum] [unesco] [bixio]. Kas iškirto pirmąsias patalpas, kiek žmonių čia tilpo ir kiek ilgai jie galėjo išbūti, vis dar nežinoma [survey].
+
+## Kodėl jis įrengtas po žeme?
+
+Kapadokijoje yra nuo 150 iki 200 įvairaus dydžio požeminių gyvenviečių, dauguma jų iškirstos žemyn minkštame vulkaniniame tufe. Kultūros ir turizmo ministerija nurodo dvi jų įrengimo priežastis: saugią slėptuvę grėsmės ar puolimo metu ir vietą, kuri vasarą natūraliai vėsi, o žiemą šilta [museum]. UNESCO taip pat aprašo Kaymaklı ir Derinkuju kaip požeminius miestelius, tarnavusius slėptuvėmis nuo arabų invazijų [unesco].
+
+Aiškiausias istorinis šių slėptuvių plėtros kontekstas – arabų antpuolių į Bizantijos Kapadokiją laikotarpis nuo septintojo amžiaus vidurio iki vienuoliktojo pradžios [bixio]. Tai neįrodo, kad kiekviena Derinkuju patalpa iškirsta būtent tada. Senesnės ertmės galėjo būti panaudotos iš naujo, o vėlesnės kartos galėjo jas praplėsti [bixio].
+
+## Kaip žmonės ten gyveno?
+
+Gyvenimas buvo suskirstytas pagal gylį. Arčiausiai paviršiaus esantys aukštai daugiausia buvo arklidės, nes gyvulius buvo sunku nuvesti žemiau, o rūsiai, valgomosios salės, bažnyčios ir vieta melasai virti buvo apačioje [museum]. Virtuvės ir vynuogių perdirbimo vietos buvo viršutiniuose aukštuose, kur atsargas buvo lengviau įnešti, o virtuvių skaičius rodo, kad maistas gamintas bendruomenei, o ne vienai šeimai [museum].
+
+Į apačią persikėlė ir religinis gyvenimas. Ministerija antrajame aukšte nurodo misionierių mokyklą [museum], o praėjus trečiąjį ir ketvirtąjį aukštus laiptais nusileidžiama į kryžiaus plano bažnyčią [turkishmuseums]. Tai rodo pasirengimą slėptis ilgiau nei kelias valandas, bet neįrodo, kad kas nors apačioje gyveno ištisus metus.
+
+Oras ir vanduo buvo įrengti pačioje struktūroje. Suskaičiuota daugiau kaip 50 ventiliacijos šachtų [nyvlt], o viena maždaug 55 metrų gylio šachta, sujungta su paviršiumi, buvo naudojama ir kaip vandens šulinys [museum]. Gynyba rėmėsi paslėptais įėjimais, siaurais koridoriais ir 1–1,6 metro skersmens akmeninėmis durimis, uždaromomis iš vidaus [survey] [dawkins]. Užsandarinti buvo galima ne kiekvieną aukštą: pirmajame lygyje tokių durų nerasta [survey].
+
+## Patvirtinta, tikėtina, nežinoma
+
+**Patvirtinta:** Derinkuju yra didelis uoloje iškirstas kompleksas su arklidėmis, rūsiais, virtuvėmis, sandėliavimo patalpomis, bažnyčiomis, ventiliacijos šachtomis, šuliniais ir ridinėjamomis akmeninėmis durimis [museum] [survey], o spaudoje jis aprašytas 1916 m. [dawkins].
+
+**Tikėtina:** didžioji jo plėtra kaip organizuotos slėptuvės priklauso Bizantijos laikų arabų antpuolių amžiams, maždaug nuo septintojo amžiaus vidurio iki vienuoliktojo pradžios [bixio] [unesco], o žmonės juo naudojosi nepaprastaisiais atvejais, kasdieniam gyvenimui likus paviršiuje.
+
+**Nežinoma:** kas iškirto pirmąją patalpą, koks visas planas, kokia tikroji talpa ir kiek ilgai tūkstančiai žmonių galėjo išbūti apačioje [survey].
+
 Istorija telpa į vieną sakinį. 1963 m. Turkijos miestelio Derinkuju gyventojas išgriovė savo namo sieną ir rado kelią žemyn į požeminį miestą. Miestas tikras. O į žodį „rado“ verta pažvelgti dar kartą.
 
 ## Žmogus be vardo
