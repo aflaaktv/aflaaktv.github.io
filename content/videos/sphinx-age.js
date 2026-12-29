@@ -6,7 +6,7 @@ export default {
     dek: 'The evidence points to King Khafre of the Fourth Dynasty, about 4,500 years ago. No inscription from his reign says so, so here is the evidence, and what it does not prove.',
     body: `The Great Sphinx was most probably carved for King Khafre, builder of the second pyramid at Giza, during the Fourth Dynasty, about 4,500 years ago [ministry] [harvard]. That is the short answer. It is a strong conclusion from archaeology, not a fact read from an inscription: no text from Khafre's own time names the Sphinx or its maker.
 
-No inscription from the time of its making says who carved the Great Sphinx. That silence has filled up with theories: a lost civilisation, a buried library, a lion older than the pharaohs. The film puts five of them on trial. This page keeps the record.
+That silence has filled up with theories: a lost civilisation, a buried library, a lion older than the pharaohs. The film puts five of them on trial. This page keeps the record.
 
 ## What the stone itself says
 
@@ -71,7 +71,7 @@ So: who built the Great Sphinx? Most probably Khafre's workers, for Khafre, late
     dek: 'تشير الأدلة إلى الملك خفرع من الأسرة الرابعة، قبل نحو 4500 سنة. لكن لا نقش من عهده يقول ذلك، فهذه هي الأدلة، وهذا ما لا تثبته.',
     body: `الأرجح أن أبا الهول نُحت للملك خفرع، صاحب الهرم الثاني في الجيزة، في عصر الأسرة الرابعة، قبل نحو 4500 سنة [ministry] [harvard]. هذا هو الجواب المختصر. وهو استنتاج قوي من علم الآثار، لا حقيقة مقروءة في نقش: فلا نص من زمن خفرع نفسه يسمّي أبا الهول أو صانعه.
 
-لا نقش من زمن صنعه يقول من نحت أبا الهول. امتلأ هذا الصمت بالنظريات: حضارة ضائعة، ومكتبة مدفونة، وأسد أقدم من الفراعنة. يضع الفيلم خمسًا منها تحت المحاكمة، وهذه الصفحة هي محضر الجلسة.
+امتلأ هذا الصمت بالنظريات: حضارة ضائعة، ومكتبة مدفونة، وأسد أقدم من الفراعنة. يضع الفيلم خمسًا منها تحت المحاكمة، وهذه الصفحة هي محضر الجلسة.
 
 ## ما يقوله الحجر نفسه
 
