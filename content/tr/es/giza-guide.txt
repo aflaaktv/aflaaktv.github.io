@@ -1,9 +1,9 @@
-# 2eca7721e7
+# 2f9a888194
 T Visitar las pirámides de Guiza y la Esfinge: entradas, horarios y qué ver
 D La meseta de Guiza abre a las 7 de la mañana, el último acceso es a las 4 de la tarde y un adulto extranjero paga EGP 700. Precios consultados en los sitios oficiales el 30 de diciembre de 2026.
 S Abre a las 7 de la mañana, último acceso a las 4 de la tarde, adulto extranjero: EGP 700.
 S Empiece por el panorama y dedique media jornada a la meseta.
-S La entrada de la pirámide de Kefrén sube el 1 de abril de 2027.
+S Entrar en la pirámide de Keops requiere una entrada aparte: EGP 1.500.
 ===
 La meseta de Guiza abre a las 7 de la mañana, el último acceso es a las 4 de la tarde y un adulto extranjero paga EGP 700. Empiece temprano y dedíquele media jornada. Los precios y los horarios se consultaron el 30 de diciembre de 2026 en el sitio oficial de reservas y en el sitio del Ministerio de Turismo y Antigüedades [booking] [ministry].
 
@@ -28,7 +28,6 @@ La pirámide no ha mostrado todo lo que guarda. En 2017, los científicos detect
 - **Interior de la pirámide de Keops, suplemento:** EGP 1,500, estudiante 750 [booking].
 - **Interior de la pirámide de Kefrén, suplemento:** EGP 280, estudiante 140 [booking].
 - **Tumba de la reina Meresankh III, suplemento:** EGP 200, estudiante 100 [booking].
-- **Desde el 1 de abril de 2027:** la pirámide de Kefrén cuesta EGP 500, o EGP 250 para los estudiantes.
 - **Niños menores de seis años:** gratis. **Estudiantes:** hasta los 24 años, con un carné válido. **Fotografía con el teléfono:** gratis [booking].
 
 ## Horarios y cómo llegar

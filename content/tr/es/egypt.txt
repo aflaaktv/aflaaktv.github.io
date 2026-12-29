@@ -1,4 +1,4 @@
-# bca1ecde75
+# 16705cc05b
 T Egipto: guía de sus sitios antiguos y lugares de interés
 D Qué ver en Egipto en dos días o en una semana, con los precios de las entradas y los horarios consultados en los sitios oficiales el 30 de diciembre de 2026.
 S Dos días: Guiza, el Gran Museo Egipcio y Saqqara.
@@ -27,7 +27,7 @@ Egipto tiene pirámides de unos 4,500 años de antigüedad y templos en cuyas pa
 
 ## Antes de ir
 
-- **Visitantes árabes:** la página del ministerio sobre el Valle de los Reyes concede a los árabes el precio egipcio. Pregunte en cada taquilla, porque no todos los sitios lo indican [ministry].
+- **Visitantes árabes:** las páginas del ministerio indican solo dos precios, extranjero y egipcio. Si viene de un país árabe, pregunte en la taquilla [ministry].
 - **Estudiantes:** mitad de precio en la mayoría de los sitios, con un carné válido [booking].
 - **Los precios cambian:** consultamos estos el 30 de diciembre de 2026. Revíselos antes del día de su visita [ministry].
 

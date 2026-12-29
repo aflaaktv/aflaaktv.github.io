@@ -1,4 +1,4 @@
-# bca1ecde75
+# 16705cc05b
 T Ägypten: ein Reiseführer zu seinen antiken Stätten und Sehenswürdigkeiten
 D Was du in Ägypten in zwei Tagen oder einer Woche sehen kannst, mit Eintrittspreisen und Öffnungszeiten, am 30. Dezember 2026 auf den offiziellen Websites gelesen.
 S Zwei Tage: Gizeh, das Große Ägyptische Museum und Sakkara.
@@ -27,7 +27,7 @@ S Preise und Öffnungszeiten wurden am 30. Dezember 2026 auf offiziellen Website
 
 ## Bevor du fährst
 
-- **Arabische Besucher:** Die Seite des Ministeriums zum Tal der Könige gibt Arabern den ägyptischen Preis. Frage an jedem Ticketschalter nach, denn nicht jede Stätte sagt das [ministry].
+- **Arabische Besucher:** Die Seiten des Ministeriums nennen nur zwei Preise, für Ausländer und für Ägypter. Wenn du aus einem arabischen Land kommst, frage am Ticketschalter [ministry].
 - **Studierende:** halber Preis an den meisten Stätten, mit gültigem Ausweis [booking].
 - **Preise ändern sich:** Wir haben diese am 30. Dezember 2026 gelesen. Prüfe sie vor dem Tag deines Besuchs noch einmal [ministry].
 

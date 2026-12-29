@@ -1,4 +1,4 @@
-# bca1ecde75
+# 16705cc05b
 T Egipt: przewodnik po starożytnych miejscach i zabytkach
 D Co zobaczyć w Egipcie w dwa dni lub w tydzień, z cenami biletów i godzinami odczytanymi na oficjalnych stronach 30 grudnia 2026 roku.
 S Dwa dni: Giza, Wielkie Muzeum Egipskie i Sakkara.
@@ -27,7 +27,7 @@ Egipt ma piramidy liczące około 4,500 lat i świątynie, na których ścianach
 
 ## Zanim wyjedziesz
 
-- **Goście z krajów arabskich:** strona ministerstwa o Dolinie Królów przyznaje Arabom cenę egipską. Zapytaj w każdej kasie, bo nie każde miejsce o tym informuje [ministry].
+- **Goście z krajów arabskich:** strony ministerstwa podają tylko dwie ceny: dla obcokrajowców i dla Egipcjan. Jeśli jesteś z kraju arabskiego, zapytaj w kasie [ministry].
 - **Studenci:** połowa ceny w większości miejsc, z ważną legitymacją [booking].
 - **Ceny się zmieniają:** odczytaliśmy je 30 grudnia 2026 roku. Sprawdź je przed dniem wizyty [ministry].
 

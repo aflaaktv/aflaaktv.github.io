@@ -16,9 +16,46 @@ const filmSlugs = ['pyramids','hidden-rooms','merer-diary','sphinx-age','sphinx-
 const bookingSlugs = ['pyramids','sphinx-age','sphinx-nose','hidden-rooms','king-tut'];
 const show = guideLangs.includes(lang);
 const w = words[lang];
+const commission = {
+  ar: 'نحصل على عمولة إذا حجزت من الروابط في هذه الصفحة.',
+  en: 'We earn a commission if you book through the links on this page.',
+  de: 'Wir erhalten eine Provision, wenn du über die Links auf dieser Seite buchst.',
+  ru: 'Мы получаем комиссию, если вы бронируете по ссылкам на этой странице.',
+  pl: 'Otrzymujemy prowizję, jeśli zarezerwujesz przez linki na tej stronie.',
+  it: 'Riceviamo una commissione se prenoti tramite i link in questa pagina.',
+  fr: 'Nous recevons une commission si vous réservez via les liens de cette page.',
+  es: 'Recibimos una comisión si reserva a través de los enlaces de esta página.',
+};
+const visit = {
+  ar: 'زر المكان بنفسك', en: 'Visit the place yourself', de: 'Besuche den Ort selbst',
+  ru: 'Посетите место сами', pl: 'Odwiedź to miejsce sam', it: 'Visita il luogo di persona',
+  fr: 'Visitez le lieu vous-même', es: 'Visite el lugar usted mismo',
+};
+const tourWords = {
+  ar: ['الأهرامات والمتحف المصري الكبير في يوم','وادي الملوك ومعبد حتشبسوت','أبو سمبل من أسوان','نصف يوم في الأهرامات وأبي الهول','الأهرامات وسقارة وممفيس'],
+  en: ['Pyramids and Grand Egyptian Museum in a day','Valley of the Kings and Hatshepsut temple','Abu Simbel from Aswan','Half day at the pyramids and Sphinx','Pyramids, Saqqara and Memphis'],
+  de: ['Pyramiden und Großes Ägyptisches Museum an einem Tag','Tal der Könige und Hatschepsut-Tempel','Abu Simbel ab Assuan','Halber Tag bei Pyramiden und Sphinx','Pyramiden, Sakkara und Memphis'],
+  ru: ['Пирамиды и Большой Египетский музей за день','Долина царей и храм Хатшепсут','Абу-Симбел из Асуана','Полдня у пирамид и Сфинкса','Пирамиды, Саккара и Мемфис'],
+  pl: ['Piramidy i Wielkie Muzeum Egipskie w jeden dzień','Dolina Królów i świątynia Hatszepsut','Abu Simbel z Asuanu','Pół dnia przy piramidach i Sfinksie','Piramidy, Sakkara i Memfis'],
+  it: ['Piramidi e Grande Museo Egizio in un giorno','Valle dei Re e tempio di Hatshepsut','Abu Simbel da Assuan','Mezza giornata a piramidi e Sfinge','Piramidi, Saqqara e Menfi'],
+  fr: ['Pyramides et Grand Musée égyptien en un jour','Vallée des Rois et temple d’Hatchepsout','Abou Simbel depuis Assouan','Demi-journée aux pyramides et au Sphinx','Pyramides, Saqqarah et Memphis'],
+  es: ['Pirámides y Gran Museo Egipcio en un día','Valle de los Reyes y templo de Hatshepsut','Abu Simbel desde Asuán','Medio día en las pirámides y la Esfinge','Pirámides, Saqqara y Menfis'],
+};
+const tours = {
+  gem: 'cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104',
+  valley: 'luxor-l109/luxor-shared-full-day-tour-to-luxor-west-bank-t454032',
+  abusimbel: 'aswan-l543/from-aswan-abu-simbel-temple-day-trip-with-hotel-pickup-t431588',
+  half: 'cairo-l92/from-cairo-half-day-tour-to-pyramids-of-giza-and-the-sphinx-t281882',
+  saqqara: 'cairo-l92/giza-pyramids-sphinx-saqqara-and-dahshur-tour-from-cairo-t215709',
+};
+const booking = slug === 'egypt' ? [['gem',0,'egypt'],['valley',1,'egypt'],['abusimbel',2,'egypt']]
+  : slug === 'giza-guide' ? [['half',3,'eg-giza'],['saqqara',4,'eg-giza'],['gem',0,'eg-giza']]
+  : slug === 'king-tut' ? [['valley',1,'king-tut']]
+  : bookingSlugs.includes(slug) ? [['half',3,slug]] : [];
+const tourUrl = (key, cmp) => `https://www.getyourguide.com/${lang === 'ar' ? 'ar-eg/' : ''}${tours[key]}/?partner_id=RKVEMFD&utm_medium=online_publisher&cmp=${cmp}`;
+
 ---
 {show && slug === 'giza-guide' && <nav class="pair"><ul>{filmSlugs.map((s, i) => <li><a href={href(lang, `films/${s}/`)}>{w[i + 2]}</a></li>)}<li><a href={href(lang, 'articles/egypt/')}>{w[1]}</a></li></ul></nav>}
 {show && slug === 'egypt' && <nav class="pair"><ul><li><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></li></ul></nav>}
 {show && filmSlugs.includes(slug) && <p class="note"><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></p>}
-{/* Booking place: hidden until the owner provides links. When links appear, put the commission line above the first link, in the page language, with rel="sponsored". */}
-{(slug === 'egypt' || slug === 'giza-guide' || bookingSlugs.includes(slug)) && <span hidden data-booking-slot></span>}
+{show && booking.length > 0 && <section><h2>{visit[lang]}</h2><p class="note">{commission[lang]}</p><ul>{booking.map(([key, i, cmp]) => <li><a href={tourUrl(key, cmp)} rel="sponsored">{tourWords[lang][i]}</a></li>)}</ul></section>}

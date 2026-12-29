@@ -1,9 +1,9 @@
-# 2eca7721e7
+# 2f9a888194
 T Die Pyramiden von Gizeh und die Sphinx besuchen: Eintrittskarten, Öffnungszeiten und was du sehen kannst
 D Das Plateau von Gizeh öffnet um 7 Uhr morgens, letzter Einlass ist um 4 Uhr nachmittags, und ein ausländischer Erwachsener zahlt EGP 700. Preise, am 30. Dezember 2026 auf offiziellen Websites gelesen.
 S Öffnet um 7 Uhr morgens, letzter Einlass um 4 Uhr nachmittags, ausländische Erwachsene EGP 700.
 S Beginne am Panorama und nimm dir für das Plateau einen halben Tag.
-S Die Eintrittskarte für die Pyramide des Chephren steigt am 1. April 2027.
+S Für das Innere der Cheops-Pyramide brauchst du eine separate Eintrittskarte: EGP 1.500.
 ===
 Das Plateau von Gizeh öffnet um 7 Uhr morgens, der letzte Einlass ist um 4 Uhr nachmittags, und ein ausländischer Erwachsener zahlt EGP 700. Beginne früh und nimm dir einen halben Tag dafür. Preise und Öffnungszeiten wurden am 30. Dezember 2026 auf der offiziellen Buchungswebsite und der Website des Ministeriums für Tourismus und Altertümer gelesen [booking] [ministry].
 
@@ -28,7 +28,6 @@ Die Pyramide hat nicht alles gezeigt, was sie enthält. 2017 entdeckten Wissensc
 - **In die Pyramide des Cheops hinein, extra:** EGP 1,500, Studierende 750 [booking].
 - **In die Pyramide des Chephren hinein, extra:** EGP 280, Studierende 140 [booking].
 - **Grab der Königin Meresanch III., extra:** EGP 200, Studierende 100 [booking].
-- **Ab dem 1. April 2027:** Die Pyramide des Chephren kostet EGP 500 oder EGP 250 für Studierende.
 - **Kinder unter sechs:** frei. **Studierende:** bis zum Alter von 24, mit gültigem Ausweis. **Fotografieren mit dem Handy:** frei [booking].
 
 ## Öffnungszeiten und Anfahrt

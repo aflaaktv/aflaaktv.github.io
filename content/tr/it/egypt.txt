@@ -1,4 +1,4 @@
-# bca1ecde75
+# 16705cc05b
 T Egitto: guida ai suoi siti antichi e alle sue attrazioni
 D Che cosa vedere in Egitto in due giorni o in una settimana, con prezzi dei biglietti e orari letti sui siti ufficiali il 30 dicembre 2026.
 S Due giorni: Giza, il Grande Museo Egiziano e Saqqara.
@@ -27,7 +27,7 @@ L'Egitto ha piramidi di circa 4,500 anni e templi dove la pittura aderisce ancor
 
 ## Prima di partire
 
-- **Visitatori arabi:** la pagina del ministero sulla Valle dei Re concede agli arabi il prezzo egiziano. Chiedi a ogni biglietteria, perché non tutti i siti lo dicono [ministry].
+- **Visitatori arabi:** le pagine del ministero indicano solo due prezzi, per gli stranieri e per gli egiziani. Se vieni da un paese arabo, chiedi alla biglietteria [ministry].
 - **Studenti:** metà prezzo nella maggior parte dei siti, con una tessera valida [booking].
 - **I prezzi cambiano:** li abbiamo letti il 30 dicembre 2026. Controllali prima del giorno della visita [ministry].
 
