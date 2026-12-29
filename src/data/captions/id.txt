@@ -52,3 +52,6 @@ antikythera|Pecahan terbesar mekanisme Antikythera, dengan roda gigi utamanya. M
 antikythera2|Sisi lain dari pecahan yang sama: sisi ini menghadap ke bagian belakang mesin
 teneakouros|Kouros dari Tenea, patung marmer dari sekitar 560 SM, ditemukan dekat kota kuno itu pada 1846. Glyptothek, München. Patung ini bukan dari kuil yang ditemukan
 trajancamp|Tentara Romawi membangun benteng, pada Tiang Trajanus di Roma. Cetakan di Museum Sejarah Nasional Rumania, Bukares. Ini bukan kamp dalam berita ini
+denderachurch|Reruntuhan gereja di kompleks kuil Dendera. Foto ini menunjukkan lokasinya, bukan bangunan yang baru ditemukan
+tunguskaforest|Pohon tumbang di dekat Tunguska, difoto oleh ekspedisi Leonid Kulik pada Mei 1929, 21 tahun setelah ledakan
+chelyabinsktrail|Jejak yang ditinggalkan meteor Chelyabinsk pada 15 Februari 2013. Foto ini bukan peristiwa Tunguska

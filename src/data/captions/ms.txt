@@ -52,3 +52,6 @@ antikythera|Serpihan terbesar mekanisme Antikythera dengan roda gear utamanya. M
 antikythera2|Sisi lain serpihan yang sama: sisi ini menghadap ke bahagian belakang mesin
 teneakouros|Kouros dari Tenea, arca marmar dari sekitar 560 SM, ditemukan dekat bandar purba itu pada 1846. Glyptothek, Munich. Arca ini bukan dari kuil yang ditemukan
 trajancamp|Askar Rom membina kubu, pada Tiang Trajan di Rom. Acuan di Muzium Sejarah Negara Romania, Bucharest. Ini bukan kem dalam berita ini
+denderachurch|Runtuhan gereja di perkarangan kuil Dendera. Foto ini menunjukkan tapaknya, bukan bangunan yang baru ditemukan
+tunguskaforest|Pokok tumbang berhampiran Tunguska, difoto oleh ekspedisi Leonid Kulik pada Mei 1929, 21 tahun selepas letupan
+chelyabinsktrail|Jejak yang ditinggalkan meteor Chelyabinsk pada 15 Februari 2013. Foto ini bukan peristiwa Tunguska

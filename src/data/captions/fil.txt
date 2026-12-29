@@ -52,3 +52,6 @@ antikythera|Ang pinakamalaking piraso ng mekanismong Antikythera, kasama ang pan
 antikythera2|Ang kabilang panig ng parehong piraso: nakaharap ito sa likod ng makina
 teneakouros|Ang Kouros ng Tenea, estatwang marmol mula noong mga 560 BC, natagpuan malapit sa sinaunang lungsod noong 1846. Glyptothek, Munich. Hindi ito mula sa natuklasang templo
 trajancamp|Mga sundalong Romano na nagtatayo ng kuta, sa Haligi ni Trajan sa Roma. Hulma sa Pambansang Museo ng Kasaysayan ng Romania, Bucharest. Hindi ito ang kampo sa balitang ito
+denderachurch|Mga guho ng simbahan sa bakuran ng templo sa Dendera. Ang lugar ang nasa larawan, hindi ang bagong natuklasang gusali
+tunguskaforest|Mga natumbang puno malapit sa Tunguska, kuha ng ekspedisyon ni Leonid Kulik noong Mayo 1929, 21 taon matapos ang pagsabog
+chelyabinsktrail|Ang bakas na iniwan ng bulalakaw ng Chelyabinsk noong Pebrero 15, 2013. Hindi ito larawan ng pangyayari sa Tunguska
