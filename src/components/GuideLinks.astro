@@ -1,0 +1,24 @@
+---
+import { href } from '../data/langs.js';
+const { lang, slug } = Astro.props;
+const guideLangs = ['ar','en','de','ru','pl','it','fr','es'];
+const words = {
+  ar: ['دليل زيارة أهرامات الجيزة وأبي الهول: التذاكر والمواعيد وما تراه','دليل مصر: المواقع الأثرية والسياحية','كيف بُنيت الأهرامات؟','هل في الهرم الأكبر غرف مخفية؟','ماذا كتب عامل الهرم في يومياته؟','كم عمر أبي الهول؟','من كسر أنف أبي الهول؟','ما قصة لوحة الحلم؟','هل تحت أبي الهول مكتبة؟'],
+  en: ['Visiting the Giza pyramids and the Sphinx: tickets, hours and what to see','Egypt: a guide to its ancient sites and sights','How were the pyramids built?','Are there hidden rooms in the Great Pyramid?','What did a pyramid worker write in his diary?','How old is the Sphinx?','Who broke the nose of the Sphinx?','What is the story of the Dream Stela?','Is there a library beneath the Sphinx?'],
+  de: ['Die Pyramiden von Gizeh und die Sphinx besuchen: Tickets, Zeiten und Sehenswertes','Ägypten: ein Führer zu seinen antiken Stätten','Wie wurden die Pyramiden gebaut?','Gibt es verborgene Räume in der Cheops-Pyramide?','Was schrieb ein Pyramidenarbeiter in sein Tagebuch?','Wie alt ist die Sphinx?','Wer brach der Sphinx die Nase ab?','Was ist die Geschichte der Traumstele?','Gibt es eine Bibliothek unter der Sphinx?'],
+  ru: ['Посещение пирамид Гизы и Сфинкса: билеты, часы и что посмотреть','Египет: гид по древним местам','Как строили пирамиды?','Есть ли скрытые комнаты в пирамиде Хеопса?','Что писал рабочий пирамиды в своём дневнике?','Сколько лет Сфинксу?','Кто отбил нос Сфинксу?','Какова история стелы сна?','Есть ли библиотека под Сфинксом?'],
+  pl: ['Zwiedzanie piramid w Gizie i Sfinksa: bilety, godziny i co zobaczyć','Egipt: przewodnik po starożytnych miejscach','Jak zbudowano piramidy?','Czy w Wielkiej Piramidzie są ukryte komnaty?','Co robotnik piramid zapisał w dzienniku?','Ile lat ma Sfinks?','Kto złamał nos Sfinksa?','Jaka jest historia steli snu?','Czy pod Sfinksem jest biblioteka?'],
+  it: ['Visitare le piramidi di Giza e la Sfinge: biglietti, orari e cosa vedere','Egitto: guida ai siti antichi','Come furono costruite le piramidi?','Ci sono stanze nascoste nella Grande Piramide?','Che cosa scrisse un operaio delle piramidi nel suo diario?','Quanti anni ha la Sfinge?','Chi ruppe il naso della Sfinge?','Qual è la storia della stele del sogno?','C’è una biblioteca sotto la Sfinge?'],
+  fr: ['Visiter les pyramides de Gizeh et le Sphinx : billets, horaires et à voir','Égypte : guide de ses sites antiques','Comment les pyramides ont-elles été construites ?','Y a-t-il des pièces cachées dans la Grande Pyramide ?','Qu’a écrit un ouvrier des pyramides dans son journal ?','Quel âge a le Sphinx ?','Qui a cassé le nez du Sphinx ?','Quelle est l’histoire de la stèle du Songe ?','Y a-t-il une bibliothèque sous le Sphinx ?'],
+  es: ['Visitar las pirámides de Guiza y la Esfinge: entradas, horarios y qué ver','Egipto: guía de sus sitios antiguos','¿Cómo se construyeron las pirámides?','¿Hay cámaras ocultas en la Gran Pirámide?','¿Qué escribió un obrero de las pirámides en su diario?','¿Cuántos años tiene la Esfinge?','¿Quién rompió la nariz de la Esfinge?','¿Cuál es la historia de la estela del Sueño?','¿Hay una biblioteca bajo la Esfinge?'],
+};
+const filmSlugs = ['pyramids','hidden-rooms','merer-diary','sphinx-age','sphinx-nose','dream-stele','hall-of-records'];
+const bookingSlugs = ['pyramids','sphinx-age','sphinx-nose','hidden-rooms','king-tut'];
+const show = guideLangs.includes(lang);
+const w = words[lang];
+---
+{show && slug === 'giza-guide' && <nav class="pair"><ul>{filmSlugs.map((s, i) => <li><a href={href(lang, `films/${s}/`)}>{w[i + 2]}</a></li>)}<li><a href={href(lang, 'articles/egypt/')}>{w[1]}</a></li></ul></nav>}
+{show && slug === 'egypt' && <nav class="pair"><ul><li><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></li></ul></nav>}
+{show && filmSlugs.includes(slug) && <p class="note"><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></p>}
+{/* Booking place: hidden until the owner provides links. When links appear, put the commission line above the first link, in the page language, with rel="sponsored". */}
+{(slug === 'egypt' || slug === 'giza-guide' || bookingSlugs.includes(slug)) && <span hidden data-booking-slot></span>}
