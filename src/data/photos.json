@@ -645,5 +645,37 @@
   ],
   "byJa": "群馬県埋蔵文化財調査事業団提供",
   "only": "gunma-stone-tombs-haruna-pumice"
+ },
+ "teneakouros": {
+  "w": 2018,
+  "h": 1100,
+  "x": 50,
+  "y": 30,
+  "c": "#a8785a",
+  "by": "Laci3",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Kuros_de_Tenea_-_Gliptoteca_de_Múnich.jpg",
+  "cap": [
+   "The Kouros of Tenea, a marble statue from about 560 BC, found near the ancient city in 1846. Glyptothek, Munich. It does not come from the new temple",
+   "كوروس تينيا، تمثال من الرخام من نحو 560 قبل الميلاد، عُثر عليه قرب المدينة القديمة عام 1846. متحف Glyptothek في ميونخ. وهو ليس من المعبد المكتشف"
+  ],
+  "tall": 1116
+ },
+ "trajancamp": {
+  "w": 2054,
+  "h": 1169,
+  "x": 66,
+  "y": 35,
+  "c": "#8f8a80",
+  "by": "Joe Mabel",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Trajan's_Column_-_NMR_-_panel_009_A.jpg",
+  "cap": [
+   "Roman soldiers building a fort, on Trajan's Column in Rome. Cast in the National Museum of Romanian History, Bucharest. It does not show the camp in this story",
+   "جنود رومان يبنون حصنًا، من نقوش عمود تراجان في روما. نسخة مصبوبة في المتحف الوطني لتاريخ رومانيا في بوخارست. ولا تُظهر الصورة معسكر هذا الخبر"
+  ],
+  "tall": 1091
  }
 }
