@@ -1,6 +1,6 @@
-# a0055dc462
-T Mas matanda ba ang Sphinx kaysa sa Ehipto?
-D Sinasabi ng limang tanyag na teorya na may itinatagong nawalang panahon ang monumento. Dito, nakukuha ng bawat isa ang pinakamahusay nitong katwiran, at saka humaharap sa bato.
+# 12fbfce0dd
+T Sino ang nagtayo ng Dakilang Sphinx, at gaano na ito katanda?
+D Itinuturo ng ebidensiya si Haring Khafre ng Ikaapat na Dinastiya, mga 4,500 taon na ang nakalilipas. Walang inskripsiyon mula sa kaniyang paghahari ang nagsasabi nito, kaya narito ang ebidensiya, at ang hindi nito pinatutunayan.
 C Inukit ang Sphinx sa paghahari ni Khafre | Pinag-uugnay sila ng tibagan, ng mga bloke ng templo at ng kalsadang bato. Walang teksto mula sa kaniyang paghahari ang nagpapatunay nito.
 C Pinatutunayan ng pagguho dahil sa ulan na libo-libong taong mas matanda ang Sphinx | Nakikita rin ang ganitong pagkaagnas sa mga kalapit na libingan ng Lumang Kaharian.
 C Minamarkahan ng Sphinx ang langit ng 10,500 BC | Totoo ang mga posisyon ng bituin. Walang anuman sa Giza ang mula sa panahong iyon.
@@ -9,6 +9,8 @@ C May nakatagong aklatan mula sa Atlantis sa ilalim ng Sphinx | Galing sa mga pa
 C Dating ulo ng leon ang ulo ng Sphinx | Di-karaniwan ang maliit na ulo, pero wala pang nakapagpakita ng mga marka ng muling pag-ukit.
 F Sa listahan ng mga sanggunian, minarkahan bilang mga pag-aaral ang mga sanaysay ng mga espesyalista. May sarili na silang tatak ngayon.
 ===
+Malamang na inukit ang Dakilang Sphinx para kay Haring Khafre, tagapagtayo ng ikalawang piramide sa Giza, noong Ikaapat na Dinastiya, mga 4,500 taon na ang nakalilipas [ministry] [harvard]. Iyan ang maikling sagot. Matibay itong kongklusyon mula sa arkeolohiya, hindi katotohanang binasa sa isang inskripsiyon: walang teksto mula sa mismong panahon ni Khafre ang nagbanggit sa Sphinx o sa gumawa nito.
+
 Walang inskripsiyon mula sa panahon ng paggawa nito ang nagsasabi kung sino ang umukit sa Dakilang Sphinx. Napuno ng mga teorya ang katahimikang iyon: nawalang sibilisasyon, nakabaong aklatan, leong mas matanda sa mga paraon. Isinasalang ng pelikula sa paglilitis ang lima sa mga ito. Nag-iingat ng tala ang pahinang ito.
 
 ## Ang sinasabi ng bato mismo
@@ -17,15 +19,33 @@ Hindi itinayo ang Sphinx. Naiwan itong nakatayo nang tibagin ng mga manggagawa a
 
 Nasa tabi ng templo sa lambak ni Khafre ang templo at kapareho nito ang plano, at bumabaybay sa gilid ng kanal ang kalsadang bato ni Khafre [smith]. Noong 1978, nakakita ang mga naghuhukay ng tatlong iniwang bloke sa malapit, na may mga martilyong bato at basag na banga sa tabi, na para bang umuwi na ang pangkat pagkatapos ng maghapon [smith]. Tinatawag ni Lehner na lubhang malamang ang katwiran para kay Khafre, hindi napatunayan [aera]. Iyan ang tapat na pananalita.
 
+Ang estatwa mismo ay iisang masa ng saligang bato, 73.5 metro ang haba, 19 metro ang lapad at 20 metro ang taas, na may katawan ng leon at ulo ng hari na nakasuot ng maharlikang takip-ulo na nemes [harvard]. Ipinakikita ng ganitong sphinx ang kapangyarihan ng hari sa anyong hayop [ministry]. Hindi pinagdududahan ang laki nito. Ang eksaktong taon nito ang pinagdududahan.
+
+## Ang tiyak, ang malamang, ang hindi alam
+
+Tiyak: kabilang ang Sphinx, ang templo nito at ang templo sa lambak ni Khafre sa iisang tanawin ng pagtatayo sa paanan ng kaniyang kalsadang bato, at natapos ang templo sa lambak bago nagsimula ang trabaho sa Sphinx at sa templo nito [ministry]. Tumutugma ang mga patong na heolohiko sa mga bloke ng ubod ng Templo ng Sphinx sa mga patong na tinibag mula sa kanal sa paligid ng Sphinx, kaya ginawa ang estatwa at templo sa iisang operasyon ng pagtibag [aerakhafre].
+
+Malamang: operasyon iyon ni Khafre, sa huling bahagi ng kaniyang programa sa pagtatayo. Ang timog na gilid ng kanal ng Sphinx ang hilagang gilid ng pundasyon ng kalsadang bato, nawalan ng silbi ang isang kanal ng paagusan mula sa kalsadang bato dahil sa pagtibag ng kanal, at huminto ang trabaho habang hindi pa tapos ang templo at may malalaking blokeng iniwan sa daan patungo rito [aerakhafre]. Kahawig din ng mukha ang mga estatwa ni Khafre, bagaman kakaunti ang mapatutunayan ng pagkakahawig lamang [ministry].
+
+Hindi alam: ang eksaktong taon, ang pangalang ibinigay ng mga tagapagtayo sa estatwa, at kung si Khufu, ama ni Khafre, ang unang nagsimula ng pagtibag. Tinatanggap ni Lehner na maaaring si Khufu ang nagsimula nito, habang naniniwalang si Khafre ang lumikha sa malaking bahagi ng Sphinx [aera]. Ikinatwiran ni Rainer Stadelmann mula sa takip-ulo at balbas na si Khufu mismo iyon [stadelmann], at iminungkahi ni Vassil Dobrev na si Djedefre, isa pang anak ni Khufu, ang gumawa nito ayon sa larawan ng kaniyang ama [dobrev]. Tunay na mga alternatibong pang-iskolar ang mga ito sa loob ng Ikaapat na Dinastiya, hindi ebidensiya ng nawalang sibilisasyon, at ginagawa pa rin ng pagkakasunod-sunod ng pagtatayo si Khafre na pinakamalamang na may-ari [aerakhafre].
+
+Maging ang paghahari ni Khafre ay magkakaiba ang petsa ayon sa magkakaibang kronolohiya: mga 2558–2532 BC sa pagpepetsa ng Ministri ng Turismo at Antiguedad ng Ehipto [ministry], mga 2520–2494 BC sa Proyektong Giza ng Harvard at sa AERA [harvard] [aerakhafre]. Ilang dekada ang pagkakaiba. Alinman dito, mga apat at kalahating libong taon na ang Sphinx, at mas matibay ang relatibong pagkakasunod-sunod ng mga gusali sa Giza kaysa alinmang absolutong taon.
+
+## Ang unang teksto sa Sphinx
+
+Mahigit isang libong taon pagkatapos ukitin, noong Ikalabingwalong Dinastiya, sinamba ang Sphinx bilang Horemakhet, “Horus sa Abot-tanaw”, at inilagay ni Thutmose IV ang kaniyang Estela ng Panaginip sa pagitan ng mga paa nito sa harap, mga 1400 BC [ministry] [harvard]. Isinasalaysay ng estela kung paano ipinangako ng diyos ang pagkahari sa batang prinsipe. Basag ang ibabang mga linya nito, at ang sirang pagbanggit na binasa bilang pangalan ni Khafre ay hindi mabasa nang sapat na tumpak upang pagpasyahan kung sino ang gumawa ng estatwa [dream]. Pinatutunayan nitong sinauna at sagrado na ang Sphinx noon. Hindi nito pinatutunayan kung sino ang umukit dito.
+
 ## Teorya 1: ang ulan
 
 Ikinatwiran ng heologong si Robert Schoch noong unang bahagi ng dekada 1990 na tubig-ulan ang umagnas sa mga dingding ng kanal, at na nangangahulugan ang ganoong karaming ulan ng petsang libo-libong taon bago si Khafre. Natuklasan ng seismic survey niya kasama si Thomas Dobecki na hindi pantay ang lalim ng pagkaagnas ng saligang bato [dobecki].
 
-Sumagot ang isa pang heologo, si James Harrell, na lumilitaw rin ang ganoong bilugang hugis sa mga kalapit na libingan ng Lumang Kaharian at dingding ng tibagan, na mabilis na bubulukin ng buhanging nananatiling basa sa tabi ng bato ang bato, at na higit pa sa sapat ang 4,500 taon [harrell]. Malambot ang bato rito. Nakasalalay ang katwiran para sa mas matandang petsa sa kung gaano ito kabilis maagnas, at hindi pa ito napagpapasyahan pabor kay Schoch.
+Sumagot ang isa pang heologo, si James Harrell, na lumilitaw rin ang ganoong bilugang hugis sa mga kalapit na libingan ng Lumang Kaharian at dingding ng tibagan, na mabilis na bubulukin ng buhanging nananatiling basa sa tabi ng bato ang bato, at na higit pa sa sapat ang 4,500 taon [harrell]. Ipinakita ni K. Lal Gauri at ng kaniyang mga kasamahan kung paano makalilikha ng bilugang hugis ang pagkaagnas sa tuyong klima, na kumikilos sa salit-salitang matitigas at malalambot na patong ng apog, at na ang malalalim na kanal ay mas matatandang katangiang karst na nalantad ng pagtibag ng kanal [gauri]. Malambot ang bato rito. Nakasalalay ang katwiran para sa mas matandang petsa sa kung gaano ito kabilis maagnas, at hindi pa ito napagpapasyahan pabor kay Schoch.
+
+Nagmula ang mas katamtamang bersiyon sa inhinyerong heologo na si Colin Reader, na ikinatwiran noong 2001 na ang agos ng tubig-ulan sa ibabaw, hindi ang ulan mismo, ang umagnas sa paligid, at maaaring nangangahulugan itong nauna ang Sphinx kay Khufu [reader]. Ililipat niyon ang petsa ng ilang siglo, hindi ilang milenyo, at nananatili itong hinuha mula sa mga padron ng pagguho laban sa pagkakasunod-sunod ng pagtatayong inilarawan sa itaas.
 
 ## Teorya 2: ang mga bituin
 
-Ayon sa katwiran, noong 10,500 BC ay tumingin ang Sphinx sa sarili nitong larawan, ang konstelasyong Leo, na sumisikat sa mismong silangan sa ekinoks ng tagsibol, habang tumutugma sa tatlong piramide ang Sinturon ng Orion. Masusuri ang bahagi tungkol sa langit. Sumisikat nga ang Leo bago ang araw ng ekinoks sa panahong iyon.
+Ayon sa katwiran, gaya ng inilahad nina Robert Bauval at Graham Hancock, noong 10,500 BC ay tumingin ang Sphinx sa sarili nitong larawan, ang konstelasyong Leo, na sumisikat sa mismong silangan sa ekinoks ng tagsibol, habang tumutugma sa tatlong piramide ang Sinturon ng Orion [genesis]. Masusuri ang bahagi tungkol sa langit. Sumisikat nga ang Leo bago ang araw ng ekinoks sa panahong iyon.
 
 Nasa iba pa ang problema. Walang anuman sa talampas ang mula sa panahong iyon. Binanggit ng astronomong si E. C. Krupp na para maitugma ang Orion sa mga piramide, kailangang baligtarin ang mapa [krupp]. Hindi petsa ang tugmang pinili mo pagkatapos ng pangyayari.
 
@@ -35,8 +55,10 @@ Sinabi ni Edgar Cayce, na umangking nakakakita ng lingid, na itinago ng mga tuma
 
 ## Teorya 5: ang ulo
 
-Maliit ang ulo para sa katawan, at mas maayos ang lagay nito. Itinuturing ito ng ilan na palatandaang inukit muli ang mukha ng leon. Mas simple ang dahilang iniaalok ng heolohiya: nasa mas matigas na patong ang ulo kaysa sa katawan [aera]. Hindi pa kailanman naipakita ang muling pag-ukit.
+Maliit ang ulo para sa katawan, at mas maayos ang lagay nito. Itinuturing ito ng ilan, kabilang sina Robert at Olivia Temple, na nangangatwirang ulo ng jackal, hayop ni Anubis, ang orihinal na ulo, na palatandaang inukit muli ang isang mas naunang mukha [temple]. Mas simple ang dahilang iniaalok ng heolohiya: nasa mas matigas na patong ang ulo kaysa sa katawan [aera]. Hindi pa kailanman naipakita ang muling pag-ukit.
 
 ## Ang hatol
 
 Limang teorya, at walang isa man ang nagdadala ng bagay, patong o teksto mula sa isang mas naunang Ehipto. Nagdadala naman ng ebidensiya ang tibagan, ang templo at ang kalsadang bato, at tumuturo ang mga ito sa paghahari ni Khafre, mga 2500 BC. Madaling sabihin kung ano ang makapagpapabago nito: isang napetsahang tuklas mula sa ilalim ng monumento. Sa ngayon ay wala pa.
+
+Kaya: sino ang nagtayo ng Dakilang Sphinx? Malamang na mga manggagawa ni Khafre, para kay Khafre, sa huling bahagi ng kaniyang paghahari. Gaano na ito katanda? Mga 4,500 taon. Malamang ang unang sagot sa halip na nakaukit, matibay ang ikalawa sa loob ng ilang dekada, at ang tapat na puwang sa pagitan ng dalawang uri ng katiyakang iyon ang mismong kinaroroonan ng mga teorya.

@@ -1,6 +1,6 @@
-# a0055dc462
-T Kas sfinks on vanem kui Egiptus?
-D Viis kuulsat teooriat ütlevad, et monument peidab kadunud ajastut. Siin saab igaüks oma parima kaitsekõne ja kohtub siis kiviga.
+# 12fbfce0dd
+T Kes ehitas suure sfinksi ja kui vana see on?
+D Tõendid osutavad neljanda dünastia kuningas Hafrale, umbes 4500 aasta tagusele ajale. Ükski tema valitsusaegne raidkiri seda ei ütle, nii et siin on tõendid ja see, mida need ei tõesta.
 C Sfinks raiuti Hafra valitsusajal | Kivimurd, templi plokid ja tõusutee seovad need kokku. Ükski tema valitsusaegne tekst seda ei kinnita.
 C Vihma kulutus tõestab, et sfinks on tuhandeid aastaid vanem | Sama murenemist on näha läheduses olevatel Vana riigi haudadel.
 C Sfinks märgib taevast aastal 10 500 eKr | Tähtede asendid on õiged. Miski Gizas ei pärine sellest ajast.
@@ -9,6 +9,8 @@ C Sfinksi alla on peidetud Atlantise raamatukogu | Mõte pärineb transis tehtud
 C Sfinksi pea oli kunagi lõvi pea | Väike pea on ebatavaline, kuid keegi pole näidanud ümberraiumise jälgi.
 F Allikate loendis olid asjatundjate esseed märgitud uuringuteks. Nüüd on neil oma silt.
 ===
+Suur sfinks raiuti kõige tõenäolisemalt kuningas Hafrale, Giza teise püramiidi ehitajale, neljanda dünastia ajal umbes 4500 aastat tagasi [ministry] [harvard]. See on lühike vastus. See on tugev arheoloogiline järeldus, mitte raidkirjast loetud fakt: ükski Hafra enda aegne tekst ei nimeta sfinksi ega selle tegijat.
+
 Ükski valmistamisaegne raidkiri ei ütle, kes Suure sfinksi raius. See vaikus on täitunud teooriatega: kadunud tsivilisatsioon, maetud raamatukogu, vaaraodest vanem lõvi. Film annab neist viis kohtu alla. See leht hoiab protokolli.
 
 ## Mida ütleb kivi ise
@@ -17,15 +19,33 @@ Sfinksi ei ehitatud. See jäi püsti, kui töölised selle ümber U-kujulise kra
 
 Tempel asub Hafra orutempli kõrval ja sellel on sama põhiplaan ning Hafra tõusutee kulgeb piki kraavi serva [smith]. 1978. aastal leidsid kaevajad lähedusest kolm maha jäetud plokki, mille kõrval olid kivihaamrid ja katkine anum, nagu oleks töörühm selleks päevaks lõpetanud [smith]. Lehner nimetab seost Hafraga väga tõenäoliseks, mitte tõestatuks [aera]. See on aus sõnastus.
 
+Kuju ise on üks aluskalju mass, 73,5 meetrit pikk, 19 meetrit lai ja 20 meetrit kõrge, lõvi kehaga ja kuninga peaga kuninglikus nemes-peakattes [harvard]. Selline sfinks näitas kuninga võimu looma kujul [ministry]. Selle suurus ei ole kahtluse all. Selle täpne aasta on.
+
+## Kinnitatud, tõenäoline, teadmata
+
+Kinnitatud: sfinks, selle tempel ja Hafra orutempel kuuluvad ühte ehitusmaastikku tema tõusutee jalamil ning orutempel valmis enne, kui töö sfinksi ja selle templi kallal algas [ministry]. Sfinksi templi tuumaplokkide geoloogilised kihid vastavad sfinksi ümbritsevast kraavist lõigatud kihtidele, nii et kuju ja tempel tehti sama murdmisoperatsiooni käigus [aerakhafre].
+
+Tõenäoline: see operatsioon oli Hafra oma, tema ehitusprogrammi lõpus. Sfinksi kraavi lõunakülg on tõusutee vundamendi põhjakülg, tõusuteelt lähtuv kuivenduskraav muutus kraavi murdmise tõttu kasutuks ning töö peatus, tempel lõpetamata ja hiigelplokid teel sinna maha jäetud [aerakhafre]. Nägu sarnaneb ka Hafra kujudega, kuigi sarnasus üksi tõestaks vähe [ministry].
+
+Teadmata: täpne aasta, nimi, mille ehitajad kujule andsid, ja kas Hafra isa Hufu alustas murdmist esimesena. Lehner lubab, et Hufu võis selle alustada, kuid jääb selle juurde, et Hafra lõi suurema osa sfinksist [aera]. Rainer Stadelmann põhjendas peakatte ja habemega Hufu ennast [stadelmann] ja Vassil Dobrev pakkus, et Hufu teine poeg Džedefre tegi selle oma isa kujutiseks [dobrev]. Need on tõelised teaduslikud alternatiivid neljanda dünastia sees, mitte tõend kadunud tsivilisatsiooni kohta, ja ehitusjärjekord teeb Hafra endiselt kõige tõenäolisemaks omanikuks [aerakhafre].
+
+Isegi Hafra valitsusaega dateeritakse eri kronoloogiates erinevalt: umbes 2558–2532 eKr Egiptuse turismi- ja muististe ministeeriumi dateeringus [ministry], umbes 2520–2494 eKr Harvardi Giza projektis ja AERA-s [harvard] [aerakhafre]. Vahe on mõni aastakümme. Igal juhul on sfinks umbes neli ja pool tuhat aastat vana ning Giza ehitiste omavaheline järjekord on kindlam kui ükski täpne aasta.
+
+## Esimene tekst sfinksi juures
+
+Rohkem kui tuhat aastat pärast raiumist, kaheksateistkümnenda dünastia ajal, kummardati sfinksi kui Horemakheti, „Horust silmapiiril“, ja Thutmosis IV asetas oma unenäosteele selle esikäppade vahele, umbes 1400 eKr [ministry] [harvard]. Steele jutustab, kuidas jumal lubas noorele printsile kuningavõimu. Selle alumised read on katki ja kahjustatud mainimist, mida on loetud Hafra nimeks, ei saa lugeda nii täpselt, et see otsustaks kuju tegija [dream]. See tõestab, et sfinks oli selleks ajaks juba muistne ja püha. See ei tõesta, kes selle raius.
+
 ## 1. teooria: vihm
 
 Geoloog Robert Schoch väitis 1990. aastate alguses, et kraavi seinu kulutas vihmavesi ja et nii palju vihma tähendab aega tuhandeid aastaid enne Hafrat. Tema ja Thomas Dobecki seismiline uuring leidis, et aluskalju on murenenud ebaühtlase sügavusega [dobecki].
 
-Teine geoloog James Harrell vastas, et samasugused ümarad vormid esinevad läheduses olevatel Vana riigi haudadel ja kivimurru seintel, et vastu kivi märjana püsiv liiv lagundaks selle kiiresti ja et 4500 aastat on enam kui küll [harrell]. Kivi on siin pehme. Vanema dateeringu põhjendus sõltub sellest, kui kiiresti kivi kulub, ja see ei ole lahenenud Schochi kasuks.
+Teine geoloog James Harrell vastas, et samasugused ümarad vormid esinevad läheduses olevatel Vana riigi haudadel ja kivimurru seintel, et vastu kivi märjana püsiv liiv lagundaks selle kiiresti ja et 4500 aastat on enam kui küll [harrell]. K. Lal Gauri ja tema kolleegid näitasid, kuidas kuiva kliima murenemine, mis toimib vahelduvatele kõvadele ja pehmetele lubjakivikihtidele, võib tekitada ümara profiili, ja et sügavad kanalid on vanemad karstivormid, mille kraavi murdmine paljastas [gauri]. Kivi on siin pehme. Vanema dateeringu põhjendus sõltub sellest, kui kiiresti kivi kulub, ja see ei ole lahenenud Schochi kasuks.
+
+Tagasihoidlikum versioon tuli insenergeoloog Colin Readerilt, kes väitis 2001. aastal, et ala erodeeris vihmavee äravool, mitte vihm ise, ja et see võib tähendada, et sfinks on Hufust vanem [reader]. See nihutaks dateeringut sajandite, mitte aastatuhandete võrra, ja jääb erosioonimustritest tehtud järelduseks eespool kirjeldatud ehitusjärjekorra vastu.
 
 ## 2. teooria: tähed
 
-Aastal 10 500 eKr, väidetakse, vaatas sfinks iseenda kujutist, Lõvi tähtkuju, mis tõusis kevadise pööripäeva ajal täpselt idast, samal ajal kui Orioni vöö vastas kolmele püramiidile. Taeva osa saab kontrollida. Lõvi tõepoolest tõuseb tol ajastul enne pööripäeva päikest.
+Aastal 10 500 eKr, nagu Robert Bauval ja Graham Hancock selle esitasid, vaatas sfinks iseenda kujutist, Lõvi tähtkuju, mis tõusis kevadise pööripäeva ajal täpselt idast, samal ajal kui Orioni vöö vastas kolmele püramiidile [genesis]. Taeva osa saab kontrollida. Lõvi tõepoolest tõuseb tol ajastul enne pööripäeva päikest.
 
 Häda on ülejäänuga. Miski platool ei pärine sellest ajast. Astronoom E. C. Krupp juhtis tähelepanu, et Orioni püramiididega sobitamiseks tuleb kaart tagurpidi keerata [krupp]. Kokkulangevus, mille valid tagantjärele, ei ole dateering.
 
@@ -35,8 +55,10 @@ Selgeltnägija Edgar Cayce ütles, et Atlantise põgenikud peitsid oma ürikud s
 
 ## 5. teooria: pea
 
-Pea on keha kohta väike ja paremas korras. Mõni peab seda märgiks, et lõvi nägu raiuti ümber. Geoloogia pakub lihtsama põhjuse: pea asub kehast kõvemas kihis [aera]. Ümberraiumist ei ole kunagi näidatud.
+Pea on keha kohta väike ja paremas korras. Mõned, sealhulgas Robert ja Olivia Temple, kes väidavad, et algne pea oli šaakali, Anubise looma oma, peavad seda märgiks, et varasem nägu raiuti ümber [temple]. Geoloogia pakub lihtsama põhjuse: pea asub kehast kõvemas kihis [aera]. Ümberraiumist ei ole kunagi näidatud.
 
 ## Otsus
 
 Viis teooriat, ja ükski neist ei too eset, kihti ega teksti varasemast Egiptusest. Kivimurd, tempel ja tõusutee toovad küll tõendeid ja need osutavad Hafra valitsusajale, umbes 2500 eKr. Mis seda muudaks, on lihtne nimetada: dateeritud leid monumendi alt. Seni ei ole ühtegi.
+
+Niisiis: kes ehitas suure sfinksi? Kõige tõenäolisemalt Hafra töölised, Hafrale, tema valitsusaja lõpus. Kui vana see on? Umbes 4500 aastat. Esimene vastus on tõenäoline, mitte raidkirjale tuginev, teine on kindel mõne aastakümne piires ja aus lõhe nende kahe kindluse liigi vahel on täpselt see, kus teooriad elavad.

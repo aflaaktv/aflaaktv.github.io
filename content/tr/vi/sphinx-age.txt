@@ -1,6 +1,6 @@
-# a0055dc462
-T Nhân sư có cổ hơn Ai Cập không?
-D Năm giả thuyết nổi tiếng nói rằng công trình này che giấu một thời đại đã mất. Ở đây mỗi giả thuyết được bênh vực hết mức, rồi đối mặt với đá.
+# 12fbfce0dd
+T Ai đã xây Đại Nhân sư, và nó bao nhiêu tuổi?
+D Bằng chứng hướng về vua Khafre của vương triều thứ tư, khoảng 4.500 năm trước. Không văn khắc nào từ triều đại của ông nói vậy, nên đây là bằng chứng, và điều nó không chứng minh được.
 C Nhân sư được tạc dưới triều Khafre | Mỏ đá, các khối đá của ngôi đền và con đường nghi lễ gắn kết chúng. Không văn bản nào từ triều ông xác nhận điều đó.
 C Xói mòn do mưa chứng minh Nhân sư cổ hơn hàng nghìn năm | Sự phong hóa tương tự thấy ở các ngôi mộ thời Cổ vương quốc gần đó.
 C Nhân sư đánh dấu bầu trời năm 10.500 TCN | Vị trí các ngôi sao là thật. Không gì ở Giza có niên đại từ thời đó.
@@ -9,6 +9,8 @@ C Một thư viện từ Atlantis ẩn dưới Nhân sư | Ý tưởng đến t�
 C Đầu Nhân sư từng là đầu sư tử | Cái đầu nhỏ là bất thường, nhưng chưa ai chỉ ra dấu vết tạc lại.
 F Trong danh sách nguồn, bài viết của các chuyên gia được ghi là nghiên cứu. Nay chúng có nhãn riêng.
 ===
+Đại Nhân sư rất có thể đã được tạc cho vua Khafre, người xây kim tự tháp thứ hai ở Giza, vào thời vương triều thứ tư, khoảng 4.500 năm trước [ministry] [harvard]. Đó là câu trả lời ngắn. Đó là một kết luận vững chắc từ khảo cổ học, không phải một sự thật đọc được từ văn khắc: không văn bản nào từ chính thời Khafre nêu tên Nhân sư hay người tạo ra nó.
+
 Không văn khắc nào từ thời nó được tạo ra nói ai đã tạc Đại Nhân sư. Sự im lặng ấy đã được lấp đầy bằng các giả thuyết: một nền văn minh đã mất, một thư viện bị chôn vùi, một con sư tử cổ hơn các pharaoh. Bộ phim đưa năm giả thuyết ra xét xử. Trang này lưu giữ biên bản.
 
 ## Chính đá nói gì
@@ -17,15 +19,33 @@ Nhân sư không được xây. Nó được chừa lại khi những người t
 
 Ngôi đền nằm cạnh đền thung lũng của Khafre và có cùng mặt bằng, còn con đường nghi lễ của Khafre chạy dọc mép hào [smith]. Năm 1978, những người khai quật tìm thấy ba khối đá bị bỏ lại gần đó, bên cạnh là búa đá và một chiếc bình vỡ, như thể đội thợ vừa nghỉ tay cuối ngày [smith]. Lehner gọi giả thuyết Khafre là rất có khả năng, chưa phải đã chứng minh [aera]. Đó là cách nói trung thực.
 
+Bản thân bức tượng là một khối đá gốc duy nhất, dài 73,5 mét, rộng 19 mét và cao 20 mét, với thân sư tử và đầu vua đội khăn trùm đầu hoàng gia nemes [harvard]. Một nhân sư thuộc loại này thể hiện quyền lực của nhà vua dưới hình dạng loài vật [ministry]. Kích thước của nó không còn nghi ngờ. Năm chính xác thì có.
+
+## Điều đã xác nhận, điều có thể, điều chưa biết
+
+Điều đã xác nhận: Nhân sư, đền của nó và đền thung lũng của Khafre thuộc cùng một cảnh quan xây dựng dưới chân con đường nghi lễ của ông, và đền thung lũng đã hoàn thành trước khi công việc bắt đầu ở Nhân sư và đền của nó [ministry]. Các lớp địa chất trong những khối đá lõi của đền Nhân sư khớp với các lớp được cắt từ con hào quanh Nhân sư, nên tượng và đền được làm trong cùng một đợt khai thác đá [aerakhafre].
+
+Điều có thể: đợt khai thác ấy là của Khafre, vào cuối chương trình xây dựng của ông. Phía nam của hào Nhân sư là phía bắc của nền con đường nghi lễ, một kênh thoát nước từ con đường nghi lễ trở nên vô dụng khi hào được khai thác, và công việc dừng lại khi đền còn dang dở cùng những khối đá khổng lồ bị bỏ lại trên đường tới đền [aerakhafre]. Khuôn mặt cũng giống các tượng của Khafre, dù sự giống nhau đơn thuần chứng minh được rất ít [ministry].
+
+Điều chưa biết: năm chính xác, cái tên những người thợ xây đặt cho tượng, và liệu Khufu, cha của Khafre, có phải người đầu tiên bắt đầu khai thác đá hay không. Lehner thừa nhận Khufu có thể đã bắt đầu, trong khi vẫn cho rằng Khafre tạo ra phần lớn Nhân sư [aera]. Rainer Stadelmann dựa vào khăn trùm đầu và bộ râu để lập luận cho chính Khufu [stadelmann], còn Vassil Dobrev đề xuất Djedefre, một người con trai khác của Khufu, đã làm nó theo hình ảnh của cha mình [dobrev]. Đây là những lựa chọn học thuật thực sự trong nội bộ vương triều thứ tư, không phải bằng chứng về một nền văn minh đã mất, và trình tự xây dựng vẫn khiến Khafre là chủ nhân có khả năng nhất [aerakhafre].
+
+Ngay cả triều đại của Khafre cũng được định niên đại khác nhau theo các hệ niên đại khác nhau: khoảng 2558–2532 TCN theo cách định niên đại của Bộ Du lịch và Cổ vật Ai Cập [ministry], khoảng 2520–2494 TCN theo Dự án Giza của Harvard và của AERA [harvard] [aerakhafre]. Sự khác biệt là vài thập kỷ. Dù theo cách nào, Nhân sư cũng khoảng bốn nghìn rưỡi năm tuổi, và thứ tự tương đối của các công trình ở Giza vững chắc hơn bất kỳ năm tuyệt đối nào.
+
+## Văn bản đầu tiên tại Nhân sư
+
+Hơn một nghìn năm sau khi được tạc, vào vương triều thứ mười tám, Nhân sư được thờ phụng với danh hiệu Horemakhet, “Horus nơi chân trời”, và Thutmose IV đặt Bia Giấc mơ của mình giữa hai chân trước của nó, khoảng năm 1400 TCN [ministry] [harvard]. Tấm bia kể vị thần đã hứa ngôi vua cho hoàng tử trẻ như thế nào. Các dòng dưới của nó đã vỡ, và một đoạn nhắc tới bị hư hại, được đọc là tên Khafre, không thể đọc đủ chính xác để quyết định ai đã làm tượng [dream]. Nó chứng minh Nhân sư đã cổ kính và thiêng liêng vào thời đó. Nó không chứng minh ai đã tạc nó.
+
 ## Giả thuyết 1: mưa
 
 Nhà địa chất Robert Schoch lập luận vào đầu thập niên 1990 rằng nước mưa đã bào mòn vách hào, và nhiều mưa như thế có nghĩa là niên đại phải sớm hơn Khafre hàng nghìn năm. Cuộc khảo sát địa chấn của ông với Thomas Dobecki cho thấy nền đá đã phong hóa đến những độ sâu không đều [dobecki].
 
-Một nhà địa chất khác, James Harrell, đáp lại rằng cùng những đường nét tròn nhẵn ấy xuất hiện ở các ngôi mộ và vách mỏ đá thời Cổ vương quốc gần đó, rằng cát luôn ẩm áp vào đá sẽ làm nó mục nhanh, và 4.500 năm là quá đủ [harrell]. Đá ở đây mềm. Lập luận cho niên đại cổ hơn dựa vào việc nó mòn nhanh đến đâu, và điều đó chưa được phân định có lợi cho Schoch.
+Một nhà địa chất khác, James Harrell, đáp lại rằng cùng những đường nét tròn nhẵn ấy xuất hiện ở các ngôi mộ và vách mỏ đá thời Cổ vương quốc gần đó, rằng cát luôn ẩm áp vào đá sẽ làm nó mục nhanh, và 4.500 năm là quá đủ [harrell]. K. Lal Gauri và các đồng nghiệp của ông cho thấy sự phong hóa trong khí hậu khô cằn, tác động lên các lớp đá vôi cứng và mềm xen kẽ, có thể tạo ra đường nét tròn nhẵn ấy như thế nào, và các kênh sâu là những đặc điểm karst cổ hơn được lộ ra khi khai thác con hào [gauri]. Đá ở đây mềm. Lập luận cho niên đại cổ hơn dựa vào việc nó mòn nhanh đến đâu, và điều đó chưa được phân định có lợi cho Schoch.
+
+Một phiên bản khiêm tốn hơn đến từ nhà địa chất kỹ thuật Colin Reader, người lập luận năm 2001 rằng dòng nước mưa chảy trên mặt đất, chứ không phải bản thân mưa, đã xói mòn khu vực bao quanh, và điều này có thể có nghĩa Nhân sư có trước Khufu [reader]. Điều đó sẽ dịch chuyển niên đại vài thế kỷ, không phải vài thiên niên kỷ, và nó vẫn là một suy luận từ các mẫu xói mòn đặt đối diện trình tự xây dựng đã mô tả ở trên.
 
 ## Giả thuyết 2: các vì sao
 
-Theo lập luận này, vào năm 10.500 TCN, Nhân sư nhìn về hình ảnh của chính mình, chòm sao Sư Tử, mọc đúng hướng đông vào ngày xuân phân, trong khi Thắt lưng Orion khớp với ba kim tự tháp. Phần về bầu trời có thể kiểm tra được. Sư Tử đúng là mọc trước mặt trời xuân phân trong thời đại đó.
+Theo lập luận này, như Robert Bauval và Graham Hancock trình bày, vào năm 10.500 TCN, Nhân sư nhìn về hình ảnh của chính mình, chòm sao Sư Tử, mọc đúng hướng đông vào ngày xuân phân, trong khi Thắt lưng Orion khớp với ba kim tự tháp [genesis]. Phần về bầu trời có thể kiểm tra được. Sư Tử đúng là mọc trước mặt trời xuân phân trong thời đại đó.
 
 Vấn đề nằm ở phần còn lại. Không gì trên cao nguyên có niên đại từ lúc ấy. Nhà thiên văn E. C. Krupp chỉ ra rằng để khớp Orion với các kim tự tháp, phải lật ngược tấm bản đồ [krupp]. Một sự trùng khớp được chọn sau khi đã biết kết quả không phải là một niên đại.
 
@@ -35,8 +55,10 @@ Nhà thấu thị Edgar Cayce nói rằng người tị nạn từ Atlantis đã
 
 ## Giả thuyết 5: cái đầu
 
-Cái đầu nhỏ so với thân, và ở tình trạng tốt hơn. Một số người coi đó là dấu hiệu cho thấy một khuôn mặt sư tử đã được tạc lại. Địa chất học đưa ra lý do đơn giản hơn: cái đầu nằm trong một lớp đá cứng hơn phần thân [aera]. Việc tạc lại chưa bao giờ được chứng minh.
+Cái đầu nhỏ so với thân, và ở tình trạng tốt hơn. Một số người, trong đó có Robert và Olivia Temple, những người cho rằng cái đầu nguyên gốc là đầu chó rừng, loài vật của Anubis, coi đó là dấu hiệu một khuôn mặt sớm hơn đã bị tạc lại [temple]. Địa chất học đưa ra lý do đơn giản hơn: cái đầu nằm trong một lớp đá cứng hơn phần thân [aera]. Việc tạc lại chưa bao giờ được chứng minh.
 
 ## Phán quyết
 
 Năm giả thuyết, và không giả thuyết nào đưa ra được một hiện vật, một lớp đất hay một văn bản từ một Ai Cập sớm hơn. Mỏ đá, ngôi đền và con đường nghi lễ thì có đưa ra bằng chứng, và chúng chỉ về triều Khafre, khoảng năm 2500 TCN. Điều gì sẽ thay đổi kết luận đó thì dễ nêu: một phát hiện có niên đại từ bên dưới công trình. Cho đến nay chưa có.
+
+Vậy: ai đã xây Đại Nhân sư? Rất có thể là thợ của Khafre, cho Khafre, vào cuối triều đại của ông. Nó bao nhiêu tuổi? Khoảng 4.500 năm. Câu trả lời thứ nhất là điều có thể chứ không phải điều được khắc ghi, câu thứ hai vững chắc trong phạm vi vài thập kỷ, và khoảng trống trung thực giữa hai loại chắc chắn ấy chính là nơi các giả thuyết sống.

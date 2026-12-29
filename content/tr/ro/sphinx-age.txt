@@ -1,6 +1,6 @@
-# a0055dc462
-T Este Sfinxul mai vechi decât Egiptul?
-D Cinci teorii celebre spun că monumentul ascunde o epocă pierdută. Fiecare primește aici cea mai bună pledoarie, apoi se întâlnește cu piatra.
+# 12fbfce0dd
+T Cine a construit Marele Sfinx și câți ani are?
+D Dovezile indică regele Khafra, din dinastia a IV-a, acum circa 4.500 de ani. Nicio inscripție din domnia lui nu spune acest lucru, așa că iată dovezile și ceea ce ele nu dovedesc.
 C Sfinxul a fost sculptat în timpul domniei lui Khafra | Cariera, blocurile templului și drumul procesional le leagă. Niciun text din domnia lui nu confirmă.
 C Eroziunea ploii dovedește că Sfinxul este cu mii de ani mai vechi | Aceeași degradare se vede pe morminte apropiate din Regatul Vechi.
 C Sfinxul marchează cerul din 10.500 î.Hr. | Pozițiile stelelor sunt reale. Nimic de la Giza nu datează din acea vreme.
@@ -9,34 +9,56 @@ C O bibliotecă din Atlantida este ascunsă sub Sfinx | Ideea vine din ședințe
 C Capul Sfinxului a fost odată al unui leu | Capul mic este neobișnuit, dar nimeni nu a arătat urme de resculptare.
 F În lista surselor, eseurile specialiștilor erau marcate ca studii. Acum au propria etichetă.
 ===
+Marele Sfinx a fost, cel mai probabil, sculptat pentru regele Khafra, constructorul celei de-a doua piramide de la Giza, în timpul dinastiei a IV-a, acum circa 4.500 de ani [ministry] [harvard]. Acesta este răspunsul scurt. Este o concluzie solidă a arheologiei, nu un fapt citit într-o inscripție: niciun text din vremea lui Khafra nu numește Sfinxul sau pe autorul lui.
+
 Nicio inscripție din vremea în care a fost făcut nu spune cine a sculptat Marele Sfinx. Tăcerea aceasta s-a umplut de teorii: o civilizație pierdută, o bibliotecă îngropată, un leu mai vechi decât faraonii. Filmul aduce cinci dintre ele la judecată. Pagina aceasta ține dosarul.
 
 ## Ce spune piatra însăși
 
-Sfinxul nu a fost construit. A fost lăsat în picioare când muncitorii au scos piatra dintr-un șanț în formă de U din jurul lui. Mark Lehner l-a cartografiat piatră cu piatră din 1979 până în 1983 și, împreună cu geologul Tom Aigner, a urmărit blocurile uriașe ale templului din fața lui până la acel șanț, strat cu strat [aera]. Templul și statuia țin de aceeași lucrare.
+Sfinxul nu a fost construit. A rămas în picioare când muncitorii au săpat în jurul lui un șanț în formă de U. Mark Lehner l-a cartografiat piatră cu piatră între 1979 și 1983 și, împreună cu geologul Tom Aigner, a urmărit blocurile uriașe ale templului din fața lui până la acel șanț, strat cu strat [aera]. Templul și statuia țin de aceeași lucrare.
 
-Templul stă lângă templul din vale al lui Khafra și are același plan, iar drumul procesional al lui Khafra trece pe marginea șanțului [smith]. În 1978, arheologii au găsit în apropiere trei blocuri abandonate, cu ciocane de piatră și un ulcior spart alături, ca și cum echipa ar fi plecat la sfârșitul zilei [smith]. Lehner numește ipoteza Khafra foarte probabilă, nu dovedită [aera]. Aceasta este formularea onestă.
+Templul se află lângă templul din vale al lui Khafra și îi împărtășește planul, iar drumul procesional al lui Khafra trece de-a lungul marginii șanțului [smith]. În 1978, excavatorii au găsit în apropiere trei blocuri abandonate, cu ciocane de piatră și un vas spart lângă ele, ca și cum echipa ar fi plecat la sfârșitul zilei [smith]. Lehner numește cazul lui Khafra foarte probabil, nu dovedit [aera]. Aceasta este formularea cinstită.
+
+Statuia însăși este o singură masă de rocă vie, lungă de 73,5 metri, lată de 19 metri și înaltă de 20 de metri, cu trup de leu și cap de rege cu nemesul regal [harvard]. Un sfinx de acest fel arăta puterea regelui în formă animală [ministry]. Mărimea lui nu este pusă la îndoială. Anul exact, da.
+
+## Confirmat, probabil, necunoscut
+
+Confirmat: Sfinxul, templul lui și templul din vale al lui Khafra țin de același peisaj construit la poalele drumului său procesional, iar templul din vale a fost terminat înainte să înceapă lucrul la Sfinx și la templul lui [ministry]. Straturile geologice din blocurile de miez ale templului Sfinxului corespund straturilor tăiate din șanțul din jurul Sfinxului, așa că statuia și templul au fost făcute în aceeași operațiune de carieră [aerakhafre].
+
+Probabil: că acea operațiune a fost a lui Khafra, spre sfârșitul programului său de construcție. Latura sudică a șanțului Sfinxului este latura nordică a fundației drumului procesional, un canal de drenaj al drumului procesional a devenit inutil prin săparea șanțului, iar lucrul s-a oprit cu templul neterminat și blocuri uriașe abandonate în drum spre el [aerakhafre]. Fața seamănă și ea cu statuile lui Khafra, deși asemănarea singură ar dovedi puțin [ministry].
+
+Necunoscut: anul exact, numele pe care constructorii l-au dat statuii și dacă Khufu, tatăl lui Khafra, a început primul extragerea. Lehner admite că Khufu ar fi putut-o începe, susținând totodată că Khafra a creat cea mai mare parte a Sfinxului [aera]. Rainer Stadelmann a argumentat pe baza acoperământului de cap și a bărbii în favoarea lui Khufu însuși [stadelmann], iar Vassil Dobrev a propus că Djedefre, un alt fiu al lui Khufu, l-a făcut după chipul tatălui său [dobrev]. Acestea sunt alternative științifice reale în interiorul dinastiei a IV-a, nu dovezi ale unei civilizații pierdute, iar succesiunea construcțiilor îl face în continuare pe Khafra proprietarul cel mai probabil [aerakhafre].
+
+Chiar și domnia lui Khafra este datată diferit după cronologii: circa 2558–2532 î.Hr. în datarea Ministerului Turismului și Antichităților din Egipt [ministry], circa 2520–2494 î.Hr. în cea a Proiectului Giza de la Harvard și a AERA [harvard] [aerakhafre]. Diferența este de câteva decenii. Oricum, Sfinxul are circa patru mii cinci sute de ani, iar ordinea relativă a clădirilor de la Giza este mai fermă decât orice an absolut.
+
+## Primul text la Sfinx
+
+La mai bine de o mie de ani după sculptare, în dinastia a XVIII-a, Sfinxul era venerat ca Horemakhet, „Horus la orizont”, iar Tuthmosis al IV-lea și-a așezat Stela Visului între labele din față ale acestuia, în jurul anului 1400 î.Hr. [ministry] [harvard]. Stela povestește cum zeul i-a promis tânărului prinț domnia. Rândurile ei de jos sunt sparte, iar o mențiune deteriorată, citită ca numele lui Khafra, nu poate fi citită destul de exact pentru a decide cine a făcut statuia [dream]. Ea dovedește că Sfinxul era deja vechi și sacru pe atunci. Nu dovedește cine l-a sculptat.
 
 ## Teoria 1: ploaia
 
-Geologul Robert Schoch a susținut la începutul anilor 1990 că apa de ploaie a erodat pereții șanțului și că atâta ploaie înseamnă o dată cu mii de ani înainte de Khafra. Cercetarea lui seismică, făcută cu Thomas Dobecki, a constatat că roca de bază se degradase la adâncimi inegale [dobecki].
+Geologul Robert Schoch a susținut la începutul anilor 1990 că apa de ploaie a erodat pereții șanțului și că atâta ploaie înseamnă o dată cu mii de ani înainte de Khafra. Cercetarea lui seismică împreună cu Thomas Dobecki a găsit că roca se degradase la adâncimi inegale [dobecki].
 
-Un alt geolog, James Harrell, a răspuns că aceleași profiluri rotunjite apar pe morminte și pereți de carieră din Regatul Vechi aflați în apropiere, că nisipul ținut umed lângă piatră ar măcina-o repede și că 4.500 de ani sunt mai mult decât suficienți [harrell]. Roca de aici este moale. Argumentul pentru o dată mai veche se sprijină pe cât de repede se uzează, iar asta nu s-a hotărât în favoarea lui Schoch.
+Un alt geolog, James Harrell, a răspuns că aceleași profile rotunjite apar pe morminte apropiate din Regatul Vechi și pe pereți de carieră, că nisipul ținut umed lângă piatră ar degrada-o repede și că 4.500 de ani sunt mai mult decât suficienți [harrell]. K. Lal Gauri și colegii lui au arătat cum degradarea într-un climat arid, lucrând asupra unor straturi de calcar alternând dure și moi, poate produce profilul rotunjit și că canalele adânci sunt forme carstice mai vechi, scoase la iveală de săparea șanțului [gauri]. Roca de aici este moale. Argumentul pentru o dată mai veche se sprijină pe cât de repede se uzează ea, iar acest lucru nu este hotărât în favoarea lui Schoch.
+
+O versiune mai modestă a venit de la geologul inginer Colin Reader, care a susținut în 2001 că scurgerea apei de ploaie, nu ploaia însăși, a erodat incinta și că aceasta ar putea însemna că Sfinxul este anterior lui Khufu [reader]. Asta ar muta data cu secole, nu cu milenii, și rămâne o deducție din tiparele de eroziune în fața succesiunii construcțiilor descrise mai sus.
 
 ## Teoria 2: stelele
 
-În 10.500 î.Hr., spune argumentul, Sfinxul privea spre propria imagine, constelația Leului, care răsărea exact la est la echinocțiul de primăvară, în timp ce Centura lui Orion corespundea celor trei piramide. Partea cu cerul poate fi verificată. Leul răsare într-adevăr înaintea soarelui de echinocțiu în acea epocă.
+În 10.500 î.Hr., spune argumentul, așa cum l-au expus Robert Bauval și Graham Hancock, Sfinxul privea spre propria imagine, constelația Leului, răsărind drept la est la echinocțiul de primăvară, în timp ce Centura lui Orion corespundea celor trei piramide [genesis]. Partea despre cer poate fi verificată. Leul răsare într-adevăr înaintea soarelui echinocțiului în acea epocă.
 
-Problema este restul. Nimic de pe platou nu datează de atunci. Astronomul E. C. Krupp a arătat că, pentru a potrivi Orion cu piramidele, harta trebuie întoarsă cu susul în jos [krupp]. O potrivire aleasă după fapt nu este o datare.
+Problema este restul. Nimic de pe platou nu datează de atunci. Astronomul E. C. Krupp a observat că, pentru ca Orion să se potrivească piramidelor, harta trebuie întoarsă cu susul în jos [krupp]. O potrivire pe care o alegi după ce ai văzut rezultatul nu este o dată.
 
 ## Teoriile 3 și 4: sala și tunelurile
 
-Clarvăzătorul Edgar Cayce spunea că refugiații din Atlantida și-au ascuns arhivele lângă Sfinx. În 1991, cercetarea seismică chiar a raportat goluri lângă monument și între labele lui [dobecki]. Golurile naturale sunt obișnuite în acest calcar. Nimeni nu a arătat că vreunul ar fi fost făcut de mână omenească, și nimeni nu a găsit vreo arhivă. Lehner a ajuns la Giza prin fundația lui Cayce, și chiar cartografierea făcută de el l-a transformat într-un sceptic [smith].
+Clarvăzătorul Edgar Cayce a spus că refugiați din Atlantida și-au ascuns arhivele lângă Sfinx. În 1991, cercetarea seismică a raportat într-adevăr goluri lângă monument și între labele lui [dobecki]. Golurile naturale sunt obișnuite în acest calcar. Nimeni nu a arătat că vreunul dintre ele ar fi fost făcut de mână, și nimeni nu a găsit vreo arhivă. Lehner a ajuns la Giza prin fundația lui Cayce, iar propria lui cartografiere l-a făcut sceptic [smith].
 
 ## Teoria 5: capul
 
-Capul este mic pentru corp și se află într-o stare mai bună. Unii văd în asta semnul că o față de leu a fost resculptată. Geologia oferă un motiv mai simplu: capul se află într-un strat mai dur decât corpul [aera]. O resculptare nu a fost demonstrată niciodată.
+Capul este mic pentru trup și este în stare mai bună. Unii, printre care Robert și Olivia Temple, care susțin că capul original era al unui șacal, animalul lui Anubis, iau aceasta drept semn că o față mai veche a fost resculptată [temple]. Geologia oferă un motiv mai simplu: capul stă într-un strat mai dur decât trupul [aera]. O resculptare nu a fost niciodată demonstrată.
 
 ## Verdictul
 
-Cinci teorii, și niciuna nu aduce un obiect, un strat sau un text dintr-un Egipt mai vechi. Cariera, templul și drumul procesional aduc dovezi, iar ele indică domnia lui Khafra, în jurul anului 2500 î.Hr. Ce ar schimba asta e ușor de numit: o descoperire datată de sub monument. Până acum nu există niciuna.
+Cinci teorii, și niciuna nu aduce un obiect, un strat sau un text dintr-un Egipt mai vechi. Cariera, templul și drumul procesional aduc dovezi și indică domnia lui Khafra, în jurul anului 2500 î.Hr. Ce ar schimba aceasta este ușor de numit: o descoperire datată de sub monument. Până acum nu există niciuna.
+
+Așadar: cine a construit Marele Sfinx? Cel mai probabil muncitorii lui Khafra, pentru Khafra, spre sfârșitul domniei lui. Câți ani are? Circa 4.500. Primul răspuns este probabil mai degrabă decât înscris, al doilea este ferm în limitele a câteva decenii, iar distanța cinstită dintre aceste două feluri de certitudine este exact locul unde trăiesc teoriile.

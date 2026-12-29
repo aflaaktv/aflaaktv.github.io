@@ -1,6 +1,6 @@
-# a0055dc462
-T Je li Sfinga starija od Egipta?
-D Pet poznatih teorija kaže da spomenik skriva izgubljeno doba. Svaka ovdje dobiva svoju najbolju obranu, a onda se suočava s kamenom.
+# 12fbfce0dd
+T Tko je izgradio Veliku sfingu i koliko je stara?
+D Dokazi upućuju na kralja Kafru iz 4. dinastije, prije otprilike 4500 godina. Nijedan natpis iz njegove vladavine to ne kaže, pa su ovdje dokazi i ono što oni ne dokazuju.
 C Sfinga je isklesana za Kafrine vladavine | Povezuju ih kamenolom, blokovi hrama i prilazni put. Nijedan tekst iz njegove vladavine to ne potvrđuje.
 C Erozija kišom dokazuje da je Sfinga tisućama godina starija | Isto trošenje vidi se na obližnjim grobnicama iz Starog kraljevstva.
 C Sfinga obilježava nebo iz 10.500. pr. Kr. | Položaji zvijezda su stvarni. Ništa u Gizi ne potječe iz tog vremena.
@@ -9,6 +9,8 @@ C Pod Sfingom je skrivena knjižnica s Atlantide | Zamisao potječe iz seansi u 
 C Glava Sfinge nekoć je bila lavlja | Mala je glava neobična, ali nitko nije pokazao tragove preklesavanja.
 F Na popisu izvora ogledi stručnjaka bili su označeni kao istraživanja. Sada imaju vlastitu oznaku.
 ===
+Velika sfinga najvjerojatnije je isklesana za kralja Kafru, graditelja druge piramide u Gizi, za 4. dinastije, prije otprilike 4500 godina [ministry] [harvard]. To je kratak odgovor. To je snažan arheološki zaključak, a ne činjenica pročitana iz natpisa: nijedan tekst iz Kafrina vlastitog vremena ne imenuje Sfingu ni njezina tvorca.
+
 Nijedan natpis iz vremena njezina nastanka ne kaže tko je isklesao Veliku sfingu. Ta se tišina ispunila teorijama: izgubljena civilizacija, zakopana knjižnica, lav stariji od faraona. Film pet od njih izvodi pred sud. Ova stranica vodi zapisnik.
 
 ## Što kaže sam kamen
@@ -17,17 +19,35 @@ Sfinga nije građena. Ostala je stajati kad su radnici oko nje vadili kamen iz j
 
 Hram stoji uz Kafrin dolinski hram i dijeli njegov tlocrt, a Kafrin prilazni put ide rubom jarka [smith]. Istraživači su 1978. u blizini pronašli tri napuštena bloka, a uz njih kamene čekiće i razbijen vrč, kao da je posada otišla kući na kraju dana [smith]. Lehner tezu o Kafri naziva vrlo vjerojatnom, ne dokazanom [aera]. To je pošten izraz.
 
+Sam kip jedna je masa žive stijene, duga 73,5 metra, široka 19 metara i visoka 20 metara, s lavljim tijelom i kraljevom glavom u kraljevskom nemesu [harvard]. Takva sfinga pokazivala je kraljevu moć u životinjskom obliku [ministry]. Njezina veličina nije dvojbena. Njezina točna godina jest.
+
+## Potvrđeno, vjerojatno, nepoznato
+
+Potvrđeno: Sfinga, njezin hram i Kafrin dolinski hram pripadaju jednom graditeljskom krajoliku u podnožju njegova prilaznog puta, a dolinski hram dovršen je prije nego što je započeo rad na Sfingi i njezinu hramu [ministry]. Geološki slojevi u blokovima jezgre hrama Sfinge odgovaraju slojevima isklesanima iz jarka oko Sfinge, pa su kip i hram nastali u istoj operaciji vađenja kamena [aerakhafre].
+
+Vjerojatno: ta je operacija bila Kafrina, pri kraju njegova graditeljskog programa. Južna strana jarka Sfinge sjeverna je strana temelja prilaznog puta, odvodni kanal s prilaznog puta postao je beskoristan isklesavanjem jarka, a rad je stao s nedovršenim hramom i golemim blokovima napuštenima na putu prema njemu [aerakhafre]. Lice također sliči Kafrinim kipovima, iako bi sama sličnost malo dokazivala [ministry].
+
+Nepoznato: točna godina, ime koje su graditelji dali kipu i je li vađenje kamena najprije započeo Kufu, Kafrin otac. Lehner dopušta da ga je Kufu možda započeo, a pritom ostaje pri tome da je Kafra stvorio veći dio Sfinge [aera]. Rainer Stadelmann na temelju pokrivala i brade argumentirao je za samoga Kufua [stadelmann], a Vasil Dobrev predložio je da ju je drugi Kufuov sin Džedefre napravio na sliku svoga oca [dobrev]. To su prave stručne alternative unutar 4. dinastije, a ne dokaz izgubljene civilizacije, a graditeljski slijed Kafru i dalje čini najvjerojatnijim vlasnikom [aerakhafre].
+
+Čak se i Kafrina vladavina u različitim kronologijama datira različito: otprilike 2558.–2532. pr. Kr. u datiranju egipatskog Ministarstva turizma i starina [ministry], otprilike 2520.–2494. pr. Kr. u harvardskom projektu Giza i kod AERA-e [harvard] [aerakhafre]. Razlika je nekoliko desetljeća. U svakom slučaju Sfinga je stara otprilike četiri i pol tisuće godina, a međusobni redoslijed građevina u Gizi čvršći je od bilo koje točne godine.
+
+## Prvi tekst kod Sfinge
+
+Više od tisuću godina nakon klesanja, za 18. dinastije, Sfingu su štovali kao Horemakheta, „Horusa na obzoru”, a Tutmozis IV. postavio je svoju Stelu sna među njezine prednje šape, oko 1400. pr. Kr. [ministry] [harvard]. Stela pripovijeda kako je bog mladom princu obećao kraljevstvo. Njezini donji retci razbijeni su, a oštećeni spomen pročitan kao Kafrino ime ne može se pročitati dovoljno točno da bi odlučio tko je kip napravio [dream]. Ona dokazuje da je Sfinga već tada bila drevna i sveta. Ne dokazuje tko ju je isklesao.
+
 ## Teorija 1: kiša
 
 Geolog Robert Schoch početkom 1990-ih tvrdio je da je stijenke jarka istrošila kišnica i da toliko kiše znači datum tisućama godina prije Kafre. Njegovo seizmičko istraživanje s Thomasom Dobeckim pokazalo je da se stijena istrošila do nejednakih dubina [dobecki].
 
-Drugi geolog, James Harrell, odgovorio je da se isti zaobljeni profili javljaju na obližnjim grobnicama i zidovima kamenoloma iz Starog kraljevstva, da bi pijesak koji uz kamen ostaje vlažan brzo nagrizao kamen i da je 4500 godina i više nego dovoljno [harrell]. Stijena je ovdje meka. Teza o starijem datumu počiva na tome koliko se brzo troši, a to nije riješeno u Schochovu korist.
+Drugi geolog, James Harrell, odgovorio je da se isti zaobljeni profili javljaju na obližnjim grobnicama i zidovima kamenoloma iz Starog kraljevstva, da bi pijesak koji uz kamen ostaje vlažan brzo nagrizao kamen i da je 4500 godina i više nego dovoljno [harrell]. K. Lal Gauri i suradnici pokazali su kako trošenje u suhoj klimi, djelujući na naizmjenično tvrde i meke slojeve vapnenca, može stvoriti zaobljeni profil, a duboki kanali stariji su krški oblici koje je isklesavanje jarka otkrilo [gauri]. Stijena je ovdje meka. Teza o starijem datumu počiva na tome koliko se brzo troši, a to nije riješeno u Schochovu korist.
+
+Skromnija inačica došla je od inženjerskog geologa Colina Readera, koji je 2001. tvrdio da je područje erodiralo otjecanje kišnice, a ne sama kiša, i da to možda znači da je Sfinga starija od Kufua [reader]. To bi datum pomaknulo za stoljeća, ne tisućljeća, i ostaje zaključak iz uzoraka erozije postavljen nasuprot gore opisanom graditeljskom slijedu.
 
 ## Teorija 2: zvijezde
 
-Godine 10.500. pr. Kr., kaže taj argument, Sfinga je gledala vlastitu sliku, zviježđe Lava, kako izlazi točno na istoku o proljetnoj ravnodnevici, dok je Orionov pojas odgovarao trima piramidama. Dio o nebu može se provjeriti. Lav u tom dobu doista izlazi prije ravnodnevičkog Sunca.
+Godine 10.500. pr. Kr., kaže taj argument, kako su ga izložili Robert Bauval i Graham Hancock, Sfinga je gledala vlastitu sliku, zviježđe Lava, kako izlazi točno na istoku o proljetnoj ravnodnevici, dok je Orionov pojas odgovarao trima piramidama [genesis]. Dio o nebu može se provjeriti. Lav u tom dobu doista izlazi prije ravnodnevičkog Sunca.
 
-Nevolja je u ostatku. Ništa na platou ne potječe iz tog vremena. Astronom E. C. Krupp upozorio je da kartu treba okrenuti naopako da bi Orion odgovarao piramidama [krupp]. Podudarnost odabrana naknadno nije datum.
+Nevolja je u ostatku. Ništa na platou ne potječe iz tog vremena. Astronom E. C. Krupp upozorio je da kartu treba okrenuti naopako da bi Orion odgovarao piramidama [krupp]. Podudarnost koju odaberete naknadno nije datum.
 
 ## Teorije 3 i 4: dvorana i tuneli
 
@@ -35,8 +55,10 @@ Vidovnjak Edgar Cayce rekao je da su izbjeglice s Atlantide sakrile svoje zapise
 
 ## Teorija 5: glava
 
-Glava je mala za tijelo i bolje je očuvana. Neki to smatraju znakom da je lavlje lice preklesano. Geologija nudi jednostavniji razlog: glava je u tvrđem sloju nego tijelo [aera]. Preklesavanje nikad nije dokazano.
+Glava je mala za tijelo i bolje je očuvana. Neki, među njima Robert i Olivia Temple, koji tvrde da je izvorna glava bila šakalja, životinja Anubisa, to smatraju znakom da je ranije lice preklesano [temple]. Geologija nudi jednostavniji razlog: glava je u tvrđem sloju nego tijelo [aera]. Preklesavanje nikad nije dokazano.
 
 ## Presuda
 
 Pet teorija, a nijedna ne donosi predmet, sloj ili tekst iz ranijeg Egipta. Kamenolom, hram i prilazni put donose dokaze, i oni upućuju na Kafrinu vladavinu, oko 2500. pr. Kr. Što bi to promijenilo, lako je reći: datiran nalaz ispod spomenika. Zasad ga nema.
+
+Dakle: tko je izgradio Veliku sfingu? Najvjerojatnije Kafrini radnici, za Kafru, pri kraju njegove vladavine. Koliko je stara? Otprilike 4500 godina. Prvi je odgovor vjerojatan, a ne uklesan u natpis, drugi je čvrst u rasponu nekoliko desetljeća, a poštena praznina između tih dviju vrsta sigurnosti upravo je ondje gdje žive teorije.

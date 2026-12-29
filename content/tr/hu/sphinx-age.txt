@@ -1,6 +1,6 @@
-# a0055dc462
-T Régebbi-e a szfinx, mint Egyiptom?
-D Öt híres elmélet szerint az emlékmű egy elveszett kort rejt. Itt mindegyik a legjobb érveit kapja meg, aztán találkozik a kővel.
+# 12fbfce0dd
+T Ki építette a nagy szfinxet, és milyen régi?
+D A bizonyítékok Hafré királyra, a IV. dinasztia uralkodójára mutatnak, körülbelül 4500 évvel ezelőttre. Uralkodása idejéből egyetlen felirat sem mondja ezt, ezért itt vannak a bizonyítékok, és az is, amit nem bizonyítanak.
 C A szfinxet Hafré uralkodása idején faragták | A kőfejtő, a templom tömbjei és a feljáróút kötik össze őket. Korabeli szöveg nem erősíti meg.
 C Az esőerózió bizonyítja, hogy a szfinx több ezer évvel idősebb | Ugyanez a mállás látható a közeli óbirodalmi sírokon.
 C A szfinx Kr. e. 10 500 égboltját jelöli | A csillagok helyzete valós. Gízában azonban semmi sem származik abból az időből.
@@ -9,6 +9,8 @@ C Atlantisz könyvtára rejtőzik a szfinx alatt | Az ötlet transzban mondott s
 C A szfinx feje valaha oroszlánfej volt | A kis fej szokatlan, de átfaragás nyomát senki sem mutatta ki.
 F A források listájában a szakértők esszéi tanulmányként szerepeltek. Most már külön megjelölésük van.
 ===
+A nagy szfinxet valószínűleg Hafré királynak faragták, a gízai második piramis építőjének, a IV. dinasztia idején, körülbelül 4500 évvel ezelőtt [ministry] [harvard]. Ez a rövid válasz. Ez a régészet erős következtetése, nem feliratból olvasott tény: Hafré saját korából egyetlen szöveg sem nevezi meg a szfinxet vagy készítőjét.
+
 Egyetlen, a készítése idejéből származó felirat sem mondja meg, ki faragta a nagy szfinxet. Ezt a csendet elméletek töltötték ki: elveszett civilizáció, eltemetett könyvtár, a fáraóknál is régebbi oroszlán. A film ötöt állít közülük bíróság elé. Ez az oldal a jegyzőkönyv.
 
 ## Amit maga a kő mond
@@ -17,17 +19,35 @@ A szfinxet nem építették. Állva maradt, amikor a munkások U alakú árkot f
 
 A templom Hafré völgytemploma mellett áll, és annak alaprajzát követi, Hafré feljáróútja pedig az árok szélén fut [smith]. 1978-ban az ásatók három otthagyott tömböt találtak a közelben, mellettük kőkalapácsokat és egy törött korsót, mintha a csapat csak aznapra hagyta volna abba a munkát [smith]. Lehner Hafré szerepét nagyon valószínűnek, nem bizonyítottnak nevezi [aera]. Ez a becsületes megfogalmazás.
 
+Maga a szobor egyetlen alapkőzet-tömb, 73,5 méter hosszú, 19 méter széles és 20 méter magas, oroszlántesttel és a királyi nemesz fejkendőt viselő királyi fejjel [harvard]. Az ilyen szfinx állati alakban mutatta a király hatalmát [ministry]. Mérete nem kétséges. Pontos éve igen.
+
+## Ami bizonyított, ami valószínű, ami ismeretlen
+
+Bizonyított: a szfinx, temploma és Hafré völgytemploma egyetlen építészeti tájhoz tartozik feljáróútja lábánál, és a völgytemplom elkészült, mielőtt a szfinxen és templomán megkezdődött a munka [ministry]. A szfinxtemplom magtömbjeinek geológiai rétegei megegyeznek a szfinx körüli árokból kivágott rétegekkel, tehát a szobor és a templom ugyanabban a kőfejtési műveletben készült [aerakhafre].
+
+Valószínű: ez a művelet Hafréé volt, építési programja végén. A szfinxárkok déli oldala a feljáróút alapjának északi oldala, a feljáróút egyik vízelvezető csatornája az árok kifejtése miatt használhatatlanná vált, és a munka úgy állt le, hogy a templom befejezetlen maradt, hatalmas tömbök pedig útközben otthagyva hevertek [aerakhafre]. Az arc is hasonlít Hafré szobraihoz, bár a hasonlóság önmagában keveset bizonyítana [ministry].
+
+Ismeretlen: a pontos év, a név, amelyet az építők adtak a szobornak, és hogy Hufu, Hafré apja kezdte-e el először a kőfejtést. Lehner megengedi, hogy Hufu kezdhette, miközben fenntartja, hogy a szfinx nagy részét Hafré hozta létre [aera]. Rainer Stadelmann a fejkendő és a szakáll alapján maga Hufu mellett érvelt [stadelmann], Vassil Dobrev pedig azt javasolta, hogy Dzsedefré, Hufu másik fia készítette apja képmására [dobrev]. Ezek valódi tudományos alternatívák a IV. dinasztián belül, nem egy elveszett civilizáció bizonyítékai, és az építési sorrend továbbra is Hafrét teszi a legvalószínűbb tulajdonossá [aerakhafre].
+
+Még Hafré uralkodását is eltérően keltezik a különböző kronológiák: az egyiptomi Turisztikai és Régészeti Minisztérium keltezése szerint körülbelül Kr. e. 2558–2532 [ministry], a Harvard Gízai Projektje és az AERA szerint körülbelül Kr. e. 2520–2494 [harvard] [aerakhafre]. A különbség néhány évtized. Akárhogy is, a szfinx körülbelül négy és fél ezer éves, és a gízai épületek viszonylagos sorrendje szilárdabb bármely abszolút évnél.
+
+## Az első szöveg a szfinxnél
+
+Több mint ezer évvel a faragás után, a XVIII. dinasztia idején a szfinxet Horemakhetként, „Hórusz a horizonton” néven tisztelték, és IV. Thotmesz Kr. e. 1400 körül felállította Álom-sztéléjét a mellső mancsai között [ministry] [harvard]. A sztélé elbeszéli, hogyan ígérte az isten a királyságot a fiatal hercegnek. Alsó sorai töröttek, és egy Hafré neveként olvasott sérült említés nem olvasható elég pontosan ahhoz, hogy eldöntse, ki készítette a szobrot [dream]. Azt bizonyítja, hogy a szfinx akkor már ősi és szent volt. Azt nem bizonyítja, ki faragta.
+
 ## 1. elmélet: az eső
 
 Robert Schoch geológus az 1990-es évek elején azt állította, hogy az árok falait esővíz koptatta le, és hogy ennyi eső Hafré előtt több ezer évvel korábbi időre utal. A Thomas Dobeckivel végzett szeizmikus felmérése azt találta, hogy az alapkőzet egyenetlen mélységig mállott [dobecki].
 
-Egy másik geológus, James Harrell azt felelte, hogy ugyanezek a lekerekített profilok megjelennek a közeli óbirodalmi sírokon és kőfejtőfalakon is, hogy a kőhöz tapadó nedves homok gyorsan elkorhasztja azt, és hogy 4500 év bőven elég [harrell]. A kőzet itt puha. A korábbi keltezés azon múlik, milyen gyorsan kopik, és ez nem dőlt el Schoch javára.
+Egy másik geológus, James Harrell azt felelte, hogy ugyanezek a lekerekített profilok megjelennek a közeli óbirodalmi sírokon és kőfejtőfalakon is, hogy a kőhöz tapadó nedves homok gyorsan elkorhasztja azt, és hogy 4500 év bőven elég [harrell]. K. Lal Gauri és kollégái kimutatták, hogyan hozhat létre lekerekített profilt a száraz éghajlatban végbemenő mállás, amely váltakozó kemény és puha mészkőrétegeken dolgozik, és hogy a mély csatornák régebbi karsztjelenségek, amelyeket az árok kifejtése tárt fel [gauri]. A kőzet itt puha. A korábbi keltezés azon múlik, milyen gyorsan kopik, és ez nem dőlt el Schoch javára.
+
+Mérsékeltebb változat Colin Reader mérnökgeológustól származik, aki 2001-ben azt állította, hogy nem maga az eső, hanem az esővíz lefolyása erodálta a körülzárt területet, és ez azt jelentheti, hogy a szfinx megelőzi Hufut [reader]. Ez évszázadokkal, nem évezredekkel mozdítaná el a keltezést, és továbbra is az eróziós mintázatokból levont következtetés marad, szemben a fent leírt építési sorrenddel.
 
 ## 2. elmélet: a csillagok
 
-Az érvelés szerint Kr. e. 10 500-ban a szfinx a saját képmását, a tavaszi napéjegyenlőségkor pontosan keleten felkelő Oroszlán csillagképet nézte, miközben az Orion öve a három piramisnak felelt meg. Az égi rész ellenőrizhető. Abban a korban az Oroszlán valóban a napéjegyenlőség Napja előtt kel fel.
+Az érvelés szerint, ahogyan Robert Bauval és Graham Hancock előadta, Kr. e. 10 500-ban a szfinx a saját képmását, a tavaszi napéjegyenlőségkor pontosan keleten felkelő Oroszlán csillagképet nézte, miközben az Orion öve a három piramisnak felelt meg [genesis]. Az égi rész ellenőrizhető. Abban a korban az Oroszlán valóban a napéjegyenlőség Napja előtt kel fel.
 
-A baj a többivel van. A fennsíkon semmi sem származik abból az időből. E. C. Krupp csillagász rámutatott, hogy ahhoz, hogy az Orion illeszkedjen a piramisokhoz, a térképet fejjel lefelé kell fordítani [krupp]. Az utólag kiválasztott egyezés nem keltezés.
+A baj a többivel van. A fennsíkon semmi sem származik abból az időből. E. C. Krupp csillagász rámutatott, hogy ahhoz, hogy az Orion illeszkedjen a piramisokhoz, a térképet fejjel lefelé kell fordítani [krupp]. Amit utólag választasz ki, az nem keltezés.
 
 ## 3. és 4. elmélet: a csarnok és az alagutak
 
@@ -35,8 +55,10 @@ Edgar Cayce látnok azt mondta, hogy Atlantisz menekültjei a szfinx közelében
 
 ## 5. elmélet: a fej
 
-A fej kicsi a testhez képest, és jobb állapotban van. Egyesek ezt annak jeleként értelmezik, hogy egy oroszlán arcát faragták át. A geológia egyszerűbb okot kínál: a fej keményebb rétegben van, mint a test [aera]. Átfaragást soha nem mutattak ki.
+A fej kicsi a testhez képest, és jobb állapotban van. Egyesek, köztük Robert és Olivia Temple, akik szerint az eredeti fej sakálfej volt, Anubisz állatáé, ezt annak jeleként értelmezik, hogy egy korábbi arcot faragtak át [temple]. A geológia egyszerűbb okot kínál: a fej keményebb rétegben van, mint a test [aera]. Átfaragást soha nem mutattak ki.
 
 ## Az ítélet
 
 Öt elmélet, és egyik sem mutat fel tárgyat, réteget vagy szöveget egy korábbi Egyiptomból. A kőfejtő, a templom és a feljáróút viszont ad bizonyítékot, és Hafré uralkodására, Kr. e. 2500 körülre mutat. Könnyű megnevezni, mi változtatna ezen: egy keltezett lelet az emlékmű alól. Egyelőre nincs ilyen.
+
+Tehát: ki építette a nagy szfinxet? Valószínűleg Hafré munkásai, Hafrénak, uralkodása végén. Milyen régi? Körülbelül 4500 éves. Az első válasz valószínű, nem feliratba vésett, a második néhány évtizeden belül szilárd, és a kétféle bizonyosság közötti becsületes rés éppen az, ahol az elméletek élnek.

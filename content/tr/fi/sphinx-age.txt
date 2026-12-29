@@ -1,6 +1,6 @@
-# a0055dc462
-T Onko sfinksi Egyptiä vanhempi?
-D Viisi kuuluisaa teoriaa väittää, että muistomerkki kätkee kadonneen aikakauden. Kukin saa tässä vahvimmat perustelunsa ja kohtaa sitten kiven.
+# 12fbfce0dd
+T Kuka rakensi suuren sfinksin ja kuinka vanha se on?
+D Näyttö viittaa neljännen dynastian kuningas Khefreniin, noin 4 500 vuoden taakse. Mikään hänen hallituskautensa piirtokirjoitus ei sano sitä, joten tässä on näyttö ja se, mitä se ei todista.
 C Sfinksi veistettiin Khefrenin hallituskaudella | Louhos, temppelin lohkareet ja kulkutie yhdistävät ne. Mikään hänen aikansa teksti ei vahvista sitä.
 C Sateen kulutus todistaa sfinksin tuhansia vuosia vanhemmaksi | Sama rapautuminen näkyy läheisissä Vanhan valtakunnan haudoissa.
 C Sfinksi merkitsee vuoden 10 500 eaa. taivasta | Tähtien paikat pitävät paikkansa. Mikään Gizassa ei ole siltä ajalta.
@@ -9,6 +9,8 @@ C Sfinksin alle on kätketty Atlantiksen kirjasto | Ajatus on peräisin transsis
 C Sfinksin pää oli aikoinaan leijonan pää | Pieni pää on epätavallinen, mutta kukaan ei ole osoittanut uudelleenveiston jälkiä.
 F Lähdeluettelossa asiantuntijoiden esseet oli merkitty tutkimuksiksi. Niillä on nyt oma merkintänsä.
 ===
+Suuri sfinksi veistettiin todennäköisimmin kuningas Khefrenille, Gizan toisen pyramidin rakentajalle, neljännen dynastian aikana noin 4 500 vuotta sitten [ministry] [harvard]. Se on lyhyt vastaus. Se on vahva arkeologinen päätelmä, ei piirtokirjoituksesta luettu tosiasia: mikään Khefrenin oman ajan teksti ei nimeä sfinksiä tai sen tekijää.
+
 Mikään valmistusajan kirjoitus ei kerro, kuka veisti Suuren sfinksin. Hiljaisuuden ovat täyttäneet teoriat: kadonnut sivilisaatio, haudattu kirjasto, faaraoita vanhempi leijona. Elokuva haastaa niistä viisi oikeuteen. Tämä sivu pitää pöytäkirjaa.
 
 ## Mitä kivi itse sanoo
@@ -17,15 +19,33 @@ Sfinksiä ei rakennettu. Se jäi jäljelle, kun työmiehet louhivat sen ympäril
 
 Temppeli on Khefrenin laaksotemppelin vieressä ja noudattaa samaa pohjakaavaa, ja Khefrenin kulkutie kulkee kaivannon reunaa pitkin [smith]. Vuonna 1978 kaivajat löysivät läheltä kolme hylättyä lohkaretta ja niiden vierestä kivivasaroita ja rikkoutuneen ruukun, aivan kuin työryhmä olisi juuri lähtenyt päiväksi kotiin [smith]. Lehner kutsuu Khefreniin viittaavaa näyttöä erittäin todennäköiseksi, ei todistetuksi [aera]. Se on rehellinen sanamuoto.
 
+Patsas itse on yksi peruskalliomassa, 73,5 metriä pitkä, 19 metriä leveä ja 20 metriä korkea, ja sillä on leijonan vartalo ja kuninkaan pää kuninkaallisessa nemes-päähineessä [harvard]. Tällainen sfinksi osoitti kuninkaan vallan eläimen hahmossa [ministry]. Sen koosta ei ole epäilystä. Sen tarkasta vuodesta on.
+
+## Vahvistettu, todennäköinen, tuntematon
+
+Vahvistettu: sfinksi, sen temppeli ja Khefrenin laaksotemppeli kuuluvat yhteen rakennusmaisemaan hänen kulkutiensä juurella, ja laaksotemppeli valmistui ennen kuin työt sfinksin ja sen temppelin parissa alkoivat [ministry]. Sfinksin temppelin ydinlohkareiden geologiset kerrokset vastaavat sfinksiä ympäröivästä kaivannosta leikattuja kerroksia, joten patsas ja temppeli tehtiin samassa louhintatyössä [aerakhafre].
+
+Todennäköinen: tuo työ oli Khefrenin, hänen rakennusohjelmansa loppuvaiheessa. Sfinksin kaivannon eteläsivu on kulkutien perustuksen pohjoissivu, kulkutieltä lähtevä viemärikanava kävi hyödyttömäksi kaivannon louhinnan vuoksi, ja työ pysähtyi temppelin ollessa keskeneräinen ja valtavien lohkareiden ollessa hylättyinä matkalla sinne [aerakhafre]. Kasvot myös muistuttavat Khefrenin patsaita, vaikka pelkkä samankaltaisuus todistaisi vähän [ministry].
+
+Tuntematon: tarkka vuosi, nimi, jonka rakentajat patsaalle antoivat, ja se, aloittiko Khefrenin isä Kheops louhinnan ensin. Lehner myöntää, että Kheops saattoi aloittaa sen, mutta pitää kiinni siitä, että Khefren loi suurimman osan sfinksistä [aera]. Rainer Stadelmann perusteli päähineellä ja parralla itse Kheopsia [stadelmann], ja Vassil Dobrev ehdotti, että toinen Kheopsin poika Djedefre teki sen isänsä kuvaksi [dobrev]. Nämä ovat todellisia tieteellisiä vaihtoehtoja neljännen dynastian sisällä, eivät todiste kadonneesta sivilisaatiosta, ja rakennusjärjestys tekee Khefrenistä yhä todennäköisimmän omistajan [aerakhafre].
+
+Jopa Khefrenin hallituskausi ajoitetaan eri kronologioissa eri tavoin: noin 2558–2532 eaa. Egyptin matkailu- ja muinaismuistoministeriön ajoituksessa [ministry], noin 2520–2494 eaa. Harvardin Giza-projektissa ja AERA:ssa [harvard] [aerakhafre]. Ero on muutama vuosikymmen. Joka tapauksessa sfinksi on noin neljä ja puoli tuhatta vuotta vanha, ja Gizan rakennusten keskinäinen järjestys on varmempi kuin mikään tarkka vuosi.
+
+## Ensimmäinen teksti sfinksin luona
+
+Yli tuhat vuotta veiston jälkeen, kahdeksannentoista dynastian aikana, sfinksiä palvottiin Horemakhetina, ”Horuksena horisontissa”, ja Thutmosis IV asetti unisteelansa sen etukäpälien väliin noin vuonna 1400 eaa. [ministry] [harvard]. Steela kertoo, miten jumala lupasi nuorelle prinssille kuninkuuden. Sen alemmat rivit ovat rikki, eikä vaurioitunutta mainintaa, joka on luettu Khefrenin nimeksi, voida lukea niin tarkasti, että se ratkaisisi patsaan tekijän [dream]. Se todistaa, että sfinksi oli jo tuolloin muinainen ja pyhä. Se ei todista, kuka sen veisti.
+
 ## Teoria 1: sade
 
 Geologi Robert Schoch esitti 1990-luvun alussa, että sadevesi oli kuluttanut kaivannon seiniä ja että niin suuri sademäärä tarkoittaa ajoitusta tuhansia vuosia ennen Khefreniä. Hänen Thomas Dobeckin kanssa tekemänsä seisminen luotaus osoitti, että peruskallio oli rapautunut eri syvyyksille [dobecki].
 
-Toinen geologi, James Harrell, vastasi, että samoja pyöristyneitä muotoja on läheisissä Vanhan valtakunnan haudoissa ja louhosten seinissä, että kiveä vasten märkänä pysyvä hiekka rapauttaisi sen nopeasti ja että 4 500 vuotta on enemmän kuin tarpeeksi [harrell]. Kallio on täällä pehmeää. Vanhemman ajoituksen perustelu riippuu siitä, miten nopeasti se kuluu, eikä sitä ole ratkaistu Schochin eduksi.
+Toinen geologi, James Harrell, vastasi, että samoja pyöristyneitä muotoja on läheisissä Vanhan valtakunnan haudoissa ja louhosten seinissä, että kiveä vasten märkänä pysyvä hiekka rapauttaisi sen nopeasti ja että 4 500 vuotta on enemmän kuin tarpeeksi [harrell]. K. Lal Gauri kollegoineen osoitti, miten kuivan ilmaston rapautuminen, joka vaikuttaa vuorotellen koviin ja pehmeisiin kalkkikivikerroksiin, voi tuottaa pyöristyneen profiilin, ja että syvät kanavat ovat vanhempia karstimuotoja, jotka kaivannon louhinta paljasti [gauri]. Kallio on täällä pehmeää. Vanhemman ajoituksen perustelu riippuu siitä, miten nopeasti se kuluu, eikä sitä ole ratkaistu Schochin eduksi.
+
+Maltillisempi versio tuli insinöörigeologi Colin Readerilta, joka esitti vuonna 2001, että sadeveden valunta, ei sade itse, kulutti aluetta ja että tämä saattaa tarkoittaa sfinksin olevan Kheopsia vanhempi [reader]. Se siirtäisi ajoitusta vuosisadoilla, ei vuosituhansilla, ja se on yhä kulutusmuodoista tehty päätelmä edellä kuvattua rakennusjärjestystä vastaan.
 
 ## Teoria 2: tähdet
 
-Vuonna 10 500 eaa., perustelu kuuluu, sfinksi katsoi omaa kuvaansa, Leijonan tähdistöä, joka nousi kevätpäiväntasauksena suoraan idästä, ja Orionin vyö vastasi kolmea pyramidia. Taivasta koskevan osan voi tarkistaa. Leijona todella nousee sinä aikakautena ennen päiväntasauksen aurinkoa.
+Vuonna 10 500 eaa., perustelu kuuluu Robert Bauvalin ja Graham Hancockin esittämänä, sfinksi katsoi omaa kuvaansa, Leijonan tähdistöä, joka nousi kevätpäiväntasauksena suoraan idästä, ja Orionin vyö vastasi kolmea pyramidia [genesis]. Taivasta koskevan osan voi tarkistaa. Leijona todella nousee sinä aikakautena ennen päiväntasauksen aurinkoa.
 
 Ongelma on kaikki muu. Mikään ylätasangolla ei ole siltä ajalta. Tähtitieteilijä E. C. Krupp huomautti, että Orionin sovittaminen pyramideihin vaatii kartan kääntämistä ylösalaisin [krupp]. Jälkikäteen valittu vastaavuus ei ole ajoitus.
 
@@ -35,8 +55,10 @@ Selvänäkijä Edgar Cayce sanoi, että Atlantiksen pakolaiset kätkivät asiaki
 
 ## Teoria 5: pää
 
-Pää on vartaloon nähden pieni ja paremmin säilynyt. Jotkut pitävät sitä merkkinä siitä, että leijonan kasvot veistettiin uudelleen. Geologia tarjoaa yksinkertaisemman syyn: pää on kovemmassa kerroksessa kuin vartalo [aera]. Uudelleenveistoa ei ole koskaan osoitettu.
+Pää on vartaloon nähden pieni ja paremmin säilynyt. Jotkut, mukaan lukien Robert ja Olivia Temple, jotka esittävät alkuperäisen pään olleen sakaalin, Anubiksen eläimen, pitävät sitä merkkinä siitä, että aiemmat kasvot veistettiin uudelleen [temple]. Geologia tarjoaa yksinkertaisemman syyn: pää on kovemmassa kerroksessa kuin vartalo [aera]. Uudelleenveistoa ei ole koskaan osoitettu.
 
 ## Tuomio
 
 Viisi teoriaa, eikä yksikään niistä tuo esiin esinettä, kerrosta tai tekstiä varhaisemmasta Egyptistä. Louhos, temppeli ja kulkutie sen sijaan tuovat todisteita, ja ne viittaavat Khefrenin hallituskauteen, noin vuoteen 2500 eaa. On helppo sanoa, mikä muuttaisi asian: ajoitettu löytö muistomerkin alta. Toistaiseksi sellaista ei ole.
+
+Siis: kuka rakensi suuren sfinksin? Todennäköisimmin Khefrenin työmiehet, Khefrenille, hänen hallituskautensa lopulla. Kuinka vanha se on? Noin 4 500 vuotta. Ensimmäinen vastaus on todennäköinen eikä piirtokirjoitukseen perustuva, toinen on varma muutaman vuosikymmenen tarkkuudella, ja rehellinen kuilu näiden kahden varmuuden lajin välillä on juuri se, missä teoriat elävät.

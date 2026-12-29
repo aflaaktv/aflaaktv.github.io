@@ -1,6 +1,6 @@
-# a0055dc462
-T Le Sphinx est-il plus vieux que l’Égypte ?
-D Cinq théories célèbres affirment que le monument cache un âge perdu. Chacune reçoit ici ses meilleurs arguments, puis affronte la pierre.
+# 12fbfce0dd
+T Qui a construit le Grand Sphinx, et quel âge a-t-il ?
+D Les preuves désignent le roi Khéphren, de la IVe dynastie, il y a environ 4 500 ans. Aucune inscription de son règne ne le dit : voici donc les preuves, et ce qu’elles ne démontrent pas.
 C Le Sphinx a été sculpté sous le règne de Khéphren | La carrière, les blocs du temple et la chaussée les relient. Aucun texte de son règne ne le confirme.
 C L’érosion par la pluie prouve que le Sphinx a des milliers d’années de plus | La même altération se voit sur des tombes voisines de l’Ancien Empire.
 C Le Sphinx marque le ciel de 10 500 av. J.-C. | Les positions des étoiles sont exactes. Rien à Gizeh ne date de cette époque.
@@ -9,6 +9,8 @@ C Une bibliothèque de l’Atlantide est cachée sous le Sphinx | L’idée vien
 C La tête du Sphinx était autrefois celle d’un lion | La petite tête est inhabituelle, mais personne n’a montré de traces de retaille.
 F Dans la liste des sources, des essais de spécialistes étaient présentés comme des études. Ils ont désormais leur propre mention.
 ===
+Le Grand Sphinx a très probablement été sculpté pour le roi Khéphren, constructeur de la deuxième pyramide de Gizeh, sous la IVe dynastie, il y a environ 4 500 ans [ministry] [harvard]. Voilà la réponse courte. C’est une conclusion solide de l’archéologie, non un fait lu dans une inscription : aucun texte du temps de Khéphren lui-même ne nomme le Sphinx ni son auteur.
+
 Aucune inscription de l’époque de sa création ne dit qui a sculpté le Grand Sphinx. Ce silence s’est rempli de théories : une civilisation perdue, une bibliothèque enfouie, un lion plus vieux que les pharaons. Le film en fait comparaître cinq. Cette page tient le procès-verbal.
 
 ## Ce que dit la pierre elle-même
@@ -17,26 +19,46 @@ Le Sphinx n’a pas été construit. Il est resté debout quand des ouvriers ont
 
 Le temple jouxte le temple de la vallée de Khéphren et en partage le plan, et la chaussée de Khéphren longe le bord du fossé [smith]. En 1978, les fouilleurs trouvèrent à proximité trois blocs abandonnés, avec à côté des marteaux de pierre et une jarre cassée, comme si l’équipe avait fini sa journée [smith]. Lehner juge la thèse de Khéphren hautement probable, non prouvée [aera]. C’est la formule honnête.
 
+La statue elle-même est une seule masse de roche en place, longue de 73,5 mètres, large de 19 mètres et haute de 20 mètres, avec un corps de lion et une tête de roi coiffée du némès royal [harvard]. Un sphinx de ce type montrait la puissance du roi sous forme animale [ministry]. Sa taille ne fait aucun doute. Son année exacte, si.
+
+## Confirmé, probable, inconnu
+
+Confirmé : le Sphinx, son temple et le temple de la vallée de Khéphren appartiennent à un même paysage bâti au pied de sa chaussée, et le temple de la vallée était achevé avant le début des travaux sur le Sphinx et son temple [ministry]. Les couches géologiques des blocs du noyau du temple du Sphinx correspondent aux couches taillées dans le fossé autour du Sphinx : la statue et le temple ont donc été réalisés dans la même opération d’extraction [aerakhafre].
+
+Probable : cette opération était celle de Khéphren, vers la fin de son programme de construction. Le côté sud du fossé du Sphinx est le côté nord des fondations de la chaussée, un canal de drainage de la chaussée a été rendu inutile par le creusement du fossé, et les travaux se sont arrêtés alors que le temple était inachevé et que d’énormes blocs gisaient abandonnés en chemin vers lui [aerakhafre]. Le visage ressemble aussi aux statues de Khéphren, même si la ressemblance seule prouverait peu [ministry].
+
+Inconnu : l’année exacte, le nom que les constructeurs donnaient à la statue, et si Khéops, le père de Khéphren, a commencé l’extraction. Lehner admet que Khéops a pu la commencer, tout en soutenant que Khéphren a créé la plus grande partie du Sphinx [aera]. Rainer Stadelmann s’est appuyé sur la coiffure et la barbe pour défendre Khéops lui-même [stadelmann], et Vassil Dobrev a proposé que Djédefrê, un autre fils de Khéops, l’ait réalisée à l’image de son père [dobrev]. Ce sont de véritables hypothèses savantes au sein de la IVe dynastie, non la preuve d’une civilisation perdue, et la succession des constructions fait toujours de Khéphren le propriétaire le plus probable [aerakhafre].
+
+Même le règne de Khéphren est daté différemment selon les chronologies : environ 2558–2532 av. J.-C. dans la datation du ministère égyptien du Tourisme et des Antiquités [ministry], environ 2520–2494 av. J.-C. dans celle du projet Gizeh de Harvard et de l’AERA [harvard] [aerakhafre]. L’écart est de quelques décennies. Dans les deux cas, le Sphinx a environ quatre mille cinq cents ans, et l’ordre relatif des bâtiments de Gizeh est plus ferme que n’importe quelle année absolue.
+
+## Le premier texte au Sphinx
+
+Plus de mille ans après la sculpture, sous la XVIIIe dynastie, le Sphinx était vénéré comme Horemakhet, « Horus à l’horizon », et Thoutmôsis IV dressa sa Stèle du rêve entre ses pattes avant, vers 1400 av. J.-C. [ministry] [harvard]. La stèle raconte comment le dieu promit la royauté au jeune prince. Ses lignes inférieures sont brisées, et une mention endommagée lue comme le nom de Khéphren ne peut pas être lue assez exactement pour trancher qui a fait la statue [dream]. Elle prouve que le Sphinx était déjà ancien et sacré à cette époque. Elle ne prouve pas qui l’a sculpté.
+
 ## Théorie 1 : la pluie
 
 Au début des années 1990, le géologue Robert Schoch a soutenu que l’eau de pluie avait usé les parois du fossé, et que tant de pluie suppose une date antérieure de plusieurs millénaires à Khéphren. Son relevé sismique avec Thomas Dobecki a montré que le substrat rocheux s’était altéré à des profondeurs inégales [dobecki].
 
-Un autre géologue, James Harrell, a répondu que les mêmes profils arrondis apparaissent sur des tombes voisines de l’Ancien Empire et sur des parois de carrière, que du sable maintenu humide contre la pierre la dégraderait vite, et que 4 500 ans suffisent largement [harrell]. La roche est tendre ici. L’argument en faveur d’une date plus ancienne repose sur la vitesse à laquelle elle s’use, et ce point n’est pas tranché en faveur de Schoch.
+Un autre géologue, James Harrell, a répondu que les mêmes profils arrondis apparaissent sur des tombes voisines de l’Ancien Empire et sur des parois de carrière, que du sable maintenu humide contre la pierre la dégraderait vite, et que 4 500 ans suffisent largement [harrell]. K. Lal Gauri et ses collègues ont montré comment l’altération sous un climat aride, agissant sur des bancs de calcaire alternativement durs et tendres, peut produire le profil arrondi, et que les profonds chenaux sont d’anciennes formes karstiques mises au jour par le creusement du fossé [gauri]. La roche est tendre ici. L’argument en faveur d’une date plus ancienne repose sur la vitesse à laquelle elle s’use, et ce point n’est pas tranché en faveur de Schoch.
+
+Une version plus modeste est venue du géologue ingénieur Colin Reader, qui a soutenu en 2001 que le ruissellement des eaux de pluie, et non la pluie elle-même, avait érodé le fossé, et que cela pourrait signifier que le Sphinx est antérieur à Khéops [reader]. Cela déplacerait la date de quelques siècles, non de millénaires, et cela reste une déduction tirée des formes d’érosion, face à la succession des constructions décrite plus haut.
 
 ## Théorie 2 : les étoiles
 
-En 10 500 av. J.-C., selon l’argument, le Sphinx regardait sa propre image, la constellation du Lion, se lever plein est à l’équinoxe de printemps, tandis que la Ceinture d’Orion correspondait aux trois pyramides. La partie qui concerne le ciel peut se vérifier. Le Lion se lève bien avant le soleil de l’équinoxe à cette époque.
+En 10 500 av. J.-C., selon l’argument tel que Robert Bauval et Graham Hancock l’ont exposé, le Sphinx regardait sa propre image, la constellation du Lion, se lever plein est à l’équinoxe de printemps, tandis que la Ceinture d’Orion correspondait aux trois pyramides [genesis]. La partie qui concerne le ciel peut se vérifier. Le Lion se lève bien avant le soleil de l’équinoxe à cette époque.
 
 L’ennui, c’est le reste. Rien sur le plateau ne date de ce temps. L’astronome E. C. Krupp a fait remarquer que, pour ajuster Orion aux pyramides, il faut retourner la carte [krupp]. Une correspondance que l’on choisit après coup n’est pas une date.
 
 ## Théories 3 et 4 : la salle et les tunnels
 
-Le voyant Edgar Cayce disait que des réfugiés de l’Atlantide avaient caché leurs archives près du Sphinx. En 1991, le relevé sismique a bien signalé des cavités à côté du monument et entre ses pattes [dobecki]. Les creux naturels sont fréquents dans ce calcaire. Personne n’a montré qu’un seul d’entre eux ait été fait de main d’homme, et personne n’a trouvé d’archive. Lehner est arrivé à Gizeh par la fondation de Cayce, et c’est sa propre cartographie qui a fait de lui un sceptique [smith].
+Le voyant Edgar Cayce disait que des réfugiés de l’Atlantide avaient caché leurs archives près du Sphinx. En 1991, le relevé sismique a bien signalé des cavités à côté du monument et entre ses pattes [dobecki]. Les creux naturels sont fréquents dans ce calcaire. Personne n’a montré qu’un seul d’entre eux ait été fait de main d’homme, et personne n’a trouvé d’archives. Lehner est venu à Gizeh par la fondation de Cayce, et c’est sa propre cartographie qui a fait de lui un sceptique [smith].
 
 ## Théorie 5 : la tête
 
-La tête est petite pour le corps, et mieux conservée. Certains y voient le signe qu’une face de lion a été retaillée. La géologie offre une raison plus simple : la tête se trouve dans une couche plus dure que le corps [aera]. Aucune retaille n’a jamais été démontrée.
+La tête est petite par rapport au corps, et elle est en meilleur état. Certains, dont Robert et Olivia Temple, qui soutiennent que la tête d’origine était celle d’un chacal, l’animal d’Anubis, y voient le signe qu’un visage plus ancien a été retaillé [temple]. La géologie offre une raison plus simple : la tête se trouve dans une couche plus dure que le corps [aera]. Une retaille n’a jamais été démontrée.
 
 ## Le verdict
 
-Cinq théories, et aucune n’apporte un objet, une couche ou un texte d’une Égypte antérieure. La carrière, le temple et la chaussée, eux, apportent des preuves, et elles désignent le règne de Khéphren, vers 2500 av. J.-C. Ce qui changerait la donne est facile à nommer : une découverte datée provenant de dessous le monument. Pour l’instant, il n’y en a aucune.
+Cinq théories, et aucune n’apporte un objet, une couche ou un texte d’une Égypte plus ancienne. La carrière, le temple et la chaussée apportent des preuves, et elles désignent le règne de Khéphren, vers 2500 av. J.-C. Ce qui changerait cela est facile à nommer : une trouvaille datée sous le monument. Jusqu’ici, il n’y en a aucune.
+
+Alors : qui a construit le Grand Sphinx ? Très probablement les ouvriers de Khéphren, pour Khéphren, vers la fin de son règne. Quel âge a-t-il ? Environ 4 500 ans. La première réponse est probable plutôt qu’inscrite, la seconde est ferme à quelques décennies près, et l’écart honnête entre ces deux formes de certitude est exactement là où vivent les théories.

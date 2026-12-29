@@ -1,6 +1,6 @@
-# a0055dc462
-T Je Sfinga staršia než Egypt?
-D Päť slávnych teórií tvrdí, že pamätník skrýva stratený vek. Každá tu dostane svoju najlepšiu obhajobu a potom sa stretne s kameňom.
+# 12fbfce0dd
+T Kto postavil Veľkú sfingu a aká je stará?
+D Dôkazy ukazujú na kráľa Rachefa zo 4. dynastie, asi pred 4 500 rokmi. Nijaký nápis z jeho vlády to nehovorí, takže tu sú dôkazy a to, čo nedokazujú.
 C Sfingu vytesali za vlády Rachefa | Spájajú ich lom, bloky chrámu a vzostupná cesta. Nijaký text z jeho vlády to nepotvrdzuje.
 C Erózia dažďom dokazuje, že Sfinga je o tisíce rokov staršia | Rovnaké zvetrávanie vidno na blízkych hrobkách zo Starej ríše.
 C Sfinga označuje oblohu z roku 10 500 pred Kr. | Polohy hviezd sú skutočné. Nič v Gíze z toho času nepochádza.
@@ -9,6 +9,8 @@ C Pod Sfingou je ukrytá knižnica z Atlantídy | Myšlienka pochádza zo seáns
 C Sfingina hlava bola kedysi levia | Malá hlava je nezvyčajná, no stopy po pretesaní nikto neukázal.
 F V zozname zdrojov boli eseje odborníkov označené ako štúdie. Teraz majú vlastné označenie.
 ===
+Veľkú sfingu najskôr vytesali pre kráľa Rachefa, staviteľa druhej pyramídy v Gíze, za 4. dynastie, asi pred 4 500 rokmi [ministry] [harvard]. To je krátka odpoveď. Je to silný archeologický záver, nie fakt prečítaný z nápisu: nijaký text z Rachefovej vlastnej doby nemenoval Sfingu ani jej tvorcu.
+
 Nijaký nápis z času jej vzniku nehovorí, kto Veľkú sfingu vytesal. Toto ticho sa zaplnilo teóriami: stratená civilizácia, zakopaná knižnica, lev starší než faraóni. Film stavia päť z nich pred súd. Táto stránka vedie zápisnicu.
 
 ## Čo hovorí samotný kameň
@@ -17,17 +19,35 @@ Sfingu nepostavili. Zostala stáť, keď okolo nej robotníci vylámali priekopu
 
 Chrám stojí vedľa Rachefovho údolného chrámu a má rovnaký pôdorys a Rachefova vzostupná cesta vedie po okraji priekopy [smith]. V roku 1978 našli bádatelia neďaleko tri opustené bloky a pri nich kamenné kladivá a rozbitý džbán, akoby posádka odišla po skončení práce domov [smith]. Lehner nazýva argumenty pre Rachefa vysoko pravdepodobnými, nie dokázanými [aera]. To je poctivé slovo.
 
+Samotná socha je jedna masa skalného podložia, 73,5 metra dlhá, 19 metrov široká a 20 metrov vysoká, s levím telom a kráľovskou hlavou v kráľovskom nemese [harvard]. Taká sfinga ukazovala kráľovu moc v zvieracej podobe [ministry]. Jej veľkosť nie je pochybná. Jej presný rok áno.
+
+## Potvrdené, pravdepodobné, neznáme
+
+Potvrdené: Sfinga, jej chrám a Rachefov údolný chrám patria k jednej stavebnej krajine na úpätí jeho vzostupnej cesty a údolný chrám bol dokončený skôr, než sa začali práce na Sfinge a jej chráme [ministry]. Geologické vrstvy v jadrových blokoch chrámu Sfingy zodpovedajú vrstvám vylámaným z priekopy okolo Sfingy, takže socha aj chrám vznikli pri tej istej lámacej operácii [aerakhafre].
+
+Pravdepodobné: táto operácia bola Rachefova, v závere jeho stavebného programu. Južná strana priekopy Sfingy je severnou stranou základu vzostupnej cesty, odvodňovací kanál zo vzostupnej cesty sa vylámaním priekopy stal zbytočným a práca sa zastavila s nedokončeným chrámom a obrovskými blokmi opustenými na ceste k nemu [aerakhafre]. Tvár sa tiež podobá Rachefovým sochám, hoci samotná podobnosť by dokazovala málo [ministry].
+
+Neznáme: presný rok, meno, ktoré stavitelia soche dali, a či lámanie najprv začal Chufu, Rachefov otec. Lehner pripúšťa, že ho Chufu mohol začať, a zároveň trvá na tom, že Rachef vytvoril väčšinu Sfingy [aera]. Rainer Stadelmann argumentoval z pokrývky hlavy a brady za samotného Chufua [stadelmann] a Vasil Dobrev navrhol, že ju iný Chufuov syn Džedefre vytvoril na obraz svojho otca [dobrev]. Sú to skutočné odborné alternatívy vnútri 4. dynastie, nie dôkaz stratenej civilizácie, a stavebný sled stále robí Rachefa najpravdepodobnejším vlastníkom [aerakhafre].
+
+Aj Rachefova vláda sa v rôznych chronológiách datuje odlišne: asi 2558–2532 pred Kr. v datovaní egyptského ministerstva turizmu a pamiatok [ministry], asi 2520–2494 pred Kr. v harvardskom projekte Gíza a v AERA [harvard] [aerakhafre]. Rozdiel je niekoľko desaťročí. Tak či tak má Sfinga asi štyri a pol tisíca rokov a vzájomné poradie stavieb v Gíze je pevnejšie než akýkoľvek presný rok.
+
+## Prvý text pri Sfinge
+
+Viac než tisíc rokov po vytesaní, za 18. dynastie, Sfingu uctievali ako Horemacheta, „Hora na obzore“, a Thutmose IV. postavil svoju Stélu sna medzi jej predné laby, asi v roku 1400 pred Kr. [ministry] [harvard]. Stéla rozpráva, ako boh mladému princovi sľúbil kráľovstvo. Jej dolné riadky sú rozbité a poškodenú zmienku čítanú ako Rachefovo meno nemožno prečítať dosť presne, aby rozhodla, kto sochu vytvoril [dream]. Dokazuje, že Sfinga už vtedy bola prastará a posvätná. Nedokazuje, kto ju vytesal.
+
 ## Teória 1: dážď
 
 Geológ Robert Schoch začiatkom 90. rokov tvrdil, že steny priekopy opotrebovala dažďová voda a že toľko dažďa znamená vek o tisíce rokov vyšší než Rachefov. Jeho seizmický prieskum s Thomasom Dobeckim zistil, že podložie zvetralo do nerovnakých hĺbok [dobecki].
 
-Iný geológ, James Harrell, odpovedal, že rovnaké zaoblené profily sa objavujú na blízkych hrobkách a stenách lomov zo Starej ríše, že piesok, ktorý zostáva pri kameni vlhký, by ho rýchlo narušil a že 4 500 rokov je viac než dosť [harrell]. Skala je tu mäkká. Argument pre vyšší vek stojí na tom, ako rýchlo sa opotrebúva, a to sa v Schochov prospech nerozhodlo.
+Iný geológ, James Harrell, odpovedal, že rovnaké zaoblené profily sa objavujú na blízkych hrobkách a stenách lomov zo Starej ríše, že piesok, ktorý zostáva pri kameni vlhký, by ho rýchlo narušil a že 4 500 rokov je viac než dosť [harrell]. K. Lal Gauri s kolegami ukázal, ako zvetrávanie v suchom podnebí, pôsobiace na striedavo tvrdé a mäkké vápencové vrstvy, môže vytvoriť zaoblený profil, a že hlboké kanály sú staršie krasové útvary odkryté vylámaním priekopy [gauri]. Skala je tu mäkká. Argument pre vyšší vek stojí na tom, ako rýchlo sa opotrebúva, a to sa v Schochov prospech nerozhodlo.
+
+Skromnejšia verzia prišla od inžinierskeho geológa Colina Readera, ktorý v roku 2001 tvrdil, že oblasť erodoval odtok dažďovej vody, nie dážď sám, a že to môže znamenať, že Sfinga je staršia než Chufu [reader]. To by dátum posunulo o storočia, nie tisícročia, a zostáva to záver z eróznych vzorov postavený proti stavebnému sledu opísanému vyššie.
 
 ## Teória 2: hviezdy
 
-V roku 10 500 pred Kr. sa podľa tohto argumentu Sfinga dívala na svoj vlastný obraz, súhvezdie Leva, ako vychádza presne na východe pri jarnej rovnodennosti, kým Oriónov pás zodpovedal trom pyramídam. Časť o oblohe sa dá overiť. Lev v tom veku naozaj vychádza pred rovnodennostným Slnkom.
+V roku 10 500 pred Kr. sa podľa tohto argumentu, ako ho predložili Robert Bauval a Graham Hancock, Sfinga dívala na svoj vlastný obraz, súhvezdie Leva, ako vychádza presne na východe pri jarnej rovnodennosti, kým Oriónov pás zodpovedal trom pyramídam [genesis]. Časť o oblohe sa dá overiť. Lev v tom veku naozaj vychádza pred rovnodennostným Slnkom.
 
-Problém je zvyšok. Nič na plošine z toho času nepochádza. Astronóm E. C. Krupp upozornil, že ak má Orión sedieť na pyramídy, treba mapu otočiť hore nohami [krupp]. Zhoda vybraná dodatočne nie je datovanie.
+Problém je zvyšok. Nič na plošine z toho času nepochádza. Astronóm E. C. Krupp upozornil, že ak má Orión sedieť na pyramídy, treba mapu otočiť hore nohami [krupp]. Zhoda, ktorú si vyberiete dodatočne, nie je datovanie.
 
 ## Teórie 3 a 4: sieň a tunely
 
@@ -35,8 +55,10 @@ Jasnovidec Edgar Cayce hovoril, že utečenci z Atlantídy ukryli svoje záznamy
 
 ## Teória 5: hlava
 
-Hlava je na telo malá a je v lepšom stave. Niektorí to berú ako znamenie, že pretesali leviu tvár. Geológia ponúka jednoduchší dôvod: hlava je v tvrdšej vrstve než telo [aera]. Pretesanie sa nikdy nepreukázalo.
+Hlava je na telo malá a je v lepšom stave. Niektorí, vrátane Roberta a Olivie Templeovcov, ktorí tvrdia, že pôvodná hlava bola šakalia, zviera Anubisovo, to berú ako znamenie, že pretesali skoršiu tvár [temple]. Geológia ponúka jednoduchší dôvod: hlava je v tvrdšej vrstve než telo [aera]. Pretesanie sa nikdy nepreukázalo.
 
 ## Verdikt
 
 Päť teórií a ani jedna neprináša predmet, vrstvu či text zo staršieho Egypta. Lom, chrám a vzostupná cesta dôkazy prinášajú a ukazujú na vládu Rachefa, okolo roku 2500 pred Kr. Čo by to zmenilo, sa pomenuje ľahko: datovaný nález spod pamätníka. Zatiaľ niet nijakého.
+
+Takže: kto postavil Veľkú sfingu? Najskôr Rachefovi robotníci, pre Rachefa, v závere jeho vlády. Aká je stará? Asi 4 500 rokov. Prvá odpoveď je pravdepodobná, nie vytesaná v nápise, druhá je pevná v rozmedzí niekoľkých desaťročí a poctivá medzera medzi týmito dvoma druhmi istoty je presne tam, kde teórie žijú.

@@ -1,6 +1,6 @@
-# a0055dc462
-T Sfinks Misrdan ham qadimiymi?
-D Beshta mashhur nazariya yodgorlik yo‘qolgan davrni yashiradi deydi. Har biri bu yerda eng kuchli himoyasini oladi, keyin tosh bilan yuzlashadi.
+# 12fbfce0dd
+T Buyuk Sfinksni kim qurgan va u necha yoshda?
+D Dalillar taxminan 4 500 yil oldingi to‘rtinchi sulola podshohi Xafrani ko‘rsatadi. Uning hukmronligidan hech bir bitik buni aytmaydi, shuning uchun mana dalillar — va ular isbotlamaydigan narsalar.
 C Sfinks Xafra hukmronligi davrida yo‘nilgan | Ularni karyer, ibodatxona bloklari va tosh yo‘lak bog‘laydi. Uning davridagi hech bir matn buni tasdiqlamaydi.
 C Yomg‘ir yemirishi Sfinks minglab yil qadimiyroq ekanini isbotlaydi | Xuddi shunday nurash yaqin atrofdagi Qadimgi podshohlik qabrlarida ham ko‘rinadi.
 C Sfinks miloddan avvalgi 10 500-yil osmonini belgilaydi | Yulduzlarning o‘rni haqiqiy. Gizada o‘sha davrga oid hech narsa yo‘q.
@@ -9,6 +9,8 @@ C Sfinks ostida Atlantidadan qolgan kutubxona yashirilgan | Bu fikr trans holati
 C Sfinksning boshi bir paytlar sherniki bo‘lgan | Kichik bosh g‘ayrioddiy, ammo qayta yo‘nish izlarini hech kim ko‘rsatmagan.
 F Manbalar ro‘yxatida mutaxassislar maqolalari tadqiqot deb belgilangan edi. Endi ularning o‘z yorlig‘i bor.
 ===
+Buyuk Sfinks, katta ehtimol bilan, Gizadagi ikkinchi piramida quruvchisi podshoh Xafra uchun to‘rtinchi sulola davrida, taxminan 4 500 yil oldin yo‘nilgan [ministry] [harvard]. Qisqa javob shu. Bu arxeologiyaning kuchli xulosasi, bitikdan o‘qilgan fakt emas: Xafraning o‘z davridagi hech bir matn Sfinksni ham, uning yaratuvchisini ham nomlamaydi.
+
 Yaratilgan davriga oid hech bir bitik Buyuk Sfinksni kim yo‘nganini aytmaydi. Bu sukunat nazariyalar bilan to‘ldi: yo‘qolgan sivilizatsiya, ko‘milgan kutubxona, fir’avnlardan qadimiy sher. Film ulardan beshtasini sudga chiqaradi. Bu sahifa bayonnomani saqlaydi.
 
 ## Toshning o‘zi nima deydi
@@ -17,17 +19,35 @@ Sfinks qurilmagan. Ishchilar uning atrofidagi U shaklidagi xandaqdan tosh qazib 
 
 Ibodatxona Xafraning vodiy ibodatxonasi yonida turadi va rejasi u bilan bir xil, Xafraning tosh yo‘lagi esa xandaq cheti bo‘ylab o‘tadi [smith]. 1978-yilda qazuvchilar yaqin atrofda tashlab ketilgan uchta blokni topdi, yonida tosh bolg‘alar va singan ko‘za bor edi, go‘yo guruh o‘sha kungi ishini tugatib ketgandek [smith]. Lener Xafra foydasiga dalillarni juda ehtimolli deb ataydi, isbotlangan demaydi [aera]. Bu halol ta’rif.
 
+Haykalning o‘zi bitta tub qoya massasi: uzunligi 73,5 metr, kengligi 19 metr, balandligi 20 metr, tanasi sher, boshi esa podshohlik bosh kiyimi nemes kiygan podshoh boshi [harvard]. Bunday sfinks podshoh kuchini hayvon qiyofasida ko‘rsatardi [ministry]. Uning o‘lchamida shubha yo‘q. Aniq yilida bor.
+
+## Tasdiqlangan, ehtimoliy, noma’lum
+
+Tasdiqlangan: Sfinks, uning ibodatxonasi va Xafraning vodiy ibodatxonasi tosh yo‘lagi etagidagi bitta qurilish manzarasiga tegishli, vodiy ibodatxonasi esa Sfinks va uning ibodatxonasida ish boshlanishidan oldin tugallangan [ministry]. Sfinks ibodatxonasi yadro bloklaridagi geologik qatlamlar Sfinks atrofidagi xandaqdan kesilgan qatlamlarga mos keladi, demak haykal va ibodatxona bitta tosh qazish ishida qilingan [aerakhafre].
+
+Ehtimoliy: bu ish Xafraniki bo‘lgan, uning qurilish dasturining oxirida. Sfinks xandag‘ining janubiy tomoni tosh yo‘lak poydevorining shimoliy tomoni, tosh yo‘lakdan kelgan drenaj kanali xandaq qazilishi bilan keraksiz bo‘lib qolgan, ish esa ibodatxona tugallanmay, ulkan bloklar unga boradigan yo‘lda tashlab ketilgan holda to‘xtagan [aerakhafre]. Yuz ham Xafra haykallariga o‘xshaydi, garchi o‘xshashlikning o‘zi ko‘p narsani isbotlamasdi [ministry].
+
+Noma’lum: aniq yil, quruvchilar haykalga bergan nom va Xafraning otasi Xufu tosh qazishni birinchi bo‘lib boshlaganmi. Lener Xufu boshlagan bo‘lishi mumkinligini tan oladi, lekin Sfinksning ko‘p qismini Xafra yaratgan deb hisoblaydi [aera]. Rayner Shtadelman bosh kiyim va soqoldan kelib chiqib Xufuning o‘zini himoya qildi [stadelmann], Vasil Dobrev esa Xufuning boshqa o‘g‘li Jedefra uni otasi qiyofasida qilganini taklif qildi [dobrev]. Bular to‘rtinchi sulola ichidagi haqiqiy ilmiy muqobillar, yo‘qolgan sivilizatsiya dalili emas, qurilish tartibi esa Xafrani hanuz eng ehtimoliy egasi qiladi [aerakhafre].
+
+Hatto Xafra hukmronligi ham turli xronologiyalarda turlicha sanalanadi: Misr Turizm va qadimiy yodgorliklar vazirligi sanasida miloddan avvalgi taxminan 2558–2532-yillar [ministry], Harvardning Giza loyihasi va AERA sanasida miloddan avvalgi taxminan 2520–2494-yillar [harvard] [aerakhafre]. Farq bir necha o‘n yil. Har ikki holda ham Sfinks taxminan to‘rt yarim ming yoshda, Gizadagi binolarning nisbiy tartibi esa har qanday mutlaq yildan mustahkamroq.
+
+## Sfinksdagi birinchi matn
+
+Yo‘nilganidan ming yildan ko‘proq vaqt o‘tgach, o‘n sakkizinchi sulola davrida Sfinksga Xoremaxet, «Ufqda Hor» deb sig‘inilardi, IV Tutmos esa miloddan avvalgi taxminan 1400-yilda Tush stelasini uning old panjalari orasiga o‘rnatdi [ministry] [harvard]. Stela xudo yosh shahzodaga podshohlikni qanday va’da qilganini hikoya qiladi. Uning pastki satrlari singan, Xafra nomi deb o‘qiladigan shikastlangan eslatmani esa haykalni kim qilganini hal qiladigan darajada aniq o‘qib bo‘lmaydi [dream]. U Sfinks o‘sha paytda allaqachon qadimiy va muqaddas bo‘lganini isbotlaydi. Uni kim yo‘nganini isbotlamaydi.
+
 ## 1-nazariya: yomg‘ir
 
 Geolog Robert Shox 1990-yillar boshida xandaq devorlarini yomg‘ir suvi yemirganini va shuncha yomg‘ir Xafradan minglab yil oldingi sanani bildirishini ta’kidladi. Uning Tomas Dobekki bilan seysmik tadqiqoti tub qoya turli chuqurlikkacha nuraganini topdi [dobecki].
 
-Boshqa geolog Jeyms Xarrell xuddi shunday yumaloqlangan shakllar yaqin atrofdagi Qadimgi podshohlik qabrlari va karyer devorlarida ham borligini, toshga tegib nam turadigan qum uni tez chiritishini va 4 500 yil yetib ortishini javob qildi [harrell]. Bu yerdagi qoya yumshoq. Qadimiyroq sana foydasidagi dalil uning qanchalik tez yemirilishiga tayanadi va bu Shox foydasiga hal bo‘lmagan.
+Boshqa geolog Jeyms Xarrell xuddi shunday yumaloqlangan shakllar yaqin atrofdagi Qadimgi podshohlik qabrlari va karyer devorlarida ham borligini, toshga tegib nam turadigan qum uni tez chiritishini va 4 500 yil yetib ortishini javob qildi [harrell]. K. Lal Gauri va hamkasblari quruq iqlimdagi nurash navbatma-navbat qattiq va yumshoq ohaktosh qatlamlarida ishlay turib yumaloqlangan shaklni qanday hosil qilishi mumkinligini, chuqur kanallar esa xandaq qazilishi bilan ochilgan qadimiyroq karst hosilalari ekanini ko‘rsatdi [gauri]. Bu yerdagi qoya yumshoq. Qadimiyroq sana foydasidagi dalil uning qanchalik tez yemirilishiga tayanadi va bu Shox foydasiga hal bo‘lmagan.
+
+Kamtarroq variant muhandislik geologi Kolin Riderdan keldi; u 2001-yilda xandaqni yomg‘irning o‘zi emas, yomg‘ir suvi oqimi yemirganini va bu Sfinks Xufudan oldin bo‘lganini bildirishi mumkinligini ta’kidladi [reader]. Bu sanani ming yilliklarga emas, asrlarga surardi va yuqorida tasvirlangan qurilish tartibiga qarshi qo‘yilgan, yemirilish naqshlaridan chiqarilgan xulosa bo‘lib qoladi.
 
 ## 2-nazariya: yulduzlar
 
-Bu dalilga ko‘ra, miloddan avvalgi 10 500-yilda Sfinks bahorgi tengkunlikda aniq sharqdan chiqayotgan o‘z tasviriga, Asad yulduz turkumiga qarab turgan, Orion kamari esa uch piramidaga mos kelgan. Osmonga oid qismini tekshirish mumkin. O‘sha davrda Asad chindan ham tengkunlik quyoshidan oldin chiqadi.
+Bu dalilga ko‘ra, Robert Bauval va Grem Xenkok bayon qilganidek, miloddan avvalgi 10 500-yilda Sfinks bahorgi tengkunlikda aniq sharqdan chiqayotgan o‘z tasviriga, Asad yulduz turkumiga qarab turgan, Orion kamari esa uch piramidaga mos kelgan [genesis]. Osmonga oid qismini tekshirish mumkin. O‘sha davrda Asad chindan ham tengkunlik quyoshidan oldin chiqadi.
 
-Muammo qolgan qismida. Platoda o‘sha davrga oid hech narsa yo‘q. Astronom E. K. Krapp Orionni piramidalarga moslash uchun xaritani teskari aylantirish kerakligini ko‘rsatdi [krupp]. Keyin tanlab olingan moslik sana emas.
+Muammo qolgan qismida. Platoda o‘sha davrga oid hech narsa yo‘q. Astronom E. K. Krapp Orionni piramidalarga moslash uchun xaritani teskari aylantirish kerakligini ko‘rsatdi [krupp]. Siz keyin tanlab oladigan moslik sana emas.
 
 ## 3 va 4-nazariyalar: zal va tunnellar
 
@@ -35,8 +55,10 @@ G‘oyibni ko‘ruvchi Edgar Keysi Atlantidadan qochganlar yozuvlarini Sfinks ya
 
 ## 5-nazariya: bosh
 
-Bosh tanaga nisbatan kichik va holati yaxshiroq. Ba’zilar buni sherning yuzi qayta yo‘nilganining belgisi deb biladi. Geologiya oddiyroq sababni taklif qiladi: bosh tanadan qattiqroq qatlamda turadi [aera]. Qayta yo‘nish hech qachon isbotlanmagan.
+Bosh tanaga nisbatan kichik va holati yaxshiroq. Ba’zilar, jumladan asl bosh Anubis hayvoni shoqolning boshi bo‘lganini ta’kidlaydigan Robert va Oliviya Templ ham, buni qadimiyroq yuz qayta yo‘nilganining belgisi deb biladi [temple]. Geologiya oddiyroq sababni taklif qiladi: bosh tanadan qattiqroq qatlamda turadi [aera]. Qayta yo‘nish hech qachon isbotlanmagan.
 
 ## Hukm
 
 Beshta nazariya va ularning hech biri undan oldingi Misrdan buyum, qatlam yoki matn keltirmaydi. Karyer, ibodatxona va tosh yo‘lak esa dalil keltiradi va ular Xafra hukmronligiga, miloddan avvalgi 2500-yil atrofiga ishora qiladi. Buni nima o‘zgartirishini aytish oson: yodgorlik ostidan topilgan, sanasi aniqlangan topilma. Hozircha bunday topilma yo‘q.
+
+Demak: Buyuk Sfinksni kim qurgan? Katta ehtimol bilan Xafraning ishchilari, Xafra uchun, uning hukmronligi oxirida. U necha yoshda? Taxminan 4 500. Birinchi javob bitikka o‘yilgan emas, ehtimoliy; ikkinchisi bir necha o‘n yil ichida mustahkam, bu ikki aniqlik turi orasidagi halol jarlik esa nazariyalar yashaydigan joyning aynan o‘zi.

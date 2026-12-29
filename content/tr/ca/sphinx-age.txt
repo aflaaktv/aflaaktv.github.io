@@ -1,6 +1,6 @@
-# a0055dc462
-T L’Esfinx és més antiga que Egipte?
-D Cinc teories famoses diuen que el monument amaga una època perduda. Aquí cadascuna rep la seva millor defensa, i després s’enfronta a la pedra.
+# 12fbfce0dd
+T Qui va construir la Gran Esfinx i quants anys té?
+D Les proves apunten al rei Khefren, de la IV dinastia, fa uns 4.500 anys. Cap inscripció del seu regnat no ho diu: aquí hi ha, doncs, les proves, i allò que no demostren.
 C L’Esfinx es va esculpir durant el regnat de Khefren | Els lliguen la pedrera, els blocs del temple i la calçada. Cap text del seu regnat no ho confirma.
 C L’erosió de la pluja demostra que l’Esfinx és milers d’anys més antiga | La mateixa meteorització es veu en tombes properes de l’Imperi Antic.
 C L’Esfinx marca el cel del 10.500 aC | Les posicions de les estrelles són reals. Res a Gizeh no data d’aquell temps.
@@ -9,34 +9,56 @@ C Sota l’Esfinx hi ha amagada una biblioteca de l’Atlàntida | La idea ve de
 C El cap de l’Esfinx havia estat el d’un lleó | El cap petit és inusual, però ningú no ha mostrat marques d’un nou tallat.
 F A la llista de fonts, els assaigs d’especialistes constaven com a estudis. Ara tenen una etiqueta pròpia.
 ===
+El més probable és que la Gran Esfinx s’esculpís per al rei Khefren, constructor de la segona piràmide de Gizeh, durant la IV dinastia, fa uns 4.500 anys [ministry] [harvard]. Aquesta és la resposta curta. És una conclusió sòlida de l’arqueologia, no un fet llegit en una inscripció: cap text del temps de Khefren no anomena l’Esfinx ni el seu autor.
+
 Cap inscripció de l’època en què es va fer no diu qui va esculpir la Gran Esfinx. Aquest silenci s’ha omplert de teories: una civilització perduda, una biblioteca enterrada, un lleó més antic que els faraons. La pel·lícula en porta cinc a judici. Aquesta pàgina en guarda l’acta.
 
-## Què diu la pedra mateixa
+## Allò que diu la pedra mateixa
 
-L’Esfinx no es va construir. Va quedar dreta quan els treballadors van extreure pedra d’un fossat en forma d’U al seu voltant. Mark Lehner la va cartografiar pedra per pedra del 1979 al 1983, i amb el geòleg Tom Aigner va relacionar els enormes blocs del temple que té al davant amb aquell fossat, capa per capa [aera]. Temple i estàtua són de la mateixa obra.
+L’Esfinx no es va construir. Va quedar dreta quan els obrers van excavar al seu voltant una rasa en forma d’U. Mark Lehner la va cartografiar pedra a pedra del 1979 al 1983 i, amb el geòleg Tom Aigner, va rastrejar els enormes blocs del temple que té al davant fins a aquella rasa, capa a capa [aera]. El temple i l’estàtua pertanyen a la mateixa obra.
 
-El temple és al costat del temple de la vall de Khefren i en comparteix la planta, i la calçada de Khefren passa per la vora del fossat [smith]. El 1978 els excavadors van trobar a prop tres blocs abandonats, amb martells de pedra i una gerra trencada al costat, com si la colla hagués plegat [smith]. Lehner diu que l’atribució a Khefren és molt probable, no demostrada [aera]. És la manera honesta de dir-ho.
+El temple és al costat del temple de la vall de Khefren i en comparteix la planta, i la calçada de Khefren corre per la vora de la rasa [smith]. El 1978 els excavadors van trobar a prop tres blocs abandonats, amb martells de pedra i una gerra trencada al costat, com si la colla hagués plegat en acabar el dia [smith]. Lehner qualifica el cas de Khefren de molt probable, no provat [aera]. Aquesta és la formulació honesta.
+
+L’estàtua mateixa és una sola massa de roca viva, de 73,5 metres de llarg, 19 metres d’ample i 20 metres d’alt, amb cos de lleó i cap de rei amb el nemes reial [harvard]. Una esfinx d’aquest tipus mostrava el poder del rei en forma animal [ministry]. La seva mida no és en dubte. El seu any exacte, sí.
+
+## Confirmat, probable, desconegut
+
+Confirmat: l’Esfinx, el seu temple i el temple de la vall de Khefren pertanyen a un mateix paisatge construït al peu de la seva calçada, i el temple de la vall es va acabar abans que comencés la feina a l’Esfinx i el seu temple [ministry]. Les capes geològiques dels blocs del nucli del temple de l’Esfinx coincideixen amb les capes tallades de la rasa al voltant de l’Esfinx, de manera que estàtua i temple es van fer en la mateixa operació de pedrera [aerakhafre].
+
+Probable: que aquella operació fos de Khefren, cap al final del seu programa de construcció. El costat sud de la rasa de l’Esfinx és el costat nord dels fonaments de la calçada, un canal de drenatge de la calçada va quedar inútil en excavar-se la rasa, i la feina es va aturar amb el temple inacabat i enormes blocs abandonats de camí cap a ell [aerakhafre]. La cara també s’assembla a les estàtues de Khefren, encara que la semblança sola provaria poc [ministry].
+
+Desconegut: l’any exacte, el nom que els constructors van donar a l’estàtua i si Kheops, pare de Khefren, va començar primer l’extracció. Lehner admet que Kheops podria haver-la començada, tot i sostenir que Khefren va crear la major part de l’Esfinx [aera]. Rainer Stadelmann va argumentar a partir del tocat i la barba a favor del mateix Kheops [stadelmann], i Vassil Dobrev va proposar que Djedefre, un altre fill de Kheops, la va fer a imatge del seu pare [dobrev]. Són alternatives acadèmiques reals dins la IV dinastia, no proves d’una civilització perduda, i la seqüència de construcció continua fent de Khefren el propietari més probable [aerakhafre].
+
+Fins i tot el regnat de Khefren es data de manera diferent segons la cronologia: cap al 2558–2532 aC en la datació del Ministeri de Turisme i Antiguitats d’Egipte [ministry], cap al 2520–2494 aC en la del Projecte Gizeh de Harvard i la de l’AERA [harvard] [aerakhafre]. La diferència és d’unes dècades. En qualsevol cas, l’Esfinx té uns quatre mil cinc-cents anys, i l’ordre relatiu dels edificis de Gizeh és més ferm que qualsevol any absolut.
+
+## El primer text a l’Esfinx
+
+Més de mil anys després de l’escultura, en la XVIII dinastia, l’Esfinx era venerada com a Horemakhet, «Horus a l’horitzó», i Tutmosis IV va col·locar la seva Estela del Somni entre les seves potes davanteres, cap al 1400 aC [ministry] [harvard]. L’estela explica com el déu va prometre el regne al jove príncep. Les seves línies inferiors estan trencades, i una menció danyada llegida com el nom de Khefren no es pot llegir amb l’exactitud necessària per decidir qui va fer l’estàtua [dream]. Demostra que l’Esfinx ja era antiga i sagrada aleshores. No demostra qui la va esculpir.
 
 ## Teoria 1: la pluja
 
-El geòleg Robert Schoch va defensar a principis dels anys noranta que l’aigua de la pluja havia desgastat les parets del fossat, i que tanta pluja vol dir una data milers d’anys anterior a Khefren. La seva prospecció sísmica amb Thomas Dobecki va trobar que la roca mare s’havia meteoritzat fins a profunditats desiguals [dobecki].
+El geòleg Robert Schoch va sostenir a principis dels anys noranta que l’aigua de pluja havia desgastat les parets de la rasa, i que tanta pluja significa una data milers d’anys anterior a Khefren. La seva prospecció sísmica amb Thomas Dobecki va trobar que la roca s’havia meteoritzat a profunditats desiguals [dobecki].
 
-Un altre geòleg, James Harrell, va respondre que els mateixos perfils arrodonits apareixen en tombes i parets de pedreres properes de l’Imperi Antic, que la sorra humida contra la pedra la faria malbé de pressa i que 4.500 anys són més que suficients [harrell]. Aquí la roca és tova. L’argument a favor d’una data més antiga depèn de la rapidesa amb què es desgasta, i això no s’ha resolt a favor de Schoch.
+Un altre geòleg, James Harrell, va respondre que els mateixos perfils arrodonits apareixen en tombes properes de l’Imperi Antic i en parets de pedrera, que la sorra mantinguda humida contra la pedra la degradaria de pressa, i que 4.500 anys són més que suficients [harrell]. K. Lal Gauri i els seus col·legues van mostrar com la meteorització en un clima àrid, actuant sobre capes de calcària dures i toves alternes, pot produir el perfil arrodonit, i que els canals profunds són trets càrstics més antics exposats en excavar la rasa [gauri]. La roca aquí és tova. L’argument a favor d’una data més antiga descansa en la rapidesa amb què es desgasta, i això no està resolt a favor de Schoch.
+
+Una versió més modesta va venir del geòleg enginyer Colin Reader, que va sostenir el 2001 que l’escorrentia de la pluja, no la pluja mateixa, va erosionar el recinte, i que això pot significar que l’Esfinx és anterior a Kheops [reader]. Això mouria la data segles, no mil·lennis, i continua sent una inferència a partir dels patrons d’erosió davant la seqüència de construcció descrita més amunt.
 
 ## Teoria 2: les estrelles
 
-L’any 10.500 aC, diu l’argument, l’Esfinx mirava la seva pròpia imatge, la constel·lació del Lleó, que sortia just a l’est a l’equinocci de primavera, mentre el Cinturó d’Orió coincidia amb les tres piràmides. La part del cel es pot comprovar. En aquella època el Lleó sí que surt abans del sol de l’equinocci.
+El 10.500 aC, diu l’argument, tal com el van exposar Robert Bauval i Graham Hancock, l’Esfinx mirava la seva pròpia imatge, la constel·lació del Lleó, sortint ben a l’est a l’equinocci de primavera, mentre el Cinturó d’Orió coincidia amb les tres piràmides [genesis]. La part del cel es pot comprovar. El Lleó sí que surt abans que el sol de l’equinocci en aquella època.
 
-El problema és la resta. Res de l’altiplà no data de llavors. L’astrònom E. C. Krupp va assenyalar que, per fer encaixar Orió amb les piràmides, cal posar el mapa cap per avall [krupp]. Una coincidència que es tria després no és una data.
+El problema és la resta. Res a l’altiplà no data d’aleshores. L’astrònom E. C. Krupp va assenyalar que, per ajustar Orió a les piràmides, cal capgirar el mapa [krupp]. Una coincidència que tries després de veure el resultat no és una data.
 
 ## Teories 3 i 4: la sala i els túnels
 
-El clarivident Edgar Cayce va dir que refugiats de l’Atlàntida van amagar els seus registres prop de l’Esfinx. El 1991 la prospecció sísmica sí que va detectar cavitats al costat del monument i entre les potes [dobecki]. Els buits naturals són freqüents en aquesta calcària. Ningú no ha demostrat que cap s’hagi fet a mà, i ningú no ha trobat cap registre. Lehner va arribar a Gizeh a través de la fundació de Cayce, i va ser el seu propi mapa el que el va fer escèptic [smith].
+El vident Edgar Cayce va dir que uns refugiats de l’Atlàntida van amagar els seus registres a prop de l’Esfinx. El 1991 la prospecció sísmica va detectar de debò cavitats al costat del monument i entre les seves potes [dobecki]. Els buits naturals són freqüents en aquesta calcària. Ningú no ha demostrat que cap d’ells fos fet a mà, i ningú no ha trobat un registre. Lehner va arribar a Gizeh a través de la fundació de Cayce, i va ser la seva pròpia cartografia la que el va tornar escèptic [smith].
 
 ## Teoria 5: el cap
 
-El cap és petit per al cos, i està més ben conservat. Alguns ho prenen com un senyal que es va tornar a tallar una cara de lleó. La geologia ofereix una raó més senzilla: el cap és en una capa més dura que el cos [aera]. Mai no s’ha demostrat que es tornés a tallar.
+El cap és petit per al cos, i està en millor estat. Alguns, entre ells Robert i Olivia Temple, que sostenen que el cap original era de xacal, l’animal d’Anubis, ho prenen com a senyal que una cara anterior va ser retallada [temple]. La geologia ofereix una raó més senzilla: el cap és en una capa més dura que el cos [aera]. Un retallat no s’ha demostrat mai.
 
 ## El veredicte
 
-Cinc teories, i cap no aporta un objecte, una capa o un text d’un Egipte anterior. La pedrera, el temple i la calçada sí que aporten proves, i apunten al regnat de Khefren, cap al 2500 aC. Què ho canviaria és fàcil de dir: una troballa datada de sota el monument. De moment no n’hi ha cap.
+Cinc teories, i cap no aporta un objecte, una capa o un text d’un Egipte anterior. La pedrera, el temple i la calçada sí que aporten proves, i apunten al regnat de Khefren, cap al 2500 aC. Allò que ho canviaria és fàcil d’anomenar: una troballa datada sota el monument. Fins ara no n’hi ha cap.
+
+Així doncs: qui va construir la Gran Esfinx? El més probable, els obrers de Khefren, per a Khefren, cap al final del seu regnat. Quants anys té? Uns 4.500. La primera resposta és probable més que inscrita, la segona és ferma amb un marge d’unes dècades, i la bretxa honesta entre aquests dos tipus de certesa és exactament on viuen les teories.
