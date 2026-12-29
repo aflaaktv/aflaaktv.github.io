@@ -1,42 +1,50 @@
-# 6426b9069c
-T Para saan ang Romanong dodecahedron?
-D Mahigit sandaan na ang nahukay sa mga hungkag na tansong ito na may labindalawang mukha. Walang Romanong nagsulat kailanman kung ano ang mga ito.
+# eca20734d4
+T Bakit ginawa ang Romanong dodecahedron?
+D Walang nakaaalam nang tiyak. Isang ideyang inihaharap ngayon ay bagay ito para sa relihiyon o ritwal, gaya ng mungkahi ng pangkat na nakatagpo ng piraso sa Norton Disney, ngunit walang sulatin o larawang Romano ang nagpapaliwanag sa mga hungkag na tansong ito na may labindalawang mukha.
 C Alam natin kung para saan ang Romanong dodecahedron | Walang sinaunang sulatin o larawan na bumabanggit dito.
 C Ang Romanong dodecahedron ay gamit sa paggagantsilyo ng guwantes | Magagawa ito ngayon. Pero ang ganoong paggagantsilyo ay nakilala lamang makalipas ang napakahabang panahon.
 C May gamit sa ritwal ang Romanong dodecahedron | Ito ay hinuhang pinagtatrabahuhan ng mga naghukay, walang tuwirang patunay.
 F Sa listahan ng mga pinagkunan, minarkahan ang Wikipedia bilang ulat. Ngayon ay minarkahan na ito bilang ensiklopedya.
 ===
-Kasya ito sa isang kamay. Labindalawang mukhang may limang gilid, may bilog na butas ang bawat isa, may maliit na bilog sa bawat kanto, at walang laman ang loob. Mga 130 ganitong bagay ang nakikilala, at wala ni isang sulating Romano ang nagpapaliwanag sa mga ito [ca].
+Walang nakaaalam nang tiyak kung bakit ginawa ang Romanong dodecahedron. Isang ideyang inihaharap ngayon ay bagay ito para sa relihiyon o ritwal, gaya ng mungkahi ng pangkat na nakatagpo ng piraso sa Norton Disney, at isa itong hinuhang pinagtatrabahuhan, hindi napatunayang katotohanan [ndg] [gl]. Walang sulating Romano at walang larawang Romano ang bumabanggit dito, at walang karaniwang praktikal na paliwanag ang sinusuportahan ng ebidensya [aru] [npr]. Kasya ito sa isang kamay: labindalawang mukhang may limang gilid, may bilog na butas ang bawat isa, may maliit na bilog sa bawat kanto, at walang laman ang loob. Mga 130 ganitong bagay ang nakikilala [ca].
 
-## Ang hawak natin
+## Ang tiyak
 
-Yari ang mga ito sa haluang metal ng tanso, inihulmang hungkag, at karamihan ay may palamuting mga singsing at tuldok sa paligid ng mga butas. Ang pinakamaliliit ay mga 4 na sentimetro ang lapad at ang pinakamalalaki ay mga 11. Ang pinakamagaan ay 35 gramo, ang pinakamabigat ay isang kilo. Karaniwang magkakaiba ang laki ng mga butas sa iisang piraso. Walang mga titik at walang mga numero [wiki].
+Yari ang mga ito sa haluang metal ng tanso, inihulmang hungkag, at karamihan ay may palamuting mga singsing at tuldok sa paligid ng mga butas. Ang pinakamaliliit ay mga 4 na sentimetro ang lapad at ang pinakamalalaki ay mga 11. Ang pinakamagaan ay 35 gramo, ang pinakamabigat ay isang kilo. Karaniwang magkakaiba ang laki ng mga butas sa iisang piraso, mula 0.6 hanggang 4 na sentimetro. Walang mga titik at walang mga numero, at bihira itong magpakita ng bakas ng pagkakagamit [wiki] [gl].
 
-Mula ang mga ito sa ikalawa hanggang ikaapat na siglo. Kasinghiwaga ng hugis ang mapa. Galing ang mga ito sa mga lalawigan sa hilagang-kanluran, karamihan sa Gaul, at pati sa Britanya, Alemanya at pasilangan hanggang Hungary. Walang nakikilala mula sa Italya, at wala rin mula sa Romanong Aprika [ca] [wiki].
+Mula ang mga ito sa mga taong 200 AD hanggang sa huling bahagi ng ikaapat na siglo. Kasinghiwaga ng hugis ang mapa, at isa ito sa pinakamatibay na palatandaang mayroon tayo [gl].
+
+## Kung saan natagpuan
+
+Halos tanging mula lamang ang mga ito sa mga lalawigan sa hilagang-kanluran, sa mga lupang may pamana ng mga Celt. Mga 70 porsiyento ay mula sa mga lalawigang Gallic at Germanic, karamihan sa Gaul, at mga 20 porsiyento mula sa Britanya. Sa kabuuan, mga 90 porsiyento ay mula sa mga lupang panandaliang kabilang sa Imperyong Gallic mula 260 hanggang 274 AD. Ang pinakasilangan ay mula sa Brigetio sa Hungary, at isa ay mula sa Deonica sa Serbia. Walang nakikilala mula sa Italya, Espanya, Romanong Aprika o sa mga lalawigan sa silangan [gl]. Kabilang sa mga makabagong bansa ang Pransiya, Belhika, Netherlands, Luxembourg, Alemanya, Suwisa, Austria, Hungary at United Kingdom [wiki].
+
+Kung saan naitala ang lugar ng pagkakatagpo, mahigit kalahati ay mula sa mga lungsod o iba pang pamayanan, kulang nang kaunti sa ikalimang bahagi mula sa mga kampong militar, mga 8.5 porsiyento mula sa mga lugar na maaaring may kaugnayan sa kabanalan, mga 7 porsiyento mula sa mga libingan o sementeryo, at mas kaunti mula sa mga balon, hukay ng basura, taguan ng barya at mga ilog. Mayroon nito ang mga libingan ng kapwa lalaki at babae, na nagpapahiwatig na pinahahalagahang pag-aari ang mga ito. Dahil karamihan ay mula sa mga lugar ng sibilyan, at dahil naglakbay ang mga sundalo sa buong imperyo samantalang hindi ang mga bagay na ito, maiaalis ang pangunahing gamit na militar [gl].
 
 ## Ang pinakamaganda nitong huli
 
 Noong Hunyo 2023, nasa mga huling araw na ang isang paghuhukay na kasama ang mga taga-roon sa Norton Disney sa Lincolnshire, Inglatera. Sa huling hukay, isang boluntaryo ang nag-angat ng isang buo. May taas itong 8 sentimetro, bigat na 245 gramo, at isa sa pinakamalalaking natagpuan sa Britanya [ca] [aru].
 
-Mahalaga ito sa isa pang dahilan. Lumitaw ang unang naitalang halimbawa sa Inglatera noong 1739, at mula noon ay pinahalagahan ang mga ito ng mga kolektor. Kaya karamihan sa mga piraso ay lumabas sa lupa bago pa may nagtala kung saan sila nakalagay [ca] [npr]. Ang isang ito ay natagpuan sa kinalalagyan nito. Inilagay ito sa isang lumang hukay ng buhangin kasama ng mga palayok na Romano mula sa ikaapat na siglo [ndg]. Sinabi ng kalihim ng grupo na wala itong anumang bakas ng pagkagasgas [aru].
+Mahalaga ito sa ikalawang dahilan. Lumitaw sa Inglatera noong 1739 ang unang naitalang halimbawa, at pinahalagahan ito ng mga kolektor pagkatapos noon. Kaya karamihan sa mga piraso ay nahukay nang matagal bago may nagtala kung saan nakahimlay ang mga ito [ca] [npr]. Natagpuan ang isang ito sa mismong kinalalagyan nito. Inilagay ito sa isang lumang hukay ng quarrying ng buhangin kasama ng Romanong palayok mula sa ikaapat na siglo [ndg]. Sinabi ng kalihim ng pangkat na wala itong anumang bakas ng pagkakagamit [aru].
 
-## Limampung teorya
+## Ang mga kilalang hinuha, at ang laban sa bawat isa
 
-Mahigit limampung paliwanag na ang nailathala [wiki]. Karamihan ay sumasalubong sa iilang parehong pagtutol.
+Mahigit limampung paliwanag ang nailathala [wiki]. Karamihan ay nahaharap sa iilang parehong pagtutol.
 
-- **Panukat:** walang sinusunod na pamantayan ang mga laki, at walang nakamarka sa mga ito [ca].
-- **Patungan ng kandila o laruan:** sapat na sana ang luwad o kahoy at mas kaunti pa ang trabaho [ca].
-- **Gamit sa paggagantsilyo ng guwantes:** magagawa ito ngayon, pero ang unang nalalamang pagbanggit sa ganoong paggagantsilyo ay mula 1535 [wiki].
-- **Pagsubok na gawa ng isang manggagawa:** mahirap ang paghuhulma, kaya posible ito. Walang nagpapatunay [ca].
+- **Kasangkapang panukat o pansukat ng distansya:** hindi sumusunod sa pamantayan ang mga laki, at walang anumang marka sa mga ito. Tinanggihan na sa lathala noong 1970 ang ideya ng pagsukat ng distansya [ca] [gl].
+- **Panukat para suriin ang mga barya:** ilan ang natagpuan sa mga taguan ng barya, kaya mahalaga ang mga ito, o marahil ginamit upang suriin kung tama ang diyametro ng mga barya at hindi ginupitan ang mga ito. Ngunit walang laki ng barya na nakamarka sa mga ito, at hindi sumusunod sa pamantayan ang mga butas nito [wiki].
+- **Kasangkapan sa paggagantsilyo ng guwantes:** magagawa ito ngayon, ngunit ang pinakamaagang kilalang pagbanggit sa ganoong paggagantsilyo ay mula 1535. Hindi rin nito ipinaliliwanag ang mamahaling tanso, o ang katulad na icosahedron na walang mga butas na kailangan ng paggagantsilyo [wiki].
+- **Patungan ng kandila, laruan o sandata:** magagawa ng luwad o kahoy ang unang dalawang gawain nang mas kaunti ang pagod, at masyadong magaan ang mga bagay upang maging mabisang sandata [ca] [wiki].
+- **Pagsubok na gawa ng isang artesano:** mahirap ang paghuhulma, kaya posible ito. Walang nagpapatunay nito [ca].
+- **Bagay para sa ritwal:** akma ang husay, ang kaunting bakas ng gamit, ang mga banal na lugar, libingan at ilog, at ang natatanging kahulugan ng hugis na may labindalawang mukha. Ngunit wala pa ring tuwirang patunay [ndg] [gl].
 
-Sinabi ni Lorena Hitchens, na nag-aaral sa mga bagay na ito para sa kaniyang doktorado, na walang ebidensiyang sumusuporta sa alinman sa karaniwang mga panukala [npr].
+Sinabi ni Lorena Hitchens, na pinag-aaralan ang mga bagay para sa kaniyang doktorado, na walang karaniwang mungkahi ang sinusuportahan ng ebidensya [npr].
 
 ## Ang ideyang natitira
 
-Ibang kaisipan ang pinagtatrabahuhan ng grupo sa Norton Disney. Napakaraming husay ang ibinuhos sa bagay na ito, at napakakaunti ng bakas ng paggamit, kaya maaaring bahagi ito ng relihiyon o ritwal. Tinatawag ito ng grupo na hinuhang pinagtatrabahuhan at sinasabing kailangan pa ng dagdag na pag-aaral [ndg].
+May ibang iniisip ang pangkat sa Norton Disney. Napakaraming husay ang inilaan sa bagay, at napakakaunti ang bakas ng paggamit nito, kaya maaaring kabilang ito sa relihiyon o ritwal. Tinatawag ito ng pangkat na hinuhang pinagtatrabahuhan at sinasabing kailangan pa itong pag-aralan [ndg].
 
-Noong 2025, itinuloy nina Michael Guggenberger at Stephen Leach ang ideya sa The Antiquaries Journal. Para kay Plato at sa mga tagasunod ni Pythagoras, may natatanging lugar sa kaayusan ng mundo ang hugis na may labindalawang mukha. Sinabi ng mga manunulat na Romano na naakit kay Pythagoras ang mga druid ng Gaul. Iminumungkahi ng dalawang may-akda na dito nakuha ng mga bagay ang kanilang kahulugan. Malinaw din nilang sinasabi na walang natirang paglalarawan mula sa panahong iyon [gl].
+Noong 2025, pinalawak nina Michael Guggenberger at Stephen Leach ang ideya sa The Antiquaries Journal. Para kay Plato at sa mga tagasunod ni Pythagoras, may natatanging lugar ang katawang may labindalawang mukha sa kaayusan ng mundo. Sinabi ng mga manunulat na Romano na naaakit ang mga Druid ng Gaul kay Pythagoras. Iminumungkahi ng dalawang may-akda na dito nagmula ang kahulugan ng mga bagay. Malinaw din nilang sinasabi na walang paglalarawan mula sa panahong iyon ang natira [gl].
 
-## Bakit sagot ang “hindi natin alam”
+## Bakit sagot ang "hindi natin alam"
 
-Mahusay itong argumento, at argumento pa rin ito. Karaniwang bagay ang makalulutas dito: isang dodecahedron sa libingan o dambana na kita pa ang pinaggamitan, isang larawan, o iisang linya ng sulat. Ipinapakita ng hukay sa Norton Disney kung bakit mahalaga ang maingat na paghuhukay. Sa karamihan ng 130, nawala na ang lugar sa lupa, at kasama nitong nawala ang pinakamagandang palatandaang maaari sanang napasaatin.
+Tiyak: ang hugis, ang mga petsa, ang mapa sa hilagang-kanluran at ang katahimikan ng mga manunulat na Romano. Malamang, hindi napatunayan: ang kahulugang ritwal. Mabuti itong argumento, at argumento pa rin ito. Ang magpapasya sa usapin ay karaniwan: isang dodecahedron sa libingan o dambana na nakikita pa ang gamit, isang larawan, o isang linya ng sulatin. Ipinapakita ng hukay sa Norton Disney kung bakit mahalaga ang maingat na paghuhukay. Para sa karamihan sa 130, nawala na ang lugar nito sa lupa, at kasama nito ang pinakamabuting palatandaang maaari sana nating makuha.

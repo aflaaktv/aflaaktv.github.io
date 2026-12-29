@@ -1,33 +1,41 @@
-# 6426b9069c
-T Čemu je služil rimski dodekaeder?
-D Iz zemlje so izkopali več kot sto teh votlih, dvanajststranih bronastih predmetov. Noben Rimljan ni zapisal, kaj so bili.
+# eca20734d4
+T Zakaj so izdelali rimski dodekaeder?
+D Nihče ne ve zagotovo. Ena od zamisli, ki jih danes predlagajo, je verski ali obredni predmet, kot meni skupina, ki je našla kos iz Norton Disneyja, a nobeno rimsko besedilo in nobena rimska podoba teh votlih, dvanajststranih bronastih predmetov ne pojasnjuje.
 C Vemo, čemu je služil rimski dodekaeder | Ne omenja ga nobeno antično besedilo in nobena podoba.
 C Rimski dodekaeder je bil orodje za pletenje rokavic | Danes se to da. Takšno pletenje je znano šele iz mnogo poznejšega časa.
 C Rimski dodekaeder je imel obredno rabo | To je delovna zamisel izkopavalcev, brez neposrednega dokaza.
 F Na seznamu virov je bila Wikipedija označena kot novinarski prispevek. Zdaj je označena kot enciklopedija.
 ===
-Gre v eno dlan. Dvanajst petkotnih ploskev z okroglo luknjo v vsaki, majhna kroglica na vsakem oglišču in nič v notranjosti. Znanih je okoli 130 takih predmetov, pojasnjuje pa jih nobeno rimsko besedilo [ca].
+Nihče ne ve zagotovo, zakaj so izdelali rimski dodekaeder. Ena od zamisli, ki jih danes predlagajo, je, da je bil verski ali obredni predmet, kot meni skupina, ki je našla kos iz Norton Disneyja, in to je delovna teorija, ne dokazano dejstvo [ndg] [gl]. Ne omenja ga nobeno rimsko besedilo in nobena rimska podoba, dokazi pa ne podpirajo nobene od običajnih praktičnih razlag [aru] [npr]. Gre v eno dlan: dvanajst petkotnih ploskev z okroglo luknjo v vsaki, majhna kroglica na vsakem oglišču in nič v notranjosti. Znanih je okoli 130 takih predmetov [ca].
 
-## Kaj imamo v rokah
+## Kaj je gotovo
 
-Narejeni so iz bakrove zlitine in uliti votlo, večino pa okoli lukenj krasijo krožci in pike. Najmanjši merijo približno 4 centimetre, največji okoli 11. Najlažji tehta 35 gramov, najtežji kilogram. Luknje na istem kosu navadno niso enako velike. Na njih ni ne črk ne številk [wiki].
+Narejeni so iz bakrove zlitine in uliti votlo, večino pa okoli lukenj krasijo krožci in pike. Najmanjši merijo približno 4 centimetre, največji okoli 11. Najlažji tehta 35 gramov, najtežji kilogram. Luknje na istem kosu navadno niso enako velike, od 0,6 do 4 centimetrov. Na njih ni ne črk ne številk in redko kažejo sledi obrabe [wiki] [gl].
 
-Nastali so med drugim in četrtim stoletjem. Zemljevid je tako nenavaden kot oblika. Prihajajo iz severozahodnih provinc, največ iz Galije, pa tudi iz Britanije, Nemčije in na vzhodu vse do Madžarske. Iz Italije ni znan nobeden, prav tako ne iz rimske Afrike [ca] [wiki].
+Nastali so od okoli leta 200 n. št. do poznega četrtega stoletja. Zemljevid je tako nenavaden kot oblika in je ena najmočnejših sledi, ki jih imamo [gl].
+
+## Kje so jih našli
+
+Prihajajo skoraj izključno iz severozahodnih provinc, iz dežel s keltsko dediščino. Okoli 70 odstotkov je iz galskih in germanskih provinc, večina od njih iz Galije, okoli 20 odstotkov pa iz Britanije. Skupaj okoli 90 odstotkov prihaja iz dežel, ki so kratek čas pripadale Galskemu cesarstvu iz let 260 do 274 n. št. Najvzhodnejši je iz Brigetia na Madžarskem, eden pa iz Deonike v Srbiji. Nobeden ni znan iz Italije, Španije, rimske Afrike ali vzhodnih provinc [gl]. Današnje države vključujejo Francijo, Belgijo, Nizozemsko, Luksemburg, Nemčijo, Švico, Avstrijo, Madžarsko in Združeno kraljestvo [wiki].
+
+Kjer je bilo najdišče zabeleženo, jih je več kot polovica prišla iz mest ali drugih naselij, nekaj manj kot petina iz vojaških taborov, okoli 8,5 odstotka iz krajev z verjetnimi svetimi povezavami, okoli 7 odstotkov iz grobov ali pokopališč in manjše število iz vodnjakov, jam z odpadki, zakladov kovancev in rek. Vsebovali so jih grobovi moških in žensk, kar kaže na cenjeno osebno lastnino. Ker večina prihaja iz civilnih krajev in ker so se vojaki gibali po vsem cesarstvu, ti predmeti pa ne, je mogoče pretežno vojaški namen izključiti [gl].
 
 ## Najboljši kos zadnjih let
 
-Junija 2023 so se v Norton Disneyju v angleškem Lincolnshiru iztekali zadnji dnevi izkopavanja, pri katerem so sodelovali domačini. V zadnji sondi je prostovoljec dvignil cel kos. Visok je 8 centimetrov, tehta 245 gramov in je med največjimi, kar so jih našli v Britaniji [ca] [aru].
+Junija 2023 so se v Norton Disneyju v angleškem Lincolnshiru iztekali zadnji dnevi skupnostnega izkopavanja. V zadnji sondi je prostovoljec dvignil cel kos. Visok je 8 centimetrov, tehta 245 gramov in je med največjimi, kar so jih našli v Britaniji [ca] [aru].
 
 Pomemben je še iz enega razloga. Prvi zabeleženi primerek se je v Angliji pojavil leta 1739 in zbiralci so jih odtlej cenili. Zato je večina kosov prišla iz zemlje dolgo prej, preden je kdo zapisal, kje so ležali [ca] [npr]. Tega so našli na njegovem mestu. Položen je bil v staro jamo za kopanje peska skupaj z rimsko lončenino iz četrtega stoletja [ndg]. Tajnik skupine je povedal, da na njem ni prav nobenih sledi obrabe [aru].
 
-## Petdeset teorij
+## Slavne hipoteze in kaj govori proti vsaki
 
 Objavljenih je več kot petdeset razlag [wiki]. Večina trči ob istih nekaj ugovorov.
 
-- **Merilna priprava:** velikosti ne sledijo nobenemu standardu in nič ni na njih označeno [ca].
-- **Svečnik ali igrača:** glina ali les bi zadostovala z veliko manj dela [ca].
-- **Orodje za pletenje rokavic:** danes se to da, a prva znana omemba takšnega pletenja je iz leta 1535 [wiki].
+- **Merilna priprava ali priprava za merjenje razdalje:** velikosti ne sledijo nobenemu standardu in nič ni na njih označeno. Zamisel o merjenju razdalje so v tisku zavrnili že leta 1970 [ca] [gl].
+- **Merilo za preverjanje kovancev:** več jih je bilo najdenih v zakladih kovancev, torej so bili dragoceni, ali pa so morda služili preverjanju, ali imajo kovanci pravi premer in niso obrezani. Toda velikosti kovancev na njih niso označene in njihove luknje ne sledijo nobenemu standardu [wiki].
+- **Orodje za pletenje rokavic:** danes se to da, a prva znana omemba takšnega pletenja je iz leta 1535. To tudi ne pojasnjuje dragega brona ali podobnega ikozaedra, ki mu manjkajo luknje, potrebne za pletenje [wiki].
+- **Svečnik, igrača ali orožje:** glina ali les bi prvi dve nalogi opravila z veliko manj dela, predmeti pa so prelahki, da bi bili učinkovito orožje [ca] [wiki].
 - **Obrtnikov preizkusni kos:** ulivanje je težko, zato je to mogoče. Nič tega ne dokazuje [ca].
+- **Obredni predmet:** spretnost, malo obrabe, sveti kraji, grobovi in reke ter poseben pomen dvanajststrane oblike – vse se ujema. Neposrednega dokaza pa še vedno ni [ndg] [gl].
 
 Lorena Hitchens, ki te predmete preučuje v doktoratu, pravi, da dokazi ne podpirajo nobenega od običajnih predlogov [npr].
 
@@ -39,4 +47,4 @@ Michael Guggenberger in Stephen Leach sta leta 2025 to zamisel razvila naprej v 
 
 ## Zakaj je »ne vemo« odgovor
 
-To je dober argument, a še vedno je le argument. Vprašanje bi rešilo nekaj povsem običajnega: dodekaeder v grobu ali svetišču, na katerem bi bila raba še vidna, podoba ali ena sama vrstica besedila. Jama v Norton Disneyju kaže, zakaj šteje skrbno izkopavanje. Pri večini od 130 je mesto v zemlji izgubljeno, z njim pa tudi najboljša sled, ki bi jo lahko imeli.
+Gotovo: oblika, datumi, severozahodni zemljevid in molk rimskih piscev. Verjetno, nedokazano: obredni pomen. To je dober argument, a še vedno je le argument. Vprašanje bi rešilo nekaj povsem običajnega: dodekaeder v grobu ali svetišču, na katerem bi bila raba še vidna, podoba ali ena sama vrstica besedila. Jama v Norton Disneyju kaže, zakaj šteje skrbno izkopavanje. Pri večini od 130 je mesto v zemlji izgubljeno, z njim pa tudi najboljša sled, ki bi jo lahko imeli.

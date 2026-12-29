@@ -1,42 +1,50 @@
-# 6426b9069c
-T La ce folosea dodecaedrul roman?
-D Peste o sută de astfel de bronzuri goale pe dinăuntru, cu douăsprezece fețe, au fost scoase din pământ. Niciun roman nu a scris vreodată ce erau.
+# eca20734d4
+T De ce a fost făcut dodecaedrul roman?
+D Nimeni nu știe cu siguranță. O idee avansată astăzi este că era un obiect religios sau ritual, așa cum sugerează grupul care a găsit piesa de la Norton Disney, dar niciun text sau imagine romană nu explică aceste bronzuri goale cu douăsprezece fețe.
 C Știm la ce folosea dodecaedrul roman | Niciun text antic și nicio imagine nu îl pomenește.
 C Dodecaedrul roman era o unealtă de tricotat mănuși | Astăzi se poate. Dar acest fel de tricotat este cunoscut abia mult mai târziu.
 C Dodecaedrul roman avea o folosire rituală | Este o ipoteză de lucru a celor care au săpat, fără dovadă directă.
 F În lista surselor, Wikipedia era marcată ca reportaj. Acum este marcată ca enciclopedie.
 ===
-Încape într-o mână. Douăsprezece fețe pentagonale, fiecare cu o gaură rotundă, o biluță la fiecare colț și nimic înăuntru. Se cunosc cam 130 de astfel de obiecte și niciun text roman nu le explică [ca].
+Nimeni nu știe cu siguranță de ce a fost făcut dodecaedrul roman. O idee avansată astăzi este că era un obiect religios sau ritual, așa cum sugerează grupul care a găsit piesa de la Norton Disney, și este o ipoteză de lucru, nu un fapt dovedit [ndg] [gl]. Niciun text roman și nicio imagine romană nu îl pomenește, iar dovezile nu susțin niciuna dintre explicațiile practice obișnuite [aru] [npr]. Încape într-o mână: douăsprezece fețe cu cinci laturi, fiecare cu o gaură rotundă, o mică protuberanță la fiecare colț și nimic înăuntru. Se cunosc cam 130 de astfel de obiecte [ca].
 
-## Ce avem în mână
+## Ce este sigur
 
-Sunt din aliaj de cupru, turnate goale, iar cele mai multe sunt împodobite cu inele și puncte în jurul găurilor. Cele mai mici au cam 4 centimetri, cele mai mari cam 11. Cel mai ușor cântărește 35 de grame, cel mai greu un kilogram. Găurile aceleiași piese au de obicei mărimi diferite. Nu există litere și nici cifre [wiki].
+Sunt din aliaj de cupru, turnate goale, iar cele mai multe sunt împodobite cu inele și puncte în jurul găurilor. Cele mai mici au cam 4 centimetri în diametru, cele mai mari cam 11. Cel mai ușor cântărește 35 de grame, cel mai greu un kilogram. Găurile aceleiași piese diferă de obicei ca mărime, de la 0,6 la 4 centimetri. Nu există litere și nici cifre, și rareori arată semne de uzură [wiki] [gl].
 
-Datează din secolul al doilea până în al patrulea. Harta e la fel de ciudată ca forma. Vin din provinciile de nord-vest, cele mai multe din Galia, dar și din Britannia, din Germania și, spre est, până în Ungaria. Din Italia nu se cunoaște niciunul și nici din Africa romană [ca] [wiki].
+Datează din jurul anului 200 d.Hr. până la sfârșitul secolului al IV-lea. Harta este la fel de ciudată ca forma și este unul dintre cele mai puternice indicii pe care le avem [gl].
+
+## Unde au fost găsite
+
+Vin aproape numai din provinciile de nord-vest, din ținuturi cu moștenire celtică. Cam 70% vin din provinciile galice și germanice, cele mai multe din Galia, și cam 20% din Britannia. În total, cam 90% vin din ținuturi care au aparținut pentru scurt timp Imperiului Galic, din 260 până în 274 d.Hr. Cel mai estic vine de la Brigetio, în Ungaria, și unul vine de la Deonica, în Serbia. Niciunul nu este cunoscut din Italia, Spania, Africa romană sau provinciile estice [gl]. Țările de astăzi includ Franța, Belgia, Țările de Jos, Luxemburg, Germania, Elveția, Austria, Ungaria și Regatul Unit [wiki].
+
+Acolo unde locul descoperirii a fost consemnat, mai mult de jumătate proveneau din orașe sau alte așezări, puțin sub o cincime din tabere militare, cam 8,5% din locuri cu legături sacre plauzibile, cam 7% din morminte sau cimitire, și numere mai mici din fântâni, gropi de gunoi, tezaure de monede și râuri. Morminte atât de bărbați, cât și de femei le conțineau, ceea ce sugerează bunuri de valoare. Deoarece cele mai multe provin din locuri civile și deoarece soldații se deplasau prin tot imperiul, în timp ce aceste obiecte nu, un scop în principal militar poate fi exclus [gl].
 
 ## Cel mai bun din ultima vreme
 
-În iunie 2023, o săpătură cu localnici la Norton Disney, în Lincolnshire, Anglia, era în ultimele zile. În ultimul șanț, cineva dintre voluntari a scos unul întreg. Are 8 centimetri înălțime, cântărește 245 de grame și este unul dintre cele mai mari găsite în Marea Britanie [ca] [aru].
+În iunie 2023, o săpătură comunitară la Norton Disney, în Lincolnshire, Anglia, era în ultimele zile. În ultimul șanț, o persoană voluntară a scos unul întreg. Are 8 centimetri înălțime, cântărește 245 de grame și este unul dintre cele mai mari găsite în Marea Britanie [ca] [aru].
 
-Contează și din alt motiv. Primul exemplar consemnat a apărut în Anglia în 1739, iar după aceea colecționarii le-au prețuit. Așa că cele mai multe piese au ieșit din pământ cu mult înainte ca cineva să noteze unde se aflau [ca] [npr]. Aceasta a fost găsită la locul ei. Fusese pusă într-o veche groapă de nisip, împreună cu ceramică romană din secolul al patrulea [ndg]. Secretariatul grupului spune că nu arată nicio urmă de uzură [aru].
+Contează dintr-un al doilea motiv. Primul exemplar consemnat a apărut în Anglia în 1739, iar colecționarii le-au prețuit după aceea. Astfel, cele mai multe piese au ieșit din pământ cu mult înainte ca cineva să noteze unde se aflau [ca] [npr]. Acesta a fost găsit pe loc. Fusese depus într-o veche groapă de carieră de nisip împreună cu ceramică romană din secolul al IV-lea [ndg]. Secretariatul grupului a spus că nu arată niciun semn de uzură [aru].
 
-## Cincizeci de teorii
+## Ipotezele celebre și ce contează împotriva fiecăreia
 
-S-au publicat peste cincizeci de explicații [wiki]. Cele mai multe se lovesc de aceleași câteva obiecții.
+Peste cincizeci de explicații au fost publicate [wiki]. Cele mai multe întâmpină aceleași câteva obiecții.
 
-- **Un instrument de măsură:** mărimile nu urmează niciun standard și nimic nu e marcat pe ele [ca].
-- **Un sfeșnic sau o jucărie:** lutul sau lemnul ar fi fost de ajuns, cu mult mai puțină muncă [ca].
-- **O unealtă de tricotat mănuși:** astăzi se poate, dar prima mențiune cunoscută a acestui fel de tricotat este din 1535 [wiki].
-- **Lucrarea de probă a unui meșteșugar:** turnarea e grea, deci e posibil. Nimic nu o dovedește [ca].
+- **Un instrument de măsurare sau de distanță:** mărimile nu urmează niciun standard și nimic nu este marcat pe ele. Ideea măsurării distanțelor a fost deja respinsă într-o publicație din 1970 [ca] [gl].
+- **Un calibru pentru verificarea monedelor:** mai multe au fost găsite în tezaure de monede, deci erau valoroase sau poate erau folosite pentru a verifica dacă monedele aveau diametrul corect și nu erau tăiate. Dar nicio mărime de monedă nu este marcată pe ele, iar găurile lor nu urmează niciun standard [wiki].
+- **Un instrument de tricotat mănuși:** astăzi se poate face, dar prima mențiune cunoscută a acestui fel de tricotat datează din 1535. Nu explică nici bronzul scump, nici icosaedrul similar, căruia îi lipsesc găurile de care tricotatul are nevoie [wiki].
+- **Un sfeșnic, o jucărie sau o armă:** lutul sau lemnul ar fi îndeplinit primele două funcții cu mult mai puțină muncă, iar obiectele sunt prea ușoare pentru a fi o armă eficientă [ca] [wiki].
+- **O piesă de probă a unui meșteșugar:** turnarea este grea, deci acest lucru este posibil. Nimic nu îl dovedește [ca].
+- **Un obiect ritual:** priceperea, uzura mică, locurile sacre, mormintele și râurile și însemnătatea deosebită a formei cu douăsprezece fețe, toate se potrivesc. Dar încă nu există nicio dovadă directă [ndg] [gl].
 
-Lorena Hitchens, care studiază aceste obiecte pentru doctorat, spune că dovezile nu susțin niciuna dintre propunerile obișnuite [npr].
+Lorena Hitchens, care studiază obiectele pentru doctoratul ei, spune că dovezile nu susțin niciuna dintre propunerile obișnuite [npr].
 
 ## Ideea care rămâne
 
-Grupul din Norton Disney lucrează cu alt gând. Obiectul a cerut atâta pricepere și arată atât de puțină folosire, încât poate că ținea de religie sau de ritual. Grupul numește asta ipoteză de lucru și spune că e nevoie de mai multă cercetare [ndg].
+Grupul de la Norton Disney lucrează cu un alt gând. Atâta pricepere a intrat în obiect și arată atât de puțină folosire, încât ar fi putut aparține religiei sau ritualului. Grupul numește aceasta o ipoteză de lucru și spune că are nevoie de mai multă muncă [ndg].
 
-În 2025, Michael Guggenberger și Stephen Leach au dus ideea mai departe în The Antiquaries Journal. Pentru Platon și pentru discipolii lui Pitagora, corpul cu douăsprezece fețe avea un loc aparte în ordinea lumii. Autori romani spuneau că druizii din Galia erau atrași de Pitagora. Cei doi autori sugerează că de aici și-au luat obiectele înțelesul. Ei spun și limpede că nu s-a păstrat nicio descriere din acea vreme [gl].
+În 2025, Michael Guggenberger și Stephen Leach au dus ideea mai departe în The Antiquaries Journal. Pentru Platon și adepții lui Pitagora, corpul cu douăsprezece fețe avea un loc deosebit în ordinea lumii. Scriitorii romani spuneau că druizii din Galia erau atrași de Pitagora. Cei doi autori sugerează că de aici și-au luat obiectele însemnătatea. Ei spun, de asemenea, limpede că nicio descriere din acea vreme nu supraviețuiește [gl].
 
-## De ce „nu știm” este un răspuns
+## De ce «nu știm» este un răspuns
 
-E un argument bun și rămâne un argument. Ce ar lămuri lucrurile e ceva obișnuit: un dodecaedru într-un mormânt sau într-un sanctuar, cu folosirea încă vizibilă, o imagine sau un singur rând de text. Groapa de la Norton Disney arată de ce contează săpatul cu grijă. Pentru cele mai multe dintre cele 130, locul din pământ s-a pierdut și, odată cu el, cel mai bun indiciu pe care l-am fi putut avea.
+Sigur: forma, datele, harta de nord-vest și tăcerea scriitorilor romani. Probabil, nedovedit: o însemnătate rituală. Este un argument bun și rămâne un argument. Ceea ce ar lămuri chestiunea este obișnuit: un dodecaedru într-un mormânt sau un sanctuar, cu folosirea lui încă vizibilă, o imagine sau un singur rând de text. Groapa de la Norton Disney arată de ce săpăturile atente contează. Pentru cele mai multe dintre cele 130, locul din pământ este pierdut și, odată cu el, cel mai bun indiciu pe care l-am fi putut avea.

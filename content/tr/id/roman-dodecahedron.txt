@@ -1,33 +1,41 @@
-# 6426b9069c
-T Untuk apa dodekahedron Romawi?
-D Lebih dari seratus benda perunggu berongga dengan dua belas sisi ini telah digali. Tak seorang Romawi pun pernah menuliskan benda apa itu.
+# eca20734d4
+T Mengapa dodekahedron Romawi dibuat?
+D Tak seorang pun tahu pasti. Satu gagasan yang dikemukakan saat ini adalah benda keagamaan atau ritual, sebagaimana disarankan kelompok yang menemukan benda Norton Disney, tetapi tak ada naskah dan tak ada gambar Romawi yang menjelaskan perunggu berongga bersisi dua belas ini.
 C Kita tahu untuk apa dodekahedron Romawi | Tidak ada naskah atau gambar kuno yang menyebutnya.
 C Dodekahedron Romawi adalah alat merajut sarung tangan | Sekarang hal itu bisa dilakukan. Namun cara merajut seperti itu baru dikenal jauh kemudian.
 C Dodekahedron Romawi dipakai dalam ritual | Ini hipotesis kerja para penggali, tanpa bukti langsung.
 F Dalam daftar sumber, Wikipedia ditandai sebagai laporan. Kini ditandai sebagai ensiklopedia.
 ===
-Benda ini muat di satu tangan. Dua belas sisi berbentuk segi lima dengan satu lubang bundar di masing-masing, bulatan kecil di setiap sudut, dan tak ada apa-apa di dalamnya. Sekitar 130 benda seperti ini diketahui, dan tak satu pun naskah Romawi menjelaskannya [ca].
+Tak seorang pun tahu pasti mengapa dodekahedron Romawi dibuat. Satu gagasan yang dikemukakan saat ini ialah bahwa benda itu adalah benda keagamaan atau ritual, sebagaimana disarankan kelompok yang menemukan benda Norton Disney, dan itu hipotesis kerja, bukan fakta yang terbukti [ndg] [gl]. Tak ada naskah Romawi dan tak ada gambar Romawi yang menyebutnya, dan bukti tidak mendukung satu pun penjelasan praktis yang lazim [aru] [npr]. Benda ini muat di satu tangan: dua belas sisi berbentuk segi lima dengan satu lubang bundar di masing-masing, bulatan kecil di setiap sudut, dan tak ada apa-apa di dalamnya. Sekitar 130 benda seperti ini diketahui [ca].
 
-## Yang ada di tangan kita
+## Yang pasti
 
-Benda-benda ini terbuat dari paduan tembaga, dicor berongga, dan sebagian besar dihiasi lingkaran serta titik di sekitar lubangnya. Yang terkecil lebarnya sekitar 4 sentimeter, yang terbesar sekitar 11. Yang paling ringan 35 gram, yang paling berat satu kilogram. Lubang-lubang pada satu benda biasanya berbeda ukuran. Tidak ada huruf dan tidak ada angka [wiki].
+Benda-benda ini terbuat dari paduan tembaga, dicor berongga, dan sebagian besar dihiasi lingkaran serta titik di sekitar lubangnya. Yang terkecil lebarnya sekitar 4 sentimeter, yang terbesar sekitar 11. Yang paling ringan 35 gram, yang paling berat satu kilogram. Lubang-lubang pada satu benda biasanya berbeda ukuran, dari 0,6 sampai 4 sentimeter. Tidak ada huruf dan tidak ada angka, dan benda-benda itu jarang menunjukkan bekas aus [wiki] [gl].
 
-Usianya dari abad kedua sampai abad keempat. Petanya seaneh bentuknya. Benda-benda ini berasal dari provinsi-provinsi barat laut, sebagian besar dari Galia, juga dari Britania, Jerman, dan ke timur sampai Hongaria. Tak satu pun diketahui dari Italia, dan tak satu pun dari Afrika Romawi [ca] [wiki].
+Usianya dari sekitar tahun 200 Masehi sampai akhir abad keempat. Petanya seaneh bentuknya, dan itu salah satu petunjuk terkuat yang kita miliki [gl].
+
+## Di mana benda-benda itu ditemukan
+
+Benda-benda itu hampir hanya berasal dari provinsi-provinsi barat laut, di tanah dengan warisan Kelt. Sekitar 70 persen berasal dari provinsi Galia dan Germania, sebagian besar dari Galia, dan sekitar 20 persen dari Britania. Seluruhnya, sekitar 90 persen berasal dari tanah yang sebentar menjadi bagian Kekaisaran Galia pada 260 sampai 274 Masehi. Yang paling timur berasal dari Brigetio di Hongaria, dan satu dari Deonica di Serbia. Tak satu pun diketahui dari Italia, Spanyol, Afrika Romawi atau provinsi-provinsi timur [gl]. Negara-negara modernnya meliputi Prancis, Belgia, Belanda, Luksemburg, Jerman, Swiss, Austria, Hongaria dan Britania Raya [wiki].
+
+Di tempat lokasi penemuan dicatat, lebih dari separuh berasal dari kota atau permukiman lain, sedikit di bawah seperlima dari kamp militer, sekitar 8,5 persen dari tempat dengan kaitan sakral yang masuk akal, sekitar 7 persen dari makam atau pekuburan, dan jumlah yang lebih kecil dari sumur, lubang sampah, timbunan koin dan sungai. Makam laki-laki maupun perempuan menyimpannya, yang menunjukkan harta yang berharga. Karena sebagian besar berasal dari tempat sipil, dan karena prajurit berpindah ke seluruh kekaisaran sedangkan benda-benda ini tidak, tujuan yang terutama militer dapat disingkirkan [gl].
 
 ## Yang terbaik belakangan ini
 
 Pada Juni 2023, penggalian bersama warga di Norton Disney, Lincolnshire, Inggris, memasuki hari-hari terakhirnya. Di parit terakhir, seorang sukarelawan mengangkat satu yang utuh. Tingginya 8 sentimeter, beratnya 245 gram, dan termasuk yang terbesar yang pernah ditemukan di Britania [ca] [aru].
 
-Benda ini penting karena alasan lain juga. Contoh pertama yang tercatat muncul di Inggris pada 1739, dan sesudah itu para kolektor sangat menghargainya. Jadi sebagian besar benda keluar dari tanah jauh sebelum ada yang mencatat di mana letaknya [ca] [npr]. Yang ini ditemukan di tempatnya. Ia diletakkan di sebuah lubang tua bekas galian pasir bersama tembikar Romawi dari abad keempat [ndg]. Sekretaris kelompok itu mengatakan bahwa tidak ada bekas aus sama sekali [aru].
+Benda ini penting karena alasan kedua juga. Contoh pertama yang tercatat muncul di Inggris pada 1739, dan sesudah itu para kolektor sangat menghargainya. Jadi sebagian besar benda keluar dari tanah jauh sebelum ada yang mencatat di mana letaknya [ca] [npr]. Yang ini ditemukan di tempatnya. Ia diletakkan di sebuah lubang tua bekas galian pasir bersama tembikar Romawi dari abad keempat [ndg]. Sekretaris kelompok itu mengatakan bahwa tidak ada bekas aus sama sekali [aru].
 
-## Lima puluh teori
+## Hipotesis-hipotesis terkenal, dan hal yang menentang masing-masing
 
 Lebih dari lima puluh penjelasan telah diterbitkan [wiki]. Sebagian besar terbentur pada beberapa keberatan yang sama.
 
-- **Alat ukur:** ukurannya tidak mengikuti standar apa pun, dan tidak ada tanda apa pun di atasnya [ca].
-- **Tempat lilin atau mainan:** tanah liat atau kayu sudah cukup, dengan kerja yang jauh lebih sedikit [ca].
-- **Alat merajut sarung tangan:** sekarang bisa dilakukan, tetapi penyebutan pertama yang diketahui tentang rajutan seperti itu berasal dari 1535 [wiki].
+- **Alat ukur atau pengukur jarak:** ukurannya tidak mengikuti standar apa pun, dan tidak ada tanda apa pun di atasnya. Gagasan mengukur jarak sudah ditolak dalam cetakan pada 1970 [ca] [gl].
+- **Alat pengukur untuk memeriksa koin:** beberapa ditemukan dalam timbunan koin, jadi benda-benda itu berharga, atau mungkin dipakai untuk memeriksa bahwa koin mempunyai diameter yang benar dan tidak dipotong. Tetapi tidak ada ukuran koin yang ditandai di atasnya, dan lubang-lubangnya tidak mengikuti standar apa pun [wiki].
+- **Alat merajut sarung tangan:** sekarang bisa dilakukan, tetapi penyebutan pertama yang diketahui tentang rajutan seperti itu berasal dari 1535. Itu juga tidak menjelaskan perunggu yang mahal, atau ikosahedron serupa yang tidak mempunyai lubang yang dibutuhkan rajutan [wiki].
+- **Tempat lilin, mainan atau senjata:** tanah liat atau kayu sudah cukup untuk dua pekerjaan pertama dengan kerja yang jauh lebih sedikit, dan benda-benda itu terlalu ringan untuk menjadi senjata yang efektif [ca] [wiki].
 - **Karya uji seorang perajin:** pengecorannya sulit, jadi itu mungkin. Tidak ada yang membuktikannya [ca].
+- **Benda ritual:** keterampilan, bekas aus yang sedikit, tempat-tempat sakral, makam dan sungai, serta makna khusus bentuk bersisi dua belas semuanya cocok. Tetapi tetap tidak ada bukti langsung [ndg] [gl].
 
 Lorena Hitchens, yang meneliti benda-benda ini untuk gelar doktornya, mengatakan bahwa bukti tidak mendukung satu pun usulan yang lazim [npr].
 
@@ -39,4 +47,4 @@ Pada 2025 Michael Guggenberger dan Stephen Leach membawa gagasan itu lebih jauh 
 
 ## Mengapa “kita tidak tahu” adalah sebuah jawaban
 
-Itu argumen yang baik, dan tetap saja sebuah argumen. Yang akan menuntaskan perkara ini adalah sesuatu yang biasa: sebuah dodekahedron di makam atau tempat suci yang kegunaannya masih terlihat, sebuah gambar, atau satu baris tulisan saja. Lubang di Norton Disney menunjukkan mengapa penggalian yang cermat itu penting. Untuk sebagian besar dari 130 benda itu, tempatnya di dalam tanah sudah hilang, dan bersamanya hilang pula petunjuk terbaik yang bisa kita miliki.
+Pasti: bentuk, tanggal, peta barat laut dan diamnya para penulis Romawi. Mungkin, tidak terbukti: makna ritual. Itu argumen yang baik, dan tetap saja sebuah argumen. Yang akan menuntaskan perkara ini adalah sesuatu yang biasa: sebuah dodekahedron di makam atau tempat suci yang kegunaannya masih terlihat, sebuah gambar, atau satu baris tulisan saja. Lubang di Norton Disney menunjukkan mengapa penggalian yang cermat itu penting. Untuk sebagian besar dari 130 benda itu, tempatnya di dalam tanah sudah hilang, dan bersamanya hilang pula petunjuk terbaik yang bisa kita miliki.

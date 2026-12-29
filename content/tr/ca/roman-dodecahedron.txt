@@ -1,42 +1,50 @@
-# 6426b9069c
-T Per a què servia el dodecaedre romà?
-D S'han desenterrat més de cent d'aquests bronzes buits de dotze cares. Cap romà no va deixar mai escrit què eren.
+# eca20734d4
+T Per què es va fer el dodecaedre romà?
+D Ningú no ho sap del cert. Una idea plantejada avui és que era un objecte religiós o ritual, com suggereix el grup que va trobar la peça de Norton Disney, però cap text ni cap imatge romana no explica aquests bronzes buits de dotze cares.
 C Sabem per a què servia el dodecaedre romà | Cap text ni cap imatge de l'antiguitat no l'esmenta.
 C El dodecaedre romà era una eina per teixir guants | Avui es pot fer. Però aquesta mena de punt no es coneix fins molt més tard.
 C El dodecaedre romà tenia un ús ritual | És una hipòtesi de treball dels excavadors, sense prova directa.
 F A la llista de fonts, la Viquipèdia constava com a reportatge. Ara hi consta com a enciclopèdia.
 ===
-Cap en una mà. Dotze cares pentagonals amb un forat rodó a cadascuna, una boleta a cada vèrtex i res a dins. Se'n coneixen uns 130, i ni un sol text romà els explica [ca].
+Ningú no sap del cert per què es va fer el dodecaedre romà. Una idea plantejada avui és que era un objecte religiós o ritual, com suggereix el grup que va trobar la peça de Norton Disney, i és una hipòtesi de treball, no un fet provat [ndg] [gl]. Cap text romà i cap imatge romana no l'esmenta, i les proves no donen suport a cap de les explicacions pràctiques habituals [aru] [npr]. Cap en una mà: dotze cares de cinc costats, cadascuna amb un forat rodó, una petita protuberància a cada vèrtex i res a dins. Se'n coneixen uns 130 [ca].
 
-## El que tenim a la mà
+## El que és segur
 
-Són d'aliatge de coure, fosos en buit, i la majoria porten anells i punts al voltant dels forats. Els més petits fan uns 4 centímetres i els més grans uns 11. El més lleuger pesa 35 grams, el més pesant un quilo. Els forats d'una mateixa peça solen tenir mides diferents. No hi ha ni lletres ni números [wiki].
+Són d'aliatge de coure, fosos en buit, i la majoria estan decorats amb anells i punts al voltant dels forats. Els més petits fan uns 4 centímetres de diàmetre i els més grans uns 11. El més lleuger pesa 35 grams, el més pesant un quilo. Els forats d'una mateixa peça solen diferir de mida, de 0,6 a 4 centímetres. No hi ha ni lletres ni números, i rarament mostren signes de desgast [wiki] [gl].
 
-Són d'entre el segle segon i el quart. El mapa és tan estrany com la forma. Venen de les províncies del nord-oest, la majoria de la Gàl·lia, i també de Britània, d'Alemanya i, cap a l'est, fins a Hongria. No se'n coneix cap d'Itàlia, ni cap de l'Àfrica romana [ca] [wiki].
+Daten d'uns volts del 200 dC fins a finals del segle IV. El mapa és tan estrany com la forma, i és una de les pistes més sòlides que tenim [gl].
+
+## On es van trobar
+
+Procedeixen gairebé només de les províncies del nord-oest, en terres d'herència celta. Al voltant del 70% procedeix de les províncies gal·les i germàniques, la majoria de la Gàl·lia, i al voltant del 20% de Britània. En total, al voltant del 90% procedeix de terres que van pertànyer breument a l'Imperi gal, del 260 al 274 dC. El més oriental procedeix de Brigetio, a Hongria, i un procedeix de Deonica, a Sèrbia. No se'n coneix cap d'Itàlia, d'Espanya, de l'Àfrica romana o de les províncies orientals [gl]. Els països actuals inclouen França, Bèlgica, els Països Baixos, Luxemburg, Alemanya, Suïssa, Àustria, Hongria i el Regne Unit [wiki].
+
+On es va registrar el lloc de la troballa, més de la meitat procedia de ciutats o altres assentaments, una mica menys d'una cinquena part de campaments militars, al voltant del 8,5% de llocs amb vincles sagrats plausibles, al voltant del 7% de tombes o cementiris, i números menors de pous, fosses de deixalles, tresors de monedes i rius. Tombes tant d'homes com de dones els contenien, cosa que suggereix béns valuosos. Com que la majoria procedeix de llocs civils, i com que els soldats es desplaçaven per tot l'imperi mentre que aquests objectes no, es pot descartar una finalitat principalment militar [gl].
 
 ## El millor dels últims temps
 
-El juny del 2023, una excavació amb veïns a Norton Disney, a Lincolnshire, Anglaterra, era als últims dies. A l'última rasa, una persona voluntària en va treure un de sencer. Fa 8 centímetres d'alt, pesa 245 grams i és un dels més grans trobats a la Gran Bretanya [ca] [aru].
+El juny del 2023, una excavació comunitària a Norton Disney, a Lincolnshire, Anglaterra, era als últims dies. A l'última rasa, una persona voluntària en va treure un de sencer. Fa 8 centímetres d'alt, pesa 245 grams i és un dels més grans trobats a la Gran Bretanya [ca] [aru].
 
-És important per una altra raó. El primer exemplar registrat va aparèixer a Anglaterra el 1739, i després els col·leccionistes els van apreciar molt. Per això la majoria de les peces van sortir de terra molt abans que ningú anotés on eren [ca] [npr]. Aquesta es va trobar al seu lloc. L'havien posada en una antiga fossa d'extracció de sorra juntament amb ceràmica romana del segle quart [ndg]. La secretaria del grup va dir que no mostra cap rastre de desgast [aru].
+Importa per una segona raó. El primer exemplar registrat va aparèixer a Anglaterra el 1739, i els col·leccionistes els van apreciar després. Així, la majoria de peces van sortir de terra molt abans que algú anotés on eren [ca] [npr]. Aquest es va trobar al seu lloc. Havia estat dipositat en una antiga fossa d'una pedrera de sorra juntament amb ceràmica romana del segle IV [ndg]. La secretaria del grup va dir que no mostra cap rastre de desgast [aru].
 
-## Cinquanta teories
+## Les hipòtesis famoses, i què compta en contra de cadascuna
 
-S'han publicat més de cinquanta explicacions [wiki]. La majoria topen amb les mateixes poques objeccions.
+S'han publicat més de cinquanta explicacions [wiki]. La majoria s'enfronta a les mateixes poques objeccions.
 
-- **Un instrument de mesura:** les mides no segueixen cap norma, i no hi ha res marcat [ca].
-- **Un canelobre o una joguina:** el fang o la fusta haurien fet el fet amb molta menys feina [ca].
-- **Una eina per teixir guants:** avui es pot fer, però la primera menció coneguda d'aquesta mena de punt és del 1535 [wiki].
-- **La peça de prova d'un artesà:** la fosa és difícil, així que és possible. Res no ho demostra [ca].
+- **Una eina de mesura o de distància:** les mides no segueixen cap estàndard i no hi ha res marcat. La idea de mesurar distàncies ja va ser rebutjada en una publicació el 1970 [ca] [gl].
+- **Un calibre per comprovar monedes:** diversos es van trobar en tresors de monedes, així que eren valuosos, o potser s'usaven per comprovar que les monedes tinguessin el diàmetre correcte i no estiguessin retallades. Però no hi ha mides de monedes marcades, i els seus forats no segueixen cap estàndard [wiki].
+- **Una eina per teixir guants:** avui es pot fer, però la primera menció coneguda d'aquest tipus de punt és del 1535. Tampoc no explica el bronze car, ni l'icosaedre similar, que no té els forats que el punt necessita [wiki].
+- **Un canelobre, una joguina o una arma:** l'argila o la fusta haurien complert les dues primeres funcions amb molt menys feina, i els objectes són massa lleugers per ser una arma eficaç [ca] [wiki].
+- **Una peça de prova d'un artesà:** la fosa és difícil, així que és possible. Res no ho prova [ca].
+- **Un objecte ritual:** l'habilitat, el poc desgast, els llocs sagrats, les tombes i els rius, i el significat especial de la forma de dotze cares, tot encaixa. Però encara no hi ha cap prova directa [ndg] [gl].
 
-Lorena Hitchens, que estudia aquests objectes per al doctorat, diu que les proves no donen suport a cap de les propostes habituals [npr].
+Lorena Hitchens, que estudia els objectes per al seu doctorat, diu que les proves no donen suport a cap de les propostes habituals [npr].
 
 ## La idea que queda
 
-El grup de Norton Disney treballa amb una altra idea. L'objecte va exigir tanta habilitat, i mostra tan poc ús, que potser pertanyia a la religió o al ritual. El grup en diu hipòtesi de treball i afirma que cal més recerca [ndg].
+El grup de Norton Disney treballa amb una altra idea. Tanta habilitat es va posar en l'objecte, i mostra tan poc ús, que pot haver pertangut a la religió o al ritual. El grup ho anomena una hipòtesi de treball i diu que necessita més feina [ndg].
 
-El 2025, Michael Guggenberger i Stephen Leach van portar la idea més lluny a The Antiquaries Journal. Per a Plató i els seguidors de Pitàgores, el cos de dotze cares tenia un lloc especial en l'ordre del món. Autors romans deien que els druides de la Gàl·lia se sentien atrets per Pitàgores. Els dos autors suggereixen que és d'aquí que els objectes van prendre el significat. També diuen clarament que no se'n conserva cap descripció de l'època [gl].
+El 2025, Michael Guggenberger i Stephen Leach van portar la idea més enllà a The Antiquaries Journal. Per a Plató i els seguidors de Pitàgores, el cos de dotze cares ocupava un lloc especial en l'ordre del món. Escriptors romans deien que els druides de la Gàl·lia se sentien atrets per Pitàgores. Els dos autors suggereixen que d'aquí van obtenir el seu significat els objectes. També diuen clarament que no sobreviu cap descripció de l'època [gl].
 
 ## Per què «no ho sabem» és una resposta
 
-És un bon argument, i continua sent un argument. El que resoldria la qüestió és una cosa corrent: un dodecaedre en una tomba o un santuari amb l'ús encara visible, una imatge o una sola línia de text. La fossa de Norton Disney mostra per què importa excavar amb cura. De la majoria dels 130 se n'ha perdut el lloc a terra, i amb ell la millor pista que hauríem pogut tenir.
+Segur: la forma, les dates, el mapa del nord-oest i el silenci dels escriptors romans. Probable, no provat: un significat ritual. És un bon argument, i continua sent un argument. El que resoldria l'assumpte és ordinari: un dodecaedre en una tomba o un santuari amb el seu ús encara visible, una imatge, o una sola línia de text. La fossa de Norton Disney mostra per què importa excavar amb cura. Per a la majoria dels 130, el lloc a la terra s'ha perdut, i amb ell la millor pista que podríem haver tingut.

@@ -1,42 +1,50 @@
-# 6426b9069c
-T A che cosa serviva il dodecaedro romano?
-D Più di cento di questi bronzi cavi a dodici facce sono stati dissotterrati. Nessun romano ha mai scritto che cosa fossero.
+# eca20734d4
+T Perché fu realizzato il dodecaedro romano?
+D Nessuno lo sa con certezza. Un'idea avanzata oggi è un oggetto religioso o rituale, come suggerisce il gruppo che ha trovato l'esemplare di Norton Disney, ma nessun testo o immagine romana spiega questi bronzi cavi a dodici facce.
 C Sappiamo a che cosa serviva il dodecaedro romano | Nessun testo e nessuna immagine antica ne parla.
 C Il dodecaedro romano serviva a lavorare a maglia i guanti | Oggi si può fare. Ma quel tipo di maglia è noto solo molto più tardi.
 C Il dodecaedro romano aveva un uso rituale | È un'ipotesi di lavoro degli scavatori, senza prove dirette.
 F Nell'elenco delle fonti Wikipedia era indicata come un resoconto. Ora è indicata come enciclopedia.
 ===
-Sta in una mano. Dodici facce pentagonali, ognuna con un foro rotondo, una pallina su ogni vertice e niente all'interno. Se ne conoscono circa 130, e nessun testo romano li spiega [ca].
+Nessuno sa con certezza perché il dodecaedro romano fu realizzato. Un'idea avanzata oggi è che fosse un oggetto religioso o rituale, come suggerisce il gruppo che ha trovato l'esemplare di Norton Disney, ed è un'ipotesi di lavoro, non un fatto provato [ndg] [gl]. Nessun testo romano e nessuna immagine romana lo menziona, e le prove non sostengono nessuna delle consuete spiegazioni pratiche [aru] [npr]. Sta in una mano: dodici facce a cinque lati, ciascuna con un foro rotondo, un piccolo pomello su ogni vertice e niente all'interno. Se ne conoscono circa 130 [ca].
 
-## Che cosa abbiamo in mano
+## Che cosa è certo
 
-Sono in lega di rame, fusi cavi, e quasi tutti decorati con anelli e punti intorno ai fori. I più piccoli misurano circa 4 centimetri, i più grandi circa 11. Il più leggero pesa 35 grammi, il più pesante un chilogrammo. I fori di uno stesso pezzo hanno di solito misure diverse. Non ci sono lettere né numeri [wiki].
+Sono in lega di rame, fusi cavi, e la maggior parte è decorata con anelli e punti intorno ai fori. I più piccoli misurano circa 4 centimetri di diametro e i più grandi circa 11. Il più leggero pesa 35 grammi, il più pesante un chilogrammo. I fori di uno stesso pezzo differiscono di solito in misura, da 0,6 a 4 centimetri. Non ci sono lettere né numeri, e raramente mostrano segni di usura [wiki] [gl].
 
-Risalgono a un periodo che va dal secondo al quarto secolo. La mappa è strana quanto la forma. Vengono dalle province nordoccidentali, la maggior parte dalla Gallia, e anche dalla Britannia, dalla Germania e verso est fino all'Ungheria. Nessuno è noto in Italia, nessuno nell'Africa romana [ca] [wiki].
+Risalgono a circa il 200 d.C. fino alla fine del IV secolo. La mappa è strana quanto la forma, ed è uno degli indizi più forti che abbiamo [gl].
+
+## Dove sono stati trovati
+
+Provengono quasi solo dalle province nordoccidentali, in terre di eredità celtica. Circa il 70% proviene dalle province galliche e germaniche, la maggior parte dalla Gallia, e circa il 20% dalla Britannia. In tutto, circa il 90% proviene da terre che appartennero brevemente all'Impero gallico, dal 260 al 274 d.C. Il più orientale proviene da Brigetio, in Ungheria, e uno proviene da Deonica, in Serbia. Nessuno è noto dall'Italia, dalla Spagna, dall'Africa romana o dalle province orientali [gl]. I paesi attuali comprendono Francia, Belgio, Paesi Bassi, Lussemburgo, Germania, Svizzera, Austria, Ungheria e Regno Unito [wiki].
+
+Dove il luogo del ritrovamento fu registrato, più della metà proveniva da città o altri insediamenti, poco meno di un quinto da accampamenti militari, circa l'8,5% da luoghi con plausibili legami sacri, circa il 7% da tombe o cimiteri, e numeri minori da pozzi, fosse di rifiuti, tesori di monete e fiumi. Tombe sia di uomini sia di donne li contenevano, il che suggerisce beni di valore. Poiché la maggior parte proviene da luoghi civili, e poiché i soldati si spostavano in tutto l'impero mentre questi oggetti no, uno scopo principalmente militare può essere escluso [gl].
 
 ## Il migliore degli ultimi tempi
 
-Nel giugno 2023 uno scavo aperto alla comunità a Norton Disney, nel Lincolnshire, in Inghilterra, era agli ultimi giorni. Nell'ultima trincea una persona volontaria ne tirò fuori uno intero. È alto 8 centimetri, pesa 245 grammi ed è uno dei più grandi trovati in Gran Bretagna [ca] [aru].
+Nel giugno 2023 uno scavo comunitario a Norton Disney, nel Lincolnshire, in Inghilterra, era agli ultimi giorni. Nell'ultima trincea una persona volontaria ne tirò fuori uno intero. È alto 8 centimetri, pesa 245 grammi ed è uno dei più grandi trovati in Gran Bretagna [ca] [aru].
 
-È importante anche per un altro motivo. Il primo esemplare registrato comparve in Inghilterra nel 1739, e da allora i collezionisti li cercarono. Così la maggior parte dei pezzi uscì dalla terra molto prima che qualcuno annotasse dove si trovava [ca] [npr]. Questo è stato trovato al suo posto. Era stato messo in una vecchia cava di sabbia insieme a ceramica romana del quarto secolo [ndg]. Secondo la segreteria del gruppo non mostra alcuna traccia di usura [aru].
+Conta per una seconda ragione. Il primo esemplare registrato emerse in Inghilterra nel 1739, e i collezionisti li apprezzarono in seguito. Così la maggior parte dei pezzi uscì dalla terra molto prima che qualcuno annotasse dove si trovavano [ca] [npr]. Questo fu trovato sul posto. Era stato deposto in una vecchia fossa di cava di sabbia insieme a ceramica romana del IV secolo [ndg]. La segreteria del gruppo ha detto che non mostra alcuna traccia di usura [aru].
 
-## Cinquanta teorie
+## Le ipotesi famose, e che cosa depone contro ciascuna
 
-Sono state pubblicate più di cinquanta spiegazioni [wiki]. Quasi tutte incontrano le stesse poche obiezioni.
+Più di cinquanta spiegazioni sono state pubblicate [wiki]. La maggior parte incontra le stesse poche obiezioni.
 
-- **Uno strumento di misura:** le dimensioni non seguono uno standard e sopra non c'è alcun segno [ca].
-- **Un portacandele o un giocattolo:** argilla o legno avrebbero fatto lo stesso servizio con molto meno lavoro [ca].
-- **Un attrezzo per fare guanti a maglia:** oggi si può fare, ma la prima menzione nota di quel tipo di maglia è del 1535 [wiki].
-- **La prova d'arte di un artigiano:** la fusione è difficile, quindi è possibile. Niente lo dimostra [ca].
+- **Uno strumento di misura o di distanza:** le misure non seguono alcuno standard e niente è segnato su di essi. L'idea della misura delle distanze fu già respinta in una pubblicazione nel 1970 [ca] [gl].
+- **Un calibro per controllare le monete:** diversi furono trovati in tesori di monete, dunque erano preziosi, o forse servivano a controllare che le monete avessero il diametro giusto e non fossero tosate. Ma nessuna misura di moneta è segnata su di essi, e i loro fori non seguono alcuno standard [wiki].
+- **Uno strumento per lavorare a maglia i guanti:** oggi si può fare, ma la prima menzione nota di quel tipo di maglia risale al 1535. Non spiega neppure il bronzo costoso, né l'icosaedro simile, privo dei fori di cui la maglia ha bisogno [wiki].
+- **Un candeliere, un giocattolo o un'arma:** argilla o legno avrebbero svolto i primi due compiti con molto meno lavoro, e gli oggetti sono troppo leggeri per costituire un'arma efficace [ca] [wiki].
+- **Un pezzo di prova di un artigiano:** la fusione è difficile, dunque è possibile. Niente lo prova [ca].
+- **Un oggetto rituale:** l'abilità, la scarsa usura, i luoghi sacri, le tombe e i fiumi, e il significato speciale della forma a dodici facce, tutto si adatta. Ma non c'è ancora alcuna prova diretta [ndg] [gl].
 
-Lorena Hitchens, che studia questi oggetti per il dottorato, dice che le prove non sostengono nessuna delle proposte abituali [npr].
+Lorena Hitchens, che studia gli oggetti per il suo dottorato, dice che le prove non sostengono nessuna delle proposte consuete [npr].
 
 ## L'idea che resta
 
-Il gruppo di Norton Disney lavora su un altro pensiero. L'oggetto richiese tanta abilità e mostra così poco uso che forse apparteneva alla religione o al rito. Il gruppo la chiama un'ipotesi di lavoro e dice che serve ancora ricerca [ndg].
+Il gruppo di Norton Disney lavora con un altro pensiero. Tanta abilità entrò nell'oggetto, ed esso mostra così poco uso, che può essere appartenuto alla religione o al rituale. Il gruppo chiama questa un'ipotesi di lavoro e dice che richiede ulteriore lavoro [ndg].
 
-Nel 2025 Michael Guggenberger e Stephen Leach hanno sviluppato l'idea su The Antiquaries Journal. Per Platone e i seguaci di Pitagora il solido a dodici facce aveva un posto speciale nell'ordine del mondo. Autori romani scrissero che i druidi della Gallia erano attratti da Pitagora. I due autori suggeriscono che da qui gli oggetti abbiano preso il loro significato. Dicono anche con chiarezza che non resta alcuna descrizione di quel tempo [gl].
+Nel 2025 Michael Guggenberger e Stephen Leach portarono l'idea più avanti in The Antiquaries Journal. Per Platone e i seguaci di Pitagora, il corpo a dodici facce aveva un posto speciale nell'ordine del mondo. Scrittori romani dicevano che i druidi della Gallia erano attratti da Pitagora. I due autori suggeriscono che è da lì che gli oggetti trassero il loro significato. Dicono anche chiaramente che nessuna descrizione dell'epoca sopravvive [gl].
 
 ## Perché «non lo sappiamo» è una risposta
 
-È un buon argomento, e resta un argomento. A chiudere la questione basterebbe qualcosa di ordinario: un dodecaedro in una tomba o in un santuario con l'uso ancora visibile, un'immagine o una sola riga di testo. La fossa di Norton Disney mostra perché conta scavare con cura. Per la maggior parte dei 130 il punto del ritrovamento è perduto, e con esso il miglior indizio che avremmo potuto avere.
+Certo: la forma, le date, la mappa nordoccidentale e il silenzio degli scrittori romani. Probabile, non provato: un significato rituale. È un buon argomento, e resta un argomento. Ciò che risolverebbe la questione è ordinario: un dodecaedro in una tomba o in un santuario con il suo uso ancora visibile, un'immagine, o una singola riga di testo. La fossa di Norton Disney mostra perché scavare con cura conta. Per la maggior parte dei 130, il luogo nel terreno è perduto, e con esso il miglior indizio che avremmo potuto avere.

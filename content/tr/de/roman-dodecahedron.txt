@@ -1,42 +1,50 @@
-# 6426b9069c
-T Wozu diente das römische Dodekaeder?
-D Mehr als hundert dieser hohlen, zwölfseitigen Bronzen wurden ausgegraben. Kein Römer hat je aufgeschrieben, was sie waren.
+# eca20734d4
+T Warum wurde das römische Dodekaeder hergestellt?
+D Niemand weiß es sicher. Eine heute vorgebrachte Idee ist, dass es ein religiöser oder ritueller Gegenstand war, wie die Gruppe nahelegt, die das Stück aus Norton Disney gefunden hat, doch kein römischer Text und kein römisches Bild erklärt diese hohlen, zwölfseitigen Bronzen.
 C Wir wissen, wozu das römische Dodekaeder diente | Kein antiker Text und kein Bild erwähnt es.
 C Das römische Dodekaeder war ein Strickwerkzeug für Handschuhe | Heute geht das. Diese Art zu stricken ist aber erst viel später bekannt.
 C Das römische Dodekaeder diente einem Ritual | Es ist eine Arbeitshypothese der Ausgräber, ohne direkten Beweis.
 F In der Quellenliste war Wikipedia als Bericht gekennzeichnet. Jetzt ist sie als Enzyklopädie gekennzeichnet.
 ===
-Es passt in eine Hand. Zwölf fünfeckige Flächen mit je einem runden Loch, eine kleine Kugel an jeder Ecke und nichts im Inneren. Rund 130 dieser Objekte sind bekannt, und kein einziger römischer Text erklärt sie [ca].
+Niemand weiß sicher, warum das römische Dodekaeder hergestellt wurde. Eine heute vorgebrachte Idee ist, dass es ein religiöser oder ritueller Gegenstand war, wie die Gruppe nahelegt, die das Stück aus Norton Disney gefunden hat, und das ist eine Arbeitstheorie und keine bewiesene Tatsache [ndg] [gl]. Kein römischer Text und kein römisches Bild erwähnt es, und Belege stützen keine der üblichen praktischen Erklärungen [aru] [npr]. Es passt in eine Hand: zwölf fünfseitige Flächen mit je einem runden Loch, ein kleiner Knopf an jeder Ecke und nichts im Inneren. Etwa 130 dieser Gegenstände sind bekannt [ca].
 
-## Was wir in der Hand haben
+## Was sicher ist
 
-Sie bestehen aus einer Kupferlegierung, sind hohl gegossen und meist mit Ringen und Punkten um die Löcher verziert. Die kleinsten messen etwa 4 Zentimeter, die größten etwa 11. Das leichteste wiegt 35 Gramm, das schwerste ein Kilogramm. Die Löcher eines Stücks sind meist verschieden groß. Buchstaben und Zahlen gibt es nicht [wiki].
+Sie bestehen aus einer Kupferlegierung, sind hohl gegossen und meist mit Ringen und Punkten um die Löcher verziert. Die kleinsten messen etwa 4 Zentimeter, die größten etwa 11. Das leichteste wiegt 35 Gramm, das schwerste ein Kilogramm. Die Löcher eines Stücks unterscheiden sich gewöhnlich in der Größe, von 0,6 bis 4 Zentimetern. Es gibt keine Buchstaben und keine Zahlen, und sie zeigen selten Abnutzungsspuren [wiki] [gl].
 
-Sie stammen aus dem zweiten bis vierten Jahrhundert. Die Karte ist so seltsam wie die Form. Sie kommen aus den nordwestlichen Provinzen, die meisten aus Gallien, andere aus Britannien, Deutschland und im Osten bis aus Ungarn. Aus Italien ist keines bekannt und auch keines aus dem römischen Afrika [ca] [wiki].
+Sie stammen aus der Zeit von etwa 200 n. Chr. bis ins späte vierte Jahrhundert. Die Karte ist so merkwürdig wie die Form, und sie ist einer der stärksten Hinweise, die wir haben [gl].
 
-## Der beste Fund der letzten Zeit
+## Wo sie gefunden wurden
 
-Im Juni 2023 ging in Norton Disney in der englischen Grafschaft Lincolnshire eine Grabung mit Freiwilligen aus der Gegend in ihre letzten Tage. Im letzten Schnitt hob ein freiwilliges Mitglied des Teams ein vollständiges Stück heraus. Es ist 8 Zentimeter hoch, wiegt 245 Gramm und gehört zu den größten, die in Großbritannien gefunden wurden [ca] [aru].
+Sie stammen fast nur aus den nordwestlichen Provinzen, aus Ländern keltischen Erbes. Etwa 70 Prozent kommen aus den gallischen und germanischen Provinzen, die meisten davon aus Gallien, und etwa 20 Prozent aus Britannien. Insgesamt stammen etwa 90 Prozent aus Ländern, die kurzzeitig zum Gallischen Reich der Jahre 260 bis 274 n. Chr. gehörten. Das östlichste stammt aus Brigetio in Ungarn, und eines aus Deonica in Serbien. Keines ist aus Italien, Spanien, dem römischen Afrika oder den östlichen Provinzen bekannt [gl]. Zu den modernen Ländern gehören Frankreich, Belgien, die Niederlande, Luxemburg, Deutschland, die Schweiz, Österreich, Ungarn und das Vereinigte Königreich [wiki].
 
-Es ist noch aus einem zweiten Grund wichtig. Das erste verzeichnete Exemplar tauchte 1739 in England auf, und danach waren sie bei Sammlern begehrt. Die meisten Stücke kamen also aus dem Boden, lange bevor jemand notierte, wo sie gelegen hatten [ca] [npr]. Dieses hier wurde an Ort und Stelle gefunden. Man hatte es zusammen mit römischer Keramik des vierten Jahrhunderts in eine alte Sandgrube gelegt [ndg]. Nach Angaben des Sekretariats der Gruppe zeigt es keinerlei Gebrauchsspuren [aru].
+Wo der Fundort aufgezeichnet wurde, kam mehr als die Hälfte aus Städten oder anderen Siedlungen, knapp ein Fünftel aus Militärlagern, etwa 8,5 Prozent von Orten mit plausiblen heiligen Bezügen, etwa 7 Prozent aus Gräbern oder Friedhöfen und kleinere Zahlen aus Brunnen, Abfallgruben, Münzhorten und Flüssen. Gräber von Männern wie von Frauen enthielten sie, was auf geschätzte Besitztümer schließen lässt. Weil die meisten von zivilen Orten stammen und weil Soldaten sich durch das Reich bewegten, diese Gegenstände aber nicht, lässt sich ein vorwiegend militärischer Zweck ausschließen [gl].
 
-## Fünfzig Theorien
+## Das beste aus jüngerer Zeit
 
-Mehr als fünfzig Erklärungen sind im Druck erschienen [wiki]. Die meisten stoßen auf dieselben wenigen Einwände.
+Im Juni 2023 ging eine gemeinschaftliche Grabung in Norton Disney in Lincolnshire, England, in ihre letzten Tage. Im letzten Graben hob ein Freiwilliger eines unversehrt heraus. Es ist 8 Zentimeter hoch, wiegt 245 Gramm und gehört zu den größten, die in Britannien gefunden wurden [ca] [aru].
 
-- **Ein Messwerkzeug:** Die Größen folgen keiner Norm, und nichts ist darauf markiert [ca].
-- **Ein Kerzenhalter oder ein Spielzeug:** Ton oder Holz hätten mit viel weniger Arbeit denselben Dienst getan [ca].
-- **Ein Werkzeug zum Stricken von Handschuhen:** Heute geht das, aber diese Art zu stricken wird zum ersten Mal 1535 erwähnt [wiki].
-- **Ein Probestück eines Handwerkers:** Der Guss ist schwierig, möglich wäre es also. Bewiesen ist es nicht [ca].
+Es ist aus einem zweiten Grund wichtig. Das erste aufgezeichnete Exemplar tauchte 1739 in England auf, und Sammler schätzten sie danach. So kamen die meisten Stücke aus der Erde, lange bevor jemand festhielt, wo sie gelegen hatten [ca] [npr]. Dieses wurde an Ort und Stelle gefunden. Es war in eine alte Sandgrube zusammen mit römischer Keramik des vierten Jahrhunderts gelegt worden [ndg]. Der Sekretär der Gruppe sagte, es zeige überhaupt keine Abnutzungsspuren [aru].
 
-Lorena Hitchens, die über diese Objekte promoviert, sagt, dass keiner der üblichen Vorschläge durch Belege gestützt wird [npr].
+## Die berühmten Hypothesen und was gegen jede spricht
+
+Mehr als fünfzig Erklärungen sind gedruckt [wiki]. Die meisten stoßen auf dieselben wenigen Einwände.
+
+- **Ein Mess- oder Entfernungsgerät:** Die Größen folgen keinem Standard, und nichts ist auf ihnen markiert. Die Idee der Entfernungsmessung wurde bereits 1970 in gedruckter Form verworfen [ca] [gl].
+- **Eine Lehre zur Prüfung von Münzen:** Mehrere wurden in Münzhorten gefunden, sie waren also wertvoll oder dienten vielleicht dazu zu prüfen, ob Münzen den richtigen Durchmesser hatten und nicht beschnitten waren. Doch auf ihnen sind keine Münzgrößen markiert, und ihre Löcher folgen keinem Standard [wiki].
+- **Ein Werkzeug zum Stricken von Handschuhen:** Heute geht das, aber die erste bekannte Erwähnung dieser Art des Strickens stammt aus dem Jahr 1535. Es erklärt auch nicht die kostspielige Bronze oder das ähnliche Ikosaeder, dem die zum Stricken nötigen Löcher fehlen [wiki].
+- **Ein Kerzenhalter, ein Spielzeug oder eine Waffe:** Ton oder Holz hätten die ersten beiden Aufgaben mit viel weniger Arbeit erfüllt, und die Gegenstände sind zu leicht, um eine wirksame Waffe zu sein [ca] [wiki].
+- **Ein Probestück eines Handwerkers:** Der Guss ist schwierig, das ist also möglich. Nichts beweist es [ca].
+- **Ein ritueller Gegenstand:** Das Können, die geringe Abnutzung, die heiligen Orte, Gräber und Flüsse und die besondere Bedeutung der zwölfseitigen Form passen alle. Doch es gibt noch immer keinen direkten Beweis [ndg] [gl].
+
+Lorena Hitchens, die die Gegenstände für ihre Doktorarbeit untersucht, sagt, Belege stützten keine der üblichen Vorschläge [npr].
 
 ## Die Idee, die übrig bleibt
 
-Die Gruppe aus Norton Disney arbeitet mit einem anderen Gedanken. In dem Objekt steckt so viel Können, und es zeigt so wenig Gebrauch, dass es zur Religion oder zu einem Ritual gehört haben könnte. Die Gruppe nennt das eine Arbeitshypothese und sagt, dass noch mehr Forschung nötig ist [ndg].
+Die Gruppe von Norton Disney arbeitet mit einem anderen Gedanken. So viel Können steckt in dem Gegenstand, und er zeigt so wenig Gebrauch, dass er zu Religion oder Ritual gehört haben könnte. Die Gruppe nennt dies eine Arbeitstheorie und sagt, sie brauche mehr Arbeit [ndg].
 
-2025 führten Michael Guggenberger und Stephen Leach die Idee in The Antiquaries Journal weiter. Für Platon und die Anhänger des Pythagoras hatte der zwölfflächige Körper einen besonderen Platz in der Ordnung der Welt. Römische Autoren berichteten, dass die Druiden Galliens sich zu Pythagoras hingezogen fühlten. Die beiden Autoren vermuten, dass die Objekte daher ihre Bedeutung haben. Sie sagen auch klar, dass keine Beschreibung aus jener Zeit erhalten ist [gl].
+2025 führten Michael Guggenberger und Stephen Leach die Idee in The Antiquaries Journal weiter. Für Platon und die Anhänger des Pythagoras hatte der zwölfseitige Körper einen besonderen Platz in der Ordnung der Welt. Römische Schriftsteller sagten, die Druiden Galliens seien von Pythagoras angezogen gewesen. Die beiden Autoren schlagen vor, dass die Gegenstände daher ihre Bedeutung erhielten. Sie sagen auch klar, dass keine Beschreibung aus jener Zeit erhalten ist [gl].
 
-## Warum „wir wissen es nicht“ eine Antwort ist
+## Warum „wir wissen es nicht" eine Antwort ist
 
-Es ist ein gutes Argument, und es bleibt ein Argument. Was die Frage entscheiden würde, ist etwas Gewöhnliches: ein Dodekaeder in einem Grab oder einem Heiligtum, dessen Gebrauch noch zu erkennen ist, ein Bild oder eine einzige Zeile Text. Die Grube in Norton Disney zeigt, warum sorgfältiges Graben zählt. Bei den meisten der 130 ist die Fundstelle verloren und mit ihr der beste Hinweis, den wir hätten haben können.
+Sicher: die Form, die Datierung, die nordwestliche Karte und das Schweigen der römischen Schriftsteller. Wahrscheinlich, nicht bewiesen: eine rituelle Bedeutung. Es ist ein gutes Argument, und es bleibt ein Argument. Was die Sache klären würde, ist gewöhnlich: ein Dodekaeder in einem Grab oder einem Heiligtum, dessen Verwendung noch sichtbar ist, ein Bild oder eine einzige Zeile Text. Die Grube in Norton Disney zeigt, warum sorgfältiges Graben zählt. Bei den meisten der 130 ist der Ort in der Erde verloren, und mit ihm der beste Hinweis, den wir hätten haben können.

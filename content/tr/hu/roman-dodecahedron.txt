@@ -1,42 +1,50 @@
-# 6426b9069c
-T Mire való volt a római dodekaéder?
-D Több mint száz ilyen üreges, tizenkét lapú bronztárgy került elő a földből. Egyetlen római sem írta le, mi volt az.
+# eca20734d4
+T Miért készült a római dodekaéder?
+D Senki sem tudja biztosan. Egy ma felvetett elképzelés szerint vallási vagy szertartási tárgy volt, ahogyan a Norton Disney-i darabot megtaláló csoport javasolja, de egyetlen római szöveg vagy kép sem magyarázza meg ezeket az üreges, tizenkét lapú bronztárgyakat.
 C Tudjuk, mire való volt a római dodekaéder | Egyetlen ókori szöveg vagy kép sem említi.
 C A római dodekaéder kesztyűkötő eszköz volt | Ma meg lehet csinálni. Ezt a fajta kötést azonban csak jóval később ismerjük.
 C A római dodekaédert szertartáshoz használták | Az ásatók munkahipotézise, közvetlen bizonyíték nélkül.
 F A források listáján a Wikipédia tudósításként szerepelt. Most enciklopédiaként szerepel.
 ===
-Elfér egy kézben. Tizenkét ötszögű lap, mindegyiken egy kerek lyuk, minden csúcson egy kis gömb, belül pedig semmi. Mintegy 130 ilyen tárgyat ismerünk, és egyetlen római szöveg sem magyarázza meg őket [ca].
+Senki sem tudja biztosan, miért készült a római dodekaéder. Egy ma felvetett elképzelés szerint vallási vagy szertartási tárgy volt, ahogyan a Norton Disney-i darabot megtaláló csoport javasolja, és ez munkahipotézis, nem bizonyított tény [ndg] [gl]. Egyetlen római szöveg és egyetlen római kép sem említi, és a bizonyítékok egyetlen szokásos gyakorlati magyarázatot sem támasztanak alá [aru] [npr]. Elfér egy kézben: tizenkét ötszögű lap, mindegyiken egy kerek lyuk, minden csúcson egy kis gömb, belül pedig semmi. Mintegy 130 ilyen tárgyat ismerünk [ca].
 
-## Ami a kezünkben van
+## Ami biztos
 
-Rézötvözetből készültek, üregesre öntötték őket, és a legtöbbet körök és pontok díszítik a lyukak körül. A legkisebbek nagyjából 4 centiméteresek, a legnagyobbak körülbelül 11. A legkönnyebb 35 grammot nyom, a legnehezebb egy kilogrammot. Egy-egy darabon a lyukak mérete általában eltérő. Se betű, se szám nincs rajtuk [wiki].
+Rézötvözetből készültek, üregesre öntötték őket, és a legtöbbet körök és pontok díszítik a lyukak körül. A legkisebbek nagyjából 4 centiméteresek, a legnagyobbak körülbelül 11. A legkönnyebb 35 grammot nyom, a legnehezebb egy kilogrammot. Egy-egy darabon a lyukak mérete általában eltérő, 0,6 és 4 centiméter között van. Se betű, se szám nincs rajtuk, és ritkán mutatnak kopásnyomot [wiki] [gl].
 
-A második és a negyedik század közötti időből valók. A térkép éppolyan különös, mint a forma. Az északnyugati provinciákból kerültek elő, a legtöbb Galliából, de Britanniából, Németországból és keleten egészen Magyarországig is. Itáliából egyet sem ismerünk, és a római Afrikából sem [ca] [wiki].
+Kr. u. 200 körül és a negyedik század vége között készültek. A térkép éppolyan különös, mint a forma, és az egyik legerősebb nyom, amellyel rendelkezünk [gl].
+
+## Hol találták őket
+
+Szinte kizárólag az északnyugati provinciákból, kelta örökségű földekről származnak. Mintegy 70 százalékuk a galliai és germániai provinciákból való, többségük Galliából, mintegy 20 százalékuk pedig Britanniából. Összesen mintegy 90 százalékuk olyan földekről származik, amelyek Kr. u. 260 és 274 között rövid ideig a Gall Birodalomhoz tartoztak. A legkeletibb a magyarországi Brigetióból, egy pedig a szerbiai Deonicából való. Itáliából, Hispániából, a római Afrikából vagy a keleti provinciákból egyet sem ismerünk [gl]. A mai országok közé tartozik Franciaország, Belgium, Hollandia, Luxemburg, Németország, Svájc, Ausztria, Magyarország és az Egyesült Királyság [wiki].
+
+Ahol a lelőhelyet feljegyezték, több mint felük városokból vagy más településekről, valamivel kevesebb mint egyötödük katonai táborokból, mintegy 8,5 százalékuk hihetően szent kötődésű helyekről, mintegy 7 százalékuk sírokból vagy temetőkből, kisebb számban pedig kutakból, hulladékgödrökből, éremkincsekből és folyókból került elő. Férfiak és nők sírjai egyaránt tartalmazták őket, ami értékes tulajdonra utal. Mivel többségük polgári helyekről származik, és mivel a katonák mozogtak a birodalomban, ezek a tárgyak viszont nem, a főként katonai cél kizárható [gl].
 
 ## Az utóbbi idők legjobbja
 
 2023 júniusában az angliai Lincolnshire-ben, Norton Disneyben egy helyi önkéntesekkel végzett ásatás az utolsó napjainál tartott. Az utolsó árokban egy önkéntes egy teljesen ép darabot emelt ki. 8 centiméter magas, 245 grammot nyom, és a Nagy-Britanniában talált legnagyobbak közé tartozik [ca] [aru].
 
-Más okból is fontos. Az első feljegyzett példány 1739-ben bukkant fel Angliában, és attól fogva a gyűjtők keresték őket. A legtöbb darab tehát jóval azelőtt került ki a földből, hogy bárki feljegyezte volna, hol feküdt [ca] [npr]. Ezt a helyén találták meg. Egy régi homokbányagödörbe tették, negyedik századi római kerámiával együtt [ndg]. A csoport titkára szerint semmiféle kopásnyom nem látszik rajta [aru].
+Egy második okból is fontos. Az első feljegyzett példány 1739-ben került elő Angliában, és a gyűjtők ezután nagyra értékelték őket. Így a legtöbb darab jóval azelőtt került ki a földből, hogy bárki feljegyezte volna, hol feküdt [ca] [npr]. Ezt a darabot az eredeti helyén találták. Egy régi homokbánya gödrébe helyezték negyedik századi római kerámiával együtt [ndg]. A csoport titkára azt mondta, egyáltalán nem mutat kopásnyomot [aru].
 
-## Ötven elmélet
+## A híres hipotézisek, és ami mindegyik ellen szól
 
-Több mint ötven magyarázat jelent meg nyomtatásban [wiki]. A legtöbbjük ugyanabba a néhány ellenvetésbe ütközik.
+Több mint ötven magyarázat jelent meg nyomtatásban [wiki]. Többségük ugyanazzal a néhány ellenvetéssel találkozik.
 
-- **Mérőeszköz:** a méretek semmilyen szabványt nem követnek, és semmi sincs rájuk jelölve [ca].
-- **Gyertyatartó vagy játék:** agyagból vagy fából sokkal kevesebb munkával is megtette volna [ca].
-- **Kesztyűkötő eszköz:** ma lehet vele kötni, de ennek a kötésfajtának az első ismert említése 1535-ből való [wiki].
-- **Mesterremek:** az öntés nehéz, tehát lehetséges. Semmi sem bizonyítja [ca].
+- **Mérő- vagy távolságmérő eszköz:** a méretek nem követnek szabványt, és semmi nincs rajtuk megjelölve. A távolságmérés gondolatát már 1970-ben elvetették nyomtatásban [ca] [gl].
+- **Érmék ellenőrzésére szolgáló mérce:** többet éremkincsekben találtak, tehát értékesek voltak, vagy talán annak ellenőrzésére használták őket, hogy az érmék átmérője megfelelő-e és nem nyírták-e le őket. De nincs rajtuk érmeméret megjelölve, és a lyukaik sem követnek szabványt [wiki].
+- **Kesztyűkötő eszköz:** ma meg lehet csinálni, de az ilyen kötés első ismert említése 1535-ből való. Azt sem magyarázza meg, miért drága bronzból készült, vagy a hasonló ikozaédert, amelyen nincsenek meg a kötéshez szükséges lyukak [wiki].
+- **Gyertyatartó, játék vagy fegyver:** az első két feladatot agyagból vagy fából sokkal kevesebb munkával el lehetett volna végezni, a tárgyak pedig túl könnyűek ahhoz, hogy hatékony fegyverek legyenek [ca] [wiki].
+- **Mesterember vizsgadarabja:** az öntés nehéz, tehát ez lehetséges. Semmi sem bizonyítja [ca].
+- **Szertartási tárgy:** a mesterségbeli tudás, a kevés kopás, a szent helyek, sírok és folyók, valamint a tizenkét lapú forma különleges jelentése mind illik. Közvetlen bizonyíték azonban továbbra sincs [ndg] [gl].
 
-Lorena Hitchens, aki a doktori munkájához vizsgálja ezeket a tárgyakat, azt mondja, hogy a szokásos javaslatok egyikét sem támasztják alá bizonyítékok [npr].
+Lorena Hitchens, aki doktori munkájához tanulmányozza a tárgyakat, azt mondja, a bizonyítékok egyetlen szokásos javaslatot sem támasztanak alá [npr].
 
-## A gondolat, amely megmarad
+## A megmaradó gondolat
 
-A Norton Disney-i csoport más gondolattal dolgozik. Olyan sok ügyesség van a tárgyban, és olyan kevés használat látszik rajta, hogy talán a valláshoz vagy a szertartáshoz tartozott. A csoport ezt munkahipotézisnek nevezi, és azt mondja, hogy további kutatásra van szükség [ndg].
+A Norton Disney-i csoport egy másik gondolattal dolgozik. Annyi mesterségbeli tudás került a tárgyba, és olyan kevés használat látszik rajta, hogy a valláshoz vagy a szertartáshoz tartozhatott. A csoport ezt munkahipotézisnek nevezi, és azt mondja, további munkára van szükség [ndg].
 
-2025-ben Michael Guggenberger és Stephen Leach a The Antiquaries Journalban vitte tovább a gondolatot. Platón és Püthagorasz követői számára a tizenkét lapú testnek különleges helye volt a világ rendjében. Római szerzők azt írták, hogy Gallia druidái vonzódtak Püthagoraszhoz. A két szerző szerint a tárgyak innen kaphatták a jelentésüket. Azt is világosan kimondják, hogy abból a korból egyetlen leírás sem maradt fenn [gl].
+2025-ben Michael Guggenberger és Stephen Leach továbbvitte a gondolatot a The Antiquaries Journalban. Platón és Püthagorasz követői számára a tizenkét lapú test különleges helyet foglalt el a világ rendjében. Római írók azt mondták, Gallia druidáit vonzotta Püthagorasz. A két szerző azt javasolja, hogy innen kapták jelentésüket a tárgyak. Azt is világosan kimondják, hogy az időszakból nem maradt fenn leírás [gl].
 
 ## Miért válasz az, hogy „nem tudjuk”
 
-Jó érv, de továbbra is csak érv. A kérdést valami egészen hétköznapi dolog döntené el: egy dodekaéder egy sírban vagy szentélyben, amelyen még látszik, mire használták, egy kép vagy egyetlen sor szöveg. A Norton Disney-i gödör megmutatja, miért számít a gondos ásatás. A 130 darab többségénél elveszett a lelőhely pontos helye, és vele a legjobb nyom, amely a kezünkben lehetett volna.
+Biztos: a forma, a dátumok, az északnyugati térkép és a római írók hallgatása. Valószínű, de nem bizonyított: a szertartási jelentés. Jó érv, és még mindig érv. Ami eldöntené a kérdést, az hétköznapi: egy dodekaéder egy sírban vagy szentélyben, még látható használattal, egy kép, vagy egyetlen sor szöveg. A Norton Disney-i gödör megmutatja, miért számít a gondos ásatás. A 130 darab többségénél elveszett a földben elfoglalt hely, és vele a legjobb nyom, amelyet kaphattunk volna.

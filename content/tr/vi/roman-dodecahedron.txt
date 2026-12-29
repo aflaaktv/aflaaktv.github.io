@@ -1,33 +1,41 @@
-# 6426b9069c
-T Khối mười hai mặt La Mã dùng để làm gì?
-D Hơn một trăm món đồ đồng rỗng, mười hai mặt như thế này đã được đào lên. Không một người La Mã nào từng viết lại chúng là gì.
+# eca20734d4
+T Vì sao khối mười hai mặt La Mã được chế tạo?
+D Không ai biết chắc. Một ý tưởng được đưa ra ngày nay là một vật tôn giáo hoặc nghi lễ, như nhóm tìm thấy món đồ ở Norton Disney gợi ý, nhưng không văn bản và không hình vẽ La Mã nào giải thích những món đồ đồng rỗng mười hai mặt này.
 C Chúng ta biết khối mười hai mặt La Mã dùng để làm gì | Không văn bản hay hình vẽ cổ nào nhắc đến nó.
 C Khối mười hai mặt La Mã là dụng cụ đan găng tay | Ngày nay làm được. Nhưng kiểu đan đó mãi về sau mới được biết đến.
 C Khối mười hai mặt La Mã được dùng trong nghi lễ | Đây là giả thuyết làm việc của nhóm khai quật, chưa có bằng chứng trực tiếp.
 F Trong danh sách nguồn, Wikipedia từng được ghi là bài báo. Nay đã được ghi là bách khoa toàn thư.
 ===
-Nó nằm gọn trong một bàn tay. Mười hai mặt ngũ giác, mỗi mặt có một lỗ tròn, một viên bi nhỏ ở mỗi góc, và bên trong không có gì. Người ta biết khoảng 130 món như vậy, và không một văn bản La Mã nào giải thích chúng [ca].
+Không ai biết chắc vì sao khối mười hai mặt La Mã được chế tạo. Một ý tưởng được đưa ra ngày nay là nó là một vật tôn giáo hoặc nghi lễ, như nhóm tìm thấy món đồ ở Norton Disney gợi ý, và đó là giả thuyết làm việc, không phải sự thật đã được chứng minh [ndg] [gl]. Không văn bản La Mã và không hình vẽ La Mã nào nhắc đến nó, và bằng chứng không ủng hộ cách giải thích thực dụng quen thuộc nào [aru] [npr]. Nó nằm gọn trong một bàn tay: mười hai mặt ngũ giác, mỗi mặt có một lỗ tròn, một viên bi nhỏ ở mỗi góc, và bên trong không có gì. Người ta biết khoảng 130 món như vậy [ca].
 
-## Những gì ta có trong tay
+## Điều chắc chắn
 
-Chúng làm bằng hợp kim đồng, đúc rỗng, và phần lớn được trang trí bằng những vòng tròn và chấm quanh các lỗ. Món nhỏ nhất rộng khoảng 4 xentimét, món lớn nhất khoảng 11. Món nhẹ nhất nặng 35 gam, món nặng nhất một kilôgam. Các lỗ trên cùng một món thường khác cỡ nhau. Không có chữ, cũng không có số [wiki].
+Chúng làm bằng hợp kim đồng, đúc rỗng, và phần lớn được trang trí bằng những vòng tròn và chấm quanh các lỗ. Món nhỏ nhất rộng khoảng 4 xentimét, món lớn nhất khoảng 11. Món nhẹ nhất nặng 35 gam, món nặng nhất một kilôgam. Các lỗ trên cùng một món thường khác cỡ nhau, từ 0,6 đến 4 xentimét. Không có chữ, cũng không có số, và chúng hiếm khi có dấu mòn [wiki] [gl].
 
-Chúng có niên đại từ thế kỷ thứ hai đến thế kỷ thứ tư. Bản đồ cũng lạ như hình dáng. Chúng đến từ các tỉnh tây bắc, phần lớn từ xứ Gaul, và cả từ Anh, Đức, xa về phía đông tới Hungary. Không có món nào được biết đến từ Ý, và cũng không có món nào từ châu Phi thuộc La Mã [ca] [wiki].
+Chúng có niên đại từ khoảng năm 200 sau Công nguyên đến cuối thế kỷ thứ tư. Bản đồ cũng lạ như hình dáng, và đó là một trong những manh mối mạnh nhất ta có [gl].
+
+## Chúng được tìm thấy ở đâu
+
+Chúng gần như chỉ đến từ các tỉnh tây bắc, ở những vùng đất có di sản Celt. Khoảng 70 phần trăm đến từ các tỉnh Gaul và German, phần lớn từ xứ Gaul, và khoảng 20 phần trăm từ Anh. Tổng cộng, khoảng 90 phần trăm đến từ những vùng đất từng thuộc Đế quốc Gaul trong thời gian ngắn từ năm 260 đến 274 sau Công nguyên. Món ở cực đông nhất đến từ Brigetio ở Hungary, và một món từ Deonica ở Serbia. Không có món nào được biết đến từ Ý, Tây Ban Nha, châu Phi thuộc La Mã hay các tỉnh phía đông [gl]. Các nước ngày nay gồm Pháp, Bỉ, Hà Lan, Luxembourg, Đức, Thụy Sĩ, Áo, Hungary và Vương quốc Anh [wiki].
+
+Ở nơi địa điểm tìm thấy được ghi lại, hơn một nửa đến từ các thành phố hoặc khu định cư khác, ít hơn một phần năm một chút từ các trại lính, khoảng 8,5 phần trăm từ những nơi có mối liên hệ thiêng liêng hợp lý, khoảng 7 phần trăm từ mộ hoặc nghĩa trang, và số lượng nhỏ hơn từ giếng, hố rác, kho tiền xu và sông. Mộ của cả đàn ông lẫn phụ nữ đều chứa chúng, điều cho thấy đó là tài sản quý giá. Vì phần lớn đến từ nơi dân sự, và vì binh lính di chuyển khắp đế quốc trong khi những món đồ này thì không, có thể loại trừ mục đích chủ yếu là quân sự [gl].
 
 ## Món đẹp nhất gần đây
 
 Tháng 6 năm 2023, một cuộc khai quật có người dân tham gia ở Norton Disney, vùng Lincolnshire, Anh, đang vào những ngày cuối. Ở hố đào cuối cùng, một tình nguyện viên nhấc lên một món còn nguyên vẹn. Nó cao 8 xentimét, nặng 245 gam và là một trong những món lớn nhất từng tìm thấy ở Anh [ca] [aru].
 
-Nó quan trọng vì một lý do nữa. Món đầu tiên được ghi nhận xuất hiện ở Anh năm 1739, và từ đó giới sưu tầm rất quý chúng. Vì thế phần lớn các món đã ra khỏi lòng đất từ lâu trước khi có ai ghi lại chúng nằm ở đâu [ca] [npr]. Món này được tìm thấy đúng chỗ. Nó được đặt trong một hố lấy cát cũ cùng với đồ gốm La Mã thế kỷ thứ tư [ndg]. Thư ký của nhóm nói rằng nó không hề có dấu mòn nào [aru].
+Nó quan trọng vì một lý do thứ hai. Món đầu tiên được ghi nhận xuất hiện ở Anh năm 1739, và từ đó giới sưu tầm rất quý chúng. Vì thế phần lớn các món đã ra khỏi lòng đất từ lâu trước khi có ai ghi lại chúng nằm ở đâu [ca] [npr]. Món này được tìm thấy đúng chỗ. Nó được đặt trong một hố lấy cát cũ cùng với đồ gốm La Mã thế kỷ thứ tư [ndg]. Thư ký của nhóm nói rằng nó không hề có dấu mòn nào [aru].
 
-## Năm mươi giả thuyết
+## Những giả thuyết nổi tiếng, và điều chống lại từng giả thuyết
 
 Hơn năm mươi cách giải thích đã được in ra [wiki]. Phần lớn vấp phải cùng một vài phản bác.
 
-- **Dụng cụ đo:** kích thước không theo chuẩn nào, và không có gì được khắc dấu trên đó [ca].
-- **Chân nến hay đồ chơi:** đất sét hoặc gỗ cũng làm được mà tốn ít công hơn nhiều [ca].
-- **Dụng cụ đan găng tay:** ngày nay làm được, nhưng lần đầu kiểu đan đó được nhắc đến, theo những gì đã biết, là năm 1535 [wiki].
+- **Dụng cụ đo lường hoặc đo khoảng cách:** kích thước không theo chuẩn nào, và không có gì được khắc dấu trên đó. Ý tưởng đo khoảng cách đã bị bác bỏ trên ấn phẩm từ năm 1970 [ca] [gl].
+- **Dụng cụ kiểm tra tiền xu:** vài món được tìm thấy trong kho tiền xu, nên chúng quý giá, hoặc có thể dùng để kiểm tra tiền xu có đường kính đúng và không bị cắt xén. Nhưng không có cỡ tiền xu nào được khắc dấu trên đó, và các lỗ của chúng không theo chuẩn nào [wiki].
+- **Dụng cụ đan găng tay:** ngày nay làm được, nhưng lần đầu kiểu đan đó được nhắc đến, theo những gì đã biết, là năm 1535. Nó cũng không giải thích được đồ đồng đắt tiền, hay khối hai mươi mặt tương tự thiếu những lỗ mà việc đan cần [wiki].
+- **Chân nến, đồ chơi hay vũ khí:** đất sét hoặc gỗ cũng làm được hai việc đầu mà tốn ít công hơn nhiều, và các món đồ quá nhẹ để làm vũ khí hiệu quả [ca] [wiki].
 - **Món thử tay nghề của thợ:** đúc rất khó, nên có thể là vậy. Không có gì chứng minh điều đó [ca].
+- **Vật nghi lễ:** tay nghề, dấu mòn ít, những nơi thiêng liêng, mộ và sông, cùng ý nghĩa đặc biệt của hình mười hai mặt đều khớp. Nhưng vẫn chưa có bằng chứng trực tiếp [ndg] [gl].
 
 Lorena Hitchens, người nghiên cứu những món đồ này cho luận án tiến sĩ, nói rằng bằng chứng không ủng hộ đề xuất quen thuộc nào [npr].
 
@@ -39,4 +47,4 @@ Năm 2025, Michael Guggenberger và Stephen Leach đưa ý tưởng này đi xa 
 
 ## Vì sao “chúng ta không biết” là một câu trả lời
 
-Đó là một lập luận hay, và vẫn chỉ là lập luận. Điều có thể giải quyết vấn đề lại rất bình thường: một khối mười hai mặt trong ngôi mộ hay đền thờ mà cách dùng vẫn còn nhìn ra được, một bức hình, hoặc chỉ một dòng chữ. Cái hố ở Norton Disney cho thấy vì sao đào cẩn thận là quan trọng. Với phần lớn trong 130 món, vị trí trong lòng đất đã mất, và cùng với nó là manh mối tốt nhất mà ta có thể đã có.
+Chắc chắn: hình dáng, niên đại, bản đồ tây bắc và sự im lặng của các tác giả La Mã. Có khả năng, chưa được chứng minh: ý nghĩa nghi lễ. Đó là một lập luận hay, và vẫn chỉ là lập luận. Điều có thể giải quyết vấn đề lại rất bình thường: một khối mười hai mặt trong ngôi mộ hay đền thờ mà cách dùng vẫn còn nhìn ra được, một bức hình, hoặc chỉ một dòng chữ. Cái hố ở Norton Disney cho thấy vì sao đào cẩn thận là quan trọng. Với phần lớn trong 130 món, vị trí trong lòng đất đã mất, và cùng với nó là manh mối tốt nhất mà ta có thể đã có.

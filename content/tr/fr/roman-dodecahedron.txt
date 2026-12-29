@@ -1,42 +1,50 @@
-# 6426b9069c
-T À quoi servait le dodécaèdre romain ?
-D Plus d'une centaine de ces bronzes creux à douze faces ont été déterrés. Aucun Romain n'a jamais écrit ce que c'était.
+# eca20734d4
+T Pourquoi le dodécaèdre romain a-t-il été fabriqué ?
+D Personne ne le sait avec certitude. Une idée avancée aujourd'hui est qu'il s'agissait d'un objet religieux ou rituel, comme le suggère le groupe qui a trouvé la pièce de Norton Disney, mais aucun texte ni aucune image romaine n'explique ces bronzes creux à douze faces.
 C Nous savons à quoi servait le dodécaèdre romain | Aucun texte ni aucune image antique n'en parle.
 C Le dodécaèdre romain était un outil à tricoter des gants | On peut le faire aujourd'hui. Mais ce type de tricot n'est connu que bien plus tard.
 C Le dodécaèdre romain avait un usage rituel | C'est une hypothèse de travail des fouilleurs, sans preuve directe.
 F Dans la liste des sources, Wikipédia était présentée comme un reportage. Elle est désormais présentée comme une encyclopédie.
 ===
-Il tient dans une main. Douze faces à cinq côtés, chacune percée d'un trou rond, une petite boule à chaque sommet et rien à l'intérieur. On en connaît environ 130, et pas un seul texte romain ne les explique [ca].
+Personne ne sait avec certitude pourquoi le dodécaèdre romain a été fabriqué. Une idée avancée aujourd'hui est qu'il s'agissait d'un objet religieux ou rituel, comme le suggère le groupe qui a trouvé la pièce de Norton Disney, et c'est une hypothèse de travail, non un fait établi [ndg] [gl]. Aucun texte romain et aucune image romaine ne le mentionne, et les preuves ne confirment aucune des explications pratiques habituelles [aru] [npr]. Il tient dans une main : douze faces à cinq côtés, chacune percée d'un trou rond, un petit bouton à chaque sommet, et rien à l'intérieur. On connaît environ 130 de ces objets [ca].
 
-## Ce que nous avons en main
+## Ce qui est certain
 
-Ils sont en alliage de cuivre, coulés creux, et la plupart portent des cercles et des points autour des trous. Les plus petits mesurent environ 4 centimètres, les plus grands environ 11. Le plus léger pèse 35 grammes, le plus lourd un kilogramme. Les trous d'une même pièce sont en général de tailles différentes. Il n'y a ni lettres ni chiffres [wiki].
+Ils sont en alliage de cuivre, coulés creux, et la plupart sont décorés d'anneaux et de points autour des trous. Les plus petits mesurent environ 4 centimètres de diamètre et les plus grands environ 11. Le plus léger pèse 35 grammes, le plus lourd un kilogramme. Les trous d'une même pièce sont en général de tailles différentes, de 0,6 à 4 centimètres. Il n'y a ni lettres ni chiffres, et ils montrent rarement des traces d'usure [wiki] [gl].
 
-Ils datent du deuxième au quatrième siècle. La carte est aussi étrange que la forme. Ils viennent des provinces du nord-ouest, la plupart de Gaule, mais aussi de Bretagne romaine, d'Allemagne et, vers l'est, jusqu'en Hongrie. Aucun n'est connu en Italie, ni en Afrique romaine [ca] [wiki].
+Ils datent d'environ 200 apr. J.-C. à la fin du IVe siècle. La carte est aussi étrange que la forme, et c'est l'un des indices les plus forts dont nous disposons [gl].
 
-## Le plus beau des dernières années
+## Où ils ont été trouvés
 
-En juin 2023, une fouille ouverte aux habitants à Norton Disney, dans le Lincolnshire, en Angleterre, touchait à sa fin. Dans la dernière tranchée, une personne bénévole en a sorti un entier. Il mesure 8 centimètres de haut, pèse 245 grammes et compte parmi les plus grands trouvés en Grande-Bretagne [ca] [aru].
+Ils proviennent presque uniquement des provinces du nord-ouest, dans des terres d'héritage celtique. Environ 70 % viennent des provinces gauloises et germaniques, la plupart de Gaule, et environ 20 % de Bretagne. Au total, environ 90 % viennent de terres qui ont brièvement appartenu à l'Empire gaulois, de 260 à 274 apr. J.-C. Le plus oriental vient de Brigetio, en Hongrie, et l'un vient de Deonica, en Serbie. On n'en connaît aucun d'Italie, d'Espagne, d'Afrique romaine ou des provinces orientales [gl]. Les pays actuels comprennent la France, la Belgique, les Pays-Bas, le Luxembourg, l'Allemagne, la Suisse, l'Autriche, la Hongrie et le Royaume-Uni [wiki].
 
-Il compte pour une autre raison. Le premier exemplaire enregistré est apparu en Angleterre en 1739, et les collectionneurs les ont ensuite recherchés. La plupart des pièces sont donc sorties de terre bien avant que quelqu'un ne note où elles se trouvaient [ca] [npr]. Celle-ci a été trouvée en place. On l'avait déposée dans une ancienne fosse d'extraction de sable, avec de la céramique romaine du quatrième siècle [ndg]. Selon le secrétariat du groupe, elle ne montre aucune trace d'usure [aru].
+Lorsque le lieu de découverte a été noté, plus de la moitié provenaient de villes ou d'autres habitats, un peu moins d'un cinquième de camps militaires, environ 8,5 % de lieux présentant des liens sacrés plausibles, environ 7 % de tombes ou de cimetières, et un nombre moindre de puits, de fosses à déchets, de trésors de monnaies et de rivières. Des tombes d'hommes comme de femmes en contenaient, ce qui suggère des biens de valeur. Comme la plupart proviennent de lieux civils, et que les soldats se déplaçaient dans tout l'empire alors que ces objets ne le faisaient pas, un usage principalement militaire peut être écarté [gl].
 
-## Cinquante théories
+## Le meilleur exemple récent
 
-Plus de cinquante explications ont été publiées [wiki]. La plupart se heurtent aux mêmes objections.
+En juin 2023, une fouille communautaire à Norton Disney, dans le Lincolnshire, en Angleterre, en était à ses derniers jours. Dans la dernière tranchée, un bénévole en a sorti un entier. Il mesure 8 centimètres de haut, pèse 245 grammes et compte parmi les plus grands trouvés en Grande-Bretagne [ca] [aru].
 
-- **Un instrument de mesure :** les tailles ne suivent aucune norme, et rien n'est gravé dessus [ca].
-- **Un bougeoir ou un jouet :** l'argile ou le bois auraient fait l'affaire avec bien moins de travail [ca].
-- **Un outil pour tricoter des gants :** on peut le faire aujourd'hui, mais la première mention connue de ce tricot date de 1535 [wiki].
-- **La pièce d'essai d'un artisan :** la fonte est difficile, c'est donc possible. Rien ne le prouve [ca].
+Il compte pour une seconde raison. Le premier exemplaire connu est apparu en Angleterre en 1739, et les collectionneurs les ont recherchés ensuite. La plupart des pièces sont donc sorties de terre bien avant que quiconque note où elles se trouvaient [ca] [npr]. Celui-ci a été trouvé en place. Il avait été déposé dans une ancienne fosse de carrière de sable, avec de la céramique romaine du IVe siècle [ndg]. La personne chargée du secrétariat du groupe a dit qu'il ne montre aucune trace d'usure [aru].
 
-Lorena Hitchens, qui étudie ces objets pour son doctorat, dit que les indices ne soutiennent aucune des propositions habituelles [npr].
+## Les hypothèses célèbres, et ce qui plaide contre chacune
+
+Plus de cinquante explications ont été publiées [wiki]. La plupart se heurtent aux mêmes quelques objections.
+
+- **Un outil de mesure ou de distance :** les tailles ne suivent aucune norme et rien n'est marqué dessus. L'idée de la mesure des distances avait déjà été rejetée dans une publication en 1970 [ca] [gl].
+- **Un calibre pour vérifier les monnaies :** plusieurs ont été trouvés dans des trésors de monnaies ; ils avaient donc de la valeur, ou servaient peut-être à vérifier que les monnaies avaient le bon diamètre et n'avaient pas été rognées. Mais aucune taille de monnaie n'y est marquée, et leurs trous ne suivent aucune norme [wiki].
+- **Un outil pour tricoter des gants :** on peut le faire aujourd'hui, mais la première mention connue de ce type de tricot date de 1535. Cela n'explique pas non plus le bronze coûteux, ni l'icosaèdre similaire, dépourvu des trous nécessaires au tricot [wiki].
+- **Un bougeoir, un jouet ou une arme :** l'argile ou le bois auraient rempli les deux premières fonctions avec beaucoup moins de travail, et les objets sont trop légers pour constituer une arme efficace [ca] [wiki].
+- **Une pièce d'épreuve d'artisan :** la coulée est difficile, c'est donc possible. Rien ne le prouve [ca].
+- **Un objet rituel :** le savoir-faire, la faible usure, les lieux sacrés, les tombes et les rivières, ainsi que la signification particulière de la forme à douze faces, tout concorde. Mais il n'y a toujours aucune preuve directe [ndg] [gl].
+
+Lorena Hitchens, qui étudie ces objets pour son doctorat, dit que les preuves ne confirment aucune des propositions habituelles [npr].
 
 ## L'idée qui reste
 
-Le groupe de Norton Disney travaille avec une autre pensée. L'objet a demandé tant de savoir-faire et montre si peu d'usage qu'il relevait peut-être de la religion ou du rituel. Le groupe parle d'une hypothèse de travail et dit qu'il faut encore des recherches [ndg].
+Le groupe de Norton Disney travaille avec une autre idée. Tant de savoir-faire est entré dans l'objet, et il montre si peu d'usage, qu'il a pu relever de la religion ou du rituel. Le groupe appelle cela une hypothèse de travail et dit qu'elle demande davantage de travail [ndg].
 
-En 2025, Michael Guggenberger et Stephen Leach ont poussé l'idée plus loin dans The Antiquaries Journal. Pour Platon et les disciples de Pythagore, le solide à douze faces avait une place à part dans l'ordre du monde. Des auteurs romains disaient que les druides de Gaule étaient attirés par Pythagore. Les deux auteurs suggèrent que les objets tirent de là leur sens. Ils disent aussi clairement qu'aucune description de l'époque ne subsiste [gl].
+En 2025, Michael Guggenberger et Stephen Leach ont poussé l'idée plus loin dans The Antiquaries Journal. Pour Platon et les disciples de Pythagore, le corps à douze faces occupait une place particulière dans l'ordre du monde. Des auteurs romains disaient que les druides de Gaule étaient attirés par Pythagore. Les deux auteurs suggèrent que c'est de là que ces objets tiraient leur signification. Ils disent aussi clairement qu'aucune description de l'époque ne subsiste [gl].
 
 ## Pourquoi « nous ne savons pas » est une réponse
 
-C'est un bon argument, et cela reste un argument. Ce qui trancherait la question est banal : un dodécaèdre dans une tombe ou un sanctuaire, dont l'usage se verrait encore, une image, ou une seule ligne de texte. La fosse de Norton Disney montre pourquoi fouiller avec soin est important. Pour la plupart des 130, l'emplacement dans le sol est perdu, et avec lui le meilleur indice que nous aurions pu avoir.
+Certain : la forme, les dates, la carte du nord-ouest et le silence des auteurs romains. Probable, non prouvé : une signification rituelle. C'est un bon argument, et cela reste un argument. Ce qui trancherait la question est ordinaire : un dodécaèdre dans une tombe ou un sanctuaire avec son usage encore visible, une image, ou une seule ligne de texte. La fosse de Norton Disney montre pourquoi des fouilles soigneuses comptent. Pour la plupart des 130, le lieu dans le sol est perdu, et avec lui le meilleur indice que nous aurions pu avoir.

@@ -1,33 +1,41 @@
-# 6426b9069c
-T Čemu je služio rimski dodekaedar?
-D Iz zemlje je iskopano više od stotinu tih šupljih, dvanaestostranih bronci. Nijedan Rimljanin nije zapisao što su bile.
+# eca20734d4
+T Zašto je izrađen rimski dodekaedar?
+D Nitko ne zna sigurno. Jedna ideja koja se danas iznosi jest vjerski ili obredni predmet, kako predlaže skupina koja je pronašla primjerak iz Norton Disneyja, ali nijedan rimski tekst ni slika ne objašnjava te šuplje, dvanaestostrane brončane predmete.
 C Znamo čemu je služio rimski dodekaedar | Ne spominje ga nijedan antički tekst ni slika.
 C Rimski dodekaedar bio je alat za pletenje rukavica | Danas se to može. Takvo je pletenje poznato tek iz mnogo kasnijeg vremena.
 C Rimski dodekaedar imao je obrednu namjenu | To je radna pretpostavka istraživača, bez izravnog dokaza.
 F Na popisu izvora Wikipedija je bila označena kao novinski članak. Sada je označena kao enciklopedija.
 ===
-Stane u jednu ruku. Dvanaest peterokutnih stranica s okruglom rupom u svakoj, mala kuglica na svakom uglu i ništa unutra. Poznato je oko 130 takvih predmeta, a ne objašnjava ih nijedan rimski tekst [ca].
+Nitko ne zna sigurno zašto je izrađen rimski dodekaedar. Jedna ideja koja se danas iznosi jest da je bio vjerski ili obredni predmet, kako predlaže skupina koja je pronašla primjerak iz Norton Disneyja, i to je radna teorija, a ne dokazana činjenica [ndg] [gl]. Ne spominje ga nijedan rimski tekst i nijedna rimska slika, a dokazi ne podupiru nijedno od uobičajenih praktičnih objašnjenja [aru] [npr]. Stane u jednu ruku: dvanaest peterokutnih stranica s okruglom rupom u svakoj, mala kuglica na svakom uglu i ništa unutra. Poznato je oko 130 takvih predmeta [ca].
 
-## Što imamo u rukama
+## Što je sigurno
 
-Izrađeni su od bakrene slitine, izliveni šuplji, a većinu oko rupa krase kružići i točke. Najmanji su široki oko 4 centimetra, a najveći oko 11. Najlakši teži 35 grama, najteži kilogram. Rupe na istom komadu obično nisu jednako velike. Nema ni slova ni brojeva [wiki].
+Izrađeni su od bakrene slitine, izliveni šuplji, a većinu oko rupa krase kružići i točke. Najmanji su široki oko 4 centimetra, a najveći oko 11. Najlakši teži 35 grama, najteži kilogram. Rupe na istom komadu obično nisu jednako velike, od 0,6 do 4 centimetra. Nema ni slova ni brojeva i rijetko pokazuju tragove trošenja [wiki] [gl].
 
-Potječu od drugog do četvrtog stoljeća. Karta je neobična koliko i oblik. Dolaze iz sjeverozapadnih provincija, najviše iz Galije, a uz to iz Britanije, Njemačke i na istoku sve do Mađarske. Iz Italije nije poznat nijedan, a ni iz rimske Afrike [ca] [wiki].
+Potječu od oko 200. godine poslije Krista do kraja četvrtog stoljeća. Karta je neobična koliko i oblik i jedna je od najjačih tragova koje imamo [gl].
+
+## Gdje su pronađeni
+
+Dolaze gotovo isključivo iz sjeverozapadnih provincija, iz krajeva keltskog naslijeđa. Oko 70 posto je iz galskih i germanskih provincija, većina od njih iz Galije, a oko 20 posto iz Britanije. Ukupno oko 90 posto dolazi iz krajeva koji su nakratko pripadali Galskom Carstvu od 260. do 274. godine poslije Krista. Najistočniji je iz Brigetija u Mađarskoj, a jedan iz Deonike u Srbiji. Nijedan nije poznat iz Italije, Španjolske, rimske Afrike ni istočnih provincija [gl]. Današnje zemlje uključuju Francusku, Belgiju, Nizozemsku, Luksemburg, Njemačku, Švicarsku, Austriju, Mađarsku i Ujedinjeno Kraljevstvo [wiki].
+
+Gdje je mjesto nalaza zabilježeno, više od polovice došlo je iz gradova ili drugih naselja, nešto manje od petine iz vojnih logora, oko 8,5 posto s mjesta s vjerojatnim svetim vezama, oko 7 posto iz grobova ili groblja, a manji brojevi iz bunara, jama s otpadom, ostava novčića i rijeka. Sadržavali su ih grobovi i muškaraca i žena, što upućuje na cijenjenu osobnu imovinu. Budući da većina dolazi s civilnih mjesta i budući da su se vojnici kretali diljem carstva, a ti predmeti nisu, pretežno vojna namjena može se isključiti [gl].
 
 ## Najbolji nalaz posljednjih godina
 
-U lipnju 2023. iskopavanje u kojem su sudjelovali mještani u Norton Disneyju, u engleskom Lincolnshireu, bilo je pri kraju. U posljednjoj sondi jedan je volonter izvadio cijeli primjerak. Visok je 8 centimetara, teži 245 grama i među najvećima je pronađenima u Britaniji [ca] [aru].
+U lipnju 2023. zajedničko iskopavanje u Norton Disneyju, u engleskom Lincolnshireu, bilo je u posljednjim danima. U posljednjoj sondi jedan je volonter izvadio cijeli primjerak. Visok je 8 centimetara, teži 245 grama i među najvećima je pronađenima u Britaniji [ca] [aru].
 
 Važan je i iz drugog razloga. Prvi zabilježeni primjerak pojavio se u Engleskoj 1739. i kolekcionari su ih otada cijenili. Zato je većina komada izašla iz zemlje davno prije nego što je itko zabilježio gdje su ležali [ca] [npr]. Ovaj je pronađen na svojem mjestu. Bio je položen u staru jamu za vađenje pijeska zajedno s rimskom keramikom iz četvrtog stoljeća [ndg]. Tajnik skupine rekao je da na njemu nema baš nikakvih tragova trošenja [aru].
 
-## Pedeset teorija
+## Slavne hipoteze i što govori protiv svake
 
 Objavljeno je više od pedeset objašnjenja [wiki]. Većina nailazi na istih nekoliko prigovora.
 
-- **Mjerni alat:** veličine ne slijede nikakav standard i ništa nije na njima označeno [ca].
-- **Svijećnjak ili igračka:** glina ili drvo poslužili bi uz mnogo manje truda [ca].
-- **Alat za pletenje rukavica:** danas se to može, ali prvi poznati spomen takvog pletenja je iz 1535. [wiki].
+- **Mjerni alat ili alat za mjerenje udaljenosti:** veličine ne slijede nikakav standard i ništa nije na njima označeno. Ideja mjerenja udaljenosti odbačena je u tisku već 1970. [ca] [gl].
+- **Mjerka za provjeru novčića:** nekoliko ih je pronađeno u ostavama novčića, pa su bili vrijedni, ili su možda služili za provjeru imaju li novčići pravi promjer i nisu li obrezani. Ali veličine novčića na njima nisu označene, a rupe ne slijede nikakav standard [wiki].
+- **Alat za pletenje rukavica:** danas se to može, ali prvi poznati spomen takvog pletenja je iz 1535. To također ne objašnjava skupu broncu ni sličan ikozaedar, kojem nedostaju rupe potrebne za pletenje [wiki].
+- **Svijećnjak, igračka ili oružje:** glina ili drvo obavili bi prva dva posla uz mnogo manje truda, a predmeti su prelagani da bi bili učinkovito oružje [ca] [wiki].
 - **Obrtnikov ispitni komad:** lijevanje je teško, pa je to moguće. Ništa to ne dokazuje [ca].
+- **Obredni predmet:** umijeće, malo trošenja, sveta mjesta, grobovi i rijeke te posebno značenje dvanaestostranog oblika – sve se uklapa. Ali izravnog dokaza još uvijek nema [ndg] [gl].
 
 Lorena Hitchens, koja te predmete istražuje u doktorskom radu, kaže da dokazi ne podupiru nijedan od uobičajenih prijedloga [npr].
 
@@ -39,4 +47,4 @@ Michael Guggenberger i Stephen Leach razvili su 2025. tu ideju dalje u časopisu
 
 ## Zašto je „ne znamo” odgovor
 
-To je dobar argument, ali i dalje samo argument. Pitanje bi riješilo nešto sasvim obično: dodekaedar u grobu ili svetištu na kojem se još vidi uporaba, slika ili samo jedan redak teksta. Jama u Norton Disneyju pokazuje zašto je pažljivo iskopavanje važno. Za većinu od njih 130 mjesto u zemlji je izgubljeno, a s njim i najbolji trag koji smo mogli imati.
+Sigurno: oblik, datumi, sjeverozapadna karta i šutnja rimskih pisaca. Vjerojatno, nedokazano: obredno značenje. To je dobar argument, ali i dalje samo argument. Pitanje bi riješilo nešto sasvim obično: dodekaedar u grobu ili svetištu na kojem se još vidi uporaba, slika ili samo jedan redak teksta. Jama u Norton Disneyju pokazuje zašto je pažljivo iskopavanje važno. Za većinu od njih 130 mjesto u zemlji je izgubljeno, a s njim i najbolji trag koji smo mogli imati.
