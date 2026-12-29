@@ -1,0 +1,62 @@
+# fae480bfb7
+T Was ist dunkle Materie, und könnte sie ein Fehler in der Theorie sein?
+D Galaxien rotieren zu schnell, Licht krümmt sich um Masse, die wir nicht sehen können, und das frühe Universum passt zur selben fehlenden Zutat. Woraus sie besteht, ist noch unbekannt.
+S Dunkle Materie ist der Name für Masse, die man an ihrer Schwerkraft kennt, nicht an Licht, das sie abgibt.
+S Galaxienhaufen und Spiralgalaxien bewegen sich, als enthielten sie weit mehr Masse als ihre Sterne und ihr Gas.
+S In einem kollidierenden Paar von Haufen ist der größte Teil der Masse vom größten Teil der gewöhnlichen Materie getrennt.
+S Messungen des frühen Universums ergeben etwa fünfmal so viel dunkle Materie wie gewöhnliche Materie.
+S Kein Experiment hat das Teilchen bisher identifiziert, falls es ein Teilchen ist. Das Gravitationsgesetz zu ändern bleibt eine Alternative einer Minderheit.
+K Die äußeren Teile von Spiralgalaxien werden nicht langsamer, wie es die sichtbare Masse allein vorhersagt.
+K Der Gravitationslinseneffekt kann Masse dort kartieren, wo wenig gewöhnliche Materie zu sehen ist.
+K Die kosmische Mikrowellenhintergrundstrahlung passt zu einem Universum mit weit mehr dunkler Materie als gewöhnlicher Materie.
+U Woraus dunkle Materie besteht und ob sie eine Art von Teilchen ist oder mehrere.
+U Wie stark sie mit gewöhnlicher Materie wechselwirkt, über die Schwerkraft hinaus.
+U Ob eine tiefere Theorie der Schwerkraft eines Tages einen Teil der Idee ersetzen wird.
+===
+Betrachten Sie eine Spiralgalaxie und addieren Sie ihre Sterne und ihr Gas. Beobachten Sie dann, wie schnell sich ihre äußeren Teile drehen. Die beiden Antworten stimmen nicht überein. Die Galaxie verhält sich, als befände sich der größte Teil ihrer Masse anderswo, in einer Form, die kein Licht abgibt, das wir nachweisen können. Astronomen nennen diese fehlende Masse dunkle Materie [nasa].
+
+Der Name ist ein Etikett für ein Problem, noch nicht der Name einer bekannten Substanz. Sie könnte ein Teilchen sein, das nie in einem Labor gefangen wurde. Sie könnte mehrere Dinge sein. Eine kleinere Zahl von Forschern argumentiert, dass sich das Gravitationsgesetz selbst auf galaktischen Skalen anders verhält. Die Belege müssen zwischen diesen Lesarten entscheiden, und sie kommen von sehr unterschiedlichen Orten.
+
+## Ein Haufen, der auseinanderfliegen sollte
+
+Der erste klare Hinweis kam 1933. Fritz Zwicky untersuchte den Coma-Haufen, eine dichte Menge von Galaxien, und verglich die Geschwindigkeiten seiner Mitglieder mit der Masse, die ihr Licht nahelegte. Die Geschwindigkeitsunterschiede betrugen mindestens 1.500 bis 2.000 Kilometer pro Sekunde [zwicky]. Wäre die sichtbare Materie die gesamte vorhandene Masse, würde der Haufen nicht lange zusammenhalten. Zwicky nannte die unsichtbare Komponente dunkle Materie.
+
+Seine Zahlen waren grob. Die Entfernungsskala der Zeit war falsch, wenige Galaxiengeschwindigkeiten waren bekannt, und der größte Teil der gewöhnlichen Materie in einem Haufen befindet sich überhaupt nicht in Sternen. Es ist heißes Gas zwischen den Galaxien, später mit Röntgenteleskopen gefunden. Das Ergebnis von 1933 war also ein Hinweis, kein Beweis. Aber das Problem verschwand nicht, als die Messungen besser wurden. Haufen enthalten noch immer weit mehr gravitierende Masse, als ihre Sterne und ihr Gas liefern können.
+
+## Galaxien, die sich weigern, langsamer zu werden
+
+Im Sonnensystem bewegen sich Planeten weiter von der Sonne entfernt langsamer, weil der größte Teil der Masse in der Sonne konzentriert ist. Von einer Spiralgalaxie wurde erwartet, dass sie sich jenseits ihrer hellen Scheibe ähnlich verhält: Je weiter draußen ein Stern oder eine Gaswolke ist, desto langsamer sollte er oder sie umlaufen.
+
+Vera Rubin, Kent Ford und Norbert Thonnard maßen 21 Spiralgalaxien sehr unterschiedlicher Größe und veröffentlichten das Ergebnis 1980. Ihre Rotationskurven, Grafiken der Umlaufgeschwindigkeit gegen die Entfernung vom Zentrum, fielen in den äußeren Regionen nicht ab. Die meisten stiegen am weitesten gemessenen Punkt noch langsam an. Die Autoren schlossen, dass Galaxien jeder Leuchtkraft in ihrer Stichprobe erhebliche Masse jenseits des sichtbaren Bildes haben müssen [rubin].
+
+Das ist der Kern der galaktischen Belege. Entweder sitzt jede Spiralgalaxie in einem großen Halo unsichtbarer Masse, oder die Schwerkraft schwächt sich mit der Entfernung nicht ganz so ab, wie die Standardtheorie es bei diesen sehr niedrigen Beschleunigungen sagt. Rotationskurven allein können diese beiden Erklärungen nicht vollständig trennen. Andere Beobachtungen können es.
+
+## Masse, getrennt von Materie
+
+2006 untersuchten Douglas Clowe und Kollegen zwei Galaxienhaufen, die kollidiert und durcheinander hindurchgegangen waren, ein System mit dem Spitznamen Bullet Cluster. Bei einer solchen Kollision ziehen die Galaxien meist aneinander vorbei, während das heiße Gas, das den größten Teil der gewöhnlichen Materie hält, zusammenstößt, sich erhitzt und langsamer wird. Das Team kartierte die Gesamtmasse durch den Gravitationslinseneffekt, die Krümmung des Lichts fernerer Galaxien [clowe].
+
+Die Massenkarte folgte nicht dem heißen Gas. Sie folgte den Galaxien, versetzt zur Hauptkonzentration gewöhnlicher Materie mit einer Signifikanz von 8 Sigma, einem Niveau, bei dem eine zufällige Ausrichtung äußerst unwahrscheinlich ist. Die Autoren argumentierten, dass die Änderung des Gravitationsgesetzes allein den Versatz nicht erklären könne, weil die Schwerkraft dort zentriert war, wo der größte Teil der gewöhnlichen Materie nicht war [clowe].
+
+Das enthüllt nicht, was dunkle Materie ist. Es zeigt aber, dass sich in diesem System der größte Teil der Masse wie eine separate Substanz verhält, die durch die Kollision hindurchging, statt wie eine kleine Korrektur am Zug des sichtbaren Gases.
+
+## Das frühe Universum führt dieselbe Rechnung
+
+Eine vierte Beleglinie kommt von der kosmischen Mikrowellenhintergrundstrahlung, dem schwachen Licht, das freigesetzt wurde, als das frühe Universum durchsichtig wurde. Der Satellit Planck der Europäischen Weltraumorganisation kartierte ihre winzigen Temperaturunterschiede über den Himmel. Ihr Muster hängt davon ab, wie viel gewöhnliche Materie und wie viel dunkle Materie vorhanden waren, um am jungen Universum zu ziehen [planck].
+
+Die kombinierte Analyse des Planck-Teams ergab eine Dichte dunkler Materie von 0,120 und eine Dichte gewöhnlicher Materie von 0,0224, in den Einheiten, die Kosmologen für diese Größen verwenden. Dunkle Materie überwiegt gewöhnliche Materie daher um mehr als fünf zu eins [planck]. In runden Zahlen setzt die NASA gewöhnliche Materie bei etwa 5 Prozent des Universums an, dunkle Materie bei etwa 27 Prozent und dunkle Energie, ein separates Rätsel, das mit der sich beschleunigenden Ausdehnung verbunden ist, bei etwa 68 Prozent [nasa].
+
+Die Übereinstimmung zählt. Galaxienrotation, Haufenkollisionen und das frühe Universum werden mit unterschiedlichen Instrumenten und unterschiedlichen Annahmen gemessen, und doch zeigen sie auf eine ähnliche fehlende Masse.
+
+## Könnte die Schwerkraft der Fehler sein?
+
+Die bekannteste Alternative ist die Modifizierte Newtonsche Dynamik, oder MOND, 1983 von Mordehai Milgrom vorgeschlagen. Sie sagt, dass unterhalb einer sehr kleinen Beschleunigung, etwa 1,2 × 10^-8 Zentimeter pro Sekunde zum Quadrat, die Schwerkraft stärker wird, als Newtons Gesetz vorhersagt. Mit dieser einen Änderung folgen die flachen Rotationskurven von Spiralgalaxien auf natürliche Weise, ohne dunklen Halo [mond].
+
+MONDs Stärke ist, dass sie enge Muster in der Galaxienrotation allein aus der sichtbaren Materie vorhersagte. Ihre Schwäche ist die Reichweite. Sie hat Schwierigkeiten, ohne ohnehin etwas unsichtbare Masse hinzuzufügen, mit Galaxienhaufen, mit dem Versatz des Bullet Cluster und mit dem Muster der kosmischen Mikrowellenhintergrundstrahlung. Die meisten Kosmologen behalten daher die dunkle Materie und behandeln MOND als Hinweis, den jede endgültige Theorie erklären muss, nicht als die gesicherte Antwort.
+
+## Das Teilchen, das nicht gefangen wurde
+
+Wenn dunkle Materie ein Teilchen ist, wechselwirkt sie äußerst schwach mit gewöhnlicher Materie. Das Experiment LUX-ZEPLIN, tief unter der Erde, beobachtete flüssiges Xenon auf seltene Rückstöße, die ein vorbeiziehendes Teilchen dunkler Materie verursachen könnte. In 280 Live-Tagen, einer Exposition von 4,2 Tonnenjahren, fand es keinen Überschuss über dem erwarteten Hintergrund [lz].
+
+Dieses Nullergebnis ist trotzdem Information. Es schließt einen Bereich der meistbegünstigten Kandidaten aus, WIMPs genannt, für Massen von 9 GeV/c^2 und darüber, bis hinunter zu einer Wechselwirkungsstärke von 2,2 × 10^-48 Quadratzentimetern bei einer Masse von 40 GeV/c^2 [lz]. Andere Kandidaten, wie Axionen oder primordiale Schwarze Löcher, werden auf andere Weise gesucht. Keiner wurde bestätigt.
+
+Die ehrliche Antwort hat also zwei Teile. Dass etwas Unsichtbares an Galaxien, Haufen und dem frühen Universum zieht, ist stark gestützt. Was dieses Etwas ist, bleibt offen. Dunkle Materie ist entweder ein neuer Teil der Natur, der darauf wartet, identifiziert zu werden, oder das Zeichen, dass die Schwerkraft eine tiefere Regel hat, die wir noch nicht richtig geschrieben haben. Jede Antwort würde die Physik verändern, weshalb die Suche in Teleskopen, in unterirdischen Detektoren und in der Mathematik der Schwerkraft selbst weitergeht.

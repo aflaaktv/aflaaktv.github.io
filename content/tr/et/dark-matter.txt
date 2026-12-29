@@ -1,0 +1,62 @@
+# fae480bfb7
+T Mis on tumeaine ja kas see võiks olla viga teoorias?
+D Galaktikad pöörlevad liiga kiiresti, valgus paindub massi ümber, mida me ei näe, ja varajane universum sobib sama puuduva koostisosaga. Millest see koosneb, on endiselt teadmata.
+S Tumeaine on nimi massile, mida tuntakse selle gravitatsiooni, mitte selle kiiratava valguse järgi.
+S Galaktikaparved ja spiraalgalaktikad liiguvad nii, nagu sisaldaksid nad palju rohkem massi kui nende tähed ja gaas.
+S Ühes kokkupõrkuvas parvede paaris on enamik massi eraldatud enamikust tavalisest ainest.
+S Varajase universumi mõõtmised annavad umbes viis korda rohkem tumeainet kui tavalist ainet.
+S Ükski katse ei ole veel osakest tuvastanud, kui see on osake. Gravitatsiooniseaduse muutmine jääb vähemuse alternatiiviks.
+K Spiraalgalaktikate välisosad ei aeglustu nii, nagu ennustab ainult nähtav mass.
+K Gravitatsiooniläätsed saavad kaardistada massi seal, kus tavalist ainet on vähe näha.
+K Kosmiline mikrolainetaust sobib universumiga, kus tumeainet on palju rohkem kui tavalist ainet.
+U Millest tumeaine koosneb ja kas see on üks osakeste liik või mitu.
+U Kui tugevalt see tavalise ainega peale gravitatsiooni vastastikmõjus on.
+U Kas sügavam gravitatsiooniteooria asendab ühel päeval osa sellest ideest.
+===
+Vaadake spiraalgalaktikat ja liitke kokku selle tähed ja gaas. Seejärel jälgige, kui kiiresti selle välisosad pöörlevad. Kaks vastust ei lange kokku. Galaktika käitub nii, nagu oleks enamik selle massi mujal, kujul, mis ei kiirga valgust, mida suudame tuvastada. Astronoomid nimetavad seda puuduvat massi tumeaineks [nasa].
+
+Nimi on sild probleemile, mitte veel tuntud aine nimi. See võib olla osake, mida laboris pole kunagi tabatud. See võib olla mitu asja. Väiksem hulk teadlasi väidab, et gravitatsiooniseadus ise käitub galaktilistel skaaladel teisiti. Tõendid peavad nende tõlgenduste vahel otsustama ja need pärinevad väga erinevatest kohtadest.
+
+## Parv, mis peaks laiali lendama
+
+Esimene selge vihje saabus 1933. aastal. Fritz Zwicky uuris Coma parve, tihedat galaktikate kogumit, ja võrdles selle liikmete kiirusi nende valguse järgi oletatava massiga. Kiiruse erinevused olid vähemalt 1,500 kuni 2,000 kilomeetrit sekundis [zwicky]. Kui nähtav aine oleks kogu olemasolev mass, ei püsiks parv kaua koos. Zwicky nimetas nähtamatut koostisosa dunkle Materie, tumeaineks.
+
+Tema arvud olid ligikaudsed. Tollane kaugusskaala oli vale, teada oli vähe galaktikate kiirusi ja enamik parve tavalisest ainest ei asu üldse tähtedes. See on galaktikatevaheline kuum gaas, mis leiti hiljem röntgenteleskoopidega. Seega oli 1933. aasta tulemus vihje, mitte tõestus. Kuid probleem ei kadunud, kui mõõtmised paranesid. Parved sisaldavad endiselt palju rohkem graviteerivat massi, kui nende tähed ja gaas suudavad anda.
+
+## Galaktikad, mis keelduvad aeglustumast
+
+Päikesesüsteemis liiguvad Päikesest kaugemad planeedid aeglasemalt, sest enamik massi on koondunud Päikesesse. Spiraalgalaktikalt oodati sarnast käitumist väljaspool selle eredat ketast: mida kaugemal täht või gaasipilv on, seda aeglasemalt peaks see tiirlema.
+
+Vera Rubin, Kent Ford ja Norbert Thonnard mõõtsid 21 väga erineva suurusega spiraalgalaktikat ja avaldasid tulemuse 1980. aastal. Nende pöörlemiskõverad, graafikud orbiidikiirusest sõltuvalt kaugusest keskmest, ei langenud välispiirkondades. Enamik tõusis kaugeimas mõõdetud punktis ikka aeglaselt. Autorid järeldasid, et nende valimi iga heledusega galaktikatel peab olema märkimisväärne mass väljaspool nähtavat kujutist [rubin].
+
+See on galaktikate tõendite tuum. Kas iga spiraalgalaktika asub suure nähtamatu massi halo sees või gravitatsioon ei nõrgene kaugusega päris nii, nagu standardteooria nende väga väikeste kiirenduste juures ütleb. Pöörlemiskõverad üksi ei suuda neid kahte seletust täielikult eristada. Teised vaatlused suudavad.
+
+## Massist eraldatud aine
+
+2006. aastal uurisid Douglas Clowe ja kolleegid kahte galaktikaparve, mis olid kokku põrganud ja teineteisest läbi läinud, süsteemi hüüdnimega Bullet Cluster. Sellises kokkupõrkes mööduvad galaktikad enamasti üksteisest, samal ajal kui kuum gaas, mis sisaldab enamiku tavalisest ainest, põrkub, kuumeneb ja aeglustub. Meeskond kaardistas kogumassi gravitatsiooniläätsede abil, kaugemate galaktikate valguse paindumise teel [clowe].
+
+Massikaart ei järginud kuuma gaasi. See järgis galaktikaid, nihutatuna tavalise aine põhikontsentratsioonist 8 sigma olulisusega, tasemel, kus juhuslik joondumine on äärmiselt ebatõenäoline. Autorid väitsid, et ainult gravitatsiooniseaduse muutmine ei suudaks nihet seletada, sest gravitatsioon oli koondunud sinna, kus enamik tavalist ainet ei olnud [clowe].
+
+See ei paljasta, mis tumeaine on. Küll aga näitab see, et selles süsteemis käitub enamik massi nagu eraldiseisev aine, mis läbis kokkupõrke, mitte nagu väike parandus nähtava gaasi tõmbele.
+
+## Varajane universum peab sama arvet
+
+Neljas tõendite liin pärineb kosmilise mikrolainetausta, nõrga valguse, mis vabanes, kui varajane universum muutus läbipaistvaks. Euroopa Kosmoseagentuuri satelliit Planck kaardistas selle väikesed temperatuurierinevused üle taeva. Nende muster sõltub sellest, kui palju tavalist ainet ja kui palju tumeainet oli noore universumi tõmbamiseks olemas [planck].
+
+Plancki meeskonna ühendatud analüüs andis tumeaine tiheduseks 0.120 ja tavalise aine tiheduseks 0.0224 ühikutes, mida kosmoloogid nende suuruste jaoks kasutavad. Tumeaine kaalub seega tavalise aine üle rohkem kui viis ühele [planck]. Ümardatult paneb NASA tavalise aine umbes 5 protsendile universumist, tumeaine umbes 27 protsendile ja tumeenergia, kiirema paisumisega seotud eraldiseisva mõistatuse, umbes 68 protsendile [nasa].
+
+Kokkulangevus on oluline. Galaktikate pöörlemist, parvede kokkupõrkeid ja varajast universumit mõõdetakse erinevate instrumentide ja erinevate eeldustega, kuid need osutavad siiski sarnasele puuduvale massile.
+
+## Kas gravitatsioon võiks olla viga?
+
+Tuntum alternatiiv on modifitseeritud Newtoni dünaamika ehk MOND, mille Mordehai Milgrom pakkus välja 1983. aastal. See ütleb, et alla väga väikese kiirenduse, umbes 1.2 × 10^-8 sentimeetrit sekundis ruudus, muutub gravitatsioon tugevamaks, kui Newtoni seadus ennustab. Selle ühe muutusega järgnevad spiraalgalaktikate lamedad pöörlemiskõverad loomulikult, ilma tumeda halota [mond].
+
+MOND-i tugevus on see, et see ennustas galaktikate pöörlemises tihedaid mustreid ainult nähtava aine põhjal. Selle nõrkus on ulatus. Sellel on raskusi, ilma ikkagi mingit nähtamatut massi lisamata, galaktikaparvede, Bullet Clusteri nihke ja kosmilise mikrolainetausta mustriga. Enamik kosmolooge säilitab seega tumeaine ja käsitleb MOND-i vihjena, mida iga lõplik teooria peab seletama, mitte lahendatud vastusena.
+
+## Osake, mida pole tabatud
+
+Kui tumeaine on osake, on see tavalise ainega äärmiselt nõrgas vastastikmõjus. Katse LUX-ZEPLIN, sügaval maa all, jälgis vedelat ksenooni haruldaste tagasilöökide suhtes, mida mööduv tumeaine osake võiks põhjustada. 280 aktiivse päeva jooksul, kokkupuutega 4.2 tonn-aastat, ei leidnud see oodatud taustast kõrgemat ülejääki [lz].
+
+See nulltulemus on siiski teave. See välistab valiku eelistatuimatest kandidaatidest, mida nimetatakse WIMP-ideks, masside puhul alates 9 GeV/c^2 ja rohkem, kuni vastastikmõju tugevuseni 2.2 × 10^-48 ruutsentimeetrit massi 40 GeV/c^2 juures [lz]. Teisi kandidaate, näiteks aksioneid või ürgseid musti auke, otsitakse teistel viisidel. Ühtegi pole kinnitatud.
+
+Seega on ausal vastusel kaks osa. Et miski nähtamatu tõmbab galaktikaid, parvi ja varajast universumit, on tugevalt toetatud. Mis see miski on, jääb avatuks. Tumeaine on kas uus osa loodusest, mis ootab tuvastamist, või märk sellest, et gravitatsioonil on sügavam reegel, mida me pole veel õigesti kirja pannud. Kumbki vastus muudaks füüsikat, mistõttu otsing jätkub teleskoopides, maa-alustes detektorites ja gravitatsiooni enda matemaatikas.

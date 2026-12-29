@@ -1,0 +1,62 @@
+# fae480bfb7
+T ¿Qué es la materia oscura y podría ser un error en la teoría?
+D Las galaxias giran demasiado rápido, la luz se curva alrededor de una masa que no podemos ver y el universo primitivo encaja con el mismo ingrediente ausente. De qué está hecha sigue siendo desconocido.
+S Materia oscura es el nombre de una masa conocida por su gravedad, no por la luz que emite.
+S Los cúmulos de galaxias y las galaxias espirales se mueven como si contuvieran mucha más masa que sus estrellas y su gas.
+S En un par de cúmulos en colisión, la mayor parte de la masa está separada de la mayor parte de la materia ordinaria.
+S Las mediciones del universo primitivo dan unas cinco veces más materia oscura que materia ordinaria.
+S Ningún experimento ha identificado aún la partícula, si es una partícula. Cambiar la ley de la gravedad sigue siendo una alternativa minoritaria.
+K Las partes externas de las galaxias espirales no se frenan como predice solo la masa visible.
+K La lente gravitacional puede cartografiar masa donde se ve poca materia ordinaria.
+K El fondo cósmico de microondas encaja con un universo con mucha más materia oscura que materia ordinaria.
+U De qué está hecha la materia oscura y si es un tipo de partícula o varios.
+U Con qué fuerza interactúa con la materia ordinaria, más allá de la gravedad.
+U Si una teoría más profunda de la gravedad sustituirá algún día parte de la idea.
+===
+Mire una galaxia espiral y sume sus estrellas y su gas. Luego observe a qué velocidad giran sus partes externas. Las dos respuestas no coinciden. La galaxia se comporta como si la mayor parte de su masa estuviera en otra parte, en una forma que no emite luz que podamos detectar. Los astrónomos llaman a esa masa ausente materia oscura [nasa].
+
+El nombre es una etiqueta para un problema, todavía no el nombre de una sustancia conocida. Puede ser una partícula que nunca ha sido capturada en un laboratorio. Puede ser varias cosas. Un número menor de investigadores sostiene que la propia ley de la gravedad se comporta de otro modo en escalas galácticas. La evidencia tiene que decidir entre esas lecturas, y procede de lugares muy distintos.
+
+## Un cúmulo que debería deshacerse
+
+La primera pista clara llegó en 1933. Fritz Zwicky estudió el cúmulo de Coma, una densa multitud de galaxias, y comparó las velocidades de sus miembros con la masa sugerida por su luz. Las diferencias de velocidad eran de al menos 1.500 a 2.000 kilómetros por segundo [zwicky]. Si la materia visible fuera toda la masa, el cúmulo no se mantendría unido mucho tiempo. Zwicky llamó al componente invisible dunkle Materie, materia oscura.
+
+Sus números eran aproximados. La escala de distancias de la época era errónea, se conocían pocas velocidades de galaxias y la mayor parte de la materia ordinaria de un cúmulo no está en absoluto en las estrellas. Es gas caliente entre las galaxias, hallado más tarde con telescopios de rayos X. Así que el resultado de 1933 fue una pista, no una prueba. Pero el problema no desapareció cuando mejoraron las mediciones. Los cúmulos siguen conteniendo mucha más masa gravitatoria de la que pueden aportar sus estrellas y su gas.
+
+## Galaxias que se niegan a frenar
+
+En el sistema solar, los planetas más alejados del Sol se mueven más despacio, porque la mayor parte de la masa está concentrada en el Sol. Se esperaba que una galaxia espiral se comportara de forma parecida más allá de su disco brillante: cuanto más lejos esté una estrella o una nube de gas, más despacio debería orbitar.
+
+Vera Rubin, Kent Ford y Norbert Thonnard midieron 21 galaxias espirales de tamaños muy distintos y publicaron el resultado en 1980. Sus curvas de rotación, gráficos de la velocidad orbital frente a la distancia al centro, no caían en las regiones externas. La mayoría seguía subiendo lentamente en el punto medido más lejano. Los autores concluyeron que las galaxias de todas las luminosidades de su muestra debían tener una masa significativa más allá de la imagen visible [rubin].
+
+Ese es el núcleo de la evidencia galáctica. O cada galaxia espiral se encuentra dentro de un gran halo de masa invisible, o la gravedad no se debilita con la distancia exactamente como dice la teoría estándar en estas aceleraciones tan bajas. Las curvas de rotación por sí solas no pueden separar del todo esas dos explicaciones. Otras observaciones sí pueden.
+
+## Masa separada de la materia
+
+En 2006, Douglas Clowe y sus colegas estudiaron dos cúmulos de galaxias que habían colisionado y atravesado el uno al otro, un sistema apodado el Cúmulo Bala. En una colisión así, las galaxias en su mayoría pasan unas junto a otras, mientras que el gas caliente que contiene la mayor parte de la materia ordinaria choca, se calienta y se frena. El equipo cartografió la masa total mediante lente gravitacional, la curvatura de la luz de galaxias más distantes [clowe].
+
+El mapa de masa no siguió al gas caliente. Siguió a las galaxias, desplazado respecto a la principal concentración de materia ordinaria con una significación de 8 sigma, un nivel en el que una alineación casual es extremadamente improbable. Los autores sostuvieron que cambiar solo la ley de la gravedad no podía explicar el desplazamiento, porque la gravedad estaba centrada donde no estaba la mayor parte de la materia ordinaria [clowe].
+
+Esto no revela qué es la materia oscura. Sí muestra que, en este sistema, la mayor parte de la masa se comporta como una sustancia separada que atravesó la colisión, más que como una pequeña corrección a la atracción del gas visible.
+
+## El universo primitivo lleva la misma cuenta
+
+Una cuarta línea de evidencia procede del fondo cósmico de microondas, la tenue luz liberada cuando el universo primitivo se volvió transparente. El satélite Planck de la Agencia Espacial Europea cartografió sus diminutas diferencias de temperatura en el cielo. Su patrón depende de cuánta materia ordinaria y cuánta materia oscura había para tirar del universo joven [planck].
+
+El análisis combinado del equipo de Planck dio una densidad de materia oscura de 0,120 y una densidad de materia ordinaria de 0,0224, en las unidades que los cosmólogos usan para estas cantidades. La materia oscura supera por tanto en peso a la materia ordinaria en más de cinco a uno [planck]. En cifras redondas, la NASA sitúa la materia ordinaria en torno al 5 por ciento del universo, la materia oscura en torno al 27 por ciento y la energía oscura, un misterio separado vinculado a la expansión acelerada, en torno al 68 por ciento [nasa].
+
+La concordancia importa. La rotación de las galaxias, las colisiones de cúmulos y el universo primitivo se miden con instrumentos distintos y supuestos distintos, y aun así apuntan a una masa ausente parecida.
+
+## ¿Podría ser la gravedad el error?
+
+La alternativa más conocida es la dinámica newtoniana modificada, o MOND, propuesta por Mordehai Milgrom en 1983. Dice que por debajo de una aceleración muy pequeña, unos 1,2 × 10^-8 centímetros por segundo al cuadrado, la gravedad se vuelve más fuerte de lo que predice la ley de Newton. Con ese único cambio, las curvas de rotación planas de las galaxias espirales se siguen de forma natural, sin un halo oscuro [mond].
+
+La fortaleza de MOND es que predijo patrones ajustados en la rotación galáctica a partir solo de la materia visible. Su debilidad es el alcance. Tiene dificultades, sin añadir de todos modos algo de masa invisible, con los cúmulos de galaxias, con el desplazamiento del Cúmulo Bala y con el patrón del fondo cósmico de microondas. La mayoría de los cosmólogos conserva por tanto la materia oscura y trata MOND como una pista que toda teoría final debe explicar, no como la respuesta establecida.
+
+## La partícula que no ha sido capturada
+
+Si la materia oscura es una partícula, interactúa con la materia ordinaria de forma extremadamente débil. El experimento LUX-ZEPLIN, en lo profundo bajo tierra, vigiló xenón líquido en busca de raros retrocesos que una partícula de materia oscura de paso pudiera causar. En 280 días en vivo, una exposición de 4,2 toneladas-año, no halló exceso alguno sobre el fondo esperado [lz].
+
+Ese resultado nulo sigue siendo información. Descarta una gama de los candidatos más favorecidos, llamados WIMP, para masas de 9 GeV/c^2 y superiores, hasta una fuerza de interacción de 2,2 × 10^-48 centímetros cuadrados con una masa de 40 GeV/c^2 [lz]. Otros candidatos, como los axiones o los agujeros negros primordiales, se buscan de otras maneras. Ninguno ha sido confirmado.
+
+Así que la respuesta honesta tiene dos partes. Que algo invisible tira de las galaxias, los cúmulos y el universo primitivo está sólidamente respaldado. Qué es ese algo sigue abierto. La materia oscura es o una nueva parte de la naturaleza a la espera de ser identificada, o la señal de que la gravedad tiene una regla más profunda que aún no hemos escrito correctamente. Cualquiera de las dos respuestas cambiaría la física, y por eso la búsqueda continúa en los telescopios, en los detectores subterráneos y en las matemáticas de la propia gravedad.

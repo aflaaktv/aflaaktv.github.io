@@ -1,0 +1,62 @@
+# fae480bfb7
+T Kaj je temna snov in ali bi lahko bila napaka v teoriji?
+D Galaksije se vrtijo prehitro, svetloba se ukrivlja okoli mase, ki je ne moremo videti, in zgodnje vesolje se ujema z isto manjkajočo sestavino. Iz česa je sestavljena, je še vedno neznano.
+S Temna snov je ime za maso, ki je znana po svoji gravitaciji, ne po svetlobi, ki jo oddaja.
+S Jate galaksij in spiralne galaksije se gibljejo, kot da vsebujejo veliko več mase kot njihove zvezde in plin.
+S V enem trkajočem paru jat je večina mase ločena od večine običajne snovi.
+S Meritve zgodnjega vesolja dajejo približno petkrat več temne snovi kot običajne snovi.
+S Noben poskus še ni prepoznal delca, če je delec. Spreminjanje gravitacijskega zakona ostaja manjšinska alternativa.
+K Zunanji deli spiralnih galaksij se ne upočasnijo tako, kot napoveduje sama vidna masa.
+K Gravitacijsko lečenje lahko kartira maso tam, kjer je videti malo običajne snovi.
+K Kozmično mikrovalovno ozadje se ujema z vesoljem z veliko več temne snovi kot običajne snovi.
+U Iz česa je temna snov sestavljena in ali je ena vrsta delcev ali več.
+U Kako močno medsebojno deluje z običajno snovjo, poleg gravitacije.
+U Ali bo globlja teorija gravitacije nekega dne nadomestila del te zamisli.
+===
+Poglejte spiralno galaksijo in seštejte njene zvezde in plin. Nato opazujte, kako hitro se vrtijo njeni zunanji deli. Odgovora se ne ujemata. Galaksija se obnaša, kot da je večina njene mase nekje drugje, v obliki, ki ne oddaja nobene svetlobe, ki bi jo lahko zaznali. Astronomi to manjkajočo maso imenujejo temna snov [nasa].
+
+Ime je oznaka za problem, še ne ime znane snovi. Lahko je delec, ki ga v laboratoriju še nikoli niso ujeli. Lahko je več stvari. Manjše število raziskovalcev trdi, da se gravitacijski zakon sam na galaktičnih lestvicah obnaša drugače. Dokazi morajo odločiti med tema branjema in prihajajo z zelo različnih krajev.
+
+## Jata, ki bi morala razpasti
+
+Prvi jasen namig je prišel leta 1933. Fritz Zwicky je preučeval jato Coma, gosto množico galaksij, in primerjal hitrosti njenih članic z maso, ki jo je nakazovala njihova svetloba. Razlike v hitrosti so bile vsaj 1,500 do 2,000 kilometrov na sekundo [zwicky]. Če bi bila vidna snov vsa masa, ki je obstajala, jata ne bi dolgo držala skupaj. Zwicky je nevidno sestavino imenoval dunkle Materie, temna snov.
+
+Njegove številke so bile grobe. Tedanja lestvica razdalj je bila napačna, znanih je bilo malo hitrosti galaksij in večina običajne snovi v jati sploh ni v zvezdah. Je vroč plin med galaksijami, odkrit pozneje z rentgenskimi teleskopi. Rezultat iz leta 1933 je bil torej namig, ne dokaz. Toda problem ni izginil, ko so se meritve izboljšale. Jate še vedno vsebujejo veliko več gravitirajoče mase, kot je lahko dajo njihove zvezde in plin.
+
+## Galaksije, ki se nočejo upočasniti
+
+V Osončju se planeti, ki so dlje od Sonca, gibljejo počasneje, ker je večina mase zbrana v Soncu. Pričakovalo se je, da se bo spiralna galaksija onkraj svojega svetlega diska obnašala podobno: dlje kot je zvezda ali oblak plina, počasneje bi moral krožiti.
+
+Vera Rubin, Kent Ford in Norbert Thonnard so izmerili 21 spiralnih galaksij zelo različnih velikosti in rezultat objavili leta 1980. Njihove rotacijske krivulje, grafi orbitalne hitrosti v odvisnosti od razdalje od središča, v zunanjih območjih niso padale. Večina jih je na najbolj oddaljeni izmerjeni točki še vedno počasi naraščala. Avtorji so sklenili, da morajo imeti galaksije vsake svetilnosti v njihovem vzorcu znatno maso onkraj vidne podobe [rubin].
+
+To je jedro dokazov o galaksijah. Ali vsaka spiralna galaksija sedi znotraj velikega haloja nevidne mase ali gravitacija z razdaljo ne slabi povsem tako, kot pravi standardna teorija pri teh zelo nizkih pospeških. Rotacijske krivulje same ne morejo v celoti ločiti teh dveh razlag. Druga opazovanja to lahko.
+
+## Masa, ločena od snovi
+
+Leta 2006 so Douglas Clowe in sodelavci preučevali dve jati galaksij, ki sta trčili in šli druga skozi drugo, sistem z vzdevkom Bullet Cluster. Pri takem trku galaksije večinoma gredo druga mimo druge, medtem ko vroč plin, ki vsebuje večino običajne snovi, trči, se segreje in upočasni. Ekipa je celotno maso kartirala z gravitacijskim lečenjem, ukrivljanjem svetlobe z bolj oddaljenih galaksij [clowe].
+
+Zemljevid mase ni sledil vročemu plinu. Sledil je galaksijam, zamaknjen od glavne koncentracije običajne snovi z značilnostjo 8 sigma, ravnijo, pri kateri je naključna poravnava izjemno malo verjetna. Avtorji so trdili, da samo spreminjanje gravitacijskega zakona zamika ni moglo pojasniti, ker je bila gravitacija osredotočena tam, kjer večine običajne snovi ni bilo [clowe].
+
+To ne razkriva, kaj temna snov je. Pokaže, da se v tem sistemu večina mase obnaša kot ločena snov, ki je šla skozi trk, in ne kot majhen popravek privlaka vidnega plina.
+
+## Zgodnje vesolje vodi isti račun
+
+Četrta linija dokazov prihaja iz kozmičnega mikrovalovnega ozadja, šibke svetlobe, sproščene, ko je zgodnje vesolje postalo prosojno. Satelit Planck Evropske vesoljske agencije je kartiral njegove majhne temperaturne razlike po nebu. Njihov vzorec je odvisen od tega, koliko običajne snovi in koliko temne snovi je bilo prisotne, da bi vlekle mlado vesolje [planck].
+
+Združena analiza ekipe Planck je dala gostoto temne snovi 0.120 in gostoto običajne snovi 0.0224 v enotah, ki jih kozmologi uporabljajo za te količine. Temna snov torej pretehta običajno snov za več kot pet proti ena [planck]. V okroglih številkah NASA postavlja običajno snov na približno 5 odstotkov vesolja, temno snov na približno 27 odstotkov in temno energijo, ločeno skrivnost, povezano s pospešujočim se širjenjem, na približno 68 odstotkov [nasa].
+
+Ujemanje je pomembno. Vrtenje galaksij, trki jat in zgodnje vesolje se merijo z različnimi instrumenti in različnimi predpostavkami, a kljub temu kažejo na podobno manjkajočo maso.
+
+## Ali bi lahko bila gravitacija napaka?
+
+Najbolj znana alternativa je modificirana newtonova dinamika ali MOND, ki jo je leta 1983 predlagal Mordehai Milgrom. Pravi, da pod zelo majhnim pospeškom, približno 1.2 × 10^-8 centimetrov na sekundo na kvadrat, gravitacija postane močnejša, kot napoveduje Newtonov zakon. S to eno spremembo ravne rotacijske krivulje spiralnih galaksij sledijo naravno, brez temnega haloja [mond].
+
+Moč MOND je, da je napovedala tesne vzorce v vrtenju galaksij samo iz vidne snovi. Njena šibkost je doseg. Težave ima, ne da bi vseeno dodala nekaj nevidne mase, z jatami galaksij, z zamikom Bullet Cluster in z vzorcem kozmičnega mikrovalovnega ozadja. Večina kozmologov zato ohranja temno snov in MOND obravnava kot namig, ki ga mora pojasniti vsaka končna teorija, ne kot uveljavljen odgovor.
+
+## Delec, ki ga niso ujeli
+
+Če je temna snov delec, z običajno snovjo medsebojno deluje izjemno šibko. Poskus LUX-ZEPLIN, globoko pod zemljo, je opazoval tekoči ksenon zaradi redkih odbojev, ki bi jih lahko povzročil mimoidoči delec temne snovi. V 280 aktivnih dneh, izpostavljenosti 4.2 tone-let, ni našel nobenega presežka nad pričakovanim ozadjem [lz].
+
+Ta ničelni rezultat je še vedno informacija. Izključuje razpon najbolj priljubljenih kandidatov, imenovanih WIMP, za mase 9 GeV/c^2 in več, do moči medsebojnega delovanja 2.2 × 10^-48 kvadratnih centimetrov pri masi 40 GeV/c^2 [lz]. Druge kandidate, kot so aksioni ali prvobitne črne luknje, iščejo na druge načine. Nobeden ni bil potrjen.
+
+Pošten odgovor ima torej dva dela. Da nekaj nevidnega vleče galaksije, jate in zgodnje vesolje, je močno podprto. Kaj to nekaj je, ostaja odprto. Temna snov je bodisi nov del narave, ki čaka na prepoznavo, bodisi znak, da ima gravitacija globlje pravilo, ki ga še nismo pravilno zapisali. Kateri koli odgovor bi spremenil fiziko, zato se iskanje nadaljuje v teleskopih, v podzemnih detektorjih in v matematiki gravitacije same.

@@ -1,0 +1,62 @@
+# fae480bfb7
+T Hvad er mørkt stof, og kunne det være en fejl i teorien?
+D Galakser roterer for hurtigt, lys bøjer sig omkring masse, vi ikke kan se, og det tidlige univers passer med den samme manglende ingrediens. Hvad det er lavet af, er stadig ukendt.
+S Mørkt stof er navnet på masse, der er kendt fra sin tyngdekraft, ikke fra lys, den udsender.
+S Galaksehobe og spiralgalakser bevæger sig, som om de indeholder langt mere masse end deres stjerner og gas.
+S I et kolliderende par af hobe er det meste af massen adskilt fra det meste af det almindelige stof.
+S Målinger af det tidlige univers giver omtrent fem gange så meget mørkt stof som almindeligt stof.
+S Intet eksperiment har endnu identificeret partiklen, hvis det er en partikel. At ændre tyngdeloven forbliver et mindretalsalternativ.
+K De ydre dele af spiralgalakser sænker ikke farten, som den synlige masse alene forudsiger.
+K Gravitationslinsning kan kortlægge masse, hvor der ses lidt almindeligt stof.
+K Den kosmiske mikrobølgebaggrund passer med et univers med langt mere mørkt stof end almindeligt stof.
+U Hvad mørkt stof er lavet af, og om det er én type partikel eller flere.
+U Hvor stærkt det vekselvirker med almindeligt stof, ud over tyngdekraft.
+U Om en dybere teori om tyngdekraft en dag vil erstatte en del af ideen.
+===
+Se på en spiralgalakse og læg dens stjerner og gas sammen. Se derefter, hvor hurtigt dens ydre dele drejer. De to svar stemmer ikke overens. Galaksen opfører sig, som om det meste af dens masse er et andet sted, i en form, der ikke udsender lys, vi kan opdage. Astronomer kalder den manglende masse mørkt stof [nasa].
+
+Navnet er en etiket på et problem, endnu ikke navnet på et kendt stof. Det kan være en partikel, der aldrig er blevet fanget i et laboratorium. Det kan være flere ting. Et mindre antal forskere argumenterer for, at selve tyngdeloven opfører sig anderledes på galaktiske skalaer. Beviserne må afgøre mellem disse læsninger, og de kommer fra meget forskellige steder.
+
+## En hob, der burde flyve fra hinanden
+
+Det første klare hint kom i 1933. Fritz Zwicky studerede Coma-hoben, en tæt mængde galakser, og sammenlignede hastighederne hos dens medlemmer med den masse, deres lys antydede. Hastighedsforskellene var mindst 1.500 til 2.000 kilometer i sekundet [zwicky]. Hvis det synlige stof var al den masse, der fandtes, ville hoben ikke holde sammen længe. Zwicky kaldte den usynlige komponent dunkle Materie, mørkt stof.
+
+Hans tal var grove. Tidens afstandsskala var forkert, få galaksehastigheder var kendte, og det meste af det almindelige stof i en hob er slet ikke i stjerner. Det er varm gas mellem galakserne, fundet senere med røntgenteleskoper. Så resultatet fra 1933 var et hint, ikke et bevis. Men problemet forsvandt ikke, da målingerne blev bedre. Hobe indeholder stadig langt mere graviterende masse, end deres stjerner og gas kan levere.
+
+## Galakser, der nægter at sænke farten
+
+I solsystemet bevæger planeter længere fra solen sig langsommere, fordi det meste af massen er koncentreret i solen. En spiralgalakse forventedes at opføre sig på lignende måde uden for dens lyse skive: jo længere ude en stjerne eller gassky er, desto langsommere burde den gå i kredsløb.
+
+Vera Rubin, Kent Ford og Norbert Thonnard målte 21 spiralgalakser af meget forskellige størrelser og offentliggjorde resultatet i 1980. Deres rotationskurver, grafer over kredsløbshastighed mod afstand fra centrum, faldt ikke i de ydre områder. De fleste steg stadig langsomt ved det fjerneste målte punkt. Forfatterne konkluderede, at galakser af enhver lysstyrke i deres udvalg må have betydelig masse uden for det synlige billede [rubin].
+
+Det er kernen i galaksebeviserne. Enten sidder hver spiralgalakse inde i en stor halo af usynlig masse, eller også svækkes tyngdekraften ikke med afstanden helt, som standardteorien siger ved disse meget lave accelerationer. Rotationskurver alene kan ikke fuldt ud adskille de to forklaringer. Andre observationer kan.
+
+## Masse adskilt fra stof
+
+I 2006 studerede Douglas Clowe og kolleger to galaksehobe, der var kollideret og gået gennem hinanden, et system med tilnavnet Bullet Cluster. I en sådan kollision passerer galakserne for det meste forbi hinanden, mens den varme gas, der rummer det meste af det almindelige stof, støder sammen, opvarmes og sænker farten. Holdet kortlagde den samlede masse ved gravitationslinsning, bøjningen af lys fra fjernere galakser [clowe].
+
+Massekortet fulgte ikke den varme gas. Det fulgte galakserne, forskudt fra hovedkoncentrationen af almindeligt stof med en signifikans på 8 sigma, et niveau, hvor en tilfældig justering er ekstremt usandsynlig. Forfatterne argumenterede for, at ændring af tyngdeloven alene ikke kunne forklare forskydningen, fordi tyngdekraften var centreret, hvor det meste af det almindelige stof ikke var [clowe].
+
+Dette afslører ikke, hvad mørkt stof er. Det viser, at i dette system opfører det meste af massen sig som et separat stof, der gik gennem kollisionen, snarere end som en lille korrektion til trækket fra den synlige gas.
+
+## Det tidlige univers fører samme regnskab
+
+En fjerde beviskilde kommer fra den kosmiske mikrobølgebaggrund, det svage lys, der blev frigivet, da det tidlige univers blev gennemsigtigt. Den Europæiske Rumorganisations Planck-satellit kortlagde dens bittesmå temperaturforskelle over himlen. Deres mønster afhænger af, hvor meget almindeligt stof og hvor meget mørkt stof der var til stede til at trække i det unge univers [planck].
+
+Planck-holdets kombinerede analyse gav en tæthed af mørkt stof på 0,120 og en tæthed af almindeligt stof på 0,0224, i de enheder, kosmologer bruger til disse størrelser. Mørkt stof vejer derfor mere end almindeligt stof med mere end fem til én [planck]. I runde tal sætter NASA almindeligt stof til omtrent 5 procent af universet, mørkt stof til omtrent 27 procent og mørk energi, et separat mysterium knyttet til den accelererende udvidelse, til omtrent 68 procent [nasa].
+
+Overensstemmelsen betyder noget. Galakserotation, hobkollisioner og det tidlige univers måles med forskellige instrumenter og forskellige antagelser, og alligevel peger de mod en lignende manglende masse.
+
+## Kunne tyngdekraften være fejlen?
+
+Det mest kendte alternativ er Modificeret Newtonsk Dynamik, eller MOND, foreslået af Mordehai Milgrom i 1983. Den siger, at under en meget lille acceleration, omtrent 1,2 × 10^-8 centimeter per sekund i kvadrat, bliver tyngdekraften stærkere, end Newtons lov forudsiger. Med den ene ændring følger spiralgalaksers flade rotationskurver naturligt, uden en mørk halo [mond].
+
+MONDs styrke er, at den forudsagde tætte mønstre i galakserotation alene ud fra det synlige stof. Dens svaghed er rækkevidden. Den har vanskeligheder, uden alligevel at tilføje noget usynlig masse, med galaksehobe, med forskydningen i Bullet Cluster og med mønsteret i den kosmiske mikrobølgebaggrund. De fleste kosmologer beholder derfor mørkt stof og behandler MOND som et hint, enhver endelig teori må forklare, ikke som det fastslåede svar.
+
+## Partiklen, der ikke er blevet fanget
+
+Hvis mørkt stof er en partikel, vekselvirker den ekstremt svagt med almindeligt stof. Eksperimentet LUX-ZEPLIN, dybt under jorden, overvågede flydende xenon for sjældne rekyl, som en passerende partikel af mørkt stof kunne forårsage. På 280 livedage, en eksponering på 4,2 tonår, fandt det ingen overskud over den forventede baggrund [lz].
+
+Det nulresultat er stadig information. Det udelukker et område af de mest favoriserede kandidater, kaldet WIMP'er, for masser på 9 GeV/c^2 og derover, ned til en vekselvirkningsstyrke på 2,2 × 10^-48 kvadratcentimeter ved en masse på 40 GeV/c^2 [lz]. Andre kandidater, såsom aksioner eller primordiale sorte huller, søges på andre måder. Ingen er blevet bekræftet.
+
+Det ærlige svar har altså to dele. At noget usynligt trækker i galakser, hobe og det tidlige univers, er stærkt støttet. Hvad dette noget er, forbliver åbent. Mørkt stof er enten en ny del af naturen, der venter på at blive identificeret, eller tegnet på, at tyngdekraften har en dybere regel, vi endnu ikke har skrevet rigtigt. Begge svar ville ændre fysikken, og derfor fortsætter søgningen i teleskoper, i underjordiske detektorer og i matematikken bag selve tyngdekraften.

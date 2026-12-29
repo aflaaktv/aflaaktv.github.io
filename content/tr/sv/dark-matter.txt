@@ -1,0 +1,62 @@
+# fae480bfb7
+T Vad är mörk materia, och skulle den kunna vara ett misstag i teorin?
+D Galaxer roterar för snabbt, ljus böjs runt massa vi inte kan se, och det tidiga universum passar med samma saknade ingrediens. Vad den är gjord av är fortfarande okänt.
+S Mörk materia är namnet på massa som är känd från sin gravitation, inte från ljus den sänder ut.
+S Galaxhopar och spiralgalaxer rör sig som om de innehåller långt mer massa än sina stjärnor och sin gas.
+S I ett kolliderande par av hopar är det mesta av massan skild från det mesta av den vanliga materian.
+S Mätningar av det tidiga universum ger ungefär fem gånger så mycket mörk materia som vanlig materia.
+S Inget experiment har ännu identifierat partikeln, om det är en partikel. Att ändra gravitationslagen förblir ett minoritetsalternativ.
+K De yttre delarna av spiralgalaxer saktar inte ned som den synliga massan ensam förutsäger.
+K Gravitationslinsning kan kartlägga massa där lite vanlig materia syns.
+K Den kosmiska mikrovågsbakgrunden passar med ett universum med långt mer mörk materia än vanlig materia.
+U Vad mörk materia är gjord av, och om det är en sorts partikel eller flera.
+U Hur starkt den växelverkar med vanlig materia, utöver gravitation.
+U Om en djupare teori om gravitation en dag kommer att ersätta en del av idén.
+===
+Titta på en spiralgalax och lägg ihop dess stjärnor och gas. Titta sedan på hur snabbt dess yttre delar roterar. De två svaren stämmer inte överens. Galaxen beter sig som om det mesta av dess massa finns någon annanstans, i en form som inte sänder ut ljus vi kan upptäcka. Astronomer kallar den saknade massan mörk materia [nasa].
+
+Namnet är en etikett på ett problem, ännu inte namnet på ett känt ämne. Det kan vara en partikel som aldrig har fångats i ett laboratorium. Det kan vara flera saker. Ett mindre antal forskare hävdar att själva gravitationslagen beter sig annorlunda på galaktiska skalor. Bevisen måste avgöra mellan dessa läsningar, och de kommer från mycket olika platser.
+
+## En hop som borde flyga isär
+
+Den första tydliga ledtråden kom 1933. Fritz Zwicky studerade Comahopen, en tät mängd galaxer, och jämförde hastigheterna hos dess medlemmar med massan som deras ljus antydde. Hastighetsskillnaderna var minst 1 500 till 2 000 kilometer i sekunden [zwicky]. Om den synliga materian vore all massa som fanns, skulle hopen inte hålla ihop länge. Zwicky kallade den osynliga komponenten dunkle Materie, mörk materia.
+
+Hans siffror var grova. Tidens avståndsskala var fel, få galaxhastigheter var kända, och det mesta av den vanliga materian i en hop finns inte alls i stjärnor. Det är het gas mellan galaxerna, funnen senare med röntgenteleskop. Så resultatet från 1933 var en ledtråd, inte ett bevis. Men problemet försvann inte när mätningarna blev bättre. Hopar innehåller fortfarande långt mer graviterande massa än deras stjärnor och gas kan leverera.
+
+## Galaxer som vägrar att sakta ned
+
+I solsystemet rör sig planeter längre från solen långsammare, eftersom det mesta av massan är koncentrerad i solen. En spiralgalax förväntades bete sig på liknande sätt bortom sin ljusa skiva: ju längre ut en stjärna eller ett gasmoln är, desto långsammare borde den gå i omloppsbana.
+
+Vera Rubin, Kent Ford och Norbert Thonnard mätte 21 spiralgalaxer av mycket olika storlekar och publicerade resultatet 1980. Deras rotationskurvor, grafer över omloppshastighet mot avstånd från centrum, föll inte i de yttre regionerna. De flesta steg fortfarande långsamt vid den avlägsnaste mätta punkten. Författarna drog slutsatsen att galaxer av varje ljusstyrka i deras urval måste ha betydande massa bortom den synliga bilden [rubin].
+
+Detta är kärnan i galaxbevisen. Antingen sitter varje spiralgalax inne i en stor halo av osynlig massa, eller så försvagas gravitationen inte med avståndet riktigt som standardteorin säger vid dessa mycket låga accelerationer. Rotationskurvor ensamma kan inte helt skilja de två förklaringarna åt. Andra observationer kan.
+
+## Massa skild från materia
+
+År 2006 studerade Douglas Clowe och kollegor två galaxhopar som hade kolliderat och gått genom varandra, ett system med smeknamnet Bullet Cluster. I en sådan kollision passerar galaxerna för det mesta förbi varandra, medan den heta gasen som rymmer det mesta av den vanliga materian kraschar, värms upp och saktar ned. Teamet kartlade den totala massan genom gravitationslinsning, böjningen av ljus från avlägsnare galaxer [clowe].
+
+Masskartan följde inte den heta gasen. Den följde galaxerna, förskjuten från huvudkoncentrationen av vanlig materia med en signifikans på 8 sigma, en nivå där en slumpmässig anpassning är extremt osannolik. Författarna hävdade att en ändring av enbart gravitationslagen inte kunde förklara förskjutningen, eftersom gravitationen var centrerad där det mesta av den vanliga materian inte var [clowe].
+
+Detta avslöjar inte vad mörk materia är. Det visar att i detta system beter sig det mesta av massan som ett separat ämne som gick genom kollisionen, snarare än som en liten korrigering av draget från den synliga gasen.
+
+## Det tidiga universum för samma räkning
+
+En fjärde bevislinje kommer från den kosmiska mikrovågsbakgrunden, det svaga ljus som frigjordes när det tidiga universum blev genomskinligt. Europeiska rymdorganisationens satellit Planck kartlade dess små temperaturskillnader över himlen. Deras mönster beror på hur mycket vanlig materia och hur mycket mörk materia som fanns för att dra i det unga universum [planck].
+
+Planckteamets kombinerade analys gav en densitet av mörk materia på 0,120 och en densitet av vanlig materia på 0,0224, i de enheter kosmologer använder för dessa storheter. Mörk materia väger därför mer än vanlig materia med mer än fem till ett [planck]. I runda tal sätter NASA vanlig materia till ungefär 5 procent av universum, mörk materia till ungefär 27 procent och mörk energi, ett separat mysterium kopplat till den accelererande expansionen, till ungefär 68 procent [nasa].
+
+Överensstämmelsen spelar roll. Galaxrotation, hopkollisioner och det tidiga universum mäts med olika instrument och olika antaganden, och ändå pekar de mot en liknande saknad massa.
+
+## Skulle gravitationen kunna vara misstaget?
+
+Det mest kända alternativet är Modifierad Newtonsk Dynamik, eller MOND, föreslagen av Mordehai Milgrom 1983. Den säger att under en mycket liten acceleration, ungefär 1,2 × 10^-8 centimeter per sekund i kvadrat, blir gravitationen starkare än Newtons lag förutsäger. Med den enda ändringen följer spiralgalaxernas platta rotationskurvor naturligt, utan en mörk halo [mond].
+
+MONDs styrka är att den förutsade täta mönster i galaxrotation enbart från den synliga materian. Dess svaghet är räckvidden. Den har svårigheter, utan att ändå lägga till osynlig massa, med galaxhopar, med förskjutningen i Bullet Cluster och med mönstret i den kosmiska mikrovågsbakgrunden. De flesta kosmologer behåller därför mörk materia och behandlar MOND som en ledtråd som varje slutgiltig teori måste förklara, inte som det fastslagna svaret.
+
+## Partikeln som inte har fångats
+
+Om mörk materia är en partikel växelverkar den extremt svagt med vanlig materia. Experimentet LUX-ZEPLIN, djupt under marken, övervakade flytande xenon efter sällsynta rekyl som en passerande partikel av mörk materia skulle kunna orsaka. Under 280 livedagar, en exponering på 4,2 tonår, fann det inget överskott över den förväntade bakgrunden [lz].
+
+Det nollresultatet är ändå information. Det utesluter ett intervall av de mest gynnade kandidaterna, kallade WIMP:er, för massor på 9 GeV/c^2 och däröver, ned till en växelverkansstyrka på 2,2 × 10^-48 kvadratcentimeter vid en massa på 40 GeV/c^2 [lz]. Andra kandidater, såsom axioner eller primordiala svarta hål, söks på andra sätt. Ingen har bekräftats.
+
+Det ärliga svaret har alltså två delar. Att något osynligt drar i galaxer, hopar och det tidiga universum stöds starkt. Vad detta något är förblir öppet. Mörk materia är antingen en ny del av naturen som väntar på att identifieras, eller tecknet på att gravitationen har en djupare regel som vi ännu inte har skrivit rätt. Båda svaren skulle förändra fysiken, och det är därför sökandet fortsätter i teleskop, i underjordiska detektorer och i matematiken bakom själva gravitationen.

@@ -1,0 +1,62 @@
+# fae480bfb7
+T Čo je temná hmota a mohla by byť chybou v teórii?
+D Galaxie sa otáčajú príliš rýchlo, svetlo sa ohýba okolo hmoty, ktorú nemôžeme vidieť, a raný vesmír zodpovedá tej istej chýbajúcej zložke. Z čoho sa skladá, je stále neznáme.
+S Temná hmota je názov pre hmotu, ktorá je známa zo svojej gravitácie, nie zo svetla, ktoré vydáva.
+S Kopy galaxií a špirálové galaxie sa pohybujú, akoby obsahovali oveľa viac hmoty než ich hviezdy a plyn.
+S V jednom zrážajúcom sa páre kôp je väčšina hmoty oddelená od väčšiny obyčajnej hmoty.
+S Merania raného vesmíru dávajú asi päťkrát viac temnej hmoty než obyčajnej hmoty.
+S Žiadny experiment ešte neidentifikoval časticu, ak je to častica. Zmena gravitačného zákona zostáva menšinovou alternatívou.
+K Vonkajšie časti špirálových galaxií nespomaľujú tak, ako predpovedá samotná viditeľná hmota.
+K Gravitačné šošovkovanie dokáže zmapovať hmotu tam, kde je vidieť málo obyčajnej hmoty.
+K Kozmické mikrovlnné pozadie zodpovedá vesmíru s oveľa väčším množstvom temnej hmoty než obyčajnej hmoty.
+U Z čoho sa temná hmota skladá a či je to jeden druh častíc alebo niekoľko.
+U Ako silno interaguje s obyčajnou hmotou, okrem gravitácie.
+U Či hlbšia teória gravitácie jedného dňa nahradí časť tejto myšlienky.
+===
+Pozrite sa na špirálovú galaxiu a spočítajte jej hviezdy a plyn. Potom sledujte, ako rýchlo sa otáčajú jej vonkajšie časti. Dve odpovede sa nezhodujú. Galaxia sa správa, akoby väčšina jej hmoty bola niekde inde, v podobe, ktorá nevydáva žiadne svetlo, ktoré dokážeme zachytiť. Astronómovia túto chýbajúcu hmotu nazývajú temnou hmotou [nasa].
+
+Názov je označenie problému, ešte nie názov známej látky. Môže to byť častica, ktorá nikdy nebola chytená v laboratóriu. Môže to byť niekoľko vecí. Menší počet výskumníkov tvrdí, že samotný gravitačný zákon sa na galaktických mierkach správa inak. Dôkazy musia medzi týmito čítaniami rozhodnúť a pochádzajú z veľmi odlišných miest.
+
+## Kopa, ktorá by sa mala rozletieť
+
+Prvý jasný náznak prišiel v roku 1933. Fritz Zwicky študoval kopu Coma, hustý dav galaxií, a porovnal rýchlosti jej členov s hmotou, ktorú naznačovalo ich svetlo. Rozdiely v rýchlosti boli najmenej 1,500 až 2,000 kilometrov za sekundu [zwicky]. Ak by viditeľná hmota bola všetkou hmotou, ktorá existovala, kopa by dlho nedržala pokope. Zwicky nazval neviditeľnú zložku dunkle Materie, temnou hmotou.
+
+Jeho čísla boli hrubé. Vtedajšia mierka vzdialeností bola nesprávna, bolo známych málo rýchlostí galaxií a väčšina obyčajnej hmoty v kope vôbec nie je vo hviezdach. Je to horúci plyn medzi galaxiami, nájdený neskôr röntgenovými teleskopmi. Výsledok z roku 1933 bol teda náznak, nie dôkaz. Ale problém nezmizol, keď sa merania zlepšili. Kopy stále obsahujú oveľa viac gravitujúcej hmoty, než dokážu dodať ich hviezdy a plyn.
+
+## Galaxie, ktoré odmietajú spomaliť
+
+V slnečnej sústave sa planéty vzdialenejšie od Slnka pohybujú pomalšie, pretože väčšina hmoty je sústredená v Slnku. Od špirálovej galaxie sa očakávalo, že sa za svojím jasným diskom bude správať podobne: čím ďalej je hviezda alebo oblak plynu, tým pomalšie by mal obiehať.
+
+Vera Rubin, Kent Ford a Norbert Thonnard zmerali 21 špirálových galaxií veľmi odlišných veľkostí a výsledok uverejnili v roku 1980. Ich rotačné krivky, grafy obežnej rýchlosti v závislosti od vzdialenosti od stredu, vo vonkajších oblastiach neklesali. Väčšina v najvzdialenejšom nameranom bode stále pomaly stúpala. Autori dospeli k záveru, že galaxie každej svietivosti v ich vzorke musia mať významnú hmotu za viditeľným obrazom [rubin].
+
+To je jadro dôkazov o galaxiách. Buď každá špirálová galaxia sedí vnútri veľkého hala neviditeľnej hmoty, alebo gravitácia neslabne so vzdialenosťou celkom tak, ako štandardná teória hovorí pri týchto veľmi nízkych zrýchleniach. Samotné rotačné krivky nedokážu tieto dve vysvetlenia úplne oddeliť. Iné pozorovania to dokážu.
+
+## Hmota oddelená od látky
+
+V roku 2006 Douglas Clowe a kolegovia študovali dve kopy galaxií, ktoré sa zrazili a prešli jedna cez druhú, systém s prezývkou Bullet Cluster. Pri takejto zrážke galaxie väčšinou prejdú okolo seba, zatiaľ čo horúci plyn, ktorý obsahuje väčšinu obyčajnej hmoty, narazí, zahreje sa a spomalí. Tím zmapoval celkovú hmotu gravitačným šošovkovaním, ohýbaním svetla zo vzdialenejších galaxií [clowe].
+
+Mapa hmoty nenasledovala horúci plyn. Nasledovala galaxie, posunutá od hlavnej koncentrácie obyčajnej hmoty s významnosťou 8 sigma, úrovňou, pri ktorej je náhodné zarovnanie mimoriadne nepravdepodobné. Autori tvrdili, že zmena samotného gravitačného zákona nemohla vysvetliť posun, pretože gravitácia bola sústredená tam, kde väčšina obyčajnej hmoty nebola [clowe].
+
+To neodhaľuje, čo temná hmota je. Ukazuje to, že v tomto systéme sa väčšina hmoty správa ako oddelená látka, ktorá prešla zrážkou, a nie ako malá korekcia príťažlivosti viditeľného plynu.
+
+## Raný vesmír vedie ten istý účet
+
+Štvrtá línia dôkazov pochádza z kozmického mikrovlnného pozadia, slabého svetla uvoľneného, keď sa raný vesmír stal priehľadným. Satelit Planck Európskej vesmírnej agentúry zmapoval jeho malé teplotné rozdiely po oblohe. Ich vzor závisí od toho, koľko obyčajnej hmoty a koľko temnej hmoty bolo prítomných, aby ťahali mladý vesmír [planck].
+
+Kombinovaná analýza tímu Planck dala hustotu temnej hmoty 0.120 a hustotu obyčajnej hmoty 0.0224 v jednotkách, ktoré kozmológovia používajú pre tieto veličiny. Temná hmota teda preváži obyčajnú hmotu viac než päť ku jednej [planck]. V okrúhlych číslach NASA kladie obyčajnú hmotu na asi 5 percent vesmíru, temnú hmotu na asi 27 percent a temnú energiu, oddelenú záhadu spojenú so zrýchľujúcim sa rozpínaním, na asi 68 percent [nasa].
+
+Zhoda je dôležitá. Rotácia galaxií, zrážky kôp a raný vesmír sa merajú rôznymi prístrojmi a rôznymi predpokladmi, no napriek tomu poukazujú na podobnú chýbajúcu hmotu.
+
+## Mohla by byť gravitácia chybou?
+
+Najznámejšou alternatívou je modifikovaná newtonovská dynamika, alebo MOND, ktorú v roku 1983 navrhol Mordehai Milgrom. Hovorí, že pod veľmi malým zrýchlením, asi 1.2 × 10^-8 centimetrov za sekundu na druhú, sa gravitácia stáva silnejšou, než predpovedá Newtonov zákon. S touto jedinou zmenou ploché rotačné krivky špirálových galaxií vyplývajú prirodzene, bez temného hala [mond].
+
+Silou MOND je, že predpovedala tesné vzory v rotácii galaxií len z viditeľnej hmoty. Jej slabosťou je dosah. Má ťažkosti, bez toho, aby aj tak pridala nejakú neviditeľnú hmotu, s kopami galaxií, s posunom Bullet Cluster a so vzorom kozmického mikrovlnného pozadia. Väčšina kozmológov preto ponecháva temnú hmotu a MOND považuje za stopu, ktorú musí vysvetliť každá konečná teória, nie za ustálenú odpoveď.
+
+## Častica, ktorá nebola chytená
+
+Ak je temná hmota častica, interaguje s obyčajnou hmotou mimoriadne slabo. Experiment LUX-ZEPLIN, hlboko pod zemou, sledoval tekutý xenón kvôli vzácnym odrazom, ktoré by prechádzajúca častica temnej hmoty mohla spôsobiť. Za 280 aktívnych dní, expozíciu 4.2 tony-roky, nenašiel žiadny prebytok nad očakávaným pozadím [lz].
+
+Tento nulový výsledok je stále informáciou. Vylučuje rozsah najobľúbenejších kandidátov, nazývaných WIMP, pre hmotnosti 9 GeV/c^2 a vyššie, až po silu interakcie 2.2 × 10^-48 štvorcových centimetrov pri hmotnosti 40 GeV/c^2 [lz]. Iní kandidáti, ako axióny alebo primordiálne čierne diery, sa hľadajú inými spôsobmi. Žiadny nebol potvrdený.
+
+Čestná odpoveď má teda dve časti. Že niečo neviditeľné ťahá galaxie, kopy a raný vesmír, je silne podporené. Čo to niečo je, zostáva otvorené. Temná hmota je buď novou súčasťou prírody, ktorá čaká na identifikáciu, alebo znakom, že gravitácia má hlbšie pravidlo, ktoré sme ešte nenapísali správne. Ktorákoľvek odpoveď by zmenila fyziku, a preto hľadanie pokračuje v teleskopoch, v podzemných detektoroch a v matematike samotnej gravitácie.

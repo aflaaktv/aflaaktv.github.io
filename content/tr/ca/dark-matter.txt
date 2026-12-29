@@ -1,0 +1,62 @@
+# fae480bfb7
+T Què és la matèria fosca, i podria ser un error de la teoria?
+D Les galàxies giren massa de pressa, la llum es corba al voltant d'una massa que no podem veure, i l'univers primerenc encaixa amb el mateix ingredient que falta. De què està feta encara és desconegut.
+S La matèria fosca és el nom d'una massa que es coneix per la seva gravetat, no per la llum que emet.
+S Els cúmuls de galàxies i les galàxies espirals es mouen com si continguessin molta més massa que les seves estrelles i el seu gas.
+S En una parella de cúmuls en col·lisió, la major part de la massa està separada de la major part de la matèria ordinària.
+S Les mesures de l'univers primerenc donen unes cinc vegades més matèria fosca que matèria ordinària.
+S Cap experiment no ha identificat encara la partícula, si és una partícula. Canviar la llei de la gravetat continua sent una alternativa minoritària.
+K Les parts externes de les galàxies espirals no s'alenteixen com prediu només la massa visible.
+K Les lents gravitacionals poden cartografiar massa on es veu poca matèria ordinària.
+K El fons còsmic de microones encaixa amb un univers amb molta més matèria fosca que matèria ordinària.
+U De què està feta la matèria fosca, i si és un sol tipus de partícula o diversos.
+U Amb quina força interactua amb la matèria ordinària, més enllà de la gravetat.
+U Si una teoria més profunda de la gravetat substituirà algun dia part de la idea.
+===
+Mireu una galàxia espiral i sumeu les seves estrelles i el seu gas. Després observeu amb quina rapidesa giren les seves parts externes. Les dues respostes no coincideixen. La galàxia es comporta com si la major part de la seva massa fos en un altre lloc, en una forma que no emet cap llum que puguem detectar. Els astrònoms anomenen aquesta massa que falta matèria fosca [nasa].
+
+El nom és una etiqueta per a un problema, encara no el nom d'una substància coneguda. Pot ser una partícula que mai no s'ha capturat en un laboratori. Pot ser diverses coses. Un nombre més petit d'investigadors sosté que la llei de la gravetat mateixa es comporta de manera diferent a escales galàctiques. L'evidència ha de decidir entre aquestes lectures, i prové de llocs molt diferents.
+
+## Un cúmul que s'hauria de desfer
+
+El primer indici clar va arribar el 1933. Fritz Zwicky va estudiar el cúmul de Coma, una multitud densa de galàxies, i va comparar les velocitats dels seus membres amb la massa que suggeria la seva llum. Les diferències de velocitat eren d'almenys 1,500 a 2,000 quilòmetres per segon [zwicky]. Si la matèria visible fos tota la massa que hi havia, el cúmul no es mantindria unit durant gaire temps. Zwicky va anomenar el component invisible dunkle Materie, matèria fosca.
+
+Les seves xifres eren aproximades. L'escala de distàncies de l'època era errònia, es coneixien poques velocitats de galàxies, i la major part de la matèria ordinària d'un cúmul no és gens en les estrelles. És gas calent entre les galàxies, descobert més tard amb telescopis de raigs X. Així doncs, el resultat de 1933 era un indici, no una prova. Però el problema no va desaparèixer quan les mesures van millorar. Els cúmuls encara contenen molta més massa gravitant de la que poden aportar les seves estrelles i el seu gas.
+
+## Galàxies que es neguen a alentir-se
+
+Al Sistema Solar, els planetes més allunyats del Sol es mouen més lentament, perquè la major part de la massa està concentrada al Sol. S'esperava que una galàxia espiral es comportés de manera semblant més enllà del seu disc brillant: com més lluny fos una estrella o un núvol de gas, més lentament hauria d'orbitar.
+
+Vera Rubin, Kent Ford i Norbert Thonnard van mesurar 21 galàxies espirals de mides molt diferents i van publicar el resultat el 1980. Les seves corbes de rotació, gràfics de la velocitat orbital en funció de la distància al centre, no baixaven a les regions externes. La majoria encara pujaven lentament al punt mesurat més llunyà. Els autors van concloure que les galàxies de totes les lluminositats de la seva mostra havien de tenir una massa significativa més enllà de la imatge visible [rubin].
+
+Aquest és el nucli de l'evidència de les galàxies. O bé cada galàxia espiral es troba dins d'un gran halo de massa invisible, o bé la gravetat no s'afebleix amb la distància exactament com diu la teoria estàndard en aquestes acceleracions tan baixes. Les corbes de rotació per si soles no poden separar del tot aquestes dues explicacions. Altres observacions sí que poden.
+
+## Massa separada de la matèria
+
+El 2006, Douglas Clowe i els seus col·legues van estudiar dos cúmuls de galàxies que havien col·lidit i s'havien travessat l'un a l'altre, un sistema anomenat Bullet Cluster. En una col·lisió així, les galàxies majoritàriament passen les unes al costat de les altres, mentre que el gas calent que conté la major part de la matèria ordinària xoca, s'escalfa i s'alenteix. L'equip va cartografiar la massa total mitjançant lents gravitacionals, la curvatura de la llum de galàxies més llunyanes [clowe].
+
+El mapa de massa no seguia el gas calent. Seguia les galàxies, desplaçat respecte a la concentració principal de matèria ordinària amb una significació de 8 sigma, un nivell en què una alineació per atzar és extremadament improbable. Els autors van argumentar que canviar només la llei de la gravetat no podia explicar el desplaçament, perquè la gravetat estava centrada on no hi havia la major part de la matèria ordinària [clowe].
+
+Això no revela què és la matèria fosca. Sí que mostra que, en aquest sistema, la major part de la massa es comporta com una substància separada que va travessar la col·lisió, i no com una petita correcció de l'atracció del gas visible.
+
+## L'univers primerenc manté el mateix compte
+
+Una quarta línia d'evidència prové del fons còsmic de microones, la llum tènue alliberada quan l'univers primerenc es va tornar transparent. El satèl·lit Planck de l'Agència Espacial Europea va cartografiar les seves petites diferències de temperatura arreu del cel. El seu patró depèn de quanta matèria ordinària i quanta matèria fosca hi havia per estirar l'univers jove [planck].
+
+L'anàlisi combinada de l'equip de Planck va donar una densitat de matèria fosca de 0.120 i una densitat de matèria ordinària de 0.0224, en les unitats que els cosmòlegs fan servir per a aquestes quantitats. La matèria fosca supera, doncs, la matèria ordinària en més de cinc a un [planck]. En termes aproximats, la NASA situa la matèria ordinària en aproximadament el 5 per cent de l'univers, la matèria fosca en aproximadament el 27 per cent i l'energia fosca, un misteri separat vinculat a l'acceleració de l'expansió, en aproximadament el 68 per cent [nasa].
+
+La concordança és important. La rotació de les galàxies, les col·lisions de cúmuls i l'univers primerenc es mesuren amb instruments diferents i supòsits diferents, però apunten a una massa que falta semblant.
+
+## Podria la gravetat ser l'error?
+
+L'alternativa més coneguda és la dinàmica newtoniana modificada, o MOND, proposada per Mordehai Milgrom el 1983. Diu que per sota d'una acceleració molt petita, d'aproximadament 1.2 × 10^-8 centímetres per segon al quadrat, la gravetat esdevé més forta del que prediu la llei de Newton. Amb aquest únic canvi, les corbes de rotació planes de les galàxies espirals se segueixen de manera natural, sense un halo fosc [mond].
+
+La força de MOND és que va predir patrons estrets en la rotació de les galàxies només a partir de la matèria visible. La seva feblesa és l'abast. Té dificultats, sense afegir de tota manera una mica de massa invisible, amb els cúmuls de galàxies, amb el desplaçament del Bullet Cluster i amb el patró del fons còsmic de microones. La majoria dels cosmòlegs, per tant, mantenen la matèria fosca i tracten MOND com una pista que qualsevol teoria final ha d'explicar, no com la resposta establerta.
+
+## La partícula que no s'ha capturat
+
+Si la matèria fosca és una partícula, interactua amb la matèria ordinària de manera extremadament feble. L'experiment LUX-ZEPLIN, profundament sota terra, va observar xenó líquid a la recerca de reculades rares que una partícula de matèria fosca de pas podria causar. En 280 dies actius, una exposició de 4.2 tones-any, no va trobar cap excés per sobre del fons esperat [lz].
+
+Aquest resultat nul també és informació. Descarta un rang dels candidats més afavorits, anomenats WIMP, per a masses de 9 GeV/c^2 i superiors, fins a una força d'interacció de 2.2 × 10^-48 centímetres quadrats a una massa de 40 GeV/c^2 [lz]. Altres candidats, com els axions o els forats negres primordials, es busquen d'altres maneres. Cap no s'ha confirmat.
+
+Així doncs, la resposta honesta té dues parts. Que alguna cosa invisible estira les galàxies, els cúmuls i l'univers primerenc està fortament recolzat. Què és aquesta cosa continua obert. La matèria fosca és o bé una part nova de la natura que espera ser identificada, o bé el senyal que la gravetat té una regla més profunda que encara no hem escrit correctament. Qualsevol de les dues respostes canviaria la física, i per això la cerca continua als telescopis, als detectors subterranis i a les matemàtiques de la gravetat mateixa.

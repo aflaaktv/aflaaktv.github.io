@@ -1,0 +1,62 @@
+# fae480bfb7
+T Czym jest ciemna materia i czy może być błędem w teorii?
+D Galaktyki wirują zbyt szybko, światło ugina się wokół masy, której nie widzimy, a wczesny Wszechświat pasuje do tego samego brakującego składnika. Z czego się składa, nadal nie wiadomo.
+S Ciemna materia to nazwa masy znanej z jej grawitacji, a nie ze światła, które emituje.
+S Gromady galaktyk i galaktyki spiralne poruszają się tak, jakby zawierały znacznie więcej masy niż ich gwiazdy i gaz.
+S W jednej zderzającej się parze gromad większość masy jest oddzielona od większości zwykłej materii.
+S Pomiary wczesnego Wszechświata dają około pięć razy więcej ciemnej materii niż zwykłej materii.
+S Żaden eksperyment nie zidentyfikował jeszcze cząstki, jeśli jest cząstką. Zmiana prawa grawitacji pozostaje alternatywą mniejszości.
+K Zewnętrzne części galaktyk spiralnych nie zwalniają tak, jak przewiduje sama widoczna masa.
+K Soczewkowanie grawitacyjne może mapować masę tam, gdzie widać mało zwykłej materii.
+K Kosmiczne mikrofalowe promieniowanie tła pasuje do Wszechświata z znacznie większą ilością ciemnej materii niż zwykłej materii.
+U Z czego składa się ciemna materia i czy jest jednym rodzajem cząstki, czy kilkoma.
+U Jak silnie oddziałuje ze zwykłą materią poza grawitacją.
+U Czy głębsza teoria grawitacji pewnego dnia zastąpi część tej idei.
+===
+Spójrz na galaktykę spiralną i zsumuj jej gwiazdy i gaz. Potem obserwuj, jak szybko obracają się jej zewnętrzne części. Dwie odpowiedzi się nie zgadzają. Galaktyka zachowuje się tak, jakby większość jej masy była gdzieś indziej, w formie, która nie emituje światła, jakie możemy wykryć. Astronomowie nazywają tę brakującą masę ciemną materią [nasa].
+
+Nazwa jest etykietą problemu, a nie jeszcze nazwą znanej substancji. Może być cząstką, która nigdy nie została złapana w laboratorium. Może być kilkoma rzeczami. Mniejsza liczba badaczy twierdzi, że samo prawo grawitacji zachowuje się inaczej w skalach galaktycznych. Dowody muszą rozstrzygnąć między tymi odczytaniami, a pochodzą z bardzo różnych miejsc.
+
+## Gromada, która powinna się rozlecieć
+
+Pierwsza wyraźna wskazówka pojawiła się w 1933 roku. Fritz Zwicky badał gromadę Coma, gęsty tłum galaktyk, i porównał prędkości jej członków z masą sugerowaną przez ich światło. Różnice prędkości wynosiły co najmniej 1,500 do 2,000 kilometrów na sekundę [zwicky]. Gdyby widoczna materia była całą istniejącą masą, gromada nie utrzymałaby się razem długo. Zwicky nazwał niewidoczną składową dunkle Materie, ciemną materią.
+
+Jego liczby były przybliżone. Skala odległości tamtych czasów była błędna, znano prędkości niewielu galaktyk, a większość zwykłej materii w gromadzie wcale nie znajduje się w gwiazdach. Jest to gorący gaz między galaktykami, znaleziony później za pomocą teleskopów rentgenowskich. Wynik z 1933 roku był więc wskazówką, a nie dowodem. Ale problem nie zniknął, gdy pomiary się poprawiły. Gromady nadal zawierają znacznie więcej masy grawitującej, niż mogą dostarczyć ich gwiazdy i gaz.
+
+## Galaktyki, które odmawiają zwolnienia
+
+W Układzie Słonecznym planety dalsze od Słońca poruszają się wolniej, ponieważ większość masy jest skupiona w Słońcu. Oczekiwano, że galaktyka spiralna poza swoim jasnym dyskiem zachowa się w podobny sposób: im dalej gwiazda lub obłok gazu, tym wolniej powinien orbitować.
+
+Vera Rubin, Kent Ford i Norbert Thonnard zmierzyli 21 galaktyk spiralnych o bardzo różnych rozmiarach i opublikowali wynik w 1980 roku. Ich krzywe rotacji, wykresy prędkości orbitalnej względem odległości od środka, nie opadały w obszarach zewnętrznych. Większość nadal powoli rosła w najdalszym zmierzonym punkcie. Autorzy doszli do wniosku, że galaktyki o każdej jasności w ich próbie muszą mieć znaczną masę poza widocznym obrazem [rubin].
+
+To jest serce dowodów galaktycznych. Albo każda galaktyka spiralna siedzi wewnątrz wielkiego halo niewidocznej masy, albo grawitacja nie słabnie z odległością dokładnie tak, jak mówi standardowa teoria przy tych bardzo niskich przyspieszeniach. Same krzywe rotacji nie mogą w pełni rozdzielić tych dwóch wyjaśnień. Inne obserwacje mogą.
+
+## Masa oddzielona od materii
+
+W 2006 roku Douglas Clowe i współpracownicy badali dwie gromady galaktyk, które zderzyły się i przeszły przez siebie, układ nazywany Gromadą Pocisk. W takim zderzeniu galaktyki głównie mijają się nawzajem, podczas gdy gorący gaz, który zawiera większość zwykłej materii, zderza się, nagrzewa i zwalnia. Zespół zmapował całkowitą masę za pomocą soczewkowania grawitacyjnego, uginania światła bardziej odległych galaktyk [clowe].
+
+Mapa masy nie podążała za gorącym gazem. Podążała za galaktykami, przesunięta względem głównej koncentracji zwykłej materii ze znaczeniem 8 sigma, poziomem, przy którym przypadkowe ustawienie jest niezwykle mało prawdopodobne. Autorzy twierdzili, że sama zmiana prawa grawitacji nie mogła wyjaśnić przesunięcia, ponieważ grawitacja była skupiona tam, gdzie większości zwykłej materii nie było [clowe].
+
+To nie ujawnia, czym jest ciemna materia. Pokazuje, że w tym układzie większość masy zachowuje się jak odrębna substancja, która przeszła przez zderzenie, a nie jak mała korekta przyciągania widocznego gazu.
+
+## Wczesny Wszechświat prowadzi ten sam rachunek
+
+Czwarta linia dowodów pochodzi z kosmicznego mikrofalowego promieniowania tła, słabego światła uwolnionego, gdy wczesny Wszechświat stał się przezroczysty. Satelita Planck Europejskiej Agencji Kosmicznej zmapował jego drobne różnice temperatury na niebie. Ich wzór zależy od tego, ile zwykłej materii i ile ciemnej materii było obecnych, by ciągnąć młody Wszechświat [planck].
+
+Połączona analiza zespołu Planck dała gęstość ciemnej materii 0.120 i gęstość zwykłej materii 0.0224, w jednostkach, których kosmologowie używają dla tych wielkości. Ciemna materia przeważa więc nad zwykłą materią w stosunku ponad pięć do jednego [planck]. W zaokrągleniu NASA określa zwykłą materię na około 5 procent Wszechświata, ciemną materię na około 27 procent, a ciemną energię, odrębną tajemnicę związaną z przyspieszającym rozszerzaniem, na około 68 procent [nasa].
+
+Zgodność ma znaczenie. Rotacja galaktyk, zderzenia gromad i wczesny Wszechświat są mierzone różnymi instrumentami i przy różnych założeniach, a mimo to wskazują na podobną brakującą masę.
+
+## Czy grawitacja może być błędem?
+
+Najbardziej znaną alternatywą jest zmodyfikowana dynamika newtonowska, czyli MOND, zaproponowana przez Mordehai Milgroma w 1983 roku. Mówi ona, że poniżej bardzo małego przyspieszenia, około 1.2 × 10^-8 centymetrów na sekundę do kwadratu, grawitacja staje się silniejsza, niż przewiduje prawo Newtona. Przy tej jednej zmianie płaskie krzywe rotacji galaktyk spiralnych wynikają naturalnie, bez ciemnego halo [mond].
+
+Siłą MOND jest to, że przewidziała ścisłe wzorce w rotacji galaktyk na podstawie samej widocznej materii. Jej słabością jest zasięg. Ma trudność, bez dodawania mimo wszystko pewnej niewidocznej masy, z gromadami galaktyk, z przesunięciem w Gromadzie Pocisk i ze wzorem kosmicznego mikrofalowego promieniowania tła. Większość kosmologów zachowuje więc ciemną materię i traktuje MOND jako wskazówkę, którą musi wyjaśnić każda ostateczna teoria, a nie jako ustaloną odpowiedź.
+
+## Cząstka, która nie została złapana
+
+Jeśli ciemna materia jest cząstką, oddziałuje ze zwykłą materią niezwykle słabo. Eksperyment LUX-ZEPLIN, głęboko pod ziemią, obserwował ciekły ksenon w poszukiwaniu rzadkich odrzutów, które mogłaby spowodować przechodząca cząstka ciemnej materii. W ciągu 280 żywych dni, ekspozycji 4.2 tony-lat, nie znalazł nadwyżki ponad oczekiwane tło [lz].
+
+Ten zerowy wynik jest nadal informacją. Wyklucza zakres najbardziej uprzywilejowanych kandydatów, zwanych WIMPs, dla mas 9 GeV/c^2 i wyższych, aż do siły oddziaływania 2.2 × 10^-48 centymetrów kwadratowych przy masie 40 GeV/c^2 [lz]. Innych kandydatów, takich jak aksjony lub pierwotne czarne dziury, poszukuje się w inny sposób. Żaden nie został potwierdzony.
+
+Uczciwa odpowiedź ma więc dwie części. To, że coś niewidzialnego ciągnie galaktyki, gromady i wczesny Wszechświat, jest silnie poparte. Czym to coś jest, pozostaje otwarte. Ciemna materia jest albo nową częścią przyrody czekającą na identyfikację, albo znakiem, że grawitacja ma głębszą regułę, której jeszcze nie zapisaliśmy poprawnie. Każda odpowiedź zmieniłaby fizykę, dlatego poszukiwania trwają w teleskopach, w podziemnych detektorach i w matematyce samej grawitacji.

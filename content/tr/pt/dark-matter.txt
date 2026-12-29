@@ -1,0 +1,62 @@
+# fae480bfb7
+T O que é a matéria escura e poderia ser um erro na teoria?
+D As galáxias giram depressa demais, a luz curva-se em torno de massa que não vemos e o universo primitivo encaixa no mesmo ingrediente em falta. De que é feita continua a ser desconhecido.
+S Matéria escura é o nome de massa conhecida pela sua gravidade, não pela luz que emite.
+S Os enxames de galáxias e as galáxias espirais movem-se como se contivessem muito mais massa do que as suas estrelas e o seu gás.
+S Num par de enxames em colisão, a maior parte da massa está separada da maior parte da matéria comum.
+S As medições do universo primitivo dão cerca de cinco vezes mais matéria escura do que matéria comum.
+S Nenhuma experiência identificou ainda a partícula, se for uma partícula. Mudar a lei da gravidade continua a ser uma alternativa minoritária.
+K As partes exteriores das galáxias espirais não abrandam como a massa visível sozinha prevê.
+K As lentes gravitacionais podem mapear massa onde se vê pouca matéria comum.
+K A radiação cósmica de fundo em micro-ondas encaixa num universo com muito mais matéria escura do que matéria comum.
+U De que é feita a matéria escura e se é um tipo de partícula ou vários.
+U Com que força interage com a matéria comum, além da gravidade.
+U Se uma teoria mais profunda da gravidade substituirá um dia parte da ideia.
+===
+Olhe para uma galáxia espiral e some as suas estrelas e o seu gás. Depois observe a que velocidade as suas partes exteriores giram. As duas respostas não concordam. A galáxia comporta-se como se a maior parte da sua massa estivesse noutro lugar, numa forma que não emite luz que possamos detetar. Os astrónomos chamam a essa massa em falta matéria escura [nasa].
+
+O nome é um rótulo para um problema, ainda não o nome de uma substância conhecida. Pode ser uma partícula que nunca foi capturada num laboratório. Pode ser várias coisas. Um número menor de investigadores argumenta que a própria lei da gravidade se comporta de modo diferente nas escalas das galáxias. As provas têm de decidir entre essas leituras, e vêm de lugares muito diferentes.
+
+## Um enxame que deveria desfazer-se
+
+O primeiro indício claro surgiu em 1933. Fritz Zwicky estudou o enxame de Coma, uma multidão densa de galáxias, e comparou as velocidades dos seus membros com a massa sugerida pela sua luz. As diferenças de velocidade eram de pelo menos 1.500 a 2.000 quilómetros por segundo [zwicky]. Se a matéria visível fosse toda a massa, o enxame não se manteria unido por muito tempo. Zwicky chamou à componente invisível dunkle Materie, matéria escura.
+
+Os seus números eram grosseiros. A escala de distâncias da época estava errada, conheciam-se poucas velocidades de galáxias e a maior parte da matéria comum num enxame não está de todo nas estrelas. É gás quente entre as galáxias, encontrado mais tarde com telescópios de raios X. Assim, o resultado de 1933 foi um indício, não uma prova. Mas o problema não desapareceu quando as medições melhoraram. Os enxames continuam a conter muito mais massa gravitacional do que as suas estrelas e o seu gás podem fornecer.
+
+## Galáxias que se recusam a abrandar
+
+No Sistema Solar, os planetas mais afastados do Sol movem-se mais devagar, porque a maior parte da massa está concentrada no Sol. Esperava-se que uma galáxia espiral se comportasse de modo semelhante além do seu disco brilhante: quanto mais longe estiver uma estrela ou nuvem de gás, mais devagar deveria orbitar.
+
+Vera Rubin, Kent Ford e Norbert Thonnard mediram 21 galáxias espirais de tamanhos muito diferentes e publicaram o resultado em 1980. As suas curvas de rotação, gráficos da velocidade orbital em função da distância ao centro, não caíam nas regiões exteriores. A maioria ainda subia lentamente no ponto medido mais afastado. Os autores concluíram que as galáxias de todas as luminosidades da sua amostra deviam ter massa significativa além da imagem visível [rubin].
+
+Esse é o cerne das provas das galáxias. Ou cada galáxia espiral está dentro de um grande halo de massa invisível, ou a gravidade não enfraquece com a distância exatamente como a teoria padrão diz nestas acelerações muito baixas. As curvas de rotação sozinhas não conseguem separar por completo essas duas explicações. Outras observações conseguem.
+
+## Massa separada da matéria
+
+Em 2006, Douglas Clowe e colegas estudaram dois enxames de galáxias que tinham colidido e atravessado um pelo outro, um sistema apelidado de Enxame Bala. Numa colisão assim, as galáxias passam em grande parte umas pelas outras, enquanto o gás quente que contém a maior parte da matéria comum colide, aquece e abranda. A equipa mapeou a massa total por lentes gravitacionais, a curvatura da luz de galáxias mais distantes [clowe].
+
+O mapa de massa não seguiu o gás quente. Seguiu as galáxias, deslocado da principal concentração de matéria comum com uma significância de 8 sigma, um nível em que um alinhamento por acaso é extremamente improvável. Os autores argumentaram que mudar apenas a lei da gravidade não podia explicar o deslocamento, porque a gravidade estava centrada onde a maior parte da matéria comum não estava [clowe].
+
+Isto não revela o que é a matéria escura. Mostra que, neste sistema, a maior parte da massa se comporta como uma substância separada que atravessou a colisão, e não como uma pequena correção à atração do gás visível.
+
+## O universo primitivo mantém a mesma conta
+
+Uma quarta linha de provas vem da radiação cósmica de fundo em micro-ondas, a luz ténue libertada quando o universo primitivo se tornou transparente. O satélite Planck da Agência Espacial Europeia mapeou as suas pequenas diferenças de temperatura em todo o céu. O seu padrão depende de quanta matéria comum e quanta matéria escura estavam presentes para puxar o jovem universo [planck].
+
+A análise combinada da equipa Planck deu uma densidade de matéria escura de 0,120 e uma densidade de matéria comum de 0,0224, nas unidades que os cosmólogos usam para estas quantidades. A matéria escura supera, portanto, a matéria comum em mais de cinco para um [planck]. Em números redondos, a NASA coloca a matéria comum em cerca de 5 por cento do universo, a matéria escura em cerca de 27 por cento e a energia escura, um mistério separado ligado à expansão acelerada, em cerca de 68 por cento [nasa].
+
+A concordância importa. A rotação das galáxias, as colisões de enxames e o universo primitivo são medidos com instrumentos diferentes e pressupostos diferentes, mas apontam para uma massa em falta semelhante.
+
+## Poderia a gravidade ser o erro?
+
+A alternativa mais conhecida é a Dinâmica Newtoniana Modificada, ou MOND, proposta por Mordehai Milgrom em 1983. Diz que abaixo de uma aceleração muito pequena, cerca de 1,2 × 10^-8 centímetros por segundo ao quadrado, a gravidade torna-se mais forte do que a lei de Newton prevê. Com essa única mudança, as curvas de rotação planas das galáxias espirais seguem-se naturalmente, sem um halo escuro [mond].
+
+A força da MOND é ter previsto padrões apertados na rotação das galáxias apenas a partir da matéria visível. A sua fraqueza é o alcance. Tem dificuldade, sem acrescentar mesmo assim alguma massa invisível, com os enxames de galáxias, com o deslocamento do Enxame Bala e com o padrão da radiação cósmica de fundo em micro-ondas. A maioria dos cosmólogos mantém, portanto, a matéria escura e trata a MOND como um indício que qualquer teoria final tem de explicar, não como a resposta estabelecida.
+
+## A partícula que não foi capturada
+
+Se a matéria escura for uma partícula, interage com a matéria comum de forma extremamente fraca. A experiência LUX-ZEPLIN, bem fundo no subsolo, vigiou xénon líquido em busca de recuos raros que uma partícula de matéria escura de passagem pudesse causar. Em 280 dias ativos, uma exposição de 4,2 toneladas-ano, não encontrou excesso acima do fundo esperado [lz].
+
+Esse resultado nulo continua a ser informação. Exclui uma gama dos candidatos mais favorecidos, chamados WIMP, para massas de 9 GeV/c^2 e acima, até uma força de interação de 2,2 × 10^-48 centímetros quadrados a uma massa de 40 GeV/c^2 [lz]. Outros candidatos, como axiões ou buracos negros primordiais, são procurados de outras formas. Nenhum foi confirmado.
+
+A resposta honesta tem, portanto, duas partes. Que algo invisível puxa galáxias, enxames e o universo primitivo é fortemente apoiado. O que é esse algo continua em aberto. A matéria escura é ou uma nova parte da natureza à espera de ser identificada, ou o sinal de que a gravidade tem uma regra mais profunda que ainda não escrevemos corretamente. Qualquer das respostas mudaria a física, e é por isso que a busca continua nos telescópios, nos detetores subterrâneos e na matemática da própria gravidade.
