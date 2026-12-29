@@ -1,0 +1,51 @@
+# 1de5614a69
+T Mikä räjähti Siperian yllä vuonna 1908?
+D Tunguskan arvoitus: suurin kosminen törmäys, jota ihmiset ovat uudella ajalla todistaneet, ilman kraatteria ja ilman kiveä.
+S Pieni avaruudesta tullut kappale räjähti kilometrien korkeudella Siperian metsien yllä 30. kesäkuuta 1908 eikä jättänyt kraatteria.
+S Puita kaatui arviolta noin 2 150 neliökilometrin alueella, ja ainakin 3 ihmistä kuoli.
+S Useimmat tutkijat pitävät sitä asteroidin kaltaisena kappaleena eivätkä komeettana, mutta yhtäkään palaa siitä ei ole varmasti tunnistettu.
+S Sen koosta kiistellään yhä, samoin Tšekojärvestä: syntyikö järvi sen kappaleesta?
+K Räjähdys tapahtui ilmassa, kilometrien korkeudella, eikä kraatteria syntynyt.
+K Seismografit mittasivat voimakkuudeltaan 5:n maanjäristystä vastaavan tärähdyksen, ja ilmapuntarit Englannissa havaitsivat paineaallon kahdesti.
+K Keskellä puiden rungot jäivät pystyyn. Ympärillä puut kaatuivat ulospäin osoittaen.
+K Ainakin 30 ihmistä oli kaatuneiden puiden alueella tai sen lähellä, ja ainakin 3 kuoli.
+U Mistä kappale tarkalleen koostui, sillä yhtäkään palaa siitä ei ole varmasti tunnistettu.
+U Sen todellinen koko ja tulokulma. Julkaistut arviot eroavat toisistaan jopa noin kaksinkertaisesti.
+U Onko Tšekojärvi törmäyskraatteri. Pohjan kairaus voi joskus vastata tähän.
+U Kuinka moneen ihmiseen se todella vaikutti, sillä kertomukset kerättiin vuosia myöhemmin ja osa niistä katosi.
+===
+Aamulla 30. kesäkuuta 1908 Keski-Siperian asukkaat näkivät tulipallon kulkevan taivaan poikki. Sitten räjähdys jyrisi Kivisen Tunguskan joen lähimetsien yllä. Maanviljelijä Sergei Semjonov söi aamiaista noin 65 kilometrin päässä. Koko pohjoinen taivas näytti hänestä olevan tulessa, hän tunsi kovan kuumuuden, ja sitten isku heitti hänet tuolilta [aps]. Noin 70 kilometrin päässä ihmisiä kaatui maahan kauppa-asemalla. Seismografit mittasivat voimakkuudeltaan 5:n maanjäristystä vastaavan tärähdyksen, ja ilmapuntarit Englannissa havaitsivat paineaallon kahdesti, kerran sen saapuessa ja kerran sen kierrettyä maapallon [sciencenews].
+
+Silti tutkijat eivät löytäneet kraatteria eivätkä taivaalta pudonnutta kiveä, kun he viimein pääsivät paikalle. Yli sata vuotta myöhemmin tutkijat ovat yksimielisiä monesta asiasta mutta eivät kaikesta.
+
+## Kaksikymmentä vuotta myöhästynyt retkikunta
+
+Alue on syrjäinen, ja sitten tulivat ensimmäinen maailmansota ja Venäjän vallankumous. Ensimmäinen retkikunta viivästyi noin kaksi vuosikymmentä, sanoo fyysikko Giuseppe Longo Bolognan yliopistosta [sciencenews]. Mineralogi Leonid Kulik yritti päästä paikalle vuonna 1921 Neuvostoliiton tiedeakatemian lähettämänä, mutta ankarat olot pysäyttivät hänet. Vuonna 1927 hän pääsi räjähdyspaikalle evenkimetsästäjien avulla [aps].
+
+Kulik löysi laajalta alueelta maahan kaatuneen metsän. Keskellä rungot seisoivat yhä, mutta ne olivat oksattomia ja kärventyneitä. Kauempana puut olivat kaatuneet linjoihin, jotka osoittavat ulospäin kuin pyörän pinnat [aps]. Alueen, jolla puita kaatui, arvioidaan olevan noin 2 150 neliökilometriä [sciencenews]. Tutkija Andrei Olhovatov huomauttaa kuitenkin, että luku sisältää jokaisen paikan, jossa kaatui muutamakin puu. Täysin tuhoutunut alue on paljon pienempi, noin 500 neliökilometriä tutkija Žuravljovin kartan mukaan, ja puuryhmiä säilyi aivan keskustan lähelläkin [olkhovatov].
+
+Kulik kuivatti yhden soista, koska uskoi sen olevan törmäyskraatteri. Se ei ollutkaan [aps].
+
+## Mistä tutkijat ovat yksimielisiä
+
+**Se oli räjähdys ilmassa, ei törmäys maahan.** Useimmat tutkijat katsovat, että pieni avaruudesta tullut kappale räjähti muutaman kilometrin korkeudella ennen kuin osui maahan ja että siksi kraatteria ei syntynyt [sciencenews] [aps]. Tuhot viittaavat räjähdykseen 6–8 kilometrin korkeudella, ja sen energia oli noin 15 megatonnia TNT:tä [sciencenews].
+
+**Se tappoi ihmisiä.** Vuonna 2019 Peter Jenniskens SETI-instituutista ja kollegat Venäjän tiedeakatemiasta kokosivat silminnäkijöiden kertomukset. He totesivat, että ainakin 30 ihmistä oli kaatuneiden puiden alueella tai sen lähellä, että ainakin 3 kuoli tapahtuman vuoksi heti tai myöhemmin ja että moni menetti tajuntansa. Rikkoutunut lasi muodosti perhosen muotoisen kuvion, joka oli neljästä viiteen kertaa leveämpi kuin Tšeljabinskin meteorin tuhot vuonna 2013 [casualties]. Tutkijat huomauttavat, että osa kertomuksista on kadonnut ja osa on keskenään ristiriidassa [casualties].
+
+**Tällaiset tapahtumat ovat harvinaisia.** Venäjän Tšeljabinskin yllä vuonna 2013 räjähtänyt meteori oli viisikerroksisen talon kokoinen kivi. Sen paineaalto rikkoi noin miljoona ikkunaa ja haavoitti yli tuhatta ihmistä, mutta se ei kaatanut yhtään puuta eikä rakennusta [nasa]. Tunguskan kappale oli paljon suurempi. Vuonna 2018 Lorien Wheeler ja Donovan Mathias simuloivat NASAn Amesin tutkimuskeskukselle tekemässään työssä tietokonemallilla 50 miljoonaa Tunguskan kokoista törmäystä [pair]. NASAn artikkelit Icarus-lehden erikoisnumerossa päätyivät siihen, että tällaisia kokonaisen alueen tuhoavia törmäyksiä sattuu kerran muutamassa tuhannessa vuodessa eikä kerran muutamassa sadassa vuodessa, kuten oli luultu [nasa].
+
+## Mistä yhä kiistellään
+
+**Oliko se kivi vai komeetta?** Vuonna 1930 brittiläinen tähtitieteilijä F. J. W. Whipple ehdotti, että se oli komeetta, ja jotkut ovat yhdistäneet sen Encken komeettaan [aps]. Arvostelijat huomauttavat, että jäinen komeetta olisi hajonnut ennen kuin olisi päässyt niin alas. Kannattajat vastaavat, että sammunut komeetta, jolla on kivinen kuori, olisi ehkä pysynyt koossa [aps]. Nykyään vallitsee käsitys, että se oli asteroidin kaltainen kappale: vuoden 2001 tutkimus sen radasta antoi 83 prosentin todennäköisyyden sille, että se tuli asteroidivyöhykkeeltä [aps]. NASAn vuoden 2019 tutkimusten mukaan vahvin ehdokas on kivinen, ei jäinen [nasa].
+
+**Kuinka suuri ja kuinka voimakas se oli?** Tässä luvut eroavat. NASAn vuoden 2019 arviot antavat läpimitaksi 50–80 metriä, tulonopeudeksi noin 55 000 kilometriä tunnissa, energiaksi 10–30 megatonnia ja hajoamiskorkeudeksi suunnilleen 10–15 kilometriä [nasa]. Fyysikko Mark Boslough Sandian kansallisista laboratorioista otti kuitenkin simulaatioonsa mukaan maata kohti syöksyvän puristuneen ilman. Hän havaitsi, että pienempikin, 30–50 metrin kappale riittää samoihin tuhoihin [sciencenews]. Lorien Wheelerin mukaan on yhä epävarmaa, miten suuret asteroidit hajoavat ja millaista tuhoa ne aiheuttavat [nasa].
+
+**Osuiko siitä jotain maahan?** Vuonna 2007 italialainen ryhmä, johon kuuluivat muun muassa Luca Gasperini, ja Giuseppe Longo Bolognan yliopistosta, ehdotti, että Tšekojärvi, noin 8 kilometriä räjähdyksen keskipisteestä luoteeseen, on kappaleen tekemä kraatteri. Järvi on noin 400 metriä leveä ja noin 50 metriä syvä, ja sen pohja on suppilon muotoinen. Se on tulipallon reitillä, ja kaikuluotain näytti tiheän kerroksen noin 10 metriä sen keskikohdan alla [sciencenews].
+
+Lontoon Imperial Collegen Gareth Collinsin johtama ryhmä vastasi vuonna 2008. Järven muoto ei muistuta törmäyskraatteria, he kirjoittivat, järvestä tai sen ympäriltä ei ole löytynyt kappaleen ainetta, ja lähistön vanhat puut näyttävät vahingoittumattomilta. Kivenkappaleen pitäisi lisäksi olla 10–100 kertaa lujempi kuin tunnetut kivimeteoriitit päästäkseen ehjänä maahan. He päättelivät, että on ”erittäin epätodennäköistä”, että järvi on törmäyskraatteri [collins]. Vuonna 2018 italialainen ryhmä palasi asiaan Luigi Foschinin johdolla ja esitti mallin asteroidista, joka oli kasa kivenlohkareita ja josta irtosi muutaman metrin kokoinen lohkare. He kuitenkin myöntävät, että heidän työnsä on spekulatiivinen, että maahan pääsy ehjänä vaatii erittäin suurta lujuutta ja että vain järven pohjan kairaus ratkaisee asian [foschini].
+
+**Palasiko se avaruuteen?** Vuonna 2020 Daniil Hrennikov ja kollegat julkaisivat tutkimuksen lehdessä Monthly Notices of the Royal Astronomical Society. Sen mukaan rauta-asteroidi on ehkä kulkenut ilmakehän läpi 10–15 kilometrin korkeudella ja poistunut sitten avaruuteen säilyttäen suuren osan massastaan, niin ettei siitä jäisi Maahan jälkeäkään [khrennikov]. Se on uusi ajatus, eikä se ole ratkaissut kiistaa.
+
+## Miksi tällä on merkitystä tänään
+
+Tunguska on suurin kosminen törmäys, jota ihmiset ovat uudella ajalla todistaneet, sanoo David Morrison NASAn Amesin tutkimuskeskuksesta [nasa]. Kaupungin yllä se olisi ollut katastrofi. Siksi tästä harvaan asutun metsän yllä sattuneesta räjähdyksestä on tullut vertailukohta kaikille, jotka nyt yrittävät arvioida, miten vaarallisia asteroidit ovat Maalle. Se on myös opetus: kraatterin puuttuminen ei tarkoita, ettei mitään tapahtunut.

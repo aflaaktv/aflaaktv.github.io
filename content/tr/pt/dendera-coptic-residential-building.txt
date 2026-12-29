@@ -1,0 +1,23 @@
+# 8a6586c8b3
+T Um edifício residencial da época copta em Dendera, no Egito
+D Pensa-se que o edifício de adobe estava ligado à igreja do antigo bispado de Dendera, na província de Qena.
+K A missão da Universidade Ain Shams anunciou a descoberta em 26 de dezembro de 2026
+K Foram descritos dois cômodos do edifício de adobe, com reboco colorido nas paredes
+K No sítio foram encontradas ânforas de vinho e indícios de fabricação de cerâmica
+U Se o edifício pertencia mesmo ao bispado. A ligação é provável, não confirmada
+U Se o cômodo tinha abóbada e se o tanque guardava vinho. Nenhuma das duas coisas foi provada
+U A data do próprio edifício. A missão ainda estuda o sítio para definir as fases de uso
+===
+A missão arqueológica da Faculdade de Arqueologia da Universidade Ain Shams, chefiada por Mamdouh El-Damaty, professor de arqueologia egípcia e ex-ministro das Antiguidades, anunciou em 26 de dezembro de 2026 uma nova descoberta em Dendera, na província de Qena, durante a atual temporada de escavações. A equipe revelou partes de um edifício residencial de adobe ao norte da capela romana. Ele provavelmente estava ligado à igreja e aos edifícios de serviço do antigo bispado de Dendera [elbalad] [ahram].
+
+## O que encontraram
+
+- **Cômodo noroeste:** cerca de 1,55 por 1,45 metro. Restos de reboco vermelho-claro sobrevivem nas paredes norte e leste, e de reboco branco nas outras duas paredes e no piso. Há um pequeno nicho revestido de reboco vermelho. O modo como algumas fiadas de tijolo foram assentadas sugere que o teto pode ter sido uma abóbada.
+- **Cômodo nordeste:** um retângulo de cerca de 3,5 metros de comprimento e 1,05 metro de largura. As paredes têm reboco vermelho-claro e o piso é calçado com adobe. A entrada, ao sul, tem cerca de 55 centímetros de largura, entre dois pilares.
+- **Outros achados:** ânforas para guardar vinho, um tanque que provavelmente servia para o mesmo fim e indícios de fabricação de cerâmica.
+
+Esses detalhes vêm do comunicado da missão [elbalad] [ahram]. A equipe diz que o sítio guarda também vestígios muito mais antigos: os restos de um forno de cerâmica e vasos do Império Antigo sob a capela do imperador Cláudio, blocos de pedra com o nome do rei Sesóstris I, do Império Médio, e outros com o nome de Ptolomeu II [elbalad] [ahram].
+
+## Por que isso importa
+
+Hisham El-Leithy, secretário-geral do Conselho Supremo de Antiguidades, disse que a descoberta permite estudar o tecido da cidade de Dendera na época copta, inclusive os edifícios residenciais e de serviço ligados ao centro da igreja. Dendera, chamada Tentíris na Antiguidade, foi sede de um bispado a partir do século IV d.C. Ali estão os restos de uma grande igreja basilical do período bizantino [elbalad].

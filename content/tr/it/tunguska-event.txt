@@ -1,0 +1,51 @@
+# 1de5614a69
+T Che cosa è esploso sopra la Siberia nel 1908?
+D Il mistero di Tunguska: il più grande impatto cosmico a cui degli esseri umani abbiano assistito in epoca moderna, senza cratere e senza roccia.
+S Un piccolo corpo venuto dallo spazio esplose a chilometri di altezza sopra le foreste della Siberia il 30 giugno 1908 e non lasciò alcun cratere.
+S Caddero alberi su un’area stimata in circa 2150 chilometri quadrati, e morirono almeno 3 persone.
+S La maggior parte dei ricercatori pensa a un corpo di tipo asteroidale e non a una cometa, ma nessun pezzo è stato identificato con certezza.
+S Le dimensioni sono ancora discusse, e così il lago Čeko: lo ha scavato un frammento?
+K L’esplosione avvenne in aria, a chilometri di altezza, e non si formò alcun cratere.
+K I sismografi registrarono una scossa pari a un terremoto di magnitudo 5, e i barometri in Inghilterra captarono l’onda d’urto due volte.
+K Al centro i tronchi rimasero in piedi. Intorno gli alberi caddero puntando verso l’esterno.
+K Almeno 30 persone erano nell’area degli alberi abbattuti o vicino, e almeno 3 morirono.
+U Di che cosa fosse fatto esattamente il corpo, dato che nessun pezzo è stato identificato con certezza.
+U Le sue vere dimensioni e l’angolo di ingresso. Le stime pubblicate differiscono fin quasi al doppio.
+U Se il lago Čeko sia un cratere da impatto, domanda a cui forse un giorno risponderà una perforazione del fondo.
+U Quante persone furono davvero colpite, perché le testimonianze furono raccolte anni dopo e alcune andarono perdute.
+===
+La mattina del 30 giugno 1908 gli abitanti della Siberia centrale videro una palla di fuoco attraversare il cielo. Poi un’esplosione rimbombò sopra le foreste vicine al fiume Tunguska Pietrosa. Il contadino Sergej Semënov faceva colazione a circa 65 chilometri di distanza. Tutto il cielo a nord gli sembrò in fiamme, sentì un calore intenso e poi l’urto lo scaraventò giù dalla sedia [aps]. A circa 70 chilometri, in una stazione commerciale, le persone furono gettate a terra. I sismografi registrarono una scossa pari a un terremoto di magnitudo 5, e i barometri in Inghilterra captarono l’onda d’urto due volte, una all’arrivo e una dopo che aveva fatto il giro della Terra [sciencenews].
+
+Eppure, quando gli scienziati raggiunsero finalmente il luogo, non trovarono né un cratere né una roccia caduta dal cielo. Dopo più di un secolo i ricercatori concordano su molto di ciò che accadde, ma non su tutto.
+
+## Una spedizione in ritardo di vent’anni
+
+La regione è remota, e poi arrivarono la prima guerra mondiale e la rivoluzione russa. La prima spedizione fu ritardata di circa due decenni, dice il fisico Giuseppe Longo dell’Università di Bologna [sciencenews]. Il mineralogista Leonid Kulik tentò di arrivarci nel 1921 per l’Accademia sovietica delle scienze, ma le condizioni durissime lo fermarono. Nel 1927 raggiunse il luogo dell’esplosione con l’aiuto di cacciatori evenki [aps].
+
+Kulik trovò una foresta abbattuta su una vasta area. Al centro i tronchi erano ancora in piedi, ma privi di rami e bruciati. Più lontano gli alberi erano caduti in linee che puntavano verso l’esterno, come i raggi di una ruota [aps]. L’area in cui caddero alberi è stimata in circa 2150 chilometri quadrati [sciencenews]. Ma il ricercatore Andrej Ol’chovatov fa notare che questa cifra comprende ogni luogo in cui cadde qualche albero. L’area distrutta del tutto è molto più piccola, circa 500 chilometri quadrati secondo una mappa del ricercatore Žuravlëv, e gruppi di alberi sopravvissero vicino al centro stesso [olkhovatov].
+
+Kulik prosciugò una delle paludi, credendo che fosse il cratere dell’impatto. Non lo era [aps].
+
+## Su che cosa concordano gli scienziati
+
+**Fu un’esplosione in aria, non un impatto al suolo.** La maggior parte dei ricercatori pensa che un piccolo corpo venuto dallo spazio sia esploso a pochi chilometri di altezza, prima di toccare terra, e che per questo non si sia formato un cratere [sciencenews] [aps]. I danni fanno pensare a un’esplosione a un’altezza fra 6 e 8 chilometri, con un’energia di circa 15 megatoni di TNT [sciencenews].
+
+**Uccise delle persone.** Nel 2019 Peter Jenniskens, dell’Istituto SETI, e colleghi dell’Accademia russa delle scienze hanno riunito le testimonianze. Hanno trovato che almeno 30 persone erano nell’area degli alberi abbattuti o vicino, che almeno 3 morirono a causa dell’evento, subito o più tardi, e che molte persero conoscenza. I vetri rotti disegnavano una figura a forma di farfalla da quattro a cinque volte più larga dei danni della meteora di Čeljabinsk del 2013 [casualties]. I ricercatori notano che alcune testimonianze sono andate perdute e che altre si contraddicono [casualties].
+
+**Eventi simili sono rari.** La meteora esplosa sopra Čeljabinsk, in Russia, nel 2013 era una roccia grande come un edificio di cinque piani. La sua onda d’urto ruppe circa un milione di finestre e ferì più di mille persone, ma non abbatté alcun albero né edificio [nasa]. Quella di Tunguska era molto più grande. Nel 2018 Lorien Wheeler e Donovan Mathias, in un lavoro per il centro di ricerca Ames della NASA, hanno usato un modello al computer per simulare 50 milioni di impatti grandi come quello di Tunguska [pair]. Gli articoli della NASA in un numero speciale della rivista Icarus hanno concluso che impatti così, capaci di distruggere un’intera regione, avvengono una volta ogni poche migliaia di anni, e non ogni pochi secoli come si pensava [nasa].
+
+## Che cosa è ancora discusso
+
+**Era una roccia o una cometa?** Nel 1930 l’astronomo britannico F. J. W. Whipple propose che fosse una cometa, e alcuni l’hanno collegata alla cometa Encke [aps]. I critici obiettano che una cometa ghiacciata si sarebbe disgregata prima di scendere così in basso. I sostenitori rispondono che una cometa estinta con una crosta rocciosa avrebbe forse retto [aps]. L’opinione prevalente oggi è che fosse un corpo di tipo asteroidale: uno studio della sua orbita del 2001 ha dato una probabilità dell’83% che venisse dalla fascia degli asteroidi [aps]. Gli studi della NASA del 2019 dicono che il candidato più forte è roccioso, non ghiacciato [nasa].
+
+**Quanto era grande e quanto potente?** Qui i numeri divergono. Le stime della NASA del 2019 danno un diametro fra 50 e 80 metri, una velocità di ingresso di circa 55.000 chilometri orari, un’energia fra 10 e 30 megatoni e una rottura a un’altezza di circa 10-15 chilometri [nasa]. Ma il fisico Mark Boslough, dei Laboratori nazionali Sandia, ha incluso nella sua simulazione l’aria compressa che si precipita verso il suolo. Ha trovato che un corpo più piccolo, fra 30 e 50 metri, basta a fare gli stessi danni [sciencenews]. Secondo Lorien Wheeler resta incertezza su come si rompono i grandi asteroidi e su quali danni causano [nasa].
+
+**Qualcosa ha colpito il suolo?** Nel 2007 una squadra italiana, con Luca Gasperini, e Giuseppe Longo dell’Università di Bologna, fra i suoi membri, ha proposto che il lago Čeko, circa 8 chilometri a nord-ovest del centro dell’esplosione, sia un cratere scavato da un frammento. Il lago è largo circa 400 metri e profondo circa 50, con il fondo a imbuto. Si trova sul percorso della palla di fuoco, e il sonar ha mostrato uno strato denso circa 10 metri sotto il suo centro [sciencenews].
+
+Una squadra guidata da Gareth Collins, dell’Imperial College di Londra, ha risposto nel 2008. La forma del lago non somiglia a un cratere da impatto, hanno scritto, non vi è stato trovato né dentro né intorno alcun materiale del corpo, e gli alberi maturi vicini sembrano intatti. Un frammento di roccia, inoltre, dovrebbe essere da 10 a 100 volte più resistente dei meteoriti rocciosi noti per arrivare intero al suolo. Hanno concluso che è «altamente improbabile» che il lago sia un cratere da impatto [collins]. Nel 2018 la squadra italiana è tornata, guidata da Luigi Foschini, con il modello di un asteroide fatto di un cumulo di detriti, da cui si staccò un masso di pochi metri. Ma ammettono che il loro lavoro è speculativo, che arrivare interi al suolo richiede una resistenza altissima e che solo una perforazione del fondo del lago risolverà la questione [foschini].
+
+**È tornato nello spazio?** Nel 2020 Daniil Chrennikov e colleghi hanno pubblicato uno studio su Monthly Notices of the Royal Astronomical Society. Dice che un asteroide di ferro potrebbe avere attraversato l’atmosfera a un’altezza fra 10 e 15 chilometri ed essere poi uscito nello spazio conservando gran parte della massa, così che sulla Terra non ne resterebbe traccia [khrennikov]. È un’idea nuova, e non ha chiuso il dibattito.
+
+## Perché conta oggi
+
+Tunguska è il più grande impatto cosmico a cui degli esseri umani abbiano assistito in epoca moderna, dice David Morrison del centro di ricerca Ames della NASA [nasa]. Sopra una città sarebbe stato un disastro. Per questo l’esplosione sopra una foresta poco popolata è diventata un riferimento per chiunque cerchi oggi di stimare il pericolo che gli asteroidi rappresentano per la Terra. È anche una lezione: l’assenza di un cratere non significa che non sia successo nulla.

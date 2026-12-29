@@ -1,0 +1,51 @@
+# 1de5614a69
+T Qu’est-ce qui a explosé au-dessus de la Sibérie en 1908 ?
+D Le mystère de la Toungouska : le plus grand impact cosmique dont des humains aient été témoins à l’époque moderne, sans cratère et sans roche.
+S Un petit corps venu de l’espace a explosé à des kilomètres au-dessus des forêts de Sibérie le 30 juin 1908, sans laisser de cratère.
+S Des arbres sont tombés sur une surface estimée à environ 2 150 kilomètres carrés, et au moins 3 personnes sont mortes.
+S La plupart des chercheurs pensent à un corps de type astéroïde et non à une comète, mais aucun morceau n’en a été identifié avec certitude.
+S Sa taille fait encore débat, tout comme le lac Tcheko : un fragment a-t-il creusé ce lac ?
+K L’explosion a eu lieu dans l’air, à des kilomètres d’altitude, et aucun cratère ne s’est formé.
+K Les sismographes ont enregistré une secousse équivalente à un séisme de magnitude 5, et des baromètres en Angleterre ont capté l’onde de choc deux fois.
+K Au centre, les troncs sont restés debout. Autour, les arbres sont tombés en pointant vers l’extérieur.
+K Au moins 30 personnes se trouvaient dans la zone des arbres abattus ou à proximité, et au moins 3 sont mortes.
+U De quoi le corps était fait exactement, puisqu’aucun morceau n’en a été identifié avec certitude.
+U Sa taille réelle et son angle d’entrée. Les estimations publiées varient presque du simple au double.
+U Si le lac Tcheko est un cratère d’impact, une question à laquelle un forage du fond répondra peut-être un jour.
+U Combien de personnes ont réellement été touchées, car les témoignages ont été recueillis des années plus tard et certains sont perdus.
+===
+Le matin du 30 juin 1908, des habitants du centre de la Sibérie ont vu une boule de feu traverser le ciel. Puis une explosion a retenti au-dessus des forêts proches de la rivière Toungouska pierreuse. Le fermier Sergueï Semenov prenait son petit-déjeuner à environ 65 kilomètres de là. Tout le ciel du nord lui a semblé en feu, il a senti une chaleur intense, puis le choc l’a jeté à bas de sa chaise [aps]. À environ 70 kilomètres, des gens ont été projetés au sol dans un comptoir de commerce. Les sismographes ont enregistré une secousse équivalente à un séisme de magnitude 5, et des baromètres en Angleterre ont capté l’onde de choc deux fois, une fois à son arrivée et une fois après son tour de la Terre [sciencenews].
+
+Pourtant, quand des scientifiques ont enfin atteint le lieu, ils n’ont trouvé ni cratère ni roche tombée du ciel. Plus d’un siècle après, les chercheurs s’accordent sur une grande partie de ce qui s’est passé, mais pas sur tout.
+
+## Une expédition vingt ans trop tard
+
+La région est isolée, puis sont venues la Première Guerre mondiale et la révolution russe. La première expédition a été retardée d’environ deux décennies, explique le physicien Giuseppe Longo, de l’université de Bologne [sciencenews]. Le minéralogiste Leonid Koulik a tenté de s’y rendre en 1921 pour l’Académie des sciences soviétique, mais des conditions très dures l’ont arrêté. En 1927, il a atteint le site de l’explosion avec l’aide de chasseurs évenks [aps].
+
+Koulik a trouvé une forêt couchée sur une vaste étendue. Au centre, les troncs étaient encore debout, mais dépouillés de leurs branches et brûlés. Plus loin, les arbres étaient tombés en lignes pointant vers l’extérieur, comme les rayons d’une roue [aps]. La zone où des arbres sont tombés est estimée à environ 2 150 kilomètres carrés [sciencenews]. Mais le chercheur Andreï Olkhovatov fait remarquer que ce chiffre comprend chaque endroit où quelques arbres sont tombés. La zone entièrement détruite est bien plus petite, environ 500 kilomètres carrés d’après une carte du chercheur Jouravlev, et des groupes d’arbres ont survécu près du centre même [olkhovatov].
+
+Koulik a asséché l’un des marais, pensant qu’il s’agissait du cratère d’impact. Ce n’en était pas un [aps].
+
+## Ce sur quoi les scientifiques s’accordent
+
+**C’était une explosion dans l’air, pas un impact au sol.** La plupart des chercheurs pensent qu’un petit corps venu de l’espace a explosé à quelques kilomètres d’altitude, avant de toucher le sol, et que c’est pour cela qu’aucun cratère ne s’est formé [sciencenews] [aps]. Les dégâts suggèrent une explosion à une hauteur de 6 à 8 kilomètres, avec une énergie d’environ 15 mégatonnes de TNT [sciencenews].
+
+**Elle a tué des gens.** En 2019, Peter Jenniskens, de l’institut SETI, et des collègues de l’Académie des sciences de Russie ont réuni les témoignages. Ils ont établi qu’au moins 30 personnes se trouvaient dans la zone des arbres abattus ou à proximité, qu’au moins 3 sont mortes à cause de l’événement, sur le coup ou plus tard, et que beaucoup ont perdu connaissance. Les vitres brisées dessinaient un motif en forme de papillon, quatre à cinq fois plus large que les dégâts du météore de Tcheliabinsk en 2013 [casualties]. Les chercheurs notent que certains témoignages sont perdus et que d’autres se contredisent [casualties].
+
+**De tels événements sont rares.** Le météore qui a explosé au-dessus de Tcheliabinsk, en Russie, en 2013 était un rocher de la taille d’un immeuble de cinq étages. Son onde de choc a brisé environ un million de vitres et blessé plus de mille personnes, mais elle n’a abattu ni arbre ni bâtiment [nasa]. Celui de la Toungouska était bien plus grand. En 2018, Lorien Wheeler et Donovan Mathias, dans un travail pour le centre de recherche Ames de la NASA, ont utilisé un modèle informatique pour simuler 50 millions d’impacts de la taille de celui de la Toungouska [pair]. Les articles de la NASA dans un numéro spécial de la revue Icarus ont conclu que de tels impacts, capables de détruire toute une région, se produisent une fois tous les quelques milliers d’années, et non tous les quelques siècles comme on le pensait [nasa].
+
+## Ce qui reste discuté
+
+**Était-ce une roche ou une comète ?** En 1930, l’astronome britannique F. J. W. Whipple a suggéré une comète, et certains l’ont reliée à la comète de Encke [aps]. Les critiques objectent qu’une comète glacée se serait brisée avant de descendre aussi bas. Les partisans répondent qu’une comète éteinte, avec une croûte rocheuse, aurait peut-être tenu [aps]. L’opinion dominante aujourd’hui est qu’il s’agissait d’un corps de type astéroïde : une étude de son orbite, en 2001, a donné une probabilité de 83 % qu’il vienne de la ceinture d’astéroïdes [aps]. Les études de la NASA de 2019 indiquent que le candidat le plus solide est rocheux, et non glacé [nasa].
+
+**Quelles étaient sa taille et sa puissance ?** Ici, les chiffres diffèrent. Les estimations de la NASA de 2019 donnent un diamètre de 50 à 80 mètres, une vitesse d’entrée d’environ 55 000 kilomètres à l’heure, une énergie de 10 à 30 mégatonnes et une rupture à une hauteur d’environ 10 à 15 kilomètres [nasa]. Mais le physicien Mark Boslough, des laboratoires nationaux Sandia, a intégré dans sa simulation l’air comprimé qui se précipite vers le sol. Il a trouvé qu’un corps plus petit, de 30 à 50 mètres, suffit à causer les mêmes dégâts [sciencenews]. Selon Lorien Wheeler, une incertitude demeure sur la façon dont les grands astéroïdes se brisent et sur les dégâts qu’ils causent [nasa].
+
+**Un morceau a-t-il touché le sol ?** En 2007, une équipe italienne, avec entre autres Luca Gasperini, et Giuseppe Longo de l’université de Bologne, a proposé que le lac Tcheko, à environ 8 kilomètres au nord-ouest du centre de l’explosion, soit un cratère creusé par un fragment. Le lac est large d’environ 400 mètres et profond d’environ 50 mètres, avec un fond en entonnoir. Il se trouve sur la trajectoire de la boule de feu, et le sonar a montré une couche dense à environ 10 mètres sous son centre [sciencenews].
+
+Une équipe dirigée par Gareth Collins, de l’Imperial College de Londres, a répondu en 2008. La forme du lac ne ressemble pas à celle d’un cratère d’impact, écrit-elle, aucune matière du corps n’a été trouvée dedans ni autour, et des arbres adultes voisins semblent intacts. Un fragment de roche devrait aussi être 10 à 100 fois plus résistant que les météorites pierreuses connues pour atteindre le sol entier. Elle a conclu qu’il est « très improbable » que le lac soit un cratère d’impact [collins]. En 2018, l’équipe italienne est revenue, menée par Luigi Foschini, avec le modèle d’un astéroïde fait d’un amas de débris, dont un bloc de quelques mètres se serait détaché. Mais elle reconnaît que son travail est spéculatif, qu’atteindre le sol sans se briser exige une très grande résistance, et que seul un forage dans le fond du lac tranchera la question [foschini].
+
+**Est-il reparti dans l’espace ?** En 2020, Daniil Khrennikov et ses collègues ont publié une étude dans Monthly Notices of the Royal Astronomical Society. Selon elle, un astéroïde de fer a peut-être traversé l’atmosphère à une hauteur de 10 à 15 kilomètres, puis est reparti dans l’espace en gardant une grande partie de sa masse, si bien qu’il n’en resterait aucune trace sur Terre [khrennikov]. C’est une idée nouvelle, et elle n’a pas clos le débat.
+
+## Pourquoi cela compte aujourd’hui
+
+La Toungouska est le plus grand impact cosmique dont des humains aient été témoins à l’époque moderne, dit David Morrison, du centre de recherche Ames de la NASA [nasa]. Au-dessus d’une ville, cela aurait été une catastrophe. C’est pourquoi cette explosion au-dessus d’une forêt peu peuplée est devenue une référence pour tous ceux qui cherchent aujourd’hui à estimer le danger des astéroïdes pour la Terre. C’est aussi une leçon : l’absence de cratère ne veut pas dire que rien ne s’est passé.

@@ -52,3 +52,6 @@ antikythera|Det største bruddstykket av Antikythera-mekanismen, med det store t
 antikythera2|Den andre siden av det samme bruddstykket: denne siden vendte mot baksiden av maskinen
 teneakouros|Kouros fra Tenea, en marmorstatue fra omkring 560 f.Kr., funnet nær den gamle byen i 1846. Glyptothek, München. Den kommer ikke fra tempelet som er funnet
 trajancamp|Romerske soldater bygger et fort, på Trajansøylen i Roma. Avstøpning i Romanias nasjonale historiemuseum, Bucuresti. Det viser ikke leiren i denne saken
+denderachurch|Ruinen av kirken i tempelområdet i Dendera. Bildet viser stedet, ikke den nyoppdagede bygningen
+tunguskaforest|Falne trær nær Tunguska, fotografert av Leonid Kuliks ekspedisjon i mai 1929, 21 år etter eksplosjonen
+chelyabinsktrail|Sporet etter Tsjeljabinsk-meteoren, 15. februar 2013. Bildet viser ikke Tunguska-hendelsen

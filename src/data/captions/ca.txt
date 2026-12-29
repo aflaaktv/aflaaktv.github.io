@@ -52,3 +52,6 @@ antikythera|El fragment més gran del mecanisme d’Anticitera, amb la seva roda
 antikythera2|L’altra cara del mateix fragment: era la que mirava cap a la part de darrere de la màquina
 teneakouros|El Kuros de Tenea, estàtua de marbre de cap al 560 aC, trobada prop de la ciutat antiga el 1846. Gliptoteca de Munic. No prové del temple descobert
 trajancamp|Soldats romans construeixen un fort, a la Columna de Trajà de Roma. Emmotllament al Museu Nacional d'Història de Romania, Bucarest. No mostra el campament d'aquesta notícia
+denderachurch|Les ruïnes de l’església dins el recinte del temple de Dendera. La foto mostra el jaciment, no l’edifici acabat de descobrir
+tunguskaforest|Arbres caiguts prop del Tunguska, fotografiats per l’expedició de Leonid Kulik el maig de 1929, 21 anys després de l’explosió
+chelyabinsktrail|El rastre que va deixar el meteor de Txeliàbinsk el 15 de febrer de 2013. La foto no mostra el fet de Tunguska

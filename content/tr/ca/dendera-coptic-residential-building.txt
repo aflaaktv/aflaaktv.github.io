@@ -1,0 +1,23 @@
+# 8a6586c8b3
+T Un edifici residencial d’època copta a Dendera, a Egipte
+D Es creu que l’edifici de tova estava vinculat a l’església de l’antic bisbat de Dendera, a la governació de Qena.
+K La missió de la Universitat Ain Shams va anunciar la troballa el 26 de desembre de 2026
+K S’han descrit dues estances de l’edifici de tova, amb arrebossat de color a les parets
+K Al jaciment s’han trobat àmfores de vi i indicis de fabricació de ceràmica
+U Si l’edifici pertanyia realment al bisbat. El vincle és probable, no confirmat
+U Si l’estança tenia volta i si la pica contenia vi. Cap de les dues coses no està provada
+U La data de l’edifici mateix. La missió encara estudia el jaciment per establir-ne les fases d’ús
+===
+La missió arqueològica de la Facultat d’Arqueologia de la Universitat Ain Shams, dirigida per Mamdouh El-Damaty, catedràtic d’arqueologia egípcia i exministre d’Antiguitats, va anunciar el 26 de desembre de 2026 una nova troballa a Dendera, a la governació de Qena, durant la campanya d’excavació actual. L’equip ha descobert parts d’un edifici residencial de tova al nord de la capella romana. Probablement estava vinculat a l’església i als edificis de servei de l’antic bisbat de Dendera [elbalad] [ahram].
+
+## Què han trobat
+
+- **Estança nord-oest:** uns 1,55 per 1,45 metres. A les parets nord i est queden restes d’arrebossat vermell clar, i d’arrebossat blanc a les altres dues parets i al terra. Té un petit nínxol revestit d’arrebossat vermell. La manera com estan col·locades algunes filades de tova suggereix que el sostre potser era una volta.
+- **Estança nord-est:** un rectangle d’uns 3,5 metres de llarg i 1,05 metres d’ample. Les parets tenen arrebossat vermell clar i el terra està pavimentat amb tova. L’entrada, al sud, fa uns 55 centímetres d’amplada, entre dos pilars.
+- **Altres troballes:** àmfores per guardar vi, una pica que probablement servia per al mateix i indicis de fabricació de ceràmica.
+
+Aquests detalls provenen del comunicat de la missió [elbalad] [ahram]. L’equip diu que el jaciment també conserva vestigis molt més antics: les restes d’un forn de terrissa i recipients de l’Imperi Antic sota la capella de l’emperador Claudi, blocs de pedra amb el nom del rei Sesostris I, de l’Imperi Mitjà, i d’altres amb el nom de Ptolemeu II [elbalad] [ahram].
+
+## Per què importa
+
+Hisham El-Leithy, secretari general del Consell Suprem d’Antiguitats, va dir que la troballa permet estudiar el teixit de la ciutat de Dendera a l’època copta, inclosos els edificis residencials i de servei vinculats al centre de l’església. Dendera, coneguda a l’antiguitat com a Tentiris, va ser seu d’un bisbat des del segle IV dC. Conserva les restes d’una gran església basilical d’època bizantina [elbalad].

@@ -1,0 +1,51 @@
+# 1de5614a69
+T Què va explotar sobre Sibèria el 1908?
+D El misteri de Tunguska: l’impacte còsmic més gran presenciat per éssers humans a l’època moderna, sense cràter i sense roca.
+S Un petit cos de l’espai va explotar a quilòmetres d’altura sobre els boscos de Sibèria el 30 de juny de 1908 i no va deixar cap cràter.
+S Van caure arbres en una superfície estimada d’uns 2.150 quilòmetres quadrats i van morir almenys 3 persones.
+S La majoria dels investigadors creu que era un cos de tipus asteroide i no un cometa, però no se n’ha identificat cap fragment amb certesa.
+S La mida encara es debat, i també el llac Txeko: el va formar un fragment?
+K L’explosió es va produir a l’aire, a quilòmetres d’altura, i no es va formar cap cràter.
+K Els sismògrafs van registrar una sacsejada equivalent a un terratrèmol de magnitud 5, i els baròmetres d’Anglaterra van captar l’ona de xoc dues vegades.
+K Al centre, els troncs van quedar drets. Al voltant, els arbres van caure apuntant cap enfora.
+K Almenys 30 persones eren a la zona d’arbres caiguts o a prop, i almenys 3 van morir.
+U De què era fet exactament el cos, ja que no se n’ha identificat cap fragment amb certesa.
+U La mida real i l’angle d’entrada. Les estimacions publicades difereixen fins gairebé al doble.
+U Si el llac Txeko és un cràter d’impacte, una pregunta que potser respondrà algun dia una perforació del fons.
+U Quantes persones en van resultar realment afectades, perquè els testimonis es van recollir anys després i alguns es van perdre.
+===
+El matí del 30 de juny de 1908, els habitants de la Sibèria central van veure una bola de foc travessar el cel. Després, una explosió va retrunyir sobre els boscos propers al riu Tunguska Pedregós. El granger Serguei Semiónov esmorzava a uns 65 quilòmetres. Tot el cel del nord li va semblar en flames, va sentir una escalfor intensa i després la sotragada el va llançar de la cadira [aps]. A uns 70 quilòmetres, la gent d’un lloc de comerç va caure a terra. Els sismògrafs van registrar una sacsejada equivalent a un terratrèmol de magnitud 5, i els baròmetres d’Anglaterra van captar l’ona de xoc dues vegades: una quan va arribar i una altra després de fer la volta a la Terra [sciencenews].
+
+I, tanmateix, quan els científics van arribar per fi al lloc, no hi van trobar ni cràter ni roca caiguda del cel. Més d’un segle després, els investigadors estan d’acord en bona part del que va passar, però no en tot.
+
+## Una expedició amb vint anys de retard
+
+La regió és remota, i després van arribar la Primera Guerra Mundial i la Revolució Russa. La primera expedició es va endarrerir unes dues dècades, diu el físic Giuseppe Longo, de la Universitat de Bolonya [sciencenews]. El mineralogista Leonid Kulik va intentar arribar-hi el 1921 per a l’Acadèmia de Ciències soviètica, però les dures condicions el van aturar. El 1927 va arribar al lloc de l’explosió amb l’ajuda de caçadors evenkis [aps].
+
+Kulik va trobar un bosc aplanat en una àmplia extensió. Al centre, els troncs encara eren drets, però sense branques i cremats. Més enllà, els arbres havien caigut en línies que apuntaven cap enfora, com els raigs d’una roda [aps]. La zona on van caure arbres s’estima en uns 2.150 quilòmetres quadrats [sciencenews]. Però l’investigador Andrei Olkhovàtov assenyala que aquesta xifra inclou tots els llocs on va caure algun arbre. La zona completament destruïda és molt més petita, uns 500 quilòmetres quadrats segons un mapa de l’investigador Juravliov, i hi va haver grups d’arbres que van sobreviure prop del centre mateix [olkhovatov].
+
+Kulik va drenar un dels aiguamolls creient que era el cràter de l’impacte. No ho era [aps].
+
+## En què coincideixen els científics
+
+**Va ser una explosió a l’aire, no un impacte a terra.** La majoria dels investigadors creu que un petit cos de l’espai va explotar a uns quants quilòmetres d’altura, abans de tocar terra, i que per això no es va formar cap cràter [sciencenews] [aps]. Els danys suggereixen una explosió a una altura d’entre 6 i 8 quilòmetres, amb una energia d’uns 15 megatones de TNT [sciencenews].
+
+**Va matar persones.** El 2019, Peter Jenniskens, de l’Institut SETI, i col·legues de l’Acadèmia Russa de Ciències van reunir els testimonis. Van trobar que almenys 30 persones eren a la zona d’arbres caiguts o a prop, que almenys 3 van morir a causa del fet, a l’instant o més tard, i que moltes van perdre el coneixement. Els vidres trencats van dibuixar una figura en forma de papallona de quatre a cinc vegades més ampla que la dels danys del meteor de Txeliàbinsk del 2013 [casualties]. Els investigadors assenyalen que alguns testimonis es van perdre i que d’altres es contradiuen [casualties].
+
+**Fets així són rars.** El meteor que va explotar sobre Txeliàbinsk, a Rússia, el 2013 era una roca de la mida d’un edifici de cinc pisos. L’ona de xoc va trencar prop d’un milió de finestres i va ferir més de mil persones, però no va tombar cap arbre ni cap edifici [nasa]. El de Tunguska era molt més gran. El 2018, Lorien Wheeler i Donovan Mathias, en un treball per al Centre de Recerca Ames de la NASA, van fer servir un model informàtic per simular 50 milions d’impactes de la mida del de Tunguska [pair]. Els articles de la NASA en un número especial de la revista Icarus van concloure que impactes així, capaços de destruir tota una regió, passen un cop cada pocs milers d’anys, i no cada pocs segles com es pensava [nasa].
+
+## Què es discuteix encara
+
+**Era una roca o un cometa?** El 1930, l’astrònom britànic F. J. W. Whipple va proposar que era un cometa, i alguns l’han relacionat amb el cometa Encke [aps]. Els crítics objecten que un cometa gelat s’hauria desfet abans de baixar tant. Els partidaris responen que un cometa extingit amb escorça rocosa potser hauria aguantat [aps]. L’opinió predominant avui és que era un cos de tipus asteroide: un estudi de la seva òrbita del 2001 va donar una probabilitat del 83% que vingués del cinturó d’asteroides [aps]. Els estudis de la NASA del 2019 diuen que el candidat més sòlid és rocós, no gelat [nasa].
+
+**Quina mida i quina potència tenia?** Aquí les xifres difereixen. Les estimacions de la NASA del 2019 donen un diàmetre d’entre 50 i 80 metres, una velocitat d’entrada d’uns 55.000 quilòmetres per hora, una energia d’entre 10 i 30 megatones i un trencament a una altura d’uns 10 a 15 quilòmetres [nasa]. Però el físic Mark Boslough, dels Laboratoris Nacionals Sandia, va incloure en la seva simulació l’aire comprimit que es precipita cap a terra. Va trobar que amb un cos més petit, d’entre 30 i 50 metres, n’hi ha prou per causar els mateixos danys [sciencenews]. Segons Lorien Wheeler, encara hi ha incertesa sobre com es trenquen els asteroides grans i quins danys causen [nasa].
+
+**En va arribar alguna part a terra?** El 2007, un equip italià, amb Luca Gasperini, i Giuseppe Longo, de la Universitat de Bolonya, entre els membres, va proposar que el llac Txeko, a uns 8 quilòmetres al nord-oest del centre de l’explosió, és un cràter fet per un fragment. El llac fa uns 400 metres d’amplada i uns 50 metres de fondària, amb el fons en forma d’embut. És a la trajectòria de la bola de foc, i el sonar va mostrar una capa densa uns 10 metres sota el centre [sciencenews].
+
+Un equip dirigit per Gareth Collins, de l’Imperial College de Londres, va respondre el 2008. La forma del llac no s’assembla a la d’un cràter d’impacte, van escriure; no s’hi ha trobat material del cos ni a dins ni al voltant, i els arbres madurs propers semblen intactes. A més, un fragment de roca hauria de ser de 10 a 100 vegades més resistent que els meteorits rocosos coneguts per arribar sencer a terra. Van concloure que és «molt improbable» que el llac sigui un cràter d’impacte [collins]. El 2018 l’equip italià va tornar, dirigit per Luigi Foschini, amb un model d’asteroide format per una pila de runa, del qual es va desprendre un bloc d’uns quants metres. Però admeten que el seu treball és especulatiu, que arribar sencer a terra exigeix una resistència molt alta i que només una perforació al fons del llac resoldrà la qüestió [foschini].
+
+**Va tornar a l’espai?** El 2020, Daniïl Khrénnikov i els seus col·legues van publicar un estudi a Monthly Notices of the Royal Astronomical Society. Diu que un asteroide de ferro potser va travessar l’atmosfera a una altura de 10 a 15 quilòmetres i després va sortir a l’espai conservant gran part de la massa, de manera que no en quedaria cap rastre a la Terra [khrennikov]. És una idea nova i no ha tancat el debat.
+
+## Per què importa avui
+
+Tunguska és l’impacte còsmic més gran presenciat per éssers humans a l’època moderna, diu David Morrison, del Centre de Recerca Ames de la NASA [nasa]. Sobre una ciutat hauria estat un desastre. Per això aquesta explosió sobre un bosc poc poblat s’ha convertit en una referència per a qui intenta avui calcular el perill que els asteroides representen per a la Terra. És també una lliçó: que no hi hagi cràter no vol dir que no passés res.

@@ -52,3 +52,6 @@ antikythera|Das größte Bruchstück des Mechanismus von Antikythera mit seinem 
 antikythera2|Die andere Seite desselben Bruchstücks: Sie zeigte zur Rückseite der Maschine
 teneakouros|Der Kuros von Tenea, eine Marmorstatue um 560 v. Chr., 1846 nahe der antiken Stadt gefunden. Glyptothek, München. Er stammt nicht aus dem entdeckten Tempel
 trajancamp|Römische Soldaten bauen ein Kastell, auf der Trajanssäule in Rom. Abguss im Nationalen Geschichtsmuseum Rumäniens, Bukarest. Das Lager aus dieser Meldung ist nicht zu sehen
+denderachurch|Die Ruine der Kirche im Tempelbezirk von Dendera. Das Foto zeigt den Fundort, nicht das neu entdeckte Gebäude
+tunguskaforest|Umgestürzte Bäume nahe der Tunguska, fotografiert von der Expedition Leonid Kuliks im Mai 1929, 21 Jahre nach der Explosion
+chelyabinsktrail|Die Spur des Meteors von Tscheljabinsk, 15. Februar 2013. Das Foto zeigt nicht das Tunguska-Ereignis

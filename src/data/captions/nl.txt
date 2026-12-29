@@ -52,3 +52,6 @@ antikythera|Het grootste fragment van het mechanisme van Antikythera, met het gr
 antikythera2|De andere kant van hetzelfde fragment: deze kant wees naar de achterkant van de machine
 teneakouros|De kouros van Tenea, een marmeren beeld van rond 560 voor Christus, in 1846 bij de oude stad gevonden. Glyptothek, München. Het komt niet uit de ontdekte tempel
 trajancamp|Romeinse soldaten bouwen een fort, op de Zuil van Trajanus in Rome. Afgietsel in het Nationaal Museum van de Roemeense Geschiedenis, Boekarest. Het toont niet het kamp uit dit bericht
+denderachurch|De ruïne van de kerk in het tempelcomplex van Dendera. De foto toont de vindplaats, niet het pas gevonden gebouw
+tunguskaforest|Omgevallen bomen bij de Toengoeska, gefotografeerd door de expeditie van Leonid Koelik in mei 1929, 21 jaar na de ontploffing
+chelyabinsktrail|Het spoor van de meteoor van Tsjeljabinsk, 15 februari 2013. De foto toont niet de gebeurtenis van Toengoeska

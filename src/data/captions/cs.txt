@@ -52,3 +52,6 @@ antikythera|Největší úlomek mechanismu z Antikythéry s hlavním ozubeným k
 antikythera2|Druhá strana téhož úlomku: směřovala k zadní části stroje
 teneakouros|Kúros z Teney, mramorová socha z doby kolem roku 560 př. n. l., nalezená poblíž starověkého města v roce 1846. Glyptotéka, Mnichov. Nepochází z objeveného chrámu
 trajancamp|Římští vojáci stavějí pevnost, Trajánův sloup v Římě. Odlitek v Národním muzeu dějin Rumunska v Bukurešti. Nezobrazuje tábor z této zprávy
+denderachurch|Trosky kostela v chrámovém okrsku v Dendeře. Fotografie ukazuje místo, ne nově nalezenou budovu
+tunguskaforest|Padlé stromy poblíž Tunguzky, jak je vyfotografovala výprava Leonida Kulika v květnu 1929, 21 let po výbuchu
+chelyabinsktrail|Stopa po čeljabinském meteoru, 15. února 2013. Fotografie neukazuje tunguzskou událost

@@ -1,0 +1,51 @@
+# 1de5614a69
+T Ce a explodat deasupra Siberiei în 1908?
+D Misterul Tunguska: cel mai mare impact cosmic la care au fost martori oameni în epoca modernă, fără crater și fără rocă.
+S Un mic corp din spațiu a explodat la kilometri înălțime deasupra pădurilor Siberiei pe 30 iunie 1908 și nu a lăsat niciun crater.
+S Au căzut copaci pe o suprafață estimată la circa 2.150 de kilometri pătrați și au murit cel puțin 3 oameni.
+S Majoritatea cercetătorilor cred că a fost un corp de tip asteroid, nu o cometă, dar niciun fragment nu a fost identificat cu certitudine.
+S Mărimea lui este încă discutată, la fel și lacul Ceko: l-a format un fragment?
+K Explozia a avut loc în aer, la kilometri înălțime, și nu s-a format niciun crater.
+K Seismografele au înregistrat un cutremur echivalent cu unul de magnitudinea 5, iar barometrele din Anglia au captat unda de șoc de două ori.
+K În centru, trunchiurile au rămas în picioare. În jur, copacii au căzut îndreptați spre exterior.
+K Cel puțin 30 de oameni se aflau în zona copacilor doborâți sau aproape de ea, și cel puțin 3 au murit.
+U Din ce era făcut exact corpul, fiindcă niciun fragment nu a fost identificat cu certitudine.
+U Mărimea lui reală și unghiul de intrare. Estimările publicate diferă până aproape de dublu.
+U Dacă lacul Ceko este un crater de impact, o întrebare la care poate va răspunde cândva un foraj pe fundul lui.
+U Câți oameni au fost cu adevărat afectați, pentru că mărturiile au fost culese după ani, iar unele s-au pierdut.
+===
+În dimineața zilei de 30 iunie 1908, oamenii din Siberia centrală au văzut o minge de foc traversând cerul. Apoi o explozie a bubuit deasupra pădurilor de lângă râul Tunguska Pietroasă. Fermierul Serghei Semionov lua micul dejun la circa 65 de kilometri depărtare. Tot cerul dinspre nord i s-a părut în flăcări, a simțit o căldură puternică, apoi șocul l-a aruncat de pe scaun [aps]. La circa 70 de kilometri, oamenii dintr-un punct comercial au fost trântiți la pământ. Seismografele au înregistrat un cutremur echivalent cu unul de magnitudinea 5, iar barometrele din Anglia au captat unda de șoc de două ori, o dată la sosire și o dată după ce făcuse înconjurul Pământului [sciencenews].
+
+Și totuși, când oamenii de știință au ajuns în sfârșit la fața locului, nu au găsit nici crater, nici rocă din cer. După mai bine de un secol, cercetătorii sunt de acord asupra multor lucruri din ce s-a întâmplat, dar nu asupra tuturor.
+
+## O expediție cu douăzeci de ani întârziere
+
+Regiunea este izolată, iar apoi au venit Primul Război Mondial și Revoluția Rusă. Prima expediție a întârziat cu circa două decenii, spune fizicianul Giuseppe Longo de la Universitatea din Bologna [sciencenews]. Mineralogul Leonid Kulik a încercat să ajungă acolo în 1921 pentru Academia de Științe sovietică, dar condițiile aspre l-au oprit. În 1927 a ajuns la locul exploziei cu ajutorul unor vânători evenki [aps].
+
+Kulik a găsit o pădure culcată la pământ pe o suprafață întinsă. În centru, trunchiurile stăteau încă în picioare, dar erau fără crengi și arse. Mai departe, copacii căzuseră în linii îndreptate spre exterior, ca spițele unei roți [aps]. Suprafața pe care au căzut copaci este estimată la circa 2.150 de kilometri pătrați [sciencenews]. Dar cercetătorul Andrei Olhovatov atrage atenția că această cifră cuprinde orice loc în care au căzut câțiva copaci. Suprafața distrusă complet este mult mai mică, circa 500 de kilometri pătrați după o hartă a cercetătorului Juravliov, iar grupuri de copaci au supraviețuit chiar aproape de centru [olkhovatov].
+
+Kulik a secat una dintre mlaștini, crezând că este craterul impactului. S-a dovedit că nu era [aps].
+
+## Asupra a ce sunt de acord oamenii de știință
+
+**A fost o explozie în aer, nu un impact cu solul.** Majoritatea cercetătorilor cred că un mic corp din spațiu a explodat la câțiva kilometri înălțime, înainte să atingă solul, și că de aceea nu s-a format niciun crater [sciencenews] [aps]. Pagubele sugerează o explozie la o înălțime de 6 până la 8 kilometri, cu o energie de circa 15 megatone de TNT [sciencenews].
+
+**A ucis oameni.** În 2019, Peter Jenniskens de la Institutul SETI și colegi de la Academia Rusă de Științe au adunat mărturiile. Au constatat că cel puțin 30 de oameni se aflau în zona copacilor doborâți sau aproape de ea, că cel puțin 3 au murit din cauza evenimentului, pe loc sau mai târziu, și că mulți și-au pierdut cunoștința. Geamurile sparte au desenat o formă de fluture, de patru până la cinci ori mai lată decât pagubele meteorului de la Celeabinsk din 2013 [casualties]. Cercetătorii notează că unele mărturii s-au pierdut și că altele se contrazic [casualties].
+
+**Asemenea evenimente sunt rare.** Meteorul care a explodat deasupra orașului Celeabinsk, din Rusia, în 2013 era o rocă de mărimea unei clădiri cu cinci etaje. Unda lui de șoc a spart circa un milion de geamuri și a rănit peste o mie de oameni, dar nu a doborât niciun copac și nicio clădire [nasa]. Cel de la Tunguska a fost mult mai mare. În 2018, Lorien Wheeler și Donovan Mathias, într-o lucrare pentru Centrul de Cercetare Ames al NASA, au folosit un model pe calculator pentru a simula 50 de milioane de impacturi de mărimea celui de la Tunguska [pair]. Articolele NASA dintr-un număr special al revistei Icarus au concluzionat că astfel de impacturi, capabile să distrugă o regiune întreagă, au loc o dată la câteva mii de ani, nu o dată la câteva secole, cum se credea [nasa].
+
+## Ce este încă disputat
+
+**A fost o rocă sau o cometă?** În 1930, astronomul britanic F. J. W. Whipple a sugerat că a fost o cometă, iar unii au legat-o de cometa Encke [aps]. Criticii obiectează că o cometă de gheață s-ar fi dezintegrat înainte să coboare atât de jos. Susținătorii răspund că o cometă stinsă, cu o crustă de rocă, poate ar fi rezistat [aps]. Părerea dominantă azi este că a fost un corp de tip asteroid: un studiu al orbitei lui din 2001 a dat o probabilitate de 83% să fi venit din centura de asteroizi [aps]. Studiile NASA din 2019 spun că cel mai puternic candidat este din rocă, nu din gheață [nasa].
+
+**Cât de mare și cât de puternic a fost?** Aici cifrele diferă. Estimările NASA din 2019 dau un diametru între 50 și 80 de metri, o viteză de intrare de circa 55.000 de kilometri pe oră, o energie între 10 și 30 de megatone și o fragmentare la o înălțime de aproximativ 10 până la 15 kilometri [nasa]. Dar fizicianul Mark Boslough de la Laboratoarele Naționale Sandia a inclus în simularea lui aerul comprimat care năvălește spre sol. A constatat că un corp mai mic, între 30 și 50 de metri, ajunge ca să producă aceleași pagube [sciencenews]. După Lorien Wheeler, rămâne incertitudine asupra felului în care se rup asteroizii mari și a pagubelor pe care le produc [nasa].
+
+**A lovit vreo parte solul?** În 2007, o echipă italiană, din care făceau parte Luca Gasperini, și Giuseppe Longo de la Universitatea din Bologna, a propus că lacul Ceko, la circa 8 kilometri nord-vest de centrul exploziei, este un crater făcut de un fragment. Lacul are circa 400 de metri lățime și circa 50 de metri adâncime, cu fundul în formă de pâlnie. Se află pe traseul mingii de foc, iar sonarul a arătat un strat dens la circa 10 metri sub centrul lui [sciencenews].
+
+O echipă condusă de Gareth Collins de la Imperial College din Londra a răspuns în 2008. Forma lacului nu seamănă cu un crater de impact, au scris ei, nu s-a găsit material din corp nici în el, nici în jur, iar copacii bătrâni din apropiere par nevătămați. Un fragment de rocă ar trebui, în plus, să fie de 10 până la 100 de ori mai rezistent decât meteoriții pietroși cunoscuți ca să ajungă întreg la sol. Au concluzionat că este „foarte puțin probabil” ca lacul să fie un crater de impact [collins]. În 2018 echipa italiană a revenit, condusă de Luigi Foschini, cu modelul unui asteroid făcut dintr-o grămadă de moloz, din care s-a desprins un bolovan de câțiva metri. Dar recunosc că munca lor este speculativă, că atingerea solului fără rupere cere o rezistență foarte mare și că doar un foraj pe fundul lacului va lămuri problema [foschini].
+
+**S-a întors în spațiu?** În 2020, Daniil Hrennikov și colegii lui au publicat un studiu în Monthly Notices of the Royal Astronomical Society. El spune că un asteroid de fier poate a trecut prin atmosferă la o înălțime de 10 până la 15 kilometri și apoi a ieșit în spațiu păstrând o mare parte din masă, așa că pe Pământ nu ar rămâne nicio urmă [khrennikov]. Este o idee nouă și nu a încheiat dezbaterea.
+
+## De ce contează azi
+
+Tunguska este cel mai mare impact cosmic la care au fost martori oameni în epoca modernă, spune David Morrison de la Centrul de Cercetare Ames al NASA [nasa]. Deasupra unui oraș ar fi fost un dezastru. De aceea, această explozie deasupra unei păduri puțin populate a devenit un reper pentru oricine încearcă azi să estimeze pericolul pe care îl reprezintă asteroizii pentru Pământ. Este și o lecție: lipsa unui crater nu înseamnă că nu s-a întâmplat nimic.

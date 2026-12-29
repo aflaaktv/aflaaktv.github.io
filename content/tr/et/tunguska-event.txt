@@ -1,0 +1,51 @@
+# 1de5614a69
+T Mis plahvatas 1908. aastal Siberi kohal?
+D Tunguska mõistatus: suurim kosmiline kokkupõrge, mida inimesed on uusajal pealt näinud, kraatrita ja kivita.
+S Väike kosmosest tulnud keha plahvatas 30. juunil 1908 kilomeetrite kõrgusel Siberi metsade kohal ega jätnud kraatrit.
+S Puid langes hinnanguliselt umbes 2150 ruutkilomeetri suurusel alal ja hukkus vähemalt 3 inimest.
+S Enamik uurijaid peab seda asteroidi sarnaseks kehaks, mitte komeediks, kuid ühtki tükki sellest pole kindlalt tuvastatud.
+S Selle suuruse üle vaieldakse endiselt, nagu ka Tšeko järve üle: kas selle tekitas üks kild?
+K Plahvatus toimus õhus, kilomeetrite kõrgusel, ja kraatrit ei tekkinud.
+K Seismograafid registreerisid tõuke, mis vastab 5-magnituudisele maavärinale, ja baromeetrid Inglismaal tabasid lööklaine kaks korda.
+K Keskel jäid puutüved püsti. Ümberringi langesid puud väljapoole osutades.
+K Langenud puude alal või selle lähedal oli vähemalt 30 inimest ja vähemalt 3 hukkus.
+U Millest keha täpselt koosnes, sest ühtki tükki sellest pole kindlalt tuvastatud.
+U Selle tegelik suurus ja sisenemisnurk. Avaldatud hinnangud erinevad kuni umbes kaks korda.
+U Kas Tšeko järv on kokkupõrkekraater. Sellele võib kunagi vastata järvepõhja puurimine.
+U Kui paljusid inimesi see tegelikult puudutas, sest tunnistused koguti aastaid hiljem ja osa läks kaduma.
+===
+30. juuni hommikul 1908 nägid Kesk-Siberi elanikud üle taeva liikumas tulekera. Siis kõmises plahvatus Kivise Tunguska jõe lähedaste metsade kohal. Talunik Sergei Semjonov sõi umbes 65 kilomeetri kaugusel hommikust. Kogu põhjataevas näis talle leekides, ta tundis tugevat kuumust ja siis paiskas tõuge ta toolilt maha [aps]. Umbes 70 kilomeetri kaugusel paiskusid inimesed kauplemispunktis pikali. Seismograafid registreerisid tõuke, mis vastab 5-magnituudisele maavärinale, ja baromeetrid Inglismaal tabasid lööklaine kaks korda, üks kord selle saabumisel ja teine kord pärast seda, kui see oli maakera ümber käinud [sciencenews].
+
+Ometi ei leidnud teadlased, kui nad lõpuks kohale jõudsid, ei kraatrit ega taevast langenud kivi. Rohkem kui sajand hiljem on uurijad paljus toimunust ühel meelel, kuid mitte kõiges.
+
+## Kakskümmend aastat hilinenud ekspeditsioon
+
+Piirkond on kõrvaline ning siis tulid Esimene maailmasõda ja Vene revolutsioon. Esimene ekspeditsioon viibis umbes kaks aastakümmet, ütleb füüsik Giuseppe Longo Bologna ülikoolist [sciencenews]. Mineraloog Leonid Kulik püüdis sinna jõuda 1921. aastal Nõukogude teaduste akadeemia ülesandel, kuid karmid olud peatasid ta. 1927. aastal jõudis ta evengi küttide abiga plahvatuspaika [aps].
+
+Kulik leidis suurel alal maha paisatud metsa. Keskel seisid tüved veel püsti, kuid okstest paljaks rebituna ja kõrbenuna. Kaugemal olid puud langenud joontena, mis osutavad väljapoole nagu ratta kodarad [aps]. Ala, kus puid langes, hinnatakse umbes 2150 ruutkilomeetrile [sciencenews]. Uurija Andrei Olhovatov juhib aga tähelepanu sellele, et see arv hõlmab iga paika, kus mõni puu langes. Täielikult hävinud ala on palju väiksem, uurija Žuravljovi kaardi järgi umbes 500 ruutkilomeetrit, ja puudesalku jäi ellu ka päris keskme lähedal [olkhovatov].
+
+Kulik kuivendas ühe soodest, uskudes, et see on kokkupõrkekraater. Selgus, et ei ole [aps].
+
+## Milles teadlased on ühel meelel
+
+**See oli plahvatus õhus, mitte kokkupõrge maapinnaga.** Enamik uurijaid arvab, et väike kosmosest tulnud keha plahvatas mõne kilomeetri kõrgusel enne maapinna puudutamist ja et seetõttu kraatrit ei tekkinud [sciencenews] [aps]. Kahjustused viitavad plahvatusele 6 kuni 8 kilomeetri kõrgusel energiaga umbes 15 megatonni TNT-d [sciencenews].
+
+**See tappis inimesi.** 2019. aastal koondasid Peter Jenniskens SETI instituudist ja kolleegid Venemaa Teaduste Akadeemiast pealtnägijate tunnistused. Nad leidsid, et vähemalt 30 inimest oli langenud puude alal või selle lähedal, et vähemalt 3 suri sündmuse tõttu kohe või hiljem ja et paljud kaotasid teadvuse. Purunenud klaas moodustas liblikakujulise mustri, mis oli neli kuni viis korda laiem kui 2013. aasta Tšeljabinski meteoori kahjustused [casualties]. Uurijad märgivad, et osa tunnistusi on kaduma läinud ja osa räägib üksteisele vastu [casualties].
+
+**Sellised sündmused on haruldased.** 2013. aastal Venemaal Tšeljabinski kohal plahvatanud meteoor oli viiekorruselise maja suurune kivi. Selle lööklaine purustas umbes miljon akent ja vigastas üle tuhande inimese, kuid ei langetanud ühtki puud ega hoonet [nasa]. Tunguska oma oli palju suurem. 2018. aastal kasutasid Lorien Wheeler ja Donovan Mathias NASA Amesi uurimiskeskusele tehtud töös arvutimudelit, et simuleerida 50 miljonit Tunguska suurust kokkupõrget [pair]. NASA artiklid ajakirja Icarus erinumbris järeldasid, et selliseid terve piirkonna hävitavaid kokkupõrkeid juhtub kord mõne tuhande aasta jooksul, mitte kord mõne sajandi jooksul, nagu oli arvatud [nasa].
+
+## Mille üle veel vaieldakse
+
+**Kas see oli kivi või komeet?** 1930. aastal pakkus Briti astronoom F. J. W. Whipple, et see oli komeet, ja mõned on seostanud selle Encke komeediga [aps]. Kriitikud väidavad, et jäine komeet oleks lagunenud enne nii madalale jõudmist. Pooldajad vastavad, et kustunud komeet kivise koorikuga oleks ehk koos püsinud [aps]. Praegu valitseb arvamus, et see oli asteroidi sarnane keha: selle orbiidi uuring 2001. aastal andis 83% tõenäosuse, et see tuli asteroidivööst [aps]. NASA 2019. aasta uuringute järgi on tugevaim kandidaat kivine, mitte jäine [nasa].
+
+**Kui suur ja kui võimas see oli?** Siin arvud erinevad. NASA 2019. aasta hinnangud annavad läbimõõduks 50 kuni 80 meetrit, sisenemiskiiruseks umbes 55 000 kilomeetrit tunnis, energiaks 10 kuni 30 megatonni ja lagunemiskõrguseks ligikaudu 10 kuni 15 kilomeetrit [nasa]. Kuid füüsik Mark Boslough Sandia riiklikest laboritest arvestas oma simulatsioonis ka maapinna poole sööstva kokkusurutud õhuga. Ta leidis, et samade kahjustuste jaoks piisab väiksemast, 30 kuni 50 meetri suurusest kehast [sciencenews]. Lorien Wheeleri sõnul on endiselt ebaselge, kuidas suured asteroidid lagunevad ja mis kahju nad teevad [nasa].
+
+**Kas midagi sellest jõudis maapinnale?** 2007. aastal pakkus Itaalia rühm, teiste seas Luca Gasperini, ja Giuseppe Longo Bologna ülikoolist, et Tšeko järv, mis asub plahvatuse keskmest umbes 8 kilomeetrit loodes, on killu tekitatud kraater. Järv on umbes 400 meetrit lai ja umbes 50 meetrit sügav, lehtrikujulise põhjaga. See asub tulekera teel ja sonar näitas tihedat kihti umbes 10 meetrit selle keskkoha all [sciencenews].
+
+Londoni Imperial College’i teadlase Gareth Collinsi juhitud rühm vastas 2008. aastal. Järve kuju ei sarnane kokkupõrkekraatriga, kirjutasid nad, järvest ega selle ümbrusest pole leitud keha ainet ja lähedased vanad puud näivad kahjustamata. Kivikild peaks pealegi olema 10 kuni 100 korda tugevam kui tuntud kivimeteoriidid, et tervena maapinnale jõuda. Nad järeldasid, et on „väga ebatõenäoline”, et järv on kokkupõrkekraater [collins]. 2018. aastal tuli Itaalia rühm tagasi Luigi Foschini juhtimisel, seekord mudeliga asteroidist, mis oli kivirusu hunnik ja millest eraldus mõne meetri suurune rahn. Kuid nad tunnistavad, et nende töö on spekulatiivne, et tervena maapinnale jõudmiseks on vaja väga suurt tugevust ja et asja otsustab ainult järvepõhja puurimine [foschini].
+
+**Kas see läks tagasi kosmosesse?** 2020. aastal avaldasid Daniil Hrennikov ja kolleegid uuringu ajakirjas Monthly Notices of the Royal Astronomical Society. Selle järgi võis raudasteroid läbida atmosfääri 10 kuni 15 kilomeetri kõrgusel ja lahkuda siis kosmosesse, säilitades suure osa oma massist, nii et Maale ei jääks sellest jälgegi [khrennikov]. See on uus mõte ja see pole vaidlust lõpetanud.
+
+## Miks see täna tähtis on
+
+Tunguska on suurim kosmiline kokkupõrge, mida inimesed on uusajal pealt näinud, ütleb David Morrison NASA Amesi uurimiskeskusest [nasa]. Linna kohal oleks see olnud katastroof. Seepärast on sellest hõredalt asustatud metsa kohal toimunud plahvatusest saanud võrdlusalus kõigile, kes püüavad täna hinnata, kui ohtlikud on asteroidid Maale. See on ka õppetund: kraatri puudumine ei tähenda, et midagi ei juhtunud.

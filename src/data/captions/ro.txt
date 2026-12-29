@@ -52,3 +52,6 @@ antikythera|Cel mai mare fragment al mecanismului de la Antikythera, cu roata di
 antikythera2|Cealaltă parte a aceluiași fragment: era partea dinspre spatele mașinii
 teneakouros|Kurosul din Tenea, statuie de marmură din jurul anului 560 î.Hr., găsită lângă orașul antic în 1846. Gliptoteca din München. Nu provine din templul descoperit
 trajancamp|Soldați romani construind un fort, pe Columna lui Traian din Roma. Mulaj la Muzeul Național de Istorie a României, București. Nu înfățișează tabăra din această știre
+denderachurch|Ruinele bisericii din incinta templului de la Dendera. Fotografia arată situl, nu clădirea descoperită recent
+tunguskaforest|Copaci doborâți lângă Tunguska, fotografiați de expediția lui Leonid Kulik în mai 1929, la 21 de ani după explozie
+chelyabinsktrail|Urma lăsată de meteorul de la Celeabinsk pe 15 februarie 2013. Fotografia nu arată evenimentul Tunguska

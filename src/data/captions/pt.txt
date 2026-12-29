@@ -52,3 +52,6 @@ antikythera|O maior fragmento do mecanismo de Anticítera, com sua roda dentada 
 antikythera2|O outro lado do mesmo fragmento: era o lado voltado para a parte de trás da máquina
 teneakouros|O Kouros de Tenea, estátua de mármore de cerca de 560 a.C., encontrada perto da cidade antiga em 1846. Gliptoteca de Munique. Não vem do templo descoberto
 trajancamp|Soldados romanos constroem um forte, na Coluna de Trajano, em Roma. Moldagem no Museu Nacional de História da Romênia, Bucareste. Não mostra o acampamento desta notícia
+denderachurch|As ruínas da igreja no recinto do templo de Dendera. A foto mostra o sítio, não o edifício recém-descoberto
+tunguskaforest|Árvores caídas perto do Tunguska, fotografadas pela expedição de Leonid Kulik em maio de 1929, 21 anos depois da explosão
+chelyabinsktrail|O rastro deixado pelo meteoro de Tcheliabinsk em 15 de fevereiro de 2013. A foto não mostra o evento de Tunguska

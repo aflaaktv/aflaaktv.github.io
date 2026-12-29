@@ -1,0 +1,51 @@
+# 1de5614a69
+T Was explodierte 1908 über Sibirien?
+D Das Rätsel von Tunguska: der größte kosmische Einschlag, den Menschen in der Neuzeit miterlebt haben, ohne Krater und ohne Gestein.
+S Ein kleiner Körper aus dem All explodierte am 30. Juni 1908 Kilometer über den Wäldern Sibiriens und hinterließ keinen Krater.
+S Auf einer Fläche von schätzungsweise 2150 Quadratkilometern stürzten Bäume um, und mindestens 3 Menschen starben.
+S Die meisten Forscher halten den Körper für asteroidenähnlich und nicht für einen Kometen, doch kein Stück davon ist sicher nachgewiesen.
+S Über seine Größe wird noch gestritten, ebenso über den Tschekosee: Hat ein Bruchstück ihn geschaffen?
+K Die Explosion fand in der Luft statt, in mehreren Kilometern Höhe, und es entstand kein Krater.
+K Seismografen zeichneten eine Erschütterung wie bei einem Erdbeben der Stärke 5 auf, und Barometer in England erfassten die Druckwelle zweimal.
+K In der Mitte blieben die Baumstämme stehen. Ringsum fielen die Bäume nach außen gerichtet um.
+K Mindestens 30 Menschen befanden sich im Gebiet der umgestürzten Bäume oder nahe daran, und mindestens 3 starben.
+U Woraus der Körper genau bestand, denn kein Stück davon ist sicher nachgewiesen.
+U Seine wahre Größe und sein Eintrittswinkel. Veröffentlichte Schätzungen gehen bis etwa um den Faktor zwei auseinander.
+U Ob der Tschekosee ein Einschlagkrater ist. Eine Bohrung in seinen Grund könnte das eines Tages beantworten.
+U Wie viele Menschen wirklich betroffen waren, weil die Berichte erst Jahre später gesammelt wurden und einige verloren gingen.
+===
+Am Morgen des 30. Juni 1908 sahen Menschen in Mittelsibirien einen Feuerball über den Himmel ziehen. Dann donnerte eine Explosion über den Wäldern nahe dem Fluss Steinige Tunguska. Der Bauer Sergej Semjonow saß etwa 65 Kilometer entfernt beim Frühstück. Der ganze Nordhimmel schien ihm zu brennen, er spürte starke Hitze, und dann warf ihn die Erschütterung vom Stuhl [aps]. Etwa 70 Kilometer entfernt wurden Menschen in einem Handelsposten zu Boden geworfen. Seismografen zeichneten eine Erschütterung wie bei einem Erdbeben der Stärke 5 auf, und Barometer in England erfassten die Druckwelle zweimal, einmal bei ihrer Ankunft und einmal, nachdem sie die Erde umrundet hatte [sciencenews].
+
+Und doch: Als Wissenschaftler den Ort endlich erreichten, fanden sie keinen Krater und keinen Stein vom Himmel. Mehr als ein Jahrhundert später sind sich Forscher über vieles einig, was damals geschah, aber nicht über alles.
+
+## Eine Expedition mit zwanzig Jahren Verspätung
+
+Die Gegend ist abgelegen, und dann kamen der Erste Weltkrieg und die Russische Revolution. Die erste Expedition verzögerte sich um rund zwei Jahrzehnte, sagt der Physiker Giuseppe Longo von der Universität Bologna [sciencenews]. Der Mineraloge Leonid Kulik versuchte 1921 im Auftrag der sowjetischen Akademie der Wissenschaften, dorthin zu gelangen, doch harte Bedingungen hielten ihn auf. 1927 erreichte er den Ort der Explosion mithilfe ewenkischer Jäger [aps].
+
+Kulik fand einen Wald, der auf weiter Fläche am Boden lag. In der Mitte standen die Stämme noch, aber ohne Äste und versengt. Weiter draußen waren die Bäume in Linien umgefallen, die nach außen zeigen wie die Speichen eines Rades [aps]. Das Gebiet, in dem Bäume umstürzten, wird auf etwa 2150 Quadratkilometer geschätzt [sciencenews]. Der Forscher Andrej Olchowatow weist jedoch darauf hin, dass diese Zahl jeden Ort einschließt, an dem einige Bäume fielen. Die völlig zerstörte Fläche ist viel kleiner, etwa 500 Quadratkilometer nach einer Karte des Forschers Schurawljow, und selbst nahe der Mitte überlebten Baumgruppen [olkhovatov].
+
+Kulik legte eines der Moore trocken, weil er es für den Einschlagkrater hielt. Es war keiner [aps].
+
+## Worin sich Wissenschaftler einig sind
+
+**Es war eine Explosion in der Luft, kein Einschlag am Boden.** Die meisten Forscher nehmen an, dass ein kleiner Körper aus dem All in wenigen Kilometern Höhe explodierte, bevor er den Boden berührte, und dass deshalb kein Krater entstand [sciencenews] [aps]. Die Schäden deuten auf eine Explosion in 6 bis 8 Kilometern Höhe hin, mit einer Energie von etwa 15 Megatonnen TNT [sciencenews].
+
+**Sie hat Menschen getötet.** 2019 trugen Peter Jenniskens vom SETI-Institut und Kollegen von der Russischen Akademie der Wissenschaften die Augenzeugenberichte zusammen. Sie fanden heraus, dass sich mindestens 30 Menschen im Gebiet der umgestürzten Bäume oder nahe daran befanden, dass mindestens 3 durch das Ereignis starben, sofort oder später, und dass viele das Bewusstsein verloren. Zerbrochenes Glas zeichnete ein Muster in Form eines Schmetterlings, vier- bis fünfmal so breit wie die Schäden durch den Meteor von Tscheljabinsk 2013 [casualties]. Die Forscher weisen darauf hin, dass einige Berichte verloren gingen und andere einander widersprechen [casualties].
+
+**Solche Ereignisse sind selten.** Der Meteor, der 2013 über dem russischen Tscheljabinsk explodierte, war ein Felsbrocken von der Größe eines fünfstöckigen Hauses. Seine Druckwelle zerbrach etwa eine Million Fensterscheiben und verletzte mehr als tausend Menschen, riss aber keinen Baum und kein Gebäude um [nasa]. Der von Tunguska war viel größer. 2018 simulierten Lorien Wheeler und Donovan Mathias in einer Arbeit für das Ames Research Center der NASA mit einem Computermodell 50 Millionen Einschläge von der Größe des Tunguska-Ereignisses [pair]. Die Arbeiten der NASA in einem Sonderheft der Zeitschrift Icarus kamen zu dem Schluss, dass solche Einschläge, die eine ganze Region zerstören können, einmal in einigen Tausend Jahren vorkommen und nicht einmal in einigen Jahrhunderten, wie man angenommen hatte [nasa].
+
+## Was noch umstritten ist
+
+**War es ein Fels oder ein Komet?** 1930 schlug der britische Astronom F. J. W. Whipple vor, es sei ein Komet gewesen, und manche brachten ihn mit dem Enckeschen Kometen in Verbindung [aps]. Kritiker wenden ein, dass ein eisiger Komet zerbrochen wäre, bevor er so tief kam. Befürworter antworten, dass ein erloschener Komet mit einer Gesteinskruste vielleicht gehalten hätte [aps]. Heute überwiegt die Ansicht, dass es ein asteroidenähnlicher Körper war: Eine Untersuchung seiner Bahn ergab 2001 eine Wahrscheinlichkeit von 83 %, dass er aus dem Asteroidengürtel kam [aps]. Den Studien der NASA von 2019 zufolge ist der stärkste Kandidat aus Gestein, nicht aus Eis [nasa].
+
+**Wie groß war er, und wie stark?** Hier gehen die Zahlen auseinander. Die Schätzungen der NASA von 2019 nennen einen Durchmesser von 50 bis 80 Metern, eine Eintrittsgeschwindigkeit von etwa 55.000 Kilometern pro Stunde, eine Energie von 10 bis 30 Megatonnen und ein Zerbrechen in rund 10 bis 15 Kilometern Höhe [nasa]. Der Physiker Mark Boslough von den Sandia National Laboratories bezog in seine Simulation jedoch die verdichtete Luft ein, die auf den Boden zurast. Er fand, dass ein kleinerer Körper von 30 bis 50 Metern für dieselben Schäden ausreicht [sciencenews]. Lorien Wheeler zufolge bleibt unsicher, wie große Asteroiden zerbrechen und welche Schäden sie anrichten [nasa].
+
+**Hat etwas davon den Boden erreicht?** 2007 schlug ein italienisches Team, darunter Luca Gasperini, und Giuseppe Longo von der Universität Bologna, vor, dass der Tschekosee, etwa 8 Kilometer nordwestlich der Mitte der Explosion, ein Krater ist, den ein Bruchstück geschlagen hat. Der See ist etwa 400 Meter breit und etwa 50 Meter tief, mit trichterförmigem Grund. Er liegt auf der Bahn des Feuerballs, und das Sonar zeigte eine dichte Schicht etwa 10 Meter unter seiner Mitte [sciencenews].
+
+Ein Team um Gareth Collins vom Imperial College London antwortete 2008. Die Form des Sees gleiche keinem Einschlagkrater, schrieb es, weder in ihm noch um ihn herum sei Material des Körpers gefunden worden, und alte Bäume in der Nähe wirkten unversehrt. Ein Gesteinsbrocken müsste außerdem 10- bis 100-mal fester sein als bekannte Steinmeteoriten, um heil am Boden anzukommen. Das Team kam zu dem Schluss, es sei „höchst unwahrscheinlich“, dass der See ein Einschlagkrater ist [collins]. 2018 meldete sich das italienische Team unter Leitung von Luigi Foschini zurück, mit dem Modell eines Asteroiden aus einem Schutthaufen, von dem sich ein Block von einigen Metern Größe löste. Es räumt aber ein, dass seine Arbeit spekulativ ist, dass es eine sehr hohe Festigkeit braucht, um heil den Boden zu erreichen, und dass nur eine Bohrung in den Grund des Sees die Frage klären wird [foschini].
+
+**Flog er zurück ins All?** 2020 veröffentlichten Daniil Chrennikow und Kollegen eine Studie in den Monthly Notices of the Royal Astronomical Society. Danach könnte ein Eisenasteroid in 10 bis 15 Kilometern Höhe durch die Atmosphäre gezogen und dann mit einem großen Teil seiner Masse wieder ins All verschwunden sein, sodass auf der Erde keine Spur von ihm bliebe [khrennikov]. Das ist eine neue Idee, und sie hat die Debatte nicht beendet.
+
+## Warum das heute wichtig ist
+
+Tunguska ist der größte kosmische Einschlag, den Menschen in der Neuzeit miterlebt haben, sagt David Morrison vom Ames Research Center der NASA [nasa]. Über einer Stadt wäre es eine Katastrophe gewesen. Deshalb ist diese Explosion über einem dünn besiedelten Wald zum Maßstab für alle geworden, die heute abschätzen wollen, wie gefährlich Asteroiden für die Erde sind. Sie ist auch eine Lehre: Dass es keinen Krater gibt, heißt nicht, dass nichts geschehen ist.

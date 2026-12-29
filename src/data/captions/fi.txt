@@ -52,3 +52,6 @@ antikythera|Antikytheran koneen suurin kappale, jossa on sen päähammaspyörä.
 antikythera2|Saman kappaleen toinen puoli: tämä puoli osoitti koneen taakse
 teneakouros|Tenean kuros, marmoriveistos noin vuodelta 560 eaa., löydetty muinaisen kaupungin läheltä 1846. Glyptoteekki, München. Se ei ole peräisin löydetystä temppelistä
 trajancamp|Roomalaiset sotilaat rakentavat linnoitusta, Trajanuksen pylväs Roomassa. Valos Romanian kansallisessa historiallisessa museossa Bukarestissa. Kuvassa ei ole tämän uutisen leiri
+denderachurch|Kirkon rauniot Denderan temppelialueella. Kuvassa on paikka, ei vastikään löydetty rakennus
+tunguskaforest|Kaatuneita puita Tunguskan lähellä Leonid Kulikin retkikunnan kuvaamina toukokuussa 1929, 21 vuotta räjähdyksen jälkeen
+chelyabinsktrail|Tšeljabinskin meteorin jättämä vana 15. helmikuuta 2013. Kuvassa ei ole Tunguskan tapahtuma

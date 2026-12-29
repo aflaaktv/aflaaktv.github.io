@@ -52,3 +52,6 @@ antikythera|Stærsta brotið úr Antikythera-tækinu, með aðaltannhjólinu. Þ
 antikythera2|Hin hliðin á sama broti: hún sneri að bakhlið vélarinnar
 teneakouros|Kúrosinn frá Teneu, marmarastytta frá um 560 f.Kr., fannst nálægt fornu borginni 1846. Glyptothek, München. Hún er ekki úr hofinu sem fannst
 trajancamp|Rómverskir hermenn reisa virki, á Trajanusarsúlunni í Róm. Afsteypa í Þjóðminjasafni sögu Rúmeníu, Búkarest. Hún sýnir ekki búðirnar í þessari frétt
+denderachurch|Rústir kirkjunnar á musterissvæðinu í Dendera. Myndin sýnir staðinn, ekki nýfundna húsið
+tunguskaforest|Fallin tré nálægt Tunguska, ljósmynduð af leiðangri Leoníds Kúlíks í maí 1929, 21 ári eftir sprenginguna
+chelyabinsktrail|Slóðin eftir loftsteininn í Tsjeljabínsk 15. febrúar 2013. Myndin sýnir ekki atburðinn í Tunguska

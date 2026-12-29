@@ -52,3 +52,6 @@ antikythera|Największy fragment mechanizmu z Antykithiry z głównym kołem zę
 antikythera2|Druga strona tego samego fragmentu: była zwrócona ku tyłowi maszyny
 teneakouros|Kuros z Tenei, marmurowy posąg z około 560 roku p.n.e., znaleziony w pobliżu starożytnego miasta w 1846 roku. Gliptoteka w Monachium. Nie pochodzi z odkrytej świątyni
 trajancamp|Rzymscy żołnierze budują fort, na kolumnie Trajana w Rzymie. Odlew w Narodowym Muzeum Historii Rumunii w Bukareszcie. Nie przedstawia obozu z tej wiadomości
+denderachurch|Ruiny kościoła na terenie świątyni w Denderze. Zdjęcie pokazuje stanowisko, a nie nowo odkryty budynek
+tunguskaforest|Powalone drzewa w pobliżu Tunguzki, sfotografowane przez wyprawę Leonida Kulika w maju 1929 roku, 21 lat po wybuchu
+chelyabinsktrail|Ślad po meteorze czelabińskim, 15 lutego 2013 roku. Zdjęcie nie pokazuje zdarzenia tunguskiego
