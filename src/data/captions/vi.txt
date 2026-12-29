@@ -50,3 +50,5 @@ gunmapots|Đồ gốm tang lễ giữa những viên đá tại di chỉ ở Shi
 gunmatombs|Hai trong bốn ngôi mộ đá hình vuông trong lúc khai quật
 antikythera|Mảnh lớn nhất của cỗ máy Antikythera, với bánh răng chính. Bảo tàng Khảo cổ học Quốc gia, Athens
 antikythera2|Mặt kia của cùng mảnh ấy: mặt này hướng về phía sau của cỗ máy
+teneakouros|Kouros xứ Tenea, tượng cẩm thạch khoảng năm 560 trước Công nguyên, tìm thấy gần thành phố cổ năm 1846. Bảo tàng Glyptothek, München. Tượng không phải từ ngôi đền mới phát hiện
+trajancamp|Lính La Mã xây pháo đài, trên cột Trajan ở Roma. Bản đúc tại Bảo tàng Lịch sử Quốc gia Romania, Bucharest. Đây không phải trại trong bản tin này

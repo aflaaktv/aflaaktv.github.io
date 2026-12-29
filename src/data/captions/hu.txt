@@ -50,3 +50,5 @@ gunmapots|Temetési kerámia a kövek között a sibukavai lelőhelyen: egy tör
 gunmatombs|A négy négyzetes kősír közül kettő az ásatás idején
 antikythera|Az antikythérai szerkezet legnagyobb darabja a fő fogaskerékkel. Nemzeti Régészeti Múzeum, Athén
 antikythera2|Ugyanannak a darabnak a másik oldala: ez az oldal nézett a gép hátulja felé
+teneakouros|A teneai kurosz, Kr. e. 560 körüli márványszobor, amelyet 1846-ban találtak az ókori város közelében. Glüptothek, München. Nem a feltárt templomból származik
+trajancamp|Erődöt építő római katonák, Traianus oszlopa Rómában. Öntvény a Román Nemzeti Történeti Múzeumban, Bukarest. Nem a hírben szereplő tábort mutatja

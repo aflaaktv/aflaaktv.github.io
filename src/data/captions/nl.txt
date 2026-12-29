@@ -50,3 +50,5 @@ gunmapots|Aardewerk van de begrafenis tussen de stenen op de vindplaats in Shibu
 gunmatombs|Twee van de vier vierkante stenen graven tijdens de opgraving
 antikythera|Het grootste fragment van het mechanisme van Antikythera, met het grote tandwiel. Nationaal Archeologisch Museum, Athene
 antikythera2|De andere kant van hetzelfde fragment: deze kant wees naar de achterkant van de machine
+teneakouros|De kouros van Tenea, een marmeren beeld van rond 560 voor Christus, in 1846 bij de oude stad gevonden. Glyptothek, München. Het komt niet uit de ontdekte tempel
+trajancamp|Romeinse soldaten bouwen een fort, op de Zuil van Trajanus in Rome. Afgietsel in het Nationaal Museum van de Roemeense Geschiedenis, Boekarest. Het toont niet het kamp uit dit bericht

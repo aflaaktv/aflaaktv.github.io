@@ -50,3 +50,5 @@ gunmapots|Leirker frá útförinni á milli steinanna á fundarstaðnum í Shibu
 gunmatombs|Tvær af ferhyrndu steingröfunum fjórum meðan á uppgreftinum stóð
 antikythera|Stærsta brotið úr Antikythera-tækinu, með aðaltannhjólinu. Þjóðminjasafn fornleifa í Aþenu
 antikythera2|Hin hliðin á sama broti: hún sneri að bakhlið vélarinnar
+teneakouros|Kúrosinn frá Teneu, marmarastytta frá um 560 f.Kr., fannst nálægt fornu borginni 1846. Glyptothek, München. Hún er ekki úr hofinu sem fannst
+trajancamp|Rómverskir hermenn reisa virki, á Trajanusarsúlunni í Róm. Afsteypa í Þjóðminjasafni sögu Rúmeníu, Búkarest. Hún sýnir ekki búðirnar í þessari frétt

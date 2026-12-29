@@ -50,3 +50,5 @@ gunmapots|Ceramika pogrzebowa między kamieniami na stanowisku w Shibukawie: roz
 gunmatombs|Dwa z czterech kwadratowych kamiennych grobowców podczas wykopalisk
 antikythera|Największy fragment mechanizmu z Antykithiry z głównym kołem zębatym. Narodowe Muzeum Archeologiczne w Atenach
 antikythera2|Druga strona tego samego fragmentu: była zwrócona ku tyłowi maszyny
+teneakouros|Kuros z Tenei, marmurowy posąg z około 560 roku p.n.e., znaleziony w pobliżu starożytnego miasta w 1846 roku. Gliptoteka w Monachium. Nie pochodzi z odkrytej świątyni
+trajancamp|Rzymscy żołnierze budują fort, na kolumnie Trajana w Rzymie. Odlew w Narodowym Muzeum Historii Rumunii w Bukareszcie. Nie przedstawia obozu z tej wiadomości

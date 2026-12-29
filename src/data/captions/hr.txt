@@ -50,3 +50,5 @@ gunmapots|Pogrebna keramika među kamenjem na nalazištu u Shibukawi: razbijena 
 gunmatombs|Dvije od četiriju kvadratnih kamenih grobnica tijekom iskopavanja
 antikythera|Najveći ulomak mehanizma iz Antikitere s glavnim zupčanikom. Nacionalni arheološki muzej u Ateni
 antikythera2|Druga strana istog ulomka: bila je okrenuta prema stražnjoj strani stroja
+teneakouros|Kuros iz Teneje, mramorni kip iz vremena oko 560. pr. Kr., pronađen blizu drevnog grada 1846. Gliptoteka, München. Ne potječe iz otkrivenog hrama
+trajancamp|Rimski vojnici grade utvrdu, Trajanov stup u Rimu. Odljev u Nacionalnom muzeju povijesti Rumunjske u Bukureštu. Ne prikazuje tabor iz ove vijesti

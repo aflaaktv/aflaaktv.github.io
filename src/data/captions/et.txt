@@ -50,3 +50,5 @@ gunmapots|Matuse keraamika kivide vahel Shibukawa leiukohas: purunenud pott ja v
 gunmatombs|Kaks neljast nelinurksest kivihauast väljakaevamiste ajal
 antikythera|Antikythera mehhanismi suurim tükk koos peamise hammasrattaga. Ateena riiklik arheoloogiamuuseum
 antikythera2|Sama tüki teine külg: see oli pööratud masina tagakülje poole
+teneakouros|Tenea kuuros, marmorkuju umbes aastast 560 eKr, leitud muistse linna lähedalt 1846. Glüptoteek, München. See ei pärine leitud templist
+trajancamp|Rooma sõdurid ehitavad kindlust, Traianuse sammas Roomas. Valand Rumeenia riiklikus ajaloomuuseumis Bukarestis. Pildil ei ole selle uudise laager

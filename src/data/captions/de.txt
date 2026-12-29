@@ -50,3 +50,5 @@ gunmapots|Keramik der Bestattung zwischen den Steinen der Fundstelle in Shibukaw
 gunmatombs|Zwei der vier quadratischen Steingräber während der Grabung
 antikythera|Das größte Bruchstück des Mechanismus von Antikythera mit seinem Hauptzahnrad. Archäologisches Nationalmuseum, Athen
 antikythera2|Die andere Seite desselben Bruchstücks: Sie zeigte zur Rückseite der Maschine
+teneakouros|Der Kuros von Tenea, eine Marmorstatue um 560 v. Chr., 1846 nahe der antiken Stadt gefunden. Glyptothek, München. Er stammt nicht aus dem entdeckten Tempel
+trajancamp|Römische Soldaten bauen ein Kastell, auf der Trajanssäule in Rom. Abguss im Nationalen Geschichtsmuseum Rumäniens, Bukarest. Das Lager aus dieser Meldung ist nicht zu sehen

@@ -50,3 +50,5 @@ gunmapots|Keramikk fra begravelsen mellom steinene på funnstedet i Shibukawa: e
 gunmatombs|To av de fire firkantede steingravene under utgravningen
 antikythera|Det største bruddstykket av Antikythera-mekanismen, med det store tannhjulet. Det nasjonale arkeologiske museet i Athen
 antikythera2|Den andre siden av det samme bruddstykket: denne siden vendte mot baksiden av maskinen
+teneakouros|Kouros fra Tenea, en marmorstatue fra omkring 560 f.Kr., funnet nær den gamle byen i 1846. Glyptothek, München. Den kommer ikke fra tempelet som er funnet
+trajancamp|Romerske soldater bygger et fort, på Trajansøylen i Roma. Avstøpning i Romanias nasjonale historiemuseum, Bucuresti. Det viser ikke leiren i denne saken

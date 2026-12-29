@@ -50,3 +50,5 @@ gunmapots|Pogrebna lončenina med kamni na najdišču v Šibukavi: razbita posod
 gunmatombs|Dve od štirih kvadratnih kamnitih grobnic med izkopavanjem
 antikythera|Največji kos mehanizma z Antikitere z glavnim zobnikom. Narodni arheološki muzej v Atenah
 antikythera2|Druga stran istega kosa: obrnjena je bila proti zadnjemu delu stroja
+teneakouros|Kuros iz Teneje, marmorni kip iz časa okoli leta 560 pr. n. št., najden blizu antičnega mesta leta 1846. Gliptoteka, München. Ne izvira iz odkritega templja
+trajancamp|Rimski vojaki gradijo utrdbo, Trajanov steber v Rimu. Odlitek v Narodnem muzeju zgodovine Romunije v Bukarešti. Ne prikazuje tabora iz te novice

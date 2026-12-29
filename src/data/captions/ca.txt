@@ -50,3 +50,5 @@ gunmapots|Ceràmica funerària entre les pedres del jaciment de Shibukawa: un va
 gunmatombs|Dues de les quatre tombes quadrades de pedra durant l’excavació
 antikythera|El fragment més gran del mecanisme d’Anticitera, amb la seva roda dentada principal. Museu Arqueològic Nacional d’Atenes
 antikythera2|L’altra cara del mateix fragment: era la que mirava cap a la part de darrere de la màquina
+teneakouros|El Kuros de Tenea, estàtua de marbre de cap al 560 aC, trobada prop de la ciutat antiga el 1846. Gliptoteca de Munic. No prové del temple descobert
+trajancamp|Soldats romans construeixen un fort, a la Columna de Trajà de Roma. Emmotllament al Museu Nacional d'Història de Romania, Bucarest. No mostra el campament d'aquesta notícia

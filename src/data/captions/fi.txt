@@ -50,3 +50,5 @@ gunmapots|Hautajaisten keramiikkaa kivien välissä Shibukawan löytöpaikalla: 
 gunmatombs|Kaksi neljästä neliönmuotoisesta kivihaudasta kaivausten aikana
 antikythera|Antikytheran koneen suurin kappale, jossa on sen päähammaspyörä. Kansallinen arkeologinen museo, Ateena
 antikythera2|Saman kappaleen toinen puoli: tämä puoli osoitti koneen taakse
+teneakouros|Tenean kuros, marmoriveistos noin vuodelta 560 eaa., löydetty muinaisen kaupungin läheltä 1846. Glyptoteekki, München. Se ei ole peräisin löydetystä temppelistä
+trajancamp|Roomalaiset sotilaat rakentavat linnoitusta, Trajanuksen pylväs Roomassa. Valos Romanian kansallisessa historiallisessa museossa Bukarestissa. Kuvassa ei ole tämän uutisen leiri

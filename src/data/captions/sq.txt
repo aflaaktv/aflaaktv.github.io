@@ -50,3 +50,5 @@ gunmapots|Qeramikë e varrimit mes gurëve në vendgërmimin e Shibukawas: një 
 gunmatombs|Dy nga katër varret katrore prej guri gjatë gërmimit
 antikythera|Copa më e madhe e mekanizmit të Antikiterës, me rrotën e saj kryesore të dhëmbëzuar. Muzeu Arkeologjik Kombëtar, Athinë
 antikythera2|Ana tjetër e së njëjtës copë: kjo anë ishte e kthyer nga pjesa e pasme e makinës
+teneakouros|Kurosi i Tenesë, statujë mermeri e rreth vitit 560 para Krishtit, e gjetur pranë qytetit të lashtë në 1846. Gliptoteka, Mynih. Nuk vjen nga tempulli i zbuluar
+trajancamp|Ushtarë romakë që ndërtojnë një fortesë, Kolona e Trajanit në Romë. Kallëp në Muzeun Kombëtar të Historisë së Rumanisë, Bukuresht. Nuk tregon kampin e këtij lajmi

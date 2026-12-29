@@ -50,3 +50,5 @@ gunmapots|Shibukawa’daki kazı alanında taşların arasında cenaze çömlekl
 gunmatombs|Dört kare taş mezardan ikisi kazı sırasında
 antikythera|Antikythera düzeneğinin en büyük parçası ve ana dişli çarkı. Ulusal Arkeoloji Müzesi, Atina
 antikythera2|Aynı parçanın öteki yüzü: bu yüz makinenin arkasına bakıyordu
+teneakouros|Tenea Kurosu, MÖ 560 dolaylarından mermer heykel, 1846'da antik kentin yakınında bulundu. Glyptothek, Münih. Bulunan tapınaktan çıkmamıştır
+trajancamp|Kale inşa eden Roma askerleri, Roma'daki Traianus Sütunu. Romanya Ulusal Tarih Müzesi'ndeki döküm kopya, Bükreş. Bu haberdeki kampı göstermez

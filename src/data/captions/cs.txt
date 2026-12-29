@@ -50,3 +50,5 @@ gunmapots|Pohřební keramika mezi kameny na nalezišti v Šibukawě: rozbitá n
 gunmatombs|Dvě ze čtyř čtvercových kamenných hrobek během výkopu
 antikythera|Největší úlomek mechanismu z Antikythéry s hlavním ozubeným kolem. Národní archeologické muzeum v Athénách
 antikythera2|Druhá strana téhož úlomku: směřovala k zadní části stroje
+teneakouros|Kúros z Teney, mramorová socha z doby kolem roku 560 př. n. l., nalezená poblíž starověkého města v roce 1846. Glyptotéka, Mnichov. Nepochází z objeveného chrámu
+trajancamp|Římští vojáci stavějí pevnost, Trajánův sloup v Římě. Odlitek v Národním muzeu dějin Rumunska v Bukurešti. Nezobrazuje tábor z této zprávy

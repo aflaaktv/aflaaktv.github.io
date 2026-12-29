@@ -50,3 +50,5 @@ gunmapots|Shibukavadagi qazishma joyida toshlar orasidagi dafn sopollari: singan
 gunmatombs|Toʻrtta kvadrat tosh qabrdan ikkitasi qazish paytida
 antikythera|Antikitera mexanizmining eng katta boʻlagi va uning asosiy tishli gʻildiragi. Milliy arxeologiya muzeyi, Afina
 antikythera2|Oʻsha boʻlakning boshqa tomoni: u mashinaning orqa tomoniga qaragan
+teneakouros|Teneya kurosi, miloddan avvalgi 560-yillarga oid marmar haykal, 1846-yilda qadimiy shahar yaqinida topilgan. Gliptoteka, Myunxen. U ochilgan ibodatxonadan emas
+trajancamp|Rim askarlari qalʼa qurmoqda, Rimdagi Trayan ustuni. Ruminiya Milliy tarix muzeyidagi quyma nusxa, Buxarest. Unda ushbu xabardagi lagar tasvirlanmagan

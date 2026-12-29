@@ -50,3 +50,5 @@ gunmapots|Tembikar pemakaman di antara batu-batu di situs Shibukawa: sebuah wada
 gunmatombs|Dua dari empat makam batu berbentuk persegi saat penggalian
 antikythera|Pecahan terbesar mekanisme Antikythera, dengan roda gigi utamanya. Museum Arkeologi Nasional, Athena
 antikythera2|Sisi lain dari pecahan yang sama: sisi ini menghadap ke bagian belakang mesin
+teneakouros|Kouros dari Tenea, patung marmer dari sekitar 560 SM, ditemukan dekat kota kuno itu pada 1846. Glyptothek, München. Patung ini bukan dari kuil yang ditemukan
+trajancamp|Tentara Romawi membangun benteng, pada Tiang Trajanus di Roma. Cetakan di Museum Sejarah Nasional Rumania, Bukares. Ini bukan kamp dalam berita ini

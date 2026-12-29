@@ -50,3 +50,5 @@ gunmapots|Ceramica funeraria tra le pietre del sito di Shibukawa: un vaso rotto 
 gunmatombs|Due delle quattro tombe quadrate in pietra durante lo scavo
 antikythera|Il frammento più grande della macchina di Anticitera, con la sua ruota dentata principale. Museo archeologico nazionale di Atene
 antikythera2|L’altro lato dello stesso frammento: era rivolto verso il retro della macchina
+teneakouros|Il Kouros di Tenea, statua di marmo del 560 a.C. circa, trovata vicino alla città antica nel 1846. Gliptoteca di Monaco. Non proviene dal tempio scoperto
+trajancamp|Soldati romani costruiscono un forte, sulla Colonna Traiana a Roma. Calco nel Museo nazionale di storia della Romania, Bucarest. Non mostra l'accampamento di questa notizia

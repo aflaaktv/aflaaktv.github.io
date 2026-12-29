@@ -50,3 +50,5 @@ gunmapots|Mga palayok ng libing sa gitna ng mga bato sa hukayan sa Shibukawa: is
 gunmatombs|Dalawa sa apat na parisukat na libingang bato habang hinuhukay
 antikythera|Ang pinakamalaking piraso ng mekanismong Antikythera, kasama ang pangunahing gulong na may ngipin. National Archaeological Museum, Athens
 antikythera2|Ang kabilang panig ng parehong piraso: nakaharap ito sa likod ng makina
+teneakouros|Ang Kouros ng Tenea, estatwang marmol mula noong mga 560 BC, natagpuan malapit sa sinaunang lungsod noong 1846. Glyptothek, Munich. Hindi ito mula sa natuklasang templo
+trajancamp|Mga sundalong Romano na nagtatayo ng kuta, sa Haligi ni Trajan sa Roma. Hulma sa Pambansang Museo ng Kasaysayan ng Romania, Bucharest. Hindi ito ang kampo sa balitang ito

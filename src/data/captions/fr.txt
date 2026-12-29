@@ -50,3 +50,5 @@ gunmapots|Poterie des funérailles parmi les pierres du site de Shibukawa : un p
 gunmatombs|Deux des quatre tombes carrées en pierre pendant la fouille
 antikythera|Le plus grand fragment de la machine d’Anticythère, avec sa roue dentée principale. Musée national archéologique d’Athènes
 antikythera2|L’autre face du même fragment : elle était tournée vers l’arrière de la machine
+teneakouros|Le Kouros de Ténéa, statue de marbre d'environ 560 av. J.-C., trouvée près de la cité antique en 1846. Glyptothèque, Munich. Il ne provient pas du temple découvert
+trajancamp|Soldats romains construisant un fort, sur la colonne Trajane à Rome. Moulage au Musée national d'histoire de la Roumanie, Bucarest. Ce n'est pas le camp de cet article
