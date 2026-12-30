@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Privacy
 Alleen een account als je er een wilt.
 Bezoeken
@@ -26,7 +26,7 @@ Er wordt niets van YouTube geladen totdat je op afspelen drukt. Vanaf dat moment
 De eerste taal
 Als je aflaak.tv opent zonder een taal in het adres, leest onze server uit je IP-adres het land van je verbinding om de eerste taal te kiezen. We bewaren noch het adres, noch het land, en een taal die je zelf kiest gaat altijd voor.
 Op je apparaat
-De taal die je kiest, wordt in je browser onthouden. Je kunt haar op elk moment wissen met de sitegegevens van je browser. Het spel Raad het voorwerp bewaart je antwoorden, je punten en je dagen op rij in je browser. Het onthoudt ook je stemmen. Je gokken in het spel blijven op je apparaat; als je het voorwerp van de dag hebt afgerond, worden alleen je punten naar ons gestuurd, om te laten zien hoe je het doet vergeleken met de spelers van die dag.
+De taal die je kiest, wordt in je browser onthouden. Je kunt haar op elk moment wissen met de sitegegevens van je browser. Het spel Raad het voorwerp bewaart je antwoorden, je punten en je dagen op rij in je browser. Het onthoudt ook je stemmen. Je gokken in het spel blijven op je apparaat; als je het voorwerp van de dag hebt afgerond, worden alleen je punten naar ons gestuurd, om te laten zien hoe je het doet vergeleken met de spelers van die dag. De valuta die je kiest op een pagina met prijzen wordt in je browser onthouden.
 Stemmen en het dagelijkse spel
 We bewaren hoeveel stemmen elk antwoord kreeg en, voor elke dag van het spel, hoeveel spelers elke score haalden. We bewaren niet wie er stemde of speelde, en ook geen naam of account erbij. Om een stem of een score één keer te laten tellen, bewaren we tot de volgende dag versleutelde codes van het netwerk en van een willekeurig getal uit je browser.
 Waar de gegevens worden bewaard

@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Gizlilik
 Yalnızca istersen bir hesap.
 Ziyaretler
@@ -26,7 +26,7 @@ Sen oynat düğmesine basana kadar YouTube’dan hiçbir şey yüklenmez. O anda
 İlk dil
 aflaak.tv adresini dil olmadan açtığında, sunucumuz ilk dili seçmek için bağlantının ülkesini IP adresinden okur. Ne adresi ne de ülkeyi saklarız ve kendi seçtiğin dil her zaman önce gelir.
 Cihazında
-Seçtiğin dil tarayıcında hatırlanır. Onu tarayıcının site verileriyle birlikte istediğin zaman silebilirsin. Eseri tahmin et oyunu yanıtlarını, puanlarını ve art arda günlerini tarayıcında tutar. Oylarını da hatırlar. Oyundaki tahminlerin cihazında kalır; günün eserini bitirdiğinde, o günün oyuncuları arasında nerede olduğunu göstermek için bize yalnızca puanların gönderilir.
+Seçtiğin dil tarayıcında hatırlanır. Onu tarayıcının site verileriyle birlikte istediğin zaman silebilirsin. Eseri tahmin et oyunu yanıtlarını, puanlarını ve art arda günlerini tarayıcında tutar. Oylarını da hatırlar. Oyundaki tahminlerin cihazında kalır; günün eserini bitirdiğinde, o günün oyuncuları arasında nerede olduğunu göstermek için bize yalnızca puanların gönderilir. Fiyatların olduğu bir sayfada seçtiğiniz para birimi tarayıcınızda hatırlanır.
 Oylamalar ve günlük oyun
 Her yanıtın kaç oy aldığını ve oyunun her günü için kaç oyuncunun hangi puana ulaştığını saklıyoruz. Kimin oy verdiğini ya da oynadığını, bununla birlikte bir ad ya da hesap saklamıyoruz. Bir oy ya da puan bir kez sayılsın diye ağın ve tarayıcından gelen rastgele bir sayının şifrelenmiş kodlarını ertesi güne kadar tutuyoruz.
 Veriler nerede tutuluyor

@@ -1,4 +1,4 @@
-# 2f9a888194
+# a51ba87358
 T Visitar las pirámides de Guiza y la Esfinge: entradas, horarios y qué ver
 D La meseta de Guiza abre a las 7 de la mañana, el último acceso es a las 4 de la tarde y un adulto extranjero paga EGP 700. Precios consultados en los sitios oficiales el 30 de diciembre de 2026.
 S Abre a las 7 de la mañana, último acceso a las 4 de la tarde, adulto extranjero: EGP 700.
@@ -9,7 +9,7 @@ La meseta de Guiza abre a las 7 de la mañana, el último acceso es a las 4 de l
 
 ## La historia en resumen
 
-La Gran Pirámide se construyó para el rey Keops hace unos 4,500 años [ministry]. Uno de los hombres que participaron en su construcción dejó un diario: el papiro del inspector Merer registra la piedra caliza transportada en barco desde Tura hasta Guiza [merer]. Un brazo del Nilo pasaba cerca de la meseta en aquellos días y después desapareció [ahramat]. Cómo se elevaron los bloques sigue siendo objeto de debate.
+La Gran Pirámide se construyó para el rey Keops hace unos 4.500 años [ministry]. Uno de los hombres que participaron en su construcción dejó un diario: el papiro del inspector Merer registra la piedra caliza transportada en barco desde Tura hasta Guiza [merer]. Un brazo del Nilo pasaba cerca de la meseta en aquellos días y después desapareció [ahramat]. Cómo se elevaron los bloques sigue siendo objeto de debate.
 
 La pirámide no ha mostrado todo lo que guarda. En 2017, los científicos detectaron un vacío de al menos 30 metros de longitud sobre la Gran Galería, y nadie sabe para qué servía [void].
 
@@ -24,11 +24,12 @@ La pirámide no ha mostrado todo lo que guarda. En 2017, los científicos detect
 
 ## Entradas
 
-- **Meseta, con la vista de la Esfinge:** adulto extranjero EGP 700, estudiante extranjero 350 [booking].
-- **Interior de la pirámide de Keops, suplemento:** EGP 1,500, estudiante 750 [booking].
-- **Interior de la pirámide de Kefrén, suplemento:** EGP 280, estudiante 140 [booking].
-- **Tumba de la reina Meresankh III, suplemento:** EGP 200, estudiante 100 [booking].
+- **Meseta, con la vista de la Esfinge:** adulto extranjero EGP 700, estudiante extranjero EGP 350 [booking].
+- **Interior de la pirámide de Keops, suplemento:** EGP 1.500, estudiante EGP 750 [booking].
+- **Interior de la pirámide de Kefrén, suplemento:** EGP 280, estudiante EGP 140 [booking].
+- **Tumba de la reina Meresankh III, suplemento:** EGP 200, estudiante EGP 100 [booking].
 - **Niños menores de seis años:** gratis. **Estudiantes:** hasta los 24 años, con un carné válido. **Fotografía con el teléfono:** gratis [booking].
+- **Visitantes árabes:** desde el 1 de enero de 2026, un visitante de un país árabe paga el precio de extranjero [ministry].
 
 ## Horarios y cómo llegar
 

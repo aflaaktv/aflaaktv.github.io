@@ -1,0 +1,27 @@
+---
+import rates from '../data/rates.json';
+import { tickets, guideWords } from '../data/tickets.js';
+import { fresh, egpText, aboutText } from '../lib/currency.js';
+// The ticket calculator and the plan total. Both follow the currency chosen at the
+// top of the page; the pounds always stand, the equivalent beside them.
+const { lang, slug } = Astro.props;
+const t = tickets[slug];
+const w = guideWords[lang] ?? guideWords.en;
+const show = fresh(rates) ? rates.rates : null;
+const conv = (n) => (show ? aboutText(lang, n, 'USD', show) : '');
+const price = (n) => `<span class="price" data-egp="${n}">${egpText(lang, n)}${conv(n) ? `<span class="conv"> ${conv(n)}</span>` : ''}</span>`;
+const start = t?.plans[0]?.items ?? (t ? [t.items[0].id] : []);
+const total = t ? t.items.filter((i) => start.includes(i.id)).reduce((s, i) => s + i.egp, 0) : 0;
+const hasStudents = t?.items.some((i) => i.student);
+---
+{t && <section class="calc" data-calc>
+  <h2>{w.calc}</h2>
+  <p class="note">{w.choose}</p>
+  {t.plans.length > 0 && <div class="plans" role="group" aria-label={w.plan}>{t.plans.map((p, i) => <button type="button" data-plan={p.items.join(' ')} aria-pressed={i === 0 ? 'true' : 'false'}>{p.name[lang] ?? p.name.en}</button>)}</div>}
+  <div class="people">
+    <label>{w.adults} <input type="number" data-adults min="0" max="50" step="1" value="1" inputmode="numeric" /></label>
+    {hasStudents && <label>{w.students} <input type="number" data-students min="0" max="50" step="1" value="0" inputmode="numeric" /></label>}
+  </div>
+  <ul class="calc-items">{t.items.map((i) => <li><label><input type="checkbox" data-item={i.id} data-price={i.egp} data-student={i.student ?? ''} checked={start.includes(i.id)} /><span class="calc-name">{i.name[lang] ?? i.name.en}</span><span class="calc-price"><Fragment set:html={price(i.egp)} />{i.student && <small>{w.students}: <Fragment set:html={price(i.student)} /></small>}</span></label></li>)}</ul>
+  <p class="calc-total-line">{w.total}: <output class="calc-total" data-egp={total}><span class="egp-total">{egpText(lang, total)}</span>{conv(total) && <span class="conv"> {conv(total)}</span>}</output></p>
+</section>}

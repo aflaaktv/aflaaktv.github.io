@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Privatumas
 Paskyra tik jei jos nori.
 Apsilankymai
@@ -26,7 +26,7 @@ Iš „YouTube“ nieko neįkeliama, kol nepaspaudi leidimo mygtuko. Nuo tada ga
 Pirmoji kalba
 Kai atveri aflaak.tv be kalbos adrese, mūsų serveris iš tavo IP adreso nuskaito tavo ryšio šalį, kad parinktų pirmąją kalbą. Nesaugome nei adreso, nei šalies, o tavo pasirinkta kalba visada svarbesnė.
 Tavo įrenginyje
-Tavo pasirinkta kalba įsimenama tavo naršyklėje. Gali ją bet kada išvalyti kartu su naršyklės svetainių duomenimis. Žaidimas „Atspėk radinį“ tavo naršyklėje saugo tavo atsakymus, taškus ir dienas iš eilės. Jis prisimena ir tavo balsus. Tavo spėjimai žaidime lieka tavo įrenginyje; kai užbaigi dienos daiktą, mums išsiunčiami tik tavo taškai, kad parodytume, kaip atrodai tarp tos dienos žaidėjų.
+Tavo pasirinkta kalba įsimenama tavo naršyklėje. Gali ją bet kada išvalyti kartu su naršyklės svetainių duomenimis. Žaidimas „Atspėk radinį“ tavo naršyklėje saugo tavo atsakymus, taškus ir dienas iš eilės. Jis prisimena ir tavo balsus. Tavo spėjimai žaidime lieka tavo įrenginyje; kai užbaigi dienos daiktą, mums išsiunčiami tik tavo taškai, kad parodytume, kaip atrodai tarp tos dienos žaidėjų. Valiuta, kurią pasirenkate puslapyje su kainomis, įsimenama jūsų naršyklėje.
 Balsavimai ir kasdienis žaidimas
 Saugome, kiek balsų gavo kiekvienas atsakymas, ir kiekvienos žaidimo dienos, kiek žaidėjų surinko kiekvieną taškų skaičių. Nesaugome, kas balsavo ar žaidė, nei su tuo susijusio vardo ar paskyros. Kad balsas ar rezultatas būtų skaičiuojamas kartą, iki kitos dienos saugome užšifruotus tinklo ir atsitiktinio skaičiaus iš tavo naršyklės kodus.
 Kur saugomi duomenys

@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Privadesa
 Un compte només si en vols un.
 Visites
@@ -26,7 +26,7 @@ No es carrega res de YouTube fins que prems reproduir. A partir d’aleshores s�
 El primer idioma
 Quan obres aflaak.tv sense cap idioma a l’adreça, el nostre servidor llegeix el país de la teva connexió a partir de la teva adreça IP per triar el primer idioma. No guardem ni l’adreça ni el país, i un idioma que triïs tu sempre va primer.
 Al teu dispositiu
-L’idioma que tries es recorda al teu navegador. El pots esborrar en qualsevol moment amb les dades de llocs del navegador. El joc Endevina la peça guarda al teu navegador les teves respostes, els teus punts i els teus dies seguits. També recorda els teus vots. Els teus intents al joc es queden al teu dispositiu; quan acabes la peça del dia, només se’ns envien els teus punts, per mostrar com quedes entre els jugadors d’aquell dia.
+L’idioma que tries es recorda al teu navegador. El pots esborrar en qualsevol moment amb les dades de llocs del navegador. El joc Endevina la peça guarda al teu navegador les teves respostes, els teus punts i els teus dies seguits. També recorda els teus vots. Els teus intents al joc es queden al teu dispositiu; quan acabes la peça del dia, només se’ns envien els teus punts, per mostrar com quedes entre els jugadors d’aquell dia. La moneda que trieu en una pàgina amb preus es recorda al vostre navegador.
 Les votacions i el joc diari
 Desem quants vots ha rebut cada resposta i, per a cada dia del joc, quants jugadors han arribat a cada puntuació. No desem qui ha votat ni qui ha jugat, ni cap nom o compte associat. Perquè un vot o una puntuació compti un sol cop, guardem fins l’endemà codis xifrats de la xarxa i d’un nombre aleatori del teu navegador.
 On es guarden les dades

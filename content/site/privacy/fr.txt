@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Confidentialité
 Un compte seulement si vous en voulez un.
 Visites
@@ -26,7 +26,7 @@ Rien n’est chargé depuis YouTube avant que vous n’appuyiez sur lecture. À 
 La première langue
 Quand vous ouvrez aflaak.tv sans langue dans l’adresse, notre serveur lit le pays de votre connexion à partir de votre adresse IP pour choisir la première langue. Nous ne gardons ni l’adresse ni le pays, et une langue que vous choisissez vous-même passe toujours en premier.
 Sur votre appareil
-La langue que vous choisissez est mémorisée dans votre navigateur. Vous pouvez l’effacer à tout moment avec les données de sites de votre navigateur. Le jeu Devinez l’objet garde dans votre navigateur vos réponses, vos points et vos jours d’affilée. Il se souvient aussi de vos votes. Vos essais dans le jeu restent sur votre appareil ; quand vous terminez l’objet du jour, seuls vos points nous sont envoyés, pour montrer où vous vous situez parmi les joueurs de ce jour.
+La langue que vous choisissez est mémorisée dans votre navigateur. Vous pouvez l’effacer à tout moment avec les données de sites de votre navigateur. Le jeu Devinez l’objet garde dans votre navigateur vos réponses, vos points et vos jours d’affilée. Il se souvient aussi de vos votes. Vos essais dans le jeu restent sur votre appareil ; quand vous terminez l’objet du jour, seuls vos points nous sont envoyés, pour montrer où vous vous situez parmi les joueurs de ce jour. La devise que vous choisissez sur une page avec des prix est mémorisée dans votre navigateur.
 Les votes et le jeu quotidien
 Nous conservons le nombre de votes reçus par chaque réponse et, pour chaque jour du jeu, le nombre de joueurs ayant atteint chaque score. Nous ne conservons pas qui a voté ou joué, ni un nom ou un compte associé. Pour qu’un vote ou un score ne compte qu’une fois, nous gardons jusqu’au lendemain des codes brouillés du réseau et d’un nombre aléatoire de votre navigateur.
 Où les données sont conservées

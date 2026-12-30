@@ -1,4 +1,4 @@
-# 2f9a888194
+# a51ba87358
 T Die Pyramiden von Gizeh und die Sphinx besuchen: Eintrittskarten, Öffnungszeiten und was du sehen kannst
 D Das Plateau von Gizeh öffnet um 7 Uhr morgens, letzter Einlass ist um 4 Uhr nachmittags, und ein ausländischer Erwachsener zahlt EGP 700. Preise, am 30. Dezember 2026 auf offiziellen Websites gelesen.
 S Öffnet um 7 Uhr morgens, letzter Einlass um 4 Uhr nachmittags, ausländische Erwachsene EGP 700.
@@ -9,7 +9,7 @@ Das Plateau von Gizeh öffnet um 7 Uhr morgens, der letzte Einlass ist um 4 Uhr 
 
 ## Die Geschichte in Kürze
 
-Die Große Pyramide wurde vor etwa 4,500 Jahren für König Cheops gebaut [ministry]. Einer der Männer, die dahinterstanden, hinterließ ein Logbuch: Der Papyrus des Inspektors Merer verzeichnet Kalkstein, der mit Booten von Tura nach Gizeh gebracht wurde [merer]. Ein Arm des Nils floss in jenen Tagen nahe am Plateau vorbei und verschwand dann [ahramat]. Wie die Blöcke gehoben wurden, darüber wird noch gestritten.
+Die Große Pyramide wurde vor etwa 4.500 Jahren für König Cheops gebaut [ministry]. Einer der Männer, die dahinterstanden, hinterließ ein Logbuch: Der Papyrus des Inspektors Merer verzeichnet Kalkstein, der mit Booten von Tura nach Gizeh gebracht wurde [merer]. Ein Arm des Nils floss in jenen Tagen nahe am Plateau vorbei und verschwand dann [ahramat]. Wie die Blöcke gehoben wurden, darüber wird noch gestritten.
 
 Die Pyramide hat nicht alles gezeigt, was sie enthält. 2017 entdeckten Wissenschaftler einen Hohlraum von mindestens 30 Metern Länge über der Großen Galerie, und niemand weiß, wozu er diente [void].
 
@@ -24,11 +24,12 @@ Die Pyramide hat nicht alles gezeigt, was sie enthält. 2017 entdeckten Wissensc
 
 ## Eintrittskarten
 
-- **Plateau, mit dem Blick auf die Sphinx:** ausländische Erwachsene EGP 700, ausländische Studierende 350 [booking].
-- **In die Pyramide des Cheops hinein, extra:** EGP 1,500, Studierende 750 [booking].
-- **In die Pyramide des Chephren hinein, extra:** EGP 280, Studierende 140 [booking].
-- **Grab der Königin Meresanch III., extra:** EGP 200, Studierende 100 [booking].
+- **Plateau, mit dem Blick auf die Sphinx:** ausländische Erwachsene EGP 700, ausländische Studierende EGP 350 [booking].
+- **In die Pyramide des Cheops hinein, extra:** EGP 1.500, Studierende EGP 750 [booking].
+- **In die Pyramide des Chephren hinein, extra:** EGP 280, Studierende EGP 140 [booking].
+- **Grab der Königin Meresanch III., extra:** EGP 200, Studierende EGP 100 [booking].
 - **Kinder unter sechs:** frei. **Studierende:** bis zum Alter von 24, mit gültigem Ausweis. **Fotografieren mit dem Handy:** frei [booking].
+- **Arabische Besucher:** Seit dem 1. Januar 2026 zahlt ein Besucher aus einem arabischen Land den Preis für Ausländer [ministry].
 
 ## Öffnungszeiten und Anfahrt
 

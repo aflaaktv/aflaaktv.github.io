@@ -1,4 +1,4 @@
-# 2f9a888194
+# a51ba87358
 T Visiter les pyramides de Guizeh et le Sphinx : billets, horaires et ce qu'il faut voir
 D Le plateau de Guizeh ouvre à 7 h du matin, la dernière entrée est à 4 h de l'après-midi et un adulte étranger paie EGP 700. Prix relevés sur les sites officiels le 30 décembre 2026.
 S Ouverture à 7 h du matin, dernière entrée à 4 h de l'après-midi, adulte étranger : EGP 700.
@@ -9,7 +9,7 @@ Le plateau de Guizeh ouvre à 7 h du matin, la dernière entrée est à 4 h de l
 
 ## L'histoire en résumé
 
-La Grande Pyramide a été construite pour le roi Khéops il y a environ 4,500 ans [ministry]. L'un des hommes qui ont participé à sa construction a laissé un journal de bord : le papyrus de l'inspecteur Merer consigne le calcaire transporté par bateau de Toura à Guizeh [merer]. Un bras du Nil coulait alors près du plateau, puis il a disparu [ahramat]. La manière dont les blocs ont été élevés fait toujours débat.
+La Grande Pyramide a été construite pour le roi Khéops il y a environ 4 500 ans [ministry]. L'un des hommes qui ont participé à sa construction a laissé un journal de bord : le papyrus de l'inspecteur Merer consigne le calcaire transporté par bateau de Toura à Guizeh [merer]. Un bras du Nil coulait alors près du plateau, puis il a disparu [ahramat]. La manière dont les blocs ont été élevés fait toujours débat.
 
 La pyramide n'a pas livré tout ce qu'elle contient. En 2017, des scientifiques ont détecté un vide d'au moins 30 mètres de long au-dessus de la Grande Galerie, et personne ne sait à quoi il servait [void].
 
@@ -24,11 +24,12 @@ La pyramide n'a pas livré tout ce qu'elle contient. En 2017, des scientifiques 
 
 ## Billets
 
-- **Plateau, avec la vue du Sphinx :** adulte étranger EGP 700, étudiant étranger 350 [booking].
-- **Intérieur de la pyramide de Khéops, en supplément :** EGP 1,500, étudiant 750 [booking].
-- **Intérieur de la pyramide de Khéphren, en supplément :** EGP 280, étudiant 140 [booking].
-- **Tombe de la reine Méresânkh III, en supplément :** EGP 200, étudiant 100 [booking].
+- **Plateau, avec la vue du Sphinx :** adulte étranger EGP 700, étudiant étranger EGP 350 [booking].
+- **Intérieur de la pyramide de Khéops, en supplément :** EGP 1 500, étudiant EGP 750 [booking].
+- **Intérieur de la pyramide de Khéphren, en supplément :** EGP 280, étudiant EGP 140 [booking].
+- **Tombe de la reine Méresânkh III, en supplément :** EGP 200, étudiant EGP 100 [booking].
 - **Enfants de moins de six ans :** gratuit. **Étudiants :** jusqu'à l'âge de 24 ans, avec une carte valide. **Photographie au téléphone :** gratuite [booking].
+- **Visiteurs arabes :** depuis le 1er janvier 2026, un visiteur d’un pays arabe paie le prix étranger [ministry].
 
 ## Horaires et accès
 
