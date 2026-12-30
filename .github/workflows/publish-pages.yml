@@ -24,6 +24,22 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: 22
+      # The exchange rates for the guides: the last rates come back from the cache,
+      # one request renews them if they are not dated today, and the result is kept
+      # for the next build. This runs before any package code, and the job still
+      # holds no right to publish. If the request fails, the last rates stay; the
+      # pages hide the conversions once a rate is more than seven days old.
+      - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: src/data/rates.json
+          key: rates-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: rates-
+      - run: node scripts/fetch-rates.mjs
+      - uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        if: always()
+        with:
+          path: src/data/rates.json
+          key: rates-${{ github.run_id }}-${{ github.run_attempt }}
       - run: npm ci --ignore-scripts
       - run: npm run build
       - run: npm run check
