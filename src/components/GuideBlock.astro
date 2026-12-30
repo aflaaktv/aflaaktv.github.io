@@ -1,13 +1,14 @@
 ---
 import TourCard from './TourCard.astro';
-import { tw, tours, bookUrl, guideFacts, usd } from '../data/travel.js';
+import { tw, tours, bookUrl, guideFacts } from '../data/travel.js';
 const { slug, lang } = Astro.props;
 const w = tw(lang), f = guideFacts[slug], say = (x) => x[lang] ?? x.en;
 const first = f.tours[0], firstSay = tours[first][lang] ?? tours[first].en;
 ---
 <section class="guideblock" id="days">
+  <h2>{w.gizaFacts}</h2>
   <dl class="facts">
-    <div><dt>{w.ticket}</dt><dd>{f.ticketEgp.toLocaleString('en-US')} {w.egp}<small>{w.approx} ${usd(f.ticketEgp)}</small></dd></div>
+    <div><dt>{w.ticket}</dt><dd>{f.ticketEgp.toLocaleString('en-US')} {w.egp}</dd></div>
     <div><dt>{w.opens}</dt><dd>{say(f.opens)}</dd></div>
     <div><dt>{w.lastEntry}</dt><dd>{say(f.last)}</dd></div>
     <div><dt>{w.enough}</dt><dd>{w.halfDay}</dd></div>
