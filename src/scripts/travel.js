@@ -18,7 +18,7 @@ if (form) {
   }));
   days.querySelectorAll('[data-days]').forEach((b) => b.addEventListener('click', () => {
     days.querySelectorAll('[data-days]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    location.href = form.dataset.egypt + '#days-' + b.dataset.days;
+    location.href = form.dataset.egypt + '#days';
   }));
   input.addEventListener('input', () => {
     const q = input.value.trim().toLowerCase();

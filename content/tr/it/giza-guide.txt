@@ -1,4 +1,4 @@
-# 2f9a888194
+# a51ba87358
 T Visitare le piramidi di Giza e la Sfinge: biglietti, orari e che cosa vedere
 D L'altopiano di Giza apre alle 7 AM, l'ultimo ingresso è alle 4 PM e un adulto straniero paga EGP 700. Prezzi letti sui siti ufficiali il 30 dicembre 2026.
 S Apre alle 7 AM, ultimo ingresso alle 4 PM, adulto straniero EGP 700.
@@ -9,7 +9,7 @@ L'altopiano di Giza apre alle 7 AM, l'ultimo ingresso è alle 4 PM e un adulto s
 
 ## La storia in breve
 
-La Grande Piramide fu costruita per il re Cheope circa 4,500 anni fa [ministry]. Uno degli uomini che vi lavorarono lasciò un diario di bordo: il papiro dell'ispettore Merer registra il calcare trasportato in barca da Tura a Giza [merer]. In quei giorni un ramo del Nilo scorreva vicino all'altopiano, poi scomparve [ahramat]. Come venissero sollevati i blocchi è ancora oggetto di discussione.
+La Grande Piramide fu costruita per il re Cheope circa 4.500 anni fa [ministry]. Uno degli uomini che vi lavorarono lasciò un diario di bordo: il papiro dell'ispettore Merer registra il calcare trasportato in barca da Tura a Giza [merer]. In quei giorni un ramo del Nilo scorreva vicino all'altopiano, poi scomparve [ahramat]. Come venissero sollevati i blocchi è ancora oggetto di discussione.
 
 La piramide non ha mostrato tutto ciò che contiene. Nel 2017 gli scienziati hanno rilevato un vuoto lungo almeno 30 metri sopra la Grande Galleria, e nessuno sa a che cosa servisse [void].
 
@@ -24,11 +24,12 @@ La piramide non ha mostrato tutto ciò che contiene. Nel 2017 gli scienziati han
 
 ## Biglietti
 
-- **Altopiano, con la vista della Sfinge:** adulto straniero EGP 700, studente straniero 350 [booking].
-- **Interno della piramide di Cheope, extra:** EGP 1,500, studente 750 [booking].
-- **Interno della piramide di Chefren, extra:** EGP 280, studente 140 [booking].
-- **Tomba della regina Meresankh III, extra:** EGP 200, studente 100 [booking].
+- **Altopiano, con la vista della Sfinge:** adulto straniero EGP 700, studente straniero EGP 350 [booking].
+- **Interno della piramide di Cheope, extra:** EGP 1.500, studente EGP 750 [booking].
+- **Interno della piramide di Chefren, extra:** EGP 280, studente EGP 140 [booking].
+- **Tomba della regina Meresankh III, extra:** EGP 200, studente EGP 100 [booking].
 - **Bambini sotto i sei anni:** gratis. **Studenti:** fino a 24 anni, con una tessera valida. **Fotografie con il telefono:** gratis [booking].
+- **Visitatori arabi:** dal 1° gennaio 2026, un visitatore di un paese arabo paga il prezzo per gli stranieri [ministry].
 
 ## Orari e come arrivare
 

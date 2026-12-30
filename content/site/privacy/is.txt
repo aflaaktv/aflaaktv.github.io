@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Persónuvernd
 Aðgangur aðeins ef þú vilt.
 Heimsóknir
@@ -26,7 +26,7 @@ Ekkert er sótt frá YouTube fyrr en þú ýtir á spila. Upp frá því gildir 
 Fyrsta tungumálið
 Þegar þú opnar aflaak.tv án tungumáls í slóðinni les netþjónninn okkar land tengingarinnar þinnar úr IP-tölunni þinni til að velja fyrsta tungumálið. Við geymum hvorki töluna né landið, og tungumál sem þú velur gengur alltaf fyrir.
 Í tækinu þínu
-Vafrinn þinn man tungumálið sem þú velur. Þú getur eytt því hvenær sem er með vefgögnum vafrans. Leikurinn Giskaðu á gripinn geymir svörin þín, stigin og dagana þína í röð í vafranum þínum. Hann man líka atkvæðin þín. Ágiskanir þínar í leiknum verða eftir í tækinu þínu; þegar þú lýkur grip dagsins eru aðeins stigin þín send til okkar, til að sýna hvar þú stendur meðal leikmanna þess dags.
+Vafrinn þinn man tungumálið sem þú velur. Þú getur eytt því hvenær sem er með vefgögnum vafrans. Leikurinn Giskaðu á gripinn geymir svörin þín, stigin og dagana þína í röð í vafranum þínum. Hann man líka atkvæðin þín. Ágiskanir þínar í leiknum verða eftir í tækinu þínu; þegar þú lýkur grip dagsins eru aðeins stigin þín send til okkar, til að sýna hvar þú stendur meðal leikmanna þess dags. Gjaldmiðillinn sem þú velur á síðu með verðum er munaður í vafranum þínum.
 Atkvæðagreiðslur og daglegi leikurinn
 Við geymum hve mörg atkvæði hvert svar fékk og, fyrir hvern dag leiksins, hve margir leikmenn náðu hverjum stigafjölda. Við geymum ekki hver greiddi atkvæði eða hver spilaði, né nafn eða aðgang með því. Svo að atkvæði eða stig teljist einu sinni geymum við dulkóðaða kóða netsins og slembitölu úr vafranum þínum til næsta dags.
 Hvar gögnin eru geymd

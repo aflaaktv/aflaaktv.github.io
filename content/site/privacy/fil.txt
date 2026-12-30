@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Privacy
 Account lang kung gusto mo.
 Mga pagbisita
@@ -26,7 +26,7 @@ Walang nilo-load mula sa YouTube hanggang pindutin mo ang play. Mula roon, ang p
 Ang unang wika
 Kapag binuksan mo ang aflaak.tv nang walang wika sa address, binabasa ng aming server ang bansa ng iyong koneksiyon mula sa iyong IP address para piliin ang unang wika. Hindi namin itinatago ang address ni ang bansa, at laging nauuna ang wikang ikaw mismo ang pumili.
 Sa iyong device
-Naaalala sa iyong browser ang wikang pinili mo. Maaari mo itong burahin anumang oras kasama ng datos ng mga site sa iyong browser. Itinatago ng larong Hulaan ang artifact sa iyong browser ang iyong mga sagot, puntos at sunod-sunod na araw. Naaalala rin nito ang iyong mga boto. Nananatili sa iyong device ang mga hula mo sa laro; kapag natapos mo ang bagay ngayong araw, ang mga puntos mo lang ang ipinapadala sa amin, para ipakita kung nasaan ka kumpara sa mga manlalaro ng araw na iyon.
+Naaalala sa iyong browser ang wikang pinili mo. Maaari mo itong burahin anumang oras kasama ng datos ng mga site sa iyong browser. Itinatago ng larong Hulaan ang artifact sa iyong browser ang iyong mga sagot, puntos at sunod-sunod na araw. Naaalala rin nito ang iyong mga boto. Nananatili sa iyong device ang mga hula mo sa laro; kapag natapos mo ang bagay ngayong araw, ang mga puntos mo lang ang ipinapadala sa amin, para ipakita kung nasaan ka kumpara sa mga manlalaro ng araw na iyon. Ang salaping pipiliin mo sa pahinang may mga presyo ay maaalala sa iyong browser.
 Mga botohan at ang araw-araw na laro
 Itinatago namin kung ilang boto ang nakuha ng bawat sagot at, sa bawat araw ng laro, kung ilang manlalaro ang umabot sa bawat iskor. Hindi namin itinatago kung sino ang bumoto o naglaro, ni pangalan o account kasama nito. Para mabilang nang isang beses ang isang boto o iskor, itinatago namin hanggang sa susunod na araw ang mga ginulong code ng network at ng isang random na numero mula sa iyong browser.
 Kung saan itinatago ang datos

@@ -1,0 +1,7 @@
+---
+import rates from '../data/rates.json';
+import { fresh } from '../lib/currency.js';
+// The attribution the rate source's terms require, small, at the end of a page
+// with prices, and only while its rates are the ones being shown.
+---
+{fresh(rates) && <p class="note cur-note"><a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a></p>}

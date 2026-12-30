@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Soukromí
 Účet, jen pokud ho chcete.
 Návštěvy
@@ -26,7 +26,7 @@ Z YouTube se nic nenačte, dokud nestisknete přehrávání. Od té chvíle plat
 První jazyk
 Když otevřete aflaak.tv bez jazyka v adrese, náš server přečte z vaší IP adresy zemi vašeho připojení, aby vybral první jazyk. Neuchováváme ani adresu, ani zemi a jazyk, který si vyberete sami, má vždy přednost.
 Na vašem zařízení
-Jazyk, který si vyberete, si zapamatuje váš prohlížeč. Kdykoli ho můžete smazat spolu s daty webů v prohlížeči. Hra „Uhodněte předmět“ uchovává ve vašem prohlížeči vaše odpovědi, body a dny v řadě. Pamatuje si i vaše hlasy. Vaše tipy ve hře zůstávají na vašem zařízení; když dokončíte předmět dne, pošlou se nám jen vaše body, abychom ukázali, jak jste na tom mezi hráči toho dne.
+Jazyk, který si vyberete, si zapamatuje váš prohlížeč. Kdykoli ho můžete smazat spolu s daty webů v prohlížeči. Hra „Uhodněte předmět“ uchovává ve vašem prohlížeči vaše odpovědi, body a dny v řadě. Pamatuje si i vaše hlasy. Vaše tipy ve hře zůstávají na vašem zařízení; když dokončíte předmět dne, pošlou se nám jen vaše body, abychom ukázali, jak jste na tom mezi hráči toho dne. Měnu, kterou si vyberete na stránce s cenami, si váš prohlížeč zapamatuje.
 Hlasování a denní hra
 Uchováváme, kolik hlasů dostala každá odpověď, a pro každý den hry, kolik hráčů dosáhlo kterého skóre. Neuchováváme, kdo hlasoval nebo hrál, ani jméno či účet k tomu. Aby se hlas nebo skóre počítaly jednou, uchováváme do příštího dne zašifrované kódy sítě a náhodného čísla z vašeho prohlížeče.
 Kde se údaje uchovávají

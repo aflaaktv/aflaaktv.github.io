@@ -1,5 +1,6 @@
 ---
 import { href } from '../data/langs.js';
+import { gygPrefix } from '../data/travel.js';
 const { lang, slug } = Astro.props;
 const guideLangs = ['ar','en','de','ru','pl','it','fr','es'];
 const words = {
@@ -52,7 +53,7 @@ const booking = slug === 'egypt' ? [['gem',0,'egypt'],['valley',1,'egypt'],['abu
   : slug === 'giza-guide' ? [['half',3,'eg-giza'],['saqqara',4,'eg-giza'],['gem',0,'eg-giza']]
   : slug === 'king-tut' ? [['valley',1,'king-tut']]
   : bookingSlugs.includes(slug) ? [['half',3,slug]] : [];
-const tourUrl = (key, cmp) => `https://www.getyourguide.com/${lang === 'ar' ? 'ar-eg/' : ''}${tours[key]}/?partner_id=RKVEMFD&utm_medium=online_publisher&cmp=${cmp}`;
+const tourUrl = (key, cmp) => `https://www.getyourguide.com/${gygPrefix[lang] ?? ''}${tours[key]}/?partner_id=RKVEMFD&utm_medium=online_publisher&cmp=${cmp}`;
 
 ---
 {show && slug === 'giza-guide' && <nav class="pair"><ul>{filmSlugs.map((s, i) => <li><a href={href(lang, `films/${s}/`)}>{w[i + 2]}</a></li>)}<li><a href={href(lang, 'articles/egypt/')}>{w[1]}</a></li></ul></nav>}

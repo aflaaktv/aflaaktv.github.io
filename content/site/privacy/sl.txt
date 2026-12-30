@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Zasebnost
 Račun samo, če ga želite.
 Obiski
@@ -26,7 +26,7 @@ Z YouTuba se nič ne naloži, dokler ne pritisnete predvajanja. Od takrat velja 
 Prvi jezik
 Ko odprete aflaak.tv brez jezika v naslovu, naš strežnik iz vašega naslova IP razbere državo vaše povezave, da izbere prvi jezik. Ne hranimo ne naslova ne države, jezik, ki ga izberete sami, pa ima vedno prednost.
 Na vaši napravi
-Jezik, ki ga izberete, si zapomni vaš brskalnik. Kadar koli ga lahko izbrišete skupaj s podatki spletnih mest v brskalniku. Igra „Uganite predmet“ v vašem brskalniku hrani vaše odgovore, točke in zaporedne dni. Zapomni si tudi vaše glasove. Vaša ugibanja v igri ostanejo na vaši napravi; ko končate predmet dneva, se nam pošljejo samo vaše točke, da pokažemo, kako ste se odrezali med igralci tistega dne.
+Jezik, ki ga izberete, si zapomni vaš brskalnik. Kadar koli ga lahko izbrišete skupaj s podatki spletnih mest v brskalniku. Igra „Uganite predmet“ v vašem brskalniku hrani vaše odgovore, točke in zaporedne dni. Zapomni si tudi vaše glasove. Vaša ugibanja v igri ostanejo na vaši napravi; ko končate predmet dneva, se nam pošljejo samo vaše točke, da pokažemo, kako ste se odrezali med igralci tistega dne. Valuta, ki jo izberete na strani s cenami, si vaš brskalnik zapomni.
 Glasovanja in dnevna igra
 Hranimo, koliko glasov je dobil vsak odgovor in, za vsak dan igre, koliko igralcev je doseglo posamezen rezultat. Ne hranimo, kdo je glasoval ali igral, niti imena ali računa ob tem. Da se glas ali rezultat šteje enkrat, do naslednjega dne hranimo šifrirane kode omrežja in naključnega števila iz vašega brskalnika.
 Kje se podatki hranijo

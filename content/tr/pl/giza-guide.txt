@@ -1,15 +1,15 @@
-# 2f9a888194
+# a51ba87358
 T Zwiedzanie piramid w Gizie i Sfinksa: bilety, godziny i co zobaczyć
 D Płaskowyż w Gizie otwiera się o 7 AM, ostatnie wejście jest o 4 PM, a dorosły cudzoziemiec płaci EGP 700. Ceny odczytano na oficjalnych stronach 30 grudnia 2026 roku.
 S Otwarcie 7 AM, ostatnie wejście 4 PM, dorosły cudzoziemiec EGP 700.
 S Zacznij od panoramy i poświęć płaskowyżowi pół dnia.
-S Wejście do wnętrza piramidy Cheopsa wymaga osobnego biletu: EGP 1500.
+S Wejście do wnętrza piramidy Cheopsa wymaga osobnego biletu: EGP 1 500.
 ===
 Płaskowyż w Gizie otwiera się o 7 AM, ostatnie wejście jest o 4 PM, a dorosły cudzoziemiec płaci EGP 700. Zacznij wcześnie i poświęć mu pół dnia. Ceny i godziny odczytano 30 grudnia 2026 roku na oficjalnej stronie rezerwacji biletów i stronie Ministerstwa Turystyki i Starożytności [booking] [ministry].
 
 ## Historia w skrócie
 
-Wielką Piramidę zbudowano dla króla Chufu około 4,500 lat temu [ministry]. Jeden z ludzi, którzy za nią stali, zostawił dziennik: papirus inspektora Merera opisuje wapień przewożony łodzią z Tury do Gizy [merer]. W tamtych czasach blisko płaskowyżu płynęła odnoga Nilu, potem zniknęła [ahramat]. Jak podnoszono bloki, wciąż jest przedmiotem sporów.
+Wielką Piramidę zbudowano dla króla Chufu około 4 500 lat temu [ministry]. Jeden z ludzi, którzy za nią stali, zostawił dziennik: papirus inspektora Merera opisuje wapień przewożony łodzią z Tury do Gizy [merer]. W tamtych czasach blisko płaskowyżu płynęła odnoga Nilu, potem zniknęła [ahramat]. Jak podnoszono bloki, wciąż jest przedmiotem sporów.
 
 Piramida nie pokazała wszystkiego, co w sobie kryje. W 2017 roku naukowcy wykryli pustkę o długości co najmniej 30 metrów nad Wielką Galerią i nikt nie wie, do czego służyła [void].
 
@@ -24,11 +24,12 @@ Piramida nie pokazała wszystkiego, co w sobie kryje. W 2017 roku naukowcy wykry
 
 ## Bilety
 
-- **Płaskowyż, z widokiem na Sfinksa:** dorosły cudzoziemiec EGP 700, student zagraniczny 350 [booking].
-- **Wnętrze piramidy Chufu, dodatkowo:** EGP 1,500, student 750 [booking].
-- **Wnętrze piramidy Chefrena, dodatkowo:** EGP 280, student 140 [booking].
-- **Grobowiec królowej Meresanch III, dodatkowo:** EGP 200, student 100 [booking].
+- **Płaskowyż, z widokiem na Sfinksa:** dorosły cudzoziemiec EGP 700, student zagraniczny EGP 350 [booking].
+- **Wnętrze piramidy Chufu, dodatkowo:** EGP 1 500, student EGP 750 [booking].
+- **Wnętrze piramidy Chefrena, dodatkowo:** EGP 280, student EGP 140 [booking].
+- **Grobowiec królowej Meresanch III, dodatkowo:** EGP 200, student EGP 100 [booking].
 - **Dzieci poniżej szóstego roku życia:** bezpłatnie. **Studenci:** do 24 lat, z ważną legitymacją. **Fotografowanie telefonem:** bezpłatnie [booking].
+- **Goście z krajów arabskich:** od 1 stycznia 2026 roku gość z kraju arabskiego płaci cenę dla obcokrajowców [ministry].
 
 ## Godziny i dojazd
 

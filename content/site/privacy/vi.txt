@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Quyền riêng tư
 Chỉ có tài khoản nếu bạn muốn.
 Lượt truy cập
@@ -26,7 +26,7 @@ Không có gì được tải từ YouTube cho đến khi bạn bấm phát. T�
 Ngôn ngữ đầu tiên
 Khi bạn mở aflaak.tv mà địa chỉ không có ngôn ngữ, máy chủ của chúng tôi đọc quốc gia của kết nối từ địa chỉ IP của bạn để chọn ngôn ngữ đầu tiên. Chúng tôi không giữ địa chỉ cũng không giữ quốc gia, và ngôn ngữ bạn tự chọn luôn được ưu tiên.
 Trên thiết bị của bạn
-Ngôn ngữ bạn chọn được ghi nhớ trong trình duyệt. Bạn có thể xóa nó bất cứ lúc nào cùng với dữ liệu trang web của trình duyệt. Trò chơi Đoán cổ vật giữ câu trả lời, điểm và số ngày liên tiếp của bạn trong trình duyệt. Nó cũng nhớ các phiếu bầu của bạn. Những lần đoán của bạn trong trò chơi ở lại trên thiết bị; khi bạn hoàn thành cổ vật trong ngày, chỉ có điểm của bạn được gửi đến chúng tôi, để cho thấy bạn đứng ở đâu so với người chơi ngày hôm đó.
+Ngôn ngữ bạn chọn được ghi nhớ trong trình duyệt. Bạn có thể xóa nó bất cứ lúc nào cùng với dữ liệu trang web của trình duyệt. Trò chơi Đoán cổ vật giữ câu trả lời, điểm và số ngày liên tiếp của bạn trong trình duyệt. Nó cũng nhớ các phiếu bầu của bạn. Những lần đoán của bạn trong trò chơi ở lại trên thiết bị; khi bạn hoàn thành cổ vật trong ngày, chỉ có điểm của bạn được gửi đến chúng tôi, để cho thấy bạn đứng ở đâu so với người chơi ngày hôm đó. Loại tiền bạn chọn trên trang có giá sẽ được ghi nhớ trong trình duyệt của bạn.
 Bỏ phiếu và trò chơi hằng ngày
 Chúng tôi giữ số phiếu mỗi câu trả lời nhận được và, với mỗi ngày của trò chơi, số người chơi đạt từng mức điểm. Chúng tôi không giữ ai đã bỏ phiếu hay ai đã chơi, cũng không giữ tên hay tài khoản đi kèm. Để một phiếu hay một điểm số chỉ được tính một lần, chúng tôi giữ mã đã xáo trộn của mạng và của một số ngẫu nhiên từ trình duyệt của bạn cho đến ngày hôm sau.
 Dữ liệu được giữ ở đâu

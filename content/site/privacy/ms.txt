@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Privasi
 Akaun hanya jika anda mahu.
 Lawatan
@@ -26,7 +26,7 @@ Tiada apa yang dimuatkan dari YouTube sehingga anda menekan main. Sejak itu dasa
 Bahasa pertama
 Apabila anda membuka aflaak.tv tanpa bahasa dalam alamat, pelayan kami membaca negara sambungan anda daripada alamat IP anda untuk memilih bahasa pertama. Kami tidak menyimpan alamat itu mahupun negaranya, dan bahasa yang anda pilih sendiri sentiasa didahulukan.
 Pada peranti anda
-Bahasa yang anda pilih diingati dalam pelayar anda. Anda boleh memadamkannya pada bila-bila masa bersama data laman pelayar anda. Permainan Teka artifak menyimpan jawapan, mata dan hari berturut-turut anda dalam pelayar anda. Ia juga mengingati undian anda. Tekaan anda dalam permainan kekal pada peranti anda; apabila anda menyelesaikan objek hari ini, hanya mata anda dihantar kepada kami, untuk menunjukkan kedudukan anda berbanding pemain hari itu.
+Bahasa yang anda pilih diingati dalam pelayar anda. Anda boleh memadamkannya pada bila-bila masa bersama data laman pelayar anda. Permainan Teka artifak menyimpan jawapan, mata dan hari berturut-turut anda dalam pelayar anda. Ia juga mengingati undian anda. Tekaan anda dalam permainan kekal pada peranti anda; apabila anda menyelesaikan objek hari ini, hanya mata anda dihantar kepada kami, untuk menunjukkan kedudukan anda berbanding pemain hari itu. Mata wang yang anda pilih pada halaman yang mempunyai harga akan diingati dalam pelayar anda.
 Undian dan permainan harian
 Kami menyimpan berapa undian yang diperoleh setiap jawapan dan, bagi setiap hari permainan, berapa pemain yang mencapai setiap skor. Kami tidak menyimpan siapa yang mengundi atau siapa yang bermain, mahupun nama atau akaun bersamanya. Supaya satu undi atau skor dikira sekali, kami menyimpan kod terkacau bagi rangkaian dan bagi satu nombor rawak daripada pelayar anda sehingga hari berikutnya.
 Tempat data disimpan

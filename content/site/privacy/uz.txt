@@ -1,4 +1,4 @@
-# 46d36bfcf4
+# af8429a2f4
 Maxfiylik
 Hisob — faqat o‘zingiz xohlasangiz.
 Tashriflar
@@ -26,7 +26,7 @@ Ijro tugmasini bosmaguningizcha YouTube’dan hech narsa yuklanmaydi. Shundan bo
 Birinchi til
 aflaak.tv saytini manzilda tilsiz ochganingizda, serverimiz birinchi tilni tanlash uchun IP manzilingizdan ulanishingiz mamlakatini o‘qiydi. Na manzilni, na mamlakatni saqlaymiz va o‘zingiz tanlagan til doim ustun turadi.
 Qurilmangizda
-Siz tanlagan til brauzeringizda eslab qolinadi. Uni istalgan vaqtda brauzeringizdagi sayt ma’lumotlari bilan birga tozalashingiz mumkin. “Topilmani toping” o‘yini javoblaringiz, ballaringiz va ketma-ket kunlaringizni brauzeringizda saqlaydi. U ovozlaringizni ham eslab qoladi. O‘yindagi taxminlaringiz qurilmangizda qoladi; kun buyumini tugatganingizda, o‘sha kungi o‘yinchilar orasidagi o‘rningizni ko‘rsatish uchun bizga faqat ballaringiz yuboriladi.
+Siz tanlagan til brauzeringizda eslab qolinadi. Uni istalgan vaqtda brauzeringizdagi sayt ma’lumotlari bilan birga tozalashingiz mumkin. “Topilmani toping” o‘yini javoblaringiz, ballaringiz va ketma-ket kunlaringizni brauzeringizda saqlaydi. U ovozlaringizni ham eslab qoladi. O‘yindagi taxminlaringiz qurilmangizda qoladi; kun buyumini tugatganingizda, o‘sha kungi o‘yinchilar orasidagi o‘rningizni ko‘rsatish uchun bizga faqat ballaringiz yuboriladi. Narxlar bor sahifada tanlagan valyutangiz brauzeringizda eslab qolinadi.
 Ovoz berishlar va kundalik o‘yin
 Har bir javob nechta ovoz olganini va o‘yinning har bir kuni uchun nechta o‘yinchi qaysi ballga yetganini saqlaymiz. Kim ovoz bergani yoki kim o‘ynaganini, shuningdek, bunga bog‘liq ism yoki hisobni saqlamaymiz. Ovoz yoki ball bir marta sanalishi uchun tarmoqning va brauzeringizdagi tasodifiy sonning shifrlangan kodlarini ertasi kungacha saqlaymiz.
 Ma’lumotlar qayerda saqlanadi
