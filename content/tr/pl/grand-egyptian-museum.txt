@@ -1,4 +1,4 @@
-# 0435077cff
+# bd93f83fba
 T Zwiedzanie Wielkiego Muzeum Egipskiego: bilety, godziny i co zobaczyć
 D Ile kosztuje bilet do Wielkiego Muzeum Egipskiego, kiedy galerie otwierają się każdego dnia, dlaczego rezerwować online i co zobaczyć najpierw.
 S Galerie 9–18, w sobotę i środę do 21.
@@ -33,7 +33,7 @@ W budynku za muzeum stoi łódź Cheopsa, długa na 42 metry i mająca około 4 
 Ceny te obowiązują od 1 listopada 2026 [s2] [s3], a przeczytaliśmy je na oficjalnej stronie biletów 30 grudnia 2026 [s1].
 
 - **Goście arabscy:** płacicie tu cenę cudzoziemską, nie egipską [s3].
-- **Dlaczego liczba się zmienia:** muzeum ustala cenę cudzoziemską w dolarach, $35, i przelicza ją na funty [s2]. Przeczytaj cenę na stronie w dniu rezerwacji.
+- **Ogłoszona podwyżka:** podwyżkę ogłoszono w dolarach, $35 [s2]. Przeczytaj cenę na stronie w dniu rezerwacji.
 - **Co obejmuje:** galerie Tutanchamona, galerie główne, Wielką Salę, Wielkie Schody, łodzie Cheopsa i ogrody [s1].
 - **Goście z niepełnosprawnościami:** za darmo, z jedną osobą towarzyszącą, za okazaniem dowodu [s2].
 - **Bez zwrotów i zmian:** bilet ważny jest na jedno wejście, w wydrukowanym dniu i godzinie [s1].

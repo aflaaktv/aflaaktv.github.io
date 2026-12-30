@@ -1,4 +1,4 @@
-# 0435077cff
+# bd93f83fba
 T Das Große Ägyptische Museum besuchen: Tickets, Zeiten und Sehenswertes
 D Was ein Ticket für das Große Ägyptische Museum kostet, wann die Galerien an jedem Tag öffnen, warum du online buchen musst und was du zuerst sehen solltest.
 S Galerien 9 bis 18 Uhr, Samstag und Mittwoch bis 21 Uhr.
@@ -33,7 +33,7 @@ In einem Gebäude hinter dem Museum steht Cheops' Schiff, 42 Meter lang und etwa
 Diese Preise gelten seit dem 1. November 2026 [s2] [s3], und wir haben sie am 30. Dezember 2026 auf der offiziellen Ticketseite gelesen [s1].
 
 - **Arabische Besucher:** Ihr zahlt hier den ausländischen Preis, nicht den ägyptischen [s3].
-- **Warum die Zahl schwankt:** Das Museum setzt den ausländischen Preis in Dollar fest, bei $35, und rechnet ihn in Pfund um [s2]. Lies den Preis am Buchungstag auf der Ticketseite.
+- **Die angekündigte Erhöhung:** Die Erhöhung wurde in Dollar angekündigt, bei $35 [s2]. Lies den Preis am Buchungstag auf der Ticketseite.
 - **Was es abdeckt:** die Tutanchamun-Galerien, die Hauptgalerien, die Große Halle, die Große Treppe, Cheops' Schiffe und die Gärten [s1].
 - **Besucher mit Behinderungen:** frei, mit einer Begleitperson, gegen Nachweis [s2].
 - **Keine Erstattung oder Änderung:** Ein Ticket gilt für einen Eintritt, am aufgedruckten Tag und zur aufgedruckten Zeit [s1].

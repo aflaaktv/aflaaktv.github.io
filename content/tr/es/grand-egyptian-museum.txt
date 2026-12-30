@@ -1,4 +1,4 @@
-# 0435077cff
+# bd93f83fba
 T Visitar el Gran Museo Egipcio: entradas, horarios y qué ver
 D Cuánto cuesta una entrada del Gran Museo Egipcio, cuándo abren las galerías cada día, por qué hay que reservar en línea y qué ver primero.
 S Galerías de 9 a 18, sábado y miércoles hasta las 21.
@@ -33,7 +33,7 @@ En un edificio detrás del museo está la barca de Keops, de 42 metros de largo 
 Estos precios se aplican desde el 1 de noviembre de 2026 [s2] [s3], y los leímos en el sitio oficial de entradas el 30 de diciembre de 2026 [s1].
 
 - **Visitantes árabes:** aquí pagan el precio extranjero, no el egipcio [s3].
-- **Por qué se mueve la cifra:** el museo fija el precio extranjero en dólares, en $35, y lo convierte a libras [s2]. Lea el precio en el sitio el día en que reserve.
+- **La subida anunciada:** la subida se anunció en dólares, en $35 [s2]. Lea el precio en el sitio el día en que reserve.
 - **Qué cubre:** las galerías de Tutankamón, las galerías principales, el Gran Salón, la Gran Escalera, las barcas de Keops y los jardines [s1].
 - **Visitantes con discapacidad:** gratis, con un acompañante, mostrando prueba [s2].
 - **Sin reembolsos ni cambios:** una entrada vale para un ingreso, el día y a la hora impresos [s1].

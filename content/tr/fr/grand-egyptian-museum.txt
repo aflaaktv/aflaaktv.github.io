@@ -1,4 +1,4 @@
-# 0435077cff
+# bd93f83fba
 T Visiter le Grand Musée égyptien : billets, horaires et à voir
 D Ce que coûte un billet du Grand Musée égyptien, quand les galeries ouvrent chaque jour, pourquoi réserver en ligne, et quoi voir d'abord.
 S Galeries de 9 h à 18 h, samedi et mercredi jusqu'à 21 h.
@@ -33,7 +33,7 @@ Dans un bâtiment derrière le musée se trouve la barque de Khéops, longue de 
 Ces prix s'appliquent depuis le 1er novembre 2026 [s2] [s3], et nous les avons lus sur le site officiel de billetterie le 30 décembre 2026 [s1].
 
 - **Visiteurs arabes :** vous payez ici le prix étranger, pas le prix égyptien [s3].
-- **Pourquoi le chiffre bouge :** le musée fixe le prix étranger en dollars, à $35, et le convertit en livres [s2]. Lisez le prix sur le site le jour de la réservation.
+- **La hausse annoncée :** la hausse a été annoncée en dollars, à $35 [s2]. Lisez le prix sur le site le jour de la réservation.
 - **Ce qu'il couvre :** les galeries Toutânkhamon, les galeries principales, le Grand Hall, le Grand Escalier, les barques de Khéops et les jardins [s1].
 - **Visiteurs en situation de handicap :** gratuit, avec un accompagnant, sur justificatif [s2].
 - **Ni remboursement ni changement :** un billet vaut pour une entrée, le jour et à l'heure imprimés [s1].
