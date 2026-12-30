@@ -60,3 +60,9 @@ abusimbelsanctuary|Cztery siedzące posągi w sanktuarium Abu Simbel; Ptah jest 
 khabash|Sarkofag Apisa Chabasza w Serapeum, z przesuniętą pokrywą
 komeldikka|Sala wykładowa w Kom el-Dikka w Aleksandrii, z kamiennymi ławami dla studentów
 denderacrypt|Relief w krypcie Dendery: bóg jako wąż wznoszący się z lotosu
+gemramesses|Kolosalny posąg Ramzesa II w Wielkiej Sali Wielkiego Muzeum Egipskiego
+karnakhall|Kolumny Wielkiej Sali Hypostylowej w Karnaku
+luxortemple|Pylon i obelisk świątyni w Luksorze
+philae|Świątynia na File na swojej wyspie, widziana z wody
+abusimbel|Cztery kolosy Ramzesa II w Abu Simbel
+qaitbay|Cytadela Kajtbaja w Aleksandrii za łodziami rybackimi

@@ -60,3 +60,9 @@ abusimbelsanctuary|Les quatre statues assises dans le sanctuaire d’Abou Simbel
 khabash|Le sarcophage d’Apis de Khabash dans le Sérapéum, couvercle déplacé
 komeldikka|Une salle de cours à Kom el-Dikka à Alexandrie, avec des bancs de pierre pour les étudiants
 denderacrypt|Le relief dans la crypte de Dendérah : le dieu en serpent montant d’un lotus
+gemramesses|La statue colossale de Ramsès II dans le Grand Hall du Grand Musée égyptien
+karnakhall|Colonnes de la grande salle hypostyle à Karnak
+luxortemple|Le pylône et l’obélisque du temple de Louxor
+philae|Le temple de Philae sur son île, vu depuis l’eau
+abusimbel|Les quatre colosses de Ramsès II à Abou Simbel
+qaitbay|La citadelle de Qaitbay à Alexandrie derrière les bateaux de pêche

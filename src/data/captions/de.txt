@@ -60,3 +60,9 @@ abusimbelsanctuary|Die vier sitzenden Statuen im Heiligtum von Abu Simbel; Ptah 
 khabash|Der Apis-Sarkophag des Chabasch im Serapeum, mit verrutschtem Deckel
 komeldikka|Ein Hörsaal in Kom el-Dikka in Alexandria, mit Steinbänken für Studenten
 denderacrypt|Das Relief in der Krypta von Dendera: der Gott als Schlange, die aus einem Lotus steigt
+gemramesses|Die Kolossalstatue Ramses’ II. in der Großen Halle des Großen Ägyptischen Museums
+karnakhall|Säulen der Großen Säulenhalle in Karnak
+luxortemple|Pylon und Obelisk des Luxor-Tempels
+philae|Der Philae-Tempel auf seiner Insel, vom Wasser aus gesehen
+abusimbel|Die vier Kolosse Ramses’ II. in Abu Simbel
+qaitbay|Die Zitadelle von Qaitbay in Alexandria hinter den Fischerbooten

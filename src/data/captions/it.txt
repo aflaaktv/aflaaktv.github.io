@@ -60,3 +60,9 @@ abusimbelsanctuary|Le quattro statue sedute nel santuario di Abu Simbel; Ptah è
 khabash|Il sarcofago di Api di Khabash nel Serapeo, con il coperchio spostato
 komeldikka|Un’aula di lezione a Kom el-Dikka ad Alessandria, con panche di pietra per gli studenti
 denderacrypt|Il rilievo nella cripta di Dendera: il dio come serpente che sale da un loto
+gemramesses|La statua colossale di Ramses II nella Grande Sala del Grande Museo Egizio
+karnakhall|Colonne della Grande Sala Ipostila a Karnak
+luxortemple|Il pilone e l’obelisco del Tempio di Luxor
+philae|Il Tempio di File sulla sua isola, visto dall’acqua
+abusimbel|I quattro colossi di Ramses II ad Abu Simbel
+qaitbay|La Cittadella di Qaitbay ad Alessandria dietro le barche da pesca

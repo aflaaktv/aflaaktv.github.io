@@ -60,3 +60,9 @@ abusimbelsanctuary|Las cuatro estatuas sentadas en el santuario de Abu Simbel; P
 khabash|El sarcófago de Apis de Khabash en el Serapeo, con la tapa desplazada
 komeldikka|Un aula en Kom el-Dikka en Alejandría, con bancos de piedra para los estudiantes
 denderacrypt|El relieve en la cripta de Dendera: el dios como serpiente que sube de un loto
+gemramesses|La estatua colosal de Ramsés II en el Gran Salón del Gran Museo Egipcio
+karnakhall|Columnas de la Gran Sala Hipóstila en Karnak
+luxortemple|El pilono y el obelisco del Templo de Luxor
+philae|El templo de Filae en su isla, visto desde el agua
+abusimbel|Los cuatro colosos de Ramsés II en Abu Simbel
+qaitbay|La ciudadela de Qaitbay en Alejandría tras los barcos de pesca
