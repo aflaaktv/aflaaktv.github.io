@@ -1,0 +1,15 @@
+---
+import Photo from './Photo.astro';
+import { tw, tours, bookUrl } from '../data/travel.js';
+const { tour, lang, cmp } = Astro.props;
+const w = tw(lang), t = tours[tour], say = t[lang] ?? t.en;
+---
+<article class="tourcard">
+  <div class="tourpic"><Photo name={t.pic} alt="" /></div>
+  <div class="tourin">
+    <h3>{say[0]}</h3>
+    <ul>{say.slice(1).map((x) => <li>{x}</li>)}</ul>
+    <a class="bookbtn" rel="sponsored noopener" target="_blank" href={bookUrl(tour, lang, cmp)} aria-label={`${w.bookNow}: ${say[0]}`}>{w.bookNow}</a>
+    <p class="paid">{w.paid}</p>
+  </div>
+</article>

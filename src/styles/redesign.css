@@ -1,0 +1,100 @@
+@import '@fontsource/readex-pro/300.css';
+@import '@fontsource/readex-pro/400.css';
+@import '@fontsource/readex-pro/600.css';
+@import '@fontsource/readex-pro/700.css';
+
+/* 2026 shape: light always, teal and gold, Readex Pro first.
+   Other scripts keep the font list that already follows it. */
+:root{
+  color-scheme:only light;
+  --teal:#06525b;--teal-dark:#043b42;--teal-soft:#e7f3f2;
+  --book:#c8370f;--book-hover:#a92c0a;--gold:#f6bb3a;
+  --bg:#fff;--ink:#10282c;--soft:#4c6266;--rule:#d3dfdf;--black:#043b42;
+  --tint:var(--teal-soft);--deep:var(--teal-dark);
+  --mark:var(--teal);
+  --head:'Readex Pro',var(--text);--hw:700;--hl:1.25;--k:1;--pad:max(4vw,16px);
+}
+body{font-size:16px;background:#fff;color:var(--ink)}
+h1{font-size:clamp(30px,5vw,50px)}h2{font-size:clamp(24px,3.4vw,34px)}h3{font-size:18px}
+.band{padding:clamp(36px,6vw,72px) var(--pad);max-width:1200px;margin-inline:auto}
+a{color:var(--teal)}
+.btn{border-radius:10px;min-height:44px}
+.btn.go{background:var(--gold);border-color:var(--gold);color:#10282c}
+.btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+:focus-visible{outline-color:var(--teal)}
+
+/* header: solid teal, destinations first, no sign-in here */
+.top{background:var(--teal);color:#fff;padding:10px var(--pad);gap:clamp(12px,2.4vw,32px)}
+.top nav a{font-size:16px;padding:12px 0;min-height:44px}
+.top nav a:hover,.top nav a[aria-current]{border-color:var(--gold)}
+.brand{font-size:26px}.brand svg{width:42px}
+.tools .acc{display:none}
+body>footer{background:var(--teal-dark);color:#e7f3f2}
+body.home2>footer .scene{display:none}
+
+/* phone dock: home, destinations, plan, encyclopedia, more */
+@media(max-width:860px){
+  .dock{background:#fff;color:var(--teal);box-shadow:0 -1px 0 var(--rule),0 -8px 24px #043b4214}
+  .dock a,.dock button{flex:1 1 0;min-width:0;display:grid;justify-items:center;align-content:center;gap:2px;height:54px;padding:0 2px;background:none;border:0;color:inherit;text-decoration:none;font-size:11.5px;font-weight:600;line-height:1.3;cursor:pointer}
+  .dock span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .dock [aria-current]{color:var(--teal);box-shadow:inset 0 3px 0 var(--gold)}
+  .top nav .low{display:none}
+}
+
+/* home: search first, two doors */
+.travelhero{background:linear-gradient(160deg,var(--teal),var(--teal-dark));color:#fff;padding:110px var(--pad) 44px}
+.travelin{max-width:760px;margin-inline:auto}
+.travelhero h1{margin-bottom:18px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{min-height:44px;padding:0 22px;border:1.5px solid #ffffff88;border-radius:10px;background:none;color:#fff;font-weight:600}
+.tabs button[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:#10282c}
+.searchbox{display:grid;gap:10px;background:#fff;border-radius:14px;padding:14px;box-shadow:0 12px 32px #043b4233}
+.searchbox input{min-height:52px;border:1.5px solid var(--rule);border-radius:10px;padding:0 14px;font-size:17px;color:var(--ink);background:#fff;width:100%}
+.days{display:flex;flex-wrap:wrap;gap:8px}
+.days button{flex:1 1 96px;min-height:44px;border:1.5px solid var(--rule);border-radius:10px;background:#fff;color:var(--ink);font-weight:600}
+.days button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.searchbtn{min-height:52px;border:0;border-radius:10px;background:var(--gold);color:#10282c;font-weight:700;font-size:17px}
+.travelhits{list-style:none;margin:0;padding:0;display:grid}
+.travelhits a{display:flex;align-items:center;min-height:44px;padding:0 10px;color:var(--teal);text-decoration:none;border-top:1px solid var(--rule)}
+.doors2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.door{display:grid;gap:6px;padding:18px;border-radius:14px;background:#ffffff14;border:1.5px solid #ffffff33;color:#fff;text-decoration:none}
+.door strong{font-size:20px}.door span{font-size:14.5px;color:#d9ecea}
+.door.enc strong{color:var(--gold)}
+@media(max-width:560px){.doors2{grid-template-columns:1fr}}
+
+/* place and tour cards */
+.placegrid,.tourgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin:18px 0 30px}
+.placecard,.tourcard{border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.tourpic{aspect-ratio:16/10;overflow:hidden;background:var(--teal-soft)}
+.tourpic .ph{width:100%;height:100%;object-fit:cover}
+.tourin{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tourin p{color:var(--soft);font-size:15px;margin:0}
+.tourin ul{margin:0;padding-inline-start:20px;color:var(--soft);font-size:15px}
+.guidebtn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:auto;padding:0 18px;border-radius:10px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;text-align:center}
+.bookbtn{display:flex;align-items:center;justify-content:center;min-height:54px;margin-top:auto;padding:6px 18px;border-radius:10px;background:var(--book);color:#fff;text-decoration:none;font-weight:700;text-align:center}
+.bookbtn:hover{background:var(--book-hover);color:#fff}
+.paid{font-size:13px;color:var(--soft);text-align:center;margin:0}
+.commission{margin-top:8px}
+
+/* country and place guides */
+.guideblock{max-width:1200px;margin-inline:auto;padding:28px var(--pad) 8px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 10px}
+.facts div{background:var(--teal-soft);border-radius:14px;padding:14px}
+.facts dt{font-size:14px;color:var(--soft)}
+.facts dd{margin:4px 0 0;font-size:20px;font-weight:700;color:var(--teal-dark)}
+.facts dd small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+@media(max-width:640px){.facts{grid-template-columns:1fr 1fr}}
+.bookbar{position:sticky;bottom:14px;z-index:35;max-width:760px;margin:18px auto;padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--rule);border-radius:14px;box-shadow:0 12px 32px #043b4226}
+.bookname{font-weight:700;color:var(--teal-dark)}
+.bookact{display:grid;gap:4px;min-width:min(220px,46vw)}
+.bookact .bookbtn{margin:0}
+@media(max-width:860px){
+  body.guide-egypt .dock,body.guide-giza-guide .dock{display:none}
+  body.guide-egypt,body.guide-giza-guide{--dock:0px}
+  .bookbar{position:fixed;inset:auto 0 0;margin:0;border-radius:0;border-inline:0;border-bottom:0;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+  body.guide-egypt>footer,body.guide-giza-guide>footer{padding-bottom:110px}
+}
+.ytband{text-align:center;background:var(--teal-soft);max-width:none}
+.moregrid{display:grid;gap:4px;padding:8px 18px 18px}
+.moregrid a{display:flex;align-items:center;min-height:48px;color:var(--teal);text-decoration:none;font-weight:600;border-top:1px solid var(--rule)}
+.top nav .navmore{background:none;border:0;border-bottom:2px solid #0000;color:#fff;font-size:16px;font-weight:500;padding:12px 0;min-height:44px;cursor:pointer}.top nav .navmore:hover{border-color:var(--gold)}

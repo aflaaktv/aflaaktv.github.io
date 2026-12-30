@@ -1,0 +1,25 @@
+---
+import TourCard from './TourCard.astro';
+import { tw, tours, bookUrl, guideFacts, usd } from '../data/travel.js';
+const { slug, lang } = Astro.props;
+const w = tw(lang), f = guideFacts[slug], say = (x) => x[lang] ?? x.en;
+const first = f.tours[0], firstSay = tours[first][lang] ?? tours[first].en;
+---
+<section class="guideblock" id="days">
+  <dl class="facts">
+    <div><dt>{w.ticket}</dt><dd>{f.ticketEgp.toLocaleString('en-US')} {w.egp}<small>{w.approx} ${usd(f.ticketEgp)}</small></dd></div>
+    <div><dt>{w.opens}</dt><dd>{say(f.opens)}</dd></div>
+    <div><dt>{w.lastEntry}</dt><dd>{say(f.last)}</dd></div>
+    <div><dt>{w.enough}</dt><dd>{w.halfDay}</dd></div>
+  </dl>
+  <p class="note">{w.factsNote}</p>
+  <h2>{w.tours}</h2>
+  <div class="tourgrid">{f.tours.map((t) => <TourCard tour={t} lang={lang} cmp={f.cmp} />)}</div>
+</section>
+<aside class="bookbar">
+  <span class="bookname">{firstSay[0]}</span>
+  <span class="bookact">
+    <a class="bookbtn" rel="sponsored noopener" target="_blank" href={bookUrl(first, lang, f.cmp)} aria-label={`${w.bookNow}: ${firstSay[0]}`}>{w.bookNow}</a>
+    <small class="paid">{w.paid}</small>
+  </span>
+</aside>

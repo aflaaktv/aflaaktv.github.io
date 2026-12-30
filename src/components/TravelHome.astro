@@ -1,0 +1,60 @@
+---
+import Photo from './Photo.astro';
+import TourCard from './TourCard.astro';
+import { tw, guideHref } from '../data/travel.js';
+import { href } from '../data/langs.js';
+const { lang } = Astro.props;
+const w = tw(lang);
+const places = [
+  { slug: 'egypt', pic: 'giza', name: w.egypt, line: w.egyptLine },
+  { slug: 'giza-guide', pic: 'sphinx', name: w.giza, line: w.gizaLine },
+];
+const index = [
+  ...places.map((p) => ({ t: p.name, to: guideHref(lang, p.slug), kind: 'travel' })),
+  { t: w.encyclopedia, to: href(lang, 'encyclopedia/'), kind: 'enc' },
+];
+---
+<section class="travelhero">
+  <div class="travelin">
+    <h1 id="travel-q">{w.where}</h1>
+    <div class="tabs" role="tablist" aria-label={w.travel}>
+      <button type="button" role="tab" aria-selected="true" data-tab="travel">{w.travel}</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="enc">{w.encyclopedia}</button>
+    </div>
+    <form class="searchbox" id="travel-search" data-egypt={guideHref(lang, 'egypt')} data-enc={href(lang, 'encyclopedia/')} data-q-travel={w.where} data-q-enc={w.readAbout}>
+      <input type="search" id="travel-q-input" placeholder={w.where} aria-label={w.where} autocomplete="off" />
+      <div class="days" id="travel-days">
+        <button type="button" data-days="2" aria-pressed="false">{w.days2}</button>
+        <button type="button" data-days="4" aria-pressed="true">{w.days4}</button>
+        <button type="button" data-days="7" aria-pressed="false">{w.days7}</button>
+      </div>
+      <button class="searchbtn" type="submit">{w.search}</button>
+      <ol class="travelhits" id="travel-hits" hidden></ol>
+    </form>
+    <div class="doors2">
+      <a class="door travel" href={guideHref(lang, 'egypt')}><strong>{w.travel}</strong><span>{w.travelLead}</span></a>
+      <a class="door enc" href={href(lang, 'encyclopedia/')}><strong>{w.encyclopedia}</strong><span>{w.encLead}</span></a>
+    </div>
+  </div>
+</section>
+<section class="band guides">
+  <h2>{w.readyGuides}</h2>
+  <div class="placegrid">
+    {places.map((p) => (
+      <article class="placecard">
+        <div class="tourpic"><Photo name={p.pic} alt="" /></div>
+        <div class="tourin"><h3>{p.name}</h3><p>{p.line}</p>
+          <a class="guidebtn" href={guideHref(lang, p.slug)}>{w.openGuide}</a>
+        </div>
+      </article>
+    ))}
+  </div>
+  <h2>{w.tours}</h2>
+  <div class="tourgrid">
+    <TourCard tour="half" lang={lang} cmp="home" />
+    <TourCard tour="gemtour" lang={lang} cmp="home" />
+  </div>
+  <p class="note commission">{w.commission}</p>
+</section>
+<script type="application/json" id="travel-index" set:html={JSON.stringify(index)} />
+<script src="../scripts/travel.js"></script>

@@ -1,6 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Stage from '../../components/Stage.astro';
+import TravelHome from '../../components/TravelHome.astro';
+import { tw } from '../../data/travel.js';
+import { channel } from '../../data/langs.js';
 import Doors from '../../components/Doors.astro';
 import TimeWalk from '../../components/TimeWalk.astro';
 import Discover from '../../components/Discover.astro';
@@ -18,13 +21,14 @@ import { films, shorts, news, articles, text, langPaths, claimLangs } from '../.
 import { href } from '../../data/langs.js';
 export const getStaticPaths = () => langPaths();
 const { lang } = Astro.props;
-const u = ui[lang];
+const u = ui[lang], w = tw(lang);
 // One, two or five cards: the numbers that fill whole rows.
 const fresh = articles.slice(0, articles.length >= 5 ? 5 : articles.length >= 2 ? 2 : 1);
 const DOT = /^(zh|ja)/;
 const INTRO = { en: 'Documentaries on ancient mysteries, science and space, each with a full article and every source.', ar: 'أفلام وثائقية عن الألغاز القديمة والعلوم والفضاء، ومع كل فيلم مقالة كاملة وكل مصادره.' };
 ---
-<Base lang={lang} title={`${u.motto} | ${u.themes}`} desc={`${INTRO[lang] ?? [u.themes, u.proof].join(DOT.test(lang) ? '。' : '. ') + (DOT.test(lang) ? '。' : '.')} ${films.map((v) => text(v, lang).title).join(' · ')}`}>
+<Base lang={lang} title={`${u.motto} | ${u.themes}`} desc={`${INTRO[lang] ?? [u.themes, u.proof].join(DOT.test(lang) ? '。' : '. ') + (DOT.test(lang) ? '。' : '.')} ${films.map((v) => text(v, lang).title).join(' · ')}`} tone="home2">
+  <TravelHome lang={lang} />
   <Stage lang={lang} />
   <Doors lang={lang} />
   <section class="papers band"><h2><a href={href(lang, 'news/')}>{u.news}</a></h2><News list={news.slice(0, 4)} lang={lang} /></section>
@@ -37,4 +41,5 @@ const INTRO = { en: 'Documentaries on ancient mysteries, science and space, each
   {claimLangs.includes(lang) && <Quiz lang={lang} />}
   <section class="band"><h2 style="margin-bottom:.45em">{u.shorts}</h2><div class="wall small">{shorts.slice(0, 8).map((v) => <Card v={v} lang={lang} sizes="(max-width:860px) 50vw, 25vw" />)}</div><p class="acts" style="margin-top:28px"><a class="btn" href={href(lang, 'films/')}>{u.allFilms}</a></p></section>
   <section class="worldwrap"><div class="band worldhead"><h2>{u.map}</h2><p class="lede">{u.mapLead}</p></div><World lang={lang} /></section>
+  <section class="band ytband"><p class="acts" style="justify-content:center"><a class="btn go" href={channel} rel="noopener" target="_blank">{w.youtube}</a></p></section>
 </Base>
