@@ -1,0 +1,67 @@
+# 9e75811707
+T Do czego służyły gigantyczne skrzynie Serapeum w Sakkarze?
+D Trumny dla świętych byków, nie tajemnicze skrzynie. Co mówią napisy, zmierzona waga, jak je przenoszono i czy dodatkowy bilet jest wart ceny.
+S 24 sarkofagi dla byków Apisa; cztery z nich mają napisy.
+S Około 62 ton według obliczenia Linanta de Bellefonds; Mariette zaokrągla do 65.
+S Dodatkowy bilet to EGP 340 ponad wstęp do Sakkary.
+K Pewne: to miejsce pochówku byków Apisa. Cztery trumny z napisami, datowane stele pogrzebowe i pochówki znalezione nietknięte mówią to.
+K Prawdopodobne: metoda opuszczania trumien piaskiem. Znaleziska Mariette'a i jego własna próba ją wspierają.
+U Sporne: czyja trumna ma puste pola imienia. Może należeć do czasów Ptolemeusza XII albo Kleopatry.
+U Nieznane: ile dni jedna skrzynia zajęła od pierwszego cięcia do ukończenia.
+===
+Były to trumny dla byków Apisa, żywych byków, które Egipcjanie czcili jako obraz boga Ptaha i chowali niemal jak królów. Wiemy to z napisów na samych trumnach, z datowanych stel pogrzebowych i z pochówków, które Auguste Mariette znalazł nietknięte w starszej części cmentarza.
+
+## Czym są te skrzynie?
+
+Pod piaskiem Sakkary biegnie długi tunel wycięty w skale, z komnatami po obu stronach. W części, do której mogą wejść zwiedzający, zwanej Wielkimi Sklepieniami, zostaje 24 sarkofagi z granitu, bazaltu i innych twardych kamieni [s1].
+
+Kapłani wybierali jednego byka ze szczególnymi znakami na sierści. Żył z wielkimi przywilejami w Memfis, a gdy umierał, mumifikowano go i chowano z długą ceremonią. Trwało to od czasów Amenhotepa III do Ptolemeuszy [s2], ponad tysiąc lat. Książęta i królowie zostawiali tu dary dla byków, wśród nich książę Chaemwaset, syn Ramzesa II [s2].
+
+## Skąd wiemy, że były dla byków?
+
+Wiele filmów w sieci zostawia to pytanie otwarte. Mówią, że skrzynie znaleziono puste i bez pisma. Połowa tego jest prawdą: 20 z 24 nie ma napisu. Ale pozostałe cztery mówią [s1].
+
+- **Król Amazis, czerwony granit** — Przybliżona data: około 550 roku p.n.e.; Co nam mówi: tekst chwali się, że żaden król nigdy nie zrobił takiego z tak kosztownego kamienia
+- **Kambyzes, król Persji, szary granit** — Przybliżona data: około 530 roku p.n.e.; Co nam mówi: dar obcego króla, który rządził Egiptem
+- **Król Chabasz** — Przybliżona data: około 336 roku p.n.e.; Co nam mówi: krótki tekst na pokrywie podaje drugi rok jego panowania
+- **Późny ptolemejski** — Przybliżona data: prawdopodobnie pierwszy wiek p.n.e.; Co nam mówi: pola na imię króla zostawiono puste
+
+Wszystko na liście pochodzi ze źródła [s1].
+
+Jest drugi rodzaj dowodu. Znalezione tu stele zapisują życia i pochówki byków. Jedna, teraz w Luwrze, datuje pochówek na rok 6 Kambyzesa, 524 rok p.n.e., i wspomina ofiary i ozdoby zrobione dla zwierzęcia [s3]. Przeczy słynnej historii u Herodota, że Kambyzes sam zabił byka Apisa.
+
+Dlaczego więc były puste? Bo zostały obrabowane. Złodzieje weszli do wszystkich komnat Wielkich Sklepień, porozrywali mumie i narzucili kamienie na trumny. Ale Mariette, który otworzył miejsce w połowie dziewiętnastego wieku, znalazł nietknięte pochówki w starszej części tego samego cmentarza [s1].
+
+## Ile naprawdę ważą?
+
+Wiele stron mówi 100 ton każda. Opublikowany pomiar jest niższy.
+
+Inżynier Linant de Bellefonds obliczył jedną z wielkich: 37,6 tony za skrzynię i 24,4 za pokrywę, około 62 ton razem [s1]. Mariette zaokrągla liczbę do 65 ton. Z zewnątrz mierzy 2,32 metra wysokości i szerokości oraz 3,85 metra długości.
+
+Około sześćdziesięciu dwóch ton to ogrom. Nie potrzeba przesady.
+
+## Jak dostarczyli je pod ziemię?
+
+Robotnicy zostawili ślady i tego [s1].
+
+- 1. **Ciągnięcie:** w jednej wnęce Mariette znalazł dwie poziome drewniane wciągarki, każda pracująca ośmioma dźwigniami. Na podłodze tunelu zobaczył ślady wałków, na których poruszały się trumny.
+- 2. **Opuszczanie:** podłogi komnat są dwa albo trzy metry poniżej tunelu. Wypełniali więc komnatę piaskiem, ciągnęli trumnę po nim i wyjmowali piasek po trochu, aż trumna osiadła na miejscu. Mariette znalazł jedną, która zatrzymała się w połowie drogi, sam spróbował metody i zadziałała.
+
+## Czy miedź może ciąć granit?
+
+Nie sama miedź. Piasek tnie, a miedziana piła go porusza.
+
+Badacz Denys Stocks przetestował to w Asuanie w 1999 roku. Miedzianą piłą i piaskiem robotnicy wycięli rowek 95 centymetrów długości i 3 centymetry głębokości w około 14 godzin, a piła straciła 7,5 milimetra swojej krawędzi [s4] [s5]. To powolna, męcząca praca, ale da się ją wykonać. Państwo mające lata do wydania może być cierpliwe.
+
+A twierdzenie, że powierzchnie są płaskie do dziesięciotysięcznych cala, pochodzi z filmów w sieci [s6]. Nie znaleźliśmy opublikowanego pomiaru tego, który ktokolwiek może sprawdzić.
+
+## Czy dodatkowy bilet jest wart ceny?
+
+Myślimy, że tak. Nigdzie w Egipcie nie ma czegoś jak ten tunel.
+
+- **Cena:** EGP 340 dla zagranicznego dorosłego i 170 dla studenta, ponad wstęp do Sakkary za EGP 600 albo 300 dla studenta [s7].
+- **Sprawdź bilet all-inclusive:** kosztuje EGP 1 400, a jego strona nie wspomina Serapeum. Zapytaj przy kasie, zanim zapłacisz.
+- **Gdzie:** na północny zachód od Piramidy Schodkowej, trochę z boku od niej [s8].
+- **Szukaj:** pokrywy, która siedzi lekko przesunięta na jednej trumnie. Przez szczelinę widać, jak gruba jest ściana.
+
+Co zobaczyć przed nim i po nim, jak dojechać tam z Kairu i które otwarte grobowce są najpiękniejsze — wszystko w naszym **przewodniku po zwiedzaniu Sakkary**. A o księciu, który pracował tu, zanim wycięto te wielkie tunele, przeczytaj naszą historię o sarkofagach Chaemwaseta.

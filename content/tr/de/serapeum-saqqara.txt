@@ -1,0 +1,67 @@
+# 9e75811707
+T Wofür waren die riesigen Kästen des Serapeums in Sakkara?
+D Särge für heilige Stiere, keine geheimnisvollen Kästen. Was die Inschriften sagen, das gemessene Gewicht, wie sie bewegt wurden und ob sich die zusätzliche Eintrittskarte lohnt.
+S 24 Sarkophage für die Apis-Stiere; vier von ihnen tragen Inschriften.
+S Etwa 62 Tonnen nach der Berechnung von Linant de Bellefonds; Mariette rundet auf 65.
+S Die zusätzliche Eintrittskarte kostet EGP 340 über dem Eintritt nach Sakkara.
+K Sicher: Dies ist der Begräbnisplatz der Apis-Stiere. Vier beschriftete Särge, datierte Grabstelen und unversehrt gefundene Begräbnisse sagen das.
+K Wahrscheinlich: die Methode, die Särge mit Sand abzusenken. Mariettes Funde und sein eigener Versuch stützen sie.
+U Umstritten: wessen Sarg die leeren Namensfelder hat. Er kann in die Zeit Ptolemaios' XII. oder Kleopatras gehören.
+U Unbekannt: wie viele Tage ein Kasten vom ersten Schnitt bis zur Fertigstellung brauchte.
+===
+Sie waren Särge für die Apis-Stiere, lebende Stiere, die die Ägypter als Bild des Gottes Ptah ehrten und fast wie Könige begruben. Wir wissen das aus den Inschriften auf den Särgen selbst, aus datierten Grabstelen und aus Begräbnissen, die Auguste Mariette unberührt in einem älteren Teil des Friedhofs fand.
+
+## Was sind die Kästen?
+
+Unter dem Sand von Sakkara läuft ein langer, in den Fels geschnittener Tunnel, mit Kammern auf beiden Seiten. In dem Teil, den Besucher betreten können, den Großen Gewölben, bleiben 24 Sarkophage aus Granit, Basalt und anderen harten Steinen [s1].
+
+Priester wählten einen Stier mit bestimmten Zeichen auf seinem Fell. Er lebte mit großen Vorrechten in Memphis, und wenn er starb, wurde er mumifiziert und mit einer langen Zeremonie begraben. Das ging von der Zeit Amenophis' III. bis zu den Ptolemäern [s2], mehr als tausend Jahre. Prinzen und Könige ließen hier Geschenke für die Stiere, unter ihnen Prinz Chaemwaset, ein Sohn Ramses' II. [s2].
+
+## Woher wissen wir, dass sie für Stiere waren?
+
+Viele Videos im Netz lassen diese Frage offen. Sie sagen, die Kästen seien leer und ohne Schrift gefunden worden. Die Hälfte davon ist wahr: 20 der 24 haben keine Inschrift. Aber die anderen vier sprechen [s1].
+
+- **König Amasis, roter Granit** — Ungefähres Datum: etwa 550 v. Chr.; Was es uns sagt: Der Text rühmt sich, kein König habe je einen aus so kostbarem Stein gemacht
+- **Kambyses, König von Persien, grauer Granit** — Ungefähres Datum: etwa 530 v. Chr.; Was es uns sagt: Ein Geschenk eines fremden Königs, der Ägypten regierte
+- **König Chabasch** — Ungefähres Datum: etwa 336 v. Chr.; Was es uns sagt: Ein kurzer Text auf dem Deckel gibt das zweite Jahr seiner Regierung
+- **Ein später ptolemäischer** — Ungefähres Datum: wahrscheinlich erstes Jahrhundert v. Chr.; Was es uns sagt: Die Felder für den Namen des Königs blieben leer
+
+Alles in der Liste kommt aus Quelle [s1].
+
+Es gibt eine zweite Art von Beweis. Hier gefundene Stelen verzeichnen Leben und Begräbnisse der Stiere. Eine, jetzt im Louvre, datiert ein Begräbnis ins Jahr 6 des Kambyses, 524 v. Chr., und erwähnt die Opfergaben und Schmuckstücke, die für das Tier gemacht wurden [s3]. Sie widerspricht der berühmten Geschichte bei Herodot, Kambyses habe den Apis-Stier selbst getötet.
+
+Warum waren sie also leer? Weil sie beraubt wurden. Plünderer betraten alle Kammern der Großen Gewölbe, rissen die Mumien auseinander und häuften Steine auf die Särge. Aber Mariette, der den Ort Mitte des neunzehnten Jahrhunderts öffnete, fand unversehrte Begräbnisse in einem älteren Teil desselben Friedhofs [s1].
+
+## Wie schwer sind sie wirklich?
+
+Viele Seiten sagen 100 Tonnen jeder. Die veröffentlichte Messung ist niedriger.
+
+Der Ingenieur Linant de Bellefonds berechnete einen der großen: 37,6 Tonnen für den Kasten und 24,4 für den Deckel, etwa 62 Tonnen insgesamt [s1]. Mariette rundet die Zahl auf 65 Tonnen. Außen misst er 2,32 Meter in Höhe und Breite und 3,85 Meter in Länge.
+
+Etwa zweiundsechzig Tonnen sind ungeheuer. Es braucht keine Übertreibung.
+
+## Wie brachten sie sie unter die Erde?
+
+Die Arbeiter ließen auch davon Spuren [s1].
+
+- 1. **Ziehen:** In einer Nische fand Mariette zwei waagerechte hölzerne Winden, jede mit acht Hebeln bewegt. Auf dem Tunnelboden sah er die Spuren der Rollen, auf denen sich die Särge bewegt hatten.
+- 2. **Absenken:** Die Kammerböden liegen zwei oder drei Meter unter dem Tunnel. Also füllten sie die Kammer mit Sand, zogen den Sarg darüber und nahmen den Sand Stück für Stück heraus, bis der Sarg an seinen Platz sank. Mariette fand einen, der auf halbem Weg stehen geblieben war, versuchte die Methode selbst, und sie funktionierte.
+
+## Kann Kupfer Granit schneiden?
+
+Nicht Kupfer allein. Der Sand schneidet, und die Kupfersäge bewegt ihn.
+
+Der Forscher Denys Stocks testete das 1999 in Assuan. Mit einer Kupfersäge und Sand schnitten Arbeiter einen Schlitz von 95 Zentimetern Länge und 3 Zentimetern Tiefe in etwa 14 Stunden, und die Säge verlor 7,5 Millimeter ihrer Schneide [s4] [s5]. Es ist langsame, ermüdende Arbeit, aber sie kann getan werden. Ein Staat mit Jahren zu verbringen kann geduldig sein.
+
+Die Behauptung, die Oberflächen seien bis auf Zehntausendstel eines Zolls eben, kommt aus Videos im Netz [s6]. Wir fanden keine veröffentlichte Messung davon, die jemand prüfen kann.
+
+## Lohnt sich die zusätzliche Eintrittskarte?
+
+Wir denken ja. Nirgendwo sonst in Ägypten ist wie dieser Tunnel.
+
+- **Preis:** EGP 340 für einen ausländischen Erwachsenen und 170 für einen Studenten, über dem Eintritt nach Sakkara von EGP 600 oder 300 für einen Studenten [s7].
+- **Prüf die All-inclusive-Eintrittskarte:** Sie kostet EGP 1.400, und ihre Seite erwähnt das Serapeum nicht. Frag am Schalter, bevor du zahlst.
+- **Wo:** nordwestlich der Stufenpyramide, ein wenig abseits von ihr [s8].
+- **Such nach:** dem Deckel, der auf einem Sarg leicht verrutscht sitzt. Durch den Spalt siehst du, wie dick die Wand ist.
+
+Was du davor und danach sehen kannst, wie du von Kairo dorthin kommst und welche offenen Gräber die schönsten sind, steht alles in unserem **Führer für einen Besuch in Sakkara**. Für den Prinzen, der hier arbeitete, bevor diese großen Tunnel geschnitten wurden, lies unsere Geschichte über die Sarkophage des Chaemwaset.
