@@ -58,8 +58,8 @@ if (fs.existsSync('dist/articles/egypt/index.html')) {
       if (!html.includes('>Rates By Exchange Rate API</a>')) bad.push(`${name}: no attribution`);
       if (!html.includes('data-calc')) bad.push(`${name}: no ticket calculator`);
     }
-    if (!de.includes('EGP 1.830')) bad.push('de egypt: 1.830 not shown');
-    if (!fr.includes('EGP 1\u202f830')) bad.push('fr egypt: 1 830 not shown');
+    if (!de.includes('EGP 1.900')) bad.push('de egypt: 1.900 not shown');
+    if (!fr.includes('EGP 1\u202f900')) bad.push('fr egypt: 1 900 not shown');
     if (!egypt.includes('EGP 822')) bad.push('egypt: Abu Simbel booking price missing');
   }
   const other = page('articles/antikythera-mechanism/index.html');
