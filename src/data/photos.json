@@ -724,5 +724,100 @@
    "The trail left by the Chelyabinsk meteor, 15 February 2013. The photo does not show the Tunguska event",
    "الأثر الذي تركه نيزك تشيليابينسك في السماء، 15 فبراير 2013. وليست الصورة لحدث تونغوسكا"
   ]
+ },
+ "gemramesses": {
+  "w": 1920,
+  "h": 2560,
+  "x": 50,
+  "y": 35,
+  "c": "#b08d57",
+  "by": "Slyronit",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg",
+  "cap": [
+   "The colossal statue of Ramesses II in the Grand Hall of the Grand Egyptian Museum",
+   "تمثال رمسيس الثاني الضخم في البهو الكبير بالمتحف المصري الكبير"
+  ],
+  "tall": 1120
+ },
+ "karnakhall": {
+  "w": 1920,
+  "h": 2880,
+  "x": 55,
+  "y": 40,
+  "c": "#a9824a",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Karnak,_Great_Hypostyle_Hall.jpg",
+  "cap": [
+   "Columns of the Great Hypostyle Hall at Karnak",
+   "أعمدة بهو الأعمدة الكبير في الكرنك"
+  ],
+  "tall": 1120
+ },
+ "luxortemple": {
+  "w": 1920,
+  "h": 1335,
+  "x": 60,
+  "y": 45,
+  "c": "#b8935f",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Templo_de_Luxor,_Luxor,_Egipto,_2022-04-01,_DD_01.jpg",
+  "cap": [
+   "The pylon and obelisk of Luxor Temple",
+   "صرح معبد الأقصر ومسلّته"
+  ]
+ },
+ "philae": {
+  "w": 1920,
+  "h": 753,
+  "x": 35,
+  "y": 40,
+  "c": "#7a8b6f",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:File,_Asuán,_Egipto,_2022-04-01,_DD_97.jpg",
+  "cap": [
+   "Philae Temple on its island, seen from the water",
+   "معبد فيلة على جزيرته كما يُرى من الماء"
+  ],
+  "tall": 847
+ },
+ "abusimbel": {
+  "w": 1920,
+  "h": 1016,
+  "x": 50,
+  "y": 45,
+  "c": "#c09a5e",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Templo_de_Ramsés_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_03.jpg",
+  "cap": [
+   "The four colossi of Ramesses II at Abu Simbel",
+   "تماثيل رمسيس الثاني الأربعة الضخمة في أبو سمبل"
+  ],
+  "tall": 1120
+ },
+ "qaitbay": {
+  "w": 1920,
+  "h": 1280,
+  "x": 30,
+  "y": 40,
+  "c": "#5f7d8c",
+  "by": "Osama Awny",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_-_Sea_View.jpg",
+  "cap": [
+   "Qaitbay Citadel in Alexandria behind the fishing boats",
+   "قلعة قايتباي في الإسكندرية خلف مراكب الصيد"
+  ],
+  "tall": 720
  }
 }
