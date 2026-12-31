@@ -100,7 +100,7 @@ body.home2 .gz-door{background:var(--teal-dark)}
 .endnotes{padding-block:0 40px}.endnotes .note{margin:0 0 6px;font-size:14px}
 .encfind{display:flex;align-items:center;gap:12px;width:100%;max-width:640px;min-height:56px;margin:0 0 22px;padding:0 18px;border:1.5px solid #9db5b5;border-radius:12px;background:#fff;color:var(--soft);font:inherit;font-size:17px;text-align:start;cursor:pointer}.encfind svg{flex:none;width:24px;fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round}
 .home2 .atlas{background:#fdf6e6;max-width:none;padding-inline:max(var(--pad),calc((100vw - 1200px)/2 + var(--pad)))}
-.home2 .subjects a{background:#fff;border-radius:22px}.home2 .subjects a small{color:var(--soft)}
+.home2 .subjects{margin-top:18px}.home2 .subjects a{background:#fff;border-radius:22px}.home2 .subjects a small{color:var(--soft)}
 
 @media(max-width:860px){
   .travelhero{height:min(118vw,58svh);min-height:400px}.heropic img{object-position:50% 100%}
@@ -135,6 +135,8 @@ body.home2 .gz-door{background:var(--teal-dark)}
 @media(max-width:640px){.facts{grid-template-columns:1fr 1fr}}
 .bookbar{position:sticky;bottom:14px;z-index:35;max-width:760px;margin:18px auto;padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--rule);border-radius:14px;box-shadow:0 12px 32px #043b4226}
 .bookname{font-weight:700;color:var(--teal-dark)}
+/* on a wide screen the bar stands at the far bottom corner, clear of the title and the currency list, and leaves with the tours */
+@media(min-width:861px){.film .bookbar{position:sticky;top:auto;bottom:14px;max-height:none;overflow:visible;padding:12px 16px;width:min(540px,calc(100% - 2*var(--pad)));margin-inline:auto max(var(--pad),calc((100% - 1200px)/2 + var(--pad)))}}
 .bookact{display:grid;gap:4px;min-width:min(220px,46vw)}
 .bookact .bookbtn{margin:0}
 @media(max-width:860px){
