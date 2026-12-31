@@ -12,8 +12,6 @@ import Byline from '../../../components/Byline.astro';
 import Fixes from '../../../components/Fixes.astro';
 import Comments from '../../../components/Comments.astro';
 import GuideLinks from '../../../components/GuideLinks.astro';
-import GuideBlock from '../../../components/GuideBlock.astro';
-import { tw, guideFacts } from '../../../data/travel.js';
 import CurrencyBar from '../../../components/CurrencyBar.astro';
 import TicketCalc from '../../../components/TicketCalc.astro';
 import CurrencyNote from '../../../components/CurrencyNote.astro';
@@ -42,21 +40,15 @@ const parts = priced ? art.parts.map((h) => annotate(h, lang, rates)) : art.part
 const pic = picOf(n), pc = credit(pic), figs = figsOf(n), url = abs(lang, path);
 const ld = [{ '@type': 'Article', headline: a.title.slice(0, 110), description: a.dek, image: [`${site}/photo/${pic}-1500.webp`], datePublished: n.date, dateModified: n.updated ?? n.date, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: url, inLanguage: lang, articleSection: topicName(lang, n.topic), wordCount: art.words, citation: Object.values(n.sources).map((s) => s[2] ?? s[1]) }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [u.articles, 'articles/'], [a.title, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) }];
 // What to read or watch next: the films the article names, then the articles and films on the same subject.
-const guide = guideFacts[slug] ? slug : null, w = tw(lang);
 const others = articles.filter((x) => x !== n).sort((x, y) => (y.topic === n.topic) - (x.topic === n.topic)).slice(0, 2);
 const watch = [...(n.films ?? []).map((s) => videos.find((v) => v.slug === s)).filter(Boolean), ...videos.filter((v) => v.topic === n.topic), ...videos].filter((v, i, l) => l.indexOf(v) === i).slice(0, 4 - others.length);
 ---
-<Base lang={lang} path={path} title={a.title} desc={a.dek} alts={tongues(n)} type="article" ld={ld} published={n.date} modified={n.updated} image={`${site}/photo/og-${pic}.jpg`} tone={guide ? `guide-${guide}` : ''}>
+<Base lang={lang} path={path} title={a.title} desc={a.dek} alts={tongues(n)} type="article" ld={ld} published={n.date} modified={n.updated} image={`${site}/photo/og-${pic}.jpg`}>
   <article class="film story" style={`--c:${pc.c}`}>
-    <header class="hero"><div class="cam"><Photo name={pic} lang={lang} eager hero /></div><div class="say"><h1>{a.title}</h1><p class="dek">{a.dek}</p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, `topics/${pathOf(n.topic).slug}/`)}>{topicName(lang, n.topic)}</a> · {mins(lang, minutes(a.body))} · {date(lang, n.date)}<Views lang={lang} page={`articles/${slug}`} /></span></p></div></header>
-    {guide && <GuideBlock slug={guide} lang={lang} />}
-    <div class="body"><aside>{a.short?.length > 0 && <details open><summary>{T[0]}</summary><ul>{a.short.map((k) => <li>{k}</li>)}</ul></details>}{art.toc.length > 2 && <details open><summary>{T[1]}</summary><ol class="toc">{art.toc.map((h) => <li><a href={`#${h.id}`}>{h.t}</a></li>)}</ol></details>}</aside>
-    <div class="text"><Byline x={n} lang={lang} written={n.date} updated={n.updated ?? n.date} /><div class="prose">{art.parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([x]) => <Fig name={x} lang={lang} />)}<Fragment set:html={h} /></>)}</div>
-      {a.known?.length > 0 && <section class="knows"><h2>{atlas(lang).known}</h2><h3>{A.known}</h3><ul>{a.known.map((k) => <li>{k}</li>)}</ul>{a.unknown?.length > 0 && <><h3>{A.unknown}</h3><ul>{a.unknown.map((k) => <li>{k}</li>)}</ul></>}</section>}
-      <GuideLinks lang={lang} slug={slug} /><Share lang={lang} url={url} title={a.title} /><section id="sources"><h2>{u.sources}</h2><Sources sources={n.sources} lang={lang} /><Fixes lang={lang} fixes={n.fixes} /><p class="note">{T[2]} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p><p class="note">{T[3]}{lang === 'fr' && '\u00a0'}: {caption(pic, lang).replace(/\.$/, '')}. <Credit name={pic} lang={lang} link /></p></section>{guide && <p class="note commission">{w.commission}</p>}<Comments lang={lang} path={`articles/${slug}`} /></div></div>
     <header class="hero"><div class="cam"><Photo name={pic} lang={lang} eager hero /></div><div class="say"><h1>{a.title}</h1><p class="dek"><Fragment set:html={dek} /></p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, `topics/${pathOf(n.topic).slug}/`)}>{topicName(lang, n.topic)}</a> · {mins(lang, minutes(a.body))} · {date(lang, n.date)}<Views lang={lang} page={`articles/${slug}`} /></span></p>{priced && <CurrencyBar lang={lang} />}</div></header>
     <div class="body"><aside>{short.length > 0 && <details open><summary>{T[0]}</summary><ul>{short.map((k) => <li><Fragment set:html={k} /></li>)}</ul></details>}{art.toc.length > 2 && <details open><summary>{T[1]}</summary><ol class="toc">{art.toc.map((h) => <li><a href={`#${h.id}`}>{h.t}</a></li>)}</ol></details>}</aside>
     <div class="text"><Byline x={n} lang={lang} written={n.date} updated={n.updated ?? n.date} /><div class="prose">{parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([x]) => <Fig name={x} lang={lang} />)}<Fragment set:html={h} /></>)}</div>
+      {a.known?.length > 0 && <section class="knows"><h2>{atlas(lang).known}</h2><h3>{A.known}</h3><ul>{a.known.map((k) => <li>{k}</li>)}</ul>{a.unknown?.length > 0 && <><h3>{A.unknown}</h3><ul>{a.unknown.map((k) => <li>{k}</li>)}</ul></>}</section>}
       {tickets[slug] && <TicketCalc lang={lang} slug={slug} />}<GuideLinks lang={lang} slug={slug} /><Share lang={lang} url={url} title={a.title} /><section id="sources"><h2>{u.sources}</h2><Sources sources={n.sources} lang={lang} /><Fixes lang={lang} fixes={n.fixes} /><p class="note">{T[2]} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p><p class="note">{T[3]}{lang === 'fr' && '\u00a0'}: {caption(pic, lang).replace(/\.$/, '')}. <Credit name={pic} lang={lang} link /></p></section>{priced && <CurrencyNote />}<Comments lang={lang} path={`articles/${slug}`} /></div></div>
   </article>
   <section class="band more"><h2>{u.next}</h2><div class="wall small">{others.map((x) => <ArticleCard a={x} lang={lang} sizes="(max-width:860px) 50vw, 25vw" />)}{watch.map((x) => <Card v={x} lang={lang} sizes="(max-width:860px) 50vw, 25vw" />)}</div></section>
