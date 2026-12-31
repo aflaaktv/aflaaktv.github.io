@@ -39,6 +39,13 @@ const guides = { egypt: 'content/articles/2026-12-30-egypt.js', 'giza-guide': 'c
 for (const [slug, t] of Object.entries(tickets)) {
   const body = (await import(`${process.cwd()}/${guides[slug]}`)).default.en.body;
   const ids = new Set(t.items.map((i) => i.id));
+  // The same prices in every translation of the guide, whatever its thousands separator.
+  for (const lang of Object.keys(guideWords)) {
+    const file = `content/tr/${lang}/${slug}.txt`;
+    if (!fs.existsSync(file)) continue;
+    const plain = fs.readFileSync(file, 'utf8').replace(/(\d)[.,\s\u00a0\u202f](?=\d{3}(?!\d))/g, '$1');
+    for (const item of t.items) if (!new RegExp(`(?<!\\d)${item.egp}(?!\\d)`).test(plain)) bad.push(`${slug}/${item.id}: ${item.egp} not in the ${lang} text`);
+  }
   for (const item of t.items) {
     if (!body.includes(`EGP ${item.egp.toLocaleString('en-US')}`)) bad.push(`${slug}/${item.id}: EGP ${item.egp} not in the guide text`);
     if (item.student && !body.includes(`EGP ${item.student}`)) bad.push(`${slug}/${item.id}: student EGP ${item.student} not in the guide text`);
@@ -58,8 +65,8 @@ if (fs.existsSync('dist/articles/egypt/index.html')) {
       if (!html.includes('>Rates By Exchange Rate API</a>')) bad.push(`${name}: no attribution`);
       if (!html.includes('data-calc')) bad.push(`${name}: no ticket calculator`);
     }
-    if (!de.includes('EGP 1.830')) bad.push('de egypt: 1.830 not shown');
-    if (!fr.includes('EGP 1\u202f830')) bad.push('fr egypt: 1 830 not shown');
+    if (!de.includes('EGP 1.900')) bad.push('de egypt: 1.900 not shown');
+    if (!fr.includes('EGP 1\u202f900')) bad.push('fr egypt: 1 900 not shown');
     if (!egypt.includes('EGP 822')) bad.push('egypt: Abu Simbel booking price missing');
   }
   const other = page('articles/antikythera-mechanism/index.html');
