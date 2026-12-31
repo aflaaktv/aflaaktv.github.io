@@ -1,11 +1,11 @@
-# bd93f83fba
+# 971545776a
 T Visitare il Grande Museo Egizio: biglietti, orari e cosa vedere
 D Quanto costa un biglietto del Grande Museo Egizio, quando aprono le gallerie ogni giorno, perché prenotare online e cosa vedere prima.
 S Gallerie dalle 9 alle 18, sabato e mercoledì fino alle 21.
-S Adulto arabo o straniero EGP 1.830; solo prenotazione online.
+S Adulto arabo o straniero EGP 1.900 dal 1° gennaio 2027; solo prenotazione online.
 S Dedicatele quattro ore; Tutankhamon prima.
 ===
-Le gallerie del Grande Museo Egizio aprono alle 9 del mattino, e un adulto arabo o straniero paga EGP 1.830 [s1] [s3]. I biglietti si vendono solo sul sito ufficiale, per un giorno e un'ora fissati [s1] [s4]. Prenotate prima di arrivare e dedicatele quattro ore.
+Le gallerie del Grande Museo Egizio aprono alle 9 del mattino, e un adulto arabo o straniero paga EGP 1.900 [s1] [s3]. I biglietti si vendono solo sul sito ufficiale, per un giorno e un'ora fissati [s1] [s4]. Prenotate prima di arrivare e dedicatele quattro ore.
 
 ## Perché vale la visita
 
@@ -24,16 +24,15 @@ In un edificio dietro il museo sta la barca di Cheope, lunga 42 metri e vecchia 
 
 ## Biglietti
 
-- **Adulto arabo o straniero** — Prezzo: EGP 1.830
-- **Bambino da 6 a 12 anni, o studente da 13 a 24** — Prezzo: EGP 920
+- **Adulto arabo o straniero** — Prezzo: EGP 1.900
+- **Bambino da 6 a 12 anni, o studente da 13 a 24** — Prezzo: EGP 950
 - **Residente in Egitto, con prova** — Prezzo: EGP 920 per adulti, EGP 460 per studenti e bambini
 - **Egiziano** — Prezzo: EGP 220 per adulti, EGP 110 per studenti, bambini e over 60
 - **Bambino sotto i sei anni** — Prezzo: gratis
 
-Questi prezzi valgono dal 1° novembre 2026 [s2] [s3], e li abbiamo letti sul sito ufficiale dei biglietti il 30 dicembre 2026 [s1].
+Il prezzo per adulti di EGP 1.900 e quello per studenti di EGP 950 valgono dal 1° gennaio 2027. Abbiamo letto i prezzi sul sito ufficiale dei biglietti il 30 dicembre 2026 [s1].
 
 - **Visitatori arabi:** qui pagate il prezzo straniero, non quello egiziano [s3].
-- **L'aumento annunciato:** l'aumento è stato annunciato in dollari, a $35 [s2]. Leggete il prezzo sul sito il giorno della prenotazione.
 - **Che cosa copre:** le gallerie di Tutankhamon, le gallerie principali, la Grande Sala, la Grande Scalinata, le barche di Cheope e i giardini [s1].
 - **Visitatori con disabilità:** gratis, con un accompagnatore, mostrando una prova [s2].
 - **Nessun rimborso o cambio:** un biglietto vale per un ingresso, il giorno e all'ora stampati [s1].

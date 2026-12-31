@@ -1,4 +1,4 @@
-# 9b35b0a6bb
+# fa37fca500
 T Visitar Karnak y el Templo de Luxor: entradas, horarios y orden de paseo
 D Karnak cuesta EGP 600 y el Templo de Luxor EGP 500. Cuándo ir, qué ver en orden de paseo y si se puede caminar la Avenida de las Esfinges.
 S Karnak EGP 600, Templo de Luxor EGP 500; ambos abren a las 6.
@@ -19,6 +19,7 @@ El Templo de Luxor también guarda una huella de Tutankamón. Los relieves de su
 
 - **Karnak** — Adulto extranjero: EGP 600 · Estudiante extranjero: 300
 - **Templo de Luxor** — Adulto extranjero: EGP 500 · Estudiante extranjero: 250
+- **Luxor Pass:** $130 el pase estándar y $250 el premium. Solo se vende en la taquilla.
 - **Templo de Mut, al sur de Karnak, entrada separada** — Adulto extranjero: EGP 200 · Estudiante extranjero: 100
 
 Los precios son del sitio oficial de reservas y de la lista del ministerio [s1] [s2] [s3] [s4], leídos el 30 de diciembre de 2026.

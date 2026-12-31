@@ -1,4 +1,4 @@
-# c5d6d3e392
+# 103f86ebee
 T Visitar Abu Simbel: la entrada, el camino desde Asuán y el día del sol
 D Abu Simbel cuesta EGP 822 por ambos templos. Cómo llegar desde Asuán, cuándo hay calma y si el día del sol merece la pena.
 S EGP 822 por ambos templos; 1.272 el 22 de febrero y el 22 de octubre.
@@ -22,7 +22,6 @@ En los años sesenta el agua tras la Alta Presa lo amenazó. Los dos templos se 
 
 Los precios son del sitio oficial de reservas [s1], leídos el 30 de diciembre de 2026.
 
-- **Otro precio en la lista del ministerio:** EGP 750 para un día ordinario y 1.200 los dos días del sol [s2]. Ningún sitio explica la diferencia. Planee el precio más alto.
 - **El precio puede subir:** en noviembre de 2026 la gobernación de Asuán aprobó subir la tasa local para extranjeros de EGP 2 a EGP 70, sin decir cuándo empieza [s3].
 - **Pago:** solo con tarjeta en la taquilla [s10] [s11]. No cuente con efectivo en un lugar tan remoto.
 - **Visitantes árabes:** pagan el precio extranjero desde el 1 de enero de 2026 [s12].

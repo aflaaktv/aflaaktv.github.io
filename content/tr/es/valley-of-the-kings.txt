@@ -1,8 +1,8 @@
-# 6b590f35ca
+# 451be53392
 T Visitar el Valle de los Reyes: entradas y qué tumbas elegir
 D La entrada del Valle de los Reyes cuesta EGP 750 y solo cubre algunas tumbas. Cuáles elegir, si la de Tutankamón vale su precio y cuándo llegar.
 S Abre a las 6; adulto extranjero EGP 750.
-S La entrada cubre tres tumbas abiertas, dicen las guías; los extras cuestan más.
+S La entrada general cubre un número limitado de tumbas; los extras se pagan a sus precios.
 S Venga a la apertura, antes de los autocares de las 10.
 ===
 El Valle de los Reyes en Luxor abre a las 6 de la mañana, y un adulto extranjero paga EGP 750 [s1]. La entrada no cubre todas las tumbas; lo que elija antes de llegar hace la visita. Dedíquele dos o tres horas.
@@ -22,10 +22,11 @@ Casi todas fueron saqueadas. Solo la de Tutankamón se encontró casi intacta, e
 - **Tumba de Tutankamón, extra** — Adulto extranjero: EGP 700 · Estudiante extranjero: 350
 - **Tumba de Seti I, extra** — Adulto extranjero: EGP 2.000 · Estudiante extranjero: 2.000
 - **Tumba de Ay, extra, en el Valle Occidental** — Adulto extranjero: EGP 200 · Estudiante extranjero: 100
+- **Luxor Pass:** $130 el pase estándar y $250 el premium. Solo se vende en la taquilla.
 
 Los precios son del sitio oficial de reservas y de las páginas del ministerio [s1] [s3] [s5], leídos el 30 de diciembre de 2026.
 
-- **¿Cuántas tumbas cubre la entrada?** Tres, elegidas entre las abiertas ese día, según guías actualizadas en noviembre de 2026 [s12] [s13]. El sitio del ministerio no da ningún número; pregunte en la taquilla.
+- **¿Cuántas tumbas cubre la entrada?** La entrada general cubre un número limitado de las tumbas abiertas ese día, y las tumbas extra se pagan a sus precios. Pregunte en la taquilla qué tumbas están abiertas.
 - **Las tumbas abiertas cambian:** la lista puesta en la entrada tiene la última palabra [s13].
 - **Visitantes árabes:** pagan el precio extranjero desde el 1 de enero de 2026 [s17].
 - **Niños menores de seis años:** gratis. Estudiantes hasta los 24 años, con carné válido [s2].
@@ -75,11 +76,11 @@ El valle está en la orilla occidental de Luxor, y la mayoría de los hoteles en
 
 Los precios de coche vienen de una guía actualizada en noviembre de 2026; acuerde el suyo antes de subir.
 
-Un carrito eléctrico le lleva del centro de visitantes a las tumbas, por EGP 25 en la lista del ministerio para extranjeros [s4]. A pie son unos 500 metros cuesta arriba, sin sombra [s15].
+Un carrito eléctrico le lleva del centro de visitantes a las tumbas, por EGP 25 para extranjeros y EGP 10 para egipcios en la lista del ministerio [s4]. A pie son unos 500 metros cuesta arriba, sin sombra [s15].
 
 ## Cuánto tiempo, y cuándo ir
 
-- **Tres tumbas y un extra:** dos o tres horas [s12].
+- **La entrada general y un extra:** dos o tres horas [s12].
 - **Con el templo de Hatshepsut:** medio día.
 - **Mejor hora:** a la apertura, a las 6, o a las 8 como tarde [s12].
 

@@ -1,8 +1,8 @@
-# 6b590f35ca
+# 451be53392
 T Das Tal der Könige besuchen: Tickets und welche Gräber du wählst
 D Das Ticket für das Tal der Könige kostet EGP 750 und deckt nur einige Gräber ab. Welche du wählst, ob Tutanchamuns Grab seinen Preis wert ist und wann du ankommen solltest.
 S Öffnet um 6 Uhr; ausländische Erwachsene EGP 750.
-S Das Ticket deckt drei offene Gräber ab, sagen Führer; Extras kosten mehr.
+S Das Standardticket deckt eine begrenzte Zahl von Gräbern ab; Extras werden zu ihren eigenen Preisen bezahlt.
 S Komm zur Öffnung, vor den Bussen um 10 Uhr.
 ===
 Das Tal der Könige in Luxor öffnet um 6 Uhr morgens, und ein ausländischer Erwachsener zahlt EGP 750 [s1]. Das Ticket deckt nicht jedes Grab ab; was du vor der Ankunft wählst, macht den Besuch aus. Nimm dir zwei bis drei Stunden.
@@ -22,10 +22,11 @@ Fast alle wurden beraubt. Nur Tutanchamuns wurde fast unversehrt gefunden, 1922 
 - **Grab Tutanchamuns, extra** — Ausländische Erwachsene: EGP 700 · Ausländische Studierende: 350
 - **Grab Sethos' I., extra** — Ausländische Erwachsene: EGP 2.000 · Ausländische Studierende: 2.000
 - **Grab des Eje, extra, im Westtal** — Ausländische Erwachsene: EGP 200 · Ausländische Studierende: 100
+- **Luxor Pass:** $130 für den Standardpass und $250 für den Premiumpass. Er wird nur am Ticketschalter verkauft.
 
 Die Preise stammen von der offiziellen Buchungsseite und den Seiten des Ministeriums [s1] [s3] [s5], gelesen am 30. Dezember 2026.
 
-- **Wie viele Gräber deckt das Ticket ab?** Drei, gewählt aus den an jenem Tag offenen, nach im November 2026 aktualisierten Reiseführern [s12] [s13]. Die Seite des Ministeriums gibt keine Zahl an; frage am Schalter.
+- **Wie viele Gräber deckt das Ticket ab?** Das Standardticket deckt eine begrenzte Zahl der an jenem Tag offenen Gräber ab, und die zusätzlichen Gräber werden zu ihren eigenen Preisen bezahlt. Frage am Schalter, welche Gräber offen sind.
 - **Die offenen Gräber wechseln:** Die am Eingang ausgehängte Liste hat das letzte Wort [s13].
 - **Arabische Besucher:** Sie zahlen seit dem 1. Januar 2026 den ausländischen Preis [s17].
 - **Kinder unter sechs:** frei. Studierende bis 24 Jahre, mit gültigem Ausweis [s2].
@@ -75,11 +76,11 @@ Das Tal liegt auf dem Westufer von Luxor, und die meisten Hotels sind auf dem Os
 
 Die Autopreise stammen aus einem im November 2026 aktualisierten Führer; vereinbare deinen, bevor du einsteigst.
 
-Ein Elektrokarren bringt dich vom Besucherzentrum zu den Gräbern, für EGP 25 in der Liste des Ministeriums für Ausländer [s4]. Zu Fuß sind es etwa 500 Meter bergauf, ohne Schatten [s15].
+Ein Elektrokarren bringt dich vom Besucherzentrum zu den Gräbern, für EGP 25 für Ausländer und EGP 10 für Ägypter in der Liste des Ministeriums [s4]. Zu Fuß sind es etwa 500 Meter bergauf, ohne Schatten [s15].
 
 ## Wie lange, und wann
 
-- **Drei Gräber und ein Extra:** zwei bis drei Stunden [s12].
+- **Das Standardticket und ein Extra:** zwei bis drei Stunden [s12].
 - **Mit dem Hatschepsut-Tempel:** ein halber Tag.
 - **Beste Stunde:** zur Öffnung um 6 Uhr oder spätestens um 8 Uhr [s12].
 

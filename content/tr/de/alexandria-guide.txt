@@ -1,4 +1,4 @@
-# 2c6de2dfd9
+# fc17354cf5
 T Alexandria besuchen: Zitadelle von Qaitbay, Katakomben von Kom el-Schoqafa und die beste Reihenfolge für einen Tag
 D Alexandrias antike Orte kosten je EGP 200. Die beste Reihenfolge für einen Tag, Öffnungszeiten und der Zug von Kairo.
 S EGP 200 für jeden antiken Ort.
@@ -26,7 +26,7 @@ Preise und Zeiten stammen von der offiziellen Buchungsseite [s1] [s2] [s3] [s4] 
 
 - **Im Sommer:** letzter Einlass in die Zitadelle um 19 Uhr. Die anderen Zeiten ändern sich nicht [s1].
 - **Im Ramadan:** letzter Einlass um 15 Uhr in Zitadelle, Katakomben, Pompeius-Säule, Theater und Nationalmuseum [s1] [s2] [s3] [s4] [s6].
-- **Die neue Bibliothek von Alexandria:** EGP 150 für ausländische Erwachsene, freitags geschlossen [s9] [s10]. Sie ist ein modernes Gebäude, eröffnet 2002 [s8].
+- **Die neue Bibliothek von Alexandria:** EGP 150 für ausländische Erwachsene, EGP 300 für die Gesamtkarte, freitags geschlossen [s9] [s10]. Sie ist ein modernes Gebäude, eröffnet 2002 [s8].
 - **Arabische Besucher:** Sie zahlen an antiken Orten seit dem 1. Januar 2026 den ausländischen Preis [s15].
 - **Kinder unter sechs:** frei. Studierende bis 24 Jahre, mit gültigem Ausweis [s1].
 - **Zahlung:** mit Karte am Eingang, mit Bargeld für Taxis [s9].

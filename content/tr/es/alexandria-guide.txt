@@ -1,4 +1,4 @@
-# 2c6de2dfd9
+# fc17354cf5
 T Visitar Alejandría: la Ciudadela de Qaitbay, las catacumbas de Kom el-Shoqafa y el mejor orden para un día
 D Los sitios antiguos de Alejandría cuestan EGP 200 cada uno. El mejor orden para un día, los horarios y el tren desde El Cairo.
 S EGP 200 por cada sitio antiguo.
@@ -26,7 +26,7 @@ Los precios y horarios son del sitio oficial de reservas [s1] [s2] [s3] [s4] [s5
 
 - **En verano:** la última entrada a la ciudadela es a las 19. Los demás horarios no cambian [s1].
 - **En Ramadán:** la última entrada es a las 15 en la ciudadela, las catacumbas, la Columna de Pompeyo, el teatro y el Museo Nacional [s1] [s2] [s3] [s4] [s6].
-- **La nueva Biblioteca de Alejandría:** EGP 150 para un adulto extranjero, cerrada los viernes [s9] [s10]. Es un edificio moderno, abierto en 2002 [s8].
+- **La nueva Biblioteca de Alejandría:** EGP 150 para un adulto extranjero, EGP 300 la entrada completa, cerrada los viernes [s9] [s10]. Es un edificio moderno, abierto en 2002 [s8].
 - **Visitantes árabes:** pagan el precio extranjero en sitios antiguos desde el 1 de enero de 2026 [s15].
 - **Niños menores de seis años:** gratis. Estudiantes hasta los 24 años, con carné válido [s1].
 - **Pago:** con tarjeta en la entrada, con efectivo para taxis [s9].

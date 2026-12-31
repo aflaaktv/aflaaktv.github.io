@@ -1,8 +1,8 @@
-# 6b590f35ca
+# 451be53392
 T Zwiedzanie Doliny Królów: bilety i które grobowce wybrać
 D Bilet do Doliny Królów kosztuje EGP 750 i obejmuje tylko niektóre grobowce. Które wybrać, czy grobowiec Tutanchamona wart jest ceny i kiedy przyjechać.
 S Otwarte od 6; dorosły cudzoziemiec EGP 750.
-S Bilet obejmuje trzy otwarte grobowce, mówią przewodniki; dodatkowe kosztują więcej.
+S Bilet standardowy obejmuje ograniczoną liczbę grobowców; dodatkowe płaci się według ich cen.
 S Przyjedź na otwarcie, przed autokarami o 10.
 ===
 Dolina Królów w Luksorze otwiera się o 6 rano, a dorosły cudzoziemiec płaci EGP 750 [s1]. Bilet nie obejmuje każdego grobowca; to, co wybierzesz przed przyjazdem, decyduje o wizycie. Poświęć dwie–trzy godziny.
@@ -22,10 +22,11 @@ Prawie wszystkie obrabowano. Tylko grobowiec Tutanchamona znaleziono niemal niet
 - **Grobowiec Tutanchamona, dodatkowo** — Dorosły cudzoziemiec: EGP 700 · Student cudzoziemiec: 350
 - **Grobowiec Setiego I, dodatkowo** — Dorosły cudzoziemiec: EGP 2 000 · Student cudzoziemiec: 2 000
 - **Grobowiec Aja, dodatkowo, w Dolinie Zachodniej** — Dorosły cudzoziemiec: EGP 200 · Student cudzoziemiec: 100
+- **Luxor Pass:** $130 za pass standardowy i $250 za premium. Sprzedawany jest tylko w kasie biletowej.
 
 Ceny pochodzą z oficjalnej strony rezerwacji i stron ministerstwa [s1] [s3] [s5], przeczytane 30 grudnia 2026.
 
-- **Ile grobowców obejmuje bilet?** Trzy, wybrane spośród otwartych tego dnia, według przewodników zaktualizowanych w listopadzie 2026 [s12] [s13]. Strona ministerstwa nie podaje liczby, więc zapytaj w kasie.
+- **Ile grobowców obejmuje bilet?** Bilet standardowy obejmuje ograniczoną liczbę grobowców otwartych tego dnia, a dodatkowe grobowce płaci się według ich cen. Zapytaj w kasie, które grobowce są otwarte.
 - **Otwarte grobowce się zmieniają:** lista przy wejściu ma ostatnie słowo [s13].
 - **Goście arabscy:** płacą cenę cudzoziemską od 1 stycznia 2026 [s17].
 - **Dzieci poniżej sześciu lat:** za darmo. Studenci do 24 lat, z ważną legitymacją [s2].
@@ -75,11 +76,11 @@ Dolina leży na zachodnim brzegu Luksoru, a większość hoteli na wschodnim.
 
 Ceny samochodu pochodzą z przewodnika zaktualizowanego w listopadzie 2026; uzgodnij swoją przed wejściem.
 
-Wózek elektryczny wiezie z centrum zwiedzających do grobowców za EGP 25 w cenniku ministerstwa dla cudzoziemców [s4]. Pieszo to około 500 metrów pod górę, bez cienia [s15].
+Wózek elektryczny wiezie z centrum zwiedzających do grobowców za EGP 25 dla cudzoziemców i EGP 10 dla Egipcjan w cenniku ministerstwa [s4]. Pieszo to około 500 metrów pod górę, bez cienia [s15].
 
 ## Ile czasu i kiedy jechać
 
-- **Trzy grobowce i jeden dodatkowy:** dwie–trzy godziny [s12].
+- **Bilet standardowy i jeden dodatkowy:** dwie–trzy godziny [s12].
 - **Ze świątynią Hatszepsut:** pół dnia.
 - **Najlepsza godzina:** na otwarcie, o 6, lub najpóźniej o 8 [s12].
 

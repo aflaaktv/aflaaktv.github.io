@@ -1,4 +1,4 @@
-# 9b35b0a6bb
+# fa37fca500
 T Visitare Karnak e il Tempio di Luxor: biglietti, orari e ordine di cammino
 D Karnak costa EGP 600 e il Tempio di Luxor EGP 500. Quando andare, cosa vedere in ordine di cammino e se si può percorrere il Viale delle Sfingi.
 S Karnak EGP 600, Tempio di Luxor EGP 500; entrambi aprono alle 6.
@@ -19,6 +19,7 @@ Il Tempio di Luxor custodisce anche una traccia di Tutankhamon. I rilievi del su
 
 - **Karnak** — Adulto straniero: EGP 600 · Studente straniero: 300
 - **Tempio di Luxor** — Adulto straniero: EGP 500 · Studente straniero: 250
+- **Luxor Pass:** $130 per il pass standard e $250 per il premium. Si vende solo alla biglietteria.
 - **Tempio di Mut, a sud di Karnak, biglietto separato** — Adulto straniero: EGP 200 · Studente straniero: 100
 
 I prezzi vengono dal sito ufficiale di prenotazione e dal listino del ministero [s1] [s2] [s3] [s4], letti il 30 dicembre 2026.

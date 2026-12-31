@@ -1,11 +1,11 @@
-# bd93f83fba
+# 971545776a
 T Visitar el Gran Museo Egipcio: entradas, horarios y qué ver
 D Cuánto cuesta una entrada del Gran Museo Egipcio, cuándo abren las galerías cada día, por qué hay que reservar en línea y qué ver primero.
 S Galerías de 9 a 18, sábado y miércoles hasta las 21.
-S Adulto árabe o extranjero EGP 1.830; solo reserva en línea.
+S Adulto árabe o extranjero EGP 1.900 desde el 1 de enero de 2027; solo reserva en línea.
 S Dedíquele cuatro horas; Tutankamón primero.
 ===
-Las galerías del Gran Museo Egipcio abren a las 9 de la mañana, y un adulto árabe o extranjero paga EGP 1.830 [s1] [s3]. Las entradas solo se venden en el sitio oficial, para un día y una hora fijados [s1] [s4]. Reserve antes de llegar y dedíquele cuatro horas.
+Las galerías del Gran Museo Egipcio abren a las 9 de la mañana, y un adulto árabe o extranjero paga EGP 1.900 [s1] [s3]. Las entradas solo se venden en el sitio oficial, para un día y una hora fijados [s1] [s4]. Reserve antes de llegar y dedíquele cuatro horas.
 
 ## Por qué merece la visita
 
@@ -24,16 +24,15 @@ En un edificio detrás del museo está la barca de Keops, de 42 metros de largo 
 
 ## Entradas
 
-- **Adulto árabe o extranjero** — Precio: EGP 1.830
-- **Niño de 6 a 12 años, o estudiante de 13 a 24** — Precio: EGP 920
+- **Adulto árabe o extranjero** — Precio: EGP 1.900
+- **Niño de 6 a 12 años, o estudiante de 13 a 24** — Precio: EGP 950
 - **Residente en Egipto, con prueba** — Precio: EGP 920 para adultos, EGP 460 para estudiantes y niños
 - **Egipcio** — Precio: EGP 220 para adultos, EGP 110 para estudiantes, niños y mayores de 60
 - **Niño menor de seis años** — Precio: gratis
 
-Estos precios se aplican desde el 1 de noviembre de 2026 [s2] [s3], y los leímos en el sitio oficial de entradas el 30 de diciembre de 2026 [s1].
+El precio de adulto, EGP 1.900, y el de estudiante, EGP 950, se aplican desde el 1 de enero de 2027. Leímos los precios en el sitio oficial de entradas el 30 de diciembre de 2026 [s1].
 
 - **Visitantes árabes:** aquí pagan el precio extranjero, no el egipcio [s3].
-- **La subida anunciada:** la subida se anunció en dólares, en $35 [s2]. Lea el precio en el sitio el día en que reserve.
 - **Qué cubre:** las galerías de Tutankamón, las galerías principales, el Gran Salón, la Gran Escalera, las barcas de Keops y los jardines [s1].
 - **Visitantes con discapacidad:** gratis, con un acompañante, mostrando prueba [s2].
 - **Sin reembolsos ni cambios:** una entrada vale para un ingreso, el día y a la hora impresos [s1].

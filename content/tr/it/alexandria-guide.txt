@@ -1,4 +1,4 @@
-# 2c6de2dfd9
+# fc17354cf5
 T Visitare Alessandria: la Cittadella di Qaitbay, le catacombe di Kom el-Shoqafa e il miglior ordine per un giorno
 D I siti antichi di Alessandria costano EGP 200 ciascuno. Il miglior ordine per un giorno, gli orari e il treno dal Cairo.
 S EGP 200 per ogni sito antico.
@@ -26,7 +26,7 @@ Prezzi e orari vengono dal sito ufficiale di prenotazione [s1] [s2] [s3] [s4] [s
 
 - **In estate:** l'ultimo ingresso alla cittadella è alle 19. Gli altri orari non cambiano [s1].
 - **Nel Ramadan:** l'ultimo ingresso è alle 15 alla cittadella, alle catacombe, alla Colonna di Pompeo, al teatro e al Museo Nazionale [s1] [s2] [s3] [s4] [s6].
-- **La nuova Biblioteca di Alessandria:** EGP 150 per un adulto straniero, chiusa il venerdì [s9] [s10]. È un edificio moderno, aperto nel 2002 [s8].
+- **La nuova Biblioteca di Alessandria:** EGP 150 per un adulto straniero, EGP 300 il biglietto completo, chiusa il venerdì [s9] [s10]. È un edificio moderno, aperto nel 2002 [s8].
 - **Visitatori arabi:** pagano il prezzo straniero nei siti antichi dal 1° gennaio 2026 [s15].
 - **Bambini sotto i sei anni:** gratis. Studenti fino a 24 anni, con tessera valida [s1].
 - **Pagamento:** con carta all'ingresso, con contanti per i taxi [s9].

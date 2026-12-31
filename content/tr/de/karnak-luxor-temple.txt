@@ -1,4 +1,4 @@
-# 9b35b0a6bb
+# fa37fca500
 T Karnak und den Luxor-Tempel besuchen: Tickets, Zeiten und Reihenfolge
 D Karnak kostet EGP 600 und der Luxor-Tempel EGP 500. Wann du gehen solltest, was du in Gehreihenfolge siehst und ob du die Sphinxallee gehen kannst.
 S Karnak EGP 600, Luxor-Tempel EGP 500; beide öffnen um 6 Uhr.
@@ -19,6 +19,7 @@ Der Luxor-Tempel trägt auch eine Spur Tutanchamuns. Die Reliefs seiner Großen 
 
 - **Karnak** — Ausländische Erwachsene: EGP 600 · Ausländische Studierende: 300
 - **Luxor-Tempel** — Ausländische Erwachsene: EGP 500 · Ausländische Studierende: 250
+- **Luxor Pass:** $130 für den Standardpass und $250 für den Premiumpass. Er wird nur am Ticketschalter verkauft.
 - **Tempel der Mut, südlich von Karnak, eigene Karte** — Ausländische Erwachsene: EGP 200 · Ausländische Studierende: 100
 
 Die Preise stammen von der offiziellen Buchungsseite und der Liste des Ministeriums [s1] [s2] [s3] [s4], gelesen am 30. Dezember 2026.

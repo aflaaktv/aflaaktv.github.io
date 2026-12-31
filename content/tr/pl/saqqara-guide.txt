@@ -1,8 +1,8 @@
-# 8f045965f5
+# c189c0ffab
 T Zwiedzanie Sakkary: bilety, godziny i co zobaczyć
 D Sakkara kosztuje EGP 600, bilet łączony EGP 1 400. Który bilet wybrać, co jest w piramidzie Dżosera i w Serapeum oraz jak dojechać z Kairu.
 S Otwarte od 8, ostatnie wejście o 16; bilet na teren EGP 600.
-S Bilet łączony EGP 1 400; Serapeum może go nie obejmować — zapytaj.
+S Bilet łączony EGP 1 400; Serapeum jest w bilecie na teren.
 S Poświęć trzy godziny, rano.
 ===
 Sakkara otwiera się o 8 rano, ostatnie wejście jest o 16 [s2], a dorosły cudzoziemiec płaci EGP 600 za teren [s1]. Tu stoi najstarsza piramida Egiptu oraz piramida, której wewnętrzne ściany pokrywa pismo. Poświęć jej co najmniej trzy godziny.
@@ -24,7 +24,7 @@ Sakkara nigdy nie była tylko piramidami. Chowano tu wezyrów i dowódców, a ta
 - **Piramida Unasa:** z zewnątrz wygląda jak sterta kamieni. Ważne jest wnętrze, gdzie teksty pokrywają ściany [s7].
 - **Piramida Tetiego:** dziś przypomina naturalne wzgórze, lecz przejścia pod spodem są nienaruszone, a złote gwiazdy na błękicie pokrywają sufit komory grobowej [s8].
 - **Grobowiec Mereruki, bilet dodatkowy:** wezyr i zięć króla Tetiego. Ma 30 pomieszczeń, sceny połowu ryb, polowania na ptaki i hipopotamy oraz posąg naturalnej wielkości wychodzący z drzwi [s9].
-- **Serapeum, bilet dodatkowy:** galerie byków Apisów. Pozostały dwadzieścia cztery kamienne sarkofagi, większość waży około 40 ton bez pokrywy [s14].
+- **Serapeum:** galerie byków Apisów. Pozostały dwadzieścia cztery kamienne sarkofagi, większość waży około 40 ton bez pokrywy [s14].
 - **Grobowce Nowego Państwa, bilet dodatkowy:** najsłynniejszy należy do Horemheba, głównego dowódcy Tutanchamona, zanim sam został królem [s10].
 
 ## Bilety
@@ -33,7 +33,7 @@ Sakkara nigdy nie była tylko piramidami. Chowano tu wezyrów i dowódców, a ta
 - **Bilet łączony** — Dorosły cudzoziemiec: EGP 1 400 · Student cudzoziemiec: 700
 - **Wewnątrz piramidy Dżosera, dodatkowo** — Dorosły cudzoziemiec: EGP 280 · Student cudzoziemiec: 140
 - **Grobowiec Południowy, dodatkowo** — Dorosły cudzoziemiec: EGP 300 · Student cudzoziemiec: 150
-- **Serapeum, dodatkowo** — Dorosły cudzoziemiec: EGP 340 · Student cudzoziemiec: 170
+- **Serapeum** — w bilecie na teren Sakkary; nie ma osobnej ceny
 - **Grobowce dostojników i Nowego Państwa, dodatkowo** — Dorosły cudzoziemiec: EGP 400 · Student cudzoziemiec: 200
 - **Grobowiec Mereruki, dodatkowo** — Dorosły cudzoziemiec: EGP 200 · Student cudzoziemiec: 100
 
@@ -47,9 +47,9 @@ Ceny pochodzą ze strony Sakkary ministerstwa i są takie same na oficjalnej str
 
 ## Który bilet kupić?
 
-- **Przy małej ilości czasu:** teren, wnętrze piramidy Dżosera i Serapeum, razem EGP 1 220.
+- **Przy małej ilości czasu:** teren z Serapeum i wnętrze piramidy Dżosera, razem EGP 880.
 - **Jeśli chcesz grobowce z reliefami:** weź bilet łączony. Kupowane osobno z biletem na teren piramida Dżosera, Grobowiec Południowy, Mereruka oraz grobowce dostojników i Nowego Państwa kosztują EGP 1 780.
-- **Uważaj na Serapeum:** ani strona ministerstwa, ani jego cennik nie wymieniają go wśród tego, co obejmuje bilet łączony [s1] [s4]. Zapytaj przed zakupem.
+- **Serapeum:** nie ma osobnego biletu. Jest w bilecie na teren Sakkary, więc nie potrzebujesz dla niego biletu łączonego.
 
 ## Godziny
 
@@ -75,7 +75,7 @@ Ziemia to piasek i żwir, a niektóre grobowce mają strome stopnie [s16]. Przej
 
 ## Częste błędy
 
-- **Kupić tylko bilet na teren i potem dowiedzieć się o reszcie:** wnętrze piramidy Dżosera, Serapeum i Mereruka wymagają innych biletów. Zdecyduj przed kasą.
+- **Kupić tylko bilet na teren i potem dowiedzieć się o reszcie:** wnętrze piramidy Dżosera i Mereruka wymagają innych biletów. Zdecyduj przed kasą.
 - **Zobaczyć tylko piramidę schodkową:** najpiękniejsze reliefy są w grobowcach, nie w piramidzie.
 - **Przyjechać po 14:** nie zobaczysz więcej niż dwa miejsca.
 - **Liczyć na gotówkę:** automaty biletowe w Sakkarze przyjmują karty bankowe [s17]. Weź kartę i drobne banknoty na resztę.

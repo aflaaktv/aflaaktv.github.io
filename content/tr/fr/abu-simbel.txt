@@ -1,4 +1,4 @@
-# c5d6d3e392
+# 103f86ebee
 T Visiter Abou Simbel : le billet, la route depuis Assouan et le jour du soleil
 D Abou Simbel coûte EGP 822 pour les deux temples. Comment y aller depuis Assouan, quand c'est calme, et si le jour du soleil vaut le coup.
 S EGP 822 pour les deux temples ; 1 272 les 22 février et 22 octobre.
@@ -22,7 +22,6 @@ Dans les années 1960, l'eau derrière le Haut Barrage le menaça. Les deux temp
 
 Les prix viennent du site officiel de réservation [s1], lus le 30 décembre 2026.
 
-- **Un autre prix dans la liste du ministère :** EGP 750 pour un jour ordinaire, et 1 200 les deux jours du soleil [s2]. Aucun site n'explique la différence. Prévoyez le prix le plus haut.
 - **Le prix peut monter :** en novembre 2026, le gouvernorat d'Assouan approuva de porter la taxe locale pour les étrangers de EGP 2 à EGP 70, sans dire quand elle commence [s3].
 - **Paiement :** par carte seulement au guichet [s10] [s11]. Ne comptez pas sur les espèces dans un lieu aussi isolé.
 - **Visiteurs arabes :** ils paient le prix étranger depuis le 1er janvier 2026 [s12].
