@@ -55,3 +55,6 @@ trajancamp|Rooma sõdurid ehitavad kindlust, Traianuse sammas Roomas. Valand Rum
 denderachurch|Kiriku varemed Dendera templialal. Fotol on leiukoht, mitte äsja leitud hoone
 tunguskaforest|Langenud puud Tunguska lähedal Leonid Kuliku ekspeditsiooni fotol 1929. aasta maist, 21 aastat pärast plahvatust
 chelyabinsktrail|Tšeljabinski meteoori jälg 15. veebruaril 2013. Fotol ei ole Tunguska sündmus
+komshoqafa|Matusenišid Kom el Shoqafa katakombides, Aleksandria lääne-nekropolis. See ei ole äsja kaevatud krunt
+aragats|Aragatsi mägi Armeenias, mille lõunanõlvadel asuvad kiviustega koopad. Koobast ennast ei näidata
+reddwarfplanets|Kunstniku ettekujutus planeetidest noore punase kääbuse ümber. See ei ole TOI-2079

@@ -55,3 +55,6 @@ trajancamp|Soldats romans construeixen un fort, a la Columna de Trajà de Roma. 
 denderachurch|Les ruïnes de l’església dins el recinte del temple de Dendera. La foto mostra el jaciment, no l’edifici acabat de descobrir
 tunguskaforest|Arbres caiguts prop del Tunguska, fotografiats per l’expedició de Leonid Kulik el maig de 1929, 21 anys després de l’explosió
 chelyabinsktrail|El rastre que va deixar el meteor de Txeliàbinsk el 15 de febrer de 2013. La foto no mostra el fet de Tunguska
+komshoqafa|Nínxols funeraris a les catacumbes de Kom el Shoqafa, a la necròpoli occidental d’Alexandria. No és la parcel·la acabada d’excavar
+aragats|El mont Aragats a Armènia, als vessants meridionals del qual es troben les coves amb portes de pedra. La cova en si no es mostra
+reddwarfplanets|Una representació artística de planetes al voltant d’una jove nana vermella. No és TOI-2079

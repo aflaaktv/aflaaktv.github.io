@@ -1,0 +1,18 @@
+# d017d355e6
+T Tvær ofurjarðir um ungling rauðan dverg
+D Reikistjörnurnar TOI-2079 b og c ganga um rauðan dverg um 120 ljósár í burtu sem aldur, 1 til 2 milljarðar ára, er óvenju vel ákvarðaður.
+K Stjarnan er um 120 ljósár í burtu og 1 til 2 milljarða ára gömul
+K Reikistjörnurnar hafa geisla 1,3 og 1,7 sinnum geisla Jarðar
+K Brautir þeirra taka 1,5 og 9,3 daga
+U Massar reikistjarnanna tveggja
+U Hvort önnur hvor reikistjarnan hafi enn lofthjúp
+===
+Rauðir dvergar eru minnstu, köldustu og langlífustu stjörnurnar, og þær algengustu í vetrarbraut okkar, en samt eru fá reikistjörnukerfi um þá þekkt frá fyrstu stigum þeirra. Rannsókn undir forystu Instituto de Astrofísica de Andalucía (IAA-CSIC) með Instituto de Astrofísica de Canarias (IAC) hefur fundið tvær ofurjarðir, með geisla 1,3 og 1,7 sinnum geisla Jarðar, á braut um rauða dverginn TOI-2079, um 120 ljósár í burtu. Stofnanirnar tilkynntu fundinn 29. desember 2026 [iac].
+
+Hópurinn ákvarðaði að TOI-2079 er 1 til 2 milljarða ára gamall, á móti 4,5 milljörðum Sólar, svo stjarnan er á unglingsstigi. Alberto Peláez Torres frá IAA-CSIC, sem leiddi verkið, kallar það fyrsta þekkta kerfið með nokkrum reikistjörnum á stærð við ofurjarðir um rauðan dverg sem aldur er nákvæmlega ákvarðaður á því bili; aðeins sex slík fjölreikistjörnukerfi voru þekkt áður, og ekkert þeirra geymdi ofurjarðir [iac].
+
+Innri reikistjarnan, TOI-2079 b, lýkur braut á tæpum 1,5 dögum og nær um 870 kelvin, nálægt 600 gráðum á Celsíus. Sú ytri, TOI-2079 c, tekur 9,3 daga og er um 470 kelvin, nálægt 200 gráðum á Celsíus [iac].
+
+TOI-2079 c situr í svokölluðum geisladal, þar sem reikistjörnur af millistærð milli klettaofurjarða og reikistjarna með gashjúpum eru fágætar. Hún fær einnig geislun sambærilega við það sem Venus fær, svo hún gæti gert stjörnufræðingum kleift að rannsaka heima undir svipaðri geislun [iac].
+
+Uppgötvunin sameinar gögn frá TESS-gervihnetti NASA með jarðsjónaukum eins og Carlos Sánchez-sjónaukanum við Teide-stjörnustöðina. Hópurinn hefur þegar sótt um athugunartíma til að mæla massa reikistjarnanna og til að prófa með James Webb-geimsjónaukanum hvort þær haldi lofthjúp eða sýni bert klettayfirborð [iac] [paper].

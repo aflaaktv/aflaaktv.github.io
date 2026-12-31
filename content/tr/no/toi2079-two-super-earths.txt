@@ -1,0 +1,18 @@
+# d017d355e6
+T To superjorder rundt en rød dverg i ungdommen
+D Planetene TOI-2079 b og c går i bane rundt en rød dverg omtrent 120 lysår unna hvis alder, 1 til 2 milliarder år, er uvanlig godt bestemt.
+K Stjernen er omtrent 120 lysår unna og 1 til 2 milliarder år gammel
+K Planetene har radier på 1,3 og 1,7 ganger Jordens
+K Banene deres tar 1,5 og 9,3 dager
+U Massene til de to planetene
+U Om noen av planetene fortsatt har en atmosfære
+===
+Røde dverger er de minste, kjøligste og mest langlivede stjernene, og de mest tallrike i galaksen vår, likevel er få planetsystemer rundt dem kjent fra sine tidlige stadier. En studie ledet av Instituto de Astrofísica de Andalucía (IAA-CSIC) med Instituto de Astrofísica de Canarias (IAC) har funnet to superjorder, med radier 1,3 og 1,7 ganger Jordens, i bane rundt den røde dvergen TOI-2079, omtrent 120 lysår unna. Instituttene kunngjorde funnet 29. desember 2026 [iac].
+
+Teamet fastslo at TOI-2079 er 1 til 2 milliarder år gammel, mot Solens 4,5 milliarder, så stjernen er i et ungdomsstadium. Alberto Peláez Torres fra IAA-CSIC, som ledet arbeidet, kaller det det første kjente systemet med flere planeter på størrelse med superjorder rundt en rød dverg hvis alder er nøyaktig bestemt i det området; bare seks slike flerplanetsystemer var kjent før, og ingen rommet superjorder [iac].
+
+Den indre planeten, TOI-2079 b, fullfører en bane på knapt 1,5 dager og når omtrent 870 kelvin, nær 600 grader celsius. Den ytre, TOI-2079 c, tar 9,3 dager og er omtrent 470 kelvin, nær 200 grader celsius [iac].
+
+TOI-2079 c sitter i den såkalte radiusdalen, der planeter av mellomstørrelse mellom steinete superjorder og planeter med gasskapper er sjeldne. Den mottar også stråling sammenlignbar med det Venus mottar, så den kan la astronomer studere verdener under lignende bestråling [iac].
+
+Oppdagelsen kombinerer data fra NASAs TESS-satellitt med bakketeleskoper som Carlos Sánchez-teleskopet ved Teide-observatoriet. Teamet har allerede søkt om observasjonstid for å måle planetenes masser og for å teste med James Webb-romteleskopet om de beholder en atmosfære eller viser en bar steinete overflate [iac] [paper].

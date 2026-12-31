@@ -55,3 +55,6 @@ trajancamp|Římští vojáci stavějí pevnost, Trajánův sloup v Římě. Odl
 denderachurch|Trosky kostela v chrámovém okrsku v Dendeře. Fotografie ukazuje místo, ne nově nalezenou budovu
 tunguskaforest|Padlé stromy poblíž Tunguzky, jak je vyfotografovala výprava Leonida Kulika v květnu 1929, 21 let po výbuchu
 chelyabinsktrail|Stopa po čeljabinském meteoru, 15. února 2013. Fotografie neukazuje tunguzskou událost
+komshoqafa|Pohřební výklenky v katakombách Kom el Shoqafa v západní nekropoli Alexandrie. Nejde o nově vykopávaný pozemek
+aragats|Hora Aragac v Arménii, na jejíchž jižních svazích leží jeskyně s kamennými dveřmi. Samotná jeskyně není zobrazena
+reddwarfplanets|Umělecká představa planet kolem mladého červeného trpaslíka. Nejde o TOI-2079

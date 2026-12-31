@@ -1,0 +1,18 @@
+# d017d355e6
+T Duas super-Terras em torno de uma anã vermelha adolescente
+D Os planetas TOI-2079 b e c orbitam uma anã vermelha a cerca de 120 anos-luz cuja idade, de 1 a 2 mil milhões de anos, está determinada com uma precisão invulgar.
+K A estrela está a cerca de 120 anos-luz e tem de 1 a 2 mil milhões de anos
+K Os planetas têm raios de 1,3 e 1,7 vezes o da Terra
+K As suas órbitas duram 1,5 e 9,3 dias
+U As massas dos dois planetas
+U Se algum dos planetas ainda tem atmosfera
+===
+As anãs vermelhas são as estrelas mais pequenas, mais frias e mais longevas, e as mais abundantes na nossa galáxia, mas conhecem-se poucos sistemas planetários em torno delas nas suas fases iniciais. Um estudo liderado pelo Instituto de Astrofísica de Andalucía (IAA-CSIC) com o Instituto de Astrofísica de Canarias (IAC) encontrou duas super-Terras, com raios de 1,3 e 1,7 vezes o da Terra, em órbita em torno da anã vermelha TOI-2079, a cerca de 120 anos-luz. Os institutos anunciaram a descoberta em 29 de dezembro de 2026 [iac].
+
+A equipa determinou que TOI-2079 tem de 1 a 2 mil milhões de anos, contra 4,5 mil milhões do Sol, pelo que a estrela está numa fase adolescente. Alberto Peláez Torres, do IAA-CSIC, que liderou o trabalho, descreve-o como o primeiro sistema conhecido de vários planetas do tamanho de uma super-Terra em torno de uma anã vermelha cuja idade está precisamente determinada nesse intervalo; antes só eram conhecidos seis sistemas multiplanetários desse tipo, e nenhum continha super-Terras [iac].
+
+O planeta interior, TOI-2079 b, completa uma órbita em apenas 1,5 dias e atinge cerca de 870 kelvin, perto de 600 graus Celsius. O exterior, TOI-2079 c, demora 9,3 dias e está a cerca de 470 kelvin, perto de 200 graus Celsius [iac].
+
+TOI-2079 c situa-se no chamado vale dos raios, onde são escassos os planetas de tamanho intermédio entre as super-Terras rochosas e os planetas com invólucros gasosos. Também recebe radiação comparável à que Vénus recebe, pelo que pode permitir aos astrónomos estudar mundos sob irradiação semelhante [iac].
+
+A descoberta combina dados do satélite TESS da NASA com telescópios terrestres como o telescópio Carlos Sánchez, no Observatório do Teide. A equipa já solicitou tempo de observação para medir as massas dos planetas e testar, com o telescópio espacial James Webb, se conservam uma atmosfera ou apresentam uma superfície rochosa nua [iac] [paper].

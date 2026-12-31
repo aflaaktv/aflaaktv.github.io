@@ -724,5 +724,53 @@
    "The trail left by the Chelyabinsk meteor, 15 February 2013. The photo does not show the Tunguska event",
    "الأثر الذي تركه نيزك تشيليابينسك في السماء، 15 فبراير 2013. وليست الصورة لحدث تونغوسكا"
   ]
+ },
+ "komshoqafa": {
+  "w": 5712,
+  "h": 4284,
+  "x": 45,
+  "y": 45,
+  "c": "#a8906a",
+  "by": "Slyronit",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Catacombs_of_Kom_El_Shoqafa_08.jpg",
+  "cap": [
+   "Burial niches in the Catacombs of Kom el Shoqafa, in Alexandria’s western necropolis. This is not the newly excavated plot",
+   "فتحات دفن في مقابر كوم الشقافة، في الجبانة الغربية للإسكندرية. ليست هذه قطعة الأرض المنقبة حديثًا"
+  ],
+  "tall": 1120
+ },
+ "aragats": {
+  "w": 5183,
+  "h": 2050,
+  "x": 50,
+  "y": 45,
+  "c": "#7a8aa0",
+  "by": "Beko",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Mount_Aragats_from_Gyumri-Yerevan_road_(4).jpg",
+  "cap": [
+   "Mount Aragats in Armenia, on whose southern slopes the stone-doored caves lie. The cave itself is not shown",
+   "جبل أراغاتس في أرمينيا، وعلى سفوحه الجنوبية تقع الكهوف ذات الأبواب الحجرية. الكهف نفسه غير ظاهر"
+  ],
+  "tall": 1120
+ },
+ "reddwarfplanets": {
+  "w": 3000,
+  "h": 2000,
+  "x": 45,
+  "y": 45,
+  "c": "#b0503a",
+  "by": "NASA/JPL-Caltech",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Planets_Under_a_Red_Sun.jpg",
+  "cap": [
+   "An artist’s concept of planets around a young red dwarf. It is not TOI-2079",
+   "تصور فني لكواكب حول قزم أحمر شاب. ليس هذا TOI-2079"
+  ],
+  "tall": 1120
  }
 }
