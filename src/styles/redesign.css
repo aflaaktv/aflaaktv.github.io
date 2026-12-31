@@ -24,7 +24,8 @@ h1{font-size:clamp(30px,5vw,50px)}h2{font-size:clamp(24px,3.4vw,34px)}h3{font-si
 a{color:var(--teal)}a.quiet,.stories a,.entries a{color:var(--ink)}
 /* on photos and dark grounds a link keeps the light text around it */
 :where(body>footer,.hero,.stage,.tv,.walk,.worldwrap,.gz-door,.poll,.joinbox,.latest,.card,.gz-old) a{color:inherit}.hero .conv{color:inherit}
-.btn{border-radius:10px;min-height:44px}
+.btn{border-radius:10px;min-height:44px;max-width:100%;padding-block:8px;line-height:1.4;text-align:center}.btn svg{flex:none}.tvside .btn,.acts .btn{flex:none;width:max-content;max-width:100%}
+@media(max-width:860px){.lang span{display:none}.top .lang{width:44px;padding:0!important;justify-content:center}}
 .btn.go{background:var(--gold);border-color:var(--gold);color:#10282c}
 .btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
 :focus-visible{outline-color:var(--teal)}
@@ -76,16 +77,17 @@ body.home2>.top{background:linear-gradient(#043b42cc,#043b4200);padding-bottom:4
 
 /* one row to swipe on phones, a grid on wide screens */
 .rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:20px 0 0}
-@media(max-width:860px){.rail{display:flex;gap:12px;margin-inline:calc(-1*var(--pad));padding:0 var(--pad) 6px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--pad);scrollbar-width:none}.rail::-webkit-scrollbar{display:none}.rail>*{flex:0 0 min(262px,74vw);scroll-snap-align:start}}
-.plancard{position:relative;display:flex;align-items:end;aspect-ratio:4/4.6;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;isolation:isolate}
-.plancard .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .6s}.plancard:hover .ph,.place:hover .ph{transform:scale(1.04)}
-.plancard::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#043b42f2 12%,#043b42a6 42%,#043b4200 74%)}
+@media(max-width:860px){.rail{display:flex;gap:12px;margin-inline:calc(-1*var(--pad));padding:0 var(--pad) 16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--pad);scrollbar-width:none}.rail::-webkit-scrollbar{display:none}.rail>*{flex:0 0 min(262px,74vw);scroll-snap-align:start}}
+.plancard{position:relative;display:flex;align-items:end;aspect-ratio:4/4.6;border-radius:18px;color:#fff;text-decoration:none;isolation:isolate}
+.plancard .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;border-radius:inherit}.plancard:hover strong{text-decoration:underline;text-decoration-thickness:2px}.place:hover .ph{transform:scale(1.04)}
+.plancard::before{content:'';position:absolute;inset:0;border-radius:inherit;z-index:-1;background:linear-gradient(to top,#043b42f2 12%,#043b42a6 42%,#043b4200 74%)}
 .planin{display:grid;gap:4px;padding:18px;font-size:14.5px;line-height:1.55}.planin strong{font-size:30px;line-height:1.25}
 .planin .placeprice{margin-top:4px;color:#fff;font-weight:600}.planin .conv{color:#dcecec;font-weight:400}
-.place,.tourcard{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:18px;overflow:hidden;background:#fff;color:var(--ink);text-decoration:none}
+.place,.tourcard{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:18px;background:#fff;color:var(--ink);text-decoration:none}
 .place:hover{box-shadow:0 12px 32px #043b4226}
-.placepic,.tourpic{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--teal-soft)}.placepic .ph,.tourpic .ph{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.placein,.tourin{display:flex;flex-direction:column;gap:8px;flex:1;padding:16px}
+/* cards grow with their words: only the photo is cut to the round corners, never the text */
+.placepic,.tourpic{display:block;flex:none;aspect-ratio:4/3;overflow:hidden;border-radius:17px 17px 0 0;background:var(--teal-soft)}.placepic .ph,.tourpic .ph{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.placein,.tourin{display:flex;flex-direction:column;gap:8px;flex:1 0 auto;padding:16px 16px 18px}.placein>*,.tourin>*{flex:none}
 .placein strong,.tourin h3{margin:0;font-size:18px;line-height:1.45;font-weight:700}
 .placeprice{color:var(--soft);font-size:15px;margin:0}.placeprice .price{color:var(--ink);font-weight:600;white-space:normal}.placeprice .conv{font-weight:400}.planin .price{color:inherit}
 .placego{margin-top:auto;padding-top:4px;color:var(--teal);font-weight:700;font-size:15.5px}
