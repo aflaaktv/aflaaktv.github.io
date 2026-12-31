@@ -1,4 +1,4 @@
-# b75aee7933
+# f0ad58578f
 T Czy światło z Dendery to żarówka i gdzie możesz je zobaczyć?
 D Tekst obok reliefu podaje jego materiał i rozmiar: złoto, jeden łokieć wysokości. Skąd wziął się pomysł żarówki i jak zobaczyć go bez wchodzenia do krypty.
 S Relief pokazuje złotego węża wznoszącego się z lotosu, jeden łokieć wysokości.
@@ -60,4 +60,4 @@ I nie wychodź, zanim zobaczysz malowany niebieski sufit wielkiej sali, którego
 
 ## Jak tam dojechać?
 
-Dendera jest 60 do 70 kilometrów na północ od Luksoru, godzinę do półtorej drogi. Przeznacz około dwóch godzin w środku [s8]. Droga, wycieczki i najlepsza pora dnia są w naszym **przewodniku po zwiedzaniu Dendery**.
+Dendera jest 60 do 70 kilometrów na północ od Luksoru, godzinę do półtorej drogi. Przeznacz około dwóch godzin w środku [s8]. Droga, wycieczki i najlepsza pora dnia są w naszym [[articles/dendera-temple|przewodniku po zwiedzaniu Dendery]].

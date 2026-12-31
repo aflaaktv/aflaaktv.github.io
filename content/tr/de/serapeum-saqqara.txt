@@ -1,9 +1,9 @@
-# 9e75811707
+# 2a07191dbb
 T Wofür waren die riesigen Kästen des Serapeums in Sakkara?
-D Särge für heilige Stiere, keine geheimnisvollen Kästen. Was die Inschriften sagen, das gemessene Gewicht, wie sie bewegt wurden und ob sich die zusätzliche Eintrittskarte lohnt.
+D Särge für heilige Stiere, keine geheimnisvollen Kästen. Was die Inschriften sagen, das gemessene Gewicht, wie sie bewegt wurden und ob sich der Weg lohnt.
 S 24 Sarkophage für die Apis-Stiere; vier von ihnen tragen Inschriften.
 S Etwa 62 Tonnen nach der Berechnung von Linant de Bellefonds; Mariette rundet auf 65.
-S Die zusätzliche Eintrittskarte kostet EGP 340 über dem Eintritt nach Sakkara.
+S Keine eigene Karte: Es ist in der Geländekarte von Sakkara enthalten.
 K Sicher: Dies ist der Begräbnisplatz der Apis-Stiere. Vier beschriftete Särge, datierte Grabstelen und unversehrt gefundene Begräbnisse sagen das.
 K Wahrscheinlich: die Methode, die Särge mit Sand abzusenken. Mariettes Funde und sein eigener Versuch stützen sie.
 U Umstritten: wessen Sarg die leeren Namensfelder hat. Er kann in die Zeit Ptolemaios' XII. oder Kleopatras gehören.
@@ -22,7 +22,7 @@ Priester wählten einen Stier mit bestimmten Zeichen auf seinem Fell. Er lebte m
 Viele Videos im Netz lassen diese Frage offen. Sie sagen, die Kästen seien leer und ohne Schrift gefunden worden. Die Hälfte davon ist wahr: 20 der 24 haben keine Inschrift. Aber die anderen vier sprechen [s1].
 
 - **König Amasis, roter Granit** — Ungefähres Datum: etwa 550 v. Chr.; Was es uns sagt: Der Text rühmt sich, kein König habe je einen aus so kostbarem Stein gemacht
-- **Kambyses, König von Persien, grauer Granit** — Ungefähres Datum: etwa 530 v. Chr.; Was es uns sagt: Ein Geschenk eines fremden Königs, der Ägypten regierte
+- **Kambyses, König von Persien, grauer Granit** — Ungefähres Datum: etwa 525 v. Chr.; Was es uns sagt: Ein Geschenk eines fremden Königs, der Ägypten regierte
 - **König Chabasch** — Ungefähres Datum: etwa 336 v. Chr.; Was es uns sagt: Ein kurzer Text auf dem Deckel gibt das zweite Jahr seiner Regierung
 - **Ein später ptolemäischer** — Ungefähres Datum: wahrscheinlich erstes Jahrhundert v. Chr.; Was es uns sagt: Die Felder für den Namen des Königs blieben leer
 
@@ -55,13 +55,13 @@ Der Forscher Denys Stocks testete das 1999 in Assuan. Mit einer Kupfersäge und 
 
 Die Behauptung, die Oberflächen seien bis auf Zehntausendstel eines Zolls eben, kommt aus Videos im Netz [s6]. Wir fanden keine veröffentlichte Messung davon, die jemand prüfen kann.
 
-## Lohnt sich die zusätzliche Eintrittskarte?
+## Lohnt sich der Weg?
 
 Wir denken ja. Nirgendwo sonst in Ägypten ist wie dieser Tunnel.
 
-- **Preis:** EGP 340 für einen ausländischen Erwachsenen und 170 für einen Studenten, über dem Eintritt nach Sakkara von EGP 600 oder 300 für einen Studenten [s7].
-- **Prüf die All-inclusive-Eintrittskarte:** Sie kostet EGP 1.400, und ihre Seite erwähnt das Serapeum nicht. Frag am Schalter, bevor du zahlst.
+- **Preis:** keine eigene Karte; das Serapeum ist in der Geländekarte von Sakkara enthalten, EGP 600 für ausländische Erwachsene oder 300 für Studierende [s7].
+- **Die All-inclusive-Eintrittskarte:** Sie kostet EGP 1.400, aber du brauchst sie für das Serapeum nicht.
 - **Wo:** nordwestlich der Stufenpyramide, ein wenig abseits von ihr [s8].
 - **Such nach:** dem Deckel, der auf einem Sarg leicht verrutscht sitzt. Durch den Spalt siehst du, wie dick die Wand ist.
 
-Was du davor und danach sehen kannst, wie du von Kairo dorthin kommst und welche offenen Gräber die schönsten sind, steht alles in unserem **Führer für einen Besuch in Sakkara**. Für den Prinzen, der hier arbeitete, bevor diese großen Tunnel geschnitten wurden, lies unsere Geschichte über die Sarkophage des Chaemwaset.
+Was du davor und danach sehen kannst, wie du von Kairo dorthin kommst und welche offenen Gräber die schönsten sind, steht alles in unserem [[articles/saqqara-guide|Führer für einen Besuch in Sakkara]]. Für den Prinzen, der hier arbeitete, bevor diese großen Tunnel geschnitten wurden, lies [[news/saqqara-khaemwaset-sarcophagi|unsere Geschichte über die Sarkophage des Chaemwaset]].

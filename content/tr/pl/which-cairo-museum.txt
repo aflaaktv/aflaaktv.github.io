@@ -1,4 +1,4 @@
-# 7357d65fc8
+# 35f341a338
 T Które muzeum w Kairze odwiedzić i co jest teraz gdzie?
 D Gdzie są dziś maska Tutanchamona, królewskie mumie i Paleta Narmera, ile kosztuje każde muzeum i jak zmieścić dwa w jeden dzień.
 S Maska i kolekcja Tutanchamona są w Wielkim Muzeum Egipskim.
@@ -34,8 +34,8 @@ Przedmioty mogą się przenieść albo wyjść na wypożyczenie. Jeśli podróż
 Ceny dla zagranicznego dorosłego, przeczytane 30 grudnia 2026 roku.
 
 - **Idź po** — Wielkie Muzeum Egipskie: Tutanchamon i łodzie Cheopsa; Muzeum na Tahrirze: początki Egiptu i złoto Tanis; Muzeum Cywilizacji: królewskie mumie
-- **Bilet** — Wielkie Muzeum Egipskie: EGP 1 830 [s6]; Muzeum na Tahrirze: EGP 550 [s7]; Muzeum Cywilizacji: EGP 550 [s8]
-- **Studenci** — Wielkie Muzeum Egipskie: EGP 920; Muzeum na Tahrirze: EGP 275; Muzeum Cywilizacji: EGP 300
+- **Bilet** — Wielkie Muzeum Egipskie: EGP 1 900 [s6]; Muzeum na Tahrirze: EGP 550 [s7]; Muzeum Cywilizacji: EGP 550 [s8]
+- **Studenci** — Wielkie Muzeum Egipskie: EGP 950; Muzeum na Tahrirze: EGP 275; Muzeum Cywilizacji: EGP 300
 - **Godziny** — Wielkie Muzeum Egipskie: galerie do 6 wieczorem, w środę i sobotę do 9 wieczorem [s6]; Muzeum na Tahrirze: od 9 rano, ostatnie wejście o 4 po południu [s9]; Muzeum Cywilizacji: 9 do 5, a w piątek także 6 do 9 wieczorem [s8]
 - **Potrzebny czas** — Wielkie Muzeum Egipskie: 4 do 5 godzin [s10]; Muzeum na Tahrirze: 2 do 3 godzin [s10]; Muzeum Cywilizacji: 1,5 do 2 godzin [s10]
 - **Gdzie** — Wielkie Muzeum Egipskie: Giza, przy piramidach; Muzeum na Tahrirze: centrum Kairu, przy metrze Sadat; Muzeum Cywilizacji: Fustat, przy metrze Mar Girgis
@@ -69,4 +69,4 @@ Unikaj łączenia Wielkiego Muzeum Egipskiego z Tahrirzem jednego dnia, jeśli m
 
 ## Od czego zacząć?
 
-Na pierwszą wizytę zaczęlibyśmy od Wielkiego Muzeum Egipskiego, bo jest przy piramidach i ma najsłynniejsze przedmioty. Jak rezerwować, kiedy jest ciszej i którą galerię zobaczyć najpierw — wszystko w naszym **przewodniku po Wielkim Muzeum Egipskim**. A historię samego młodego króla przeczytaj w materiale Jak umarł Tutanchamon?
+Na pierwszą wizytę zaczęlibyśmy od Wielkiego Muzeum Egipskiego, bo jest przy piramidach i ma najsłynniejsze przedmioty. Jak rezerwować, kiedy jest ciszej i którą galerię zobaczyć najpierw — wszystko w naszym [[articles/grand-egyptian-museum|przewodniku po Wielkim Muzeum Egipskim]]. A historię samego młodego króla przeczytaj w materiale [[films/king-tut|Jak umarł Tutanchamon?]]

@@ -1,4 +1,4 @@
-# 9b35b0a6bb
+# fa37fca500
 T Visiter Karnak et le temple de Louxor : billets, horaires et ordre de marche
 D Karnak coûte EGP 600 et le temple de Louxor EGP 500. Quand y aller, quoi voir dans l'ordre de marche, et si l'on peut parcourir l'allée des sphinx.
 S Karnak EGP 600, temple de Louxor EGP 500 ; les deux ouvrent à 6 h.
@@ -19,6 +19,7 @@ Le temple de Louxor garde aussi une trace de Toutânkhamon. Les reliefs de sa gr
 
 - **Karnak** — Adulte étranger : EGP 600 · Étudiant étranger : 300
 - **Temple de Louxor** — Adulte étranger : EGP 500 · Étudiant étranger : 250
+- **Luxor Pass :** $130 pour le pass standard et $250 pour le pass premium. Il ne se vend qu'au guichet.
 - **Temple de Mout, au sud de Karnak, billet séparé** — Adulte étranger : EGP 200 · Étudiant étranger : 100
 
 Les prix viennent du site officiel de réservation et de la liste du ministère [s1] [s2] [s3] [s4], lus le 30 décembre 2026.

@@ -1,4 +1,4 @@
-# 6b43bca60a
+# 39b237c84e
 T Co zostało ze starożytnej Aleksandrii: latarnia, biblioteka i pałac Kleopatry?
 D Gdzie są kamienie latarni, czy znaleziono pałac Kleopatry, dlaczego z biblioteki nic nie zostało i cztery miejsca w jeden dzień.
 S Ponad 3 000 kawałków latarni leży pod morzem przy twierdzy Kajtbaja.
@@ -64,4 +64,4 @@ Ceny dla zagranicznego dorosłego, a studenci płacą połowę. Przeczytaliśmy 
 - 3. **Muzeum Grecko-Rzymskie:** EGP 400 [s10], jeśli chcesz spotkać twarze ludzi, którzy tu żyli.
 - 4. **Twierdza Kajtbaja przed zachodem słońca:** EGP 200, ostatnie wejście o 5 po południu zimą i o 7 wieczorem latem [s11].
 
-Wychodzi EGP 1 000. Jak dojechać tam z Kairu, czy jeden dzień wystarczy i gdzie zjeść rybę — w naszym **przewodniku po zwiedzaniu Aleksandrii**.
+Wychodzi EGP 1 000. Jak dojechać tam z Kairu, czy jeden dzień wystarczy i gdzie zjeść rybę — w naszym [[articles/alexandria-guide|przewodniku po zwiedzaniu Aleksandrii]].

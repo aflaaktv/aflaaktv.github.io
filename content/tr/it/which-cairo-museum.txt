@@ -1,4 +1,4 @@
-# 7357d65fc8
+# 35f341a338
 T Quale museo del Cairo visitare, e che cosa è dove adesso?
 D Dove sono oggi la maschera di Tutankhamon, le mummie reali e la Tavolozza di Narmer, quanto costa ogni museo e come farne stare due in un giorno.
 S La maschera e la collezione di Tutankhamon sono al Grande Museo Egizio.
@@ -34,8 +34,8 @@ I pezzi possono spostarsi o uscire in prestito. Se viaggi per un oggetto, chiedi
 I prezzi sono per un adulto straniero, letti il 30 dicembre 2026.
 
 - **Vai per** — Grande Museo Egizio: Tutankhamon e le barche di Cheope; Museo di Tahrir: gli inizi dell'Egitto e l'oro di Tanis; Museo della Civiltà: le mummie reali
-- **Biglietto** — Grande Museo Egizio: EGP 1.830 [s6]; Museo di Tahrir: EGP 550 [s7]; Museo della Civiltà: EGP 550 [s8]
-- **Studenti** — Grande Museo Egizio: EGP 920; Museo di Tahrir: EGP 275; Museo della Civiltà: EGP 300
+- **Biglietto** — Grande Museo Egizio: EGP 1.900 [s6]; Museo di Tahrir: EGP 550 [s7]; Museo della Civiltà: EGP 550 [s8]
+- **Studenti** — Grande Museo Egizio: EGP 950; Museo di Tahrir: EGP 275; Museo della Civiltà: EGP 300
 - **Orari** — Grande Museo Egizio: gallerie fino alle 6 di sera, mercoledì e sabato fino alle 9 di sera [s6]; Museo di Tahrir: dalle 9 del mattino, ultimo ingresso alle 4 del pomeriggio [s9]; Museo della Civiltà: dalle 9 alle 5, e il venerdì anche dalle 6 alle 9 di sera [s8]
 - **Tempo che ti serve** — Grande Museo Egizio: da 4 a 5 ore [s10]; Museo di Tahrir: da 2 a 3 ore [s10]; Museo della Civiltà: da 1,5 a 2 ore [s10]
 - **Dove** — Grande Museo Egizio: Giza, vicino alle piramidi; Museo di Tahrir: centro del Cairo, vicino alla metro Sadat; Museo della Civiltà: Fustat, vicino alla metro Mar Girgis
@@ -69,4 +69,4 @@ Evita di accoppiare il Grande Museo Egizio con Tahrir in un giorno, se puoi. Arr
 
 ## Da dove iniziare?
 
-Per una prima visita inizieremmo dal Grande Museo Egizio, perché è vicino alle piramidi e possiede i pezzi più famosi. Come prenotare, quando è più tranquillo e quale galleria vedere per prima sono tutti nella nostra **guida al Grande Museo Egizio**. Per la storia del giovane re stesso, leggi Come morì Tutankhamon?
+Per una prima visita inizieremmo dal Grande Museo Egizio, perché è vicino alle piramidi e possiede i pezzi più famosi. Come prenotare, quando è più tranquillo e quale galleria vedere per prima sono tutti nella nostra [[articles/grand-egyptian-museum|guida al Grande Museo Egizio]]. Per la storia del giovane re stesso, leggi [[films/king-tut|Come morì Tutankhamon?]]

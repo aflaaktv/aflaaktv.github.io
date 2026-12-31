@@ -28,7 +28,7 @@ import { hero, inside, credit, caption, licence } from '../../../data/pictures.j
 export const getStaticPaths = () => langPaths().flatMap((p) => videos.map((v) => ({ params: { ...p.params, slug: v.slug }, props: { ...p.props, slug: v.slug } })));
 const { lang, slug } = Astro.props;
 const v = videos.find((x) => x.slug === slug), u = ui[lang], t = text(v, lang), path = `films/${slug}/`;
-const page = t.full ? render(v[lang].body, v.sources) : null;
+const page = t.full ? render(v[lang].body, v.sources, lang) : null;
 const alts = langs.map((l) => l.code).filter((c) => !text(v, c).untranslated);
 const url = abs(lang, path), iso = `PT${Math.floor(v.dur / 60)}M${v.dur % 60}S`;
 const desc = t.dek || v.en.dek;

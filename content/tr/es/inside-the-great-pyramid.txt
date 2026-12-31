@@ -1,4 +1,4 @@
-# 9c72a2813e
+# 1ed59f3f83
 T ¿Vale la pena entrar en la Gran Pirámide?
 D Entrar cuesta EGP 1.500 más que la entrada al sitio. Qué se ve, con medidas, y cuándo Kefrén o la Pirámide Roja es la mejor elección.
 S Entrar en la pirámide de Keops cuesta EGP 1.500 más que la entrada al sitio de EGP 700.
@@ -25,9 +25,9 @@ Estas medidas vienen del levantamiento de Flinders Petrie de 1883, que convertim
 
 - 1. **El Pasillo Ascendente:** unos 39 metros de largo, solo unos 1,20 metros de alto y un metro de ancho. Se sube encorvado, con una pendiente de 26 grados. Es la parte más dura.
 - 2. **La Gran Galería:** el techo se abre de repente. Mide unos 48 metros de largo y 8,74 metros de alto [s6]. Aquí la mayoría se detiene y mira hacia arriba.
-- 3. **La Cámara del Rey:** unos 10,5 por 5,2 metros y unos 5,8 metros de alto. Sus paredes son de granito rojo traído de Asuán y contiene un sarcófago vacío [s5] [s6].
+- 3. **La Cámara del Rey:** unos 10,5 por 5,2 metros y unos 5,8 metros de alto. Sus paredes son de granito rojo traído de Asuán y contiene un sarcófago vacío [s5] [s6] [s13].
 
-Sobre la galería hay un gran vacío al que nadie puede llegar. Las imágenes con rayos cósmicos lo revelaron en 2017 y su propósito es desconocido. Contamos esa historia en Las cámaras ocultas de la pirámide.
+Sobre la galería hay un gran vacío al que nadie puede llegar. Las imágenes con rayos cósmicos lo revelaron en 2017 y su propósito es desconocido. Contamos esa historia en [[films/hidden-rooms|Las cámaras ocultas de la pirámide]].
 
 **Lo que probablemente no verá:** la Cámara de la Reina y la cámara subterránea. Visitantes cuentan que ambas están cerradas con la entrada ordinaria [s7].
 
@@ -59,4 +59,4 @@ Las entradas para la Gran Pirámide son limitadas. Las guías de viaje repiten u
 
 ## Cómo organizar el día
 
-Entre dentro a primera hora de la mañana, luego baje hasta la Esfinge y guarde el Gran Museo Egipcio para la tarde. El orden completo, con puertas, precios y excursiones, está en nuestra **guía para visitar las pirámides de Guiza**. Para cómo se levantaron las piedras en primer lugar, lea ¿Cómo se construyeron de verdad las pirámides?
+Entre dentro a primera hora de la mañana, luego baje hasta la Esfinge y guarde el Gran Museo Egipcio para la tarde. El orden completo, con puertas, precios y excursiones, está en nuestra [[articles/giza-guide|guía para visitar las pirámides de Guiza]]. Para cómo se levantaron las piedras en primer lugar, lea [[films/pyramids|¿Cómo se construyeron de verdad las pirámides?]]

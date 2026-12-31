@@ -1,11 +1,11 @@
-# bd93f83fba
+# 971545776a
 T Visiter le Grand Musée égyptien : billets, horaires et à voir
 D Ce que coûte un billet du Grand Musée égyptien, quand les galeries ouvrent chaque jour, pourquoi réserver en ligne, et quoi voir d'abord.
 S Galeries de 9 h à 18 h, samedi et mercredi jusqu'à 21 h.
-S Adulte arabe ou étranger EGP 1 830 ; réservation en ligne seulement.
+S Adulte arabe ou étranger EGP 1 900 à partir du 1er janvier 2027 ; réservation en ligne seulement.
 S Prévoyez quatre heures ; Toutânkhamon d'abord.
 ===
-Les galeries du Grand Musée égyptien ouvrent à 9 h du matin, et un adulte arabe ou étranger paie EGP 1 830 [s1] [s3]. Les billets ne se vendent que sur le site officiel, pour un jour et une heure fixés [s1] [s4]. Réservez avant d'arriver, et prévoyez quatre heures.
+Les galeries du Grand Musée égyptien ouvrent à 9 h du matin, et un adulte arabe ou étranger paie EGP 1 900 [s1] [s3]. Les billets ne se vendent que sur le site officiel, pour un jour et une heure fixés [s1] [s4]. Réservez avant d'arriver, et prévoyez quatre heures.
 
 ## Pourquoi il vaut la visite
 
@@ -24,16 +24,15 @@ Dans un bâtiment derrière le musée se trouve la barque de Khéops, longue de 
 
 ## Billets
 
-- **Adulte arabe ou étranger** — Prix : EGP 1 830
-- **Enfant de 6 à 12 ans, ou étudiant de 13 à 24 ans** — Prix : EGP 920
+- **Adulte arabe ou étranger** — Prix : EGP 1 900
+- **Enfant de 6 à 12 ans, ou étudiant de 13 à 24 ans** — Prix : EGP 950
 - **Résident d'Égypte, avec justificatif** — Prix : EGP 920 pour les adultes, EGP 460 pour les étudiants et enfants
 - **Égyptien** — Prix : EGP 220 pour les adultes, EGP 110 pour les étudiants, enfants et plus de 60 ans
 - **Enfant de moins de six ans** — Prix : gratuit
 
-Ces prix s'appliquent depuis le 1er novembre 2026 [s2] [s3], et nous les avons lus sur le site officiel de billetterie le 30 décembre 2026 [s1].
+Le prix adulte de EGP 1 900 et le prix étudiant de EGP 950 s'appliquent à partir du 1er janvier 2027. Nous avons lu les prix sur le site officiel de billetterie le 30 décembre 2026 [s1].
 
 - **Visiteurs arabes :** vous payez ici le prix étranger, pas le prix égyptien [s3].
-- **La hausse annoncée :** la hausse a été annoncée en dollars, à $35 [s2]. Lisez le prix sur le site le jour de la réservation.
 - **Ce qu'il couvre :** les galeries Toutânkhamon, les galeries principales, le Grand Hall, le Grand Escalier, les barques de Khéops et les jardins [s1].
 - **Visiteurs en situation de handicap :** gratuit, avec un accompagnant, sur justificatif [s2].
 - **Ni remboursement ni changement :** un billet vaut pour une entrée, le jour et à l'heure imprimés [s1].

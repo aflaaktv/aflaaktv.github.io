@@ -1,4 +1,4 @@
-# b75aee7933
+# f0ad58578f
 T La luce di Dendera è una lampadina, e dove puoi vederla?
 D Il testo accanto al rilievo dà il suo materiale e la sua misura: oro, un cubito di altezza. Da dove venne l'idea della lampadina e come vederla senza entrare nella cripta.
 S Il rilievo mostra un serpente d'oro che sale da un loto, un cubito di altezza.
@@ -60,4 +60,4 @@ E non andartene prima di vedere il soffitto blu dipinto della grande sala, i cui
 
 ## Come arrivarci?
 
-Dendera è 60–70 chilometri a nord di Luxor, da un'ora a un'ora e mezza di strada. Prevedi circa due ore dentro [s8]. La strada, i tour e il momento migliore della giornata sono tutti nella nostra **guida alla visita di Dendera**.
+Dendera è 60–70 chilometri a nord di Luxor, da un'ora a un'ora e mezza di strada. Prevedi circa due ore dentro [s8]. La strada, i tour e il momento migliore della giornata sono tutti nella nostra [[articles/dendera-temple|guida alla visita di Dendera]].

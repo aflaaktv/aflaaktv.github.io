@@ -1,4 +1,4 @@
-# b75aee7933
+# f0ad58578f
 T ¿La luz de Dendera es una bombilla y dónde puede verla?
 D El texto junto al relieve da su material y tamaño: oro, un codo de alto. De dónde vino la idea de la bombilla y cómo verla sin entrar en la cripta.
 S El relieve muestra una serpiente de oro que sube de un loto, un codo de alto.
@@ -60,4 +60,4 @@ Y no se vaya antes de ver el techo azul pintado de la gran sala, cuyos colores v
 
 ## ¿Cómo llegar?
 
-Dendera está a 60–70 kilómetros al norte de Luxor, de una hora a hora y media por carretera. Deje unas dos horas dentro [s8]. La carretera, las excursiones y el mejor momento del día están en nuestra **guía para visitar Dendera**.
+Dendera está a 60–70 kilómetros al norte de Luxor, de una hora a hora y media por carretera. Deje unas dos horas dentro [s8]. La carretera, las excursiones y el mejor momento del día están en nuestra [[articles/dendera-temple|guía para visitar Dendera]].

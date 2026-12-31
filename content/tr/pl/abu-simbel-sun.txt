@@ -1,4 +1,4 @@
-# f99c1087a8
+# 2a635f98f7
 T Kiedy słońce oświetla Abu Simbel i czy musisz jechać 22.?
 D Najbliższa data to 22 lutego 2027 roku i kosztuje EGP 1 272. Dlaczego światło może przyjść także w bliskich dniach i czy to naprawdę urodziny króla.
 S Najbliższa data: poniedziałek, 22 lutego 2027 roku. Bilet EGP 1 272.
@@ -58,4 +58,4 @@ W latach sześćdziesiątych świątynię pocięto i zbudowano od nowa 64 metry 
 
 ## Jak zaplanować podróż
 
-Droga z Asuanu, gdzie spać, kiedy autobusy rzedną i co zobaczyć w mniejszej świątyni Nefertari — wszystko to w naszym **przewodniku po zwiedzaniu Abu Simbel**.
+Droga z Asuanu, gdzie spać, kiedy autobusy rzedną i co zobaczyć w mniejszej świątyni Nefertari — wszystko to w naszym [[articles/abu-simbel|przewodniku po zwiedzaniu Abu Simbel]].

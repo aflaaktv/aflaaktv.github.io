@@ -1,4 +1,4 @@
-# 9c72a2813e
+# 1ed59f3f83
 T Czy warto wejść do Wielkiej Piramidy?
 D Wejście kosztuje EGP 1 500 ponad wstęp na teren. Co zobaczysz, z wymiarami, i kiedy Chefren albo Czerwona Piramida jest lepszym wyborem.
 S Wejście do piramidy Cheopsa kosztuje EGP 1 500 ponad bilet na teren za EGP 700.
@@ -25,9 +25,9 @@ Te wymiary pochodzą z pomiarów Flindersa Petriego z 1883 roku, które przelicz
 
 - 1. **Korytarz Wstępujący:** około 39 metrów długości, tylko około 1,20 metra wysokości i około metra szerokości. Wchodzisz nim pochylony, po nachyleniu 26 stopni. To najtrudniejsza część.
 - 2. **Wielka Galeria:** sufit nagle się otwiera. Ma około 48 metrów długości i 8,74 metra wysokości [s6]. Tu większość ludzi staje i patrzy w górę.
-- 3. **Komnata Króla:** około 10,5 na 5,2 metra i około 5,8 metra wysokości. Jej ściany są z czerwonego granitu przywiezionego z Asuanu, a w środku jest pusty sarkofag [s5] [s6].
+- 3. **Komnata Króla:** około 10,5 na 5,2 metra i około 5,8 metra wysokości. Jej ściany są z czerwonego granitu przywiezionego z Asuanu, a w środku jest pusty sarkofag [s5] [s6] [s13].
 
-Nad galerią jest wielka pustka, do której nikt nie może dotrzeć. Obrazowanie promieniami kosmicznymi pokazało ją w 2017 roku, a jej cel jest nieznany. Opowiadamy tę historię w materiale Ukryte komnaty piramidy.
+Nad galerią jest wielka pustka, do której nikt nie może dotrzeć. Obrazowanie promieniami kosmicznymi pokazało ją w 2017 roku, a jej cel jest nieznany. Opowiadamy tę historię w materiale [[films/hidden-rooms|Ukryte komnaty piramidy]].
 
 **Czego prawdopodobnie nie zobaczysz:** Komnaty Królowej i komnaty podziemnej. Zwiedzający donoszą, że obie są zamknięte przy zwykłym bilecie [s7].
 
@@ -59,4 +59,4 @@ Bilety do Wielkiej Piramidy są ograniczone. Przewodniki powtarzają liczbę 150
 
 ## Jak zaplanować dzień
 
-Wejdź do środka z samego rana, potem zejdź do Sfinksa i zostaw Wielkie Muzeum Egipskie na popołudnie. Pełna kolejność, z bramami, cenami i wycieczkami, jest w naszym **przewodniku po zwiedzaniu piramid w Gizie**. A jak w ogóle podnoszono kamienie, przeczytaj w materiale Jak naprawdę zbudowano piramidy?
+Wejdź do środka z samego rana, potem zejdź do Sfinksa i zostaw Wielkie Muzeum Egipskie na popołudnie. Pełna kolejność, z bramami, cenami i wycieczkami, jest w naszym [[articles/giza-guide|przewodniku po zwiedzaniu piramid w Gizie]]. A jak w ogóle podnoszono kamienie, przeczytaj w materiale [[films/pyramids|Jak naprawdę zbudowano piramidy?]]

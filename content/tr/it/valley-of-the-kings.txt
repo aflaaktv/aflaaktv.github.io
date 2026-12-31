@@ -1,8 +1,8 @@
-# 6b590f35ca
+# 451be53392
 T Visitare la Valle dei Re: biglietti e quali tombe scegliere
 D Il biglietto della Valle dei Re costa EGP 750 e copre solo alcune tombe. Quali scegliere, se quella di Tutankhamon vale il prezzo e quando arrivare.
 S Apre alle 6; adulto straniero EGP 750.
-S Il biglietto copre tre tombe aperte, dicono le guide; gli extra costano di più.
+S Il biglietto standard copre un numero limitato di tombe; gli extra si pagano ai loro prezzi.
 S Venite all'apertura, prima dei pullman delle 10.
 ===
 La Valle dei Re a Luxor apre alle 6 del mattino, e un adulto straniero paga EGP 750 [s1]. Il biglietto non copre ogni tomba; ciò che scegliete prima di arrivare fa la visita. Dedicatele due o tre ore.
@@ -22,10 +22,11 @@ Quasi tutte furono saccheggiate. Solo quella di Tutankhamon fu trovata quasi int
 - **Tomba di Tutankhamon, extra** — Adulto straniero: EGP 700 · Studente straniero: 350
 - **Tomba di Seti I, extra** — Adulto straniero: EGP 2.000 · Studente straniero: 2.000
 - **Tomba di Ay, extra, nella Valle Occidentale** — Adulto straniero: EGP 200 · Studente straniero: 100
+- **Luxor Pass:** $130 per il pass standard e $250 per il premium. Si vende solo alla biglietteria.
 
 I prezzi vengono dal sito ufficiale di prenotazione e dalle pagine del ministero [s1] [s3] [s5], letti il 30 dicembre 2026.
 
-- **Quante tombe copre il biglietto?** Tre, scelte tra quelle aperte quel giorno, secondo guide aggiornate nel novembre 2026 [s12] [s13]. Il sito del ministero non dà alcun numero; chiedete alla biglietteria.
+- **Quante tombe copre il biglietto?** Il biglietto standard copre un numero limitato delle tombe aperte quel giorno, e le tombe extra si pagano ai loro prezzi. Chiedete alla biglietteria quali tombe sono aperte.
 - **Le tombe aperte cambiano:** l'elenco affisso all'ingresso ha l'ultima parola [s13].
 - **Visitatori arabi:** pagano il prezzo straniero dal 1° gennaio 2026 [s17].
 - **Bambini sotto i sei anni:** gratis. Studenti fino a 24 anni, con tessera valida [s2].
@@ -75,11 +76,11 @@ La valle è sulla riva occidentale di Luxor, e la maggior parte degli hotel sull
 
 I prezzi dell'auto vengono da una guida aggiornata nel novembre 2026; concordate il vostro prima di salire.
 
-Una navetta elettrica vi porta dal centro visitatori alle tombe, per EGP 25 nel listino del ministero per gli stranieri [s4]. A piedi sono circa 500 metri in salita, senza ombra [s15].
+Una navetta elettrica vi porta dal centro visitatori alle tombe, per EGP 25 per gli stranieri e EGP 10 per gli egiziani nel listino del ministero [s4]. A piedi sono circa 500 metri in salita, senza ombra [s15].
 
 ## Quanto tempo, e quando andare
 
-- **Tre tombe e un extra:** due o tre ore [s12].
+- **Il biglietto standard e un extra:** due o tre ore [s12].
 - **Con il tempio di Hatshepsut:** mezza giornata.
 - **Ora migliore:** all'apertura, alle 6, o entro le 8 al più tardi [s12].
 

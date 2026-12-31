@@ -1,9 +1,9 @@
-# 9e75811707
+# 2a07191dbb
 T Do czego służyły gigantyczne skrzynie Serapeum w Sakkarze?
-D Trumny dla świętych byków, nie tajemnicze skrzynie. Co mówią napisy, zmierzona waga, jak je przenoszono i czy dodatkowy bilet jest wart ceny.
+D Trumny dla świętych byków, nie tajemnicze skrzynie. Co mówią napisy, zmierzona waga, jak je przenoszono i czy warto tam iść.
 S 24 sarkofagi dla byków Apisa; cztery z nich mają napisy.
 S Około 62 ton według obliczenia Linanta de Bellefonds; Mariette zaokrągla do 65.
-S Dodatkowy bilet to EGP 340 ponad wstęp do Sakkary.
+S Bez osobnego biletu: jest w bilecie na teren Sakkary.
 K Pewne: to miejsce pochówku byków Apisa. Cztery trumny z napisami, datowane stele pogrzebowe i pochówki znalezione nietknięte mówią to.
 K Prawdopodobne: metoda opuszczania trumien piaskiem. Znaleziska Mariette'a i jego własna próba ją wspierają.
 U Sporne: czyja trumna ma puste pola imienia. Może należeć do czasów Ptolemeusza XII albo Kleopatry.
@@ -22,7 +22,7 @@ Kapłani wybierali jednego byka ze szczególnymi znakami na sierści. Żył z wi
 Wiele filmów w sieci zostawia to pytanie otwarte. Mówią, że skrzynie znaleziono puste i bez pisma. Połowa tego jest prawdą: 20 z 24 nie ma napisu. Ale pozostałe cztery mówią [s1].
 
 - **Król Amazis, czerwony granit** — Przybliżona data: około 550 roku p.n.e.; Co nam mówi: tekst chwali się, że żaden król nigdy nie zrobił takiego z tak kosztownego kamienia
-- **Kambyzes, król Persji, szary granit** — Przybliżona data: około 530 roku p.n.e.; Co nam mówi: dar obcego króla, który rządził Egiptem
+- **Kambyzes, król Persji, szary granit** — Przybliżona data: około 525 roku p.n.e.; Co nam mówi: dar obcego króla, który rządził Egiptem
 - **Król Chabasz** — Przybliżona data: około 336 roku p.n.e.; Co nam mówi: krótki tekst na pokrywie podaje drugi rok jego panowania
 - **Późny ptolemejski** — Przybliżona data: prawdopodobnie pierwszy wiek p.n.e.; Co nam mówi: pola na imię króla zostawiono puste
 
@@ -55,13 +55,13 @@ Badacz Denys Stocks przetestował to w Asuanie w 1999 roku. Miedzianą piłą i 
 
 A twierdzenie, że powierzchnie są płaskie do dziesięciotysięcznych cala, pochodzi z filmów w sieci [s6]. Nie znaleźliśmy opublikowanego pomiaru tego, który ktokolwiek może sprawdzić.
 
-## Czy dodatkowy bilet jest wart ceny?
+## Czy warto tam iść?
 
 Myślimy, że tak. Nigdzie w Egipcie nie ma czegoś jak ten tunel.
 
-- **Cena:** EGP 340 dla zagranicznego dorosłego i 170 dla studenta, ponad wstęp do Sakkary za EGP 600 albo 300 dla studenta [s7].
-- **Sprawdź bilet all-inclusive:** kosztuje EGP 1 400, a jego strona nie wspomina Serapeum. Zapytaj przy kasie, zanim zapłacisz.
+- **Cena:** bez osobnego biletu; Serapeum jest w bilecie na teren Sakkary, EGP 600 dla dorosłego cudzoziemca albo 300 dla studenta [s7].
+- **Bilet all-inclusive:** kosztuje EGP 1 400, ale nie potrzebujesz go do Serapeum.
 - **Gdzie:** na północny zachód od Piramidy Schodkowej, trochę z boku od niej [s8].
 - **Szukaj:** pokrywy, która siedzi lekko przesunięta na jednej trumnie. Przez szczelinę widać, jak gruba jest ściana.
 
-Co zobaczyć przed nim i po nim, jak dojechać tam z Kairu i które otwarte grobowce są najpiękniejsze — wszystko w naszym **przewodniku po zwiedzaniu Sakkary**. A o księciu, który pracował tu, zanim wycięto te wielkie tunele, przeczytaj naszą historię o sarkofagach Chaemwaseta.
+Co zobaczyć przed nim i po nim, jak dojechać tam z Kairu i które otwarte grobowce są najpiękniejsze — wszystko w naszym [[articles/saqqara-guide|przewodniku po zwiedzaniu Sakkary]]. A o księciu, który pracował tu, zanim wycięto te wielkie tunele, przeczytaj [[news/saqqara-khaemwaset-sarcophagi|naszą historię o sarkofagach Chaemwaseta]].

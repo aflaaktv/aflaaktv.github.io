@@ -1,8 +1,8 @@
-# 6b590f35ca
+# 451be53392
 T Visiter la Vallée des Rois : billets, et quelles tombes choisir
 D Le billet de la Vallée des Rois coûte EGP 750 et ne couvre que certaines tombes. Lesquelles choisir, si celle de Toutânkhamon vaut son prix, et quand arriver.
 S Ouvre à 6 h ; adulte étranger EGP 750.
-S Le billet couvre trois tombes ouvertes, disent les guides ; les suppléments coûtent plus.
+S Le billet standard couvre un nombre limité de tombes ; les suppléments se paient à leurs prix.
 S Venez à l'ouverture, avant les cars de 10 h.
 ===
 La Vallée des Rois à Louxor ouvre à 6 h du matin, et un adulte étranger paie EGP 750 [s1]. Le billet ne couvre pas toutes les tombes ; ce que vous choisissez avant d'arriver fait la visite. Prévoyez deux à trois heures.
@@ -22,10 +22,11 @@ Presque toutes furent pillées. Seule celle de Toutânkhamon fut trouvée presqu
 - **Tombe de Toutânkhamon, en plus** — Adulte étranger : EGP 700 · Étudiant étranger : 350
 - **Tombe de Séthi Ier, en plus** — Adulte étranger : EGP 2 000 · Étudiant étranger : 2 000
 - **Tombe d'Aÿ, en plus, dans la Vallée de l'Ouest** — Adulte étranger : EGP 200 · Étudiant étranger : 100
+- **Luxor Pass :** $130 pour le pass standard et $250 pour le pass premium. Il ne se vend qu'au guichet.
 
 Les prix viennent du site officiel de réservation et des pages du ministère [s1] [s3] [s5], lus le 30 décembre 2026.
 
-- **Combien de tombes couvre le billet ?** Trois, choisies parmi celles ouvertes ce jour-là, selon des guides mis à jour en novembre 2026 [s12] [s13]. Le site du ministère ne donne aucun nombre ; demandez au guichet.
+- **Combien de tombes couvre le billet ?** Le billet standard couvre un nombre limité des tombes ouvertes ce jour-là, et les tombes supplémentaires se paient à leurs prix. Demandez au guichet quelles tombes sont ouvertes.
 - **Les tombes ouvertes changent :** la liste affichée à l'entrée a le dernier mot [s13].
 - **Visiteurs arabes :** ils paient le prix étranger depuis le 1er janvier 2026 [s17].
 - **Enfants de moins de six ans :** gratuit. Étudiants jusqu'à 24 ans, avec une carte valide [s2].
@@ -75,11 +76,11 @@ La vallée est sur la rive ouest de Louxor, et la plupart des hôtels sur la riv
 
 Les prix de voiture viennent d'un guide mis à jour en novembre 2026 ; convenez du vôtre avant de monter.
 
-Une voiturette électrique vous mène du centre des visiteurs aux tombes, pour EGP 25 dans la liste du ministère pour les étrangers [s4]. À pied, environ 500 mètres en montée, sans ombre [s15].
+Une voiturette électrique vous mène du centre des visiteurs aux tombes, pour EGP 25 pour les étrangers et EGP 10 pour les Égyptiens dans la liste du ministère [s4]. À pied, environ 500 mètres en montée, sans ombre [s15].
 
 ## Combien de temps, et quand
 
-- **Trois tombes et un supplément :** deux à trois heures [s12].
+- **Le billet standard et un supplément :** deux à trois heures [s12].
 - **Avec le temple d'Hatchepsout :** une demi-journée.
 - **Meilleure heure :** à l'ouverture, 6 h, ou à 8 h au plus tard [s12].
 

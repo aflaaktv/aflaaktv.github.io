@@ -1,4 +1,4 @@
-# b75aee7933
+# f0ad58578f
 T La lumière de Dendérah est-elle une ampoule, et où pouvez-vous la voir ?
 D Le texte à côté du relief donne sa matière et sa taille : or, une coudée de haut. D'où est venue l'idée de l'ampoule et comment la voir sans entrer dans la crypte.
 S Le relief montre un serpent d'or qui monte d'un lotus, une coudée de haut.
@@ -60,4 +60,4 @@ Et ne partez pas avant de voir le plafond bleu peint de la grande salle, dont le
 
 ## Comment y arriver ?
 
-Dendérah est à 60 à 70 kilomètres au nord de Louxor, une heure à une heure et demie de route. Prévoyez environ deux heures dedans [s8]. La route, les visites et le meilleur moment de la journée sont dans notre **guide de visite de Dendérah**.
+Dendérah est à 60 à 70 kilomètres au nord de Louxor, une heure à une heure et demie de route. Prévoyez environ deux heures dedans [s8]. La route, les visites et le meilleur moment de la journée sont dans notre [[articles/dendera-temple|guide de visite de Dendérah]].

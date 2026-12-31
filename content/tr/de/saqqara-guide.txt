@@ -1,8 +1,8 @@
-# 8f045965f5
+# c189c0ffab
 T Sakkara besuchen: Tickets, Zeiten und Sehenswertes
 D Sakkara kostet EGP 600, die Gesamtkarte EGP 1.400. Welche Karte du wählst, was in der Djoser-Pyramide und im Serapeum zu sehen ist und wie du von Kairo hinkommst.
 S Öffnet um 8 Uhr, letzter Einlass um 16 Uhr; Geländekarte EGP 600.
-S Gesamtkarte EGP 1.400; das Serapeum ist vielleicht nicht dabei — frage nach.
+S Gesamtkarte EGP 1.400; das Serapeum ist in der Geländekarte enthalten.
 S Nimm dir drei Stunden, am Morgen.
 ===
 Sakkara öffnet um 8 Uhr morgens, letzter Einlass ist um 16 Uhr [s2], und ein ausländischer Erwachsener zahlt EGP 600 für das Gelände [s1]. Hier steht die älteste Pyramide Ägyptens und eine, deren Innenwände mit Schrift bedeckt sind. Nimm dir mindestens drei Stunden.
@@ -24,7 +24,7 @@ Sakkara war nie nur Pyramiden. Hier wurden Wesire und Generäle begraben, und au
 - **Die Unas-Pyramide:** Von außen sieht sie aus wie ein Steinhaufen. Entscheidend ist das Innere, wo die Texte die Wände bedecken [s7].
 - **Die Teti-Pyramide:** Heute gleicht sie einem natürlichen Hügel, doch die Gänge darunter sind unversehrt, und goldene Sterne auf Blau bedecken die Decke der Grabkammer [s8].
 - **Das Grab des Mereruka, Zusatzkarte:** Wesir und Schwiegersohn des Königs Teti. Es hat 30 Räume mit Szenen von Fischfang, Vogelfang und Nilpferdjagd und eine lebensgroße Statue, die aus einer Tür tritt [s9].
-- **Das Serapeum, Zusatzkarte:** die Galerien der Apis-Stiere. Vierundzwanzig steinerne Sarkophage sind geblieben, die meisten wiegen ohne Deckel rund 40 Tonnen [s14].
+- **Das Serapeum:** die Galerien der Apis-Stiere. Vierundzwanzig steinerne Sarkophage sind geblieben, die meisten wiegen ohne Deckel rund 40 Tonnen [s14].
 - **Die Gräber des Neuen Reiches, Zusatzkarte:** Das bekannteste gehört Haremhab, Tutanchamuns oberstem General, bevor er selbst König wurde [s10].
 
 ## Tickets
@@ -33,7 +33,7 @@ Sakkara war nie nur Pyramiden. Hier wurden Wesire und Generäle begraben, und au
 - **Gesamtkarte** — Ausländische Erwachsene: EGP 1.400 · Ausländische Studierende: 700
 - **In der Djoser-Pyramide, extra** — Ausländische Erwachsene: EGP 280 · Ausländische Studierende: 140
 - **Das Südgrab, extra** — Ausländische Erwachsene: EGP 300 · Ausländische Studierende: 150
-- **Das Serapeum, extra** — Ausländische Erwachsene: EGP 340 · Ausländische Studierende: 170
+- **Das Serapeum** — in der Geländekarte von Sakkara enthalten; es hat keinen eigenen Preis
 - **Gräber der Noblen und des Neuen Reiches, extra** — Ausländische Erwachsene: EGP 400 · Ausländische Studierende: 200
 - **Das Grab des Mereruka, extra** — Ausländische Erwachsene: EGP 200 · Ausländische Studierende: 100
 
@@ -47,9 +47,9 @@ Die Preise stammen von der Sakkara-Seite des Ministeriums und sind auf der offiz
 
 ## Welche Karte solltest du kaufen?
 
-- **Bei wenig Zeit:** das Gelände, das Innere der Djoser-Pyramide und das Serapeum, zusammen EGP 1.220.
+- **Bei wenig Zeit:** das Gelände mit dem Serapeum und das Innere der Djoser-Pyramide, zusammen EGP 880.
 - **Für die reliefierten Gräber:** nimm die Gesamtkarte. Einzeln mit der Geländekarte kosten Djoser-Pyramide, Südgrab, Mereruka und die Gräber der Noblen und des Neuen Reiches EGP 1.780.
-- **Achte auf das Serapeum:** Weder die Seite des Ministeriums noch seine Preisliste nennt es unter dem, was die Gesamtkarte abdeckt [s1] [s4]. Frage vor dem Kauf.
+- **Das Serapeum:** Es hat keine eigene Karte. Es ist in der Geländekarte von Sakkara enthalten, du brauchst die Gesamtkarte dafür nicht.
 
 ## Öffnungszeiten
 
@@ -75,7 +75,7 @@ Der Boden ist Sand und Kies, und manche Gräber haben steile Stufen [s16]. Der G
 
 ## Häufige Fehler
 
-- **Nur die Geländekarte kaufen und dann vom Rest erfahren:** Das Innere der Djoser-Pyramide, das Serapeum und Mereruka brauchen andere Karten. Entscheide dich vor dem Schalter.
+- **Nur die Geländekarte kaufen und dann vom Rest erfahren:** Das Innere der Djoser-Pyramide und Mereruka brauchen andere Karten. Entscheide dich vor dem Schalter.
 - **Nur die Stufenpyramide sehen:** Die feinsten Reliefs sind in den Gräbern, nicht in der Pyramide.
 - **Nach 14 Uhr ankommen:** Du wirst nicht mehr als zwei Orte sehen.
 - **Auf Bargeld zählen:** Die Ticketautomaten in Sakkara nehmen Bankkarten [s17]. Bring eine Karte und kleine Scheine für alles andere.

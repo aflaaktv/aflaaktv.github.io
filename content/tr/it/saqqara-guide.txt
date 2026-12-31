@@ -1,8 +1,8 @@
-# 8f045965f5
+# c189c0ffab
 T Visitare Saqqara: biglietti, orari e cosa vedere
 D Saqqara costa EGP 600, il biglietto completo EGP 1.400. Quale biglietto scegliere, che cosa c'è dentro la piramide di Djoser e il Serapeo, e come arrivare dal Cairo.
 S Apre alle 8, ultimo ingresso alle 16; biglietto dell'area EGP 600.
-S Biglietto completo EGP 1.400; il Serapeo potrebbe non esserci — chiedete.
+S Biglietto completo EGP 1.400; il Serapeo è incluso nel biglietto dell'area.
 S Dedicatele tre ore, al mattino.
 ===
 Saqqara apre alle 8 del mattino, l'ultimo ingresso è alle 16 [s2], e un adulto straniero paga EGP 600 per l'area [s1]. Qui si trova la piramide più antica d'Egitto, e una le cui pareti interne sono coperte di scrittura. Dedicatele almeno tre ore.
@@ -24,7 +24,7 @@ Saqqara non fu mai solo piramidi. Qui furono sepolti visir e generali, e anche i
 - **La piramide di Unis:** da fuori sembra un mucchio di pietre. Ciò che conta è dentro, dove i testi coprono le pareti [s7].
 - **La piramide di Teti:** oggi sembra una collina naturale, ma i passaggi sotto sono intatti, e stelle dorate su blu coprono il soffitto della camera funeraria [s8].
 - **La tomba di Mereruka, biglietto extra:** visir e genero del re Teti. Ha 30 stanze, scene di pesca, caccia agli uccelli e agli ippopotami, e una statua a grandezza naturale che esce da una porta [s9].
-- **Il Serapeo, biglietto extra:** le gallerie dei tori Api. Restano ventiquattro sarcofagi di pietra, la maggior parte di circa 40 tonnellate senza il coperchio [s14].
+- **Il Serapeo:** le gallerie dei tori Api. Restano ventiquattro sarcofagi di pietra, la maggior parte di circa 40 tonnellate senza il coperchio [s14].
 - **Le tombe del Nuovo Regno, biglietto extra:** la più nota è di Horemheb, principale generale di Tutankhamon prima di diventare re lui stesso [s10].
 
 ## Biglietti
@@ -33,7 +33,7 @@ Saqqara non fu mai solo piramidi. Qui furono sepolti visir e generali, e anche i
 - **Biglietto completo** — Adulto straniero: EGP 1.400 · Studente straniero: 700
 - **Dentro la piramide di Djoser, extra** — Adulto straniero: EGP 280 · Studente straniero: 140
 - **La Tomba Sud, extra** — Adulto straniero: EGP 300 · Studente straniero: 150
-- **Il Serapeo, extra** — Adulto straniero: EGP 340 · Studente straniero: 170
+- **Il Serapeo** — incluso nel biglietto dell'area di Saqqara; non ha un prezzo separato
 - **Tombe dei nobili e del Nuovo Regno, extra** — Adulto straniero: EGP 400 · Studente straniero: 200
 - **La tomba di Mereruka, extra** — Adulto straniero: EGP 200 · Studente straniero: 100
 
@@ -47,9 +47,9 @@ I prezzi vengono dalla pagina Saqqara del ministero e sono gli stessi sul sito u
 
 ## Quale biglietto comprare?
 
-- **Se avete poco tempo:** l'area, l'interno della piramide di Djoser e il Serapeo, EGP 1.220 in totale.
+- **Se avete poco tempo:** l'area con il Serapeo e l'interno della piramide di Djoser, EGP 880 in totale.
 - **Se volete le tombe scolpite:** prendete il biglietto completo. Comprati uno a uno con il biglietto dell'area, piramide di Djoser, Tomba Sud, Mereruka e tombe dei nobili e del Nuovo Regno fanno EGP 1.780.
-- **Attenzione al Serapeo:** né la pagina del ministero né il suo listino lo nominano tra ciò che copre il biglietto completo [s1] [s4]. Chiedete prima di comprare.
+- **Il Serapeo:** non ha un biglietto separato. È incluso nel biglietto dell'area di Saqqara, quindi non vi serve il biglietto completo per lui.
 
 ## Orari
 
@@ -75,7 +75,7 @@ Il suolo è sabbia e ghiaia, e alcune tombe hanno gradini ripidi [s16]. Il passa
 
 ## Errori comuni
 
-- **Comprare solo il biglietto dell'area e scoprire poi il resto:** l'interno della piramide di Djoser, il Serapeo e Mereruka richiedono altri biglietti. Decidete prima della biglietteria.
+- **Comprare solo il biglietto dell'area e scoprire poi il resto:** l'interno della piramide di Djoser e Mereruka richiedono altri biglietti. Decidete prima della biglietteria.
 - **Vedere solo la piramide a gradoni:** i rilievi più fini sono nelle tombe, non nella piramide.
 - **Arrivare dopo le 14:** non vedrete più di due luoghi.
 - **Contare sui contanti:** le macchine dei biglietti a Saqqara accettano carte bancarie [s17]. Portate una carta e banconote piccole per il resto.

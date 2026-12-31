@@ -1,4 +1,4 @@
-# 9b35b0a6bb
+# fa37fca500
 T Zwiedzanie Karnaku i świątyni w Luksorze: bilety, godziny i kolejność
 D Karnak kosztuje EGP 600, a świątynia w Luksorze EGP 500. Kiedy iść, co zobaczyć w kolejności spaceru i czy można przejść Aleję Sfinksów.
 S Karnak EGP 600, świątynia w Luksorze EGP 500; obie otwierają się o 6.
@@ -19,6 +19,7 @@ Król Amenhotep III zbudował rdzeń świątyni w Luksorze. Ramzes II dodał pó
 
 - **Karnak** — Dorosły cudzoziemiec: EGP 600 · Student cudzoziemiec: 300
 - **Świątynia w Luksorze** — Dorosły cudzoziemiec: EGP 500 · Student cudzoziemiec: 250
+- **Luxor Pass:** $130 za pass standardowy i $250 za premium. Sprzedawany jest tylko w kasie biletowej.
 - **Świątynia Mut, na południe od Karnaku, osobny bilet** — Dorosły cudzoziemiec: EGP 200 · Student cudzoziemiec: 100
 
 Ceny pochodzą z oficjalnej strony rezerwacji i listy ministerstwa [s1] [s2] [s3] [s4], przeczytane 30 grudnia 2026.

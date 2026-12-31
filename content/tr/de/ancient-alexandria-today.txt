@@ -1,4 +1,4 @@
-# 6b43bca60a
+# 39b237c84e
 T Was ist vom alten Alexandria übrig: der Leuchtturm, die Bibliothek und Kleopatras Palast?
 D Wo die Steine des Leuchtturms sind, ob Kleopatras Palast gefunden wurde, warum von der Bibliothek nichts übrig ist und vier Orte an einem Tag.
 S Mehr als 3.000 Stücke des Leuchtturms liegen unter dem Meer bei der Festung Qaitbay.
@@ -64,4 +64,4 @@ Die Preise sind für einen ausländischen Erwachsenen, und Studenten zahlen die 
 - 3. **Das Griechisch-Römische Museum:** EGP 400 [s10], wenn du den Gesichtern der Menschen begegnen willst, die hier lebten.
 - 4. **Festung Qaitbay vor Sonnenuntergang:** EGP 200, letzter Einlass um 5 Uhr nachmittags im Winter und 7 Uhr abends im Sommer [s11].
 
-Das kommt auf EGP 1.000. Wie du von Kairo dorthin kommst, ob ein Tag genügt und wo du Fisch essen kannst, steht in unserem **Führer für einen Besuch in Alexandria**.
+Das kommt auf EGP 1.000. Wie du von Kairo dorthin kommst, ob ein Tag genügt und wo du Fisch essen kannst, steht in unserem [[articles/alexandria-guide|Führer für einen Besuch in Alexandria]].

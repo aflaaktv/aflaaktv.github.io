@@ -1,4 +1,4 @@
-# 9c72a2813e
+# 1ed59f3f83
 T Vaut-il la peine d'entrer dans la Grande Pyramide ?
 D Entrer coûte EGP 1 500 en plus de l'entrée du site. Ce que vous voyez, avec les mesures, et quand Khéphren ou la Pyramide rouge est le meilleur choix.
 S Entrer dans la pyramide de Khéops coûte EGP 1 500 en plus du billet du site de EGP 700.
@@ -25,9 +25,9 @@ Ces mesures viennent du relevé de Flinders Petrie de 1883, que nous avons conve
 
 - 1. **Le Couloir ascendant :** environ 39 mètres de long, seulement environ 1,20 mètre de haut et environ un mètre de large. Vous le montez courbé, sur une pente de 26 degrés. C'est la partie la plus dure.
 - 2. **La Grande Galerie :** le plafond s'ouvre soudain. Elle fait environ 48 mètres de long et 8,74 mètres de haut [s6]. C'est là que la plupart des gens s'arrêtent et lèvent la tête.
-- 3. **La Chambre du Roi :** environ 10,5 sur 5,2 mètres et environ 5,8 mètres de haut. Ses murs sont en granit rouge venu d'Assouan et elle contient un sarcophage vide [s5] [s6].
+- 3. **La Chambre du Roi :** environ 10,5 sur 5,2 mètres et environ 5,8 mètres de haut. Ses murs sont en granit rouge venu d'Assouan et elle contient un sarcophage vide [s5] [s6] [s13].
 
-Au-dessus de la galerie se trouve un grand vide que personne ne peut atteindre. L'imagerie par rayons cosmiques l'a révélé en 2017 et son but est inconnu. Nous racontons cette histoire dans Les pièces cachées de la pyramide.
+Au-dessus de la galerie se trouve un grand vide que personne ne peut atteindre. L'imagerie par rayons cosmiques l'a révélé en 2017 et son but est inconnu. Nous racontons cette histoire dans [[films/hidden-rooms|Les pièces cachées de la pyramide]].
 
 **Ce que vous ne verrez probablement pas :** la Chambre de la Reine et la chambre souterraine. Des visiteurs rapportent que les deux sont fermées avec le billet ordinaire [s7].
 
@@ -59,4 +59,4 @@ Les billets pour la Grande Pyramide sont limités. Les guides de voyage répète
 
 ## Comment organiser la journée
 
-Entrez dedans tôt le matin, puis descendez vers le Sphinx et gardez le Grand Musée égyptien pour l'après-midi. L'ordre complet, avec portes, prix et visites, est dans notre **guide de visite des pyramides de Guizeh**. Pour la façon dont les pierres ont été levées au départ, lisez Comment les pyramides ont-elles vraiment été construites ?
+Entrez dedans tôt le matin, puis descendez vers le Sphinx et gardez le Grand Musée égyptien pour l'après-midi. L'ordre complet, avec portes, prix et visites, est dans notre [[articles/giza-guide|guide de visite des pyramides de Guizeh]]. Pour la façon dont les pierres ont été levées au départ, lisez [[films/pyramids|Comment les pyramides ont-elles vraiment été construites ?]]

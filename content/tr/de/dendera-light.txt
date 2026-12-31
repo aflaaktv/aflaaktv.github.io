@@ -1,4 +1,4 @@
-# b75aee7933
+# f0ad58578f
 T Ist das Dendera-Licht eine Glühbirne, und wo kannst du es sehen?
 D Der Text neben dem Relief gibt sein Material und seine Größe: Gold, eine Elle hoch. Woher die Birnenidee kam und wie du es siehst, ohne in die Krypta zu gehen.
 S Das Relief zeigt eine goldene Schlange, die aus einem Lotus steigt, eine Elle hoch.
@@ -60,4 +60,4 @@ Und geh nicht, bevor du die bemalte blaue Decke der großen Halle siehst, deren 
 
 ## Wie kommst du dorthin?
 
-Dendera ist 60 bis 70 Kilometer nördlich von Luxor, eine Stunde bis anderthalb Stunden auf der Straße. Rechne etwa zwei Stunden drinnen [s8]. Die Straße, die Führungen und die beste Tageszeit stehen alle in unserem **Führer für einen Besuch in Dendera**.
+Dendera ist 60 bis 70 Kilometer nördlich von Luxor, eine Stunde bis anderthalb Stunden auf der Straße. Rechne etwa zwei Stunden drinnen [s8]. Die Straße, die Führungen und die beste Tageszeit stehen alle in unserem [[articles/dendera-temple|Führer für einen Besuch in Dendera]].

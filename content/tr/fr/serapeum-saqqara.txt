@@ -1,9 +1,9 @@
-# 9e75811707
+# 2a07191dbb
 T À quoi servaient les caisses géantes du Sérapéum de Saqqarah ?
-D Des cercueils pour des taureaux sacrés, pas des caisses mystérieuses. Ce que disent les inscriptions, le poids mesuré, comment on les a déplacées et si le billet supplémentaire vaut la peine.
+D Des cercueils pour des taureaux sacrés, pas des caisses mystérieuses. Ce que disent les inscriptions, le poids mesuré, comment on les a déplacées et si le détour vaut la peine.
 S 24 sarcophages pour les taureaux Apis ; quatre d'entre eux portent des inscriptions.
 S Environ 62 tonnes selon le calcul de Linant de Bellefonds ; Mariette arrondit à 65.
-S Le billet supplémentaire est de EGP 340 en plus de l'entrée de Saqqarah.
+S Pas de billet séparé : il est inclus dans le billet du site de Saqqarah.
 K Certain : c'est le lieu de sépulture des taureaux Apis. Quatre cercueils inscrits, des stèles funéraires datées et des sépultures trouvées intactes le disent.
 K Probable : la méthode pour descendre les cercueils avec du sable. Les découvertes de Mariette et son propre essai la soutiennent.
 U Discuté : à qui est le cercueil aux espaces de nom vides. Il peut appartenir au temps de Ptolémée XII ou de Cléopâtre.
@@ -22,7 +22,7 @@ Les prêtres choisissaient un taureau avec des marques particulières sur le pel
 Beaucoup de vidéos en ligne laissent cette question ouverte. Elles disent que les caisses ont été trouvées vides et sans écriture. La moitié est vraie : 20 des 24 n'ont pas d'inscription. Mais les quatre autres parlent [s1].
 
 - **Roi Amasis, granit rouge** — Date approximative : environ 550 av. J.-C. ; Ce qu'il nous dit : le texte se vante qu'aucun roi n'en avait jamais fait un en pierre si coûteuse
-- **Cambyse, roi de Perse, granit gris** — Date approximative : environ 530 av. J.-C. ; Ce qu'il nous dit : un don d'un roi étranger qui gouvernait l'Égypte
+- **Cambyse, roi de Perse, granit gris** — Date approximative : environ 525 av. J.-C. ; Ce qu'il nous dit : un don d'un roi étranger qui gouvernait l'Égypte
 - **Roi Khabash** — Date approximative : environ 336 av. J.-C. ; Ce qu'il nous dit : un court texte sur le couvercle donne la deuxième année de son règne
 - **Un tardif ptolémaïque** — Date approximative : probablement premier siècle av. J.-C. ; Ce qu'il nous dit : les espaces pour le nom du roi ont été laissés vides
 
@@ -55,13 +55,13 @@ Le chercheur Denys Stocks l'a testé à Assouan en 1999. Avec une scie de cuivre
 
 Quant à l'affirmation que les surfaces sont planes à des dix-millièmes de pouce près, elle vient de vidéos en ligne [s6]. Nous n'avons trouvé aucune mesure publiée que quiconque puisse vérifier.
 
-## Le billet supplémentaire vaut-il la peine ?
+## Le détour vaut-il la peine ?
 
 Nous pensons que oui. Aucun autre lieu en Égypte n'est comme ce tunnel.
 
-- **Prix :** EGP 340 pour un adulte étranger et 170 pour un étudiant, en plus de l'entrée de Saqqarah à EGP 600, ou 300 pour un étudiant [s7].
-- **Vérifiez le billet tout inclus :** il coûte EGP 1 400 et sa page ne mentionne pas le Sérapéum. Demandez au guichet avant de payer.
+- **Prix :** pas de billet séparé ; le Sérapéum est inclus dans le billet du site de Saqqarah, EGP 600 pour un adulte étranger ou 300 pour un étudiant [s7].
+- **Le billet tout inclus :** il coûte EGP 1 400, mais vous n'en avez pas besoin pour le Sérapéum.
 - **Où :** au nord-ouest de la Pyramide à degrés, un peu à l'écart d'elle [s8].
 - **Cherchez :** le couvercle qui est légèrement déplacé sur un cercueil. Par la fente, vous pouvez voir l'épaisseur de la paroi.
 
-Ce qu'il faut voir avant et après, comment y arriver depuis Le Caire et quelles tombes ouvertes sont les plus belles sont dans notre **guide de visite de Saqqarah**. Pour le prince qui a travaillé ici avant que ces grands tunnels soient taillés, lisez notre histoire sur les sarcophages de Khâemouaset.
+Ce qu'il faut voir avant et après, comment y arriver depuis Le Caire et quelles tombes ouvertes sont les plus belles sont dans notre [[articles/saqqara-guide|guide de visite de Saqqarah]]. Pour le prince qui a travaillé ici avant que ces grands tunnels soient taillés, lisez [[news/saqqara-khaemwaset-sarcophagi|notre histoire sur les sarcophages de Khâemouaset]].

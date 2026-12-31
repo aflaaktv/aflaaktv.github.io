@@ -1,4 +1,4 @@
-# f99c1087a8
+# 2a635f98f7
 T Quand le soleil éclaire-t-il Abou Simbel, et faut-il y aller le 22 ?
 D La prochaine date est le 22 février 2027 et coûte EGP 1 272. Pourquoi la lumière peut aussi venir les jours voisins, et si c'est vraiment l'anniversaire du roi.
 S Prochaine date : lundi 22 février 2027. Billet EGP 1 272.
@@ -58,4 +58,4 @@ Les sources ne sont pas d'accord. La presse égyptienne l'écrit [s9], tandis qu
 
 ## Comment organiser le voyage
 
-La route depuis Assouan, où dormir, quand les bus se raréfient et ce qu'il faut voir dans le temple plus petit de Néfertari sont dans notre **guide de visite d'Abou Simbel**.
+La route depuis Assouan, où dormir, quand les bus se raréfient et ce qu'il faut voir dans le temple plus petit de Néfertari sont dans notre [[articles/abu-simbel|guide de visite d'Abou Simbel]].

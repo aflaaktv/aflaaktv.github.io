@@ -1,4 +1,4 @@
-# 6b43bca60a
+# 39b237c84e
 T ¿Qué queda de la antigua Alejandría: el Faro, la Biblioteca y el palacio de Cleopatra?
 D Dónde están las piedras del Faro, si se encontró el palacio de Cleopatra, por qué no queda nada de la Biblioteca y cuatro lugares en un día.
 S Más de 3.000 piezas del Faro yacen bajo el mar junto a la fortaleza de Qaitbay.
@@ -64,4 +64,4 @@ Los precios son para un adulto extranjero y los estudiantes pagan la mitad. Los 
 - 3. **El Museo Grecorromano:** EGP 400 [s10], si quiere encontrarse con los rostros de la gente que vivía aquí.
 - 4. **Fortaleza de Qaitbay antes del atardecer:** EGP 200, último acceso a las 5 de la tarde en invierno y a las 7 de la noche en verano [s11].
 
-Suma EGP 1.000. Cómo llegar desde El Cairo, si un día basta y dónde comer pescado están en nuestra **guía para visitar Alejandría**.
+Suma EGP 1.000. Cómo llegar desde El Cairo, si un día basta y dónde comer pescado están en nuestra [[articles/alexandria-guide|guía para visitar Alejandría]].

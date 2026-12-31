@@ -1,4 +1,4 @@
-# 2c6de2dfd9
+# fc17354cf5
 T Zwiedzanie Aleksandrii: Cytadela Kajtbaja, katakumby Kom el-Szukafa i najlepsza kolejność na jeden dzień
 D Starożytne miejsca Aleksandrii kosztują po EGP 200. Najlepsza kolejność na jeden dzień, godziny i pociąg z Kairu.
 S EGP 200 za każde starożytne miejsce.
@@ -26,7 +26,7 @@ Ceny i godziny pochodzą z oficjalnej strony rezerwacji [s1] [s2] [s3] [s4] [s5]
 
 - **Latem:** ostatnie wejście do cytadeli o 19. Inne godziny się nie zmieniają [s1].
 - **W Ramadanie:** ostatnie wejście o 15 w cytadeli, katakumbach, Kolumnie Pompejusza, teatrze i Muzeum Narodowym [s1] [s2] [s3] [s4] [s6].
-- **Nowa Biblioteka Aleksandryjska:** EGP 150 dla dorosłego cudzoziemca, zamknięta w piątki [s9] [s10]. Jest nowoczesnym budynkiem, otwartym w 2002 roku [s8].
+- **Nowa Biblioteka Aleksandryjska:** EGP 150 dla dorosłego cudzoziemca, EGP 300 bilet łączony, zamknięta w piątki [s9] [s10]. Jest nowoczesnym budynkiem, otwartym w 2002 roku [s8].
 - **Goście arabscy:** płacą cenę cudzoziemską w starożytnych miejscach od 1 stycznia 2026 [s15].
 - **Dzieci poniżej sześciu lat:** za darmo. Studenci do 24 lat, z ważną legitymacją [s1].
 - **Płatność:** kartą przy wejściu, gotówką na taksówki [s9].

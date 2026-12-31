@@ -1,4 +1,4 @@
-# f99c1087a8
+# 2a635f98f7
 T ¿Cuándo ilumina el sol Abu Simbel y debe ir el día 22?
 D La próxima fecha es el 22 de febrero de 2027 y cuesta EGP 1.272. Por qué la luz también puede llegar los días cercanos y si de verdad es el cumpleaños del rey.
 S Próxima fecha: lunes 22 de febrero de 2027. Entrada EGP 1.272.
@@ -58,4 +58,4 @@ Las fuentes no concuerdan. La prensa egipcia lo escribe [s9], mientras Shaltout 
 
 ## Cómo organizar el viaje
 
-La carretera desde Asuán, dónde dormir, cuándo escasean los autobuses y qué ver en el templo menor de Nefertari están en nuestra **guía para visitar Abu Simbel**.
+La carretera desde Asuán, dónde dormir, cuándo escasean los autobuses y qué ver en el templo menor de Nefertari están en nuestra [[articles/abu-simbel|guía para visitar Abu Simbel]].

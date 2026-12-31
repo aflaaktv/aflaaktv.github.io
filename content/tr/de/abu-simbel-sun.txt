@@ -1,4 +1,4 @@
-# f99c1087a8
+# 2a635f98f7
 T Wann beleuchtet die Sonne Abu Simbel, und musst du am 22. hingehen?
 D Der nächste Termin ist der 22. Februar 2027 und kostet EGP 1.272. Warum das Licht auch an nahen Tagen kommen kann und ob es wirklich der Geburtstag des Königs ist.
 S Nächster Termin: Montag, 22. Februar 2027. Eintrittskarte EGP 1.272.
@@ -58,4 +58,4 @@ Die Quellen sind sich nicht einig. Die ägyptische Presse schreibt es [s9], wäh
 
 ## Wie du die Reise planst
 
-Die Straße von Assuan, wo du schläfst, wann die Busse dünner werden und was du im kleineren Tempel der Nofretete sehen kannst, steht alles in unserem **Führer für einen Besuch in Abu Simbel**.
+Die Straße von Assuan, wo du schläfst, wann die Busse dünner werden und was du im kleineren Tempel der Nofretete sehen kannst, steht alles in unserem [[articles/abu-simbel|Führer für einen Besuch in Abu Simbel]].

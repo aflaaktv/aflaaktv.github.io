@@ -22,7 +22,7 @@ import { art as artWords } from '../../../data/art.js';
 import { picOf, figsOf, credit, caption, licence } from '../../../data/pictures.js';
 export const getStaticPaths = () => articles.flatMap((n) => langPaths(tongues(n)).map((p) => ({ params: { ...p.params, slug: n.slug }, props: { ...p.props, slug: n.slug } })));
 const { lang, slug } = Astro.props;
-const n = articles.find((x) => x.slug === slug), u = ui[lang], a = n[lang], path = `articles/${slug}/`, art = render(a.body, n.sources);
+const n = articles.find((x) => x.slug === slug), u = ui[lang], a = n[lang], path = `articles/${slug}/`, art = render(a.body, n.sources, lang);
 const A = artWords(lang), T = [A.inShort, A.on, A.eds + ' ' + A.wrong, A.pic];
 const pic = picOf(n), pc = credit(pic), figs = figsOf(n), url = abs(lang, path);
 const ld = [{ '@type': 'Article', headline: a.title.slice(0, 110), description: a.dek, image: [`${site}/photo/${pic}-1500.webp`], datePublished: n.date, dateModified: n.updated ?? n.date, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: url, inLanguage: lang, articleSection: topicName(lang, n.topic), wordCount: art.words, citation: Object.values(n.sources).map((s) => s[2] ?? s[1]) }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [u.articles, 'articles/'], [a.title, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) }];

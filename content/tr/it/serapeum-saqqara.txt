@@ -1,9 +1,9 @@
-# 9e75811707
+# 2a07191dbb
 T A che cosa servivano le casse giganti del Serapeo di Saqqara?
-D Bare per tori sacri, non casse misteriose. Che cosa dicono le iscrizioni, il peso misurato, come furono spostate e se il biglietto extra vale la pena.
+D Bare per tori sacri, non casse misteriose. Che cosa dicono le iscrizioni, il peso misurato, come furono spostate e se vale la pena la camminata.
 S 24 sarcofagi per i tori Api; quattro di loro portano iscrizioni.
 S Circa 62 tonnellate secondo il calcolo di Linant de Bellefonds; Mariette arrotonda a 65.
-S Il biglietto extra è EGP 340 in più rispetto all'ingresso a Saqqara.
+S Nessun biglietto separato: è incluso nel biglietto dell'area di Saqqara.
 K Certo: questo è il luogo di sepoltura dei tori Api. Quattro bare iscritte, stele funerarie datate e sepolture trovate intatte lo dicono.
 K Probabile: il metodo per abbassare le bare con la sabbia. Le scoperte di Mariette e la sua stessa prova lo sostengono.
 U Discusso: di chi è la bara con gli spazi del nome vuoti. Può appartenere al tempo di Tolomeo XII o di Cleopatra.
@@ -22,7 +22,7 @@ I sacerdoti sceglievano un toro con segni particolari sul mantello. Viveva con g
 Molti video in rete lasciano questa domanda aperta. Dicono che le casse furono trovate vuote e senza scrittura. Metà è vero: 20 delle 24 non hanno iscrizione. Ma le altre quattro parlano [s1].
 
 - **Re Amasi, granito rosso** — Data approssimativa: circa 550 a.C.; Che cosa ci dice: il testo si vanta che nessun re ne avesse mai fatta una in pietra così costosa
-- **Cambise, re di Persia, granito grigio** — Data approssimativa: circa 530 a.C.; Che cosa ci dice: un dono di un re straniero che governava l'Egitto
+- **Cambise, re di Persia, granito grigio** — Data approssimativa: circa 525 a.C.; Che cosa ci dice: un dono di un re straniero che governava l'Egitto
 - **Re Khabash** — Data approssimativa: circa 336 a.C.; Che cosa ci dice: un breve testo sul coperchio dà il secondo anno del suo regno
 - **Uno tardo tolemaico** — Data approssimativa: probabilmente primo secolo a.C.; Che cosa ci dice: gli spazi per il nome del re furono lasciati vuoti
 
@@ -55,13 +55,13 @@ Il ricercatore Denys Stocks lo provò ad Assuan nel 1999. Con una sega di rame e
 
 Quanto all'affermazione che le superfici siano piatte entro decimillesimi di pollice, viene da video in rete [s6]. Non abbiamo trovato una misura pubblicata che chiunque possa controllare.
 
-## Il biglietto extra vale la pena?
+## Vale la pena la camminata?
 
 Pensiamo di sì. Nessun altro luogo in Egitto è come questo tunnel.
 
-- **Prezzo:** EGP 340 per un adulto straniero e 170 per uno studente, in più rispetto all'ingresso a Saqqara di EGP 600, o 300 per uno studente [s7].
-- **Controlla il biglietto tutto incluso:** costa EGP 1.400 e la sua pagina non menziona il Serapeo. Chiedi allo sportello prima di pagare.
+- **Prezzo:** nessun biglietto separato; il Serapeo è incluso nel biglietto dell'area di Saqqara, EGP 600 per un adulto straniero o 300 per uno studente [s7].
+- **Il biglietto tutto incluso:** costa EGP 1.400, ma non vi serve per il Serapeo.
 - **Dove:** a nord-ovest della Piramide a Gradoni, un po' in disparte da essa [s8].
 - **Cerca:** il coperchio che sta leggermente fuori posto su una bara. Attraverso la fessura puoi vedere quanto è spessa la parete.
 
-Che cosa vedere prima e dopo, come arrivarci dal Cairo e quali tombe aperte sono le più belle sono tutti nella nostra **guida alla visita di Saqqara**. Per il principe che lavorò qui prima che questi grandi tunnel fossero tagliati, leggi la nostra storia sui sarcofagi di Khaemwaset.
+Che cosa vedere prima e dopo, come arrivarci dal Cairo e quali tombe aperte sono le più belle sono tutti nella nostra [[articles/saqqara-guide|guida alla visita di Saqqara]]. Per il principe che lavorò qui prima che questi grandi tunnel fossero tagliati, leggi [[news/saqqara-khaemwaset-sarcophagi|la nostra storia sui sarcofagi di Khaemwaset]].
