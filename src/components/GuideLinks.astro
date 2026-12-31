@@ -13,6 +13,21 @@ const words = {
   fr: ['Visiter les pyramides de Gizeh et le Sphinx : billets, horaires et à voir','Égypte : guide de ses sites antiques','Comment les pyramides ont-elles été construites ?','Y a-t-il des pièces cachées dans la Grande Pyramide ?','Qu’a écrit un ouvrier des pyramides dans son journal ?','Quel âge a le Sphinx ?','Qui a cassé le nez du Sphinx ?','Quelle est l’histoire de la stèle du Songe ?','Y a-t-il une bibliothèque sous le Sphinx ?'],
   es: ['Visitar las pirámides de Guiza y la Esfinge: entradas, horarios y qué ver','Egipto: guía de sus sitios antiguos','¿Cómo se construyeron las pirámides?','¿Hay cámaras ocultas en la Gran Pirámide?','¿Qué escribió un obrero de las pirámides en su diario?','¿Cuántos años tiene la Esfinge?','¿Quién rompió la nariz de la Esfinge?','¿Cuál es la historia de la estela del Sueño?','¿Hay una biblioteca bajo la Esfinge?'],
 };
+const guideWords = {
+  ar: ['زيارة سقارة: التذاكر والمواعيد وما تراه','زيارة المتحف المصري الكبير: التذاكر والمواعيد وما تراه','زيارة وادي الملوك: التذاكر وأي المقابر تختار','زيارة الكرنك ومعبد الأقصر','زيارة معبد فيلة في أسوان','زيارة أبو سمبل','زيارة الإسكندرية','زيارة معبد دندرة من الأقصر'],
+  en: ['Visiting Saqqara: tickets, hours and what to see','Visiting the Grand Egyptian Museum: tickets, hours and what to see','Visiting the Valley of the Kings: tickets, and which tombs to choose','Visiting Karnak and Luxor Temple','Visiting Philae Temple in Aswan','Visiting Abu Simbel','Visiting Alexandria','Visiting Dendera Temple from Luxor'],
+  de: ['Sakkara besuchen: Tickets, Zeiten und Sehenswertes','Das Große Ägyptische Museum besuchen: Tickets, Zeiten und Sehenswertes','Das Tal der Könige besuchen: Tickets und welche Gräber du wählst','Karnak und den Luxor-Tempel besuchen','Den Philae-Tempel in Assuan besuchen','Abu Simbel besuchen','Alexandria besuchen','Tempel von Dendera von Luxor besuchen'],
+  ru: ['Посещение Саккары: билеты, часы и что посмотреть','Посещение Большого Египетского музея: билеты, часы и что посмотреть','Посещение Долины царей: билеты и какие гробницы выбрать','Посещение Карнака и Луксорского храма','Посещение храма Филе в Асуане','Посещение Абу-Симбела','Посещение Александрии','Посещение храма Дендеры из Луксора'],
+  pl: ['Zwiedzanie Sakkary: bilety, godziny i co zobaczyć','Zwiedzanie Wielkiego Muzeum Egipskiego: bilety, godziny i co zobaczyć','Zwiedzanie Doliny Królów: bilety i które grobowce wybrać','Zwiedzanie Karnaku i świątyni w Luksorze','Zwiedzanie świątyni na File w Asuanie','Zwiedzanie Abu Simbel','Zwiedzanie Aleksandrii','Zwiedzanie Świątyni Dendery z Luksoru'],
+  it: ['Visitare Saqqara: biglietti, orari e cosa vedere','Visitare il Grande Museo Egizio: biglietti, orari e cosa vedere','Visitare la Valle dei Re: biglietti e quali tombe scegliere','Visitare Karnak e il Tempio di Luxor','Visitare il Tempio di File ad Assuan','Visitare Abu Simbel','Visitare Alessandria','Visitare il Tempio di Dendera da Luxor'],
+  fr: ['Visiter Saqqarah : billets, horaires et à voir','Visiter le Grand Musée égyptien : billets, horaires et à voir','Visiter la Vallée des Rois : billets, et quelles tombes choisir','Visiter Karnak et le temple de Louxor','Visiter le temple de Philae à Assouan','Visiter Abou Simbel','Visiter Alexandrie','Visiter le temple de Dendérah depuis Louxor'],
+  es: ['Visitar Saqqara: entradas, horarios y qué ver','Visitar el Gran Museo Egipcio: entradas, horarios y qué ver','Visitar el Valle de los Reyes: entradas y qué tumbas elegir','Visitar Karnak y el Templo de Luxor','Visitar el templo de Filae en Asuán','Visitar Abu Simbel','Visitar Alejandría','Visitar el Templo de Dendera desde Luxor'],
+};
+const guideSlugs = ['saqqara-guide','grand-egyptian-museum','valley-of-the-kings','karnak-luxor-temple','philae-aswan','abu-simbel','alexandria-guide','dendera-temple'];
+const paid = {
+  ar: 'رابط مدفوع', en: 'Paid link', de: 'Bezahlter Link', ru: 'Платная ссылка',
+  pl: 'Link płatny', it: 'Link a pagamento', fr: 'Lien payant', es: 'Enlace de pago',
+};
 const filmSlugs = ['pyramids','hidden-rooms','merer-diary','sphinx-age','sphinx-nose','dream-stele','hall-of-records'];
 const bookingSlugs = ['pyramids','sphinx-age','sphinx-nose','hidden-rooms','king-tut'];
 const show = guideLangs.includes(lang);
@@ -33,14 +48,14 @@ const visit = {
   fr: 'Visitez le lieu vous-même', es: 'Visite el lugar usted mismo',
 };
 const tourWords = {
-  ar: ['الأهرامات والمتحف المصري الكبير في يوم','وادي الملوك ومعبد حتشبسوت','أبو سمبل من أسوان','نصف يوم في الأهرامات وأبي الهول','الأهرامات وسقارة وممفيس'],
-  en: ['Pyramids and Grand Egyptian Museum in a day','Valley of the Kings and Hatshepsut temple','Abu Simbel from Aswan','Half day at the pyramids and Sphinx','Pyramids, Saqqara and Memphis'],
-  de: ['Pyramiden und Großes Ägyptisches Museum an einem Tag','Tal der Könige und Hatschepsut-Tempel','Abu Simbel ab Assuan','Halber Tag bei Pyramiden und Sphinx','Pyramiden, Sakkara und Memphis'],
-  ru: ['Пирамиды и Большой Египетский музей за день','Долина царей и храм Хатшепсут','Абу-Симбел из Асуана','Полдня у пирамид и Сфинкса','Пирамиды, Саккара и Мемфис'],
-  pl: ['Piramidy i Wielkie Muzeum Egipskie w jeden dzień','Dolina Królów i świątynia Hatszepsut','Abu Simbel z Asuanu','Pół dnia przy piramidach i Sfinksie','Piramidy, Sakkara i Memfis'],
-  it: ['Piramidi e Grande Museo Egizio in un giorno','Valle dei Re e tempio di Hatshepsut','Abu Simbel da Assuan','Mezza giornata a piramidi e Sfinge','Piramidi, Saqqara e Menfi'],
-  fr: ['Pyramides et Grand Musée égyptien en un jour','Vallée des Rois et temple d’Hatchepsout','Abou Simbel depuis Assouan','Demi-journée aux pyramides et au Sphinx','Pyramides, Saqqarah et Memphis'],
-  es: ['Pirámides y Gran Museo Egipcio en un día','Valle de los Reyes y templo de Hatshepsut','Abu Simbel desde Asuán','Medio día en las pirámides y la Esfinge','Pirámides, Saqqara y Menfis'],
+  ar: ['الأهرامات والمتحف المصري الكبير في يوم','وادي الملوك ومعبد حتشبسوت','أبو سمبل من أسوان','نصف يوم في الأهرامات وأبي الهول','الأهرامات وسقارة وممفيس','نصف يوم في الكرنك ومعبد الأقصر','جولات معبد الكرنك','نصف يوم في معبد فيلة مع مرشد','جولات معبد فيلة','جولات أسوان','جولات أبو سمبل','الإسكندرية في يوم من القاهرة','جولات الإسكندرية','دندرة من الأقصر'],
+  en: ['Pyramids and Grand Egyptian Museum in a day','Valley of the Kings and Hatshepsut temple','Abu Simbel from Aswan','Half day at the pyramids and Sphinx','Pyramids, Saqqara and Memphis','Half day at Karnak and Luxor Temple','Karnak Temple tours','Half day at Philae Temple with a guide','Philae Temple tours','Aswan tours','Abu Simbel tours','Alexandria in a day from Cairo','Alexandria tours','Dendera from Luxor'],
+  de: ['Pyramiden und Großes Ägyptisches Museum an einem Tag','Tal der Könige und Hatschepsut-Tempel','Abu Simbel ab Assuan','Halber Tag bei Pyramiden und Sphinx','Pyramiden, Sakkara und Memphis','Halber Tag in Karnak und Luxor-Tempel','Touren zum Karnak-Tempel','Halber Tag im Philae-Tempel mit Führer','Touren zum Philae-Tempel','Touren in Assuan','Touren nach Abu Simbel','Alexandria an einem Tag ab Kairo','Touren in Alexandria','Dendera ab Luxor'],
+  ru: ['Пирамиды и Большой Египетский музей за день','Долина царей и храм Хатшепсут','Абу-Симбел из Асуана','Полдня у пирамид и Сфинкса','Пирамиды, Саккара и Мемфис','Полдня в Карнаке и Луксорском храме','Экскурсии в Карнакский храм','Полдня в храме Филе с гидом','Экскурсии в храм Филе','Экскурсии в Асуане','Экскурсии в Абу-Симбел','Александрия за день из Каира','Экскурсии в Александрии','Дендера из Луксора'],
+  pl: ['Piramidy i Wielkie Muzeum Egipskie w jeden dzień','Dolina Królów i świątynia Hatszepsut','Abu Simbel z Asuanu','Pół dnia przy piramidach i Sfinksie','Piramidy, Sakkara i Memfis','Pół dnia w Karnaku i świątyni w Luksorze','Wycieczki do świątyni w Karnaku','Pół dnia w świątyni na File z przewodnikiem','Wycieczki do świątyni na File','Wycieczki w Asuanie','Wycieczki do Abu Simbel','Aleksandria w jeden dzień z Kairu','Wycieczki w Aleksandrii','Dendera z Luksoru'],
+  it: ['Piramidi e Grande Museo Egizio in un giorno','Valle dei Re e tempio di Hatshepsut','Abu Simbel da Assuan','Mezza giornata a piramidi e Sfinge','Piramidi, Saqqara e Menfi','Mezza giornata a Karnak e al Tempio di Luxor','Tour al Tempio di Karnak','Mezza giornata al Tempio di File con guida','Tour al Tempio di File','Tour ad Assuan','Tour ad Abu Simbel','Alessandria in un giorno dal Cairo','Tour ad Alessandria','Dendera da Luxor'],
+  fr: ['Pyramides et Grand Musée égyptien en un jour','Vallée des Rois et temple d’Hatchepsout','Abou Simbel depuis Assouan','Demi-journée aux pyramides et au Sphinx','Pyramides, Saqqarah et Memphis','Demi-journée à Karnak et au temple de Louxor','Excursions au temple de Karnak','Demi-journée au temple de Philae avec guide','Excursions au temple de Philae','Excursions à Assouan','Excursions à Abou Simbel','Alexandrie en un jour depuis Le Caire','Excursions à Alexandrie','Dendérah depuis Louxor'],
+  es: ['Pirámides y Gran Museo Egipcio en un día','Valle de los Reyes y templo de Hatshepsut','Abu Simbel desde Asuán','Medio día en las pirámides y la Esfinge','Pirámides, Saqqara y Menfis','Medio día en Karnak y el Templo de Luxor','Excursiones al Templo de Karnak','Medio día en el templo de Filae con guía','Excursiones al templo de Filae','Excursiones en Asuán','Excursiones a Abu Simbel','Alejandría en un día desde El Cairo','Excursiones en Alejandría','Dendera desde Luxor'],
 };
 const tours = {
   gem: 'cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104',
@@ -48,15 +63,36 @@ const tours = {
   abusimbel: 'aswan-l543/from-aswan-abu-simbel-temple-day-trip-with-hotel-pickup-t431588',
   half: 'cairo-l92/from-cairo-half-day-tour-to-pyramids-of-giza-and-the-sphinx-t281882',
   saqqara: 'cairo-l92/giza-pyramids-sphinx-saqqara-and-dahshur-tour-from-cairo-t215709',
+  karnakhalf: 'luxor-l109/luxor-all-inclusive-half-day-tour-to-karnak-luxor-temples-t454131',
+  karnakplace: 'temple-of-karnak-l86995',
+  philaetour: 'aswan-l543/aswan-shared-half-day-tour-of-the-philae-temple-with-guide-t477319',
+  philaeplace: 'philae-temple-l125078',
+  aswanplace: 'aswan-l543',
+  abusimbelplace: 'abu-simbel-l1614',
+  alexday: 'cairo-l92/from-cairo-alexandria-catacombs-citadel-day-trip-with-lunch-t312823',
+  alexplace: 'alexandria-l490',
+  dendera: 'luxor-l109/from-luxor-dendera-temple-all-inclusive-tour-felucca-ride-t453406',
 };
 const booking = slug === 'egypt' ? [['gem',0,'egypt'],['valley',1,'egypt'],['abusimbel',2,'egypt']]
   : slug === 'giza-guide' ? [['half',3,'eg-giza'],['saqqara',4,'eg-giza'],['gem',0,'eg-giza']]
+  : slug === 'saqqara-guide' ? [['saqqara',4,'eg-saqqara']]
+  : slug === 'grand-egyptian-museum' ? [['gem',0,'eg-gem']]
+  : slug === 'valley-of-the-kings' ? [['valley',1,'eg-valley']]
+  : slug === 'karnak-luxor-temple' ? [['karnakhalf',5,'eg-karnak'],['karnakplace',6,'eg-karnak'],['valley',1,'eg-karnak']]
+  : slug === 'philae-aswan' ? [['philaetour',7,'eg-philae'],['philaeplace',8,'eg-philae'],['aswanplace',9,'eg-philae']]
+  : slug === 'abu-simbel' ? [['abusimbel',2,'eg-abusimbel'],['abusimbelplace',10,'eg-abusimbel']]
+  : slug === 'alexandria-guide' ? [['alexday',11,'eg-alexandria'],['alexplace',12,'eg-alexandria']]
+  : slug === 'dendera-temple' ? [['dendera',13,'eg-dendera']]
   : slug === 'king-tut' ? [['valley',1,'king-tut']]
   : bookingSlugs.includes(slug) ? [['half',3,slug]] : [];
 const tourUrl = (key, cmp) => `https://www.getyourguide.com/${gygPrefix[lang] ?? ''}${tours[key]}/?partner_id=RKVEMFD&utm_medium=online_publisher&cmp=${cmp}`;
 
 ---
 {show && slug === 'giza-guide' && <nav class="pair"><ul>{filmSlugs.map((s, i) => <li><a href={href(lang, `films/${s}/`)}>{w[i + 2]}</a></li>)}<li><a href={href(lang, 'articles/egypt/')}>{w[1]}</a></li></ul></nav>}
-{show && slug === 'egypt' && <nav class="pair"><ul><li><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></li></ul></nav>}
+{show && slug === 'egypt' && <nav class="pair"><ul><li><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></li>{guideSlugs.map((s, i) => <li><a href={href(lang, `articles/${s}/`)}>{guideWords[lang][i]}</a></li>)}</ul></nav>}
+{show && guideSlugs.includes(slug) && <nav class="pair"><ul><li><a href={href(lang, 'articles/egypt/')}>{w[1]}</a></li><li><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></li>{guideSlugs.filter((s) => s !== slug).map((s) => <li><a href={href(lang, `articles/${s}/`)}>{guideWords[lang][guideSlugs.indexOf(s)]}</a></li>)}</ul></nav>}
+{show && slug === 'king-tut' && <p class="note"><a href={href(lang, 'articles/valley-of-the-kings/')}>{guideWords[lang][2]}</a></p>}
+{show && slug === 'cleopatra-tomb' && <nav class="pair"><ul><li><a href={href(lang, 'articles/alexandria-guide/')}>{guideWords[lang][6]}</a></li><li><a href={href(lang, 'articles/dendera-temple/')}>{guideWords[lang][7]}</a></li></ul></nav>}
+{show && slug === 'pyramids' && <p class="note"><a href={href(lang, 'articles/saqqara-guide/')}>{guideWords[lang][0]}</a></p>}
 {show && filmSlugs.includes(slug) && <p class="note"><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></p>}
-{show && booking.length > 0 && <section><h2>{visit[lang]}</h2><p class="note">{commission[lang]}</p><ul>{booking.map(([key, i, cmp]) => <li><a href={tourUrl(key, cmp)} rel="sponsored">{tourWords[lang][i]}</a></li>)}</ul></section>}
+{show && booking.length > 0 && <section><h2>{visit[lang]}</h2><p class="note">{commission[lang]}</p><ul>{booking.map(([key, i, cmp]) => <li><a href={tourUrl(key, cmp)} rel="sponsored">{tourWords[lang][i]}</a><br /><small>{paid[lang]}</small></li>)}</ul></section>}
