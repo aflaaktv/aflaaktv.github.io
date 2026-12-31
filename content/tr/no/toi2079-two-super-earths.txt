@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T To superjorder rundt en rød dverg i ungdommen
 D Planetene TOI-2079 b og c går i bane rundt en rød dverg omtrent 120 lysår unna hvis alder, 1 til 2 milliarder år, er uvanlig godt bestemt.
 K Stjernen er omtrent 120 lysår unna og 1 til 2 milliarder år gammel
@@ -15,4 +15,4 @@ Den indre planeten, TOI-2079 b, fullfører en bane på knapt 1,5 dager og når o
 
 TOI-2079 c sitter i den såkalte radiusdalen, der planeter av mellomstørrelse mellom steinete superjorder og planeter med gasskapper er sjeldne. Den mottar også stråling sammenlignbar med det Venus mottar, så den kan la astronomer studere verdener under lignende bestråling [iac].
 
-Oppdagelsen kombinerer data fra NASAs TESS-satellitt med bakketeleskoper som Carlos Sánchez-teleskopet ved Teide-observatoriet. Teamet har allerede søkt om observasjonstid for å måle planetenes masser og for å teste med James Webb-romteleskopet om de beholder en atmosfære eller viser en bar steinete overflate [iac] [paper].
+Oppdagelsen kombinerer data fra NASAs TESS-satellitt med bakketeleskoper som Carlos Sánchez-teleskopet ved Teide-observatoriet. Teamet har allerede søkt om observasjonstid for å studere systemet mer detaljert. Det har også beregnet tiden som trengs for å måle planetenes masser, og simulert hva James Webb-romteleskopet kunne avsløre: om de beholder en atmosfære eller viser en bar steinete overflate [iac] [paper].

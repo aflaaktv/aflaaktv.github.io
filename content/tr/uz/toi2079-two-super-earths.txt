@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T O‘smir qizil mitti atrofida ikkita super-Yer
 D TOI-2079 b va c sayyoralari taxminan 120 yorug‘lik yili uzoqlikdagi, yoshi 1 dan 2 milliard yilgacha bo‘lgan va odatdagidan yaxshi aniqlangan qizil mitti atrofida aylanadi.
 K Yulduz taxminan 120 yorug‘lik yili uzoqlikda va yoshi 1 dan 2 milliard yilgacha
@@ -15,4 +15,4 @@ Ichki sayyora TOI-2079 b orbitani atigi 1,5 kunda yakunlaydi va taxminan 870 kel
 
 TOI-2079 c radiuslar vodiysi deb ataladigan joyda joylashgan, u yerda toshli super-Yerlar va gaz qobiqli sayyoralar orasidagi o‘rta o‘lchamli sayyoralar kam. U Venera oladiganiga tenglashtiriladigan nurlanish ham oladi, shuning uchun astronomlarga shunga o‘xshash nurlanish ostidagi dunyolarni o‘rganish imkonini berishi mumkin [iac].
 
-Kashfiyot NASAning TESS sun’iy yo‘ldoshi ma’lumotlarini Teyde rasadxonasidagi Carlos Sánchez teleskopi kabi yer teleskoplari bilan birlashtiradi. Jamoa sayyoralar massalarini o‘lchash va James Webb kosmik teleskopi bilan ular atmosferani saqlab qolganmi yoki yalang‘och toshli yuzani ko‘rsatadimi tekshirish uchun allaqachon kuzatuv vaqti so‘ragan [iac] [paper].
+Kashfiyot NASAning TESS sun’iy yo‘ldoshi ma’lumotlarini Teyde rasadxonasidagi Carlos Sánchez teleskopi kabi yer teleskoplari bilan birlashtiradi. Jamoa tizimni batafsilroq o‘rganish uchun allaqachon kuzatuv vaqti so‘ragan. U sayyoralar massalarini o‘lchash uchun kerakli vaqtni ham hisoblab chiqdi va James Webb kosmik teleskopi nimani ochishi mumkinligini modellashtirdi: ular atmosferani saqlab qolganmi yoki yalang‘och toshli yuzani ko‘rsatadimi [iac] [paper].

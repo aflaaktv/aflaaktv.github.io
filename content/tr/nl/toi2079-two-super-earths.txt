@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Twee super-aardes rond een adolescente rode dwerg
 D De planeten TOI-2079 b en c draaien rond een rode dwerg op ongeveer 120 lichtjaar afstand waarvan de leeftijd, 1 tot 2 miljard jaar, ongewoon nauwkeurig is bepaald.
 K De ster staat op ongeveer 120 lichtjaar afstand en is 1 tot 2 miljard jaar oud
@@ -15,4 +15,4 @@ De binnenste planeet, TOI-2079 b, voltooit een baan in nauwelijks 1,5 dag en ber
 
 TOI-2079 c bevindt zich in het zogenoemde straaldal, waar planeten van tussenliggende grootte tussen rotsachtige super-aardes en planeten met gasomhulsels schaars zijn. Zij ontvangt ook straling die vergelijkbaar is met wat Venus ontvangt, zodat zij astronomen werelden onder vergelijkbare bestraling kan laten bestuderen [iac].
 
-De ontdekking combineert gegevens van NASA’s TESS-satelliet met grondtelescopen zoals de Carlos Sánchez-telescoop bij het Teide-observatorium. Het team heeft al waarnemingstijd aangevraagd om de massa’s van de planeten te meten en met de James Webb-ruimtetelescoop te testen of zij een atmosfeer behouden of een kaal rotsoppervlak vertonen [iac] [paper].
+De ontdekking combineert gegevens van NASA’s TESS-satelliet met grondtelescopen zoals de Carlos Sánchez-telescoop bij het Teide-observatorium. Het team heeft al waarnemingstijd aangevraagd om het systeem gedetailleerder te bestuderen. Het berekende ook de tijd die nodig is om de massa’s van de planeten te meten, en simuleerde wat de James Webb-ruimtetelescoop zou kunnen onthullen: of zij een atmosfeer behouden of een kaal rotsoppervlak vertonen [iac] [paper].

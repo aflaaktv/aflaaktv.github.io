@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Duas super-Terras em torno de uma anã vermelha adolescente
 D Os planetas TOI-2079 b e c orbitam uma anã vermelha a cerca de 120 anos-luz cuja idade, de 1 a 2 mil milhões de anos, está determinada com uma precisão invulgar.
 K A estrela está a cerca de 120 anos-luz e tem de 1 a 2 mil milhões de anos
@@ -15,4 +15,4 @@ O planeta interior, TOI-2079 b, completa uma órbita em apenas 1,5 dias e atinge
 
 TOI-2079 c situa-se no chamado vale dos raios, onde são escassos os planetas de tamanho intermédio entre as super-Terras rochosas e os planetas com invólucros gasosos. Também recebe radiação comparável à que Vénus recebe, pelo que pode permitir aos astrónomos estudar mundos sob irradiação semelhante [iac].
 
-A descoberta combina dados do satélite TESS da NASA com telescópios terrestres como o telescópio Carlos Sánchez, no Observatório do Teide. A equipa já solicitou tempo de observação para medir as massas dos planetas e testar, com o telescópio espacial James Webb, se conservam uma atmosfera ou apresentam uma superfície rochosa nua [iac] [paper].
+A descoberta combina dados do satélite TESS da NASA com telescópios terrestres como o telescópio Carlos Sánchez, no Observatório do Teide. A equipa já solicitou tempo de observação para estudar o sistema com mais detalhe. Também calculou o tempo necessário para medir as massas dos planetas e simulou o que o telescópio espacial James Webb poderia revelar: se conservam uma atmosfera ou apresentam uma superfície rochosa nua [iac] [paper].

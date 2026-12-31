@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dalawang super-Earth sa paligid ng isang nagbibinatang red dwarf
 D Umiikot ang mga planetang TOI-2079 b at c sa isang red dwarf na mga 120 light-year ang layo, na ang edad, 1 hanggang 2 bilyong taon, ay natukoy nang may di-karaniwang katiyakan.
 K Mga 120 light-year ang layo ng bituin at 1 hanggang 2 bilyong taon ang edad nito
@@ -15,4 +15,4 @@ Nakukumpleto ng panloob na planeta, ang TOI-2079 b, ang isang orbit sa loob lama
 
 Nasa tinatawag na radius valley ang TOI-2079 c, kung saan kakaunti ang mga planetang katamtaman ang laki sa pagitan ng mabatong super-Earth at mga planetang may balot na gas. Tumatanggap din ito ng radyasyong maihahambing sa tinatanggap ng Venus, kaya maaaring pahintulutan nito ang mga astronomo na pag-aralan ang mga mundong nasa katulad na iradyasyon [iac].
 
-Pinagsasama ng tuklas ang datos mula sa satelayt na TESS ng NASA at mga teleskopyong panlupa tulad ng Carlos Sánchez Telescope sa Teide Observatory. Humingi na ang pangkat ng oras ng pagmamasid upang sukatin ang mga masa ng mga planeta at upang subukin gamit ang James Webb Space Telescope kung nagpapanatili sila ng atmospera o nagpapakita ng hubad na mabatong ibabaw [iac] [paper].
+Pinagsasama ng tuklas ang datos mula sa satelayt na TESS ng NASA at mga teleskopyong panlupa tulad ng Carlos Sánchez Telescope sa Teide Observatory. Humingi na ang pangkat ng oras ng pagmamasid upang pag-aralan ang sistema nang mas detalyado. Kinuwenta rin nito ang oras na kailangan upang sukatin ang mga masa ng mga planeta, at ginaya kung ano ang maaaring ibunyag ng James Webb Space Telescope: kung nagpapanatili sila ng atmospera o nagpapakita ng hubad na mabatong ibabaw [iac] [paper].

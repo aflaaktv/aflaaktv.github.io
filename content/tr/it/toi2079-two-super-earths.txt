@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Due super-Terre intorno a una nana rossa adolescente
 D I pianeti TOI-2079 b e c orbitano intorno a una nana rossa a circa 120 anni luce la cui età, da 1 a 2 miliardi di anni, è determinata con una precisione insolita.
 K La stella si trova a circa 120 anni luce e ha da 1 a 2 miliardi di anni
@@ -15,4 +15,4 @@ Il pianeta interno, TOI-2079 b, completa un’orbita in appena 1,5 giorni e ragg
 
 TOI-2079 c si trova nella cosiddetta valle dei raggi, dove sono scarsi i pianeti di dimensioni intermedie tra le super-Terre rocciose e i pianeti con involucri gassosi. Riceve anche una radiazione paragonabile a quella che riceve Venere, per cui può consentire agli astronomi di studiare mondi sotto un’irradiazione simile [iac].
 
-La scoperta combina i dati del satellite TESS della NASA con telescopi terrestri come il telescopio Carlos Sánchez, all’osservatorio del Teide. La squadra ha già richiesto tempo di osservazione per misurare le masse dei pianeti e verificare, con il telescopio spaziale James Webb, se conservano un’atmosfera o presentano una superficie rocciosa nuda [iac] [paper].
+La scoperta combina i dati del satellite TESS della NASA con telescopi terrestri come il telescopio Carlos Sánchez, all’osservatorio del Teide. La squadra ha già richiesto tempo di osservazione per studiare il sistema più in dettaglio. Ha anche calcolato il tempo necessario per misurare le masse dei pianeti e simulato ciò che il telescopio spaziale James Webb potrebbe rivelare: se conservano un’atmosfera o presentano una superficie rocciosa nuda [iac] [paper].

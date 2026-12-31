@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Kaks superMaad noore punase kääbuse ümber
 D Planeedid TOI-2079 b ja c tiirlevad umbes 120 valgusaasta kaugusel oleva punase kääbuse ümber, mille vanus, 1 kuni 2 miljardit aastat, on ebatavaliselt hästi määratud.
 K Täht on umbes 120 valgusaasta kaugusel ja 1 kuni 2 miljardit aastat vana
@@ -15,4 +15,4 @@ Sisemine planeet, TOI-2079 b, teeb orbiidi vaevalt 1,5 päevaga ja jõuab umbes 
 
 TOI-2079 c istub niinimetatud raadiusorus, kus keskmise suurusega planeedid kiviste superMaade ja gaasümbrisega planeetide vahel on haruldased. See saab ka kiirgust, mis on võrreldav sellega, mida Veenus saab, nii et see võib lasta astronoomidel uurida maailmu sarnase kiirituse all [iac].
 
-Avastus ühendab NASA TESS-satelliidi andmed maapealsete teleskoopidega, nagu Carlos Sáncheze teleskoop Teide observatooriumis. Rühm on juba taotlenud vaatlemisaega planeetide masside mõõtmiseks ja James Webbi kosmoseteleskoobiga testimiseks, kas nad säilitavad atmosfääri või näitavad paljast kivist pinda [iac] [paper].
+Avastus ühendab NASA TESS-satelliidi andmed maapealsete teleskoopidega, nagu Carlos Sáncheze teleskoop Teide observatooriumis. Rühm on juba taotlenud vaatlemisaega süsteemi üksikasjalikumaks uurimiseks. Ta arvutas ka planeetide masside mõõtmiseks vajaliku aja ja simuleeris, mida James Webbi kosmoseteleskoop võiks paljastada: kas nad säilitavad atmosfääri või näitavad paljast kivist pinda [iac] [paper].

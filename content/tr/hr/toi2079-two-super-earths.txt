@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dvije superzemlje oko tinejdžerskog crvenog patuljka
 D Planeti TOI-2079 b i c kruže oko crvenog patuljka udaljenog oko 120 svjetlosnih godina, čija je starost, od 1 do 2 milijarde godina, neobično dobro određena.
 K Zvijezda je udaljena oko 120 svjetlosnih godina i stara od 1 do 2 milijarde godina
@@ -15,4 +15,4 @@ Unutarnji planet TOI-2079 b obiđe orbitu za jedva 1,5 dana i dosegne oko 870 ke
 
 TOI-2079 c nalazi se u takozvanoj dolini polumjera, gdje su planeti srednje veličine između stjenovitih superzemalja i planeta s plinovitim ovojnicama rijetki. Prima i zračenje usporedivo s onim koje prima Venera, pa bi astronomima mogao omogućiti proučavanje svjetova pod sličnim ozračenjem [iac].
 
-Otkriće spaja podatke NASA-ina satelita TESS s teleskopima na tlu, poput teleskopa Carlosa Sáncheza u opservatoriju Teide. Tim je već zatražio vrijeme promatranja kako bi izmjerio mase planeta i svemirskim teleskopom Jamesa Webba provjerio zadržavaju li atmosferu ili pokazuju golu stjenovitu površinu [iac] [paper].
+Otkriće spaja podatke NASA-ina satelita TESS s teleskopima na tlu, poput teleskopa Carlosa Sáncheza u opservatoriju Teide. Tim je već zatražio vrijeme promatranja kako bi sustav proučio detaljnije. Također je izračunao vrijeme potrebno za mjerenje masa planeta i simulirao što bi svemirski teleskop Jamesa Webba mogao otkriti: zadržavaju li atmosferu ili pokazuju golu stjenovitu površinu [iac] [paper].

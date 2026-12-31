@@ -12,7 +12,7 @@ The inner planet, TOI-2079 b, completes an orbit in barely 1.5 days and reaches 
 
 TOI-2079 c sits in the so-called radius valley, where planets of intermediate size between rocky super-Earths and planets with gas envelopes are scarce. It also receives radiation comparable to what Venus receives, so it may let astronomers study worlds under similar irradiation [iac].
 
-The discovery combines data from NASA’s TESS satellite with ground telescopes such as the Carlos Sánchez Telescope at Teide Observatory. The team has already requested observing time to measure the planets’ masses and to test with the James Webb Space Telescope whether they keep an atmosphere or show a bare rocky surface [iac] [paper].`,
+The discovery combines data from NASA’s TESS satellite with ground telescopes such as the Carlos Sánchez Telescope at Teide Observatory. The team has already requested observing time to study the system in more detail. It also calculated the time needed to measure the planets’ masses, and simulated what the James Webb Space Telescope could reveal: whether they keep an atmosphere or show a bare rocky surface [iac] [paper].`,
     known: ['The star is about 120 light-years away and 1 to 2 billion years old', 'The planets have radii of 1.3 and 1.7 times Earth’s', 'Their orbits take 1.5 and 9.3 days'],
     unknown: ['The masses of the two planets', 'Whether either planet still has an atmosphere'],
   },
@@ -27,7 +27,7 @@ The discovery combines data from NASA’s TESS satellite with ground telescopes 
 
 يقع TOI-2079 c في ما يسمى وادي أنصاف الأقطار، حيث تندر الكواكب متوسطة الحجم بين الأراضي الفائقة الصخرية والكواكب ذات الأغلفة الغازية. ويتلقى أيضًا إشعاعًا يقارن بما تتلقاه الزهرة، فقد يتيح لعلماء الفلك دراسة عوالم تحت إشعاع مماثل [iac].
 
-يجمع الاكتشاف بيانات قمر TESS التابع لناسا مع تلسكوبات أرضية مثل تلسكوب كارلوس سانشيز في مرصد تيدي. وقد طلب الفريق بالفعل وقت رصد لقياس كتلتي الكوكبين ولاختبار ما إذا كانا يحتفظان بغلاف جوي أو يظهران سطحًا صخريًا عاريًا، بتلسكوب جيمس ويب الفضائي [iac] [paper].`,
+يجمع الاكتشاف بيانات قمر TESS التابع لناسا مع تلسكوبات أرضية مثل تلسكوب كارلوس سانشيز في مرصد تيدي. وقد طلب الفريق بالفعل وقت رصد لدراسة النظام بتفصيل أكبر. وحسب أيضًا الوقت اللازم لقياس كتلتي الكوكبين، وأجرى محاكاة لما قد يكشفه تلسكوب جيمس ويب الفضائي: هل بقي لهما غلاف جوي أم سطح صخري عارٍ [iac] [paper].`,
     known: ['النجم على بعد نحو 120 سنة ضوئية وعمره من مليار إلى ملياري سنة', 'نصفا قطر الكوكبين 1.3 و1.7 مثل نصف قطر الأرض', 'مداراهما يستغرقان 1.5 و9.3 أيام'],
     unknown: ['كتلتا الكوكبين', 'هل ما يزال لأي منهما غلاف جوي'],
   },

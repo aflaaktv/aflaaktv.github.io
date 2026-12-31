@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Två superjordar kring en röd dvärg i ungdomen
 D Planeterna TOI-2079 b och c kretsar kring en röd dvärg omkring 120 ljusår bort vars ålder, 1 till 2 miljarder år, är ovanligt väl bestämd.
 K Stjärnan är omkring 120 ljusår bort och 1 till 2 miljarder år gammal
@@ -15,4 +15,4 @@ Den inre planeten, TOI-2079 b, fullbordar en bana på knappt 1,5 dagar och når 
 
 TOI-2079 c sitter i den så kallade radiusdalen, där planeter av mellanstorlek mellan steniga superjordar och planeter med gashöljen är sällsynta. Den tar också emot strålning jämförbar med vad Venus tar emot, så den kan låta astronomer studera världar under liknande bestrålning [iac].
 
-Upptäckten kombinerar data från Nasas TESS-satellit med markteleskop som Carlos Sánchez-teleskopet vid Teideobservatoriet. Teamet har redan ansökt om observationstid för att mäta planeternas massor och för att testa med James Webb-rymdteleskopet om de behåller en atmosfär eller visar en bar stenig yta [iac] [paper].
+Upptäckten kombinerar data från Nasas TESS-satellit med markteleskop som Carlos Sánchez-teleskopet vid Teideobservatoriet. Teamet har redan ansökt om observationstid för att studera systemet mer i detalj. Det har också beräknat tiden som behövs för att mäta planeternas massor och simulerat vad James Webb-rymdteleskopet skulle kunna avslöja: om de behåller en atmosfär eller visar en bar stenig yta [iac] [paper].

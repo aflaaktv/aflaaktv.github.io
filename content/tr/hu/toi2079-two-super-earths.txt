@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Két szuperföld egy serdülő vörös törpe körül
 D A TOI-2079 b és c bolygó egy mintegy 120 fényévre lévő vörös törpe körül kering, amelynek 1–2 milliárd éves kora szokatlanul pontosan meghatározott.
 K A csillag mintegy 120 fényévre van, és 1–2 milliárd éves
@@ -15,4 +15,4 @@ A belső bolygó, a TOI-2079 b alig 1,5 nap alatt tesz meg egy keringést, és m
 
 A TOI-2079 c az úgynevezett sugárvölgyben helyezkedik el, ahol ritkák a sziklás szuperföldek és a gázburkos bolygók közötti köztes méretű bolygók. A Vénuszéhoz mérhető sugárzást is kap, így lehetővé teheti a csillagászok számára, hogy hasonló besugárzás alatt álló világokat tanulmányozzanak [iac].
 
-A felfedezés a NASA TESS műholdjának adatait földi távcsövek, például a Teide Obszervatórium Carlos Sánchez távcsövének adataival egyesíti. A csoport már kért megfigyelési időt a bolygók tömegének mérésére, valamint annak James Webb űrtávcsővel való vizsgálatára, hogy megtartják-e légkörüket, vagy csupasz sziklás felszínt mutatnak [iac] [paper].
+A felfedezés a NASA TESS műholdjának adatait földi távcsövek, például a Teide Obszervatórium Carlos Sánchez távcsövének adataival egyesíti. A csoport már kért megfigyelési időt a rendszer részletesebb tanulmányozására. Kiszámította a bolygók tömegének méréséhez szükséges időt is, és szimulálta, mit mutathatna meg a James Webb űrtávcső: megtartják-e légkörüket, vagy csupasz sziklás felszínt mutatnak [iac] [paper].

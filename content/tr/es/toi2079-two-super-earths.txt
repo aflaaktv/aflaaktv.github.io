@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dos supertierras alrededor de una enana roja adolescente
 D Los planetas TOI-2079 b y c orbitan una enana roja a unos 120 años luz cuya edad, de 1000 a 2000 millones de años, está determinada con una precisión inusual.
 K La estrella está a unos 120 años luz y tiene de 1000 a 2000 millones de años
@@ -15,4 +15,4 @@ El planeta interior, TOI-2079 b, completa una órbita en apenas 1,5 días y alca
 
 TOI-2079 c se sitúa en el llamado valle de radios, donde escasean los planetas de tamaño intermedio entre las supertierras rocosas y los planetas con envolturas de gas. También recibe una radiación comparable a la que recibe Venus, por lo que puede permitir a los astrónomos estudiar mundos bajo una irradiación similar [iac].
 
-El descubrimiento combina datos del satélite TESS de la NASA con telescopios terrestres como el telescopio Carlos Sánchez, en el Observatorio del Teide. El equipo ya ha solicitado tiempo de observación para medir las masas de los planetas y comprobar con el telescopio espacial James Webb si conservan una atmósfera o muestran una superficie rocosa desnuda [iac] [paper].
+El descubrimiento combina datos del satélite TESS de la NASA con telescopios terrestres como el telescopio Carlos Sánchez, en el Observatorio del Teide. El equipo ya ha solicitado tiempo de observación para estudiar el sistema con más detalle. También ha calculado el tiempo necesario para medir las masas de los planetas y ha simulado lo que podría revelar el telescopio espacial James Webb: si conservan una atmósfera o muestran una superficie rocosa desnuda [iac] [paper].

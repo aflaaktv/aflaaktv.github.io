@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Deux super-Terres autour d’une naine rouge adolescente
 D Les planètes TOI-2079 b et c orbitent autour d’une naine rouge située à environ 120 années-lumière, dont l’âge, de 1 à 2 milliards d’années, est déterminé avec une précision inhabituelle.
 K L’étoile se trouve à environ 120 années-lumière et est âgée de 1 à 2 milliards d’années
@@ -15,4 +15,4 @@ La planète intérieure, TOI-2079 b, accomplit une orbite en à peine 1,5 jour e
 
 TOI-2079 c se situe dans la vallée des rayons, où les planètes de taille intermédiaire entre les super-Terres rocheuses et les planètes dotées d’enveloppes gazeuses sont rares. Elle reçoit aussi un rayonnement comparable à celui que reçoit Vénus, de sorte qu’elle pourrait permettre aux astronomes d’étudier des mondes soumis à une irradiation similaire [iac].
 
-La découverte combine les données du satellite TESS de la NASA avec celles de télescopes au sol comme le télescope Carlos Sánchez, à l’observatoire du Teide. L’équipe a déjà demandé du temps d’observation pour mesurer les masses des planètes et pour vérifier, avec le télescope spatial James Webb, si elles conservent une atmosphère ou présentent une surface rocheuse nue [iac] [paper].
+La découverte combine les données du satellite TESS de la NASA avec celles de télescopes au sol comme le télescope Carlos Sánchez, à l’observatoire du Teide. L’équipe a déjà demandé du temps d’observation pour étudier le système plus en détail. Elle a aussi calculé le temps nécessaire pour mesurer les masses des planètes et simulé ce que le télescope spatial James Webb pourrait révéler : si elles conservent une atmosphère ou présentent une surface rocheuse nue [iac] [paper].

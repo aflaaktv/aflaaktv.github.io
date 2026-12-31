@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dua Bumi super di sekitar katai merah remaja
 D Planet TOI-2079 b dan c mengorbit katai merah yang berjarak sekitar 120 tahun cahaya yang umurnya, 1 sampai 2 miliar tahun, ditentukan dengan sangat baik dan tidak biasa.
 K Bintang itu berjarak sekitar 120 tahun cahaya dan berumur 1 sampai 2 miliar tahun
@@ -15,4 +15,4 @@ Planet bagian dalam, TOI-2079 b, menyelesaikan satu orbit dalam waktu hanya 1,5 
 
 TOI-2079 c berada di apa yang disebut lembah radius, tempat planet berukuran menengah antara Bumi super berbatu dan planet dengan selubung gas langka ditemukan. Planet itu juga menerima radiasi yang sebanding dengan yang diterima Venus, sehingga dapat memungkinkan para astronom mempelajari dunia-dunia di bawah iradiasi serupa [iac].
 
-Penemuan itu menggabungkan data dari satelit TESS NASA dengan teleskop darat seperti Teleskop Carlos Sánchez di Observatorium Teide. Tim itu telah meminta waktu pengamatan untuk mengukur massa planet-planet itu dan untuk menguji dengan Teleskop Antariksa James Webb apakah planet-planet itu masih mempertahankan atmosfer atau menunjukkan permukaan berbatu yang telanjang [iac] [paper].
+Penemuan itu menggabungkan data dari satelit TESS NASA dengan teleskop darat seperti Teleskop Carlos Sánchez di Observatorium Teide. Tim itu telah meminta waktu pengamatan untuk mempelajari sistem itu lebih rinci. Tim itu juga menghitung waktu yang dibutuhkan untuk mengukur massa planet-planet itu, dan mensimulasikan apa yang dapat diungkapkan Teleskop Antariksa James Webb: apakah planet-planet itu masih mempertahankan atmosfer atau menunjukkan permukaan berbatu yang telanjang [iac] [paper].

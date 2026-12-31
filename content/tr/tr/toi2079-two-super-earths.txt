@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Ergen bir kırmızı cücenin çevresinde iki süper Dünya
 D TOI-2079 b ve c gezegenleri, yaklaşık 120 ışık yılı uzaktaki, yaşı 1 ila 2 milyar yıl olan ve alışılmadık derecede iyi belirlenmiş bir kırmızı cücenin çevresinde dolanıyor.
 K Yıldız yaklaşık 120 ışık yılı uzakta ve yaşı 1 ila 2 milyar yıl
@@ -15,4 +15,4 @@ Ekip, TOI-2079'un yaşının Güneş'in 4,5 milyar yılına karşı 1 ila 2 mily
 
 TOI-2079 c, kayalık süper Dünyalar ile gaz zarflı gezegenler arasındaki orta büyüklükteki gezegenlerin kıt olduğu, yarıçap vadisi denilen yerde oturuyor. Ayrıca Venüs'ün aldığı ile karşılaştırılabilir radyasyon alıyor, dolayısıyla gökbilimcilerin benzer ışınlanma altındaki dünyaları incelemesine olanak verebilir [iac].
 
-Keşif, NASA'nın TESS uydusundan gelen verileri Teide Gözlemevi'ndeki Carlos Sánchez Teleskobu gibi yer teleskoplarıyla birleştiriyor. Ekip, gezegenlerin kütlelerini ölçmek ve James Webb Uzay Teleskobu ile bir atmosfer koruyup korumadıklarını ya da çıplak kayalık bir yüzey gösterip göstermediklerini test etmek için şimdiden gözlem süresi istedi [iac] [paper].
+Keşif, NASA'nın TESS uydusundan gelen verileri Teide Gözlemevi'ndeki Carlos Sánchez Teleskobu gibi yer teleskoplarıyla birleştiriyor. Ekip, sistemi daha ayrıntılı incelemek için şimdiden gözlem süresi istedi. Ayrıca gezegenlerin kütlelerini ölçmek için gereken süreyi hesapladı ve James Webb Uzay Teleskobu'nun neyi ortaya çıkarabileceğini simüle etti: bir atmosfer koruyup korumadıklarını ya da çıplak kayalık bir yüzey gösterip göstermediklerini [iac] [paper].

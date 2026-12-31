@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dua Bumi super mengelilingi kerdil merah remaja
 D Planet TOI-2079 b dan c mengorbit kerdil merah kira-kira 120 tahun cahaya jauhnya yang usianya, 1 hingga 2 bilion tahun, ditentukan dengan ketepatan luar biasa.
 K Bintang itu kira-kira 120 tahun cahaya jauhnya dan berusia 1 hingga 2 bilion tahun
@@ -15,4 +15,4 @@ Planet dalam, TOI-2079 b, melengkapkan satu orbit dalam masa hanya 1.5 hari dan 
 
 TOI-2079 c terletak di apa yang dipanggil lembah jejari, tempat planet bersaiz pertengahan antara Bumi super berbatu dan planet bersampul gas adalah jarang. Ia juga menerima sinaran yang setanding dengan yang diterima Zuhrah, jadi ia mungkin membolehkan ahli astronomi mengkaji dunia di bawah penyinaran yang serupa [iac].
 
-Penemuan itu menggabungkan data daripada satelit TESS NASA dengan teleskop darat seperti Teleskop Carlos Sánchez di Balai Cerap Teide. Pasukan itu telah pun memohon masa cerapan untuk mengukur jisim planet-planet itu dan untuk menguji dengan Teleskop Angkasa James Webb sama ada planet-planet itu mengekalkan atmosfera atau menunjukkan permukaan berbatu yang terdedah [iac] [paper].
+Penemuan itu menggabungkan data daripada satelit TESS NASA dengan teleskop darat seperti Teleskop Carlos Sánchez di Balai Cerap Teide. Pasukan itu telah pun memohon masa cerapan untuk mengkaji sistem itu dengan lebih terperinci. Ia juga mengira masa yang diperlukan untuk mengukur jisim planet-planet itu, dan mensimulasikan apa yang boleh didedahkan oleh Teleskop Angkasa James Webb: sama ada planet-planet itu mengekalkan atmosfera atau menunjukkan permukaan berbatu yang terdedah [iac] [paper].

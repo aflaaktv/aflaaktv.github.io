@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dwie superziemie wokół nastoletniego czerwonego karła
 D Planety TOI-2079 b i c krążą wokół czerwonego karła odległego o około 120 lat świetlnych, którego wiek, od 1 do 2 miliardów lat, jest niezwykle dobrze określony.
 K Gwiazda jest odległa o około 120 lat świetlnych i ma od 1 do 2 miliardów lat
@@ -15,4 +15,4 @@ Wewnętrzna planeta, TOI-2079 b, okrąża gwiazdę w zaledwie 1,5 dnia i osiąga
 
 TOI-2079 c znajduje się w tak zwanej dolinie promieni, gdzie planety o pośrednich rozmiarach między skalistymi superziemiami a planetami z gazowymi otoczkami są rzadkie. Otrzymuje też promieniowanie porównywalne z tym, które otrzymuje Wenus, więc może pozwolić astronomom badać światy poddane podobnemu napromieniowaniu [iac].
 
-Odkrycie łączy dane satelity TESS należącego do NASA z teleskopami naziemnymi, takimi jak Teleskop Carlosa Sáncheza w Obserwatorium Teide. Zespół już wystąpił o czas obserwacyjny, aby zmierzyć masy planet i sprawdzić Kosmicznym Teleskopem Jamesa Webba, czy zachowują atmosferę, czy pokazują nagą skalistą powierzchnię [iac] [paper].
+Odkrycie łączy dane satelity TESS należącego do NASA z teleskopami naziemnymi, takimi jak Teleskop Carlosa Sáncheza w Obserwatorium Teide. Zespół już wystąpił o czas obserwacyjny, aby zbadać układ dokładniej. Obliczył też czas potrzebny do zmierzenia mas planet i zasymulował, co mógłby ujawnić Kosmiczny Teleskop Jamesa Webba: czy zachowują atmosferę, czy pokazują nagą skalistą powierzchnię [iac] [paper].

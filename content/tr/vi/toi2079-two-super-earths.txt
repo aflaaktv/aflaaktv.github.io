@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Hai siêu Trái Đất quanh một sao lùn đỏ vị thành niên
 D Các hành tinh TOI-2079 b và c quay quanh một sao lùn đỏ cách khoảng 120 năm ánh sáng, mà tuổi của nó, từ 1 đến 2 tỷ năm, được xác định chính xác một cách bất thường.
 K Ngôi sao cách khoảng 120 năm ánh sáng và có tuổi từ 1 đến 2 tỷ năm
@@ -15,4 +15,4 @@ Hành tinh phía trong, TOI-2079 b, hoàn thành một quỹ đạo chỉ trong 
 
 TOI-2079 c nằm trong cái gọi là thung lũng bán kính, nơi các hành tinh có kích thước trung gian giữa siêu Trái Đất đá và các hành tinh có lớp vỏ khí là khan hiếm. Nó cũng nhận bức xạ tương đương lượng Sao Kim nhận được, vì vậy nó có thể giúp các nhà thiên văn nghiên cứu những thế giới dưới sự chiếu xạ tương tự [iac].
 
-Phát hiện này kết hợp dữ liệu từ vệ tinh TESS của NASA với các kính thiên văn mặt đất như Kính thiên văn Carlos Sánchez tại Đài thiên văn Teide. Nhóm đã đề nghị thời gian quan sát để đo khối lượng của các hành tinh và kiểm tra bằng Kính thiên văn Không gian James Webb liệu chúng còn giữ bầu khí quyển hay cho thấy bề mặt đá trần [iac] [paper].
+Phát hiện này kết hợp dữ liệu từ vệ tinh TESS của NASA với các kính thiên văn mặt đất như Kính thiên văn Carlos Sánchez tại Đài thiên văn Teide. Nhóm đã đề nghị thời gian quan sát để nghiên cứu hệ này chi tiết hơn. Nhóm cũng tính thời gian cần thiết để đo khối lượng của các hành tinh, và mô phỏng điều Kính thiên văn Không gian James Webb có thể tiết lộ: liệu chúng còn giữ bầu khí quyển hay cho thấy bề mặt đá trần [iac] [paper].

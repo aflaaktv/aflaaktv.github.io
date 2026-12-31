@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dy super-Toka rreth një xhuxhi të kuq adoleshent
 D Planetët TOI-2079 b dhe c rrotullohen rreth një xhuxhi të kuq rreth 120 vite dritë larg, mosha e të cilit, 1 deri në 2 miliardë vjet, është përcaktuar pazakonisht mirë.
 K Ylli është rreth 120 vite dritë larg dhe i moshës 1 deri në 2 miliardë vjet
@@ -15,4 +15,4 @@ Planeti i brendshëm, TOI-2079 b, përfundon një orbitë për vetëm 1,5 ditë 
 
 TOI-2079 c ndodhet në të ashtuquajturën luginë e rrezeve, ku planetët me madhësi të ndërmjetme mes super-Tokave shkëmbore dhe planetëve me mbështjellës gazi janë të rrallë. Ai gjithashtu merr rrezatim të krahasueshëm me atë që merr Afërdita, kështu që mund t'u lejojë astronomëve të studiojnë botë nën rrezatim të ngjashëm [iac].
 
-Zbulimi kombinon të dhëna nga sateliti TESS i NASA-s me teleskopë tokësorë si Teleskopi Carlos Sánchez në Observatorin Teide. Ekipi ka kërkuar tashmë kohë vëzhgimi për të matur masat e planetëve dhe për të provuar me Teleskopin Hapësinor James Webb nëse ata ruajnë një atmosferë apo tregojnë një sipërfaqe shkëmbore të zhveshur [iac] [paper].
+Zbulimi kombinon të dhëna nga sateliti TESS i NASA-s me teleskopë tokësorë si Teleskopi Carlos Sánchez në Observatorin Teide. Ekipi ka kërkuar tashmë kohë vëzhgimi për ta studiuar sistemin më në detaje. Ai gjithashtu llogariti kohën e nevojshme për të matur masat e planetëve dhe simuloi se çfarë mund të zbulonte Teleskopi Hapësinor James Webb: nëse ata ruajnë një atmosferë apo tregojnë një sipërfaqe shkëmbore të zhveshur [iac] [paper].

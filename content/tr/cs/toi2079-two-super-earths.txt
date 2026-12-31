@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dvě superzemě kolem dospívajícího červeného trpaslíka
 D Planety TOI-2079 b a c obíhají červeného trpaslíka vzdáleného asi 120 světelných let, jehož věk, 1 až 2 miliardy let, je neobvykle dobře určen.
 K Hvězda je vzdálena asi 120 světelných let a je stará 1 až 2 miliardy let
@@ -15,4 +15,4 @@ Vnitřní planeta TOI-2079 b oběhne dráhu za pouhých 1,5 dne a dosahuje asi 8
 
 TOI-2079 c se nachází v takzvaném údolí poloměrů, kde jsou planety střední velikosti mezi kamennými superzeměmi a planetami s plynovými obálkami vzácné. Přijímá také záření srovnatelné s tím, které přijímá Venuše, takže může astronomům umožnit studovat světy pod podobným ozářením [iac].
 
-Objev spojuje data družice TESS agentury NASA s pozemními dalekohledy, jako je dalekohled Carlose Sáncheze na observatoři Teide. Tým již požádal o pozorovací čas, aby změřil hmotnosti planet a Vesmírným dalekohledem Jamese Webba ověřil, zda si udržují atmosféru, nebo ukazují holý kamenný povrch [iac] [paper].
+Objev spojuje data družice TESS agentury NASA s pozemními dalekohledy, jako je dalekohled Carlose Sáncheze na observatoři Teide. Tým již požádal o pozorovací čas, aby systém prostudoval podrobněji. Také vypočítal čas potřebný ke změření hmotností planet a nasimuloval, co by mohl Vesmírný dalekohled Jamese Webba odhalit: zda si udržují atmosféru, nebo ukazují holý kamenný povrch [iac] [paper].

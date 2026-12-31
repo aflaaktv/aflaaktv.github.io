@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Două super-Pământuri în jurul unei pitice roșii adolescente
 D Planetele TOI-2079 b și c orbitează o pitică roșie aflată la circa 120 de ani-lumină, a cărei vârstă, de 1 până la 2 miliarde de ani, este determinată cu o precizie neobișnuită.
 K Steaua se află la circa 120 de ani-lumină și are între 1 și 2 miliarde de ani
@@ -15,4 +15,4 @@ Planeta interioară, TOI-2079 b, își încheie orbita în abia 1,5 zile și ati
 
 TOI-2079 c se află în așa-numita vale a razelor, unde planetele de mărime intermediară între super-Pământuri stâncoase și planetele cu învelișuri gazoase sunt rare. Ea primește și radiație comparabilă cu cea primită de Venus, astfel că le poate permite astronomilor să studieze lumi aflate sub o iradiere similară [iac].
 
-Descoperirea combină date de la satelitul TESS al NASA cu telescoape terestre precum telescopul Carlos Sánchez, de la Observatorul Teide. Echipa a cerut deja timp de observare pentru a măsura masele planetelor și pentru a testa, cu telescopul spațial James Webb, dacă ele își păstrează o atmosferă sau prezintă o suprafață stâncoasă goală [iac] [paper].
+Descoperirea combină date de la satelitul TESS al NASA cu telescoape terestre precum telescopul Carlos Sánchez, de la Observatorul Teide. Echipa a cerut deja timp de observare pentru a studia sistemul mai în detaliu. A calculat și timpul necesar pentru a măsura masele planetelor și a simulat ce ar putea dezvălui telescopul spațial James Webb: dacă ele își păstrează o atmosferă sau prezintă o suprafață stâncoasă goală [iac] [paper].

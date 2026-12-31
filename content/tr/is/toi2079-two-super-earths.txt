@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Tvær ofurjarðir um ungling rauðan dverg
 D Reikistjörnurnar TOI-2079 b og c ganga um rauðan dverg um 120 ljósár í burtu sem aldur, 1 til 2 milljarðar ára, er óvenju vel ákvarðaður.
 K Stjarnan er um 120 ljósár í burtu og 1 til 2 milljarða ára gömul
@@ -15,4 +15,4 @@ Innri reikistjarnan, TOI-2079 b, lýkur braut á tæpum 1,5 dögum og nær um 87
 
 TOI-2079 c situr í svokölluðum geisladal, þar sem reikistjörnur af millistærð milli klettaofurjarða og reikistjarna með gashjúpum eru fágætar. Hún fær einnig geislun sambærilega við það sem Venus fær, svo hún gæti gert stjörnufræðingum kleift að rannsaka heima undir svipaðri geislun [iac].
 
-Uppgötvunin sameinar gögn frá TESS-gervihnetti NASA með jarðsjónaukum eins og Carlos Sánchez-sjónaukanum við Teide-stjörnustöðina. Hópurinn hefur þegar sótt um athugunartíma til að mæla massa reikistjarnanna og til að prófa með James Webb-geimsjónaukanum hvort þær haldi lofthjúp eða sýni bert klettayfirborð [iac] [paper].
+Uppgötvunin sameinar gögn frá TESS-gervihnetti NASA með jarðsjónaukum eins og Carlos Sánchez-sjónaukanum við Teide-stjörnustöðina. Hópurinn hefur þegar sótt um athugunartíma til að rannsaka kerfið nánar. Hann reiknaði einnig út þann tíma sem þarf til að mæla massa reikistjarnanna og hermdi eftir því sem James Webb-geimsjónaukinn gæti afhjúpað: hvort þær haldi lofthjúp eða sýni bert klettayfirborð [iac] [paper].

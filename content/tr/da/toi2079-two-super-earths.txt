@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T To superjorde omkring en rød dværg i ungdommen
 D Planeterne TOI-2079 b og c kredser om en rød dværg omkring 120 lysår væk, hvis alder, 1 til 2 milliarder år, er usædvanligt godt bestemt.
 K Stjernen er omkring 120 lysår væk og 1 til 2 milliarder år gammel
@@ -15,4 +15,4 @@ Den indre planet, TOI-2079 b, fuldfører et kredsløb på knap 1,5 dage og når 
 
 TOI-2079 c sidder i den såkaldte radiusdal, hvor planeter af mellemstørrelse mellem stenede superjorde og planeter med gaskapper er sjældne. Den modtager også stråling, der kan sammenlignes med det, Venus modtager, så den kan lade astronomer studere verdener under lignende bestråling [iac].
 
-Opdagelsen kombinerer data fra NASAs TESS-satellit med jordteleskoper som Carlos Sánchez-teleskopet ved Teide-observatoriet. Holdet har allerede ansøgt om observationstid til at måle planeternes masser og til at teste med James Webb-rumteleskopet, om de beholder en atmosfære eller viser en bar stenet overflade [iac] [paper].
+Opdagelsen kombinerer data fra NASAs TESS-satellit med jordteleskoper som Carlos Sánchez-teleskopet ved Teide-observatoriet. Holdet har allerede ansøgt om observationstid til at studere systemet mere detaljeret. Det har også beregnet den tid, der skal til for at måle planeternes masser, og simuleret, hvad James Webb-rumteleskopet kunne afsløre: om de beholder en atmosfære eller viser en bar stenet overflade [iac] [paper].

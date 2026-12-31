@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dues superterres al voltant d’una nana vermella adolescent
 D Els planetes TOI-2079 b i c orbiten una nana vermella a uns 120 anys llum l’edat de la qual, de 1000 a 2000 milions d’anys, està determinada amb una precisió inusual.
 K L’estrella és a uns 120 anys llum i té de 1000 a 2000 milions d’anys
@@ -15,4 +15,4 @@ El planeta interior, TOI-2079 b, completa una òrbita en tot just 1,5 dies i arr
 
 TOI-2079 c se situa a l’anomenada vall de radis, on escassegen els planetes de mida intermèdia entre les superterres rocoses i els planetes amb embolcalls de gas. També rep una radiació comparable a la que rep Venus, de manera que pot permetre als astrònoms estudiar mons sota una irradiació similar [iac].
 
-La descoberta combina dades del satèl·lit TESS de la NASA amb telescopis terrestres com el telescopi Carlos Sánchez, a l’Observatori del Teide. L’equip ja ha sol·licitat temps d’observació per mesurar les masses dels planetes i comprovar amb el telescopi espacial James Webb si conserven una atmosfera o mostren una superfície rocosa nua [iac] [paper].
+La descoberta combina dades del satèl·lit TESS de la NASA amb telescopis terrestres com el telescopi Carlos Sánchez, a l’Observatori del Teide. L’equip ja ha sol·licitat temps d’observació per estudiar el sistema amb més detall. També ha calculat el temps necessari per mesurar les masses dels planetes i ha simulat què podria revelar el telescopi espacial James Webb: si conserven una atmosfera o mostren una superfície rocosa nua [iac] [paper].

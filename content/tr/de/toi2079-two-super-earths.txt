@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Zwei Supererden um einen heranwachsenden Roten Zwerg
 D Die Planeten TOI-2079 b und c umkreisen einen Roten Zwerg in etwa 120 Lichtjahren Entfernung, dessen Alter, 1 bis 2 Milliarden Jahre, ungewöhnlich gut bestimmt ist.
 K Der Stern ist etwa 120 Lichtjahre entfernt und 1 bis 2 Milliarden Jahre alt
@@ -15,4 +15,4 @@ Der innere Planet, TOI-2079 b, vollendet einen Umlauf in kaum 1,5 Tagen und erre
 
 TOI-2079 c sitzt im sogenannten Radiustal, wo Planeten mittlerer Größe zwischen felsigen Supererden und Planeten mit Gashüllen knapp sind. Er empfängt auch Strahlung, die mit der vergleichbar ist, die die Venus empfängt, sodass er Astronomen ermöglichen mag, Welten unter ähnlicher Bestrahlung zu untersuchen [iac].
 
-Die Entdeckung verbindet Daten von NASAs TESS-Satelliten mit Bodenteleskopen wie dem Carlos-Sánchez-Teleskop am Observatorium Teide. Das Team hat bereits Beobachtungszeit beantragt, um die Massen der Planeten zu messen und mit dem James-Webb-Weltraumteleskop zu prüfen, ob sie eine Atmosphäre behalten oder eine blanke felsige Oberfläche zeigen [iac] [paper].
+Die Entdeckung verbindet Daten von NASAs TESS-Satelliten mit Bodenteleskopen wie dem Carlos-Sánchez-Teleskop am Observatorium Teide. Das Team hat bereits Beobachtungszeit beantragt, um das System genauer zu untersuchen. Es hat auch die Zeit berechnet, die nötig ist, um die Massen der Planeten zu messen, und simuliert, was das James-Webb-Weltraumteleskop zeigen könnte: ob sie eine Atmosphäre behalten oder eine blanke felsige Oberfläche zeigen [iac] [paper].

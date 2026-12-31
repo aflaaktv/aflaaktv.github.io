@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Dvi superžemės aplink paauglę raudonąją nykštukę
 D Planetos TOI-2079 b ir c skrieja aplink raudonąją nykštukę maždaug už 120 šviesmečių, kurios amžius – nuo 1 iki 2 milijardų metų – nustatytas neįprastai gerai.
 K Žvaigždė yra maždaug už 120 šviesmečių ir jai nuo 1 iki 2 milijardų metų
@@ -15,4 +15,4 @@ Vidinė planeta TOI-2079 b orbitą įveikia vos per 1,5 dienos ir įkaista iki m
 
 TOI-2079 c yra vadinamajame spindulių slėnyje, kur vidutinio dydžio planetų tarp uolinių superžemių ir planetų su dujų apvalkalais yra mažai. Ji taip pat gauna spinduliuotę, palyginamą su Veneros gaunama, todėl gali leisti astronomams tirti pasaulius, veikiami panašios spinduliuotės [iac].
 
-Atradimas jungia NASA palydovo TESS duomenis su antžeminiais teleskopais, tokiais kaip Carlos Sánchez teleskopas Teidės observatorijoje. Komanda jau paprašė stebėjimo laiko planetų masėms išmatuoti ir James Webb kosminiu teleskopu patikrinti, ar jos išlaiko atmosferą, ar rodo pliką uolinį paviršių [iac] [paper].
+Atradimas jungia NASA palydovo TESS duomenis su antžeminiais teleskopais, tokiais kaip Carlos Sánchez teleskopas Teidės observatorijoje. Komanda jau paprašė stebėjimo laiko sistemai išsamiau ištirti. Ji taip pat apskaičiavo planetų masėms išmatuoti reikalingą laiką ir sumodeliavo, ką James Webb kosminis teleskopas galėtų atskleisti: ar jos išlaiko atmosferą, ar rodo pliką uolinį paviršių [iac] [paper].

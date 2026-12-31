@@ -1,4 +1,4 @@
-# d017d355e6
+# 30ccc64741
 T Kaksi supermaata nuoren punaisen kääpiön ympärillä
 D Planeetat TOI-2079 b ja c kiertävät punaista kääpiötä noin 120 valovuoden päässä, jonka ikä, 1–2 miljardia vuotta, on epätavallisen hyvin määritetty.
 K Tähti on noin 120 valovuoden päässä ja 1–2 miljardia vuotta vanha
@@ -15,4 +15,4 @@ Sisempi planeetta, TOI-2079 b, suorittaa kiertoradan tuskin 1,5 päivässä ja s
 
 TOI-2079 c istuu niin sanotussa sädekuilussa, jossa keskikokoiset planeetat kivisten supermaiden ja kaasukehällisten planeettojen välillä ovat harvinaisia. Se saa myös säteilyä, joka on verrattavissa Venuksen saamaan, joten se voi antaa tähtitieteilijöiden tutkia maailmoja samankaltaisen säteilytyksen alla [iac].
 
-Löytö yhdistää NASAn TESS-satelliitin tiedot maateleskooppeihin, kuten Teiden observatorion Carlos Sánchez -teleskooppiin. Ryhmä on jo pyytänyt havaintoaikaa planeettojen massojen mittaamiseksi ja sen testaamiseksi James Webb -avaruusteleskoopilla, säilyttävätkö ne ilmakehän vai näyttävätkö paljaan kivisen pinnan [iac] [paper].
+Löytö yhdistää NASAn TESS-satelliitin tiedot maateleskooppeihin, kuten Teiden observatorion Carlos Sánchez -teleskooppiin. Ryhmä on jo pyytänyt havaintoaikaa järjestelmän tutkimiseksi tarkemmin. Se laski myös planeettojen massojen mittaamiseen tarvittavan ajan ja simuloi, mitä James Webb -avaruusteleskooppi voisi paljastaa: säilyttävätkö ne ilmakehän vai näyttävätkö paljaan kivisen pinnan [iac] [paper].
