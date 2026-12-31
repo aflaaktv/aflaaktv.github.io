@@ -1,4 +1,3 @@
-@import '@fontsource/readex-pro/300.css';
 @import '@fontsource/readex-pro/400.css';
 @import '@fontsource/readex-pro/600.css';
 @import '@fontsource/readex-pro/700.css';
@@ -12,12 +11,19 @@
   --bg:#fff;--ink:#10282c;--soft:#4c6266;--rule:#d3dfdf;--black:#043b42;
   --tint:var(--teal-soft);--deep:var(--teal-dark);
   --mark:var(--teal);
-  --head:'Readex Pro',var(--text);--hw:700;--hl:1.25;--k:1;--pad:max(4vw,16px);
+  --text:'Readex Pro','IBM Plex Sans Variable','IBM Plex Sans Arabic','IBM Plex Sans Hebrew','IBM Plex Sans Devanagari','IBM Plex Sans Thai','Noto Sans Georgian',system-ui,'PingFang SC','Hiragino Sans','Noto Sans CJK SC','Malgun Gothic',sans-serif;
+  --head:var(--text);--hw:700;--hl:1.25;--k:.7;--pad:max(4vw,16px);
 }
+/* site.css names other fonts for these; Readex Pro has the Arabic and the Vietnamese letters too */
+html[data-script=arabic],[lang=ar],[lang=fa],html[lang=vi]{--text:'Readex Pro','IBM Plex Sans Arabic','IBM Plex Sans Variable',sans-serif;--head:var(--text);--hw:700;--hl:1.4;--k:.7}
+html[data-script=thai],html[data-script=devanagari],html[data-script=hebrew],html[data-script=georgian],html[data-script=cjk]{--head:var(--text)}
+.say h1,.hero .say h1{font-size:clamp(28px,5vw,50px);line-height:var(--hl);text-wrap:balance}
 body{font-size:16px;background:#fff;color:var(--ink)}
 h1{font-size:clamp(30px,5vw,50px)}h2{font-size:clamp(24px,3.4vw,34px)}h3{font-size:18px}
 .band{padding:clamp(36px,6vw,72px) var(--pad);max-width:1200px;margin-inline:auto}
-a{color:var(--teal)}
+a{color:var(--teal)}a.quiet,.stories a,.entries a{color:var(--ink)}
+/* on photos and dark grounds a link keeps the light text around it */
+:where(body>footer,.hero,.stage,.tv,.walk,.worldwrap,.gz-door,.poll,.joinbox,.latest,.card,.gz-old) a{color:inherit}.hero .conv{color:inherit}
 .btn{border-radius:10px;min-height:44px}
 .btn.go{background:var(--gold);border-color:var(--gold);color:#10282c}
 .btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
@@ -31,7 +37,6 @@ a{color:var(--teal)}
 .brand{font-size:26px}.brand svg{width:42px}
 .tools .acc{display:none}
 body>footer{background:var(--teal-dark);color:#e7f3f2}
-body.home2>footer .scene{display:none}
 
 /* phone dock: home, destinations, plan, encyclopedia, more */
 @media(max-width:860px){
@@ -44,45 +49,82 @@ body.home2>footer .scene{display:none}
   .top nav{display:none}
 }
 
-/* home: search first, two doors */
-.travelhero{background:linear-gradient(160deg,var(--teal),var(--teal-dark));color:#fff;padding:110px var(--pad) 44px}
-.travelin{max-width:760px;margin-inline:auto}
-.travelhero h1{margin-bottom:18px}
-.tabs{display:flex;gap:8px;margin-bottom:12px}
-.tabs button{min-height:44px;padding:0 22px;border:1.5px solid #ffffff88;border-radius:10px;background:none;color:#fff;font-weight:600}
-.tabs button[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:#10282c}
-.searchbox{display:grid;gap:10px;background:#fff;border-radius:14px;padding:14px;box-shadow:0 12px 32px #043b4233}
-.searchbox input{min-height:52px;border:1.5px solid var(--rule);border-radius:10px;padding:0 14px;font-size:17px;color:var(--ink);background:#fff;width:100%}
-.days{display:flex;flex-wrap:wrap;gap:8px}
-.days button{flex:1 1 96px;min-height:44px;border:1.5px solid var(--rule);border-radius:10px;background:#fff;color:var(--ink);font-weight:600}
-.days button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
-.searchbtn{min-height:52px;border:0;border-radius:10px;background:var(--gold);color:#10282c;font-weight:700;font-size:17px}
-.travelhits{list-style:none;margin:0;padding:0;display:grid}
-.travelhits a{display:flex;align-items:center;min-height:44px;padding:0 10px;color:var(--teal);text-decoration:none;border-top:1px solid var(--rule)}
-.doors2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
-.door{display:grid;gap:6px;padding:18px;border-radius:14px;background:#ffffff14;border:1.5px solid #ffffff33;color:#fff;text-decoration:none}
-.door strong{font-size:20px}.door span{font-size:14.5px;color:#d9ecea}
-.door.enc strong{color:var(--gold)}
-@media(max-width:560px){.doors2{grid-template-columns:1fr}}
+/* home: the search over a photo, then plans, places and tours */
+body.home2>.top{background:linear-gradient(#043b42cc,#043b4200);padding-bottom:40px}
+.top.stuck,body.home2>.top.stuck{background:var(--teal);padding-bottom:9px}
+.travelhero{position:relative;height:min(72svh,640px);min-height:480px;overflow:hidden;color:#fff;background:#8a5d3a}
+.heropic,.heropic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.travelhero::after{content:'';position:absolute;inset:0;background:linear-gradient(#043b42c7,#043b4259 40%,#043b4200 62%)}
+.travelhero h1{position:relative;z-index:1;max-width:16em;margin:0 auto;padding:128px var(--pad) 0;text-align:center;font-size:clamp(30px,4.6vw,58px);line-height:1.3;text-wrap:balance;text-shadow:0 2px 18px #043b4299}
+.askbox{position:relative;z-index:5;max-width:900px;margin:-96px auto 0;padding:0 var(--pad)}
+.searchbox{background:#fff;border-radius:18px;padding:16px;box-shadow:0 18px 50px #043b4240}
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tabs button{min-height:44px;padding:0 20px;border:0;border-radius:22px;background:none;color:var(--teal);font-weight:600;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--teal);color:#fff}
+.askrow{display:flex;gap:10px}
+.searchbox input{flex:1 1 auto;min-width:0;min-height:56px;border:1.5px solid #9db5b5;border-radius:12px;padding:0 16px;font:inherit;font-size:17px;color:var(--ink);background:#fff}
+.searchbox input::placeholder{color:var(--soft)}
+.searchbtn{flex:none;min-height:56px;padding:0 34px;border:0;border-radius:12px;background:var(--gold);color:#10282c;font-weight:700;font-size:17px;cursor:pointer}.searchbtn:hover{background:#ffcf66}
+.travelhits{list-style:none;margin:10px 0 0;padding:0;display:grid}.travelhits[hidden]{display:none}
+.travelhits a{display:flex;align-items:center;gap:12px;min-height:60px;padding:6px;border-radius:10px;color:var(--ink);font-weight:600;text-decoration:none}.travelhits a:hover{background:var(--teal-soft)}
+.travelhits img{width:48px;height:48px;border-radius:8px;object-fit:cover}
+.travelhits .none{padding:10px 6px;color:var(--soft)}
+.home2 .band>h2,.home2 .headrow h2,.guideblock h2{margin:0 0 6px}.home2 .band .lede{margin:0;color:var(--soft);font-size:17px}
+.planband{padding-bottom:0}.home2 .tourband{padding-top:0}
+.headrow{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+.headrow .curbar{margin:0;padding:0;border:0;background:none}.headrow .curbar label{color:var(--soft)}.headrow .curbar select{border-radius:12px;color:var(--ink);background:#fff;border-color:var(--rule);max-width:210px}
 
-/* place and tour cards */
-.placegrid,.tourgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin:18px 0 30px}
-.placecard,.tourcard{border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
-.tourpic{aspect-ratio:16/10;overflow:hidden;background:var(--teal-soft)}
-.tourpic .ph{width:100%;height:100%;object-fit:cover}
-.tourin{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
-.tourin p{color:var(--soft);font-size:15px;margin:0}
-.tourin ul{margin:0;padding-inline-start:20px;color:var(--soft);font-size:15px}
-.guidebtn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:auto;padding:0 18px;border-radius:10px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;text-align:center}
-.bookbtn{display:flex;align-items:center;justify-content:center;min-height:54px;margin-top:auto;padding:6px 18px;border-radius:10px;background:var(--book);color:#fff;text-decoration:none;font-weight:700;text-align:center}
+/* one row to swipe on phones, a grid on wide screens */
+.rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:20px 0 0}
+@media(max-width:860px){.rail{display:flex;gap:12px;margin-inline:calc(-1*var(--pad));padding:0 var(--pad) 6px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--pad);scrollbar-width:none}.rail::-webkit-scrollbar{display:none}.rail>*{flex:0 0 min(262px,74vw);scroll-snap-align:start}}
+.plancard{position:relative;display:flex;align-items:end;aspect-ratio:4/4.6;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;isolation:isolate}
+.plancard .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .6s}.plancard:hover .ph,.place:hover .ph{transform:scale(1.04)}
+.plancard::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#043b42f2 12%,#043b42a6 42%,#043b4200 74%)}
+.planin{display:grid;gap:4px;padding:18px;font-size:14.5px;line-height:1.55}.planin strong{font-size:30px;line-height:1.25}
+.planin .placeprice{margin-top:4px;color:#fff;font-weight:600}.planin .conv{color:#dcecec;font-weight:400}
+.place,.tourcard{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:18px;overflow:hidden;background:#fff;color:var(--ink);text-decoration:none}
+.place:hover{box-shadow:0 12px 32px #043b4226}
+.placepic,.tourpic{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--teal-soft)}.placepic .ph,.tourpic .ph{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.placein,.tourin{display:flex;flex-direction:column;gap:8px;flex:1;padding:16px}
+.placein strong,.tourin h3{margin:0;font-size:18px;line-height:1.45;font-weight:700}
+.placeprice{color:var(--soft);font-size:15px;margin:0}.placeprice .price{color:var(--ink);font-weight:600;white-space:normal}.placeprice .conv{font-weight:400}.planin .price{color:inherit}
+.placego{margin-top:auto;padding-top:4px;color:var(--teal);font-weight:700;font-size:15.5px}
+.placego small,.top nav small,.fnav nav small{margin-inline-start:6px;font-size:11px;opacity:.75}
+.bookbtn{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:auto;padding:6px 18px;border-radius:12px;background:var(--book);color:#fff;text-decoration:none;font-weight:700;font-size:17px;text-align:center}
 .bookbtn:hover{background:var(--book-hover);color:#fff}
 .paid{font-size:13px;color:var(--soft);text-align:center;margin:0}
-.commission{margin-top:8px}
+.visitcard{margin-block:36px}.visitcard .tourcard{max-width:420px;margin-top:14px}
+body.home2 .gz-door{background:var(--teal-dark)}
+.endnotes{padding-block:0 40px}.endnotes .note{margin:0 0 6px;font-size:14px}
+.encfind{display:flex;align-items:center;gap:12px;width:100%;max-width:640px;min-height:56px;margin:0 0 22px;padding:0 18px;border:1.5px solid #9db5b5;border-radius:12px;background:#fff;color:var(--soft);font:inherit;font-size:17px;text-align:start;cursor:pointer}.encfind svg{flex:none;width:24px;fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round}
+.home2 .atlas{background:#fdf6e6;max-width:none;padding-inline:max(var(--pad),calc((100vw - 1200px)/2 + var(--pad)))}
+.home2 .subjects a{background:#fff;border-radius:22px}.home2 .subjects a small{color:var(--soft)}
+
+@media(max-width:860px){
+  .travelhero{height:min(118vw,58svh);min-height:400px}.heropic img{object-position:50% 100%}
+  .travelhero h1{padding-top:84px;font-size:32px}
+  .askbox{margin-top:-64px}.askrow{flex-direction:column}.searchbtn{padding:0 20px}
+  .tabs button{flex:1 1 0}
+  .home2 .band{padding-block:38px 0}.home2 .endnotes{padding-block:26px 30px}.home2 .gz-door{margin-top:38px}.home2 .atlas{margin-top:38px;padding-block:34px 38px}
+}
+
+/* the day plan */
+.dayplan{padding-top:44px;scroll-margin-top:60px}
+.pickdays{display:flex;gap:8px;margin:14px 0;max-width:520px}.pickdays button{flex:1 1 0;min-height:50px;border:1.5px solid #9db5b5;border-radius:12px;background:#fff;color:var(--teal);font:inherit;font-weight:700;cursor:pointer;scroll-margin-top:120px}
+.pickdays button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.plansum{margin:0 0 6px;font-size:18px}.plansum .price{font-weight:700}.plansum[hidden],.daylist li[hidden]{display:none}
+.daylist{list-style:none;margin:0;padding:0;max-width:900px}.daylist h3{margin:22px 0 4px;color:var(--teal);font-size:17px}
+.move{display:flex;align-items:center;gap:10px;margin:22px 0 -6px;padding:10px 14px;border-radius:12px;background:var(--teal-soft);color:var(--teal-dark);font-weight:600;font-size:15px}.move svg{width:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}[dir=rtl] .move svg{transform:scaleX(-1)}
+.stop{display:grid;grid-template-columns:200px minmax(0,1fr) 220px;gap:20px;align-items:center;padding:14px 0;border-top:1px solid var(--rule)}
+.stoppic{display:block;aspect-ratio:4/3;border-radius:14px;overflow:hidden}.stoppic .ph{width:100%;height:100%;object-fit:cover}
+.stop h4{margin:0 0 4px;font-size:18px;line-height:1.45}.stop h4 a{color:var(--ink);text-decoration-color:var(--rule)}.stop p{margin:0 0 4px;font-size:15.5px;line-height:1.6;color:var(--soft)}
+.stopact{display:grid;gap:5px}
+@media(max-width:860px){.stop{grid-template-columns:34vw minmax(0,1fr);gap:12px 14px;align-items:start}.stopact{grid-column:1/-1}}
 
 /* country and place guides */
 /* the topic link stands on the opening photo: white, not teal on dark */
 .hero .sub a{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-shadow:0 1px 8px #000}
-.guideblock{max-width:1200px;margin-inline:auto;padding:28px var(--pad) 8px}
+.guideblock{max-width:1200px;margin-inline:auto;padding:34px var(--pad) 8px}.guideblock>section+section{padding-top:44px}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 10px}
 .facts div{background:var(--teal-soft);border-radius:14px;padding:14px}
 .facts dt{font-size:14px;color:var(--soft)}
@@ -94,12 +136,11 @@ body.home2>footer .scene{display:none}
 .bookact{display:grid;gap:4px;min-width:min(220px,46vw)}
 .bookact .bookbtn{margin:0}
 @media(max-width:860px){
-  body.guide-egypt .dock,body.guide-giza-guide .dock{display:none}
-  body.guide-egypt,body.guide-giza-guide{--dock:0px}
+  body.guide .dock{display:none}
+  body.guide{--dock:0px}
   .bookbar{position:fixed;inset:auto 0 0;margin:0;border-radius:0;border-inline:0;border-bottom:0;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
-  body.guide-egypt>footer,body.guide-giza-guide>footer{padding-bottom:110px}
+  body.guide>footer{padding-bottom:110px}
 }
-.ytband{text-align:center;background:var(--teal-soft);max-width:none}
 .moregrid{display:grid;gap:4px;padding:8px 18px 18px}
 .moregrid a{display:flex;align-items:center;min-height:48px;color:var(--teal);text-decoration:none;font-weight:600;border-top:1px solid var(--rule)}
 .top nav .navmore{background:none;border:0;border-bottom:2px solid #0000;color:#fff;font-size:16px;font-weight:500;padding:12px 0;min-height:44px;cursor:pointer}.top nav .navmore:hover{border-color:var(--gold)}

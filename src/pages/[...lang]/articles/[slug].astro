@@ -13,7 +13,7 @@ import Fixes from '../../../components/Fixes.astro';
 import Comments from '../../../components/Comments.astro';
 import GuideLinks from '../../../components/GuideLinks.astro';
 import GuideBlock from '../../../components/GuideBlock.astro';
-import { tw, guideFacts } from '../../../data/travel.js';
+import { tw, guideTours } from '../../../data/travel.js';
 import CurrencyBar from '../../../components/CurrencyBar.astro';
 import TicketCalc from '../../../components/TicketCalc.astro';
 import CurrencyNote from '../../../components/CurrencyNote.astro';
@@ -42,11 +42,11 @@ const parts = priced ? art.parts.map((h) => annotate(h, lang, rates)) : art.part
 const pic = picOf(n), pc = credit(pic), figs = figsOf(n), url = abs(lang, path);
 const ld = [{ '@type': 'Article', headline: a.title.slice(0, 110), description: a.dek, image: [`${site}/photo/${pic}-1500.webp`], datePublished: n.date, dateModified: n.updated ?? n.date, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: url, inLanguage: lang, articleSection: topicName(lang, n.topic), wordCount: art.words, citation: Object.values(n.sources).map((s) => s[2] ?? s[1]) }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [u.articles, 'articles/'], [a.title, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) }];
 // What to read or watch next: the films the article names, then the articles and films on the same subject.
-const guide = guideFacts[slug] ? slug : null, w = tw(lang);
+const guide = guideTours[slug] ? slug : null, w = tw(lang);
 const others = articles.filter((x) => x !== n).sort((x, y) => (y.topic === n.topic) - (x.topic === n.topic)).slice(0, 2);
 const watch = [...(n.films ?? []).map((s) => videos.find((v) => v.slug === s)).filter(Boolean), ...videos.filter((v) => v.topic === n.topic), ...videos].filter((v, i, l) => l.indexOf(v) === i).slice(0, 4 - others.length);
 ---
-<Base lang={lang} path={path} title={a.title} desc={a.dek} alts={tongues(n)} type="article" ld={ld} published={n.date} modified={n.updated} image={`${site}/photo/og-${pic}.jpg`} tone={guide ? `guide-${guide}` : ''}>
+<Base lang={lang} path={path} title={a.title} desc={a.dek} alts={tongues(n)} type="article" ld={ld} published={n.date} modified={n.updated} image={`${site}/photo/og-${pic}.jpg`} tone={guide ? 'guide' : ''}>
   <article class="film story" style={`--c:${pc.c}`}>
     <header class="hero"><div class="cam"><Photo name={pic} lang={lang} eager hero /></div><div class="say"><h1>{a.title}</h1><p class="dek"><Fragment set:html={dek} /></p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, `topics/${pathOf(n.topic).slug}/`)}>{topicName(lang, n.topic)}</a> · {mins(lang, minutes(a.body))} · {date(lang, n.date)}<Views lang={lang} page={`articles/${slug}`} /></span></p>{priced && <CurrencyBar lang={lang} />}</div></header>
     {guide && <GuideBlock slug={guide} lang={lang} />}

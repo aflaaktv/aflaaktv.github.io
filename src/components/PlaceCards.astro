@@ -1,0 +1,13 @@
+---
+import rates from '../data/rates.json';
+import Photo from './Photo.astro';
+import { tw, places, guideLang } from '../data/travel.js';
+import { priceTag } from '../lib/currency.js';
+// The places of Egypt, each with its own photo, its ticket and its guide.
+const { lang } = Astro.props, w = tw(lang), own = guideLang(lang);
+---
+<div class="rail">{places(lang).map((p) => (
+  <a class="place" href={p.to} hreflang={own}>
+    <span class="placepic"><Photo name={p.pic} alt="" sizes="(max-width:860px) 250px, 33vw" /></span>
+    <span class="placein"><strong>{p.name}</strong>{p.egp && <span class="placeprice">{w.ticket}: <Fragment set:html={priceTag(lang, p.egp, rates)} /></span>}<span class="placego">{w.openGuide}{own !== lang && <small lang="en">EN</small>}</span></span>
+  </a>))}</div>

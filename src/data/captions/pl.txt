@@ -61,3 +61,10 @@ luxortemple|Pylon i obelisk świątyni w Luksorze
 philae|Świątynia na File na swojej wyspie, widziana z wody
 abusimbel|Cztery kolosy Ramzesa II w Abu Simbel
 qaitbay|Cytadela Kajtbaja w Aleksandrii za łodziami rybackimi
+hatdawn|Świątynia Hatszepsut pod skałami Deir el-Bahari, Luksor, w pierwszym świetle, z lotu ptaka
+hatshepsut|Rampa i tarasy świątyni Hatszepsut, Luksor
+karnakrams|Aleja sfinksów w Karnaku, Luksor
+philaepylon|Wielka brama świątyni Izydy na File, Asuan
+nefertari|Świątynia Nefertari w Abu Simbel
+redpyramid|Czerwona Piramida w Dahszur w wieczornym świetle
+komshoqafa|Anubis zajmuje się mumią, relief z katakumb Kom el-Szukafa, Aleksandria

@@ -5,8 +5,9 @@ import State from './State.astro';
 import { ui, num } from '../data/ui.js';
 import { atlas, entries, used, count } from '../data/atlas.js';
 import { href } from '../data/langs.js';
+import { guideTours } from '../data/travel.js'; // the guides have their own places above
 import '../styles/atlas.css';
-const { lang } = Astro.props, A = atlas(lang), all = entries(lang);
+const { lang } = Astro.props, A = atlas(lang), all = entries(lang).filter((e) => !(e.dir === 'articles' && guideTours[e.x.slug]));
 // Twelve pieces, one subject after the other, so that no four in a row come from the same one.
 const lines = used.map((c) => all.filter((e) => e.cat[0] === c)), list = []; for (let i = 0; list.length < 12 && lines.some((l) => l[i]); i++) for (const l of lines) if (l[i] && list.length < 12) list.push(l[i]);
 ---

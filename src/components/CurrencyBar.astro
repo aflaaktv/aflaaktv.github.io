@@ -7,14 +7,15 @@ import { fresh, localeOf } from '../lib/currency.js';
 // the reader's pick is remembered in their own browser only (currency.js).
 // The rate's date stands inside the list, and nowhere else on the page.
 const { lang } = Astro.props;
-const w = guideWords[lang] ?? guideWords.en;
+const w = guideWords[lang]; // other languages have no words for it: the rates alone, and the dollar stands
 const show = fresh(rates);
 const codes = CURRENCIES.filter((c) => rates.rates[c] > 0);
 const names = new Intl.DisplayNames([localeOf(lang)], { type: 'currency' });
 const dated = new Intl.DateTimeFormat(localeOf(lang), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(rates.updated));
 const data = JSON.stringify({ lang, updated: rates.updated, rates: rates.rates }).replace(/</g, '\\u003c');
 ---
-{show && <div class="curbar"><label for="currency-pick">{w.currency}</label><select id="currency-pick" data-currency>
+{show && !w && <script type="application/json" id="rates" set:html={data} />}
+{show && w && <div class="curbar"><label for="currency-pick">{w.currency}</label><select id="currency-pick" data-currency>
   <option disabled>{w.dated} {dated}</option>
   {codes.map((c) => <option value={c} selected={c === 'USD'}>{c} — {names.of(c)}</option>)}
 </select><script type="application/json" id="rates" set:html={data} /></div>}

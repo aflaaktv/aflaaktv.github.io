@@ -13,6 +13,6 @@ for f in [x for x in glob.glob(D+'/**/*.html',recursive=True) if '/google' not i
     for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>',h,re.S):json.loads(m)
     if not re.search(r'<title>[^<]{8,}',h):bad.append((p,'title'))
     # Chinese says in 20 characters what others say in 40
-    if re.search(r'class="hero"',h) and not re.search(r'class="dek"[^>]*>[^<]{%d,}'%(20 if p.startswith('/zh-') else 40),h):bad.append((p,'dek'))
+    if re.search(r'class="hero"',h) and not any(len(re.sub('<[^>]*>','',d))>=(20 if p.startswith('/zh-') else 40) for d in re.findall(r'<p class="dek"[^>]*>(.*?)</p>',h,re.S)):bad.append((p,'dek'))
     for a,b in re.findall(r'href="#([^"]+)"|id="([^"]+)"',h):pass
 print(len(pages),'pages; noindex',len(no));print('broken',links.most_common(20));print('bad',bad[:20],len(bad));print([n for n in no if '/films/' in n][:20])

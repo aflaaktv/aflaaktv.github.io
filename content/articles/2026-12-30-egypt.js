@@ -6,7 +6,7 @@ export default {
     "civilizations"
   ],
   "state": "established",
-  "pic": "giza",
+  "pic": "hatdawn",
   "figs": [
     [
       "sphinx",

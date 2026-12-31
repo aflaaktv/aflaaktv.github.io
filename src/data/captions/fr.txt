@@ -61,3 +61,10 @@ luxortemple|Le pylône et l’obélisque du temple de Louxor
 philae|Le temple de Philae sur son île, vu depuis l’eau
 abusimbel|Les quatre colosses de Ramsès II à Abou Simbel
 qaitbay|La citadelle de Qaitbay à Alexandrie derrière les bateaux de pêche
+hatdawn|Le temple d’Hatchepsout sous les falaises de Deir el-Bahari, Louxor, aux premières lueurs, vu du ciel
+hatshepsut|La rampe et les terrasses du temple d’Hatchepsout, Louxor
+karnakrams|L’allée des sphinx de Karnak, Louxor
+philaepylon|La grande porte du temple d’Isis à Philae, Assouan
+nefertari|Le temple de Néfertari à Abou Simbel
+redpyramid|La Pyramide rouge de Dahchour dans la lumière du soir
+komshoqafa|Anubis veille sur une momie, relief des catacombes de Kôm el-Chouqafa, Alexandrie

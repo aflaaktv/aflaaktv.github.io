@@ -819,5 +819,111 @@
    "قلعة قايتباي في الإسكندرية خلف مراكب الصيد"
   ],
   "tall": 720
+ },
+ "hatdawn": {
+  "w": 1958,
+  "h": 1227,
+  "x": 50,
+  "y": 62,
+  "c": "#c98a55",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg",
+  "cap": [
+   "The temple of Hatshepsut under the cliffs of Deir el-Bahari, Luxor, in the first light, seen from the air",
+   "معبد حتشبسوت تحت جبل الدير البحري في الأقصر مع أول الضوء، من الجو"
+  ],
+  "tall": 683
+ },
+ "hatshepsut": {
+  "w": 1233,
+  "h": 784,
+  "x": 50,
+  "y": 60,
+  "c": "#c79a63",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Valle_de_las_Reyes,_Luxor,_Egipto,_2022-04-03,_DD_118.jpg",
+  "cap": [
+   "The ramp and terraces of the temple of Hatshepsut, Luxor",
+   "منحدر معبد حتشبسوت ومصاطبه في الأقصر"
+  ]
+ },
+ "karnakrams": {
+  "w": 1181,
+  "h": 784,
+  "x": 62,
+  "y": 45,
+  "c": "#b98b56",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_139.jpg",
+  "cap": [
+   "The avenue of sphinxes at Karnak, Luxor",
+   "طريق الكباش في الكرنك، الأقصر"
+  ]
+ },
+ "philaepylon": {
+  "w": 1306,
+  "h": 784,
+  "x": 50,
+  "y": 50,
+  "c": "#bf915a",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:File,_Asuán,_Egipto,_2022-04-01,_DD_144.jpg",
+  "cap": [
+   "The great gate of the temple of Isis at Philae, Aswan",
+   "البوابة الكبرى لمعبد إيزيس في فيلة، أسوان"
+  ]
+ },
+ "nefertari": {
+  "w": 1198,
+  "h": 784,
+  "x": 50,
+  "y": 65,
+  "c": "#b87d4d",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Templo_de_Nefertari,_Abu_Simbel,_Egipto,_2022-04-02,_DD_153.jpg",
+  "cap": [
+   "The temple of Nefertari at Abu Simbel",
+   "معبد نفرتاري في أبو سمبل"
+  ]
+ },
+ "redpyramid": {
+  "w": 1049,
+  "h": 784,
+  "x": 50,
+  "y": 60,
+  "c": "#c08a4a",
+  "by": "Middle East Minorities",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Red_Pyramid_at_Dahshur_in_evening_light,_Egypt,_2020.jpg",
+  "cap": [
+   "The Red Pyramid at Dahshur in the evening light",
+   "الهرم الأحمر في دهشور في ضوء المساء"
+  ]
+ },
+ "komshoqafa": {
+  "w": 1047,
+  "h": 784,
+  "x": 45,
+  "y": 50,
+  "c": "#8d7a63",
+  "by": "Following Hadrian",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Catacombs_of_Kom_El_Shoqafa,_Alexandria,_Egypt.jpg",
+  "cap": [
+   "Anubis tends a mummy, carved in the catacombs of Kom el-Shoqafa, Alexandria",
+   "أنوبيس يعتني بمومياء، نقش في مقابر كوم الشقافة بالإسكندرية"
+  ]
  }
 }

@@ -47,6 +47,9 @@ if (calc) {
   const students = calc.querySelector('[data-students]');
   const out = calc.querySelector('.calc-total');
   const count = (input) => Math.min(50, Math.max(0, Math.floor(Number(input?.value) || 0)));
+  // Two tickets of the same place exclude each other: ticking one takes the other off.
+  const pairs = [['saqqara', 'saqqara-all'], ['abusimbel', 'abusimbel-festival']];
+  calc.addEventListener('change', (e) => { const id = e.target.dataset?.item; if (e.target.checked) for (const p of pairs) if (p.includes(id)) for (const i of items) if (i !== e.target && p.includes(i.dataset.item)) i.checked = false; }, true);
   const total = () => {
     let sum = 0;
     for (const item of items) {

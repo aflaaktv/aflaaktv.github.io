@@ -8,7 +8,7 @@ export const tickets = {
     plans: [
       { id: 'two', items: ['giza', 'gem', 'saqqara'], name: N('يومان', 'Two days', 'Zwei Tage', 'Dos días', 'Deux jours', 'Due giorni', 'Dwa dni', 'Два дня') },
       { id: 'four', items: ['giza', 'gem', 'saqqara', 'valley', 'karnak'], name: N('أربعة أو خمسة أيام', 'Four or five days', 'Vier oder fünf Tage', 'Cuatro o cinco días', 'Quatre ou cinq jours', 'Quattro o cinque giorni', 'Cztery lub pięć dni', 'Четыре или пять дней') },
-      { id: 'week', items: ['giza', 'gem', 'saqqara', 'valley', 'karnak', 'philae', 'abusimbel'], name: N('أسبوع', 'A week', 'Eine Woche', 'Una semana', 'Une semaine', 'Una settimana', 'Tydzień', 'Неделя') },
+      { id: 'week', items: ['giza', 'gem', 'saqqara', 'valley', 'karnak', 'philae', 'abusimbel', 'catacombs', 'citadel'], name: N('أسبوع', 'A week', 'Eine Woche', 'Una semana', 'Une semaine', 'Una settimana', 'Tydzień', 'Неделя') },
     ],
     items: [
       { id: 'giza', egp: 700, name: N('أهرامات الجيزة وأبو الهول', 'Giza pyramids and Sphinx', 'Pyramiden von Gizeh und Sphinx', 'Pirámides de Guiza y Esfinge', 'Pyramides de Guizeh et Sphinx', 'Piramidi di Giza e Sfinge', 'Piramidy w Gizie i Sfinks', 'Пирамиды Гизы и Сфинкс') },

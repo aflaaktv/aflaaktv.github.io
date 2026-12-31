@@ -1,0 +1,23 @@
+---
+import rates from '../data/rates.json';
+import Photo from './Photo.astro';
+import { tw, places, tourName, bookUrl, days, planCost, stopCost } from '../data/travel.js';
+import { priceTag } from '../lib/currency.js';
+// Two, four or seven days in Egypt: each stop with its photo, its ticket, its guide
+// and a tour. All seven days stand in the page; src/scripts/dayplan.js shows the
+// chosen ones, and /articles/egypt/#plan-4 opens a choice.
+const { lang } = Astro.props, w = tw(lang), by = Object.fromEntries(places(lang).map((p) => [p.id, p])), say = (x) => x[lang] ?? x.en;
+---
+<section class="dayplan" id="plan">
+  <h2>{w.plans}</h2>
+  <div class="pickdays" role="group" aria-label={w.plans}>{[[2, w.days2], [4, w.days4], [7, w.days7]].map(([n, t]) => <button type="button" id={`plan-${n}`} data-days={n} aria-pressed={n === 7 ? 'true' : 'false'}>{t}</button>)}</div>
+  {[2, 4, 7].map((n) => <p class="plansum" data-sum={n} hidden={n !== 7}><span>{w.entry}</span> <Fragment set:html={priceTag(lang, planCost(n), rates)} /></p>)}
+  <ol class="daylist">{days.map((d, i) => <li data-day={i + 1}>
+    {d.move && <p class="move"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>{say(d.move[0])} – {say(d.move[1])}</p>}
+    <h3>{w.day} {i + 1}</h3>
+    {d.stops.map((s) => <div class="stop"><a class="stoppic" href={by[s[0]].to} tabindex="-1" aria-hidden="true"><Photo name={by[s[0]].pic} alt="" sizes="(max-width:860px) 34vw, 220px" /></a>
+      <div class="stopin"><h4><a href={by[s[0]].to}>{by[s[0]].name}</a></h4><p>{say(s[3])}</p><p class="placeprice">{w.ticket}: <Fragment set:html={priceTag(lang, stopCost(s), rates)} /></p></div>
+      <div class="stopact"><a class="bookbtn" rel="sponsored noopener" target="_blank" href={bookUrl(s[2], lang, 'eg-plan')} aria-label={`${w.bookNow}: ${tourName(s[2], lang)}`}>{w.bookNow}</a><small class="paid">{w.paid}</small></div></div>)}
+  </li>)}</ol>
+</section>
+<script>import '../scripts/dayplan.js';</script>

@@ -77,7 +77,7 @@ function quiz() {
   $$('.filter button').forEach((b) => (b.onclick = () => { $$('.filter button').forEach((x) => x.setAttribute('aria-pressed', x === b)); $$('.claims.index li').forEach((l) => (l.hidden = b.dataset.f !== '' && l.dataset.n !== b.dataset.f)); }));
 }
 // The search loads with its first opening (search.js).
-function search(lang) { const b = $('[data-open=search]'); let on; if (b) b.addEventListener('click', () => (on ??= import('./search.js').then((m) => m.open(lang)).catch(() => (on = null)))); }
+function search(lang) { let on; for (const b of $$('[data-open=search]')) b.addEventListener('click', () => (on ??= import('./search.js').then((m) => m.open(lang)).catch(() => (on = null)))); }
 // The encyclopedia: one state of the evidence at a time (also from an address such as #debunked), and a piece picked by chance.
 function atlas() {
   const all = $$('.entries li[data-s]'), box = $('[data-states]'), go = $('[data-lucky]'); if (!all.length) return;

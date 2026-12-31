@@ -1,15 +1,16 @@
 ---
 import Photo from './Photo.astro';
-import { tw, tours, bookUrl } from '../data/travel.js';
+import { tw, tours, tourName, bookUrl } from '../data/travel.js';
+// A tour as a card: the photo of what it visits, its name, the booking button and
+// under it, always, the small note that the link is paid.
 const { tour, lang, cmp } = Astro.props;
-const w = tw(lang), t = tours[tour], say = t[lang] ?? t.en;
+const w = tw(lang), name = tourName(tour, lang);
 ---
 <article class="tourcard">
-  <div class="tourpic"><Photo name={t.pic} alt="" /></div>
+  <div class="tourpic"><Photo name={tours[tour].pic} alt="" sizes="(max-width:860px) 280px, 33vw" /></div>
   <div class="tourin">
-    <h3>{say[0]}</h3>
-    <ul>{say.slice(1).map((x) => <li>{x}</li>)}</ul>
-    <a class="bookbtn" rel="sponsored noopener" target="_blank" href={bookUrl(tour, lang, cmp)} aria-label={`${w.bookNow}: ${say[0]}`}>{w.bookNow}</a>
+    <h3>{name}</h3>
+    <a class="bookbtn" rel="sponsored noopener" target="_blank" href={bookUrl(tour, lang, cmp)} aria-label={`${w.bookNow}: ${name}`}>{w.bookNow}</a>
     <p class="paid">{w.paid}</p>
   </div>
 </article>

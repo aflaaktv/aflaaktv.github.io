@@ -26,7 +26,7 @@ export function converted(lang, egp, code, rates) {
 }
 export const aboutText = (lang, egp, code, rates) => {
   const c = converted(lang, egp, code, rates);
-  return c ? `(${ABOUT[lang] ?? ABOUT.en} ${c})` : '';
+  return c ? `(${ABOUT[lang] ?? '≈'} ${c})` : '';
 };
 // Fresh for seven days from the day the source dated the rate.
 export const fresh = (data, now = Date.now()) => {
@@ -51,6 +51,8 @@ export function annotate(html, lang, data) {
   });
   return html.split(/(<[^>]*>)/g).map((part) => (part.startsWith('<') ? part : wrap(part))).join('');
 }
+// One price outside a text (cards, plans, the calculator), with the dollar beside it.
+export const priceTag = (lang, n, data) => { const c = fresh(data) ? aboutText(lang, n, 'USD', data.rates) : ''; return `<span class="price" data-egp="${n}">${egpText(lang, n)}${c ? `<span class="conv"> ${c}</span>` : ''}</span>`; };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // The same for a plain text (the dek and the "in short" lines).
 export const annotateText = (text, lang, data) => annotate(esc(text ?? ''), lang, data);

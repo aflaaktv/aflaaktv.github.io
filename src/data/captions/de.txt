@@ -61,3 +61,10 @@ luxortemple|Pylon und Obelisk des Luxor-Tempels
 philae|Der Philae-Tempel auf seiner Insel, vom Wasser aus gesehen
 abusimbel|Die vier Kolosse Ramses’ II. in Abu Simbel
 qaitbay|Die Zitadelle von Qaitbay in Alexandria hinter den Fischerbooten
+hatdawn|Der Tempel der Hatschepsut unter den Felsen von Deir el-Bahari, Luxor, im ersten Licht, aus der Luft
+hatshepsut|Rampe und Terrassen des Hatschepsut-Tempels, Luxor
+karnakrams|Die Sphingenallee von Karnak, Luxor
+philaepylon|Das große Tor des Isis-Tempels von Philae, Assuan
+nefertari|Der Tempel der Nefertari in Abu Simbel
+redpyramid|Die Rote Pyramide von Dahschur im Abendlicht
+komshoqafa|Anubis versorgt eine Mumie, Relief in den Katakomben von Kom el-Schoqafa, Alexandria

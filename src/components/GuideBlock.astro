@@ -1,26 +1,31 @@
 ---
 import TourCard from './TourCard.astro';
-import { tw, tours, bookUrl, guideFacts } from '../data/travel.js';
+import PlaceCards from './PlaceCards.astro';
+import DayPlan from './DayPlan.astro';
+import { tw, tourName, bookUrl, guideTours, gizaFacts as f } from '../data/travel.js';
+import { group } from '../lib/currency.js';
+// Under the opening photo of a guide: for the country its places and day plans, for
+// Giza its facts, and for every guide its tours and the booking bar.
 const { slug, lang } = Astro.props;
-const w = tw(lang), f = guideFacts[slug], say = (x) => x[lang] ?? x.en;
-const first = f.tours[0], firstSay = tours[first][lang] ?? tours[first].en;
+const w = tw(lang), g = guideTours[slug], say = (x) => x[lang] ?? x.en, first = g.tours[0];
 ---
-<section class="guideblock" id="days">
-  <h2>{w.gizaFacts}</h2>
-  <dl class="facts">
-    <div><dt>{w.ticket}</dt><dd>{f.ticketEgp.toLocaleString('en-US')} {w.egp}</dd></div>
-    <div><dt>{w.opens}</dt><dd>{say(f.opens)}</dd></div>
-    <div><dt>{w.lastEntry}</dt><dd>{say(f.last)}</dd></div>
-    <div><dt>{w.enough}</dt><dd>{w.halfDay}</dd></div>
-  </dl>
-  <p class="note">{w.factsNote}</p>
-  <h2>{w.tours}</h2>
-  <div class="tourgrid">{f.tours.map((t) => <TourCard tour={t} lang={lang} cmp={f.cmp} />)}</div>
-</section>
+<div class="guideblock">
+  {slug === 'egypt' && <section><h2>{w.places}</h2><PlaceCards lang={lang} /></section>}
+  {slug === 'egypt' && <DayPlan lang={lang} />}
+  {slug === 'giza-guide' && <section><h2 class="hush">{w.gizaFacts}</h2>
+    <dl class="facts">
+      <div><dt>{w.ticket}</dt><dd><span data-egp={f.ticketEgp}>{group(lang, f.ticketEgp)} {lang === 'ar' ? 'جنيه' : 'EGP'}</span></dd></div>
+      <div><dt>{w.opens}</dt><dd>{say(f.opens)}</dd></div>
+      <div><dt>{w.lastEntry}</dt><dd>{say(f.last)}</dd></div>
+      <div><dt>{w.enough}</dt><dd>{w.halfDay}</dd></div>
+    </dl>
+    <p class="note">{w.factsNote}</p></section>}
+  <section id="tours"><h2>{w.tours}</h2><div class="rail">{g.tours.map((t) => <TourCard tour={t} lang={lang} cmp={g.cmp} />)}</div></section>
+</div>
 <aside class="bookbar">
-  <span class="bookname">{firstSay[0]}</span>
+  <span class="bookname">{tourName(first, lang)}</span>
   <span class="bookact">
-    <a class="bookbtn" rel="sponsored noopener" target="_blank" href={bookUrl(first, lang, f.cmp)} aria-label={`${w.bookNow}: ${firstSay[0]}`}>{w.bookNow}</a>
+    <a class="bookbtn" rel="sponsored noopener" target="_blank" href={bookUrl(first, lang, g.cmp)} aria-label={`${w.bookNow}: ${tourName(first, lang)}`}>{w.bookNow}</a>
     <small class="paid">{w.paid}</small>
   </span>
 </aside>

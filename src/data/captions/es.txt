@@ -61,3 +61,10 @@ luxortemple|El pilono y el obelisco del Templo de Luxor
 philae|El templo de Filae en su isla, visto desde el agua
 abusimbel|Los cuatro colosos de Ramsés II en Abu Simbel
 qaitbay|La ciudadela de Qaitbay en Alejandría tras los barcos de pesca
+hatdawn|El templo de Hatshepsut bajo los acantilados de Deir el-Bahari, Luxor, con la primera luz, desde el aire
+hatshepsut|La rampa y las terrazas del templo de Hatshepsut, Luxor
+karnakrams|La avenida de esfinges de Karnak, Luxor
+philaepylon|La gran puerta del templo de Isis en Filé, Asuán
+nefertari|El templo de Nefertari en Abu Simbel
+redpyramid|La Pirámide Roja de Dahshur con la luz de la tarde
+komshoqafa|Anubis atiende una momia, relieve de las catacumbas de Kom el-Shoqafa, Alejandría
