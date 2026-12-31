@@ -23,11 +23,7 @@ const index = [
     </div>
     <form class="searchbox" id="travel-search" data-egypt={guideHref(lang, 'egypt')} data-enc={href(lang, 'encyclopedia/')} data-q-travel={w.where} data-q-enc={w.readAbout}>
       <input type="search" id="travel-q-input" placeholder={w.where} aria-label={w.where} autocomplete="off" />
-      <div class="days" id="travel-days">
-        <button type="button" data-days="2" aria-pressed="false">{w.days2}</button>
-        <button type="button" data-days="4" aria-pressed="true">{w.days4}</button>
-        <button type="button" data-days="7" aria-pressed="false">{w.days7}</button>
-      </div>
+      {/* The 2/4/7-day buttons return when the plan page is built. */}
       <button class="searchbtn" type="submit">{w.search}</button>
       <ol class="travelhits" id="travel-hits" hidden></ol>
     </form>

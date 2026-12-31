@@ -1,4 +1,4 @@
-# 0c65aa124e
+# 9674e17209
 T Egitto: guida ai suoi siti antichi e alle sue attrazioni
 D Che cosa vedere in Egitto in due giorni o in una settimana, con prezzi dei biglietti e orari letti sui siti ufficiali il 30 dicembre 2026.
 S Due giorni: Giza, il Grande Museo Egiziano e Saqqara.
@@ -16,12 +16,12 @@ L'Egitto ha piramidi di circa 4.500 anni e templi dove la pittura aderisce ancor
 ## I luoghi
 
 - **Piramidi di Giza e Sfinge:** la Grande Piramide e una statua scolpita nella roccia stessa dell'altopiano. Biglietto per adulto straniero EGP 700. Apre alle 7 AM, ultimo ingresso alle 4 PM [booking].
-- **Grande Museo Egiziano:** le gallerie di Tutankhamon e le barche di Cheope. Biglietto per adulto straniero EGP 1.830. Gallerie dalle 9 AM alle 6 PM, sabato e mercoledì fino alle 9 PM [gem].
+- **Grande Museo Egiziano:** le gallerie di Tutankhamon e le barche di Cheope. Biglietto per adulto straniero EGP 1.900. Gallerie dalle 9 AM alle 6 PM, sabato e mercoledì fino alle 9 PM [gem].
 - **Saqqara:** la piramide a gradoni di Djoser e i più antichi Testi delle Piramidi, nella piramide di Unas [saqqara]. Biglietto dell'area EGP 600, biglietto completo EGP 1.400. Dalle 8 AM alle 4 PM [booking].
 - **Valle dei Re, Luxor:** più di 60 tombe del Nuovo Regno. Biglietto EGP 750, tomba di Tutankhamon EGP 700 in più. Dalle 6 AM alle 5 PM [booking].
 - **Karnak, Luxor:** una sala con 134 colonne. Biglietto EGP 600. Dalle 6 AM alle 5 PM [booking].
 - **File, Assuan:** l'ultima iscrizione geroglifica datata che conosciamo, del 394 d.C. Biglietto EGP 550. Dalle 7 AM alle 4 PM [booking].
-- **Abu Simbel:** templi spostati interi nel 1968 per salvarli dalle acque dell'Alta Diga. La lista del ministero indica EGP 750; il sito di prenotazione chiede EGP 822, e EGP 1.200 il 22 febbraio e il 22 ottobre. Dalle 6 AM alle 5 PM [ministry] [booking].
+- **Abu Simbel:** templi spostati interi nel 1968 per salvarli dalle acque dell'Alta Diga. Biglietto EGP 822, e EGP 1.272 il 22 febbraio e il 22 ottobre. Dalle 6 AM alle 5 PM [ministry] [booking].
 - **Dendera, Qena:** un soffitto astronomico e colonne sormontate dal volto della dea Hathor. Biglietto EGP 300. Dalle 7 AM alle 5 PM [booking].
 - **Alessandria:** le catacombe di Kom el-Shoqafa e la Cittadella di Qaitbay, EGP 200 ciascuna. Catacombe dalle 9 AM alle 5 PM, cittadella fino alle 6 PM [booking].
 

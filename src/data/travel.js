@@ -66,9 +66,9 @@ export const tours = {
     en: ['Valley of the Kings and Hatshepsut temple', '5 hours with a guide and lunch', 'Hotel pickup and drop-off in Luxor'] },
 };
 
-// Language prefixes tried on GetYourGuide 30 Dec 2026: ar-eg, de-de and
-// ru-ru opened in their language; the same form is used for the other
-// guide languages.
+// Language prefixes tried on GetYourGuide: ar-eg, de-de and ru-ru on
+// 30 Dec 2026, and es-es, fr-fr, it-it and pl-pl on 31 Dec 2026. Each
+// opened the tour page in its own language with the partner link.
 export const gygPrefix = { ar: 'ar-eg/', de: 'de-de/', es: 'es-es/', fr: 'fr-fr/', it: 'it-it/', pl: 'pl-pl/', ru: 'ru-ru/' };
 export const bookUrl = (tour, lang, cmp) =>
   `https://www.getyourguide.com/${gygPrefix[lang] ?? ''}${tours[tour].path}/?partner_id=RKVEMFD&utm_medium=online_publisher&cmp=${cmp}`;
