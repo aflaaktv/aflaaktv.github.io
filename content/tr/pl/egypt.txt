@@ -1,4 +1,4 @@
-# 084f7a38b6
+# 58eff575ea
 T Egipt: przewodnik po starożytnych miejscach i zabytkach
 D Co zobaczyć w Egipcie w dwa dni lub w tydzień, z cenami biletów i godzinami odczytanymi na oficjalnych stronach 30 grudnia 2026 roku.
 S Dwa dni: Giza, Wielkie Muzeum Egipskie i Sakkara.
@@ -16,8 +16,8 @@ Egipt ma piramidy liczące około 4,500 lat i świątynie, na których ścianach
 ## Miejsca
 
 - **Piramidy w Gizie i Sfinks:** Wielka Piramida i posąg wykuty w skale samego płaskowyżu. Bilet dla dorosłego cudzoziemca EGP 700. Otwarcie 7 AM, ostatnie wejście 4 PM [booking].
-- **Wielkie Muzeum Egipskie:** galerie Tutanchamona i łodzie Chufu. Bilet dla dorosłego cudzoziemca EGP 1,900. Galerie 9 AM do 6 PM, w sobotę i środę do 9 PM [gem].
-- **Sakkara:** piramida schodkowa Dżosera i najstarsze Teksty Piramid, w piramidzie Unasa [saqqara]. Bilet na teren EGP 600, bilet łączony EGP 1,400. 8 AM do 4 PM [booking].
+- **Wielkie Muzeum Egipskie:** galerie Tutanchamona i łodzie Chufu. Bilet dla dorosłego cudzoziemca EGP 1 900 od 1 stycznia 2027. Galerie 9 AM do 6 PM, w sobotę i środę do 9 PM [gem].
+- **Sakkara:** piramida schodkowa Dżosera i najstarsze Teksty Piramid, w piramidzie Unasa [saqqara]. Bilet na teren EGP 600, bilet łączony EGP 1 400. 8 AM do 4 PM [booking].
 - **Dolina Królów, Luksor:** ponad 60 grobowców z okresu Nowego Państwa. Bilet EGP 750, grobowiec Tutanchamona EGP 700 dodatkowo. 6 AM do 5 PM [booking].
 - **Karnak, Luksor:** sala ze 134 kolumnami. Bilet EGP 600. 6 AM do 5 PM [booking].
 - **File, Asuan:** ostatnia znana datowana inskrypcja hieroglificzna, z 394 roku n.e. Bilet EGP 550. 7 AM do 4 PM [booking].

@@ -1,8 +1,8 @@
-# c189c0ffab
+# 374d292983
 T Visiter Saqqarah : billets, horaires et à voir
 D Saqqarah coûte EGP 600, le billet tout compris EGP 1 400. Quel billet choisir, ce que renferment la pyramide de Djéser et le Sérapéum, et comment y aller depuis Le Caire.
 S Ouvre à 8 h, dernière entrée à 16 h ; billet du site EGP 600.
-S Billet tout compris EGP 1 400 ; le Sérapéum est inclus dans le billet du site.
+S Billet tout compris EGP 1 400 ; le Sérapéum est un billet supplémentaire, EGP 340.
 S Prévoyez trois heures, le matin.
 ===
 Saqqarah ouvre à 8 h du matin, la dernière entrée est à 16 h [s2], et un adulte étranger paie EGP 600 pour le site [s1]. C'est là que se trouve la plus ancienne pyramide d'Égypte, et une dont les murs intérieurs sont couverts d'écriture. Prévoyez au moins trois heures.
@@ -24,7 +24,7 @@ Saqqarah n'a jamais été que des pyramides. Des vizirs et des généraux y fure
 - **La pyramide d'Ounas :** de l'extérieur, un tas de pierres. L'essentiel est dedans, où les textes couvrent les murs [s7].
 - **La pyramide de Téti :** elle ressemble aujourd'hui à une colline naturelle, mais les passages du dessous sont intacts, et des étoiles dorées sur bleu couvrent le plafond de la chambre funéraire [s8].
 - **La tombe de Mérérouka, billet supplémentaire :** vizir et gendre du roi Téti. Elle compte 30 pièces, des scènes de pêche, de chasse aux oiseaux et aux hippopotames, et une statue grandeur nature sortant d'une porte [s9].
-- **Le Sérapéum :** les galeries des taureaux Apis. Vingt-quatre sarcophages de pierre subsistent, la plupart pesant environ 40 tonnes sans le couvercle [s14].
+- **Le Sérapéum, billet supplémentaire :** les galeries des taureaux Apis. Vingt-quatre sarcophages de pierre subsistent, la plupart pesant environ 40 tonnes sans le couvercle [s14].
 - **Les tombes du Nouvel Empire, billet supplémentaire :** la plus connue est celle d'Horemheb, principal général de Toutânkhamon avant de devenir roi lui-même [s10].
 
 ## Billets
@@ -33,7 +33,7 @@ Saqqarah n'a jamais été que des pyramides. Des vizirs et des généraux y fure
 - **Billet tout compris** — Adulte étranger : EGP 1 400 · Étudiant étranger : 700
 - **Dans la pyramide de Djéser, en plus** — Adulte étranger : EGP 280 · Étudiant étranger : 140
 - **La Tombe du Sud, en plus** — Adulte étranger : EGP 300 · Étudiant étranger : 150
-- **Le Sérapéum** — inclus dans le billet du site de Saqqarah ; il n'a pas de prix séparé
+- **Le Sérapéum, en supplément** — Adulte étranger : EGP 340 · Étudiant étranger : 170
 - **Tombes des nobles et du Nouvel Empire, en plus** — Adulte étranger : EGP 400 · Étudiant étranger : 200
 - **La tombe de Mérérouka, en plus** — Adulte étranger : EGP 200 · Étudiant étranger : 100
 
@@ -47,9 +47,9 @@ Les prix viennent de la page Saqqarah du ministère et sont les mêmes sur le si
 
 ## Quel billet acheter ?
 
-- **Si vous manquez de temps :** le site avec le Sérapéum et l'intérieur de la pyramide de Djéser, EGP 880 au total.
+- **Si vous manquez de temps :** le site, l'intérieur de la pyramide de Djéser et le Sérapéum, EGP 1 220 au total.
 - **Si vous voulez les tombes sculptées :** prenez le billet tout compris. Achetés un à un avec le billet du site, la pyramide de Djéser, la Tombe du Sud, Mérérouka et les tombes des nobles et du Nouvel Empire reviennent à EGP 1 780.
-- **Le Sérapéum :** il n'a pas de billet séparé. Il est inclus dans le billet du site de Saqqarah, vous n'avez donc pas besoin du billet tout compris pour lui.
+- **Attention au Sérapéum :** ni la page du ministère ni sa liste de prix ne le nomment parmi ce que couvre le billet tout compris [s1] [s4]. Demandez avant d'acheter.
 
 ## Horaires
 
@@ -75,7 +75,7 @@ Le sol est de sable et de gravier, et certaines tombes ont des marches raides [s
 
 ## Erreurs fréquentes
 
-- **N'acheter que le billet du site, puis découvrir le reste :** l'intérieur de la pyramide de Djéser et Mérérouka demandent d'autres billets. Décidez avant le guichet.
+- **N'acheter que le billet du site, puis découvrir le reste :** l'intérieur de la pyramide de Djéser, le Sérapéum et Mérérouka demandent d'autres billets. Décidez avant le guichet.
 - **Ne voir que la pyramide à degrés :** les plus beaux reliefs sont dans les tombes, pas dans la pyramide.
 - **Arriver après 14 h :** vous ne verrez pas plus de deux lieux.
 - **Compter sur les espèces :** les distributeurs de billets à Saqqarah prennent les cartes bancaires [s17]. Apportez une carte, et de petits billets pour le reste.

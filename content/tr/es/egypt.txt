@@ -1,4 +1,4 @@
-# 084f7a38b6
+# 58eff575ea
 T Egipto: guía de sus sitios antiguos y lugares de interés
 D Qué ver en Egipto en dos días o en una semana, con los precios de las entradas y los horarios consultados en los sitios oficiales el 30 de diciembre de 2026.
 S Dos días: Guiza, el Gran Museo Egipcio y Saqqara.
@@ -16,8 +16,8 @@ Egipto tiene pirámides de unos 4,500 años de antigüedad y templos en cuyas pa
 ## Los lugares
 
 - **Pirámides de Guiza y Esfinge:** la Gran Pirámide y una estatua tallada en la propia roca de la meseta. Entrada de adulto extranjero: EGP 700. Abre a las 7 de la mañana, último acceso a las 4 de la tarde [booking].
-- **Gran Museo Egipcio:** las galerías de Tutankamón y las barcas de Keops. Entrada de adulto extranjero: EGP 1,900. Galerías de 9 de la mañana a 6 de la tarde, los sábados y miércoles hasta las 9 de la noche [gem].
-- **Saqqara:** la pirámide escalonada de Zoser y los Textos de las Pirámides más antiguos, en la pirámide de Unas [saqqara]. Entrada de la zona: EGP 600, entrada completa: EGP 1,400. De 8 de la mañana a 4 de la tarde [booking].
+- **Gran Museo Egipcio:** las galerías de Tutankamón y las barcas de Keops. Entrada de adulto extranjero: EGP 1.900 desde el 1 de enero de 2027. Galerías de 9 de la mañana a 6 de la tarde, los sábados y miércoles hasta las 9 de la noche [gem].
+- **Saqqara:** la pirámide escalonada de Zoser y los Textos de las Pirámides más antiguos, en la pirámide de Unas [saqqara]. Entrada de la zona: EGP 600, entrada completa: EGP 1.400. De 8 de la mañana a 4 de la tarde [booking].
 - **Valle de los Reyes, Luxor:** más de 60 tumbas del Imperio Nuevo. Entrada: EGP 750, tumba de Tutankamón: EGP 700 más. De 6 de la mañana a 5 de la tarde [booking].
 - **Karnak, Luxor:** una sala de 134 columnas. Entrada: EGP 600. De 6 de la mañana a 5 de la tarde [booking].
 - **Filé, Asuán:** la última inscripción jeroglífica fechada que conocemos, del año 394 d. C. Entrada: EGP 550. De 7 de la mañana a 4 de la tarde [booking].
