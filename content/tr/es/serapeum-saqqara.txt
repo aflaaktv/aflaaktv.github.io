@@ -1,0 +1,67 @@
+# 902e278bf3
+T ¿Para qué eran las cajas gigantes del Serapeo de Saqqara?
+D Ataúdes para toros sagrados, no cajas misteriosas. Qué dicen las inscripciones, el peso medido, cómo se movieron y si vale la pena la entrada extra.
+S 24 sarcófagos para los toros Apis; cuatro de ellos llevan inscripciones.
+S Unas 62 toneladas según el cálculo de Linant de Bellefonds.
+S Entrada extra: EGP 340 para un adulto extranjero, además de la entrada a Saqqara.
+K Seguro: este es el lugar de entierro de los toros Apis. Cuatro ataúdes inscritos, estelas funerarias fechadas y entierros hallados intactos lo dicen.
+K Probable: el método de bajar los ataúdes con arena. Los hallazgos de Mariette y su propia prueba lo apoyan.
+U Discutido: de quién es el ataúd con los espacios del nombre vacíos. Puede pertenecer al tiempo de Ptolomeo XII o de Cleopatra.
+U Desconocido: cuántos días llevó una caja desde el primer corte hasta el final.
+===
+Eran ataúdes para los toros Apis, toros vivos que los egipcios honraban como imagen del dios Ptah y enterraban casi como a reyes. Lo sabemos por las inscripciones en los propios ataúdes, por estelas funerarias fechadas y por entierros que Auguste Mariette encontró intactos en una parte más antigua del cementerio.
+
+## ¿Qué son las cajas?
+
+Bajo la arena de Saqqara corre un largo túnel tallado en la roca, con cámaras a ambos lados. En la parte a la que pueden entrar los visitantes, llamada las Grandes Bóvedas, quedan 24 sarcófagos de granito, basalto y otras piedras duras [s1].
+
+Los sacerdotes elegían un toro con marcas particulares en el pelaje. Vivía con grandes privilegios en Menfis y cuando moría era momificado y enterrado con una larga ceremonia. Esto siguió desde el tiempo de Amenhotep III hasta los Ptolomeos [s2], más de mil años. Príncipes y reyes dejaron aquí dones para los toros, entre ellos el príncipe Khaemwaset, hijo de Ramsés II [s2].
+
+## ¿Cómo sabemos que eran para toros?
+
+Muchos vídeos en línea dejan esta pregunta abierta. Dicen que las cajas se encontraron vacías y sin escritura. La mitad es verdad: 20 de las 24 no tienen inscripción. Pero las otras cuatro hablan [s1].
+
+- **Rey Amasis, granito rojo** — Fecha aproximada: hacia 550 a.C.; Qué nos dice: el texto se jacta de que ningún rey había hecho nunca uno en piedra tan costosa
+- **Cambises, rey de Persia, granito gris** — Fecha aproximada: hacia 525 a.C.; Qué nos dice: un don de un rey extranjero que gobernaba Egipto
+- **Rey Khabash** — Fecha aproximada: hacia 336 a.C.; Qué nos dice: un texto corto en la tapa da el segundo año de su reinado
+- **Uno ptolemaico tardío** — Fecha aproximada: probablemente siglo I a.C.; Qué nos dice: los espacios para el nombre del rey se dejaron vacíos
+
+Todo en la lista viene de la fuente [s1].
+
+Hay un segundo tipo de prueba. Estelas encontradas aquí registran las vidas y entierros de los toros. Una, ahora en el Louvre, fecha un entierro en el año 6 de Cambises, 524 a.C., y menciona las ofrendas y adornos hechos para el animal [s3]. Contradice la famosa historia en Heródoto de que Cambises mató él mismo al toro Apis.
+
+¿Por qué estaban vacíos, entonces? Porque fueron robados. Los saqueadores entraron en todas las cámaras de las Grandes Bóvedas, despedazaron las momias y amontonaron piedras sobre los ataúdes. Pero Mariette, que abrió el lugar a mediados del siglo XIX, encontró entierros intactos en una parte más antigua del mismo cementerio [s1].
+
+## ¿Cuánto pesan de verdad?
+
+Muchos sitios dicen 100 toneladas cada uno. La medida publicada es menor.
+
+El ingeniero Linant de Bellefonds calculó uno de los grandes: 37,6 toneladas por la caja y 24,4 por la tapa, unas 62 toneladas en total [s1]. Por fuera mide 2,32 metros de alto y ancho y 3,85 metros de largo.
+
+Unas sesenta y dos toneladas es enorme. No necesita exageración.
+
+## ¿Cómo los llevaron bajo tierra?
+
+Los obreros también dejaron rastros de eso [s1].
+
+- **Arrastre:** en un nicho Mariette encontró dos cabrestantes de madera horizontales, cada uno accionado con ocho palancas. En el suelo del túnel vio las marcas de los rodillos sobre los que se habían movido los ataúdes.
+- **Descenso:** los suelos de las cámaras están dos o tres metros bajo el túnel. Así llenaban la cámara de arena, arrastraban el ataúd sobre ella y sacaban la arena poco a poco hasta que el ataúd bajaba a su sitio. Mariette encontró uno detenido a mitad de camino, probó el método él mismo y funcionó.
+
+## ¿Puede el cobre cortar granito?
+
+No el cobre solo. La arena corta y la sierra de cobre la mueve.
+
+El investigador Denys Stocks lo probó en Asuán en 1999. Con una sierra de cobre y arena, los obreros cortaron una ranura de 95 centímetros de largo y 3 centímetros de profundidad en unas 14 horas, y la sierra perdió 7,5 milímetros de su filo [s4] [s5]. Es trabajo lento y cansado, pero se puede hacer. Un Estado con años para gastar puede ser paciente.
+
+En cuanto a la afirmación de que las superficies son planas hasta diezmilésimas de pulgada, viene de vídeos en línea [s6]. No encontramos ninguna medida publicada que cualquiera pueda comprobar.
+
+## ¿Vale la pena la entrada extra?
+
+Creemos que sí. Ningún otro lugar en Egipto es como este túnel.
+
+- **Precio:** EGP 340 para un adulto extranjero y 170 para un estudiante, además de la entrada a Saqqara de EGP 600, o 300 para un estudiante [s7].
+- **Compruebe la entrada completa:** cuesta EGP 1.400, y su página no menciona el Serapeo. Pregunte en taquilla antes de pagar.
+- **Dónde:** al noroeste de la Pirámide Escalonada, un poco apartado de ella [s8].
+- **Busque:** la tapa que está ligeramente desplazada en un ataúd. Por la rendija puede ver qué gruesa es la pared.
+
+Qué ver antes y después, cómo llegar desde El Cairo y qué tumbas abiertas son las más bellas están en nuestra [[articles/saqqara-guide|guía para visitar Saqqara]]. Para el príncipe que trabajó aquí antes de que se tallaran estos grandes túneles, lea [[news/saqqara-khaemwaset-sarcophagi|nuestra historia sobre los sarcófagos de Khaemwaset]].

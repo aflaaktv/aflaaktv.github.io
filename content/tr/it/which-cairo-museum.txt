@@ -1,0 +1,72 @@
+# c1de27b919
+T Quale museo del Cairo visitare, e che cosa è dove adesso?
+D Dove sono oggi la maschera di Tutankhamon, le mummie reali e la Tavolozza di Narmer, quanto costa ogni museo e come farne stare due in un giorno.
+S La maschera e la collezione di Tutankhamon sono al Grande Museo Egizio.
+S Le mummie reali sono al Museo della Civiltà a Fustat.
+S La Tavolozza di Narmer e l'oro di Tanis sono ancora al museo di Tahrir.
+K Certo: dove è la collezione di Tutankhamon, dove sono le mummie reali e i prezzi sui siti di prenotazione.
+K Probabile: che tutto nell'elenco sia esposto il giorno della tua visita. Le gallerie a volte chiudono per manutenzione.
+U Discusso: quanti oggetti possiede il museo di Tahrir. Un rapporto dice 100.000 esposti, un altro circa 170.000 in tutto l'edificio.
+U Sconosciuto: il nuovo prezzo del Museo della Civiltà dopo il 1 aprile 2027.
+===
+Se hai tempo per uno solo, vai al Grande Museo Egizio vicino alle piramidi, che ha la maschera di Tutankhamon e tutta la sua collezione. Le mummie reali sono nel Museo Nazionale della Civiltà Egizia a Fustat, e la Tavolozza di Narmer e l'oro di Tanis sono ancora nel vecchio museo in piazza Tahrir.
+
+Molti libri e articoli più vecchi mandano ancora la gente nell'edificio sbagliato, perché gli oggetti si sono spostati tra il 2021 e il 2025. Questo elenco ti dice dove trovare oggi ogni pezzo famoso.
+
+## Dov'è l'oggetto che vuoi vedere?
+
+- **La maschera d'oro e il trono di Tutankhamon** — Dov'è adesso: Grande Museo Egizio [s1] [s14]
+- **La mummia stessa di Tutankhamon** — Dov'è adesso: non in un museo. È ancora nella sua tomba nella Valle dei Re, Luxor [s1]
+- **Il colosso di Ramesse II e l'obelisco sospeso** — Dov'è adesso: Grande Museo Egizio. L'obelisco è fuori dall'ingresso e il colosso è la prima cosa nella sala [s1]
+- **Le due barche di Cheope** — Dov'è adesso: Grande Museo Egizio, in un edificio loro [s1]
+- **I mobili della regina Hetepheres, madre di Cheope** — Dov'è adesso: Grande Museo Egizio, Galleria 2, spostati da Tahrir [s1]
+- **Le mummie di Ramesse II e di Hatshepsut** — Dov'è adesso: Museo Nazionale della Civiltà Egizia [s2] [s3]
+- **La Tavolozza di Narmer** — Dov'è adesso: museo di Tahrir [s4]
+- **I tesori di Tanis e la maschera d'oro di Psusennes I** — Dov'è adesso: museo di Tahrir [s4]
+- **I tesori di Yuya e Thuya** — Dov'è adesso: museo di Tahrir [s4]
+- **Statue di Cheope, Chefren e Micerino** — Dov'è adesso: museo di Tahrir [s4]
+- **La minuscola statuetta con il nome di Cheope, alta 7,5 cm** — Dov'è adesso: museo di Tahrir, Sala 32 [s5]
+
+I pezzi possono spostarsi o uscire in prestito. Se viaggi per un oggetto, chiedi al museo prima di prenotare.
+
+## Come si confrontano i tre musei?
+
+I prezzi sono per un adulto straniero, letti il 30 dicembre 2026.
+
+- **Vai per** — Grande Museo Egizio: Tutankhamon e le barche di Cheope; Museo di Tahrir: gli inizi dell'Egitto e l'oro di Tanis; Museo della Civiltà: le mummie reali
+- **Biglietto** — Grande Museo Egizio: EGP 1.900 dal 1° gennaio 2027 [s6]; Museo di Tahrir: EGP 550 [s7]; Museo della Civiltà: EGP 550 [s8]
+- **Studenti** — Grande Museo Egizio: EGP 950; Museo di Tahrir: EGP 275; Museo della Civiltà: EGP 300
+- **Orari** — Grande Museo Egizio: gallerie fino alle 6 di sera, mercoledì e sabato fino alle 9 di sera [s6]; Museo di Tahrir: dalle 9 del mattino, ultimo ingresso alle 4 del pomeriggio [s9]; Museo della Civiltà: dalle 9 alle 5, e il venerdì anche dalle 6 alle 9 di sera [s8]
+- **Tempo che ti serve** — Grande Museo Egizio: da 4 a 5 ore [s10]; Museo di Tahrir: da 2 a 3 ore [s10]; Museo della Civiltà: da 1,5 a 2 ore [s10]
+- **Dove** — Grande Museo Egizio: Giza, vicino alle piramidi; Museo di Tahrir: centro del Cairo, vicino alla metro Sadat; Museo della Civiltà: Fustat, vicino alla metro Mar Girgis
+
+- **Il Grande Museo Egizio non vende biglietti alla porta.** Prenota sul suo sito ufficiale prima del tuo giorno [s6].
+- **Il Museo della Civiltà costerà di più** dal 1 aprile 2027. La nuova cifra non è stata annunciata [s11].
+
+## Il museo di Tahrir vale ancora la pena?
+
+Sì, se ami gli oggetti antichi più delle esposizioni moderne. Ha circa 100.000 pezzi esposti. Eppure i suoi visitatori sono scesi da sette o ottomila al giorno a uno o duemila dopo che Tutankhamon se n'è andato [s12].
+
+È una notizia dura per il museo e buona per te. Puoi stare quasi da solo davanti alla Tavolozza di Narmer, che commemora l'unione dell'Alto e del Basso Egitto sotto un solo re [s4]. E troverai la maschera d'oro di Psusennes, di cui la maggior parte delle persone non ha mai sentito parlare.
+
+Se sei venuto per Tutankhamon, qui non c'è più nulla di suo. La sua galleria ha chiuso il 20 ottobre 2025 e la maschera è andata al Grande Museo Egizio [s10] [s13].
+
+## Perché le mummie sono in un terzo museo?
+
+Il 3 aprile 2021, 22 mummie reali furono portate da Tahrir al Museo della Civiltà in una grande parata [s3]. Venti di loro sono esposte oggi in una galleria loro: 17 re e tre regine [s2]. Chiedi all'ingresso le regole per fotografare lì.
+
+È la più breve delle tre visite e la più facile da combinare con un altro museo.
+
+## Come far stare due musei in un giorno?
+
+Decide la distanza. Il Grande Museo Egizio è a circa 18 o 19 chilometri dagli altri due, mentre Tahrir e il Museo della Civiltà sono a soli 8 chilometri l'uno dall'altro [s10].
+
+- **Venerdì:** il Grande Museo Egizio dal mattino, poi il Museo della Civiltà nella sua sessione serale dalle 6 di sera.
+- **Mercoledì o sabato:** il Museo della Civiltà alle 9 del mattino, poi il Grande Museo Egizio, che resta aperto fino alle 9 di sera.
+- **Qualsiasi altro giorno:** Tahrir al mattino e il Museo della Civiltà dopo. Tieni il Grande Museo Egizio per il giorno delle piramidi.
+
+Evita di accoppiare il Grande Museo Egizio con Tahrir in un giorno, se puoi. Arriverai al secondo stanco e di fretta.
+
+## Da dove iniziare?
+
+Per una prima visita inizieremmo dal Grande Museo Egizio, perché è vicino alle piramidi e possiede i pezzi più famosi. Come prenotare, quando è più tranquillo e quale galleria vedere per prima sono tutti nella nostra [[articles/grand-egyptian-museum|guida al Grande Museo Egizio]]. Per la storia del giovane re stesso, leggi [[films/king-tut|Come morì Tutankhamon?]]

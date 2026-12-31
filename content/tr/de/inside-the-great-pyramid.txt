@@ -1,0 +1,62 @@
+# ff83cdd2d5
+T Lohnt es sich, in die Große Pyramide hineinzugehen?
+D Hineinzugehen kostet EGP 1.500 zusätzlich zum Eintritt ins Gelände. Was du siehst, mit Maßen, und wann Chephren oder die Rote Pyramide die bessere Wahl ist.
+S In die Cheops-Pyramide hineinzugehen kostet EGP 1.500 zusätzlich zur Eintrittskarte von EGP 700.
+S Die Große Galerie, die Königskammer und ein leerer Sarkophag. Keine Inschriften.
+S Chephren ist billiger, und die Rote Pyramide in Dahschur noch billiger.
+K Sicher: die Preise, wie sie auf der Buchungsseite stehen, Petries Maße und die Schließung der Mykerinos-Pyramide ab September 2026.
+K Wahrscheinlich: dass die Königinnenkammer und die unterirdische Kammer geschlossen sind. Das kommt von Besuchern, und es ändert sich.
+U Umstritten: der Preis für den Eintritt in die Cheops-Pyramide. Die Seite des Ministeriums sagt noch EGP 1.000; die Buchungsseite sagt 1.500. Rechne mit dem höheren.
+U Unbekannt: wie viele Eintrittskarten wirklich jeden Tag verkauft werden.
+===
+Ja, wenn du einmal in deinem Leben die Große Galerie hinaufsteigen und in der Königskammer stehen willst und enge, heiße Räume dich nicht stören. Nein, wenn du bemalte Wände erwartest: Die Kammer enthält nur einen leeren Sarkophag, und die Eintrittskarte kostet EGP 1.500 zusätzlich zum Eintritt ins Gelände.
+
+## Was kostet es?
+
+Der Eintritt auf das Plateau von Gizeh kostet EGP 700 für einen ausländischen Erwachsenen, und er bringt dich in keine Pyramide hinein. In die Cheops-Pyramide hineinzugehen kostet zusätzlich EGP 1.500, also insgesamt EGP 2.200. Studenten zahlen die Hälfte [s1].
+
+Die zweite Pyramide, die des Chephren, ist viel billiger zu betreten: EGP 280 [s1]. Das steigt am 1. April 2027 auf EGP 500 [s2].
+
+Die dritte, die des Mykerinos, ist innen geschlossen. Das Ministerium schloss sie im September 2026, als es die des Chephren wieder öffnete [s3]. Die Pyramiden werden im Wechsel geöffnet, damit jede ihre regelmäßige Wartung bekommen kann [s4].
+
+## Was wirst du sehen, Schritt für Schritt?
+
+Diese Maße stammen aus Flinders Petries Vermessung von 1883, die wir von Zoll in Meter umgerechnet haben [s5].
+
+- **Der Aufsteigende Gang:** etwa 39 Meter lang, nur etwa 1,20 Meter hoch und etwa einen Meter breit. Du steigst ihn gebückt hinauf, auf einer Neigung von 26 Grad. Das ist der härteste Teil.
+- **Die Große Galerie:** Die Decke öffnet sich plötzlich. Sie ist etwa 48 Meter lang und 8,74 Meter hoch [s6]. Hier bleiben die meisten stehen und schauen nach oben.
+- **Die Königskammer:** etwa 10,5 mal 5,2 Meter und etwa 5,8 Meter hoch. Ihre Wände sind aus rotem Granit, der aus Assuan gebracht wurde, und sie enthält einen leeren Sarkophag [s5] [s6] [s13].
+
+Über der Galerie ist ein großer Hohlraum, den niemand erreichen kann. Bilder mit kosmischen Strahlen zeigten ihn 2017, und sein Zweck ist unbekannt. Wir erzählen diese Geschichte in [[films/hidden-rooms|Die verborgenen Räume der Pyramide]].
+
+**Was du wahrscheinlich nicht sehen wirst:** die Königinnenkammer und die unterirdische Kammer. Besucher berichten, dass beide mit der gewöhnlichen Eintrittskarte geschlossen sind [s7].
+
+## Cheops, Chephren oder die Rote Pyramide?
+
+Hier sind drei Wege, nahe Kairo in eine echte Pyramide hineinzugehen, mit Preisen für einen ausländischen Erwachsenen, die wir am 30. Dezember 2026 gelesen haben.
+
+- **Cheops, Gizeh** — Gesamt mit Eintritt ins Gelände: EGP 2.200 [s1]; Engste Stelle: Gang 1,20 m hoch [s5]; Was drinnen wartet: Die Große Galerie und die Königskammer
+- **Chephren, Gizeh** — Gesamt mit Eintritt ins Gelände: EGP 980, dann 1.200 ab April 2027 [s1] [s2]; Engste Stelle: Gang 1,20 m hoch [s5]; Was drinnen wartet: Eine in den Fels geschnittene Kammer, etwa 14 mal 5 m [s5]
+- **Rote Pyramide, Dahschur** — Gesamt mit Eintritt ins Gelände: EGP 200 [s8]; Engste Stelle: Gang 1 m mal 1 m [s9]; Was drinnen wartet: Drei Kammern mit Kragsteindecken [s9]
+
+- **Wähl Cheops**, wenn die Große Galerie dein Traum ist. Die Chephren-Pyramide hat nichts wie sie.
+- **Wähl Chephren**, wenn du das Gefühl des Hineingehens willst, am selben Tag, für weniger als die Hälfte des Geldes.
+- **Wähl die Rote Pyramide**, wenn Preis oder Andrang zählt und du einen weiteren halben Tag hast. Die Buchungsseite zeigt keine gesonderte Eintrittskarte für das Hineingehen [s8].
+
+## Wer sollte draußen bleiben?
+
+- Jeder, der sich in geschlossenen Räumen unwohl fühlt. Der Weg hinauf ist eng, heiß und voll [s10].
+- Jeder, der nicht etwa 40 Meter gebückt steigen kann. Es gibt keinen Aufzug, und du kommst den Weg zurück, den du hineingegangen bist.
+- Jeder mit wenig Zeit. Hineinzugehen fügt etwa eine halbe Stunde hinzu [s10].
+
+Die Schreiber von Earth Trekkers gingen in die Große Pyramide hinein. Sie sagen, es habe sich für sie gelohnt, auch wenn es nicht viel anzusehen gibt [s10]. Das ist die Meinung zweier Besucher, keine Regel.
+
+## Wann sollst du die Eintrittskarte kaufen?
+
+Das Gelände öffnet um 7 Uhr morgens, letzter Einlass um 4 Uhr nachmittags. Im Ramadan läuft es von 8 Uhr morgens bis 3:30 Uhr nachmittags [s11]. Fotos mit dem Telefon sind kostenlos [s11].
+
+Eintrittskarten für die Große Pyramide sind begrenzt. Reiseführer wiederholen eine Zahl von 150 am Morgen und 150 nach Mittag [s12], aber wir konnten sie auf keiner offiziellen Seite finden. Buch auf der offiziellen Seite vor deinem Tag, geh zuerst hinein und lauf danach draußen herum.
+
+## Wie du den Tag planst
+
+Geh gleich am Morgen hinein, lauf dann hinunter zur Sphinx und behalt das Große Ägyptische Museum für den Nachmittag. Die volle Reihenfolge, mit Toren, Preisen und Führungen, steht in unserem [[articles/giza-guide|Führer für einen Besuch der Pyramiden von Gizeh]]. Wie die Steine überhaupt gehoben wurden, lies in [[films/pyramids|Wie wurden die Pyramiden wirklich gebaut?]]

@@ -725,6 +725,86 @@
    "الأثر الذي تركه نيزك تشيليابينسك في السماء، 15 فبراير 2013. وليست الصورة لحدث تونغوسكا"
   ]
  },
+ "psusennes": {
+  "w": 1920,
+  "h": 2560,
+  "x": 50,
+  "y": 35,
+  "c": "#c99700",
+  "by": "Nate Loper",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Gold_Funerary_Mask_of_Psusennes_I_—_JE_85913_(55561691618).jpg",
+  "cap": [
+   "The gold mask of Psusennes I at the Tahrir museum, not Tutankhamun's mask",
+   "قناع بسوسنس الأول الذهبي في متحف التحرير، وليس قناع توت عنخ آمون"
+  ],
+  "tall": 1120
+ },
+ "abusimbelsanctuary": {
+  "w": 1920,
+  "h": 1371,
+  "x": 50,
+  "y": 45,
+  "c": "#a9824a",
+  "by": "Ahmed Emad Hamdy",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Abu_simbel_holy_of_holies_قدس_الاقداس_بمعبد_ابو_سمبل.jpg",
+  "cap": [
+   "The four seated statues in the sanctuary at Abu Simbel; Ptah is first from the left. Photographed in August 2018, not on a sun day",
+   "التماثيل الأربعة الجالسة في قدس أقداس أبو سمبل؛ بتاح هو الأول من اليسار. صُوّرت في أغسطس 2018، لا في يوم التعامد"
+  ],
+  "tall": 771
+ },
+ "khabash": {
+  "w": 1920,
+  "h": 1272,
+  "x": 50,
+  "y": 40,
+  "c": "#8a7a4a",
+  "by": "Carole Raddato",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Apis_Sarcophagus_of_Khabash.jpg",
+  "cap": [
+   "The Apis sarcophagus of Khabash in the Serapeum, its lid shifted",
+   "تابوت خباباش لعجل أبيس في السرابيوم، وغطاؤه مزاح"
+  ],
+  "tall": 716
+ },
+ "komeldikka": {
+  "w": 1920,
+  "h": 1307,
+  "x": 45,
+  "y": 45,
+  "c": "#b3a284",
+  "by": "Iris Fernandez (ISAW)",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Lecture_Halls_at_Kom_el_Dikka_(III).jpg",
+  "cap": [
+   "A lecture hall at Kom el-Dikka in Alexandria, with stone benches for students",
+   "قاعة محاضرات في كوم الدكة بالإسكندرية، بمقاعد حجرية للطلاب"
+  ],
+  "tall": 735
+ },
+ "denderacrypt": {
+  "w": 1920,
+  "h": 1438,
+  "x": 50,
+  "y": 45,
+  "c": "#7a7264",
+  "by": "Olaf Tausch",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Dendera_Krypta_48.jpg",
+  "cap": [
+   "The relief in the Dendera crypt: the god as a snake rising from a lotus",
+   "النقش في سرداب دندرة: الإله ثعبانًا يخرج من زهرة لوتس"
+  ],
+  "tall": 809
+ },
  "gemramesses": {
   "w": 1920,
   "h": 2560,

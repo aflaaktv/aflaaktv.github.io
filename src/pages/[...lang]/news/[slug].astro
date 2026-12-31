@@ -20,7 +20,7 @@ import { art as artWords } from '../../../data/art.js';
 import { picOf, figsOf, credit, caption, licence } from '../../../data/pictures.js';
 export const getStaticPaths = () => news.flatMap((n) => langPaths(tongues(n)).map((p) => ({ params: { ...p.params, slug: n.slug }, props: { ...p.props, slug: n.slug } })));
 const { lang, slug } = Astro.props;
-const n = news.find((x) => x.slug === slug), u = ui[lang], a = n[lang], path = `news/${slug}/`, art = render(a.body, n.sources);
+const n = news.find((x) => x.slug === slug), u = ui[lang], a = n[lang], path = `news/${slug}/`, art = render(a.body, n.sources, lang);
 const pic = picOf(n);
 const A = artWords(lang), T = [A.known, A.unknown, A.newsCred, A.corrTo, A.pic];
 const ld = [{ '@type': 'NewsArticle', headline: a.title.slice(0, 110), description: a.dek, image: [`${site}/photo/${pic}-1500.webp`], datePublished: n.date, dateModified: n.updated ?? n.date, author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' }, mainEntityOfPage: abs(lang, path), inLanguage: lang, citation: Object.values(n.sources).map((s) => s[2]) }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [u.news, 'news/'], [a.title, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) }];

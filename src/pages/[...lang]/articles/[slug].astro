@@ -30,7 +30,7 @@ import { art as artWords } from '../../../data/art.js';
 import { picOf, figsOf, credit, caption, licence } from '../../../data/pictures.js';
 export const getStaticPaths = () => articles.flatMap((n) => langPaths(tongues(n)).map((p) => ({ params: { ...p.params, slug: n.slug }, props: { ...p.props, slug: n.slug } })));
 const { lang, slug } = Astro.props;
-const n = articles.find((x) => x.slug === slug), u = ui[lang], a = n[lang], path = `articles/${slug}/`, art = render(a.body, n.sources);
+const n = articles.find((x) => x.slug === slug), u = ui[lang], a = n[lang], path = `articles/${slug}/`, art = render(a.body, n.sources, lang);
 const A = artWords(lang), T = [A.inShort, A.on, A.eds + ' ' + A.wrong, A.pic];
 // A page with prices in pounds gets the currency choice at the top, the equivalent
 // beside every price, and the attribution at the end. The dek in the page's head

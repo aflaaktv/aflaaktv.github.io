@@ -1,0 +1,62 @@
+# ff83cdd2d5
+T ¿Vale la pena entrar en la Gran Pirámide?
+D Entrar cuesta EGP 1.500 más que la entrada al sitio. Qué se ve, con medidas, y cuándo Kefrén o la Pirámide Roja es la mejor elección.
+S Entrar en la pirámide de Keops cuesta EGP 1.500 más que la entrada al sitio de EGP 700.
+S La Gran Galería, la Cámara del Rey y un sarcófago vacío. Sin inscripciones.
+S Kefrén es más barato, y la Pirámide Roja en Dahshur aún más.
+K Seguro: los precios tal como los muestra la página de reservas, las medidas de Petrie y el cierre de la pirámide de Micerino desde septiembre de 2026.
+K Probable: que la Cámara de la Reina y la cámara subterránea están cerradas. Viene de visitantes, y cambia.
+U Discutido: el precio de entrar en la pirámide de Keops. La página del ministerio aún dice EGP 1.000; la página de reservas dice 1.500. Cuente el más alto.
+U Desconocido: cuántas entradas se venden de verdad cada día.
+===
+Sí, si quiere subir una vez en la vida la Gran Galería y estar en la Cámara del Rey, y los espacios estrechos y calientes no le molestan. No, si espera paredes pintadas: la cámara solo contiene un sarcófago vacío, y la entrada cuesta EGP 1.500 más que el acceso al sitio.
+
+## ¿Cuánto cuesta?
+
+La entrada a la meseta de Guiza cuesta EGP 700 para un adulto extranjero y no le lleva dentro de ninguna pirámide. Entrar en la pirámide de Keops cuesta EGP 1.500 más, así que el total es EGP 2.200. Los estudiantes pagan la mitad [s1].
+
+La segunda pirámide, la de Kefrén, es mucho más barata de visitar por dentro: EGP 280 [s1]. Sube a EGP 500 el 1 de abril de 2027 [s2].
+
+La tercera, la de Micerino, está cerrada por dentro. El ministerio la cerró en septiembre de 2026 cuando reabrió la de Kefrén [s3]. Las pirámides se abren por turnos para que cada una tenga su mantenimiento regular [s4].
+
+## ¿Qué verá, paso a paso?
+
+Estas medidas vienen del levantamiento de Flinders Petrie de 1883, que convertimos de pulgadas a metros [s5].
+
+- **El Pasillo Ascendente:** unos 39 metros de largo, solo unos 1,20 metros de alto y un metro de ancho. Se sube encorvado, con una pendiente de 26 grados. Es la parte más dura.
+- **La Gran Galería:** el techo se abre de repente. Mide unos 48 metros de largo y 8,74 metros de alto [s6]. Aquí la mayoría se detiene y mira hacia arriba.
+- **La Cámara del Rey:** unos 10,5 por 5,2 metros y unos 5,8 metros de alto. Sus paredes son de granito rojo traído de Asuán y contiene un sarcófago vacío [s5] [s6] [s13].
+
+Sobre la galería hay un gran vacío al que nadie puede llegar. Las imágenes con rayos cósmicos lo revelaron en 2017 y su propósito es desconocido. Contamos esa historia en [[films/hidden-rooms|Las cámaras ocultas de la pirámide]].
+
+**Lo que probablemente no verá:** la Cámara de la Reina y la cámara subterránea. Visitantes cuentan que ambas están cerradas con la entrada ordinaria [s7].
+
+## ¿Keops, Kefrén o la Pirámide Roja?
+
+Aquí hay tres maneras de entrar en una pirámide de verdad cerca de El Cairo, con precios para un adulto extranjero que leímos el 30 de diciembre de 2026.
+
+- **Keops, Guiza** — Total con entrada al sitio: EGP 2.200 [s1]; Parte más estrecha: pasillo de 1,20 m de alto [s5]; Qué espera dentro: la Gran Galería y la Cámara del Rey
+- **Kefrén, Guiza** — Total con entrada al sitio: EGP 980, luego 1.200 desde abril de 2027 [s1] [s2]; Parte más estrecha: pasillo de 1,20 m de alto [s5]; Qué espera dentro: una cámara tallada en la roca, unos 14 por 5 m [s5]
+- **Pirámide Roja, Dahshur** — Total con entrada al sitio: EGP 200 [s8]; Parte más estrecha: pasillo de 1 m por 1 m [s9]; Qué espera dentro: tres cámaras con bóvedas por aproximación [s9]
+
+- **Elija Keops** si la Gran Galería es su sueño. La pirámide de Kefrén no tiene nada parecido.
+- **Elija Kefrén** si quiere la sensación de entrar, el mismo día, por menos de la mitad del dinero.
+- **Elija la Pirámide Roja** si importan el precio o las multitudes y tiene otra media jornada. La página de reservas no muestra una entrada separada para entrar [s8].
+
+## ¿Quién debería quedarse fuera?
+
+- Cualquiera incómodo en espacios cerrados. La subida es estrecha, caliente y concurrida [s10].
+- Cualquiera que no pueda subir encorvado unos 40 metros. No hay ascensor y se vuelve por el mismo camino.
+- Cualquiera con poco tiempo. Entrar añade media hora más o menos [s10].
+
+Los autores de Earth Trekkers entraron en la Gran Pirámide. Dicen que para ellos valió la pena, aunque no hay mucho que mirar [s10]. Es la opinión de dos visitantes, no una regla.
+
+## ¿Cuándo comprar la entrada?
+
+El sitio abre a las 7 de la mañana, con último acceso a las 4 de la tarde. En Ramadán va de 8 de la mañana a 3:30 de la tarde [s11]. Las fotos con el teléfono son gratis [s11].
+
+Las entradas para la Gran Pirámide son limitadas. Las guías de viaje repiten una cifra de 150 por la mañana y 150 después del mediodía [s12], pero no la encontramos en un sitio oficial. Reserve en el sitio oficial antes de su día, entre primero dentro y pasee fuera después.
+
+## Cómo organizar el día
+
+Entre dentro a primera hora de la mañana, luego baje hasta la Esfinge y guarde el Gran Museo Egipcio para la tarde. El orden completo, con puertas, precios y excursiones, está en nuestra [[articles/giza-guide|guía para visitar las pirámides de Guiza]]. Para cómo se levantaron las piedras en primer lugar, lea [[films/pyramids|¿Cómo se construyeron de verdad las pirámides?]]

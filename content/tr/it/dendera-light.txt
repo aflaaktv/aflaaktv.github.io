@@ -1,0 +1,63 @@
+# f0ad58578f
+T La luce di Dendera è una lampadina, e dove puoi vederla?
+D Il testo accanto al rilievo dà il suo materiale e la sua misura: oro, un cubito di altezza. Da dove venne l'idea della lampadina e come vederla senza entrare nella cripta.
+S Il rilievo mostra un serpente d'oro che sale da un loto, un cubito di altezza.
+S L'idea della lampadina cominciò con uno scherzo nel 1894 e un libro nel 1982.
+S Vedila nella cripta, o in una stanza al piano principale.
+K Certo: i testi accanto al rilievo nominano il serpente, la copertura e il fiore e danno materiale e altezza. Non c'è traccia di alcun apparecchio elettrico.
+K Probabile: che i rilievi mostrino statue vere che erano custodite nella cripta.
+U Discusso: dettagli del significato, come il ruolo della figura che tiene coltelli. Gli studiosi la leggono in più di un modo.
+U Sconosciuto: che cosa accadde alle statue stesse. In ciò che abbiamo letto non abbiamo trovato notizia che una sopravviva.
+===
+No. Il rilievo mostra una statua sacra del dio Harsomtus come serpente che sale da un fiore di loto, e il testo accanto dà il suo materiale e la sua misura: oro, un cubito di altezza. Puoi vederla nel tempio di Dendera, a nord di Luxor, in una cripta stretta sotto il tempio e anche in una stanza al piano principale.
+
+## Che cosa mostra il rilievo?
+
+A prima vista è facile capire perché l'idea si diffuse. C'è una forma lunga come una lampadina, una linea ondulata dentro, qualcosa come un portalampada a un'estremità e qualcosa come un cavo dietro.
+
+Ma ogni parte dell'immagine ha un nome nelle iscrizioni. L'egittologa Zeinab El-Kordy le lesse e le tradusse nel 1982 [s1].
+
+- **Il bulbo di vetro** — Che cosa dice il testo egiziano: una copertura che protegge il serpente, chiamata hn
+- **Il filo luminoso** — Che cosa dice il testo egiziano: un serpente che è il dio Harsomtus, un «ba vivente» (anima) che sale dal loto
+- **Portalampada e cavo** — Che cosa dice il testo egiziano: un fiore di loto il cui stelo forma la barca del sole
+- **Un isolante elettrico** — Che cosa dice il testo egiziano: un pilastro djed, segno di stabilità, con braccia che sollevano il serpente
+- **L'uomo inginocchiato** — Che cosa dice il testo egiziano: il dio Heh, che solleva il serpente con gli altri
+
+L'intera scena riguarda un momento: il dio sta per sorgere come il sole del mattino [s1].
+
+## Qual è la prova più forte?
+
+Il testo dà materiale e altezza dell'oggetto, quasi come un cartellino da museo. Nella cripta leggiamo «in oro, altezza un cubito». Altrove leggiamo di un serpente di rame con barca e loto d'oro, alto quattro palmi o tre palmi [s1].
+
+Sono le misure di piccole statue che una persona può portare. Oggetti così erano davvero usati nelle feste di questo dio e stavano alti circa 30 centimetri [s2].
+
+E la luce non passa attraverso l'oro. Una lampada d'oro non illuminerebbe nulla.
+
+Le cripte stesse erano magazzini segreti per le statue sacre del tempio. Erano tenute al buio tutto l'anno, poi portate sul tetto a Capodanno perché il sole le toccasse [s3]. Il rilievo sulla parete del magazzino mostra quindi ciò che era custodito dentro.
+
+## Da dove venne l'idea della lampadina?
+
+Cominciò come uno scherzo. Nel 1894 l'astronomo Norman Lockyer scrisse che un amico aveva suggerito ridendo che gli Egiziani potessero aver conosciuto la luce elettrica, perché non vedevano traccia di fumo in tombe appena aperte [s2].
+
+Nel 1982 Peter Krassa e Reinhard Habeck pubblicarono un libro che trasformò il rilievo di Dendera in una lampada [s2]. Dal libro l'idea passò nei film e poi nei social media.
+
+**E la fuliggine?** L'argomento è che i soffitti non sono anneriti, quindi deve esserci stata luce senza fuoco. Ma poggia su osservazioni sulle tombe, non su uno studio delle cripte stesse [s2]. E nessuno ha trovato un filo, un bulbo di vetro o una fonte di energia elettrica nell'antico Egitto [s2] [s4].
+
+## Come vederla tu stesso?
+
+I prezzi sono per un adulto straniero, dal sito ufficiale di prenotazione, letti il 30 dicembre 2026 [s5].
+
+- **Biglietto del tempio:** EGP 300, o 150 per uno studente.
+- **Le cripte:** EGP 100 in più, per adulti e studenti allo stesso modo. La pagina di prenotazione le chiama Dandera Catacombs.
+- **Il tetto:** altri EGP 100. La pagina di prenotazione lo chiama Panorama. Ha una vista sulla valle del Nilo e una camera con una copia del famoso zodiaco [s8]. Chiedi se è aperto prima di pagare, perché prima è stato chiuso per restauro.
+- **Orari:** dalle 7 del mattino, con ultimo ingresso alle 4 del pomeriggio [s6].
+
+**Nella cripta:** ti pieghi attraverso un'apertura bassa e scendi una piccola scala in un passaggio stretto, dove la gente cammina in fila indiana [s7]. Porta la luce del telefono. La scena è sulle due pareti lunghe di una delle camere. Chiedi alla guardia della cripta meridionale, perché quelle aperte cambiano [s7].
+
+**Se non ami gli spazi stretti:** non scendere. La stessa scena è scolpita anche al piano principale, in una piccola stanza che gli studiosi chiamano G, nella terza fila delle pareti nord e sud [s1]. Poche guide di viaggio la menzionano. Guarda in alto e chiedi alla guardia.
+
+E non andartene prima di vedere il soffitto blu dipinto della grande sala, i cui colori sono tornati con il restauro [s7]. Lo troviamo più bello della cripta.
+
+## Come arrivarci?
+
+Dendera è 60–70 chilometri a nord di Luxor, da un'ora a un'ora e mezza di strada. Prevedi circa due ore dentro [s8]. La strada, i tour e il momento migliore della giornata sono tutti nella nostra [[articles/dendera-temple|guida alla visita di Dendera]].

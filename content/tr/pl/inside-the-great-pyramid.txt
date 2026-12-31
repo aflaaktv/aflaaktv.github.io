@@ -1,0 +1,62 @@
+# ff83cdd2d5
+T Czy warto wejść do Wielkiej Piramidy?
+D Wejście kosztuje EGP 1 500 ponad wstęp na teren. Co zobaczysz, z wymiarami, i kiedy Chefren albo Czerwona Piramida jest lepszym wyborem.
+S Wejście do piramidy Cheopsa kosztuje EGP 1 500 ponad bilet na teren za EGP 700.
+S Wielka Galeria, Komnata Króla i pusty sarkofag. Żadnych napisów.
+S Chefren jest tańszy, a Czerwona Piramida w Dahszur jeszcze tańsza.
+K Pewne: ceny tak, jak pokazuje je strona rezerwacji, pomiary Petriego i zamknięcie piramidy Mykerinosa od września 2026 roku.
+K Prawdopodobne: że Komnata Królowej i komnata podziemna są zamknięte. To od zwiedzających i to się zmienia.
+U Sporne: cena wejścia do piramidy Cheopsa. Strona ministerstwa nadal pisze EGP 1 000; strona rezerwacji pisze 1 500. Licz wyższą.
+U Nieznane: ile biletów naprawdę sprzedaje się każdego dnia.
+===
+Tak, jeśli chcesz raz w życiu wspiąć się Wielką Galerią i stanąć w Komnacie Króla, a ciasne, gorące miejsca ci nie przeszkadzają. Nie, jeśli oczekujesz malowanych ścian: komnata mieści tylko pusty sarkofag, a bilet kosztuje EGP 1 500 ponad wstęp na teren.
+
+## Ile to kosztuje?
+
+Wstęp na płaskowyż w Gizie kosztuje EGP 700 dla zagranicznego dorosłego i nie wprowadza cię do żadnej piramidy. Wejście do piramidy Cheopsa to dodatkowe EGP 1 500, więc razem EGP 2 200. Studenci płacą połowę [s1].
+
+Do drugiej piramidy, Chefrena, wejście jest o wiele tańsze: EGP 280 [s1]. 1 kwietnia 2027 roku wzrośnie do EGP 500 [s2].
+
+Trzecia, Mykerinosa, jest zamknięta w środku. Ministerstwo zamknęło ją we wrześniu 2026 roku, gdy ponownie otworzyło piramidę Chefrena [s3]. Piramidy otwiera się na zmianę, żeby każda mogła przejść regularną konserwację [s4].
+
+## Co zobaczysz, krok po kroku?
+
+Te wymiary pochodzą z pomiarów Flindersa Petriego z 1883 roku, które przeliczyliśmy z cali na metry [s5].
+
+- **Korytarz Wstępujący:** około 39 metrów długości, tylko około 1,20 metra wysokości i około metra szerokości. Wchodzisz nim pochylony, po nachyleniu 26 stopni. To najtrudniejsza część.
+- **Wielka Galeria:** sufit nagle się otwiera. Ma około 48 metrów długości i 8,74 metra wysokości [s6]. Tu większość ludzi staje i patrzy w górę.
+- **Komnata Króla:** około 10,5 na 5,2 metra i około 5,8 metra wysokości. Jej ściany są z czerwonego granitu przywiezionego z Asuanu, a w środku jest pusty sarkofag [s5] [s6] [s13].
+
+Nad galerią jest wielka pustka, do której nikt nie może dotrzeć. Obrazowanie promieniami kosmicznymi pokazało ją w 2017 roku, a jej cel jest nieznany. Opowiadamy tę historię w materiale [[films/hidden-rooms|Ukryte komnaty piramidy]].
+
+**Czego prawdopodobnie nie zobaczysz:** Komnaty Królowej i komnaty podziemnej. Zwiedzający donoszą, że obie są zamknięte przy zwykłym bilecie [s7].
+
+## Cheops, Chefren czy Czerwona Piramida?
+
+Oto trzy sposoby wejścia do prawdziwej piramidy niedaleko Kairu, z cenami dla zagranicznego dorosłego, które przeczytaliśmy 30 grudnia 2026 roku.
+
+- **Cheops, Giza** — Razem ze wstępem na teren: EGP 2 200 [s1]; Najciaśniejsze miejsce: korytarz 1,20 m wysokości [s5]; Co czeka w środku: Wielka Galeria i Komnata Króla
+- **Chefren, Giza** — Razem ze wstępem na teren: EGP 980, potem 1 200 od kwietnia 2027 roku [s1] [s2]; Najciaśniejsze miejsce: korytarz 1,20 m wysokości [s5]; Co czeka w środku: jedna komnata wykuta w skale, około 14 na 5 m [s5]
+- **Czerwona Piramida, Dahszur** — Razem ze wstępem na teren: EGP 200 [s8]; Najciaśniejsze miejsce: korytarz 1 m na 1 m [s9]; Co czeka w środku: trzy komnaty ze sklepieniami wspornikowymi [s9]
+
+- **Wybierz Cheopsa**, jeśli Wielka Galeria jest twoim marzeniem. Piramida Chefrena nie ma nic takiego.
+- **Wybierz Chefrena**, jeśli chcesz samego uczucia wejścia, tego samego dnia, za mniej niż połowę pieniędzy.
+- **Wybierz Czerwoną Piramidę**, jeśli liczy się cena albo tłumy i masz kolejne pół dnia. Strona rezerwacji nie pokazuje osobnego biletu na wejście do środka [s8].
+
+## Kto powinien zostać na zewnątrz?
+
+- Każdy, kto źle czuje się w zamkniętych miejscach. Droga w górę jest ciasna, gorąca i zatłoczona [s10].
+- Każdy, kto nie może wspinać się pochylony przez około 40 metrów. Nie ma windy i wrócisz tą samą drogą, którą wszedłeś.
+- Każdy, kto ma mało czasu. Wejście dodaje około pół godziny [s10].
+
+Autorzy Earth Trekkers weszli do Wielkiej Piramidy. Mówią, że dla nich było warto, choć nie ma tam wiele do oglądania [s10]. To opinia dwojga zwiedzających, nie reguła.
+
+## Kiedy kupić bilet?
+
+Teren otwiera się o 7 rano, ostatnie wejście o 4 po południu. W ramadanie od 8 rano do 3:30 po południu [s11]. Zdjęcia telefonem są bezpłatne [s11].
+
+Bilety do Wielkiej Piramidy są ograniczone. Przewodniki powtarzają liczbę 150 rano i 150 po południu [s12], ale nie znaleźliśmy jej na oficjalnej stronie. Zarezerwuj na oficjalnej stronie przed swoim dniem, najpierw wejdź do środka, a potem chodź na zewnątrz.
+
+## Jak zaplanować dzień
+
+Wejdź do środka z samego rana, potem zejdź do Sfinksa i zostaw Wielkie Muzeum Egipskie na popołudnie. Pełna kolejność, z bramami, cenami i wycieczkami, jest w naszym [[articles/giza-guide|przewodniku po zwiedzaniu piramid w Gizie]]. A jak w ogóle podnoszono kamienie, przeczytaj w materiale [[films/pyramids|Jak naprawdę zbudowano piramidy?]]

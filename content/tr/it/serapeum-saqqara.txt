@@ -1,0 +1,67 @@
+# 902e278bf3
+T A che cosa servivano le casse giganti del Serapeo di Saqqara?
+D Bare per tori sacri, non casse misteriose. Che cosa dicono le iscrizioni, il peso misurato, come furono spostate e se vale la pena il biglietto extra.
+S 24 sarcofagi per i tori Api; quattro di loro portano iscrizioni.
+S Circa 62 tonnellate secondo il calcolo di Linant de Bellefonds.
+S Biglietto extra: EGP 340 per un adulto straniero, oltre all'ingresso a Saqqara.
+K Certo: questo è il luogo di sepoltura dei tori Api. Quattro bare iscritte, stele funerarie datate e sepolture trovate intatte lo dicono.
+K Probabile: il metodo per abbassare le bare con la sabbia. Le scoperte di Mariette e la sua stessa prova lo sostengono.
+U Discusso: di chi è la bara con gli spazi del nome vuoti. Può appartenere al tempo di Tolomeo XII o di Cleopatra.
+U Sconosciuto: quanti giorni una cassa richiese dal primo taglio alla fine.
+===
+Erano bare per i tori Api, tori vivi che gli Egiziani onoravano come immagine del dio Ptah e seppellivano quasi come re. Lo sappiamo dalle iscrizioni sulle bare stesse, da stele funerarie datate e da sepolture che Auguste Mariette trovò intatte in una parte più antica del cimitero.
+
+## Che cosa sono le casse?
+
+Sotto la sabbia di Saqqara corre un lungo tunnel tagliato nella roccia, con camere su entrambi i lati. Nella parte in cui i visitatori possono entrare, chiamata le Grandi Volte, restano 24 sarcofagi di granito, basalto e altre pietre dure [s1].
+
+I sacerdoti sceglievano un toro con segni particolari sul mantello. Viveva con grandi privilegi a Menfi e quando moriva veniva mummificato e sepolto con una lunga cerimonia. Questo andò avanti dal tempo di Amenhotep III ai Tolomei [s2], più di mille anni. Principi e re lasciarono qui doni per i tori, tra loro il principe Khaemwaset, figlio di Ramesse II [s2].
+
+## Come sappiamo che erano per i tori?
+
+Molti video in rete lasciano questa domanda aperta. Dicono che le casse furono trovate vuote e senza scrittura. Metà è vero: 20 delle 24 non hanno iscrizione. Ma le altre quattro parlano [s1].
+
+- **Re Amasi, granito rosso** — Data approssimativa: circa 550 a.C.; Che cosa ci dice: il testo si vanta che nessun re ne avesse mai fatta una in pietra così costosa
+- **Cambise, re di Persia, granito grigio** — Data approssimativa: circa 525 a.C.; Che cosa ci dice: un dono di un re straniero che governava l'Egitto
+- **Re Khabash** — Data approssimativa: circa 336 a.C.; Che cosa ci dice: un breve testo sul coperchio dà il secondo anno del suo regno
+- **Uno tardo tolemaico** — Data approssimativa: probabilmente primo secolo a.C.; Che cosa ci dice: gli spazi per il nome del re furono lasciati vuoti
+
+Tutto nell'elenco viene dalla fonte [s1].
+
+C'è un secondo tipo di prova. Stele trovate qui registrano le vite e le sepolture dei tori. Una, ora al Louvre, data una sepoltura all'anno 6 di Cambise, 524 a.C., e menziona le offerte e gli ornamenti fatti per l'animale [s3]. Contraddice la famosa storia in Erodoto che Cambise uccise lui stesso il toro Api.
+
+Perché erano vuote, allora? Perché furono derubate. I saccheggiatori entrarono in tutte le camere delle Grandi Volte, fecero a pezzi le mummie e ammucchiarono pietre sulle bare. Ma Mariette, che aprì il luogo a metà del diciannovesimo secolo, trovò sepolture intatte in una parte più antica dello stesso cimitero [s1].
+
+## Quanto pesano davvero?
+
+Molti siti dicono 100 tonnellate ciascuna. La misura pubblicata è più bassa.
+
+L'ingegnere Linant de Bellefonds calcolò una delle grandi: 37,6 tonnellate per la cassa e 24,4 per il coperchio, circa 62 tonnellate in tutto [s1]. Fuori misura 2,32 metri in altezza e larghezza e 3,85 metri in lunghezza.
+
+Circa sessantadue tonnellate sono enormi. Non serve esagerazione.
+
+## Come le portarono sottoterra?
+
+Gli operai lasciarono tracce anche di questo [s1].
+
+- **Trascinamento:** in una nicchia Mariette trovò due argani di legno orizzontali, ciascuno azionato con otto leve. Sul pavimento del tunnel vide i segni dei rulli su cui le bare si erano mosse.
+- **Abbassamento:** i pavimenti delle camere sono due o tre metri sotto il tunnel. Così riempivano la camera di sabbia, trascinavano la bara sopra e toglievano la sabbia poco a poco finché la bara scendeva al suo posto. Mariette ne trovò una fermata a metà strada, provò lui stesso il metodo e funzionò.
+
+## Il rame può tagliare il granito?
+
+Non il rame da solo. La sabbia taglia e la sega di rame la muove.
+
+Il ricercatore Denys Stocks lo provò ad Assuan nel 1999. Con una sega di rame e sabbia, gli operai tagliarono una fessura lunga 95 centimetri e profonda 3 centimetri in circa 14 ore, e la sega perse 7,5 millimetri del suo bordo [s4] [s5]. È lavoro lento e faticoso, ma si può fare. Uno Stato con anni da spendere può essere paziente.
+
+Quanto all'affermazione che le superfici siano piatte entro decimillesimi di pollice, viene da video in rete [s6]. Non abbiamo trovato una misura pubblicata che chiunque possa controllare.
+
+## Vale la pena il biglietto extra?
+
+Pensiamo di sì. Nessun altro luogo in Egitto è come questo tunnel.
+
+- **Prezzo:** EGP 340 per un adulto straniero e 170 per uno studente, oltre all'ingresso a Saqqara a EGP 600, o 300 per uno studente [s7].
+- **Controllate il biglietto completo:** costa EGP 1.400, e la sua pagina non menziona il Serapeo. Chiedete alla biglietteria prima di pagare.
+- **Dove:** a nord-ovest della Piramide a Gradoni, un po' in disparte da essa [s8].
+- **Cerca:** il coperchio che sta leggermente fuori posto su una bara. Attraverso la fessura puoi vedere quanto è spessa la parete.
+
+Che cosa vedere prima e dopo, come arrivarci dal Cairo e quali tombe aperte sono le più belle sono tutti nella nostra [[articles/saqqara-guide|guida alla visita di Saqqara]]. Per il principe che lavorò qui prima che questi grandi tunnel fossero tagliati, leggi [[news/saqqara-khaemwaset-sarcophagi|la nostra storia sui sarcofagi di Khaemwaset]].
