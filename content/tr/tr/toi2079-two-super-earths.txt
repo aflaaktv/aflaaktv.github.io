@@ -1,0 +1,18 @@
+# d017d355e6
+T Ergen bir kırmızı cücenin çevresinde iki süper Dünya
+D TOI-2079 b ve c gezegenleri, yaklaşık 120 ışık yılı uzaktaki, yaşı 1 ila 2 milyar yıl olan ve alışılmadık derecede iyi belirlenmiş bir kırmızı cücenin çevresinde dolanıyor.
+K Yıldız yaklaşık 120 ışık yılı uzakta ve yaşı 1 ila 2 milyar yıl
+K Gezegenlerin yarıçapları Dünya'nınkinin 1,3 ve 1,7 katı
+K Yörüngeleri 1,5 ve 9,3 gün sürüyor
+U İki gezegenin kütleleri
+U Gezegenlerden herhangi birinin hâlâ atmosferi olup olmadığı
+===
+Kırmızı cüceler en küçük, en soğuk ve en uzun ömürlü yıldızlardır ve galaksimizde en bol bulunanlardır, ancak çevrelerindeki az sayıda gezegen sistemi erken evrelerinden biliniyor. Instituto de Astrofísica de Andalucía (IAA-CSIC) liderliğinde, Instituto de Astrofísica de Canarias (IAC) ile yapılan bir çalışma, yaklaşık 120 ışık yılı uzaktaki kırmızı cüce TOI-2079'un çevresinde dolanan, yarıçapları Dünya'nınkinin 1,3 ve 1,7 katı olan iki süper Dünya buldu. Enstitüler buluntuyu 29 Aralık 2026'da duyurdu [iac].
+
+Ekip, TOI-2079'un yaşının Güneş'in 4,5 milyar yılına karşı 1 ila 2 milyar yıl olduğunu belirledi, dolayısıyla yıldız ergenlik evresinde. Çalışmayı yöneten IAA-CSIC'den Alberto Peláez Torres, onu yaşı o aralıkta kesin olarak belirlenmiş bir kırmızı cücenin çevresindeki birkaç süper Dünya büyüklüğünde gezegenden oluşan bilinen ilk sistem olarak adlandırıyor; daha önce bu türden yalnızca altı çok gezegenli sistem biliniyordu ve hiçbiri süper Dünya içermiyordu [iac].
+
+İç gezegen TOI-2079 b, bir yörüngeyi yalnızca 1,5 günde tamamlıyor ve yaklaşık 870 kelvine, 600 santigrat dereceye yakın bir sıcaklığa ulaşıyor. Dıştaki TOI-2079 c, 9,3 gün sürüyor ve yaklaşık 470 kelvin, 200 santigrat dereceye yakın [iac].
+
+TOI-2079 c, kayalık süper Dünyalar ile gaz zarflı gezegenler arasındaki orta büyüklükteki gezegenlerin kıt olduğu, yarıçap vadisi denilen yerde oturuyor. Ayrıca Venüs'ün aldığı ile karşılaştırılabilir radyasyon alıyor, dolayısıyla gökbilimcilerin benzer ışınlanma altındaki dünyaları incelemesine olanak verebilir [iac].
+
+Keşif, NASA'nın TESS uydusundan gelen verileri Teide Gözlemevi'ndeki Carlos Sánchez Teleskobu gibi yer teleskoplarıyla birleştiriyor. Ekip, gezegenlerin kütlelerini ölçmek ve James Webb Uzay Teleskobu ile bir atmosfer koruyup korumadıklarını ya da çıplak kayalık bir yüzey gösterip göstermediklerini test etmek için şimdiden gözlem süresi istedi [iac] [paper].

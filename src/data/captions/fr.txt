@@ -55,3 +55,6 @@ trajancamp|Soldats romains construisant un fort, sur la colonne Trajane à Rome.
 denderachurch|Les ruines de l’église dans l’enceinte du temple de Dendérah. La photo montre le site, pas le bâtiment qui vient d’être découvert
 tunguskaforest|Arbres abattus près de la Toungouska, photographiés par l’expédition de Leonid Koulik en mai 1929, 21 ans après l’explosion
 chelyabinsktrail|La traînée laissée par le météore de Tcheliabinsk, le 15 février 2013. La photo ne montre pas l’événement de la Toungouska
+komshoqafa|Niches funéraires dans les catacombes de Kom el Shoqafa, dans la nécropole occidentale d’Alexandrie. Il ne s’agit pas de la parcelle nouvellement fouillée
+aragats|Le mont Aragats en Arménie, sur les pentes méridionales duquel se trouvent les grottes à portes de pierre. La grotte elle-même n’est pas montrée
+reddwarfplanets|Vue d’artiste de planètes autour d’une jeune naine rouge. Ce n’est pas TOI-2079

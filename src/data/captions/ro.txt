@@ -55,3 +55,6 @@ trajancamp|Soldați romani construind un fort, pe Columna lui Traian din Roma. M
 denderachurch|Ruinele bisericii din incinta templului de la Dendera. Fotografia arată situl, nu clădirea descoperită recent
 tunguskaforest|Copaci doborâți lângă Tunguska, fotografiați de expediția lui Leonid Kulik în mai 1929, la 21 de ani după explozie
 chelyabinsktrail|Urma lăsată de meteorul de la Celeabinsk pe 15 februarie 2013. Fotografia nu arată evenimentul Tunguska
+komshoqafa|Nișe funerare în catacombele Kom el Shoqafa, în necropola de vest a Alexandriei. Nu este terenul recent săpat
+aragats|Muntele Aragats în Armenia, pe ale cărui versanți sudici se află peșterile cu uși de piatră. Peștera însăși nu este arătată
+reddwarfplanets|O concepție artistică a unor planete în jurul unei tinere pitice roșii. Nu este TOI-2079

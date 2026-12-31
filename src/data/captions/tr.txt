@@ -55,3 +55,6 @@ trajancamp|Kale inşa eden Roma askerleri, Roma'daki Traianus Sütunu. Romanya U
 denderachurch|Dendera’daki tapınak alanında bulunan kilisenin kalıntıları. Fotoğraf alanı gösteriyor, yeni bulunan yapıyı değil
 tunguskaforest|Tunguska yakınında devrilmiş ağaçlar. Fotoğrafı, patlamadan 21 yıl sonra, Mayıs 1929’da Leonid Kulik’in seferi çekti
 chelyabinsktrail|Çelyabinsk meteorunun 15 Şubat 2013’te bıraktığı iz. Fotoğraf Tunguska olayını göstermiyor
+komshoqafa|İskenderiye'nin batı nekropolündeki Kom el Şukafa Katakompları'nda gömü nişleri. Bu, yeni kazılan parsel değil
+aragats|Ermenistan'da, güney yamaçlarında taş kapılı mağaraların bulunduğu Aragats Dağı. Mağaranın kendisi gösterilmiyor
+reddwarfplanets|Genç bir kırmızı cücenin çevresindeki gezegenlerin sanatsal tasviri. TOI-2079 değil

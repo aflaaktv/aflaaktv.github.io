@@ -1,0 +1,18 @@
+# d017d355e6
+T Dues superterres al voltant d’una nana vermella adolescent
+D Els planetes TOI-2079 b i c orbiten una nana vermella a uns 120 anys llum l’edat de la qual, de 1000 a 2000 milions d’anys, està determinada amb una precisió inusual.
+K L’estrella és a uns 120 anys llum i té de 1000 a 2000 milions d’anys
+K Els planetes tenen radis d’1,3 i 1,7 vegades el de la Terra
+K Les seves òrbites duren 1,5 i 9,3 dies
+U Les masses dels dos planetes
+U Si algun dels planetes conserva encara una atmosfera
+===
+Les nanes vermelles són les estrelles més petites, fredes i longeves, i les més abundants de la nostra galàxia, però es coneixen pocs sistemes planetaris al seu voltant en les seves etapes primerenques. Un estudi dirigit per l’Instituto de Astrofísica de Andalucía (IAA-CSIC) amb l’Instituto de Astrofísica de Canarias (IAC) ha trobat dues superterres, amb radis d’1,3 i 1,7 vegades el de la Terra, que orbiten la nana vermella TOI-2079, a uns 120 anys llum. Els instituts van anunciar la descoberta el 29 de desembre de 2026 [iac].
+
+L’equip va determinar que TOI-2079 té de 1000 a 2000 milions d’anys, enfront dels 4500 milions del Sol, de manera que l’estrella es troba en una etapa adolescent. Alberto Peláez Torres, de l’IAA-CSIC, que va dirigir el treball, el descriu com el primer sistema conegut de diversos planetes de la mida d’una superterra al voltant d’una nana vermella l’edat de la qual està determinada amb precisió en aquest rang; abans només es coneixien sis sistemes multiplanetaris d’aquest tipus, i cap no contenia superterres [iac].
+
+El planeta interior, TOI-2079 b, completa una òrbita en tot just 1,5 dies i arriba a uns 870 kelvin, prop de 600 graus Celsius. L’exterior, TOI-2079 c, triga 9,3 dies i és a uns 470 kelvin, prop de 200 graus Celsius [iac].
+
+TOI-2079 c se situa a l’anomenada vall de radis, on escassegen els planetes de mida intermèdia entre les superterres rocoses i els planetes amb embolcalls de gas. També rep una radiació comparable a la que rep Venus, de manera que pot permetre als astrònoms estudiar mons sota una irradiació similar [iac].
+
+La descoberta combina dades del satèl·lit TESS de la NASA amb telescopis terrestres com el telescopi Carlos Sánchez, a l’Observatori del Teide. L’equip ja ha sol·licitat temps d’observació per mesurar les masses dels planetes i comprovar amb el telescopi espacial James Webb si conserven una atmosfera o mostren una superfície rocosa nua [iac] [paper].

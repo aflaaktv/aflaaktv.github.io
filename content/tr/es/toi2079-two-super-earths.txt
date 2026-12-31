@@ -1,0 +1,18 @@
+# d017d355e6
+T Dos supertierras alrededor de una enana roja adolescente
+D Los planetas TOI-2079 b y c orbitan una enana roja a unos 120 años luz cuya edad, de 1000 a 2000 millones de años, está determinada con una precisión inusual.
+K La estrella está a unos 120 años luz y tiene de 1000 a 2000 millones de años
+K Los planetas tienen radios de 1,3 y 1,7 veces el de la Tierra
+K Sus órbitas duran 1,5 y 9,3 días
+U Las masas de los dos planetas
+U Si alguno de los planetas conserva aún una atmósfera
+===
+Las enanas rojas son las estrellas más pequeñas, frías y longevas, y las más abundantes de nuestra galaxia, pero se conocen pocos sistemas planetarios a su alrededor en sus etapas tempranas. Un estudio dirigido por el Instituto de Astrofísica de Andalucía (IAA-CSIC) con el Instituto de Astrofísica de Canarias (IAC) ha encontrado dos supertierras, con radios de 1,3 y 1,7 veces el de la Tierra, que orbitan la enana roja TOI-2079, a unos 120 años luz. Los institutos anunciaron el hallazgo el 29 de diciembre de 2026 [iac].
+
+El equipo determinó que TOI-2079 tiene de 1000 a 2000 millones de años, frente a los 4500 millones del Sol, de modo que la estrella está en una etapa adolescente. Alberto Peláez Torres, del IAA-CSIC, que dirigió el trabajo, lo describe como el primer sistema conocido de varios planetas del tamaño de una supertierra alrededor de una enana roja cuya edad está determinada con precisión en ese rango; antes solo se conocían seis sistemas multiplanetarios de ese tipo, y ninguno contenía supertierras [iac].
+
+El planeta interior, TOI-2079 b, completa una órbita en apenas 1,5 días y alcanza unos 870 kelvin, cerca de 600 grados Celsius. El exterior, TOI-2079 c, tarda 9,3 días y está a unos 470 kelvin, cerca de 200 grados Celsius [iac].
+
+TOI-2079 c se sitúa en el llamado valle de radios, donde escasean los planetas de tamaño intermedio entre las supertierras rocosas y los planetas con envolturas de gas. También recibe una radiación comparable a la que recibe Venus, por lo que puede permitir a los astrónomos estudiar mundos bajo una irradiación similar [iac].
+
+El descubrimiento combina datos del satélite TESS de la NASA con telescopios terrestres como el telescopio Carlos Sánchez, en el Observatorio del Teide. El equipo ya ha solicitado tiempo de observación para medir las masas de los planetas y comprobar con el telescopio espacial James Webb si conservan una atmósfera o muestran una superficie rocosa desnuda [iac] [paper].

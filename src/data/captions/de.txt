@@ -55,3 +55,6 @@ trajancamp|Römische Soldaten bauen ein Kastell, auf der Trajanssäule in Rom. A
 denderachurch|Die Ruine der Kirche im Tempelbezirk von Dendera. Das Foto zeigt den Fundort, nicht das neu entdeckte Gebäude
 tunguskaforest|Umgestürzte Bäume nahe der Tunguska, fotografiert von der Expedition Leonid Kuliks im Mai 1929, 21 Jahre nach der Explosion
 chelyabinsktrail|Die Spur des Meteors von Tscheljabinsk, 15. Februar 2013. Das Foto zeigt nicht das Tunguska-Ereignis
+komshoqafa|Grabnischen in den Katakomben von Kom el Shoqafa, in der westlichen Nekropole von Alexandria. Dies ist nicht das neu ausgegrabene Grundstück
+aragats|Der Berg Aragats in Armenien, an dessen Südhängen die Höhlen mit Steintüren liegen. Die Höhle selbst ist nicht gezeigt
+reddwarfplanets|Ein Künstlerkonzept von Planeten um einen jungen Roten Zwerg. Es ist nicht TOI-2079

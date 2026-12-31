@@ -1,0 +1,18 @@
+# d017d355e6
+T Twee super-aardes rond een adolescente rode dwerg
+D De planeten TOI-2079 b en c draaien rond een rode dwerg op ongeveer 120 lichtjaar afstand waarvan de leeftijd, 1 tot 2 miljard jaar, ongewoon nauwkeurig is bepaald.
+K De ster staat op ongeveer 120 lichtjaar afstand en is 1 tot 2 miljard jaar oud
+K De planeten hebben stralen van 1,3 en 1,7 keer die van de Aarde
+K Hun banen duren 1,5 en 9,3 dagen
+U De massa’s van de twee planeten
+U Of een van beide planeten nog een atmosfeer heeft
+===
+Rode dwergen zijn de kleinste, koelste en langstlevende sterren, en de talrijkste in ons sterrenstelsel, toch zijn er weinig planetenstelsels rond hen in hun vroege stadia bekend. Een studie geleid door het Instituto de Astrofísica de Andalucía (IAA-CSIC) met het Instituto de Astrofísica de Canarias (IAC) heeft twee super-aardes gevonden, met stralen van 1,3 en 1,7 keer die van de Aarde, die rond de rode dwerg TOI-2079 draaien, op ongeveer 120 lichtjaar afstand. De instituten maakten de vondst op 29 december 2026 bekend [iac].
+
+Het team stelde vast dat TOI-2079 1 tot 2 miljard jaar oud is, tegenover 4,5 miljard jaar voor de Zon, zodat de ster zich in een adolescente fase bevindt. Alberto Peláez Torres van het IAA-CSIC, die het werk leidde, noemt het het eerste bekende stelsel van verscheidene planeten ter grootte van een super-aarde rond een rode dwerg waarvan de leeftijd in dat bereik nauwkeurig is bepaald; eerder waren slechts zes zulke meerplanetenstelsels bekend, en geen ervan bevatte super-aardes [iac].
+
+De binnenste planeet, TOI-2079 b, voltooit een baan in nauwelijks 1,5 dag en bereikt ongeveer 870 kelvin, nabij 600 graden Celsius. De buitenste, TOI-2079 c, doet er 9,3 dagen over en is ongeveer 470 kelvin, nabij 200 graden Celsius [iac].
+
+TOI-2079 c bevindt zich in het zogenoemde straaldal, waar planeten van tussenliggende grootte tussen rotsachtige super-aardes en planeten met gasomhulsels schaars zijn. Zij ontvangt ook straling die vergelijkbaar is met wat Venus ontvangt, zodat zij astronomen werelden onder vergelijkbare bestraling kan laten bestuderen [iac].
+
+De ontdekking combineert gegevens van NASA’s TESS-satelliet met grondtelescopen zoals de Carlos Sánchez-telescoop bij het Teide-observatorium. Het team heeft al waarnemingstijd aangevraagd om de massa’s van de planeten te meten en met de James Webb-ruimtetelescoop te testen of zij een atmosfeer behouden of een kaal rotsoppervlak vertonen [iac] [paper].

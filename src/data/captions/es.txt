@@ -55,3 +55,6 @@ trajancamp|Soldados romanos construyen un fuerte, en la Columna de Trajano de Ro
 denderachurch|Las ruinas de la iglesia en el recinto del templo de Dendera. La foto muestra el yacimiento, no el edificio recién hallado
 tunguskaforest|Árboles caídos cerca del Tunguska, fotografiados por la expedición de Leonid Kulik en mayo de 1929, 21 años después de la explosión
 chelyabinsktrail|La estela que dejó el meteoro de Cheliábinsk el 15 de febrero de 2013. La foto no muestra el suceso de Tunguska
+komshoqafa|Nichos funerarios en las catacumbas de Kom el Shoqafa, en la necrópolis occidental de Alejandría. No es la parcela recién excavada
+aragats|El monte Aragats en Armenia, en cuyas laderas meridionales se encuentran las cuevas con puertas de piedra. La cueva en sí no se muestra
+reddwarfplanets|Una representación artística de planetas alrededor de una joven enana roja. No es TOI-2079

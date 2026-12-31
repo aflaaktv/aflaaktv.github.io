@@ -55,3 +55,6 @@ trajancamp|Rómverskir hermenn reisa virki, á Trajanusarsúlunni í Róm. Afste
 denderachurch|Rústir kirkjunnar á musterissvæðinu í Dendera. Myndin sýnir staðinn, ekki nýfundna húsið
 tunguskaforest|Fallin tré nálægt Tunguska, ljósmynduð af leiðangri Leoníds Kúlíks í maí 1929, 21 ári eftir sprenginguna
 chelyabinsktrail|Slóðin eftir loftsteininn í Tsjeljabínsk 15. febrúar 2013. Myndin sýnir ekki atburðinn í Tunguska
+komshoqafa|Grafholur í katakombunum í Kom el Shoqafa, í vesturnekrópólis Alexandríu. Þetta er ekki nýuppgröfna lóðin
+aragats|Fjallið Aragats í Armeníu, á suðurhlíðum þess liggja hellarnir með steinhurðunum. Hellirinn sjálfur er ekki sýndur
+reddwarfplanets|Listamannsmynd af reikistjörnum um ungan rauðan dverg. Það er ekki TOI-2079

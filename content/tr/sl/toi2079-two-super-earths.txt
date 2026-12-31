@@ -1,0 +1,18 @@
+# d017d355e6
+T Dve superzemlji okoli najstniške rdeče pritlikavke
+D Planeta TOI-2079 b in c krožita okoli rdeče pritlikavke, oddaljene približno 120 svetlobnih let, katere starost, od 1 do 2 milijard let, je nenavadno dobro določena.
+K Zvezda je oddaljena približno 120 svetlobnih let in stara od 1 do 2 milijard let
+K Polmera planetov sta 1,3 in 1,7 Zemljinega polmera
+K Njuni obhodni dobi trajata 1,5 in 9,3 dneva
+U Masi obeh planetov
+U Ali kateri od planetov še ima ozračje
+===
+Rdeče pritlikavke so najmanjše, najhladnejše in najdlje živeče zvezde ter najštevilčnejše v naši galaksiji, vendar je malo planetarnih sistemov okoli njih znanih iz njihovih zgodnjih stopenj. Študija pod vodstvom Instituto de Astrofísica de Andalucía (IAA-CSIC) skupaj z Instituto de Astrofísica de Canarias (IAC) je našla dve superzemlji s polmeroma 1,3 in 1,7 Zemljinega, ki krožita okoli rdeče pritlikavke TOI-2079, oddaljene približno 120 svetlobnih let. Inštituta sta odkritje objavila 29. decembra 2026 [iac].
+
+Ekipa je ugotovila, da je TOI-2079 stara od 1 do 2 milijard let v primerjavi s Sončevimi 4,5 milijarde, torej je zvezda v najstniški stopnji. Alberto Peláez Torres z IAA-CSIC, ki je vodil delo, jo imenuje prvi znani sistem več planetov velikosti superzemlje okoli rdeče pritlikavke, katere starost je v tem razponu natančno določena; prej je bilo znanih le šest takih večplanetarnih sistemov in nobeden ni vseboval superzemelj [iac].
+
+Notranji planet TOI-2079 b obkroži v komaj 1,5 dneva in doseže približno 870 kelvinov, blizu 600 stopinj Celzija. Zunanji TOI-2079 c potrebuje 9,3 dneva in ima približno 470 kelvinov, blizu 200 stopinj Celzija [iac].
+
+TOI-2079 c leži v tako imenovani dolini polmerov, kjer so planeti vmesne velikosti med kamnitimi superzemljami in planeti s plinastimi ovojnicami redki. Prejema tudi sevanje, primerljivo s tistim, ki ga prejema Venera, zato lahko astronomom omogoči preučevanje svetov pod podobnim obsevanjem [iac].
+
+Odkritje združuje podatke Nasinega satelita TESS z zemeljskimi teleskopi, kot je teleskop Carlosa Sáncheza v observatoriju Teide. Ekipa je že zaprosila za opazovalni čas, da bi izmerila masi planetov in z vesoljskim teleskopom Jamesa Webba preverila, ali ohranjata ozračje ali kažeta golo kamnito površino [iac] [paper].

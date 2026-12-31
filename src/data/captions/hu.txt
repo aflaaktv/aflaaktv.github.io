@@ -55,3 +55,6 @@ trajancamp|Erődöt építő római katonák, Traianus oszlopa Rómában. Öntv�
 denderachurch|A templom romjai a denderai szentélykörzetben. A képen a lelőhely látható, nem az újonnan feltárt épület
 tunguskaforest|Kidőlt fák a Tunguszka közelében, Leonyid Kulik expedíciójának felvétele 1929 májusából, 21 évvel a robbanás után
 chelyabinsktrail|A cseljabinszki meteor nyoma 2013. február 15-én. A képen nem a tunguszkai esemény látható
+komshoqafa|Temetkezőfülkék a Kom el-Sukafa-katakombákban, Alexandria nyugati nekropoliszában. Ez nem az újonnan feltárt telek
+aragats|Az Aragac-hegy Örményországban, amelynek déli lejtőin a kőajtós barlangok fekszenek. Maga a barlang nem látható
+reddwarfplanets|Művészi elképzelés egy fiatal vörös törpe körüli bolygókról. Ez nem a TOI-2079
