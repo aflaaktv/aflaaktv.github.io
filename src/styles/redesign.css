@@ -23,7 +23,7 @@ h1{font-size:clamp(30px,5vw,50px)}h2{font-size:clamp(24px,3.4vw,34px)}h3{font-si
 .band{padding:clamp(36px,6vw,72px) var(--pad);max-width:1200px;margin-inline:auto}
 a{color:var(--teal)}a.quiet,.stories a,.entries a{color:var(--ink)}
 /* on photos and dark grounds a link keeps the light text around it */
-:where(body>footer,.hero,.stage,.tv,.walk,.worldwrap,.gz-door,.poll,.joinbox,.latest,.card,.gz-old) a{color:inherit}.hero .conv{color:inherit}
+:where(body>footer,.hero,.lost,.stage,.tv,.walk,.worldwrap,.gz-door,.poll,.joinbox,.latest,.card,.gz-old) a{color:inherit}.hero .conv{color:inherit}
 .btn{border-radius:10px;min-height:44px;max-width:100%;padding-block:8px;line-height:1.4;text-align:center}.btn svg{flex:none}.tvside .btn,.acts .btn{flex:none;width:max-content;max-width:100%}
 @media(max-width:860px){.lang span{display:none}.top .lang{width:44px;padding:0!important;justify-content:center}}
 .btn.go{background:var(--gold);border-color:var(--gold);color:#10282c}
