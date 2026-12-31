@@ -185,8 +185,9 @@ export const guideTours = {
   'abu-simbel': { tours: ['simbel', 'philae'], cmp: 'eg-abusimbel' },
   'alexandria-guide': { tours: ['alexday'], cmp: 'eg-alexandria' },
 };
-// Films about a place one can visit: one tour under the text.
-export const filmTour = { pyramids: 'half', 'sphinx-age': 'half', 'sphinx-nose': 'half', 'hidden-rooms': 'half', 'king-tut': 'kings', 'cleopatra-tomb': 'alexday' };
+// Films and articles about a place one can visit: one tour under the text.
+export const filmTour = { pyramids: 'half', 'sphinx-age': 'half', 'sphinx-nose': 'half', 'hidden-rooms': 'half', 'king-tut': 'kings', 'cleopatra-tomb': 'alexday',
+  'inside-the-great-pyramid': 'half', 'which-cairo-museum': 'gemticket', 'abu-simbel-sun': 'simbel', 'serapeum-saqqara': 'saq', 'ancient-alexandria-today': 'alexday', 'dendera-light': 'dendera' };
 
 // Facts read in the Giza guide itself (official sites, 30 Dec 2026).
 export const gizaFacts = { ticketEgp: 700,

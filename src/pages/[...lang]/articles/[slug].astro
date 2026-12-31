@@ -13,7 +13,7 @@ import Fixes from '../../../components/Fixes.astro';
 import Comments from '../../../components/Comments.astro';
 import GuideLinks from '../../../components/GuideLinks.astro';
 import GuideBlock from '../../../components/GuideBlock.astro';
-import { tw, guideTours } from '../../../data/travel.js';
+import { tw, guideTours, filmTour, guideLangs } from '../../../data/travel.js';
 import CurrencyBar from '../../../components/CurrencyBar.astro';
 import TicketCalc from '../../../components/TicketCalc.astro';
 import CurrencyNote from '../../../components/CurrencyNote.astro';
@@ -53,7 +53,7 @@ const watch = [...(n.films ?? []).map((s) => videos.find((v) => v.slug === s)).f
     <div class="body"><aside>{short.length > 0 && <details open><summary>{T[0]}</summary><ul>{short.map((k) => <li><Fragment set:html={k} /></li>)}</ul></details>}{art.toc.length > 2 && <details open><summary>{T[1]}</summary><ol class="toc">{art.toc.map((h) => <li><a href={`#${h.id}`}>{h.t}</a></li>)}</ol></details>}</aside>
     <div class="text"><Byline x={n} lang={lang} written={n.date} updated={n.updated ?? n.date} /><div class="prose">{parts.map((h, i) => <>{figs.filter(([, at]) => at === i).map(([x]) => <Fig name={x} lang={lang} />)}<Fragment set:html={h} /></>)}</div>
       {a.known?.length > 0 && <section class="knows"><h2>{atlas(lang).known}</h2><h3>{A.known}</h3><ul>{a.known.map((k) => <li>{k}</li>)}</ul>{a.unknown?.length > 0 && <><h3>{A.unknown}</h3><ul>{a.unknown.map((k) => <li>{k}</li>)}</ul></>}</section>}
-      {tickets[slug] && <TicketCalc lang={lang} slug={slug} />}<GuideLinks lang={lang} slug={slug} /><Share lang={lang} url={url} title={a.title} /><section id="sources"><h2>{u.sources}</h2><Sources sources={n.sources} lang={lang} /><Fixes lang={lang} fixes={n.fixes} /><p class="note">{T[2]} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p><p class="note">{T[3]}{lang === 'fr' && '\u00a0'}: {caption(pic, lang).replace(/\.$/, '')}. <Credit name={pic} lang={lang} link /></p></section>{guide && <p class="note commission">{w.commission}</p>}{priced && <CurrencyNote />}<Comments lang={lang} path={`articles/${slug}`} /></div></div>
+      {tickets[slug] && <TicketCalc lang={lang} slug={slug} />}<GuideLinks lang={lang} slug={slug} /><Share lang={lang} url={url} title={a.title} /><section id="sources"><h2>{u.sources}</h2><Sources sources={n.sources} lang={lang} /><Fixes lang={lang} fixes={n.fixes} /><p class="note">{T[2]} <a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a></p><p class="note">{T[3]}{lang === 'fr' && '\u00a0'}: {caption(pic, lang).replace(/\.$/, '')}. <Credit name={pic} lang={lang} link /></p></section>{(guide || (filmTour[slug] && guideLangs.includes(lang))) && <p class="note commission">{w.commission}</p>}{priced && <CurrencyNote />}<Comments lang={lang} path={`articles/${slug}`} /></div></div>
   </article>
   <section class="band more"><h2>{u.next}</h2><div class="wall small">{others.map((x) => <ArticleCard a={x} lang={lang} sizes="(max-width:860px) 50vw, 25vw" />)}{watch.map((x) => <Card v={x} lang={lang} sizes="(max-width:860px) 50vw, 25vw" />)}</div></section>
 {(priced || tickets[slug]) && <script>import '../../../scripts/currency.js';</script>}</Base>

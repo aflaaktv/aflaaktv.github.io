@@ -29,70 +29,19 @@ const guideSlugs = ['saqqara-guide','grand-egyptian-museum','valley-of-the-kings
 const filmSlugs = ['pyramids','hidden-rooms','merer-diary','sphinx-age','sphinx-nose','dream-stele','hall-of-records'];
 const show = guideLangs.includes(lang);
 const w = words[lang];
-const paid = {
-  ar: 'رابط مدفوع', en: 'Paid link', de: 'Bezahlter Link', ru: 'Платная ссылка',
-  pl: 'Link płatny', it: 'Link a pagamento', fr: 'Lien payant', es: 'Enlace de pago',
-};
-const commission = {
-  ar: 'نحصل على عمولة إذا حجزت من الروابط في هذه الصفحة.',
-  en: 'We earn a commission if you book through the links on this page.',
-  de: 'Wir erhalten eine Provision, wenn du über die Links auf dieser Seite buchst.',
-  ru: 'Мы получаем комиссию, если вы бронируете по ссылкам на этой странице.',
-  pl: 'Otrzymujemy prowizję, jeśli zarezerwujesz przez linki na tej stronie.',
-  it: 'Riceviamo una commissione se prenoti tramite i link in questa pagina.',
-  fr: 'Nous recevons une commission si vous réservez via les liens de cette page.',
-  es: 'Recibimos una comisión si reserva a través de los enlaces de esta página.',
-};
 const visit = {
   ar: 'زر المكان بنفسك', en: 'Visit the place yourself', de: 'Besuche den Ort selbst',
   ru: 'Посетите место сами', pl: 'Odwiedź to miejsce sam', it: 'Visita il luogo di persona',
   fr: 'Visitez le lieu vous-même', es: 'Visite el lugar usted mismo',
 };
 
-// The six Egypt articles each lead to their guide; the guides land in their own pull requests.
+// Articles about a place: the way to its guide, and one tour of it.
 const articleGuide = {
-  'inside-the-great-pyramid': 'giza-guide',
-  'which-cairo-museum': 'grand-egyptian-museum',
-  'abu-simbel-sun': 'abu-simbel',
-  'serapeum-saqqara': 'saqqara-guide',
-  'ancient-alexandria-today': 'alexandria-guide',
-  'dendera-light': 'dendera-temple',
+  'inside-the-great-pyramid': 'giza-guide', 'which-cairo-museum': 'grand-egyptian-museum', 'abu-simbel-sun': 'abu-simbel',
+  'serapeum-saqqara': 'saqqara-guide', 'ancient-alexandria-today': 'alexandria-guide', 'dendera-light': 'dendera-temple',
 };
-const articleGuideWords = {
-  ar: {'giza-guide':'دليل زيارة أهرامات الجيزة وأبي الهول: التذاكر والمواعيد وما تراه','grand-egyptian-museum':'دليل المتحف المصري الكبير: التذاكر والمواعيد وأي قاعة أولًا','abu-simbel':'دليل زيارة أبو سمبل: الطريق والمواعيد وما تراه','saqqara-guide':'دليل زيارة سقارة: التذاكر والمواعيد وما تراه','alexandria-guide':'دليل زيارة الإسكندرية: التذاكر والمواعيد وما تراه','dendera-temple':'دليل زيارة دندرة: الطريق والمواعيد وما تراه'},
-  en: {'giza-guide':'Visiting the Giza pyramids and the Sphinx: tickets, hours and what to see','grand-egyptian-museum':'Grand Egyptian Museum guide: tickets, hours and which gallery first','abu-simbel':'Visiting Abu Simbel: the road, hours and what to see','saqqara-guide':'Visiting Saqqara: tickets, hours and what to see','alexandria-guide':'Visiting Alexandria: tickets, hours and what to see','dendera-temple':'Visiting Dendera: the road, hours and what to see'},
-  de: {'giza-guide':'Die Pyramiden von Gizeh und die Sphinx besuchen: Tickets, Zeiten und Sehenswertes','grand-egyptian-museum':'Großes Ägyptisches Museum: Tickets, Zeiten und welche Galerie zuerst','abu-simbel':'Abu Simbel besuchen: Straße, Zeiten und Sehenswertes','saqqara-guide':'Sakkara besuchen: Tickets, Zeiten und Sehenswertes','alexandria-guide':'Alexandria besuchen: Tickets, Zeiten und Sehenswertes','dendera-temple':'Dendera besuchen: Straße, Zeiten und Sehenswertes'},
-  ru: {'giza-guide':'Посещение пирамид Гизы и Сфинкса: билеты, часы и что посмотреть','grand-egyptian-museum':'Большой Египетский музей: билеты, часы и какую галерею первой','abu-simbel':'Посещение Абу-Симбела: дорога, часы и что посмотреть','saqqara-guide':'Посещение Саккары: билеты, часы и что посмотреть','alexandria-guide':'Посещение Александрии: билеты, часы и что посмотреть','dendera-temple':'Посещение Дендеры: дорога, часы и что посмотреть'},
-  pl: {'giza-guide':'Zwiedzanie piramid w Gizie i Sfinksa: bilety, godziny i co zobaczyć','grand-egyptian-museum':'Wielkie Muzeum Egipskie: bilety, godziny i która galeria najpierw','abu-simbel':'Zwiedzanie Abu Simbel: droga, godziny i co zobaczyć','saqqara-guide':'Zwiedzanie Sakkary: bilety, godziny i co zobaczyć','alexandria-guide':'Zwiedzanie Aleksandrii: bilety, godziny i co zobaczyć','dendera-temple':'Zwiedzanie Dendery: droga, godziny i co zobaczyć'},
-  it: {'giza-guide':'Visitare le piramidi di Giza e la Sfinge: biglietti, orari e cosa vedere','grand-egyptian-museum':'Grande Museo Egizio: biglietti, orari e quale galleria per prima','abu-simbel':'Visitare Abu Simbel: la strada, gli orari e cosa vedere','saqqara-guide':'Visitare Saqqara: biglietti, orari e cosa vedere','alexandria-guide':'Visitare Alessandria: biglietti, orari e cosa vedere','dendera-temple':'Visitare Dendera: la strada, gli orari e cosa vedere'},
-  fr: {'giza-guide':'Visiter les pyramides de Guizeh et le Sphinx : billets, horaires et à voir','grand-egyptian-museum':'Grand Musée égyptien : billets, horaires et quelle galerie d’abord','abu-simbel':'Visiter Abou Simbel : la route, les horaires et à voir','saqqara-guide':'Visiter Saqqarah : billets, horaires et à voir','alexandria-guide':'Visiter Alexandrie : billets, horaires et à voir','dendera-temple':'Visiter Dendérah : la route, les horaires et à voir'},
-  es: {'giza-guide':'Visitar las pirámides de Guiza y la Esfinge: entradas, horarios y qué ver','grand-egyptian-museum':'Gran Museo Egipcio: entradas, horarios y qué galería primero','abu-simbel':'Visitar Abu Simbel: la carretera, horarios y qué ver','saqqara-guide':'Visitar Saqqara: entradas, horarios y qué ver','alexandria-guide':'Visitar Alejandría: entradas, horarios y qué ver','dendera-temple':'Visitar Dendera: la carretera, horarios y qué ver'},
-};
-const articleTours = {
-  'inside-the-great-pyramid': [
-    ['pyramids-of-giza-l4184', {'ar':'جولات أهرامات الجيزة','en':'Tours of the Giza pyramids','de':'Touren zu den Pyramiden von Gizeh','ru':'Экскурсии к пирамидам Гизы','pl':'Wycieczki do piramid w Gizie','it':'Tour alle piramidi di Giza','fr':'Visites des pyramides de Guizeh','es':'Excursiones a las pirámides de Guiza'}],
-    ['cairo-l92/giza-pyramids-sphinx-saqqara-and-dahshur-tour-from-cairo-t215709', {'ar':'الجيزة وسقارة ودهشور في يوم','en':'Giza, Saqqara and Dahshur in a day','de':'Gizeh, Sakkara und Dahschur an einem Tag','ru':'Гиза, Саккара и Дахшур за день','pl':'Giza, Sakkara i Dahszur w jeden dzień','it':'Giza, Saqqara e Dahshur in un giorno','fr':'Guizeh, Saqqarah et Dahchour en un jour','es':'Guiza, Saqqara y Dahshur en un día'}],
-  ],
-  'which-cairo-museum': [
-    ['cairo-l92/cairo-entry-ticket-to-grand-egyptian-museum-t1098435', {'ar':'تذكرة دخول المتحف المصري الكبير','en':'Grand Egyptian Museum entry ticket','de':'Eintrittskarte für das Große Ägyptische Museum','ru':'Входной билет в Большой Египетский музей','pl':'Bilet wstępu do Wielkiego Muzeum Egipskiego','it':'Biglietto d’ingresso al Grande Museo Egizio','fr':'Billet d’entrée au Grand Musée égyptien','es':'Entrada al Gran Museo Egipcio'}],
-    ['egyptian-museum-of-antiquities-l4183', {'ar':'جولات متحف التحرير','en':'Tours of the Tahrir museum','de':'Touren durch das Tahrir-Museum','ru':'Экскурсии по музею на Тахрире','pl':'Wycieczki po muzeum na Tahrirze','it':'Tour al museo di Tahrir','fr':'Visites du musée de Tahrir','es':'Excursiones al museo de Tahrir'}],
-  ],
-  'abu-simbel-sun': [
-    ['aswan-l543/from-aswan-abu-simbel-temple-day-trip-with-hotel-pickup-t431588', {'ar':'أبو سمبل من أسوان في يوم (للأيام العادية؛ لا يضمن الوصول قبل الشروق)','en':'Abu Simbel from Aswan in a day (for ordinary days; arrival before sunrise is not guaranteed)','de':'Abu Simbel ab Assuan an einem Tag (für gewöhnliche Tage; Ankunft vor Sonnenaufgang nicht garantiert)','ru':'Абу-Симбел из Асуана за день (для обычных дней; прибытие до рассвета не гарантировано)','pl':'Abu Simbel z Asuanu w jeden dzień (na zwykłe dni; przyjazd przed wschodem słońca nie jest gwarantowany)','it':'Abu Simbel da Assuan in un giorno (per i giorni ordinari; l’arrivo prima dell’alba non è garantito)','fr':'Abou Simbel depuis Assouan en un jour (pour les jours ordinaires ; arrivée avant le lever du soleil non garantie)','es':'Abu Simbel desde Asuán en un día (para días ordinarios; la llegada antes del amanecer no está garantizada)'}],
-  ],
-  'serapeum-saqqara': [
-    ['sakkara-l2297', {'ar':'جولات سقارة','en':'Tours of Saqqara','de':'Touren durch Sakkara','ru':'Экскурсии по Саккаре','pl':'Wycieczki po Sakkarze','it':'Tour a Saqqara','fr':'Visites de Saqqarah','es':'Excursiones a Saqqara'}],
-  ],
-  'ancient-alexandria-today': [
-    ['cairo-l92/from-cairo-alexandria-catacombs-citadel-day-trip-with-lunch-t312823', {'ar':'الإسكندرية من القاهرة في يوم: كوم الشقافة والقلعة','en':'Alexandria from Cairo in a day: catacombs and citadel','de':'Alexandria ab Kairo an einem Tag: Katakomben und Festung','ru':'Александрия из Каира за день: катакомбы и крепость','pl':'Aleksandria z Kairu w jeden dzień: katakumby i twierdza','it':'Alessandria dal Cairo in un giorno: catacombe e fortezza','fr':'Alexandrie depuis Le Caire en un jour : catacombes et forteresse','es':'Alejandría desde El Cairo en un día: catacumbas y fortaleza'}],
-  ],
-  'dendera-light': [
-    ['luxor-l109/from-luxor-dendera-temple-all-inclusive-tour-felucca-ride-t453406', {'ar':'دندرة من الأقصر في يوم','en':'Dendera from Luxor in a day','de':'Dendera ab Luxor an einem Tag','ru':'Дендера из Луксора за день','pl':'Dendera z Luksoru w jeden dzień','it':'Dendera da Luxor in un giorno','fr':'Dendérah depuis Louxor en un jour','es':'Dendera desde Luxor en un día'}],
-  ],
-};
-const articleBooking = show ? (articleTours[slug] ?? []) : [];
-const articleTourUrl = (path) => `https://www.getyourguide.com/${lang === 'ar' ? 'ar-eg/' : ''}${path}/?partner_id=RKVEMFD&utm_medium=online_publisher&cmp=${slug}`;
-
+const guideName = (s) => (s === 'giza-guide' ? w[0] : guideWords[lang][guideSlugs.indexOf(s)]);
+const caveat = slug === 'abu-simbel-sun' ? {"ar": "للأيام العادية؛ لا يضمن الوصول قبل الشروق.", "en": "For ordinary days; arrival before sunrise is not guaranteed.", "de": "Für gewöhnliche Tage; Ankunft vor Sonnenaufgang nicht garantiert.", "ru": "Для обычных дней; прибытие до рассвета не гарантировано.", "pl": "Na zwykłe dni; przyjazd przed wschodem słońca nie jest gwarantowany.", "it": "Per i giorni ordinari; l’arrivo prima dell’alba non è garantito.", "fr": "Pour les jours ordinaires ; arrivée avant le lever du soleil non garantie.", "es": "Para días ordinarios; la llegada antes del amanecer no está garantizada."}[lang] : null;
 ---
 {show && slug === 'giza-guide' && <nav class="pair"><ul>{filmSlugs.map((s, i) => <li><a href={href(lang, `films/${s}/`)}>{w[i + 2]}</a></li>)}<li><a href={href(lang, 'articles/egypt/')}>{w[1]}</a></li></ul></nav>}
 {show && slug === 'egypt' && <nav class="pair"><ul><li><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></li>{guideSlugs.map((s, i) => <li><a href={href(lang, `articles/${s}/`)}>{guideWords[lang][i]}</a></li>)}</ul></nav>}
@@ -101,6 +50,5 @@ const articleTourUrl = (path) => `https://www.getyourguide.com/${lang === 'ar' ?
 {show && slug === 'cleopatra-tomb' && <nav class="pair"><ul><li><a href={href(lang, 'articles/alexandria-guide/')}>{guideWords[lang][6]}</a></li><li><a href={href(lang, 'articles/dendera-temple/')}>{guideWords[lang][7]}</a></li></ul></nav>}
 {show && slug === 'pyramids' && <p class="note"><a href={href(lang, 'articles/saqqara-guide/')}>{guideWords[lang][0]}</a></p>}
 {show && filmSlugs.includes(slug) && <p class="note"><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></p>}
-{show && articleGuide[slug] && <p class="note"><a href={href(lang, `articles/${articleGuide[slug]}/`)}>{articleGuideWords[lang][articleGuide[slug]]}</a></p>}
-{articleBooking.length > 0 && <section><h2>{visit[lang]}</h2><p class="note">{commission[lang]}</p><ul>{articleBooking.map(([path, label]) => <li><a href={articleTourUrl(path)} rel="sponsored">{label[lang]}</a><br /><small>{paid[lang]}</small></li>)}</ul></section>}
-{show && filmTour[slug] && <section class="visitcard"><h2>{visit[lang]}</h2><TourCard tour={filmTour[slug]} lang={lang} cmp={slug} /></section>}
+{show && articleGuide[slug] && <p class="note"><a href={href(lang, `articles/${articleGuide[slug]}/`)}>{guideName(articleGuide[slug])}</a></p>}
+{show && filmTour[slug] && <section class="visitcard"><h2>{visit[lang]}</h2><TourCard tour={filmTour[slug]} lang={lang} cmp={slug} />{caveat && <p class="note">{caveat}</p>}</section>}
