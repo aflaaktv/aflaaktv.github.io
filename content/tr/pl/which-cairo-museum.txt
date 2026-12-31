@@ -1,4 +1,4 @@
-# 35f341a338
+# c1de27b919
 T Które muzeum w Kairze odwiedzić i co jest teraz gdzie?
 D Gdzie są dziś maska Tutanchamona, królewskie mumie i Paleta Narmera, ile kosztuje każde muzeum i jak zmieścić dwa w jeden dzień.
 S Maska i kolekcja Tutanchamona są w Wielkim Muzeum Egipskim.
@@ -34,7 +34,7 @@ Przedmioty mogą się przenieść albo wyjść na wypożyczenie. Jeśli podróż
 Ceny dla zagranicznego dorosłego, przeczytane 30 grudnia 2026 roku.
 
 - **Idź po** — Wielkie Muzeum Egipskie: Tutanchamon i łodzie Cheopsa; Muzeum na Tahrirze: początki Egiptu i złoto Tanis; Muzeum Cywilizacji: królewskie mumie
-- **Bilet** — Wielkie Muzeum Egipskie: EGP 1 900 [s6]; Muzeum na Tahrirze: EGP 550 [s7]; Muzeum Cywilizacji: EGP 550 [s8]
+- **Bilet** — Wielkie Muzeum Egipskie: EGP 1 900 od 1 stycznia 2027 [s6]; Muzeum na Tahrirze: EGP 550 [s7]; Muzeum Cywilizacji: EGP 550 [s8]
 - **Studenci** — Wielkie Muzeum Egipskie: EGP 950; Muzeum na Tahrirze: EGP 275; Muzeum Cywilizacji: EGP 300
 - **Godziny** — Wielkie Muzeum Egipskie: galerie do 6 wieczorem, w środę i sobotę do 9 wieczorem [s6]; Muzeum na Tahrirze: od 9 rano, ostatnie wejście o 4 po południu [s9]; Muzeum Cywilizacji: 9 do 5, a w piątek także 6 do 9 wieczorem [s8]
 - **Potrzebny czas** — Wielkie Muzeum Egipskie: 4 do 5 godzin [s10]; Muzeum na Tahrirze: 2 do 3 godzin [s10]; Muzeum Cywilizacji: 1,5 do 2 godzin [s10]
@@ -61,9 +61,9 @@ To najkrótsza z trzech wizyt i najłatwiejsza do połączenia z innym muzeum.
 
 Decyduje odległość. Wielkie Muzeum Egipskie jest około 18 czy 19 kilometrów od pozostałych dwóch, a Tahrir i Muzeum Cywilizacji dzieli tylko 8 kilometrów [s10].
 
-- 1. **Piątek:** Wielkie Muzeum Egipskie od rana, potem Muzeum Cywilizacji w jego wieczornej sesji od 6 wieczorem.
-- 2. **Środa albo sobota:** Muzeum Cywilizacji o 9 rano, potem Wielkie Muzeum Egipskie, które zostaje otwarte do 9 wieczorem.
-- 3. **Każdy inny dzień:** Tahrir rano i Muzeum Cywilizacji po nim. Zostaw Wielkie Muzeum Egipskie na dzień piramid.
+- **Piątek:** Wielkie Muzeum Egipskie od rana, potem Muzeum Cywilizacji w jego wieczornej sesji od 6 wieczorem.
+- **Środa albo sobota:** Muzeum Cywilizacji o 9 rano, potem Wielkie Muzeum Egipskie, które zostaje otwarte do 9 wieczorem.
+- **Każdy inny dzień:** Tahrir rano i Muzeum Cywilizacji po nim. Zostaw Wielkie Muzeum Egipskie na dzień piramid.
 
 Unikaj łączenia Wielkiego Muzeum Egipskiego z Tahrirzem jednego dnia, jeśli możesz. Do drugiego dotrzesz zmęczony i w pośpiechu.
 

@@ -1,9 +1,9 @@
-# 2a07191dbb
+# 902e278bf3
 T ¿Para qué eran las cajas gigantes del Serapeo de Saqqara?
-D Ataúdes para toros sagrados, no cajas misteriosas. Qué dicen las inscripciones, el peso medido, cómo se movieron y si vale la pena el paseo.
+D Ataúdes para toros sagrados, no cajas misteriosas. Qué dicen las inscripciones, el peso medido, cómo se movieron y si vale la pena la entrada extra.
 S 24 sarcófagos para los toros Apis; cuatro de ellos llevan inscripciones.
-S Unas 62 toneladas según el cálculo de Linant de Bellefonds; Mariette lo redondea a 65.
-S Sin entrada aparte: está incluido en la entrada de la zona de Saqqara.
+S Unas 62 toneladas según el cálculo de Linant de Bellefonds.
+S Entrada extra: EGP 340 para un adulto extranjero, además de la entrada a Saqqara.
 K Seguro: este es el lugar de entierro de los toros Apis. Cuatro ataúdes inscritos, estelas funerarias fechadas y entierros hallados intactos lo dicen.
 K Probable: el método de bajar los ataúdes con arena. Los hallazgos de Mariette y su propia prueba lo apoyan.
 U Discutido: de quién es el ataúd con los espacios del nombre vacíos. Puede pertenecer al tiempo de Ptolomeo XII o de Cleopatra.
@@ -36,7 +36,7 @@ Hay un segundo tipo de prueba. Estelas encontradas aquí registran las vidas y e
 
 Muchos sitios dicen 100 toneladas cada uno. La medida publicada es menor.
 
-El ingeniero Linant de Bellefonds calculó uno de los grandes: 37,6 toneladas por la caja y 24,4 por la tapa, unas 62 toneladas en total [s1]. Mariette redondea la cifra a 65 toneladas. Por fuera mide 2,32 metros de alto y ancho y 3,85 metros de largo.
+El ingeniero Linant de Bellefonds calculó uno de los grandes: 37,6 toneladas por la caja y 24,4 por la tapa, unas 62 toneladas en total [s1]. Por fuera mide 2,32 metros de alto y ancho y 3,85 metros de largo.
 
 Unas sesenta y dos toneladas es enorme. No necesita exageración.
 
@@ -44,8 +44,8 @@ Unas sesenta y dos toneladas es enorme. No necesita exageración.
 
 Los obreros también dejaron rastros de eso [s1].
 
-- 1. **Arrastre:** en un nicho Mariette encontró dos cabrestantes de madera horizontales, cada uno accionado con ocho palancas. En el suelo del túnel vio las marcas de los rodillos sobre los que se habían movido los ataúdes.
-- 2. **Descenso:** los suelos de las cámaras están dos o tres metros bajo el túnel. Así llenaban la cámara de arena, arrastraban el ataúd sobre ella y sacaban la arena poco a poco hasta que el ataúd bajaba a su sitio. Mariette encontró uno detenido a mitad de camino, probó el método él mismo y funcionó.
+- **Arrastre:** en un nicho Mariette encontró dos cabrestantes de madera horizontales, cada uno accionado con ocho palancas. En el suelo del túnel vio las marcas de los rodillos sobre los que se habían movido los ataúdes.
+- **Descenso:** los suelos de las cámaras están dos o tres metros bajo el túnel. Así llenaban la cámara de arena, arrastraban el ataúd sobre ella y sacaban la arena poco a poco hasta que el ataúd bajaba a su sitio. Mariette encontró uno detenido a mitad de camino, probó el método él mismo y funcionó.
 
 ## ¿Puede el cobre cortar granito?
 
@@ -55,12 +55,12 @@ El investigador Denys Stocks lo probó en Asuán en 1999. Con una sierra de cobr
 
 En cuanto a la afirmación de que las superficies son planas hasta diezmilésimas de pulgada, viene de vídeos en línea [s6]. No encontramos ninguna medida publicada que cualquiera pueda comprobar.
 
-## ¿Vale la pena el paseo?
+## ¿Vale la pena la entrada extra?
 
 Creemos que sí. Ningún otro lugar en Egipto es como este túnel.
 
-- **Precio:** sin entrada aparte; el Serapeo está incluido en la entrada de la zona de Saqqara, EGP 600 para un adulto extranjero o 300 para un estudiante [s7].
-- **La entrada con todo incluido:** cuesta EGP 1.400, pero no la necesita para el Serapeo.
+- **Precio:** EGP 340 para un adulto extranjero y 170 para un estudiante, además de la entrada a Saqqara de EGP 600, o 300 para un estudiante [s7].
+- **Compruebe la entrada completa:** cuesta EGP 1.400, y su página no menciona el Serapeo. Pregunte en taquilla antes de pagar.
 - **Dónde:** al noroeste de la Pirámide Escalonada, un poco apartado de ella [s8].
 - **Busque:** la tapa que está ligeramente desplazada en un ataúd. Por la rendija puede ver qué gruesa es la pared.
 

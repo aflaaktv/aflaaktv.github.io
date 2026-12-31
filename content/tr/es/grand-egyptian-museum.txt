@@ -1,4 +1,4 @@
-# 971545776a
+# ea8e3097a6
 T Visitar el Gran Museo Egipcio: entradas, horarios y qué ver
 D Cuánto cuesta una entrada del Gran Museo Egipcio, cuándo abren las galerías cada día, por qué hay que reservar en línea y qué ver primero.
 S Galerías de 9 a 18, sábado y miércoles hasta las 21.
@@ -26,11 +26,11 @@ En un edificio detrás del museo está la barca de Keops, de 42 metros de largo 
 
 - **Adulto árabe o extranjero** — Precio: EGP 1.900
 - **Niño de 6 a 12 años, o estudiante de 13 a 24** — Precio: EGP 950
-- **Residente en Egipto, con prueba** — Precio: EGP 920 para adultos, EGP 460 para estudiantes y niños
+- **Residente extranjero en Egipto, con prueba de residencia** — Precio: EGP 950 para adultos, EGP 480 para estudiantes y niños, desde el 1 de enero de 2027
 - **Egipcio** — Precio: EGP 220 para adultos, EGP 110 para estudiantes, niños y mayores de 60
 - **Niño menor de seis años** — Precio: gratis
 
-El precio de adulto, EGP 1.900, y el de estudiante, EGP 950, se aplican desde el 1 de enero de 2027. Leímos los precios en el sitio oficial de entradas el 30 de diciembre de 2026 [s1].
+El precio de adulto, EGP 1.900, y el de estudiante, EGP 950, se aplican desde el 1 de enero de 2027. Leímos los precios en el sitio oficial de entradas el 31 de diciembre de 2026 [s1].
 
 - **Visitantes árabes:** aquí pagan el precio extranjero, no el egipcio [s3].
 - **Qué cubre:** las galerías de Tutankamón, las galerías principales, el Gran Salón, la Gran Escalera, las barcas de Keops y los jardines [s1].
@@ -75,4 +75,4 @@ Es uno de los lugares de Egipto más fáciles de visitar en silla de ruedas. Tie
 - **Olvidar las barcas de Keops:** el edificio está al fondo y no pasará por él al salir.
 - **Confundir los museos:** el Museo Egipcio de la plaza Tahrir es otro. Las momias reales están en el Museo Nacional de la Civilización Egipcia [s5].
 
-Equipo AFLAAK. Precios y horarios leídos el 30 de diciembre de 2026 en el sitio oficial de entradas del museo. Revíselos antes de reservar.
+Equipo AFLAAK. Precios y horarios leídos el 31 de diciembre de 2026 en el sitio oficial de entradas del museo. Revíselos antes de reservar.

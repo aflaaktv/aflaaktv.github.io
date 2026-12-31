@@ -1,9 +1,9 @@
-# 2a07191dbb
+# 902e278bf3
 T A che cosa servivano le casse giganti del Serapeo di Saqqara?
-D Bare per tori sacri, non casse misteriose. Che cosa dicono le iscrizioni, il peso misurato, come furono spostate e se vale la pena la camminata.
+D Bare per tori sacri, non casse misteriose. Che cosa dicono le iscrizioni, il peso misurato, come furono spostate e se vale la pena il biglietto extra.
 S 24 sarcofagi per i tori Api; quattro di loro portano iscrizioni.
-S Circa 62 tonnellate secondo il calcolo di Linant de Bellefonds; Mariette arrotonda a 65.
-S Nessun biglietto separato: è incluso nel biglietto dell'area di Saqqara.
+S Circa 62 tonnellate secondo il calcolo di Linant de Bellefonds.
+S Biglietto extra: EGP 340 per un adulto straniero, oltre all'ingresso a Saqqara.
 K Certo: questo è il luogo di sepoltura dei tori Api. Quattro bare iscritte, stele funerarie datate e sepolture trovate intatte lo dicono.
 K Probabile: il metodo per abbassare le bare con la sabbia. Le scoperte di Mariette e la sua stessa prova lo sostengono.
 U Discusso: di chi è la bara con gli spazi del nome vuoti. Può appartenere al tempo di Tolomeo XII o di Cleopatra.
@@ -36,7 +36,7 @@ Perché erano vuote, allora? Perché furono derubate. I saccheggiatori entrarono
 
 Molti siti dicono 100 tonnellate ciascuna. La misura pubblicata è più bassa.
 
-L'ingegnere Linant de Bellefonds calcolò una delle grandi: 37,6 tonnellate per la cassa e 24,4 per il coperchio, circa 62 tonnellate in tutto [s1]. Mariette arrotonda la cifra a 65 tonnellate. Fuori misura 2,32 metri in altezza e larghezza e 3,85 metri in lunghezza.
+L'ingegnere Linant de Bellefonds calcolò una delle grandi: 37,6 tonnellate per la cassa e 24,4 per il coperchio, circa 62 tonnellate in tutto [s1]. Fuori misura 2,32 metri in altezza e larghezza e 3,85 metri in lunghezza.
 
 Circa sessantadue tonnellate sono enormi. Non serve esagerazione.
 
@@ -44,8 +44,8 @@ Circa sessantadue tonnellate sono enormi. Non serve esagerazione.
 
 Gli operai lasciarono tracce anche di questo [s1].
 
-- 1. **Trascinamento:** in una nicchia Mariette trovò due argani di legno orizzontali, ciascuno azionato con otto leve. Sul pavimento del tunnel vide i segni dei rulli su cui le bare si erano mosse.
-- 2. **Abbassamento:** i pavimenti delle camere sono due o tre metri sotto il tunnel. Così riempivano la camera di sabbia, trascinavano la bara sopra e toglievano la sabbia poco a poco finché la bara scendeva al suo posto. Mariette ne trovò una fermata a metà strada, provò lui stesso il metodo e funzionò.
+- **Trascinamento:** in una nicchia Mariette trovò due argani di legno orizzontali, ciascuno azionato con otto leve. Sul pavimento del tunnel vide i segni dei rulli su cui le bare si erano mosse.
+- **Abbassamento:** i pavimenti delle camere sono due o tre metri sotto il tunnel. Così riempivano la camera di sabbia, trascinavano la bara sopra e toglievano la sabbia poco a poco finché la bara scendeva al suo posto. Mariette ne trovò una fermata a metà strada, provò lui stesso il metodo e funzionò.
 
 ## Il rame può tagliare il granito?
 
@@ -55,12 +55,12 @@ Il ricercatore Denys Stocks lo provò ad Assuan nel 1999. Con una sega di rame e
 
 Quanto all'affermazione che le superfici siano piatte entro decimillesimi di pollice, viene da video in rete [s6]. Non abbiamo trovato una misura pubblicata che chiunque possa controllare.
 
-## Vale la pena la camminata?
+## Vale la pena il biglietto extra?
 
 Pensiamo di sì. Nessun altro luogo in Egitto è come questo tunnel.
 
-- **Prezzo:** nessun biglietto separato; il Serapeo è incluso nel biglietto dell'area di Saqqara, EGP 600 per un adulto straniero o 300 per uno studente [s7].
-- **Il biglietto tutto incluso:** costa EGP 1.400, ma non vi serve per il Serapeo.
+- **Prezzo:** EGP 340 per un adulto straniero e 170 per uno studente, oltre all'ingresso a Saqqara a EGP 600, o 300 per uno studente [s7].
+- **Controllate il biglietto completo:** costa EGP 1.400, e la sua pagina non menziona il Serapeo. Chiedete alla biglietteria prima di pagare.
 - **Dove:** a nord-ovest della Piramide a Gradoni, un po' in disparte da essa [s8].
 - **Cerca:** il coperchio che sta leggermente fuori posto su una bara. Attraverso la fessura puoi vedere quanto è spessa la parete.
 

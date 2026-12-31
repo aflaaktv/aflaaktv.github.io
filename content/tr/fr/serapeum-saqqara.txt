@@ -1,9 +1,9 @@
-# 2a07191dbb
+# 902e278bf3
 T À quoi servaient les caisses géantes du Sérapéum de Saqqarah ?
-D Des cercueils pour des taureaux sacrés, pas des caisses mystérieuses. Ce que disent les inscriptions, le poids mesuré, comment on les a déplacées et si le détour vaut la peine.
+D Des cercueils pour des taureaux sacrés, pas des caisses mystérieuses. Ce que disent les inscriptions, le poids mesuré, comment on les a déplacées et si le billet supplémentaire vaut la peine.
 S 24 sarcophages pour les taureaux Apis ; quatre d'entre eux portent des inscriptions.
-S Environ 62 tonnes selon le calcul de Linant de Bellefonds ; Mariette arrondit à 65.
-S Pas de billet séparé : il est inclus dans le billet du site de Saqqarah.
+S Environ 62 tonnes selon le calcul de Linant de Bellefonds.
+S Billet supplémentaire : EGP 340 pour un adulte étranger, en plus de l'entrée à Saqqarah.
 K Certain : c'est le lieu de sépulture des taureaux Apis. Quatre cercueils inscrits, des stèles funéraires datées et des sépultures trouvées intactes le disent.
 K Probable : la méthode pour descendre les cercueils avec du sable. Les découvertes de Mariette et son propre essai la soutiennent.
 U Discuté : à qui est le cercueil aux espaces de nom vides. Il peut appartenir au temps de Ptolémée XII ou de Cléopâtre.
@@ -36,7 +36,7 @@ Pourquoi étaient-ils vides, alors ? Parce qu'ils ont été pillés. Les pillard
 
 Beaucoup de sites disent 100 tonnes chacun. La mesure publiée est plus basse.
 
-L'ingénieur Linant de Bellefonds a calculé l'un des grands : 37,6 tonnes pour la caisse et 24,4 pour le couvercle, environ 62 tonnes en tout [s1]. Mariette arrondit le chiffre à 65 tonnes. Dehors, il mesure 2,32 mètres en hauteur et largeur et 3,85 mètres en longueur.
+L'ingénieur Linant de Bellefonds a calculé l'un des grands : 37,6 tonnes pour la caisse et 24,4 pour le couvercle, environ 62 tonnes en tout [s1]. Dehors, il mesure 2,32 mètres en hauteur et largeur et 3,85 mètres en longueur.
 
 Environ soixante-deux tonnes, c'est énorme. Il n'y a pas besoin d'exagération.
 
@@ -44,8 +44,8 @@ Environ soixante-deux tonnes, c'est énorme. Il n'y a pas besoin d'exagération.
 
 Les ouvriers ont aussi laissé des traces de cela [s1].
 
-- 1. **Traction :** dans une niche, Mariette a trouvé deux treuils de bois horizontaux, chacun travaillé avec huit leviers. Sur le sol du tunnel, il a vu les marques des rouleaux sur lesquels les cercueils s'étaient déplacés.
-- 2. **Descente :** les sols des chambres sont deux ou trois mètres sous le tunnel. On remplissait donc la chambre de sable, on tirait le cercueil dessus et on enlevait le sable peu à peu jusqu'à ce que le cercueil descende à sa place. Mariette en a trouvé un arrêté à mi-chemin, a essayé la méthode lui-même, et elle a marché.
+- **Traction :** dans une niche, Mariette a trouvé deux treuils de bois horizontaux, chacun travaillé avec huit leviers. Sur le sol du tunnel, il a vu les marques des rouleaux sur lesquels les cercueils s'étaient déplacés.
+- **Descente :** les sols des chambres sont deux ou trois mètres sous le tunnel. On remplissait donc la chambre de sable, on tirait le cercueil dessus et on enlevait le sable peu à peu jusqu'à ce que le cercueil descende à sa place. Mariette en a trouvé un arrêté à mi-chemin, a essayé la méthode lui-même, et elle a marché.
 
 ## Le cuivre peut-il couper le granit ?
 
@@ -55,12 +55,12 @@ Le chercheur Denys Stocks l'a testé à Assouan en 1999. Avec une scie de cuivre
 
 Quant à l'affirmation que les surfaces sont planes à des dix-millièmes de pouce près, elle vient de vidéos en ligne [s6]. Nous n'avons trouvé aucune mesure publiée que quiconque puisse vérifier.
 
-## Le détour vaut-il la peine ?
+## Le billet supplémentaire vaut-il la peine ?
 
 Nous pensons que oui. Aucun autre lieu en Égypte n'est comme ce tunnel.
 
-- **Prix :** pas de billet séparé ; le Sérapéum est inclus dans le billet du site de Saqqarah, EGP 600 pour un adulte étranger ou 300 pour un étudiant [s7].
-- **Le billet tout inclus :** il coûte EGP 1 400, mais vous n'en avez pas besoin pour le Sérapéum.
+- **Prix :** EGP 340 pour un adulte étranger et 170 pour un étudiant, en plus de l'entrée à Saqqarah à EGP 600, ou 300 pour un étudiant [s7].
+- **Vérifiez le billet tout compris :** il coûte EGP 1 400, et sa page ne mentionne pas le Sérapéum. Demandez au guichet avant de payer.
 - **Où :** au nord-ouest de la Pyramide à degrés, un peu à l'écart d'elle [s8].
 - **Cherchez :** le couvercle qui est légèrement déplacé sur un cercueil. Par la fente, vous pouvez voir l'épaisseur de la paroi.
 

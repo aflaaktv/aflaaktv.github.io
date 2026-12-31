@@ -1,4 +1,4 @@
-# 1ed59f3f83
+# ff83cdd2d5
 T Vale la pena entrare nella Grande Piramide?
 D Entrare costa EGP 1.500 in più rispetto all'ingresso al sito. Che cosa vedi, con le misure, e quando Chefren o la Piramide Rossa è la scelta migliore.
 S Entrare nella piramide di Cheope costa EGP 1.500 in più rispetto al biglietto del sito da EGP 700.
@@ -23,9 +23,9 @@ La terza, quella di Micerino, è chiusa all'interno. Il ministero l'ha chiusa ne
 
 Queste misure vengono dal rilievo di Flinders Petrie del 1883, che abbiamo convertito da pollici a metri [s5].
 
-- 1. **Il Corridoio Ascendente:** circa 39 metri di lunghezza, solo circa 1,20 metri di altezza e circa un metro di larghezza. Lo sali piegato, su una pendenza di 26 gradi. È la parte più dura.
-- 2. **La Grande Galleria:** il soffitto si apre all'improvviso. È lunga circa 48 metri e alta 8,74 metri [s6]. Qui la maggior parte delle persone si ferma e guarda in alto.
-- 3. **La Camera del Re:** circa 10,5 per 5,2 metri e circa 5,8 metri di altezza. Le sue pareti sono di granito rosso portato da Assuan e contiene un sarcofago vuoto [s5] [s6] [s13].
+- **Il Corridoio Ascendente:** circa 39 metri di lunghezza, solo circa 1,20 metri di altezza e circa un metro di larghezza. Lo sali piegato, su una pendenza di 26 gradi. È la parte più dura.
+- **La Grande Galleria:** il soffitto si apre all'improvviso. È lunga circa 48 metri e alta 8,74 metri [s6]. Qui la maggior parte delle persone si ferma e guarda in alto.
+- **La Camera del Re:** circa 10,5 per 5,2 metri e circa 5,8 metri di altezza. Le sue pareti sono di granito rosso portato da Assuan e contiene un sarcofago vuoto [s5] [s6] [s13].
 
 Sopra la galleria c'è un grande vuoto che nessuno può raggiungere. Le immagini con i raggi cosmici lo hanno rivelato nel 2017 e il suo scopo è sconosciuto. Raccontiamo questa storia in [[films/hidden-rooms|Le stanze nascoste della piramide]].
 

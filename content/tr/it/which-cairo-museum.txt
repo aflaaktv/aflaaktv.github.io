@@ -1,4 +1,4 @@
-# 35f341a338
+# c1de27b919
 T Quale museo del Cairo visitare, e che cosa è dove adesso?
 D Dove sono oggi la maschera di Tutankhamon, le mummie reali e la Tavolozza di Narmer, quanto costa ogni museo e come farne stare due in un giorno.
 S La maschera e la collezione di Tutankhamon sono al Grande Museo Egizio.
@@ -34,7 +34,7 @@ I pezzi possono spostarsi o uscire in prestito. Se viaggi per un oggetto, chiedi
 I prezzi sono per un adulto straniero, letti il 30 dicembre 2026.
 
 - **Vai per** — Grande Museo Egizio: Tutankhamon e le barche di Cheope; Museo di Tahrir: gli inizi dell'Egitto e l'oro di Tanis; Museo della Civiltà: le mummie reali
-- **Biglietto** — Grande Museo Egizio: EGP 1.900 [s6]; Museo di Tahrir: EGP 550 [s7]; Museo della Civiltà: EGP 550 [s8]
+- **Biglietto** — Grande Museo Egizio: EGP 1.900 dal 1° gennaio 2027 [s6]; Museo di Tahrir: EGP 550 [s7]; Museo della Civiltà: EGP 550 [s8]
 - **Studenti** — Grande Museo Egizio: EGP 950; Museo di Tahrir: EGP 275; Museo della Civiltà: EGP 300
 - **Orari** — Grande Museo Egizio: gallerie fino alle 6 di sera, mercoledì e sabato fino alle 9 di sera [s6]; Museo di Tahrir: dalle 9 del mattino, ultimo ingresso alle 4 del pomeriggio [s9]; Museo della Civiltà: dalle 9 alle 5, e il venerdì anche dalle 6 alle 9 di sera [s8]
 - **Tempo che ti serve** — Grande Museo Egizio: da 4 a 5 ore [s10]; Museo di Tahrir: da 2 a 3 ore [s10]; Museo della Civiltà: da 1,5 a 2 ore [s10]
@@ -61,9 +61,9 @@ Il 3 aprile 2021, 22 mummie reali furono portate da Tahrir al Museo della Civilt
 
 Decide la distanza. Il Grande Museo Egizio è a circa 18 o 19 chilometri dagli altri due, mentre Tahrir e il Museo della Civiltà sono a soli 8 chilometri l'uno dall'altro [s10].
 
-- 1. **Venerdì:** il Grande Museo Egizio dal mattino, poi il Museo della Civiltà nella sua sessione serale dalle 6 di sera.
-- 2. **Mercoledì o sabato:** il Museo della Civiltà alle 9 del mattino, poi il Grande Museo Egizio, che resta aperto fino alle 9 di sera.
-- 3. **Qualsiasi altro giorno:** Tahrir al mattino e il Museo della Civiltà dopo. Tieni il Grande Museo Egizio per il giorno delle piramidi.
+- **Venerdì:** il Grande Museo Egizio dal mattino, poi il Museo della Civiltà nella sua sessione serale dalle 6 di sera.
+- **Mercoledì o sabato:** il Museo della Civiltà alle 9 del mattino, poi il Grande Museo Egizio, che resta aperto fino alle 9 di sera.
+- **Qualsiasi altro giorno:** Tahrir al mattino e il Museo della Civiltà dopo. Tieni il Grande Museo Egizio per il giorno delle piramidi.
 
 Evita di accoppiare il Grande Museo Egizio con Tahrir in un giorno, se puoi. Arriverai al secondo stanco e di fretta.
 

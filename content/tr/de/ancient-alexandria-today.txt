@@ -1,4 +1,4 @@
-# 39b237c84e
+# 2ed2470b2a
 T Was ist vom alten Alexandria übrig: der Leuchtturm, die Bibliothek und Kleopatras Palast?
 D Wo die Steine des Leuchtturms sind, ob Kleopatras Palast gefunden wurde, warum von der Bibliothek nichts übrig ist und vier Orte an einem Tag.
 S Mehr als 3.000 Stücke des Leuchtturms liegen unter dem Meer bei der Festung Qaitbay.
@@ -59,9 +59,9 @@ Dasselbe Gelände hat das römische Theater, einen Boden aus Vogelmosaiken und a
 
 Die Preise sind für einen ausländischen Erwachsenen, und Studenten zahlen die Hälfte. Wir lasen sie am 30. Dezember 2026.
 
-- 1. **Kom el-Dikka:** EGP 200, von 9 bis 5 [s8].
-- 2. **Pompejussäule und das Serapeum:** EGP 200, letzter Einlass um 4 Uhr nachmittags [s9].
-- 3. **Das Griechisch-Römische Museum:** EGP 400 [s10], wenn du den Gesichtern der Menschen begegnen willst, die hier lebten.
-- 4. **Festung Qaitbay vor Sonnenuntergang:** EGP 200, letzter Einlass um 5 Uhr nachmittags im Winter und 7 Uhr abends im Sommer [s11].
+- **Kom el-Dikka:** EGP 200, von 9 bis 5 [s8].
+- **Pompejussäule und das Serapeum:** EGP 200, letzter Einlass um 4 Uhr nachmittags [s9].
+- **Das Griechisch-Römische Museum:** EGP 400 [s10], wenn du den Gesichtern der Menschen begegnen willst, die hier lebten.
+- **Festung Qaitbay vor Sonnenuntergang:** EGP 200, letzter Einlass um 5 Uhr nachmittags im Winter und 7 Uhr abends im Sommer [s11].
 
 Das kommt auf EGP 1.000. Wie du von Kairo dorthin kommst, ob ein Tag genügt und wo du Fisch essen kannst, steht in unserem [[articles/alexandria-guide|Führer für einen Besuch in Alexandria]].

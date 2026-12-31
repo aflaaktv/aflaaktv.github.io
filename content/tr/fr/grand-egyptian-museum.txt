@@ -1,4 +1,4 @@
-# 971545776a
+# ea8e3097a6
 T Visiter le Grand Musée égyptien : billets, horaires et à voir
 D Ce que coûte un billet du Grand Musée égyptien, quand les galeries ouvrent chaque jour, pourquoi réserver en ligne, et quoi voir d'abord.
 S Galeries de 9 h à 18 h, samedi et mercredi jusqu'à 21 h.
@@ -26,11 +26,11 @@ Dans un bâtiment derrière le musée se trouve la barque de Khéops, longue de 
 
 - **Adulte arabe ou étranger** — Prix : EGP 1 900
 - **Enfant de 6 à 12 ans, ou étudiant de 13 à 24 ans** — Prix : EGP 950
-- **Résident d'Égypte, avec justificatif** — Prix : EGP 920 pour les adultes, EGP 460 pour les étudiants et enfants
+- **Résident étranger en Égypte, avec justificatif de résidence** — Prix : EGP 950 pour les adultes, EGP 480 pour les étudiants et enfants, à partir du 1er janvier 2027
 - **Égyptien** — Prix : EGP 220 pour les adultes, EGP 110 pour les étudiants, enfants et plus de 60 ans
 - **Enfant de moins de six ans** — Prix : gratuit
 
-Le prix adulte de EGP 1 900 et le prix étudiant de EGP 950 s'appliquent à partir du 1er janvier 2027. Nous avons lu les prix sur le site officiel de billetterie le 30 décembre 2026 [s1].
+Le prix adulte de EGP 1 900 et le prix étudiant de EGP 950 s'appliquent à partir du 1er janvier 2027. Nous avons lu les prix sur le site officiel de billetterie le 31 décembre 2026 [s1].
 
 - **Visiteurs arabes :** vous payez ici le prix étranger, pas le prix égyptien [s3].
 - **Ce qu'il couvre :** les galeries Toutânkhamon, les galeries principales, le Grand Hall, le Grand Escalier, les barques de Khéops et les jardins [s1].
@@ -75,4 +75,4 @@ C'est l'un des lieux d'Égypte les plus faciles à visiter en fauteuil roulant. 
 - **Oublier les barques de Khéops :** le bâtiment est à l'arrière, et vous ne passerez pas devant en sortant.
 - **Confondre les musées :** le Musée égyptien de la place Tahrir est un autre. Les momies royales sont au Musée national de la civilisation égyptienne [s5].
 
-Équipe AFLAAK. Prix et horaires lus le 30 décembre 2026 sur le site officiel de billetterie du musée. Vérifiez-les avant de réserver.
+Équipe AFLAAK. Prix et horaires lus le 31 décembre 2026 sur le site officiel de billetterie du musée. Vérifiez-les avant de réserver.

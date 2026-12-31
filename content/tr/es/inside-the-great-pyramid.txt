@@ -1,4 +1,4 @@
-# 1ed59f3f83
+# ff83cdd2d5
 T ¿Vale la pena entrar en la Gran Pirámide?
 D Entrar cuesta EGP 1.500 más que la entrada al sitio. Qué se ve, con medidas, y cuándo Kefrén o la Pirámide Roja es la mejor elección.
 S Entrar en la pirámide de Keops cuesta EGP 1.500 más que la entrada al sitio de EGP 700.
@@ -23,9 +23,9 @@ La tercera, la de Micerino, está cerrada por dentro. El ministerio la cerró en
 
 Estas medidas vienen del levantamiento de Flinders Petrie de 1883, que convertimos de pulgadas a metros [s5].
 
-- 1. **El Pasillo Ascendente:** unos 39 metros de largo, solo unos 1,20 metros de alto y un metro de ancho. Se sube encorvado, con una pendiente de 26 grados. Es la parte más dura.
-- 2. **La Gran Galería:** el techo se abre de repente. Mide unos 48 metros de largo y 8,74 metros de alto [s6]. Aquí la mayoría se detiene y mira hacia arriba.
-- 3. **La Cámara del Rey:** unos 10,5 por 5,2 metros y unos 5,8 metros de alto. Sus paredes son de granito rojo traído de Asuán y contiene un sarcófago vacío [s5] [s6] [s13].
+- **El Pasillo Ascendente:** unos 39 metros de largo, solo unos 1,20 metros de alto y un metro de ancho. Se sube encorvado, con una pendiente de 26 grados. Es la parte más dura.
+- **La Gran Galería:** el techo se abre de repente. Mide unos 48 metros de largo y 8,74 metros de alto [s6]. Aquí la mayoría se detiene y mira hacia arriba.
+- **La Cámara del Rey:** unos 10,5 por 5,2 metros y unos 5,8 metros de alto. Sus paredes son de granito rojo traído de Asuán y contiene un sarcófago vacío [s5] [s6] [s13].
 
 Sobre la galería hay un gran vacío al que nadie puede llegar. Las imágenes con rayos cósmicos lo revelaron en 2017 y su propósito es desconocido. Contamos esa historia en [[films/hidden-rooms|Las cámaras ocultas de la pirámide]].
 

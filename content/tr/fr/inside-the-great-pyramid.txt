@@ -1,4 +1,4 @@
-# 1ed59f3f83
+# ff83cdd2d5
 T Vaut-il la peine d'entrer dans la Grande Pyramide ?
 D Entrer coûte EGP 1 500 en plus de l'entrée du site. Ce que vous voyez, avec les mesures, et quand Khéphren ou la Pyramide rouge est le meilleur choix.
 S Entrer dans la pyramide de Khéops coûte EGP 1 500 en plus du billet du site de EGP 700.
@@ -23,9 +23,9 @@ La troisième, celle de Mykérinos, est fermée à l'intérieur. Le ministère l
 
 Ces mesures viennent du relevé de Flinders Petrie de 1883, que nous avons converti des pouces en mètres [s5].
 
-- 1. **Le Couloir ascendant :** environ 39 mètres de long, seulement environ 1,20 mètre de haut et environ un mètre de large. Vous le montez courbé, sur une pente de 26 degrés. C'est la partie la plus dure.
-- 2. **La Grande Galerie :** le plafond s'ouvre soudain. Elle fait environ 48 mètres de long et 8,74 mètres de haut [s6]. C'est là que la plupart des gens s'arrêtent et lèvent la tête.
-- 3. **La Chambre du Roi :** environ 10,5 sur 5,2 mètres et environ 5,8 mètres de haut. Ses murs sont en granit rouge venu d'Assouan et elle contient un sarcophage vide [s5] [s6] [s13].
+- **Le Couloir ascendant :** environ 39 mètres de long, seulement environ 1,20 mètre de haut et environ un mètre de large. Vous le montez courbé, sur une pente de 26 degrés. C'est la partie la plus dure.
+- **La Grande Galerie :** le plafond s'ouvre soudain. Elle fait environ 48 mètres de long et 8,74 mètres de haut [s6]. C'est là que la plupart des gens s'arrêtent et lèvent la tête.
+- **La Chambre du Roi :** environ 10,5 sur 5,2 mètres et environ 5,8 mètres de haut. Ses murs sont en granit rouge venu d'Assouan et elle contient un sarcophage vide [s5] [s6] [s13].
 
 Au-dessus de la galerie se trouve un grand vide que personne ne peut atteindre. L'imagerie par rayons cosmiques l'a révélé en 2017 et son but est inconnu. Nous racontons cette histoire dans [[films/hidden-rooms|Les pièces cachées de la pyramide]].
 

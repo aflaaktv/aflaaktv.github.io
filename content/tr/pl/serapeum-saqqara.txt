@@ -1,9 +1,9 @@
-# 2a07191dbb
+# 902e278bf3
 T Do czego służyły gigantyczne skrzynie Serapeum w Sakkarze?
-D Trumny dla świętych byków, nie tajemnicze skrzynie. Co mówią napisy, zmierzona waga, jak je przenoszono i czy warto tam iść.
+D Trumny dla świętych byków, nie tajemnicze skrzynie. Co mówią napisy, zmierzona waga, jak je przenoszono i czy dodatkowy bilet jest wart swojej ceny.
 S 24 sarkofagi dla byków Apisa; cztery z nich mają napisy.
-S Około 62 ton według obliczenia Linanta de Bellefonds; Mariette zaokrągla do 65.
-S Bez osobnego biletu: jest w bilecie na teren Sakkary.
+S Około 62 ton według obliczenia Linanta de Bellefonds.
+S Dodatkowy bilet: EGP 340 dla dorosłego cudzoziemca, oprócz wstępu do Sakkary.
 K Pewne: to miejsce pochówku byków Apisa. Cztery trumny z napisami, datowane stele pogrzebowe i pochówki znalezione nietknięte mówią to.
 K Prawdopodobne: metoda opuszczania trumien piaskiem. Znaleziska Mariette'a i jego własna próba ją wspierają.
 U Sporne: czyja trumna ma puste pola imienia. Może należeć do czasów Ptolemeusza XII albo Kleopatry.
@@ -36,7 +36,7 @@ Dlaczego więc były puste? Bo zostały obrabowane. Złodzieje weszli do wszystk
 
 Wiele stron mówi 100 ton każda. Opublikowany pomiar jest niższy.
 
-Inżynier Linant de Bellefonds obliczył jedną z wielkich: 37,6 tony za skrzynię i 24,4 za pokrywę, około 62 ton razem [s1]. Mariette zaokrągla liczbę do 65 ton. Z zewnątrz mierzy 2,32 metra wysokości i szerokości oraz 3,85 metra długości.
+Inżynier Linant de Bellefonds obliczył jedną z wielkich: 37,6 tony za skrzynię i 24,4 za pokrywę, około 62 ton razem [s1]. Z zewnątrz mierzy 2,32 metra wysokości i szerokości oraz 3,85 metra długości.
 
 Około sześćdziesięciu dwóch ton to ogrom. Nie potrzeba przesady.
 
@@ -44,8 +44,8 @@ Około sześćdziesięciu dwóch ton to ogrom. Nie potrzeba przesady.
 
 Robotnicy zostawili ślady i tego [s1].
 
-- 1. **Ciągnięcie:** w jednej wnęce Mariette znalazł dwie poziome drewniane wciągarki, każda pracująca ośmioma dźwigniami. Na podłodze tunelu zobaczył ślady wałków, na których poruszały się trumny.
-- 2. **Opuszczanie:** podłogi komnat są dwa albo trzy metry poniżej tunelu. Wypełniali więc komnatę piaskiem, ciągnęli trumnę po nim i wyjmowali piasek po trochu, aż trumna osiadła na miejscu. Mariette znalazł jedną, która zatrzymała się w połowie drogi, sam spróbował metody i zadziałała.
+- **Ciągnięcie:** w jednej wnęce Mariette znalazł dwie poziome drewniane wciągarki, każda pracująca ośmioma dźwigniami. Na podłodze tunelu zobaczył ślady wałków, na których poruszały się trumny.
+- **Opuszczanie:** podłogi komnat są dwa albo trzy metry poniżej tunelu. Wypełniali więc komnatę piaskiem, ciągnęli trumnę po nim i wyjmowali piasek po trochu, aż trumna osiadła na miejscu. Mariette znalazł jedną, która zatrzymała się w połowie drogi, sam spróbował metody i zadziałała.
 
 ## Czy miedź może ciąć granit?
 
@@ -55,12 +55,12 @@ Badacz Denys Stocks przetestował to w Asuanie w 1999 roku. Miedzianą piłą i 
 
 A twierdzenie, że powierzchnie są płaskie do dziesięciotysięcznych cala, pochodzi z filmów w sieci [s6]. Nie znaleźliśmy opublikowanego pomiaru tego, który ktokolwiek może sprawdzić.
 
-## Czy warto tam iść?
+## Czy dodatkowy bilet jest wart swojej ceny?
 
 Myślimy, że tak. Nigdzie w Egipcie nie ma czegoś jak ten tunel.
 
-- **Cena:** bez osobnego biletu; Serapeum jest w bilecie na teren Sakkary, EGP 600 dla dorosłego cudzoziemca albo 300 dla studenta [s7].
-- **Bilet all-inclusive:** kosztuje EGP 1 400, ale nie potrzebujesz go do Serapeum.
+- **Cena:** EGP 340 dla dorosłego cudzoziemca i 170 dla studenta, oprócz wstępu do Sakkary za EGP 600 albo 300 dla studenta [s7].
+- **Sprawdź bilet łączony:** kosztuje EGP 1 400, a jego strona nie wspomina Serapeum. Zapytaj w kasie przed zapłatą.
 - **Gdzie:** na północny zachód od Piramidy Schodkowej, trochę z boku od niej [s8].
 - **Szukaj:** pokrywy, która siedzi lekko przesunięta na jednej trumnie. Przez szczelinę widać, jak gruba jest ściana.
 

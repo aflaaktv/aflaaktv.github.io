@@ -138,8 +138,7 @@ const articleTourUrl = (path) => `https://www.getyourguide.com/${lang === 'ar' ?
 {show && slug === 'cleopatra-tomb' && <nav class="pair"><ul><li><a href={href(lang, 'articles/alexandria-guide/')}>{guideWords[lang][6]}</a></li><li><a href={href(lang, 'articles/dendera-temple/')}>{guideWords[lang][7]}</a></li></ul></nav>}
 {show && slug === 'pyramids' && <p class="note"><a href={href(lang, 'articles/saqqara-guide/')}>{guideWords[lang][0]}</a></p>}
 {show && filmSlugs.includes(slug) && <p class="note"><a href={href(lang, 'articles/giza-guide/')}>{w[0]}</a></p>}
-{show && booking.length > 0 && <section><h2>{visit[lang]}</h2><p class="note">{commission[lang]}</p><ul>{booking.map(([key, i, cmp]) => <li><a href={tourUrl(key, cmp)} rel="sponsored">{tourWords[lang][i]}</a></li>)}</ul></section>}
 
 {show && articleGuide[slug] && <p class="note"><a href={href(lang, `articles/${articleGuide[slug]}/`)}>{articleGuideWords[lang][articleGuide[slug]]}</a></p>}
-{articleBooking.length > 0 && <section><h2>{visit[lang]}</h2><p class="note">{commission[lang]}</p><ul>{articleBooking.map(([path, label]) => <li><a href={articleTourUrl(path)} rel="sponsored">{label[lang]}</a></li>)}</ul></section>}
+{articleBooking.length > 0 && <section><h2>{visit[lang]}</h2><p class="note">{commission[lang]}</p><ul>{articleBooking.map(([path, label]) => <li><a href={articleTourUrl(path)} rel="sponsored">{label[lang]}</a><br /><small>{paid[lang]}</small></li>)}</ul></section>}
 {show && booking.length > 0 && <section><h2>{visit[lang]}</h2><p class="note">{commission[lang]}</p><ul>{booking.map(([key, i, cmp]) => <li><a href={tourUrl(key, cmp)} rel="sponsored">{tourWords[lang][i]}</a><br /><small>{paid[lang]}</small></li>)}</ul></section>}

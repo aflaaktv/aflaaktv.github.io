@@ -1,4 +1,4 @@
-# 35f341a338
+# c1de27b919
 T ¿Qué museo de El Cairo visitar y qué está dónde ahora?
 D Dónde están hoy la máscara de Tutankamón, las momias reales y la Paleta de Narmer, cuánto cuesta cada museo y cómo hacer caber dos en un día.
 S La máscara y la colección de Tutankamón están en el Gran Museo Egipcio.
@@ -34,7 +34,7 @@ Las piezas pueden mudarse o salir en préstamo. Si viaja por un objeto, pregunte
 Los precios son para un adulto extranjero, leídos el 30 de diciembre de 2026.
 
 - **Vaya por** — Gran Museo Egipcio: Tutankamón y las barcas de Keops; Museo de Tahrir: los comienzos de Egipto y el oro de Tanis; Museo de la Civilización: las momias reales
-- **Entrada** — Gran Museo Egipcio: EGP 1.900 [s6]; Museo de Tahrir: EGP 550 [s7]; Museo de la Civilización: EGP 550 [s8]
+- **Entrada** — Gran Museo Egipcio: EGP 1.900 desde el 1 de enero de 2027 [s6]; Museo de Tahrir: EGP 550 [s7]; Museo de la Civilización: EGP 550 [s8]
 - **Estudiantes** — Gran Museo Egipcio: EGP 950; Museo de Tahrir: EGP 275; Museo de la Civilización: EGP 300
 - **Horarios** — Gran Museo Egipcio: galerías hasta las 6 de la tarde, miércoles y sábado hasta las 9 de la noche [s6]; Museo de Tahrir: desde las 9 de la mañana, último acceso a las 4 de la tarde [s9]; Museo de la Civilización: de 9 a 5, y el viernes también de 6 a 9 de la noche [s8]
 - **Tiempo que necesita** — Gran Museo Egipcio: de 4 a 5 horas [s10]; Museo de Tahrir: de 2 a 3 horas [s10]; Museo de la Civilización: de 1,5 a 2 horas [s10]
@@ -61,9 +61,9 @@ Es la más corta de las tres visitas y la más fácil de combinar con otro museo
 
 La distancia lo decide. El Gran Museo Egipcio está a unos 18 o 19 kilómetros de los otros dos, mientras Tahrir y el Museo de la Civilización están a solo 8 kilómetros uno de otro [s10].
 
-- 1. **Viernes:** el Gran Museo Egipcio desde la mañana, luego el Museo de la Civilización en su sesión de noche desde las 6 de la tarde.
-- 2. **Miércoles o sábado:** el Museo de la Civilización a las 9 de la mañana, luego el Gran Museo Egipcio, que sigue abierto hasta las 9 de la noche.
-- 3. **Cualquier otro día:** Tahrir por la mañana y el Museo de la Civilización después. Guarde el Gran Museo Egipcio para su día de pirámides.
+- **Viernes:** el Gran Museo Egipcio desde la mañana, luego el Museo de la Civilización en su sesión de noche desde las 6 de la tarde.
+- **Miércoles o sábado:** el Museo de la Civilización a las 9 de la mañana, luego el Gran Museo Egipcio, que sigue abierto hasta las 9 de la noche.
+- **Cualquier otro día:** Tahrir por la mañana y el Museo de la Civilización después. Guarde el Gran Museo Egipcio para su día de pirámides.
 
 Evite emparejar el Gran Museo Egipcio con Tahrir en un día si puede. Llegará al segundo cansado y con prisa.
 
