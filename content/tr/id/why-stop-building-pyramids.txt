@@ -1,0 +1,33 @@
+# 4287d8ff15
+T Mengapa orang Mesir berhenti membangun piramida?
+D Tidak ada satu alasan pun yang terbukti. Piramida kerajaan berakhir pada Ahmose I di Abydos, lalu raja-raja menyembunyikan makam mereka di Lembah Para Raja; keamanan, kerahasiaan, geografi, dan agama semuanya mungkin berperan.
+S **Pasti:** Ahmose I, yang memerintah 1550 sampai 1525 SM, membangun piramida kerajaan terakhir yang diketahui di Mesir, di Abydos.
+S **Pasti:** raja-raja kemudian dimakamkan di Lembah Para Raja dekat Thebes, Luxor modern.
+S **Kemungkinan besar:** keamanan penting, karena piramida pasti dijarah, kata Peter Der Manuelian.
+S **Tidak diketahui:** bobot tepat tiap alasan; tidak sepenuhnya jelas mengapa mereka berhenti.
+K Ahmose I, yang memerintah 1550 sampai 1525 SM, membangun piramida kerajaan terakhir yang diketahui di Mesir, di Abydos.
+K Raja-raja kemudian dimakamkan di Lembah Para Raja dekat Thebes, Luxor modern.
+K Keamanan penting, karena piramida pasti dijarah, kata Peter Der Manuelian.
+U Bobot tepat tiap alasan; tidak sepenuhnya jelas mengapa mereka berhenti.
+===
+Tidak ada satu alasan pun yang terbukti, dan para ahli Mesir mengatakannya terbuka. Yang jelas adalah urutannya: piramida kerajaan berjalan dari piramida bertingkat Djoser di Saqqara sampai Ahmose I, yang memerintah 1550 sampai 1525 SM dan membangun piramida kerajaan terakhir yang diketahui di Mesir, di Abydos [s1]. Setelahnya, raja-raja dimakamkan di Lembah Para Raja dekat Thebes, Luxor modern [s1]. Empat penjelasan diajukan, dan semuanya saling melengkapi, bukan bersaing.
+
+## Keamanan: piramida mengiklankan hartanya
+
+Peter Der Manuelian dari Harvard berargumen bahwa karena piramida pasti dijarah, menyembunyikan makam kerajaan di lembah jauh, dipahat ke dalam batu, dan mungkin dijaga, pasti berperan [s1]. Aidan Dodson dari Bristol menambahkan bahwa bahkan sebelum raja meninggalkan piramida, mereka sudah berhenti menaruh kamar makam di bawahnya: kamar Ahmose terletak lebih dari setengah kilometer di belakang piramidanya, lebih dalam di gurun [s1]. Kerahasiaan sudah menjadi arah perjalanan.
+
+## Kerahasiaan: kata-kata pembangunnya sendiri
+
+Ineni, yang mengawasi makam Thutmose I di lembah itu, menulis bahwa ia menggali makam tebing raja itu sendirian, tanpa ada yang melihat, tanpa ada yang mendengar. Ann Macy Roth dari New York University mengatakan ini jelas menunjukkan kerahasiaan menjadi pertimbangan utama [s1]. Makam kerajaan paling awal yang terkonfirmasi di lembah itu adalah milik Thutmose I, dari masa pemerintahannya 1504 sampai 1492 SM [s1].
+
+## Geografi dan agama
+
+Lembah itu punya puncak, el-Qurn, yang tampak seperti piramida, jadi seperti kata Miroslav Bárta dari Charles University, makam kerajaan di sana dalam arti tertentu diletakkan di bawah piramida [s1]. Thebes juga menjadi ibu kota pada Kerajaan Baru, dan Dodson mencatat tanahnya terlalu sempit dan tidak rata untuk piramida baru [s1]. Bárta menambahkan pergeseran keagamaan: perjalanan malam raja melewati alam baka menjadi sangat populer dan menuntut makam canggih yang dipahat di batuan dasar bawah tanah [s1].
+
+## Apa yang pasti dan apa yang tidak
+
+- **Pasti:** piramida kerajaan terakhir adalah milik Ahmose di Abydos, lalu lembah itu menyusul [s1].
+- **Kemungkinan besar:** penjarahan, kerahasiaan, tanah Thebes yang sempit, dan keyakinan baru bergabung.
+- **Tidak diketahui:** alasan mana yang paling berat.
+
+Sementara itu orang biasa terus membangun piramida kecil, dan Nubia memakai bentuk itu selama berabad-abad [s1]. Kunjungi makam-makam penerusnya dengan [[articles/valley-of-the-kings|panduan Lembah Para Raja]] kami, bandingkan [[articles/who-built-the-pyramids|siapa yang membangun piramida]], dan tonton [[films/pyramids|bagaimana semuanya dibangun]].
