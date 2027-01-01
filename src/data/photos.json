@@ -1053,5 +1053,148 @@
    "كراتير ميسيني من ميديا، 1250-1200 قبل الميلاد، في متحف نافبليو الأثري. ليس من إكلاينا."
   ],
   "tall": 1100
+ },
+ "totaleclipse": {
+  "w": 8216,
+  "h": 6077,
+  "x": 50,
+  "y": 50,
+  "c": "#1a2340",
+  "by": "Luc Viatour",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Eclipse-totale-2026-couronne-Luc-Viatour.jpg",
+  "cap": [
+   "The corona of a total solar eclipse in 2026. This is not the eclipse of 2 August 2027.",
+   "هالة كسوف كلي للشمس عام 2026. ليست هذه صورة كسوف 2 أغسطس 2027."
+  ],
+  "tall": 1120
+ },
+ "pyramidcorner": {
+  "w": 4032,
+  "h": 3024,
+  "x": 50,
+  "y": 45,
+  "c": "#a9824a",
+  "by": "Warren LeMay",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(40936215363).jpg",
+  "cap": [
+   "The Great Pyramid of Khufu at Giza, seen from below.",
+   "هرم خوفو الأكبر في الجيزة، كما يُرى من أسفل."
+  ],
+  "tall": 1120
+ },
+ "kv9wall": {
+  "w": 7168,
+  "h": 4498,
+  "x": 50,
+  "y": 50,
+  "c": "#b07a2e",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Tumba_de_Ramsés_V_y_de_Ramsés_VI,_Valle_de_las_Reyes,_Luxor,_Egipto,_2022-04-03,_DD_48.jpg",
+  "cap": [
+   "A painted wall in the tomb of Ramesses V and VI (KV9) in the Valley of the Kings.",
+   "جدار ملون في مقبرة رمسيس الخامس والسادس (KV9) في وادي الملوك."
+  ],
+  "tall": 1120
+ },
+ "memnoncolossi": {
+  "w": 5906,
+  "h": 2967,
+  "x": 50,
+  "y": 45,
+  "c": "#9c7a45",
+  "by": "Holger Uwe Schmitt",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:21_Meter_waren_die_Memnonskolosse_ursprünglich_hoch._01.jpg",
+  "cap": [
+   "The two Colossi of Memnon on the west bank at Luxor.",
+   "تمثالا ممنون على الضفة الغربية في الأقصر."
+  ],
+  "tall": 1120
+ },
+ "cleopatraceasar": {
+  "w": 1505,
+  "h": 2000,
+  "x": 50,
+  "y": 40,
+  "c": "#7a4a3a",
+  "by": "Jean-Léon Gérôme",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Cleopatra_and_Caesar_alternate.jpg",
+  "cap": [
+   "Cleopatra before Caesar, a painting by Jean-Léon Gérôme. It is a later artist's impression, not a portrait from her lifetime.",
+   "كليوباترا أمام قيصر، لوحة جان ليون جيروم. تصور فنان لاحق، لا صورة من عصرها."
+  ],
+  "tall": 1120
+ },
+ "tutchariot": {
+  "w": 6528,
+  "h": 4278,
+  "x": 50,
+  "y": 50,
+  "c": "#8a6a2a",
+  "by": "Rüdiger Stehn",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Tutankhamun_KV62_Chariot_(1999).jpg",
+  "cap": [
+   "One of the chariots from Tutankhamun's tomb.",
+   "إحدى عربات مقبرة توت عنخ آمون."
+  ],
+  "tall": 1120
+ },
+ "unfinishedobelisk": {
+  "w": 8211,
+  "h": 5474,
+  "x": 50,
+  "y": 50,
+  "c": "#8a7a68",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Obelisco_inacabado,_Asuán,_Egipto,_2022-04-01,_DD_166.jpg",
+  "cap": [
+   "The Unfinished Obelisk still lying in its quarry at Aswan.",
+   "المسلة الناقصة ما تزال راقدة في محجرها في أسوان."
+  ],
+  "tall": 1120
+ },
+ "greenbank": {
+  "w": 3000,
+  "h": 4000,
+  "x": 50,
+  "y": 40,
+  "c": "#3a5a7a",
+  "by": "Gnuish",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:2023-05-20-green-bank-telescope-from-nrao-2.jpg",
+  "cap": [
+   "The 100-metre Green Bank Telescope. It is not the telescope that recorded the Wow! signal.",
+   "تلسكوب غرين بانك بقطر 100 متر. ليس هو التلسكوب الذي سجل إشارة «واو»."
+  ],
+  "tall": 1120
+ },
+ "wowpaper": {
+  "w": 1024,
+  "h": 578,
+  "x": 50,
+  "y": 50,
+  "c": "#6a6a6a",
+  "by": "Big Ear Radio Observatory and NAAPO",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Wow_signal.jpg",
+  "cap": [
+   "The original printout of the Wow! signal, with Jerry Ehman's handwritten note.",
+   "الورقة الأصلية لإشارة «واو» وعليها ملاحظة جيري إيمان بخط يده."
+  ]
  }
 }
