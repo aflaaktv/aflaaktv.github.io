@@ -1,0 +1,47 @@
+# be40c6f6c3
+T Bagaimana Kartago bangkit dan runtuh?
+D Koloni Fenisia yang menurut tradisi didirikan pada 814 SM tumbuh menjadi kekaisaran dagang besar di Mediterania barat, berperang dengan Roma dalam tiga Perang Punik, dan diratakan pada 146 SM. Tanggal perangnya pasti; kisah putri pendirinya legenda, dan tahun pendirian persisnya diperdebatkan.
+S **Pasti:** tradisi mempertahankan 814 SM sebagai tahun para kolonis Fenisia dari Levant mendirikan Kartago di pesisir Tunisia modern [s1].
+S **Pasti:** Roma dan Kartago berperang dalam Perang Punik Pertama sejak 264 SM, dan perdamaian pada 241 SM memaksa Kartago membayar ganti rugi besar [s1].
+S **Pasti:** ketika Kartago menyerah pada 146 SM, orang Romawi meratakan kota itu, memperbudak penduduknya, dan mengutuk tanahnya [s1].
+S **Diperdebatkan:** apakah pendiriannya benar jatuh pada 814 SM, dan seberapa banyak kisah Dido adalah sejarah [s1][s2].
+K tradisi mempertahankan 814 SM sebagai tahun para kolonis Fenisia dari Levant mendirikan Kartago di pesisir Tunisia modern [s1].
+K sekitar 500 SM kapal-kapal Kartago membawa logam, minyak, anggur, gandum, dan produk lain ke pelabuhan di seluruh Mediterania barat [s1].
+K ketika Kartago menyerah pada 146 SM, orang Romawi meratakan kota dan memperbudak penduduknya [s1].
+U apakah pendiriannya benar jatuh pada 814 SM, karena tanggal yang bertahan adalah tradisi, bukan catatan sezaman [s1].
+===
+Kartago bangkit sebagai koloni Fenisia dan runtuh sebagai saingan Roma. Tradisi mempertahankan 814 SM sebagai tahun para kolonis Fenisia dari Levant mendirikan kota itu di pesisir Tunisia modern, catat Metropolitan Museum of Art [s1]. UNESCO menempatkan pendiriannya pada akhir abad kesembilan SM dan menyebut pendirinya Elyssa-Dido, putri Tirus yang legendaris yang dinyanyikan Vergilius [s2]. Para pelaut yang menanam koloni semacam itu adalah pokok bahasan [[articles/phoenician-sailors|para pelaut Fenisia]], dan kota induk mereka adalah [[articles/ancient-tyre|Tirus kuno]].
+
+## Bagaimana sebuah koloni menjadi kekaisaran?
+
+Perdagangan lebih dulu, lalu wilayah untuk melindunginya. The Met mencatat bahwa penduduk asli menuntut upeti dari orang Fenisia sampai abad kelima SM, dan bahwa dengan merosotnya kekuatan Fenisia di negeri asal, Kartago muncul sebagai pusat dagang dengan kekuatannya sendiri [s1]. Sekitar 500 SM kapalnya membawa logam, minyak, anggur, gandum, dan produk lain ke pelabuhan di seluruh Mediterania barat, dan untuk melindungi kepentingan itu ia mendirikan pos dagang di Sisilia dan Sardinia serta di pesisir selatan Prancis modern [s1]. Di antara barang mewah yang dibuat di Kartago ada parfum, barang kaca, ukiran gading, pekerjaan kayu halus, dan pewarna ungu yang berharga [s1]; kerajinannya dibahas di [[articles/phoenician-purple-dye|pewarna ungu Fenisia]].
+
+## Mengapa Roma menghancurkannya?
+
+Karena dua kekuatan yang sedang meluas tidak bisa berbagi laut yang sama. Perang Punik Pertama pecah pada 264 SM, dengan banyak pertempuran besar di laut; perdamaian pada 241 SM memaksa orang Kartago membayar ganti rugi besar kepada Roma [s1]. Pada 218 SM Hannibal memimpin pasukannya dari Spanyol melewati Pirenia dan Alpen ke Italia, dengan tiga puluh tujuh gajah perang, membuka Perang Punik Kedua [s1]. Pawai itu diceritakan di [[articles/hannibal-crossing-alps|Hannibal menyeberangi Alpen]]. Akhirnya gagal: Scipio Africanus menghancurkan pasukan Hannibal di Zama pada 202 SM, dan syarat perdamaian memotong-motong kekaisaran Kartago [s1].
+
+## Apa yang terjadi pada 146 SM?
+
+Kartago memulihkan kekuatan ekonominya meski kalah, dan pemulihan itu membuat Roma waspada [s1]. Pada 149 SM orang Romawi mengirim pasukan untuk mengepung kota; ketika kota itu menyerah pada 146 SM, mereka melakukan kehancuran tanpa belas kasihan, meratakan kota yang dulu bangga, memperbudak penduduknya, dan mengutuk tanahnya agar tidak dihuni lagi, catat The Met [s1]. Sebuah volume keilmuan modern juga merangkum Kartago sebagai kota yang dihancurkan habis oleh orang Romawi pada 146 SM, setelah berabad-abad menjadi pusat jaringan dagang Mediterania yang luas [s3].
+
+## Apa yang legenda dan apa yang sejarah?
+
+Putri pendiri itu termasuk legenda. UNESCO sendiri menyebut Elyssa-Dido legendaris dan cintanya dengan Aeneas mitos [s2]. Tahun pendiriannya lebih lunak daripada kelihatannya: The Met dengan hati-hati mengatakan tradisi mempertahankan 814 SM [s1], dan volume keilmuan itu hanya mengatakan para migran Fenisia menetap di utara Tunisia modern mungkin pada abad kesembilan SM [s3].
+
+## Bukti dan kesimpulan
+
+| Pertanyaan | Bukti yang ada | Kesimpulan yang dibangun |
+| --- | --- | --- |
+| Kapan didirikan? | Tradisi mempertahankan 814 SM [s1]; UNESCO bilang akhir abad kesembilan SM [s2] | Bahwa koloni itu dimulai pada tahun persis itu |
+| Siapa pendirinya? | Elyssa-Dido, putri Tirus yang legendaris [s2] | Bahwa kisahnya mencatat peristiwa nyata |
+| Seberapa kaya? | Kapal membawa logam, minyak, anggur, gandum sekitar 500 SM [s1] | Bahwa perdagangan saja menjelaskan kekuatannya |
+| Bagaimana berakhir? | Menyerah dan diratakan pada 146 SM [s1][s3] | Bahwa tidak ada yang tersisa dari Kartago Punik di tempatnya [s2] |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** Kartago adalah pendirian Fenisia yang terhubung ke Tirus dan menjadi pusat Mediterania barat [s2].
+- **Pasti:** tiga perang dengan Roma berakhir dengan menyerah, diratakan, dan diperbudak pada 146 SM [s1].
+- **Kemungkinan besar:** pendiriannya jatuh pada abad kesembilan SM, dekat dengan 814 SM menurut tradisi [s1][s3].
+- **Diperdebatkan:** tahun pendirian persisnya dan setiap rincian kisah Dido, yang oleh UNESCO disebut legenda dan mitos [s2].
+
+Baca berikutnya: [[articles/phoenician-sailors|para pelaut Fenisia]], [[articles/phoenician-purple-dye|pewarna ungu Fenisia]], dan [[articles/hannibal-crossing-alps|Hannibal menyeberangi Alpen]].
