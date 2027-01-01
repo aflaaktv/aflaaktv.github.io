@@ -1,0 +1,33 @@
+# 4287d8ff15
+T Miksi egyptiläiset lopettivat pyramidien rakentamisen?
+D Yksikään syy ei ole todistettu. Kuninkaalliset pyramidit päättyvät Ahmose I:hin Abydoksessa, ja sen jälkeen kuninkaat kätkivät hautansa Kuninkaiden laaksoon; turvallisuus, salaisuus, maantiede ja uskonto vaikuttivat kaikki todennäköisesti.
+S **Varmaa:** Ahmose I, joka hallitsi 1550–1525 eaa., rakensi viimeisen tunnetun kuninkaallisen pyramidin Egyptiin, Abydokseen.
+S **Varmaa:** kuninkaat haudattiin sen jälkeen Kuninkaiden laaksoon Theban lähelle, nykyiseen Luxoriin.
+S **Todennäköistä:** turvallisuudella oli merkitystä, koska pyramideja ryöstettiin väistämättä, sanoo Peter Der Manuelian.
+S **Tuntematonta:** kuinka paljon mikäkin syy painoi; ei ole täysin selvää, miksi he lopettivat.
+K Ahmose I, joka hallitsi 1550–1525 eaa., rakensi viimeisen tunnetun kuninkaallisen pyramidin Egyptiin, Abydokseen.
+K kuninkaat haudattiin sen jälkeen Kuninkaiden laaksoon Theban lähelle, nykyiseen Luxoriin.
+K turvallisuudella oli merkitystä, koska pyramideja ryöstettiin väistämättä, sanoo Peter Der Manuelian.
+U kuinka paljon mikäkin syy painoi; ei ole täysin selvää, miksi he lopettivat.
+===
+Yksikään syy ei ole todistettu, ja egyptologit sanovat sen avoimesti. Selvää on järjestys: kuninkaalliset pyramidit kulkevat Djoserin porraspyramidista Saqqarassa Ahmose I:een, joka hallitsi 1550–1525 eaa. ja rakensi viimeisen tunnetun kuninkaallisen pyramidin Egyptiin, Abydokseen [s1]. Hänen jälkeensä kuninkaat haudattiin sen sijaan Kuninkaiden laaksoon Theban lähelle, nykyiseen Luxoriin [s1]. Neljä selitystä tarjotaan, ja ne sopivat yhteen sen sijaan että kilpailisivat.
+
+## Turvallisuus: pyramidi mainostaa aarrettaan
+
+Harvardin Peter Der Manuelian perustelee, että koska pyramideja väistämättä ryöstettiin, kuninkaallisten hautojen piilottaminen kaukaiseen laaksoon, kallioon hakattuna ja oletettavasti vartioituna, vaikutti varmasti asiaan [s1]. Bristolin Aidan Dodson lisää, että jo ennen kuin kuninkaat luopuivat pyramideista, he olivat lakanneet sijoittamasta hautakammiota pyramidin alle: Ahmosen kammio oli yli puolen kilometrin päässä hänen pyramidistaan, syvemmällä aavikolla [s1]. Salaisuus oli jo suunta.
+
+## Salaisuus: rakennuttajan omat sanat
+
+Ineni, joka valvoi Thutmosis I:n hautaa laaksossa, kirjoitti kaivaneensa kuninkaan kalliohaudan yksin, niin ettei kukaan nähnyt eikä kukaan kuullut. New Yorkin yliopiston Ann Macy Rothin mukaan tämä viittaa selvästi siihen, että salassapito oli tärkeä näkökohta [s1]. Laakson varhaisin vahvistettu kuninkaallinen hauta on Thutmosis I:n, hänen hallituskaudeltaan 1504–1492 eaa. [s1].
+
+## Maantiede ja uskonto
+
+Laaksossa on huippu, el-Qurn, joka näyttää pyramidilta, joten kuten Kaarlen yliopiston Miroslav Bárta asian muotoilee, kuninkaalliset haudat olivat siellä tavallaan pyramidin alla [s1]. Thebasta tuli myös Uuden valtakunnan pääkaupunki, ja Dodson huomauttaa, että sen maasto oli aivan liian ahdas ja epätasainen uusille pyramideille [s1]. Bárta lisää uskonnollisen muutoksen: kuninkaan öinen matka tuonpuoleisen läpi tuli erittäin suosituksi ja vaati hienostuneita, peruskallioon maan alle hakattuja hautoja [s1].
+
+## Mikä on varmaa ja mikä ei
+
+- **Varmaa:** viimeinen kuninkaallinen pyramidi on Ahmosen Abydoksessa, ja laakso seurasi [s1].
+- **Todennäköistä:** ryöstely, salassapito, ahdas thebalainen maasto ja uudet uskomukset yhdessä.
+- **Tuntematonta:** mikä syy painoi eniten.
+
+Yksityiset ihmiset rakensivat sillä välin edelleen pieniä pyramideja, ja Nubia otti muodon käyttöön vuosisadoiksi [s1]. Tutustu seuraajahautoihin [[articles/valley-of-the-kings|Kuninkaiden laakson oppaassamme]], vertaa [[articles/who-built-the-pyramids|siihen, ketkä pyramidit rakensivat]], ja katso [[films/pyramids|miten ne rakennettiin]].

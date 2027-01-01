@@ -1,0 +1,29 @@
+# 85404667c1
+T Onko Sudanissa enemmän pyramideja kuin Egyptissä?
+D Kyllä. Sudanissa on ainakin 230 jäljellä olevaa muinaista pyramidia, ja jotkut laskelmat yltävät 255:een, kun Egyptissä niitä on noin 120–140. Ne ovat kushilaisia kuningashautoja: pienempiä, jyrkempiä ja paljon lukuisampia kuin Gizan jättiläiset.
+S **Varmaa:** Sudanissa on ainakin 230 säilynyttä muinaista pyramidia, joidenkin mukaan jopa 255, vuonna 2025.
+S **Varmaa:** Egyptin kokonaismäärä on samalla laskutavalla 120–140.
+S **Varmaa:** Sudanin pyramidit olivat kushilaisia hautoja, joissa vainaja haudattiin pyramidin alle eikä sen sisään.
+S **Kiistanalaista:** tarkat kokonaismäärät, koska säilyneen pyramidin määritelmä vaihtelee kartoituksesta toiseen.
+K Sudanissa on ainakin 230 säilynyttä muinaista pyramidia, joidenkin mukaan jopa 255, vuonna 2025.
+K Egyptin kokonaismäärä on samalla laskutavalla 120–140.
+K Sudanin pyramidit olivat kushilaisia hautoja, joissa vainaja haudattiin pyramidin alle eikä sen sisään.
+U tarkat kokonaismäärät, koska säilyneen pyramidin määritelmä vaihtelee kartoituksesta toiseen.
+===
+Kyllä, Sudanissa on enemmän pyramideja kuin Egyptissä, ja selvällä erolla. Guinness World Records laskee Sudanissa olevan ainakin 230 jäljellä olevaa muinaista pyramidia, ja jotkut arviot yltävät 255:een, kun naapurimaa Egyptissä niitä on 120–140 [s1]. Yllätys katoaa, kun ne näkee: ne eivät ole Gizalle kilpailijoita kooltaan, vaan toinen, myöhäisempi perinne, joka rakensi monta pientä pyramidia harvan valtavan sijaan.
+
+## Ketkä ne rakensivat, ja miksi juuri sinne?
+
+Niitä rakensi noin vuosituhannen ajan Kushin kuningaskunta, joka kukoisti Niilin laaksossa Nubiassa noin vuodesta 780 eaa. vuoteen 330 jaa. [s1]. Kushilaiset kuninkaat hallitsivat aikanaan jopa Egyptiä itseään, ja he veivät kotiin egyptiläisiä käsityksiä kuolemanjälkeisestä elämästä: kuten Egyptissä, myös Sudanin pyramidit olivat kuninkaallisten ja korkeiden virkamiesten hautoja [s1]. Yhdellä erolla on merkitystä. Sudanissa vainajat laskettiin lepoon pyramidin alle eikä sen sisään, joten pyramidi toimii pikemminkin monumentaalisena hautakivenä alapuolella olevalle haudalle [s1][s2].
+
+## Miltä ne näyttävät?
+
+Kushilaiset pyramidit ovat paljon pienempiä kuin Egyptin suuret rakennelmat, ja niiden sivut ovat jyrkemmät ja huippu terävämpi [s1]. Suurimman, Taharqan pyramidin, joka hallitsi Kushia ja Egyptiä 690–664 eaa., neliömäinen perusta oli 51,75 metriä ja korkeus valmiina 40–50 metriä [s1]. Ne keskittyvät kuninkaallisille hautausmaille, kuten El-Kurruun, Nuriin, Jebel Barkaliin ja Meroëhen [s2]. Pelkästään Nurissa oli aikoinaan ainakin 82 pyramidia, joista 25 on yhä pystyssä [s1]. Meroën pyramideissa on egyptiläisiä aiheita, ja niiden joukossa on kuningattarien, kuten Amanirenasin ja Amanishaketon, pyramidit [s2], vaikka moni menetti terävän huippunsa, kun aarteenetsijä tuhosi yli 40 niistä 1830-luvulla [s2].
+
+## Mikä on varmaa ja mikä ei
+
+- **Varmaa:** Sudan on Egyptin edellä säilyneissä muinaisissa pyramideissa, ainakin 230 vastaan enintään 140 [s1].
+- **Varmaa:** ne ovat pienempiä, jyrkempiä kushilaisia hautoja, joissa hautaus on alapuolella [s1].
+- **Kiistanalaista:** tarkat luvut rajan molemmin puolin.
+
+Vertaa niitä siihen, [[films/pyramids|miten Egyptin pyramidit rakennettiin]], [[articles/why-stop-building-pyramids|miksi Egypti lopetti niiden rakentamisen]] ja [[articles/who-built-the-pyramids|ketkä rakensivat Gizan pyramidit]].
