@@ -1,0 +1,40 @@
+# de4bfe431b
+T Apakah Taman Gantung Babilonia pernah ada?
+D Tidak ada jejak yang ditemukan di Babilonia, dan tidak ada teks Babilonia yang menyebutnya. Kandidat terbaik adalah taman istana bertingkat Sanherib di Niniwe, satu abad lebih awal dan 300 mil di utara.
+S **Pasti:** penulis Yunani dan Romawi menempatkan taman bertingkat penuh pohon di Babilonia, tetapi hanya Josephus yang mengaitkannya dengan Nebukadnezar II, yang memerintah 604-562 SM [s1].
+S **Pasti:** para sarjana tidak menemukan jejak taman itu di reruntuhan Babilonia maupun dalam teks kuneiformnya [s1].
+S **Kemungkinan besar:** taman Sanherib di Niniwe, yang dijelaskan dalam prasastinya sendiri, adalah taman di balik legenda itu [s2].
+S **Diperdebatkan:** apakah ada taman yang berdiri di Babilonia sendiri.
+K Diodorus Siculus menggambarkan teras pepohonan yang tersusun seperti teater [s1].
+K Sanherib, yang memerintah 704-681 SM, membangun taman istana di Niniwe agar menyerupai lanskap pegunungan [s1].
+K prasastinya menyebut alat perunggu untuk menaikkan air ke teras [s1].
+U apakah Nebukadnezar membangun taman di Babilonia yang sekadar lenyap.
+===
+Taman Gantung adalah satu-satunya dari Tujuh Keajaiban yang tidak punya alamat yang disepakati. Penulis Yunani dan Romawi menggambarkan lanskap bertingkat yang rimbun pepohonan, ditinggikan di atas landasan berkubah dan diairi mesin, dan mereka menempatkannya di Babilonia. Tetapi jejaknya tipis di tempat yang seharusnya tebal. Diodorus Siculus, menulis pada abad pertama SM, menggambarkan teras taman yang seperti teater dari kisah-kisah Yunani lebih awal yang kini hilang, dan dari semua penulis klasik hanya Josephus, pada abad pertama M, yang mengaitkannya dengan Nebukadnezar II, yang memerintah 604-562 SM [s1]. Prasasti Nebukadnezar sendiri, yang membanggakan tembok, gerbang, dan kuil, tidak menyebut taman, dan para penggali tidak menemukan jejaknya di reruntuhan Babilonia maupun dalam teks kuneiform melimpah yang digali di sana [s1].
+
+## Mengapa Babilonia tempat yang sulit untuk taman seperti itu?
+
+Air. Ahli Asyur Stephanie Dalley dari Universitas Oxford berargumen bahwa Babilonia, di tepi gurun, tidak punya anak sungai yang bisa mengalirkan cukup air untuk menjaga teras tetap hijau, dan bahwa mengairi taman seperti itu dari Efrat tidak praktis [s1]. Taman bertingkat dalam iklim itu bukan hiasan; itu mesin irigasi permanen, dan ia meninggalkan jejak teknik. Di Babilonia, teknik itu tidak muncul.
+
+## Apa alternatif Niniwe?
+
+Dalley mengusulkan bahwa taman itu ada satu abad lebih awal, di Niniwe, sekitar 300 mil di utara Babilonia di Sungai Tigris, di negeri yang lebih basah dan berbukit [s1]. Sekitar 700 SM raja Asyur Sanherib, yang memerintah 704-681 SM, menjadikan Niniwe ibu kotanya dan membangun istana luas dengan taman yang dirancang menyerupai lanskap pegunungan [s1]. Prasastinya, dipahat pada prisma tanah liat, menyebut taman itu keajaiban bagi semua bangsa dan menyebut alat perunggu untuk menaikkan air ke teras, cocok dengan mesin dalam gambaran Yunani [s1]. Relief dari istananya dan dari istana cucunya Asurbanipal menunjukkan taman berundak berhutan dengan anak sungai dan lorong berkola yang atap berlapisnya dicocokkan Dalley dengan kisah klasik [s1][s2]. Arkeolog juga menemukan akuaduk dan sistem kanal dari masa Sanherib di sekitar Niniwe, pasokan air yang dibutuhkan taman seperti itu [s1].
+
+| Pertanyaan | Babilonia | Niniwe |
+| --- | --- | --- |
+| Prasasti raja menyebut taman | Tidak [s1] | Ya, prisma Sanherib [s1] |
+| Pasokan air untuk teras | Diragukan dari Efrat [s1] | Akuaduk dan kanal ditemukan [s1] |
+| Gambar taman berundak | Tidak ditemukan | Relief Sanherib dan Asurbanipal [s1] |
+| Disebut penulis klasik | Ya, sebagai Babilonia [s1] | Tidak dengan nama itu |
+
+Bagaimana Niniwe bisa menjadi Babilonia dalam penuturan? Dalley mencatat bahwa beberapa kota menyandang nama Babilonia, yang berarti gerbang para dewa, dan bahwa penulis Yunani, bekerja berabad-abad kemudian dari sumber yang hilang, mudah menempelkan taman terkenal itu pada kota yang lebih terkenal [s2]. Dossier pencalonan Babilonia sendiri mengakui perdebatan itu: bahkan jika ada perdebatan mengenai lokasi sebenarnya dan bahkan keberadaan Taman Gantung, penulis Yunani klasik menempatkannya di istana Nebukadnezar [s3].
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** penulis klasik menggambarkan keajaiban taman bertingkat, dan tidak ada sisa maupun teks Babilonia yang mengonfirmasinya di Babilonia [s1].
+- **Pasti:** Sanherib membangun taman istana bertingkat beririgasi di Niniwe dan membanggakan alat pengangkat airnya [s1].
+- **Kemungkinan besar:** taman Niniwe adalah aslinya di balik legenda [s2].
+- **Diperdebatkan:** apakah Nebukadnezar juga membangun taman di Babilonia yang lenyap tanpa jejak.
+- **Tidak diketahui:** penampakan persis kedua taman itu; setiap gambar Taman Gantung, termasuk milik kami, adalah tafsiran seniman.
+
+Babilonia adalah pewaris akhir dunia [[articles/mesopotamia-cities|kota-kota pertama Mesopotamia]]. Puncak terkenal lainnya dijelaskan di [[articles/ziggurats-explained|untuk apa ziggurat]], dan hukum raja yang lebih awal di [[articles/hammurabi-code|Kode Hammurabi]].
