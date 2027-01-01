@@ -1,0 +1,44 @@
+# 0963850e6d
+T Apa isi sebenarnya Kode Hammurabi?
+D Sekitar 282 hukum kasus pada stele batu hitam: mata ganti mata di antara yang setara, perak untuk cedera pada orang biasa, setengah nilai untuk budak. Ini kumpulan hukum awal terpanjang yang bertahan, bukan yang pertama.
+S **Pasti:** kode ini terdiri dari 282 hukum yang dipahat pada stele batu besar [s1].
+S **Pasti:** hukum 196 mencabut mata orang yang mencabut mata orang lain; hukum 198 justru menetapkan pembayaran satu mina [s2].
+S **Mungkin:** ini pernyataan keadilan raja sama besarnya dengan buku undang-undang yang dipakai.
+S **Diperdebatkan:** seberapa sering hakim benar-benar menerapkan hukumannya di pengadilan.
+K kode ini terdiri dari 282 hukum yang dipahat pada stele batu besar [s1].
+K hukuman berubah menurut kedudukan korban, dari pembalasan ke perak ke setengah nilai [s2].
+K kode hukum yang lebih tua, milik Ur-Nammu, mendahului Hammurabi sekitar tiga ratus tahun [s3].
+U seberapa dekat putusan pengadilan nyata mengikuti stele itu, kasus demi kasus.
+===
+Kode Hammurabi adalah kumpulan sekitar 282 hukum dari Babel abad kedelapan belas SM, dipahat pada stele batu hitam tinggi yang kini berdiri di Louvre, Paris [s1]. Di bagian atas, Hammurabi berdiri di hadapan Shamash, dewa matahari keadilan. Di bawahnya, hukum berjalan dalam bentuk: jika seseorang melakukan ini, maka itu akan terjadi. Ini kumpulan hukum awal paling lengkap yang bertahan, dan karena itu sering keliru disebut yang pertama.
+
+## Apakah ini kode hukum pertama?
+
+Tidak. Samuel Kramer mengidentifikasi kode hukum Sumeria Ur-Nammu, pendiri Dinasti Ketiga Ur, yang memerintah sekitar tiga ratus tahun sebelum Hammurabi [s3]. Keterangan Museum Penn menyebutnya, saat ditemukan, sebagai kode hukum tertua yang diketahui, dan mencatat bahwa kode Lipit-Ishtar, lebih dari 150 tahun sebelum Hammurabi, sudah muncul beberapa tahun sebelumnya [s3]. Pencapaian Hammurabi adalah skala dan pelestarian: 282 ketentuan mencakup pencurian, pertanian, irigasi, perdagangan, utang, pernikahan, upah dan cedera [s1].
+
+## Apa arti mata ganti mata di sini?
+
+Artinya pembalasan di antara yang setara, dan uang di bawah kedudukan itu. Ketiga hukum ini dibaca bersama adalah jendela paling jelas ke masyarakat Babel:
+
+| Hukum | Kasus | Hukuman |
+| --- | --- | --- |
+| 196 | Seorang pria mencabut mata pria lain | Matanya sendiri dicabut [s2] |
+| 197 | Ia mematahkan tulang pria lain | Tulangnya dipatahkan [s2] |
+| 198 | Ia mencabut mata atau mematahkan tulang orang biasa | Ia membayar satu mina perak [s2] |
+| 199 | Ia melukai budak seseorang | Ia membayar setengah nilai budak itu [s2] |
+
+Jadi cedera yang sama punya tiga harga, ditentukan kedudukan. Kode ini melindungi ketertiban, harta dan hierarki sekaligus; ia tidak menjanjikan kesetaraan di depan hukum. Hukum lain sangat praktis. Tukang bangunan yang rumahnya runtuh dan menewaskan pemiliknya menghadapi kematian, bentuk awal tanggung jawab profesi, sementara upah, sewa perahu dan tarif dokter ditetapkan dalam perak dan gandum [s1].
+
+## Mengapa memahat hukum di batu?
+
+Karena stele itu juga propaganda. Prolognya menampilkan Hammurabi sebagai raja yang dipilih para dewa untuk menegakkan keadilan agar yang kuat tidak menindas yang lemah, dan epilognya mengutuk raja mana pun di masa depan yang mengubah kata-katanya. Salinan berdiri di kuil-kuil, dan juru tulis terus menyalin teks itu lebih dari seribu tahun, jauh setelah kerajaan Babel runtuh. Kehidupan sekolah yang panjang itulah sebabnya kita bisa membacanya begitu lengkap hari ini.
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** 282 hukum bertahan pada stele itu, dan hukumannya bertingkat menurut kedudukan sosial [s1][s2].
+- **Pasti:** kode yang lebih tua ada; milik Ur-Nammu sekitar tiga abad lebih awal [s3].
+- **Mungkin:** stele itu lebih mengumumkan keadilan raja kepada dewa dan rakyat daripada menjadi buku pegangan hakim.
+- **Diperdebatkan:** sejauh mana catatan pengadilan yang bertahan cocok dengan hukuman stele, karena putusan nyata sering diselesaikan dengan perak.
+- **Tidak diketahui:** apakah setiap kota di kerajaan Hammurabi menerima stele sendiri.
+
+Hammurabi memerintah dari Babel, salah satu kota yang tumbuh dari dunia yang dijelaskan dalam [[articles/mesopotamia-cities|kota-kota pertama Mesopotamia]]. Bandingkan hukum batunya dengan menara yang lebih tua dalam [[articles/ziggurats-explained|untuk apa ziggurat]], dan dengan raja yang mencari keadilan jenis lain dalam [[articles/gilgamesh-epic|Epos Gilgamesh]].
