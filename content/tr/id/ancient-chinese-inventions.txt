@@ -1,0 +1,45 @@
+# 6c649d54e5
+T Penemuan Tiongkok kuno: kertas, percetakan, mesiu dan kompas
+D Empat penemuan terkenal Tiongkok tidak datang bersamaan. Kertas diperbaiki sekitar 105 M, sebuah buku cetak bertanggal bertahan dari 868, resep mesiu ditulis pada 1044, dan jarum magnet dijelaskan dengan jelas pada 1088.
+S **Pasti:** Cai Lun membentuk lembaran kertas dari kulit kayu, sisa rami, kain perca dan jaring ikan sekitar 105 M [s1].
+S **Pasti:** Sutra Berlian tanggal 11 Mei 868 adalah buku cetak bertanggal paling awal [s2].
+S **Mungkin:** mesiu muncul dari alkimia abad ke-9 sebelum resep tertulisnya pada 1044 [s3].
+S **Diperdebatkan:** penemu tunggal; setiap teknologi punya bentuk lebih awal dan perbaikan bertahap.
+K kertas Cai Lun sekitar 105 M memakai kulit kayu, sisa rami, kain perca dan jaring ikan [s1].
+K Sutra Berlian dicetak pada 868 dan panjangnya 5 meter [s2].
+K resep mesiu tertulis berasal dari Wujing Zongyao tahun 1044 [s3].
+U nama pembuat mesiu yang pertama.
+===
+Empat penemuan yang paling sering dikaitkan dengan Tiongkok kuno, pembuatan kertas, percetakan, mesiu dan kompas, terpisah berabad-abad. Menganggapnya satu momen menyembunyikan cara penemuan biasanya bekerja: praktik lebih awal, perbaikan yang menentukan, lalu penyebaran lambat lewat jalur seperti dalam [[articles/silk-road-origins|asal Jalur Sutra]]. Kekaisaran yang pertama menyeragamkan tulisan dan ukuran, tampak dalam [[articles/terracotta-army|Pasukan Terakota]], menciptakan birokrasi yang kemudian perlu catatan murah.
+
+## Kertas: Cai Lun, sekitar 105 M
+
+Britannica secara tradisional memberi penghargaan kepada pejabat istana Cai Lun karena membentuk lembaran sekitar 105 M dari kulit kayu yang dilunakkan, sisa rami, kain perca tua dan jaring ikan [s1]. Hasilnya lebih baik ditulisi daripada kain sutra dan jauh lebih murah, karena bahan mentahnya adalah limbah yang melimpah [s1]. Bahan mirip kertas sudah ada sebelumnya, jadi Cai Lun paling baik dipahami sebagai penyempurna yang metodenya diadopsi dan disebarkan istana, bukan pencipta tunggal dari nol. Prosesnya dilaporkan kepada kaisar, disempurnakan muridnya Zuo Bo, dan cepat diadopsi di seluruh Tiongkok [s1].
+
+## Percetakan: sebuah buku bertanggal 868
+
+Percetakan blok kayu mengubah satu halaman terukir menjadi banyak salinan. Sutra Berlian milik British Library, dicetak dalam bagian-bagian pada kertas rami dan murbei lalu disambung menjadi gulungan 5 meter, membawa kolofon bertanggal 11 Mei 868 [s2]. Perpustakaan itu menyebutnya buku cetak bertanggal paling awal di dunia, sambil mencatat contoh percetakan lebih awal tanpa tanggal semacam itu [s2]. Huruf lepas datang kemudian, pada dinasti Song, ketika aksara yang bisa dipakai ulang menjanjikan keluwesan, meski untuk aksara Tiongkok dengan ribuan karakter, blok kayu tetap praktis untuk waktu lama.
+
+## Mesiu: dari eliksir ke resep
+
+Mesiu dimulai dalam alkimia, bukan artileri. Pada abad ke-9, alkemis Tiongkok yang mencampur sendawa, belerang dan bahan kaya karbon telah menemukan bubuk yang terbakar hebat; resep tertulis paling awal yang bertahan muncul dalam buku militer Song, Wujing Zongyao, yang selesai pada 1044 [s3]. Resep awal bersifat pembakar, bukan peledak, dipakai pada panah api dan bom sebelum senjata api sejati. Jarak antara kecelakaan dan resep itulah sejarahnya: pemurnian, proporsi dan wadah memakan berabad-abad.
+
+## Kompas: jarum yang menunjuk ke selatan
+
+Pencarian arah dengan batu magnet sudah dikenal sebelumnya untuk geomansi, tetapi langkah menentukan adalah memagnetkan jarum. Pada 1088 Shen Kuo menjelaskan menggosok jarum dengan batu magnet, menggantungnya dengan beberapa cara, dan mencatat bahwa jarum itu menunjuk sedikit ke timur dari selatan tepat, catatan pertama deklinasi magnetik [s4]. Dalam satu generasi penulis Tiongkok menggambarkan kompas yang dipakai di laut. Jadi kompas berpindah dari memilih letak makam dan bangunan ke mengemudikan kapal di luar pandangan darat.
+
+| Penemuan | Tanggal pasti | Apa yang dibuktikan tanggal itu |
+| --- | --- | --- |
+| Kertas | sekitar 105 M [s1] | Adopsi istana atas metode Cai Lun |
+| Percetakan | 868 [s2] | Sebuah buku cetak bertanggal lengkap bertahan |
+| Mesiu | 1044 [s3] | Resep militer tertulis, bukan penemuan pertama |
+| Kompas | 1088 [s4] | Penjelasan jelas tentang jarum magnet |
+
+## Apa yang pasti, mungkin dan diperdebatkan?
+
+- **Pasti:** jangkar bertanggal di atas, 105, 868, 1044 dan 1088, masing-masing bersandar pada teks atau benda yang bertahan [s1][s2][s3][s4].
+- **Mungkin:** setiap penemuan menyebar ke barat bertahap lewat Asia Tengah dan dunia Islam, berubah dalam perjalanan.
+- **Diperdebatkan:** klaim prioritas untuk pecahan tanpa tanggal dan rute persis setiap pemindahan.
+- **Tidak diketahui:** pembuat perorangan mesiu dan jarum kompas pertama.
+
+Baca berikutnya: [[articles/terracotta-army|Pasukan Terakota]], [[articles/silk-road-origins|asal Jalur Sutra]], dan [[articles/great-wall-of-china-built|cara Tembok Besar dibangun]].
