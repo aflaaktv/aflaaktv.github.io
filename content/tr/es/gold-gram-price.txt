@@ -1,0 +1,32 @@
+# e24432d0ef
+T Cómo calcular el precio de un gramo de oro a partir de la onza
+D Las noticias dan el oro en dólares por onza. Las joyerías lo venden por gramos. Tres pasos le llevan de una cifra a la otra.
+S Divida el precio de la onza entre 31.1034768 y tendrá el gramo de oro puro en dólares.
+S Multiplique por el cambio de su moneda y después por el quilate dividido entre 24.
+S La onza del oro es la onza troy. Pesa más que la onza que se usa para la comida.
+S La tienda añade el coste del trabajo, su beneficio y a veces un impuesto.
+===
+La noticia dice que el oro está a tantos dólares. El escaparate muestra otro número, el del gramo, en su propia moneda. Los dos pueden ser correctos, y usted puede comprobar uno con el otro en la calculadora del móvil.
+
+## Primero, ¿qué onza?
+
+El oro se cotiza en dólares por onza troy fina. «Fina» significa que solo cuenta el oro puro, sea cual sea el aspecto de la barra [lbma]. Una onza troy son 31.1034768 gramos. La onza corriente de un paquete de comida pesa menos, unos 28,35 gramos [perth]. Si usa la equivocada, su resultado saldrá un 10% más alto.
+
+## Los tres pasos
+
+Tomemos un precio de 3.600 dólares la onza. Es una cifra redonda elegida para el ejemplo, no el precio de hoy.
+
+- **De onza a gramo:** 3.600 ÷ 31.1034768 = 115,74 dólares por un gramo de oro puro.
+- **Quilate:** para 18 quilates, 115,74 × 18 ÷ 24 = 86,81 dólares.
+- **Moneda:** multiplique por el cambio. Si un dólar compra 0,90 de su moneda, el gramo queda en 86,81 × 0,90 = 78,13.
+
+
+Para 22 quilates use 22 ÷ 24, y para 14 quilates use 14 ÷ 24. [[articles/gold-karats|Qué significan los quilates]] se explica en una página aparte.
+
+## Por qué la tienda pide más
+
+El resultado es el valor del metal solo. Una pieza acabada lleva además el coste del trabajo, el beneficio de la tienda y, en muchos países, un impuesto. Una barra lisa necesita poco trabajo. Una cadena fina de eslabones pequeños necesita mucho.
+
+Para comparar dos tiendas, divida el precio total de cada pieza entre su peso y ponga el resultado al lado del precio del gramo del mismo quilate. Lo que sobra es lo que paga por encima del oro.
+
+La [[economy/gold-price|página de precios]] hace estos pasos con el precio del día. Puede escribir el peso, el quilate y el cargo por el trabajo.
