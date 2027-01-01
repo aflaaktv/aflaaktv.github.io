@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Privacidade
 Uma conta só se você quiser.
 Visitas
@@ -26,7 +26,7 @@ Nada é carregado do YouTube até você apertar o play. A partir daí vale a pol
 O primeiro idioma
 Quando você abre aflaak.tv sem um idioma no endereço, nosso servidor lê o país da sua conexão a partir do seu endereço IP para escolher o primeiro idioma. Não guardamos nem o endereço nem o país, e um idioma escolhido por você sempre vem primeiro.
 No seu dispositivo
-O idioma que você escolhe é lembrado no seu navegador. Você pode apagá-lo a qualquer momento junto com os dados de sites do navegador. O jogo Adivinhe a peça guarda no seu navegador suas respostas, seus pontos e seus dias seguidos. Ele também lembra seus votos. Seus palpites no jogo ficam no seu dispositivo; quando você termina a peça do dia, apenas seus pontos são enviados a nós, para mostrar como você se compara aos jogadores daquele dia. A moeda que escolher numa página com preços fica guardada no seu navegador.
+O idioma que você escolhe é lembrado no seu navegador. Você pode apagá-lo a qualquer momento junto com os dados de sites do navegador. O jogo Adivinhe a peça guarda no seu navegador suas respostas, seus pontos e seus dias seguidos. Ele também lembra seus votos. Seus palpites no jogo ficam no seu dispositivo; quando você termina a peça do dia, apenas seus pontos são enviados a nós, para mostrar como você se compara aos jogadores daquele dia. A moeda que escolher numa página com preços fica guardada no seu navegador. Quando abre a página do preço do ouro, o seu navegador pede o preço mais recente ao gold-api.com, por isso esse serviço vê o seu endereço IP.
 Votações e o jogo diário
 Guardamos quantos votos cada resposta recebeu e, para cada dia do jogo, quantos jogadores chegaram a cada pontuação. Não guardamos quem votou nem quem jogou, nem um nome ou uma conta junto com isso. Para que um voto ou uma pontuação conte uma vez só, guardamos códigos embaralhados da rede e de um número aleatório do seu navegador até o dia seguinte.
 Onde os dados ficam

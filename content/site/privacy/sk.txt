@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Súkromie
 Účet, len ak ho chcete.
 Návštevy
@@ -26,7 +26,7 @@ Z YouTube sa nič nenačíta, kým nestlačíte prehrávanie. Odvtedy platia zá
 Prvý jazyk
 Keď otvoríte aflaak.tv bez jazyka v adrese, náš server prečíta z vašej IP adresy krajinu vášho pripojenia, aby vybral prvý jazyk. Neuchovávame ani adresu, ani krajinu a jazyk, ktorý si vyberiete sami, má vždy prednosť.
 Na vašom zariadení
-Jazyk, ktorý si vyberiete, si zapamätá váš prehliadač. Kedykoľvek ho môžete vymazať spolu s údajmi webov v prehliadači. Hra „Uhádnite predmet“ uchováva vo vašom prehliadači vaše odpovede, body a dni za sebou. Pamätá si aj vaše hlasy. Vaše tipy v hre zostávajú na vašom zariadení; keď dokončíte predmet dňa, pošlú sa nám iba vaše body, aby sme ukázali, ako ste na tom medzi hráčmi toho dňa. Menu, ktorú si vyberiete na stránke s cenami, si váš prehliadač zapamätá.
+Jazyk, ktorý si vyberiete, si zapamätá váš prehliadač. Kedykoľvek ho môžete vymazať spolu s údajmi webov v prehliadači. Hra „Uhádnite predmet“ uchováva vo vašom prehliadači vaše odpovede, body a dni za sebou. Pamätá si aj vaše hlasy. Vaše tipy v hre zostávajú na vašom zariadení; keď dokončíte predmet dňa, pošlú sa nám iba vaše body, aby sme ukázali, ako ste na tom medzi hráčmi toho dňa. Menu, ktorú si vyberiete na stránke s cenami, si váš prehliadač zapamätá. Keď otvoríte stránku s cenou zlata, váš prehliadač si vyžiada najnovšiu cenu od gold-api.com, a táto služba tak vidí vašu IP adresu.
 Hlasovania a denná hra
 Uchovávame, koľko hlasov dostala každá odpoveď, a pre každý deň hry, koľko hráčov dosiahlo ktoré skóre. Neuchovávame, kto hlasoval alebo hral, ani meno či účet k tomu. Aby sa hlas alebo skóre počítalo raz, do nasledujúceho dňa uchovávame zašifrované kódy siete a náhodného čísla z vášho prehliadača.
 Kde sa údaje uchovávajú

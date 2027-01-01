@@ -1,0 +1,450 @@
+== es
+Precio del oro hoy
+Precio del oro hoy por onza y por gramo: 24, 22, 18 y 14 quilates
+El precio de la onza, y del gramo en seis quilatajes, en la moneda que elijas, con una calculadora y un gráfico de los últimos meses.
+Un gramo de oro de 24 quilates
+Ver todos los quilates y la calculadora
+El oro en palabras sencillas
+{k} quilates
+sello {f}
+Precio del gramo
+Onza troy (31,1 gramos)
+{p} por encima del precio del {d}
+{p} por debajo del precio del {d}
+Casi igual que el {d}
+Precio leído: {t}
+UTC
+No hemos podido actualizar el precio ahora mismo. Este es el último que leímos: {t}
+No se puede consultar el precio en directo. Este es el precio diario del Banco Nacional de Polonia del {t}
+Fuente
+El mercado mundial cierra los sábados, los domingos y algunos festivos. El precio no cambia hasta que vuelve a abrir.
+Este es el precio del metal en el mercado mundial. Las tiendas añaden el coste del trabajo y su beneficio, y a veces un impuesto, así que una pieza cuesta más en la tienda. Los precios locales también pueden ser distintos del mundial.
+Al abrir esta página, tu navegador pide el precio más reciente a gold-api.com, y ese servicio ve tu dirección IP, como cualquier sitio que abres.
+Calculadora de oro
+Escribe el peso y elige los quilates. Añade lo que pide la tienda por el trabajo, si lo sabes.
+Peso en gramos
+Quilates
+Precio del trabajo, por gramo
+Valor del oro
+El trabajo
+Total
+Sin impuestos y sin el beneficio de la tienda.
+El precio del oro a lo largo del tiempo
+Dólares estadounidenses por gramo de oro fino (24 quilates)
+1 mes
+3 meses
+1 año
+Máximo
+Mínimo
+Último día
+Gráfico de líneas del precio de un gramo de oro fino en dólares estadounidenses, del {a} ({x}) al {b} ({y}).
+Fuente: nbp.pl, precios diarios del Banco Nacional de Polonia, datos a {d}. Los hemos modificado: el precio en eslotis se pasa a dólares con el tipo de cambio del propio banco de ese mismo día. Van alrededor de un día por detrás del mercado, así que el último punto puede no coincidir con el precio de arriba.
+Un gramo de oro en otras monedas
+El precio mundial del metal al tipo de cambio de hoy, antes de lo que añada cualquier tienda.
+Moneda
+Estas páginas son informativas. No son asesoramiento de inversión, y un precio pasado no promete nada sobre el siguiente.
+== pt
+Preço do ouro hoje
+Preço do ouro hoje por onça e por grama: 24, 22, 18 e 14 quilates
+O preço da onça, e do grama em seis quilates, na moeda que você escolher, com uma calculadora e um gráfico dos últimos meses.
+Um grama de ouro 24 quilates
+Ver todos os quilates e a calculadora
+O ouro em palavras simples
+{k} quilates
+marca {f}
+Preço do grama
+Onça troy (31,1 gramas)
+{p} acima do preço de {d}
+{p} abaixo do preço de {d}
+Quase igual ao preço de {d}
+Preço lido: {t}
+UTC
+Não foi possível atualizar o preço agora. Este é o último que lemos: {t}
+O preço em tempo real não está disponível. Este é o preço diário do Banco Nacional da Polônia de {t}
+Fonte
+O mercado mundial fecha aos sábados, aos domingos e em alguns feriados. O preço fica parado até a reabertura.
+Este é o preço do metal no mercado mundial. As lojas somam o custo do trabalho e o lucro delas, e às vezes um imposto, por isso uma peça custa mais na loja. Os preços locais também podem ser diferentes do mundial.
+Quando esta página abre, o seu navegador pede o preço mais recente ao gold-api.com, e esse serviço vê o seu endereço IP, como qualquer site que você abre.
+Calculadora de ouro
+Digite o peso e escolha o quilate. Some o que a loja cobra pelo trabalho, se você souber.
+Peso em gramas
+Quilate
+Preço do trabalho, por grama
+Valor do ouro
+O trabalho
+Total
+Sem imposto e sem o lucro da loja.
+O preço do ouro ao longo do tempo
+Dólares americanos por grama de ouro fino (24 quilates)
+1 mês
+3 meses
+1 ano
+Máximo
+Mínimo
+Último dia
+Gráfico de linha do preço de um grama de ouro fino em dólares americanos, de {a} ({x}) a {b} ({y}).
+Fonte: nbp.pl, preços diários do Banco Nacional da Polônia, dados de {d}. Nós os modificamos: o preço em zlótis é convertido em dólares com a cotação do próprio banco no mesmo dia. Eles ficam cerca de um dia atrás do mercado, por isso o último ponto pode ser diferente do preço no alto da página.
+Um grama de ouro em outras moedas
+O preço mundial do metal no câmbio de hoje, antes do que qualquer loja acrescenta.
+Moeda
+Estas páginas são informativas. Não são conselho de investimento, e um preço passado não promete nada sobre o próximo.
+== fr
+Prix de l’or aujourd’hui
+Prix de l’or aujourd’hui à l’once et au gramme : 24, 22, 18 et 14 carats
+Le prix de l’once, et du gramme pour six titres en carats, dans la monnaie de votre choix, avec un calculateur et un graphique des derniers mois.
+Un gramme d’or 24 carats
+Voir tous les carats et le calculateur
+L’or en mots simples
+{k} carats
+poinçon {f}
+Prix du gramme
+Once troy (31,1 grammes)
+{p} de plus que le prix du {d}
+{p} de moins que le prix du {d}
+À peu près comme le {d}
+Prix relevé : {t}
+UTC
+Nous n’avons pas pu actualiser le prix à l’instant. Voici le dernier que nous avons relevé : {t}
+Le prix en direct n’est pas accessible. Voici le prix quotidien de la Banque nationale de Pologne du {t}
+Source
+Le marché mondial ferme le samedi, le dimanche et certains jours fériés. Le prix ne bouge plus jusqu’à la réouverture.
+C’est le prix du métal sur le marché mondial. Les boutiques ajoutent le coût du travail et leur marge, parfois une taxe : un bijou coûte donc plus cher en magasin. Les prix locaux peuvent aussi différer du prix mondial.
+À l’ouverture de cette page, votre navigateur demande le prix le plus récent à gold-api.com. Ce service voit donc votre adresse IP, comme tout site que vous ouvrez.
+Calculateur d’or
+Saisissez le poids et choisissez les carats. Ajoutez ce que la boutique demande pour le travail, si vous le savez.
+Poids en grammes
+Carats
+Prix du travail, par gramme
+Valeur de l’or
+Le travail
+Total
+Sans taxe et sans la marge de la boutique.
+Le prix de l’or au fil du temps
+Dollars américains pour un gramme d’or fin (24 carats)
+1 mois
+3 mois
+1 an
+Plus haut
+Plus bas
+Dernier jour
+Courbe du prix d’un gramme d’or fin en dollars américains, du {a} ({x}) au {b} ({y}).
+Source : nbp.pl, prix quotidiens de la Banque nationale de Pologne, données au {d}. Nous les avons modifiés : le prix en zlotys est converti en dollars au cours publié par la banque le même jour. Ils suivent le marché avec environ un jour de retard, le dernier point peut donc différer du prix affiché en haut.
+Un gramme d’or dans d’autres monnaies
+Le prix mondial du métal au taux de change du jour, avant tout supplément d’une boutique.
+Monnaie
+Ces pages sont données pour information. Ce ne sont pas des conseils d’investissement, et un prix passé ne promet rien sur le suivant.
+== de
+Goldpreis heute
+Goldpreis heute pro Unze und pro Gramm: 24, 22, 18 und 14 Karat
+Der Preis einer Unze und eines Gramms in sechs Karat-Stufen, in der Währung deiner Wahl, mit einem Rechner und einer Kurve der letzten Monate.
+Ein Gramm Gold mit 24 Karat
+Alle Karat-Stufen und den Rechner ansehen
+Gold in einfachen Worten
+{k} Karat
+Stempel {f}
+Preis pro Gramm
+Feinunze (31,1 Gramm)
+{p} über dem Preis vom {d}
+{p} unter dem Preis vom {d}
+Etwa so wie am {d}
+Preis abgerufen: {t}
+UTC
+Der Preis ließ sich gerade nicht aktualisieren. Das ist der letzte, den wir abgerufen haben: {t}
+Der aktuelle Preis ist nicht erreichbar. Das ist der Tagespreis der Polnischen Nationalbank vom {t}
+Quelle
+Der Weltmarkt ist samstags, sonntags und an einigen Feiertagen geschlossen. Bis er wieder öffnet, bleibt der Preis stehen.
+Das ist der Preis des Metalls auf dem Weltmarkt. Geschäfte rechnen die Arbeit und ihren Gewinn dazu, manchmal auch eine Steuer, deshalb kostet ein Schmuckstück im Laden mehr. Auch örtliche Preise können vom Weltmarktpreis abweichen.
+Beim Öffnen dieser Seite fragt dein Browser bei gold-api.com nach dem neuesten Preis. Dieser Dienst sieht deshalb deine IP-Adresse, wie jede Website, die du öffnest.
+Goldrechner
+Gib das Gewicht ein und wähle die Karatzahl. Trage auch ein, was das Geschäft für die Arbeit verlangt, wenn du es weißt.
+Gewicht in Gramm
+Karat
+Preis der Arbeit, pro Gramm
+Wert des Goldes
+Die Arbeit
+Summe
+Ohne Steuer und ohne den Gewinn des Geschäfts.
+Der Goldpreis im Lauf der Zeit
+US-Dollar für ein Gramm Feingold (24 Karat)
+1 Monat
+3 Monate
+1 Jahr
+Höchster Preis
+Niedrigster Preis
+Letzter Tag
+Liniendiagramm des Preises für ein Gramm Feingold in US-Dollar, vom {a} ({x}) bis zum {b} ({y}).
+Quelle: nbp.pl, Tagespreise der Polnischen Nationalbank, Stand {d}. Wir haben sie verändert: Der Preis in Złoty ist mit dem Kurs der Bank vom selben Tag in Dollar umgerechnet. Sie folgen dem Markt mit etwa einem Tag Abstand, der letzte Punkt kann also vom Preis ganz oben abweichen.
+Ein Gramm Gold in anderen Währungen
+Der Weltmarktpreis des Metalls zum heutigen Wechselkurs, ohne die Aufschläge der Geschäfte.
+Währung
+Diese Seiten dienen der Information. Sie sind keine Anlageberatung, und ein früherer Preis verspricht nichts über den nächsten.
+== it
+Prezzo dell’oro oggi
+Prezzo dell’oro oggi all’oncia e al grammo: 24, 22, 18 e 14 carati
+Il prezzo dell’oncia, e del grammo in sei carature, nella valuta che scegli, con un calcolatore e un grafico degli ultimi mesi.
+Un grammo d’oro a 24 carati
+Vedi tutte le carature e il calcolatore
+L’oro in parole semplici
+{k} carati
+punzone {f}
+Prezzo al grammo
+Oncia troy (31,1 grammi)
+{p} in più rispetto all’ultimo giorno ({d})
+{p} in meno rispetto all’ultimo giorno ({d})
+Quasi uguale all’ultimo giorno ({d})
+Prezzo letto: {t}
+UTC
+Non siamo riusciti ad aggiornare il prezzo in questo momento. Questo è l’ultimo che abbiamo letto: {t}
+Il prezzo in tempo reale non è raggiungibile. Questo è il prezzo giornaliero della Banca nazionale di Polonia: {t}
+Fonte
+Il mercato mondiale chiude il sabato, la domenica e in alcuni giorni festivi. Il prezzo resta fermo fino alla riapertura.
+Questo è il prezzo del metallo sul mercato mondiale. I negozi aggiungono il costo della lavorazione e il loro guadagno, a volte anche una tassa, perciò un gioiello in negozio costa di più. Anche i prezzi locali possono essere diversi da quello mondiale.
+Quando apri questa pagina, il tuo browser chiede il prezzo più recente a gold-api.com, e quel servizio vede il tuo indirizzo IP, come ogni sito che apri.
+Calcolatore dell’oro
+Scrivi il peso e scegli i carati. Aggiungi quanto chiede il negozio per la lavorazione, se lo sai.
+Peso in grammi
+Carati
+Costo della lavorazione, al grammo
+Valore dell’oro
+La lavorazione
+Totale
+Senza tasse e senza il guadagno del negozio.
+Il prezzo dell’oro nel tempo
+Dollari statunitensi per un grammo di oro fino (24 carati)
+1 mese
+3 mesi
+1 anno
+Massimo
+Minimo
+Ultimo giorno
+Grafico a linea del prezzo di un grammo di oro fino in dollari statunitensi, da {a} ({x}) a {b} ({y}).
+Fonte: nbp.pl, prezzi giornalieri della Banca nazionale di Polonia, dati aggiornati a {d}. Li abbiamo modificati: il prezzo in zloty è convertito in dollari con il cambio della stessa banca nello stesso giorno. Seguono il mercato con circa un giorno di ritardo, quindi l’ultimo punto può essere diverso dal prezzo in alto.
+Un grammo d’oro in altre valute
+Il prezzo mondiale del metallo al cambio di oggi, prima di ciò che aggiunge un negozio.
+Valuta
+Queste pagine sono a scopo informativo. Non sono consigli di investimento, e un prezzo passato non promette nulla su quello successivo.
+== tr
+Bugün altın fiyatı
+Bugün altının ons ve gram fiyatı: 24, 22, 18 ve 14 ayar
+Seçtiğin para biriminde onsun ve altı ayarda gramın fiyatı, bir hesaplayıcı ve son ayların grafiğiyle.
+24 ayar altının gramı
+Bütün ayarları ve hesaplayıcıyı gör
+Sade sözlerle altın
+{k} ayar
+damga {f}
+Gram fiyatı
+Ons (troy, 31,1 gram)
+{d} fiyatının {p} üzerinde
+{d} fiyatının {p} altında
+{d} fiyatıyla hemen hemen aynı
+Fiyatın okunduğu an: {t}
+UTC
+Fiyatı şu anda yenileyemedik. Son okuduğumuz fiyat bu: {t}
+Canlı fiyata ulaşılamıyor. Bu, Polonya Ulusal Bankası’nın günlük fiyatı: {t}
+Kaynak
+Dünya piyasası cumartesi, pazar ve bazı tatil günlerinde kapalıdır. Yeniden açılana kadar fiyat değişmez.
+Bu, metalin dünya piyasasındaki fiyatıdır. Dükkânlar işçiliği, kendi kârlarını ve bazen bir vergiyi ekler, bu yüzden bir parça dükkânda daha pahalıdır. Yerel fiyatlar da dünya fiyatından farklı olabilir.
+Bu sayfa açıldığında tarayıcın en yeni fiyatı gold-api.com’dan ister. Açtığın her site gibi o hizmet de IP adresini görür.
+Altın hesaplayıcı
+Ağırlığı yaz ve ayarı seç. Dükkânın işçilik için ne istediğini biliyorsan onu da ekle.
+Gram olarak ağırlık
+Ayar
+Gram başına işçilik
+Altının değeri
+İşçilik
+Toplam
+Vergi ve dükkânın kârı hariç.
+Zaman içinde altın fiyatı
+Bir gram saf altın (24 ayar) için ABD doları
+1 ay
+3 ay
+1 yıl
+En yüksek
+En düşük
+Son gün
+Bir gram saf altının ABD doları olarak fiyatını gösteren çizgi grafik: {a} ({x}) ile {b} ({y}) arası.
+Kaynak: nbp.pl, Polonya Ulusal Bankası’nın günlük fiyatları, son veri {d}. Verileri değiştirdik: zloti cinsinden fiyat, bankanın aynı günkü kuruyla dolara çevrildi. Piyasayı yaklaşık bir gün geriden izlerler, bu yüzden son nokta en üstteki fiyattan farklı olabilir.
+Diğer para birimlerinde bir gram altın
+Metalin bugünkü kurla dünya fiyatı, dükkânların eklediklerinden önce.
+Para birimi
+Bu sayfalar bilgi amaçlıdır. Yatırım tavsiyesi değildir ve geçmiş bir fiyat bir sonraki için söz vermez.
+== hi
+आज सोने का भाव
+आज सोने का भाव प्रति औंस और प्रति ग्राम: 24, 22, 18 और 14 कैरेट
+आपकी चुनी हुई मुद्रा में एक औंस का और छह कैरेट में एक ग्राम का भाव, साथ में कैलकुलेटर और पिछले महीनों का चार्ट।
+24 कैरेट सोने का एक ग्राम
+सभी कैरेट और कैलकुलेटर देखें
+सरल शब्दों में सोना
+{k} कैरेट
+मुहर {f}
+एक ग्राम का भाव
+ट्रॉय औंस (31.1 ग्राम)
+{d} के भाव से {p} ऊपर
+{d} के भाव से {p} नीचे
+लगभग {d} जितना ही
+भाव पढ़ा गया: {t}
+UTC
+अभी भाव ताज़ा नहीं हो सका। यह आख़िरी भाव है जो हमने पढ़ा: {t}
+ताज़ा भाव उपलब्ध नहीं है। यह पोलैंड के राष्ट्रीय बैंक का दैनिक भाव है: {t}
+स्रोत
+विश्व बाज़ार शनिवार, रविवार और कुछ छुट्टियों पर बंद रहता है। दोबारा खुलने तक भाव वहीं रहता है।
+यह विश्व बाज़ार में धातु का भाव है। दुकानें इसमें बनाने की मज़दूरी, अपना मुनाफ़ा और कभी-कभी कर जोड़ती हैं, इसलिए दुकान में गहना महँगा पड़ता है। स्थानीय भाव भी विश्व भाव से अलग हो सकते हैं।
+यह पेज खुलने पर आपका ब्राउज़र gold-api.com से सबसे नया भाव माँगता है, इसलिए वह सेवा आपका IP पता देखती है, जैसे आपकी खोली हर साइट देखती है।
+सोने का कैलकुलेटर
+वज़न लिखें और कैरेट चुनें। दुकान बनाने के जो पैसे माँगती है, वह पता हो तो जोड़ें।
+वज़न ग्राम में
+कैरेट
+बनाने की मज़दूरी, प्रति ग्राम
+सोने की क़ीमत
+मज़दूरी
+कुल
+कर और दुकान के मुनाफ़े के बिना।
+समय के साथ सोने का भाव
+एक ग्राम शुद्ध सोने (24 कैरेट) के लिए अमेरिकी डॉलर
+1 महीना
+3 महीने
+1 साल
+सबसे ऊँचा
+सबसे नीचा
+आख़िरी दिन
+एक ग्राम शुद्ध सोने के भाव का रेखा चार्ट, अमेरिकी डॉलर में, {a} ({x}) से {b} ({y}) तक।
+स्रोत: nbp.pl, पोलैंड के राष्ट्रीय बैंक के दैनिक भाव, {d} तक के आँकड़े। हमने इन्हें बदला है: ज़्लॉटी का भाव बैंक की उसी दिन की दर से डॉलर में बदला गया है। ये बाज़ार से लगभग एक दिन पीछे रहते हैं, इसलिए आख़िरी बिंदु ऊपर के भाव से अलग हो सकता है।
+अन्य मुद्राओं में एक ग्राम सोना
+आज की विनिमय दर पर धातु का विश्व भाव, किसी दुकान के ख़र्च से पहले।
+मुद्रा
+ये पेज जानकारी के लिए हैं। ये निवेश की सलाह नहीं हैं, और पिछला भाव अगले भाव का कोई वादा नहीं करता।
+== id
+Harga emas hari ini
+Harga emas hari ini per ons troy dan per gram: 24, 22, 18, dan 14 karat
+Harga satu ons troy, dan satu gram dalam enam kadar karat, dalam mata uang pilihan Anda, dengan kalkulator dan grafik beberapa bulan terakhir.
+Satu gram emas 24 karat
+Lihat semua karat dan kalkulator
+Emas dalam kata-kata sederhana
+{k} karat
+cap {f}
+Harga per gram
+Ons troy (31,1 gram)
+{p} di atas harga {d}
+{p} di bawah harga {d}
+Hampir sama dengan {d}
+Harga dibaca: {t}
+UTC
+Harga belum bisa diperbarui saat ini. Ini harga terakhir yang kami baca: {t}
+Harga langsung tidak dapat dijangkau. Ini harga harian Bank Nasional Polandia: {t}
+Sumber
+Pasar dunia tutup pada hari Sabtu, Minggu, dan beberapa hari libur. Harga tidak berubah sampai pasar buka lagi.
+Ini harga logamnya di pasar dunia. Toko menambahkan ongkos pembuatan dan keuntungan, kadang juga pajak, sehingga perhiasan di toko lebih mahal. Harga setempat juga bisa berbeda dari harga dunia.
+Saat halaman ini dibuka, peramban Anda meminta harga terbaru ke gold-api.com, sehingga layanan itu melihat alamat IP Anda, seperti setiap situs yang Anda buka.
+Kalkulator emas
+Ketik beratnya dan pilih karatnya. Tambahkan ongkos pembuatan dari toko jika Anda tahu.
+Berat dalam gram
+Karat
+Ongkos pembuatan, per gram
+Nilai emasnya
+Ongkos pembuatan
+Total
+Tanpa pajak dan tanpa keuntungan toko.
+Harga emas dari waktu ke waktu
+Dolar AS untuk satu gram emas murni (24 karat)
+1 bulan
+3 bulan
+1 tahun
+Tertinggi
+Terendah
+Hari terakhir
+Grafik garis harga satu gram emas murni dalam dolar AS, dari {a} ({x}) sampai {b} ({y}).
+Sumber: nbp.pl, harga harian Bank Nasional Polandia, data per {d}. Kami mengubahnya: harga dalam zloty dihitung menjadi dolar dengan kurs bank itu pada hari yang sama. Data ini tertinggal sekitar sehari dari pasar, jadi titik terakhir bisa berbeda dari harga di atas.
+Satu gram emas dalam mata uang lain
+Harga dunia logamnya dengan kurs hari ini, sebelum tambahan dari toko mana pun.
+Mata uang
+Halaman ini untuk informasi. Ini bukan saran investasi, dan harga yang lalu tidak menjanjikan apa pun tentang harga berikutnya.
+== ru
+Цена золота сегодня
+Цена золота сегодня за унцию и за грамм: 24, 22, 18 и 14 карат
+Цена унции и грамма золота шести проб в валюте, которую вы выберете, с калькулятором и графиком за последние месяцы.
+Грамм золота 24K
+Все пробы и калькулятор
+О золоте простыми словами
+{k}K
+проба {f}
+Цена грамма
+Тройская унция (31,1 грамма)
+На {p} выше цены {d}
+На {p} ниже цены {d}
+Почти как {d}
+Цена получена: {t}
+UTC
+Сейчас обновить цену не удалось. Это последняя полученная цена: {t}
+Текущая цена недоступна. Это дневная цена Национального банка Польши: {t}
+Источник
+Мировой рынок закрыт по субботам, воскресеньям и в некоторые праздники. До открытия цена не меняется.
+Это цена металла на мировом рынке. Магазины добавляют стоимость работы и свою прибыль, иногда и налог, поэтому изделие в магазине стоит дороже. Местные цены тоже могут отличаться от мировой.
+Когда эта страница открывается, ваш браузер запрашивает последнюю цену у gold-api.com, поэтому этот сервис видит ваш IP-адрес, как и любой сайт, который вы открываете.
+Калькулятор золота
+Введите вес и выберите пробу в каратах. Добавьте, сколько магазин берёт за работу, если знаете.
+Вес в граммах
+Караты
+Стоимость работы, за грамм
+Стоимость золота
+Работа
+Итого
+Без налога и без прибыли магазина.
+Как менялась цена золота
+Доллары США за грамм чистого золота (24 карата)
+1 месяц
+3 месяца
+1 год
+Максимум
+Минимум
+Последний день
+Линейный график цены грамма чистого золота в долларах США: от {a} ({x}) до {b} ({y}).
+Источник: nbp.pl, дневные цены Национального банка Польши, последние данные: {d}. Мы их изменили: цена в злотых пересчитана в доллары по курсу самого банка за тот же день. Они отстают от рынка примерно на день, поэтому последняя точка может отличаться от цены наверху.
+Грамм золота в других валютах
+Мировая цена металла по сегодняшнему курсу, без надбавок магазинов.
+Валюта
+Эти страницы носят справочный характер. Это не инвестиционный совет, и прошлая цена ничего не обещает о следующей.
+== ja
+今日の金価格
+今日の金価格（1オンス・1グラム）：24金・22金・18金・14金
+1オンスの価格と、6つの純度ごとの1グラムの価格を、お好きな通貨で表示します。計算機と、ここ数か月のグラフもあります。
+24金 1グラム
+すべての純度と計算機を見る
+やさしい言葉で知る金
+{k}金
+刻印 {f}
+1グラムの価格
+1トロイオンス（31.1グラム）
+{d}の価格より{p}高い
+{d}の価格より{p}安い
+{d}とほぼ同じ
+価格の取得：{t}
+UTC
+現在、価格を更新できませんでした。最後に取得した価格です：{t}
+最新の価格を取得できません。これはポーランド国立銀行の日ごとの価格です：{t}
+出典
+世界の市場は土曜、日曜と一部の祝日に休みます。再び開くまで価格は動きません。
+これは世界の市場での金属としての価格です。店では加工代と利益、場合によっては税金が加わるため、商品はこれより高くなります。各地の価格も世界の価格と違うことがあります。
+このページを開くと、ブラウザーが最新の価格を gold-api.com に問い合わせます。そのため、ほかのサイトを開くときと同じように、このサービスにもあなたのIPアドレスが伝わります。
+金の計算機
+重さを入力し、純度を選んでください。店の加工代がわかれば、それも加えてください。
+重さ（グラム）
+純度
+加工代（1グラムあたり）
+金の価値
+加工代
+合計
+税金と店の利益は含みません。
+金価格の推移
+純金（24金）1グラムの米ドル価格
+1か月
+3か月
+1年
+最高
+最低
+最終日
+純金1グラムの米ドル価格の折れ線グラフ。{a}（{x}）から{b}（{y}）まで。
+出典：nbp.pl、ポーランド国立銀行の日ごとの価格、{d}時点のデータ。加工して使用しています。ズウォティ建ての価格を、同じ日の同銀行の為替レートでドルに換算しました。市場より約1日遅れるため、最後の点は上の価格と違うことがあります。
+ほかの通貨での金1グラム
+今日の為替レートによる金属の世界価格です。店の加算分は含みません。
+通貨
+これらのページは情報の提供を目的としています。投資の助言ではなく、過去の価格は次の価格について何も約束しません。

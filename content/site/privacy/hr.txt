@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Privatnost
 Račun samo ako ga želite.
 Posjeti
@@ -26,7 +26,7 @@ Ništa se ne učitava s YouTubea dok ne pritisnete gumb za reprodukciju. Od tada
 Prvi jezik
 Kad otvorite aflaak.tv bez jezika u adresi, naš poslužitelj iz vaše IP adrese očitava zemlju vaše veze kako bi odabrao prvi jezik. Ne čuvamo ni adresu ni zemlju, a jezik koji sami odaberete uvijek ima prednost.
 Na vašem uređaju
-Jezik koji odaberete pamti se u vašem pregledniku. Možete ga izbrisati u svakom trenutku zajedno s podacima web-mjesta u pregledniku. Igra „Pogodite predmet“ čuva u vašem pregledniku vaše odgovore, bodove i dane zaredom. Pamti i vaše glasove. Vaša pogađanja u igri ostaju na vašem uređaju; kad završite predmet dana, šalju nam se samo vaši bodovi, da bismo pokazali kako stojite među igračima toga dana. Valuta koju odaberete na stranici s cijenama pamti se u vašem pregledniku.
+Jezik koji odaberete pamti se u vašem pregledniku. Možete ga izbrisati u svakom trenutku zajedno s podacima web-mjesta u pregledniku. Igra „Pogodite predmet“ čuva u vašem pregledniku vaše odgovore, bodove i dane zaredom. Pamti i vaše glasove. Vaša pogađanja u igri ostaju na vašem uređaju; kad završite predmet dana, šalju nam se samo vaši bodovi, da bismo pokazali kako stojite među igračima toga dana. Valuta koju odaberete na stranici s cijenama pamti se u vašem pregledniku. Kad otvorite stranicu s cijenom zlata, vaš preglednik traži najnoviju cijenu od gold-api.com, pa ta usluga vidi vašu IP adresu.
 Glasanja i dnevna igra
 Čuvamo koliko je glasova dobio svaki odgovor i, za svaki dan igre, koliko je igrača postiglo svaki rezultat. Ne čuvamo tko je glasao ni tko je igrao, niti uz to ime ili račun. Da bi se glas ili rezultat računao jednom, do sljedećeg dana čuvamo šifrirane kodove mreže i nasumičnog broja iz vašeg preglednika.
 Gdje se podaci čuvaju

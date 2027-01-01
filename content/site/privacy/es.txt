@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Privacidad
 Una cuenta solo si quieres tenerla.
 Visitas
@@ -26,7 +26,7 @@ No se carga nada de YouTube hasta que pulsas reproducir. A partir de ese momento
 El primer idioma
 Cuando abres aflaak.tv sin un idioma en la dirección, nuestro servidor lee en tu dirección IP el país de tu conexión para elegir el primer idioma. No guardamos ni la dirección ni el país, y un idioma que elijas tú siempre tiene prioridad.
 En tu dispositivo
-El idioma que eliges se recuerda en tu navegador. Puedes borrarlo en cualquier momento con los datos de sitios de tu navegador. El juego Adivina la pieza guarda en tu navegador tus respuestas, tus puntos y tus días seguidos. También recuerda tus votos. Tus intentos en el juego se quedan en tu dispositivo; cuando terminas la pieza del día, solo se nos envían tus puntos, para mostrarte cómo quedas entre los jugadores de ese día. La moneda que elija en una página con precios se recuerda en su navegador.
+El idioma que eliges se recuerda en tu navegador. Puedes borrarlo en cualquier momento con los datos de sitios de tu navegador. El juego Adivina la pieza guarda en tu navegador tus respuestas, tus puntos y tus días seguidos. También recuerda tus votos. Tus intentos en el juego se quedan en tu dispositivo; cuando terminas la pieza del día, solo se nos envían tus puntos, para mostrarte cómo quedas entre los jugadores de ese día. La moneda que elija en una página con precios se recuerda en su navegador. Cuando abres la página del precio del oro, tu navegador pide el precio más reciente a gold-api.com, así que ese servicio ve tu dirección IP.
 Las votaciones y el juego diario
 Guardamos cuántos votos recibió cada respuesta y, para cada día del juego, cuántos jugadores alcanzaron cada puntuación. No guardamos quién votó ni quién jugó, ni un nombre o una cuenta junto a ello. Para que un voto o una puntuación cuente una sola vez, guardamos códigos cifrados de la red y de un número aleatorio de tu navegador hasta el día siguiente.
 Dónde se guardan los datos
