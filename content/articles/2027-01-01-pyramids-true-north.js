@@ -3,8 +3,8 @@ export default {
   en: {
     title: "How did the Egyptians align the pyramids to north?",
     dek: "By astronomy, almost certainly, but nobody knows exactly which method. The Great Pyramid's eastern side points only about three arcminutes from true north, and two rival explanations, stars and an equinox shadow, both fit the error.",
-    short: ["**Certain:** the Great Pyramid's eastern side is about three arcminutes from a true north-south line [s1].", "**Likely:** an astronomical method fixed the meridian, since such accuracy is hard to reach by eye alone [s1].", "**Disputed:** Kate Spence proposed two stars, Mizar and Kochab, aligned vertically [s1].", "**Disputed:** Glen Dash proposed a rod's shadow on the fall equinox, with a similar error in his experiment [s2]."],
-    known: ["the Great Pyramid's eastern side is about three arcminutes from a true north-south line [s1].", "an astronomical method fixed the meridian, since such accuracy is hard to reach by eye alone [s1].", "Kate Spence proposed two stars, Mizar and Kochab, aligned vertically [s1]."],
+    short: ["**Certain:** the Great Pyramid's eastern side is about three arcminutes from a true north-south line.", "**Likely:** an astronomical method fixed the meridian, since such accuracy is hard to reach by eye alone.", "**Disputed:** Kate Spence proposed two stars, Mizar and Kochab, aligned vertically.", "**Disputed:** Glen Dash proposed a rod's shadow on the fall equinox, with a similar error in his experiment."],
+    known: ["the Great Pyramid's eastern side is about three arcminutes from a true north-south line.", "an astronomical method fixed the meridian, since such accuracy is hard to reach by eye alone.", "Kate Spence proposed two stars, Mizar and Kochab, aligned vertically."],
     unknown: ["which method the builders actually used; no Egyptian text describing it survives in our sources."],
     body: `By astronomy, almost certainly, but the exact method is still argued over. The eastern side of the Great Pyramid points only three arcminutes away from a true north-south line, a twentieth of a degree, and the other Giza pyramids are not much worse [s1]. Accuracy like that makes an astronomical method for finding the meridian virtually certain [s1].
 
@@ -26,13 +26,13 @@ Engineer Glen Dash proposed a solar alternative: a rod, or gnomon, whose shadow 
 - **Likely:** astronomy, not guesswork, set the direction [s1].
 - **Unknown:** stars, shadow, or both.
 
-See the result on site with our [Giza guide](/articles/giza-guide/), read [who built the pyramids](/articles/who-built-the-pyramids/), and watch [how they were built](/films/pyramids/).`,
+See the result on site with our [[articles/giza-guide|Giza guide]], read [[articles/who-built-the-pyramids|who built the pyramids]], and watch [[films/pyramids|how they were built]].`,
   },
   ar: {
     title: "كيف وُجّهت الأهرامات إلى الشمال بدقة؟",
     dek: "بالفلك على الأرجح شبه المؤكد، لكن لا أحد يعرف الطريقة بعينها. الجانب الشرقي للهرم الأكبر ينحرف نحو ثلاث دقائق قوسية فقط عن الشمال الحقيقي، وتفسيران متنافسان، النجوم وظل الاعتدال، يناسبان هذا الخطأ معًا.",
-    short: ["**المؤكد:** الجانب الشرقي للهرم الأكبر ينحرف نحو ثلاث دقائق قوسية عن خط الشمال والجنوب الحقيقي [s1].", "**المرجّح:** طريقة فلكية حددت خط الزوال، فهذه الدقة صعبة بالعين وحدها [s1].", "**المختلف عليه:** اقترحت كيت سبنس نجمين، المئزر وكوكب، يصطفان عموديًا [s1].", "**المختلف عليه:** اقترح غلين داش ظل عصا في الاعتدال الخريفي، وخرجت تجربته بخطأ مشابه [s2]."],
-    known: ["الجانب الشرقي للهرم الأكبر ينحرف نحو ثلاث دقائق قوسية عن خط الشمال والجنوب الحقيقي [s1].", "طريقة فلكية حددت خط الزوال، فهذه الدقة صعبة بالعين وحدها [s1].", "اقترحت كيت سبنس نجمين، المئزر وكوكب، يصطفان عموديًا [s1]."],
+    short: ["**المؤكد:** الجانب الشرقي للهرم الأكبر ينحرف نحو ثلاث دقائق قوسية عن خط الشمال والجنوب الحقيقي.", "**المرجّح:** طريقة فلكية حددت خط الزوال، فهذه الدقة صعبة بالعين وحدها.", "**المختلف عليه:** اقترحت كيت سبنس نجمين، المئزر وكوكب، يصطفان عموديًا.", "**المختلف عليه:** اقترح غلين داش ظل عصا في الاعتدال الخريفي، وخرجت تجربته بخطأ مشابه."],
+    known: ["الجانب الشرقي للهرم الأكبر ينحرف نحو ثلاث دقائق قوسية عن خط الشمال والجنوب الحقيقي.", "طريقة فلكية حددت خط الزوال، فهذه الدقة صعبة بالعين وحدها.", "اقترحت كيت سبنس نجمين، المئزر وكوكب، يصطفان عموديًا."],
     unknown: ["أي طريقة استعملها البناة فعلًا؛ لا نص مصريًا يصفها في مصادرنا."],
     body: `بالفلك على الأرجح شبه المؤكد، لكن الطريقة بعينها ما زالت موضع جدل. الجانب الشرقي للهرم الأكبر ينحرف ثلاث دقائق قوسية فقط عن خط الشمال والجنوب الحقيقي، أي جزءًا من عشرين من الدرجة، وبقية أهرامات الجيزة ليست أسوأ بكثير [s1]. ودقة كهذه تجعل الطريقة الفلكية لتحديد خط الزوال شبه مؤكدة [s1].
 
@@ -54,7 +54,7 @@ See the result on site with our [Giza guide](/articles/giza-guide/), read [who b
 - **المرجّح:** الفلك لا التخمين حدد الاتجاه [s1].
 - **المجهول:** النجوم أم الظل أم كلاهما.
 
-شاهد النتيجة في الموقع مع [دليل الجيزة](/ar/articles/giza-guide/)، واقرأ [من بنى الأهرامات](/ar/articles/who-built-the-pyramids/)، وشاهد [كيف بُنيت](/ar/films/pyramids/).`,
+شاهد النتيجة في الموقع مع [[articles/giza-guide|دليل الجيزة]]، واقرأ [[articles/who-built-the-pyramids|من بنى الأهرامات]]، وشاهد [[films/pyramids|كيف بُنيت]].`,
   },
   sources: {
   "s1": ["press", "American Scientist (2004). Astronomy and the Great Pyramid. American Scientist 92(5).", "https://www.americanscientist.org/article/astronomy-and-the-great-pyramid"],

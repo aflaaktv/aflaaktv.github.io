@@ -2,10 +2,10 @@ export default {
   slug: 'hatshepsut-statues-broken', date: '2027-01-01', topic: 'egypt', cat: ["mysteries", "civilizations"], state: 'debated', pic: 'hatshepsut',
   en: {
     title: "Why were Hatshepsut's statues smashed?",
-    dek: "Perhaps not out of revenge. A 2025 study argues the statues were ritually 'deactivated' to end the dead queen's supernatural powers: they were cleaved at the neck, waist and knees, not smashed in the face as a vendetta would suggest [s1]. The older idea, that Thutmose III tried to erase her from memory, is not dead, but it no longer explains everything [s1].",
-    short: ["**Certain:** many statues of Hatshepsut at her mortuary temple at Deir el-Bahari were intentionally destroyed after her death [s1].", "**Likely:** the breaks follow weak points in the stone, at neck, waist and knees, matching ritual deactivation rather than a vendetta [s1].", "**Disputed:** how much of the destruction was ritual necessity and how much was Thutmose III persecuting her memory [s1].", "**Unknown:** who ordered each act of destruction, and when exactly it happened."],
-    known: ["many statues of Hatshepsut at her mortuary temple at Deir el-Bahari were intentionally destroyed after her death [s1].", "the breaks follow weak points in the stone, at neck, waist and knees, matching ritual deactivation rather than a vendetta [s1]."],
-    unknown: ["how much of the destruction was ritual necessity and how much was Thutmose III persecuting her memory [s1].", "who ordered each act of destruction, and when exactly it happened."],
+    dek: "Perhaps not out of revenge. A 2025 study argues the statues were ritually 'deactivated' to end the dead queen's supernatural powers: they were cleaved at the neck, waist and knees, not smashed in the face as a vendetta would suggest. The older idea, that Thutmose III tried to erase her from memory, is not dead, but it no longer explains everything.",
+    short: ["**Certain:** many statues of Hatshepsut at her mortuary temple at Deir el-Bahari were intentionally destroyed after her death.", "**Likely:** the breaks follow weak points in the stone, at neck, waist and knees, matching ritual deactivation rather than a vendetta.", "**Disputed:** how much of the destruction was ritual necessity and how much was Thutmose III persecuting her memory.", "**Unknown:** who ordered each act of destruction, and when exactly it happened."],
+    known: ["many statues of Hatshepsut at her mortuary temple at Deir el-Bahari were intentionally destroyed after her death.", "the breaks follow weak points in the stone, at neck, waist and knees, matching ritual deactivation rather than a vendetta."],
+    unknown: ["how much of the destruction was ritual necessity and how much was Thutmose III persecuting her memory.", "who ordered each act of destruction, and when exactly it happened."],
     body: `Perhaps not out of revenge. A 2025 study argues the statues were ritually 'deactivated' to end the dead queen's supernatural powers: they were cleaved at the neck, waist and knees, not smashed in the face as a vendetta would suggest [s1]. The older idea, that Thutmose III tried to erase her from memory, is not dead, but it no longer explains everything [s1].
 
 ## What was found at Deir el-Bahari?
@@ -22,14 +22,14 @@ That goes too far. The report itself notes that Thutmose III relentlessly persec
 
 What remains unknown is the order behind it: who commanded the destruction, statue by statue, and how long after her death it happened.
 
-The temple stands above the same cliffs where more than 50 royal mummies were later hidden, as we tell in [why were more than 50 royal mummies hidden in one tomb?](/articles/royal-mummies-cache/). For visiting the area, read [the Valley of the Kings](/articles/valley-of-the-kings/) and [which Cairo museum should you visit?](/articles/which-cairo-museum/), and see our film on [King Tut](/films/king-tut/).`,
+The temple stands above the same cliffs where more than 50 royal mummies were later hidden, as we tell in [[articles/royal-mummies-cache|why were more than 50 royal mummies hidden in one tomb?]]. For visiting the area, read [[articles/valley-of-the-kings|the Valley of the Kings]] and [[articles/which-cairo-museum|which Cairo museum should you visit?]], and see our film on [[films/king-tut|King Tut]].`,
   },
   ar: {
     title: "لماذا كُسرت تماثيل حتشبسوت؟",
-    dek: "ربما لا انتقامًا. ففي دراسة من سنة 2025 أن التماثيل «عُطّلت» طقسيًا لإنهاء قوى الملكة الميتة الخارقة: فقد شُقّت عند الرقبة والخصر والركبتين، ولم تُحطّم في الوجه كما يوحي الانتقام [s1]. والفكرة الأقدم، أن تحتمس الثالث حاول محوها من الذاكرة، لم تمت، لكنها لم تعد تفسر كل شيء [s1].",
-    short: ["**المؤكد:** دُمّرت تماثيل كثيرة لحتشبسوت في معبدها الجنائزي بالدير البحري عمدًا بعد موتها [s1].", "**المرجّح:** تتبع الكسور نقاط الضعف في الحجر، عند الرقبة والخصر والركبتين، بما يوافق التعطيل الطقسي لا الانتقام [s1].", "**المختلف عليه:** كم من التدمير كان ضرورة طقسية وكم منه كان اضطهاد تحتمس الثالث لذكراها [s1].", "**المجهول:** من أمر بكل فعل تدمير، ومتى حدث بالضبط."],
-    known: ["دُمّرت تماثيل كثيرة لحتشبسوت في معبدها الجنائزي بالدير البحري عمدًا بعد موتها [s1].", "تتبع الكسور نقاط الضعف في الحجر، عند الرقبة والخصر والركبتين، بما يوافق التعطيل الطقسي لا الانتقام [s1]."],
-    unknown: ["كم من التدمير كان ضرورة طقسية وكم منه كان اضطهاد تحتمس الثالث لذكراها [s1].", "من أمر بكل فعل تدمير، ومتى حدث بالضبط."],
+    dek: "ربما لا انتقامًا. ففي دراسة من سنة 2025 أن التماثيل «عُطّلت» طقسيًا لإنهاء قوى الملكة الميتة الخارقة: فقد شُقّت عند الرقبة والخصر والركبتين، ولم تُحطّم في الوجه كما يوحي الانتقام. والفكرة الأقدم، أن تحتمس الثالث حاول محوها من الذاكرة، لم تمت، لكنها لم تعد تفسر كل شيء.",
+    short: ["**المؤكد:** دُمّرت تماثيل كثيرة لحتشبسوت في معبدها الجنائزي بالدير البحري عمدًا بعد موتها.", "**المرجّح:** تتبع الكسور نقاط الضعف في الحجر، عند الرقبة والخصر والركبتين، بما يوافق التعطيل الطقسي لا الانتقام.", "**المختلف عليه:** كم من التدمير كان ضرورة طقسية وكم منه كان اضطهاد تحتمس الثالث لذكراها.", "**المجهول:** من أمر بكل فعل تدمير، ومتى حدث بالضبط."],
+    known: ["دُمّرت تماثيل كثيرة لحتشبسوت في معبدها الجنائزي بالدير البحري عمدًا بعد موتها.", "تتبع الكسور نقاط الضعف في الحجر، عند الرقبة والخصر والركبتين، بما يوافق التعطيل الطقسي لا الانتقام."],
+    unknown: ["كم من التدمير كان ضرورة طقسية وكم منه كان اضطهاد تحتمس الثالث لذكراها.", "من أمر بكل فعل تدمير، ومتى حدث بالضبط."],
     body: `ربما لا انتقامًا. ففي دراسة من سنة 2025 أن التماثيل «عُطّلت» طقسيًا لإنهاء قوى الملكة الميتة الخارقة: فقد شُقّت عند الرقبة والخصر والركبتين، ولم تُحطّم في الوجه كما يوحي الانتقام [s1]. والفكرة الأقدم، أن تحتمس الثالث حاول محوها من الذاكرة، لم تمت، لكنها لم تعد تفسر كل شيء [s1].
 
 ## ماذا وُجد في الدير البحري؟
@@ -46,7 +46,7 @@ The temple stands above the same cliffs where more than 50 royal mummies were la
 
 ويبقى المجهول هو الأمر وراء ذلك: من أمر بالتدمير، تمثالًا تمثالًا، وكم مرّ على موتها حين حدث.
 
-يقوم المعبد فوق الجروف نفسها التي خُبئت عندها لاحقًا أكثر من 50 مومياء ملكية، كما نحكي في [لماذا خُبئت أكثر من خمسين مومياء ملكية في قبر واحد؟](/ar/articles/royal-mummies-cache/). ولزيارة المنطقة، اقرأ [وادي الملوك](/ar/articles/valley-of-the-kings/) و[أي متاحف القاهرة تزور؟](/ar/articles/which-cairo-museum/)، وانظر فيلمنا عن [توت عنخ آمون](/ar/films/king-tut/).`,
+يقوم المعبد فوق الجروف نفسها التي خُبئت عندها لاحقًا أكثر من 50 مومياء ملكية، كما نحكي في [[articles/royal-mummies-cache|لماذا خُبئت أكثر من خمسين مومياء ملكية في قبر واحد؟]]. ولزيارة المنطقة، اقرأ [[articles/valley-of-the-kings|وادي الملوك]] و[[articles/which-cairo-museum|أي متاحف القاهرة تزور؟]]، وانظر فيلمنا عن [[films/king-tut|توت عنخ آمون]].`,
   },
   sources: {
   "s1": [

@@ -3,9 +3,9 @@ export default {
   en: {
     title: "Why did the Egyptians stop building pyramids?",
     dek: "No single reason is proven. Royal pyramids end with Ahmose I at Abydos, and kings then hid their tombs in the Valley of the Kings; security, secrecy, geography and religion all probably played a part.",
-    short: ["**Certain:** Ahmose I, reigning 1550 to 1525 BC, built the last known royal pyramid in Egypt, at Abydos [s1].", "**Certain:** kings were then buried in the Valley of the Kings near Thebes, modern Luxor [s1].", "**Likely:** security mattered, because pyramids were inevitably plundered, says Peter Der Manuelian [s1].", "**Unknown:** the exact weight of each reason; it is not entirely clear why they stopped [s1]."],
-    known: ["Ahmose I, reigning 1550 to 1525 BC, built the last known royal pyramid in Egypt, at Abydos [s1].", "kings were then buried in the Valley of the Kings near Thebes, modern Luxor [s1].", "security mattered, because pyramids were inevitably plundered, says Peter Der Manuelian [s1]."],
-    unknown: ["the exact weight of each reason; it is not entirely clear why they stopped [s1]."],
+    short: ["**Certain:** Ahmose I, reigning 1550 to 1525 BC, built the last known royal pyramid in Egypt, at Abydos.", "**Certain:** kings were then buried in the Valley of the Kings near Thebes, modern Luxor.", "**Likely:** security mattered, because pyramids were inevitably plundered, says Peter Der Manuelian.", "**Unknown:** the exact weight of each reason; it is not entirely clear why they stopped."],
+    known: ["Ahmose I, reigning 1550 to 1525 BC, built the last known royal pyramid in Egypt, at Abydos.", "kings were then buried in the Valley of the Kings near Thebes, modern Luxor.", "security mattered, because pyramids were inevitably plundered, says Peter Der Manuelian."],
+    unknown: ["the exact weight of each reason; it is not entirely clear why they stopped."],
     body: `No single reason is proven, and Egyptologists say so openly. What is clear is the sequence: royal pyramids run from Djoser's step pyramid at Saqqara to Ahmose I, who reigned from 1550 to 1525 BC and built the last known royal pyramid in Egypt, at Abydos [s1]. After him, kings were buried instead in the Valley of the Kings near Thebes, modern Luxor [s1]. Four explanations are offered, and they fit together rather than compete.
 
 ## Security: a pyramid advertises its treasure
@@ -26,14 +26,14 @@ The valley has a peak, el-Qurn, that looks like a pyramid, so, as Miroslav Bárt
 - **Likely:** plundering, secrecy, cramped Theban ground and new beliefs combined.
 - **Unknown:** which reason weighed most.
 
-Private people, meanwhile, kept building small pyramids, and Nubia took the form up for centuries [s1]. Visit the successor tombs with our [Valley of the Kings guide](/articles/valley-of-the-kings/), compare [who built the pyramids](/articles/who-built-the-pyramids/), and watch [how they were built](/films/pyramids/).`,
+Private people, meanwhile, kept building small pyramids, and Nubia took the form up for centuries [s1]. Visit the successor tombs with our [[articles/valley-of-the-kings|Valley of the Kings guide]], compare [[articles/who-built-the-pyramids|who built the pyramids]], and watch [[films/pyramids|how they were built]].`,
   },
   ar: {
     title: "لماذا توقف المصريون عن بناء الأهرامات؟",
     dek: "لا سبب واحد مثبت. تنتهي الأهرامات الملكية مع أحمس الأول في أبيدوس، ثم أخفى الملوك قبورهم في وادي الملوك؛ ويرجح أن الأمن والسرية والجغرافيا والدين اشتركت كلها في القرار.",
-    short: ["**المؤكد:** أحمس الأول، الذي حكم من 1550 إلى 1525 قبل الميلاد، بنى آخر هرم ملكي معروف في مصر، في أبيدوس [s1].", "**المؤكد:** دُفن الملوك بعدها في وادي الملوك قرب طيبة، الأقصر اليوم [s1].", "**المرجّح:** الأمن كان مهمًا، لأن الأهرامات كانت تُنهب حتمًا، كما يقول بيتر دير مانويليان [s1].", "**المجهول:** وزن كل سبب بدقة؛ فليس واضحًا تمامًا لماذا توقفوا [s1]."],
-    known: ["أحمس الأول، الذي حكم من 1550 إلى 1525 قبل الميلاد، بنى آخر هرم ملكي معروف في مصر، في أبيدوس [s1].", "دُفن الملوك بعدها في وادي الملوك قرب طيبة، الأقصر اليوم [s1].", "الأمن كان مهمًا، لأن الأهرامات كانت تُنهب حتمًا، كما يقول بيتر دير مانويليان [s1]."],
-    unknown: ["وزن كل سبب بدقة؛ فليس واضحًا تمامًا لماذا توقفوا [s1]."],
+    short: ["**المؤكد:** أحمس الأول، الذي حكم من 1550 إلى 1525 قبل الميلاد، بنى آخر هرم ملكي معروف في مصر، في أبيدوس.", "**المؤكد:** دُفن الملوك بعدها في وادي الملوك قرب طيبة، الأقصر اليوم.", "**المرجّح:** الأمن كان مهمًا، لأن الأهرامات كانت تُنهب حتمًا، كما يقول بيتر دير مانويليان.", "**المجهول:** وزن كل سبب بدقة؛ فليس واضحًا تمامًا لماذا توقفوا."],
+    known: ["أحمس الأول، الذي حكم من 1550 إلى 1525 قبل الميلاد، بنى آخر هرم ملكي معروف في مصر، في أبيدوس.", "دُفن الملوك بعدها في وادي الملوك قرب طيبة، الأقصر اليوم.", "الأمن كان مهمًا، لأن الأهرامات كانت تُنهب حتمًا، كما يقول بيتر دير مانويليان."],
+    unknown: ["وزن كل سبب بدقة؛ فليس واضحًا تمامًا لماذا توقفوا."],
     body: `لا سبب واحد مثبت، وعلماء المصريات يقولون ذلك صراحة. الواضح هو التسلسل: الأهرامات الملكية تبدأ من هرم زوسر المدرج في سقارة وتنتهي عند أحمس الأول، الذي حكم من 1550 إلى 1525 قبل الميلاد وبنى آخر هرم ملكي معروف في مصر، في أبيدوس [s1]. وبعده دُفن الملوك في وادي الملوك قرب طيبة، الأقصر اليوم [s1]. وتُعرض أربعة تفسيرات تتكامل أكثر مما تتنافس.
 
 ## الأمن: الهرم يعلن عن كنزه
@@ -54,7 +54,7 @@ Private people, meanwhile, kept building small pyramids, and Nubia took the form
 - **المرجّح:** اجتمع النهب والسرية وضيق أرض طيبة والمعتقدات الجديدة.
 - **المجهول:** أي سبب كان الأثقل.
 
-أما الأفراد فظلوا يبنون أهرامات صغيرة، وأخذت النوبة الشكل قرونًا [s1]. زر القبور الخليفة مع [دليل وادي الملوك](/ar/articles/valley-of-the-kings/)، وقارن مع [من بنى الأهرامات](/ar/articles/who-built-the-pyramids/)، وشاهد [كيف بُنيت](/ar/films/pyramids/).`,
+أما الأفراد فظلوا يبنون أهرامات صغيرة، وأخذت النوبة الشكل قرونًا [s1]. زر القبور الخليفة مع [[articles/valley-of-the-kings|دليل وادي الملوك]]، وقارن مع [[articles/who-built-the-pyramids|من بنى الأهرامات]]، وشاهد [[films/pyramids|كيف بُنيت]].`,
   },
   sources: {
   "s1": ["press", "Jarus O. (2021). Why did ancient Egyptian pharaohs stop building pyramids?. Live Science.", "https://www.livescience.com/why-ancient-egyptians-stopped-building-pyramids"]

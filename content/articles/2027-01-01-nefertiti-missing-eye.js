@@ -2,10 +2,10 @@ export default {
   slug: 'nefertiti-missing-eye', date: '2027-01-01', topic: 'egypt', cat: ["mysteries", "civilizations"], state: 'debated', pic: 'cleo2',
   en: {
     title: "Why is Nefertiti's bust missing an eye?",
-    dek: "Nobody knows for certain. When the bust was found in 1912, the left eye inlay was already missing, and a search of the debris found no trace of it [s1]. The excavator concluded the eye had never been made, but the Berlin museum itself says that conclusion is critically discussed today and the question remains open [s1].",
-    short: ["**Certain:** the left eye inlay was missing when the bust was found on 6 December 1912, and searching and sifting the debris found no trace of it [s1].", "**Certain:** no traces of binding agent were detected in the left eye socket, and its background is smooth, not recessed for an inlay [s1].", "**Disputed:** whether the eye was never made because the bust was a sculptor's model; the museum calls this an open question [s1].", "**Unknown:** why the left eye was left empty, if it was left empty on purpose."],
-    known: ["the left eye inlay was missing when the bust was found on 6 December 1912, and searching and sifting the debris found no trace of it [s1].", "no traces of binding agent were detected in the left eye socket, and its background is smooth, not recessed for an inlay [s1]."],
-    unknown: ["whether the eye was never made because the bust was a sculptor's model; the museum calls this an open question [s1].", "why the left eye was left empty, if it was left empty on purpose."],
+    dek: "Nobody knows for certain. When the bust was found in 1912, the left eye inlay was already missing, and a search of the debris found no trace of it. The excavator concluded the eye had never been made, but the Berlin museum itself says that conclusion is critically discussed today and the question remains open.",
+    short: ["**Certain:** the left eye inlay was missing when the bust was found on 6 December 1912, and searching and sifting the debris found no trace of it.", "**Certain:** no traces of binding agent were detected in the left eye socket, and its background is smooth, not recessed for an inlay.", "**Disputed:** whether the eye was never made because the bust was a sculptor's model; the museum calls this an open question.", "**Unknown:** why the left eye was left empty, if it was left empty on purpose."],
+    known: ["the left eye inlay was missing when the bust was found on 6 December 1912, and searching and sifting the debris found no trace of it.", "no traces of binding agent were detected in the left eye socket, and its background is smooth, not recessed for an inlay."],
+    unknown: ["whether the eye was never made because the bust was a sculptor's model; the museum calls this an open question.", "why the left eye was left empty, if it was left empty on purpose."],
     body: `Nobody knows for certain. When the bust was found in 1912, the left eye inlay was already missing, and a search of the debris found no trace of it [s1]. The excavator concluded the eye had never been made, but the Berlin museum itself says that conclusion is critically discussed today and the question remains open [s1].
 
 ## What did the excavator find?
@@ -20,14 +20,14 @@ Borchardt argued the bust was a sculptor's model, and the missing eye was one of
 
 
 
-For more queens of Egypt, read [how did Cleopatra die?](/articles/how-did-cleopatra-die/) and [why were Hatshepsut's statues smashed?](/articles/hatshepsut-statues-broken/), choose a museum with [which Cairo museum should you visit?](/articles/which-cairo-museum/), and see our film on [King Tut](/films/king-tut/).`,
+For more queens of Egypt, read [[articles/how-did-cleopatra-die|how did Cleopatra die?]] and [[articles/hatshepsut-statues-broken|why were Hatshepsut's statues smashed?]], choose a museum with [[articles/which-cairo-museum|which Cairo museum should you visit?]], and see our film on [[films/king-tut|King Tut]].`,
   },
   ar: {
     title: "لماذا عين نفرتيتي اليسرى ناقصة؟",
-    dek: "لا أحد يعرف على وجه اليقين. فحين وُجد التمثال سنة 1912 كانت بطانة العين اليسرى مفقودة أصلًا، ولم يجد البحث في الأنقاض لها أثرًا [s1]. وخلص المنقّب إلى أن العين لم تُصنع قط، لكن متحف برلين نفسه يقول إن هذا الاستنتاج موضع نقاش نقدي اليوم وإن المسألة ما تزال مفتوحة [s1].",
-    short: ["**المؤكد:** كانت بطانة العين اليسرى مفقودة حين وُجد التمثال في 6 ديسمبر 1912، ولم يجد البحث في الأنقاض وغربلتها لها أثرًا [s1].", "**المؤكد:** لم تُكتشف آثار لمادة لاصقة في محجر العين اليسرى، وخلفيته ملساء غير مجوّفة لاستقبال بطانة [s1].", "**المختلف عليه:** هل لم تُصنع العين قط لأن التمثال كان نموذج نحّات؛ فالمتحف يعدّ هذا سؤالًا مفتوحًا [s1].", "**المجهول:** لماذا تُركت العين اليسرى فارغة، إن كانت تُركت عمدًا."],
-    known: ["كانت بطانة العين اليسرى مفقودة حين وُجد التمثال في 6 ديسمبر 1912، ولم يجد البحث في الأنقاض وغربلتها لها أثرًا [s1].", "لم تُكتشف آثار لمادة لاصقة في محجر العين اليسرى، وخلفيته ملساء غير مجوّفة لاستقبال بطانة [s1]."],
-    unknown: ["هل لم تُصنع العين قط لأن التمثال كان نموذج نحّات؛ فالمتحف يعدّ هذا سؤالًا مفتوحًا [s1].", "لماذا تُركت العين اليسرى فارغة، إن كانت تُركت عمدًا."],
+    dek: "لا أحد يعرف على وجه اليقين. فحين وُجد التمثال سنة 1912 كانت بطانة العين اليسرى مفقودة أصلًا، ولم يجد البحث في الأنقاض لها أثرًا. وخلص المنقّب إلى أن العين لم تُصنع قط، لكن متحف برلين نفسه يقول إن هذا الاستنتاج موضع نقاش نقدي اليوم وإن المسألة ما تزال مفتوحة.",
+    short: ["**المؤكد:** كانت بطانة العين اليسرى مفقودة حين وُجد التمثال في 6 ديسمبر 1912، ولم يجد البحث في الأنقاض وغربلتها لها أثرًا.", "**المؤكد:** لم تُكتشف آثار لمادة لاصقة في محجر العين اليسرى، وخلفيته ملساء غير مجوّفة لاستقبال بطانة.", "**المختلف عليه:** هل لم تُصنع العين قط لأن التمثال كان نموذج نحّات؛ فالمتحف يعدّ هذا سؤالًا مفتوحًا.", "**المجهول:** لماذا تُركت العين اليسرى فارغة، إن كانت تُركت عمدًا."],
+    known: ["كانت بطانة العين اليسرى مفقودة حين وُجد التمثال في 6 ديسمبر 1912، ولم يجد البحث في الأنقاض وغربلتها لها أثرًا.", "لم تُكتشف آثار لمادة لاصقة في محجر العين اليسرى، وخلفيته ملساء غير مجوّفة لاستقبال بطانة."],
+    unknown: ["هل لم تُصنع العين قط لأن التمثال كان نموذج نحّات؛ فالمتحف يعدّ هذا سؤالًا مفتوحًا.", "لماذا تُركت العين اليسرى فارغة، إن كانت تُركت عمدًا."],
     body: `لا أحد يعرف على وجه اليقين. فحين وُجد التمثال سنة 1912 كانت بطانة العين اليسرى مفقودة أصلًا، ولم يجد البحث في الأنقاض لها أثرًا [s1]. وخلص المنقّب إلى أن العين لم تُصنع قط، لكن متحف برلين نفسه يقول إن هذا الاستنتاج موضع نقاش نقدي اليوم وإن المسألة ما تزال مفتوحة [s1].
 
 ## ماذا وجد المنقّب؟
@@ -42,7 +42,7 @@ For more queens of Egypt, read [how did Cleopatra die?](/articles/how-did-cleopa
 
 
 
-للمزيد عن ملكات مصر، اقرأ [هل ماتت كليوباترا بلدغة أفعى؟](/ar/articles/how-did-cleopatra-die/) و[لماذا كُسرت تماثيل حتشبسوت؟](/ar/articles/hatshepsut-statues-broken/)، واختر متحفًا مع [أي متاحف القاهرة تزور؟](/ar/articles/which-cairo-museum/)، وانظر فيلمنا عن [توت عنخ آمون](/ar/films/king-tut/).`,
+للمزيد عن ملكات مصر، اقرأ [[articles/how-did-cleopatra-die|هل ماتت كليوباترا بلدغة أفعى؟]] و[[articles/hatshepsut-statues-broken|لماذا كُسرت تماثيل حتشبسوت؟]]، واختر متحفًا مع [[articles/which-cairo-museum|أي متاحف القاهرة تزور؟]]، وانظر فيلمنا عن [[films/king-tut|توت عنخ آمون]].`,
   },
   sources: {
   "s1": [

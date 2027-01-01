@@ -3,8 +3,8 @@ export default {
   en: {
     title: "Does Sudan have more pyramids than Egypt?",
     dek: "Yes. Sudan has at least 230 ancient pyramids still standing, some counts reaching 255, against roughly 120 to 140 in Egypt. They are Kushite royal tombs: smaller, steeper and far more numerous than Giza's giants.",
-    short: ["**Certain:** Sudan has at least 230 extant ancient pyramids, some posit up to 255, as of 2025 [s1].", "**Certain:** Egypt's total is between 120 and 140 by the same count [s1].", "**Certain:** Sudan's pyramids were Kushite tombs, with the dead buried beneath rather than within them [s1].", "**Disputed:** the exact totals, because what counts as a surviving pyramid differs between surveys."],
-    known: ["Sudan has at least 230 extant ancient pyramids, some posit up to 255, as of 2025 [s1].", "Egypt's total is between 120 and 140 by the same count [s1].", "Sudan's pyramids were Kushite tombs, with the dead buried beneath rather than within them [s1]."],
+    short: ["**Certain:** Sudan has at least 230 extant ancient pyramids, some posit up to 255, as of 2025.", "**Certain:** Egypt's total is between 120 and 140 by the same count.", "**Certain:** Sudan's pyramids were Kushite tombs, with the dead buried beneath rather than within them.", "**Disputed:** the exact totals, because what counts as a surviving pyramid differs between surveys."],
+    known: ["Sudan has at least 230 extant ancient pyramids, some posit up to 255, as of 2025.", "Egypt's total is between 120 and 140 by the same count.", "Sudan's pyramids were Kushite tombs, with the dead buried beneath rather than within them."],
     unknown: ["the exact totals, because what counts as a surviving pyramid differs between surveys."],
     body: `Yes, Sudan has more pyramids than Egypt, by a wide margin. Guinness World Records counts at least 230 ancient pyramids still standing in Sudan, with some estimates reaching 255, against between 120 and 140 in neighbouring Egypt [s1]. The surprise fades once you see them: these are not rivals to Giza in size, but a different, later tradition that built many small pyramids instead of a few enormous ones.
 
@@ -22,13 +22,13 @@ Kushite pyramids are much smaller than Egypt's grand structures, with steeper si
 - **Certain:** they are smaller, steeper Kushite tombs, with burials beneath [s1].
 - **Disputed:** the precise totals on both sides of the border.
 
-Compare them with [how Egypt's pyramids were built](/films/pyramids/), [why Egypt stopped building them](/articles/why-stop-building-pyramids/), and [who built the Giza pyramids](/articles/who-built-the-pyramids/).`,
+Compare them with [[films/pyramids|how Egypt's pyramids were built]], [[articles/why-stop-building-pyramids|why Egypt stopped building them]], and [[articles/who-built-the-pyramids|who built the Giza pyramids]].`,
   },
   ar: {
     title: "هل في السودان أهرامات أكثر من مصر؟",
     dek: "نعم. في السودان 230 هرمًا قديمًا قائمًا على الأقل، وبعض العدّ يصل إلى 255، مقابل نحو 120 إلى 140 في مصر. إنها قبور ملكية كوشية: أصغر وأشد ميلًا وأكثر عددًا بكثير من عمالقة الجيزة.",
-    short: ["**المؤكد:** في السودان 230 هرمًا قديمًا قائمًا على الأقل، وبعضهم يقول حتى 255، بحسب عدّ 2025 [s1].", "**المؤكد:** مجموع مصر بين 120 و140 بالعدّ نفسه [s1].", "**المؤكد:** أهرامات السودان قبور كوشية، يُدفن الميت تحتها لا داخلها [s1].", "**المختلف عليه:** الأعداد الدقيقة، لأن ما يُعد هرمًا باقيًا يختلف بين المسوح."],
-    known: ["في السودان 230 هرمًا قديمًا قائمًا على الأقل، وبعضهم يقول حتى 255، بحسب عدّ 2025 [s1].", "مجموع مصر بين 120 و140 بالعدّ نفسه [s1].", "أهرامات السودان قبور كوشية، يُدفن الميت تحتها لا داخلها [s1]."],
+    short: ["**المؤكد:** في السودان 230 هرمًا قديمًا قائمًا على الأقل، وبعضهم يقول حتى 255، بحسب عدّ 2025.", "**المؤكد:** مجموع مصر بين 120 و140 بالعدّ نفسه.", "**المؤكد:** أهرامات السودان قبور كوشية، يُدفن الميت تحتها لا داخلها.", "**المختلف عليه:** الأعداد الدقيقة، لأن ما يُعد هرمًا باقيًا يختلف بين المسوح."],
+    known: ["في السودان 230 هرمًا قديمًا قائمًا على الأقل، وبعضهم يقول حتى 255، بحسب عدّ 2025.", "مجموع مصر بين 120 و140 بالعدّ نفسه.", "أهرامات السودان قبور كوشية، يُدفن الميت تحتها لا داخلها."],
     unknown: ["الأعداد الدقيقة، لأن ما يُعد هرمًا باقيًا يختلف بين المسوح."],
     body: `نعم، في السودان أهرامات أكثر من مصر، وبفارق واسع. تعدّ موسوعة غينيس 230 هرمًا قديمًا قائمًا على الأقل في السودان، وبعض التقديرات تصل إلى 255، مقابل ما بين 120 و140 في مصر المجاورة [s1]. وتزول الدهشة حين تراها: ليست منافسة للجيزة في الحجم، بل تقليد آخر لاحق بنى أهرامات صغيرة كثيرة بدل قليلة هائلة.
 
@@ -48,7 +48,7 @@ Compare them with [how Egypt's pyramids were built](/films/pyramids/), [why Egyp
 
 العدد إذن لا يعني أن أهرامات السودان أضخم أو أقدم، بل يعني أن تقليد الدفن تحت هرم صغير استمر هناك أجيالًا طويلة، في جبانات متعاقبة، بينما توقفت مصر الملكية عنه مبكرًا نسبيًا وانتقل ملوكها إلى قبور مخفية في الصخر. ولهذا يختلف السؤالان: مصر تتقدم بالحجم والشهرة، والسودان يتقدم بالعدد الباقي.
 
-قارنها مع [كيف بُنيت أهرامات مصر](/ar/films/pyramids/)، و[لماذا توقفت مصر عن بنائها](/ar/articles/why-stop-building-pyramids/)، و[من بنى أهرامات الجيزة](/ar/articles/who-built-the-pyramids/).`,
+قارنها مع [[films/pyramids|كيف بُنيت أهرامات مصر]]، و[[articles/why-stop-building-pyramids|لماذا توقفت مصر عن بنائها]]، و[[articles/who-built-the-pyramids|من بنى أهرامات الجيزة]].`,
   },
   sources: {
   "s1": ["agency", "Guinness World Records (2025). Most ancient pyramids (country). Guinness World Records.", "https://www.guinnessworldrecords.com/world-records/779653-most-ancient-pyramids-country"],

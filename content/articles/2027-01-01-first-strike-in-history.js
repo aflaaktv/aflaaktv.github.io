@@ -2,15 +2,15 @@ export default {
   slug: 'first-strike-in-history', date: '2027-01-01', topic: 'egypt', cat: ["civilizations", "discoveries"], state: 'strong', pic: 'papyrus',
   en: {
     title: "When was the first recorded strike in history?",
-    dek: "In year 29 of Ramesses III, when the royal tomb workers of Deir el-Medina downed tools because their grain rations had not been paid, and marched shouting 'We are hungry!' [s1]. The Turin Strike Papyrus, written by the scribe Amunnakht, records the walkouts day by day [s1].",
-    short: ["**Certain:** the papyrus dates the walkout to year 29 of Ramesses III, whose reign the museum gives as 1187–1157 BC [s1].", "**Certain:** the workers struck over unpaid grain rations, sat in royal funerary temples, and demanded to complain to the pharaoh himself [s1].", "**Likely:** this is the earliest strike we have a written record of, which is not the same as the first strike that ever happened.", "**Unknown:** how the dispute finally ended; the papyrus reports payments and renewed strikes, not a settlement [s1]."],
-    known: ["the papyrus dates the walkout to year 29 of Ramesses III, whose reign the museum gives as 1187–1157 BC [s1].", "the workers struck over unpaid grain rations, sat in royal funerary temples, and demanded to complain to the pharaoh himself [s1]."],
-    unknown: ["how the dispute finally ended; the papyrus reports payments and renewed strikes, not a settlement [s1]."],
+    dek: "In year 29 of Ramesses III, when the royal tomb workers of Deir el-Medina downed tools because their grain rations had not been paid, and marched shouting 'We are hungry!'. The Turin Strike Papyrus, written by the scribe Amunnakht, records the walkouts day by day.",
+    short: ["**Certain:** the papyrus dates the walkout to year 29 of Ramesses III, whose reign the museum gives as 1187–1157 BC.", "**Certain:** the workers struck over unpaid grain rations, sat in royal funerary temples, and demanded to complain to the pharaoh himself.", "**Likely:** this is the earliest strike we have a written record of, which is not the same as the first strike that ever happened.", "**Unknown:** how the dispute finally ended; the papyrus reports payments and renewed strikes, not a settlement."],
+    known: ["the papyrus dates the walkout to year 29 of Ramesses III, whose reign the museum gives as 1187–1157 BC.", "the workers struck over unpaid grain rations, sat in royal funerary temples, and demanded to complain to the pharaoh himself."],
+    unknown: ["how the dispute finally ended; the papyrus reports payments and renewed strikes, not a settlement."],
     body: `In year 29 of Ramesses III, when the royal tomb workers of Deir el-Medina downed tools because their grain rations had not been paid, and marched shouting 'We are hungry!' [s1]. The Turin Strike Papyrus, written by Amunnakht, scribe of the tomb, records the walkouts as they happened [s1].
 
 ## Who were the strikers?
 
-Deir el-Medina was a village built around 1500 BC in a small valley at the desert's edge, not far from [the Valley of the Kings](/articles/valley-of-the-kings/) and the Valley of the Queens in western Thebes [s1]. Its workers and their families formed a special workforce, supervised directly by the vizier, with one crucial assignment: building and decorating the royal tombs [s1].
+Deir el-Medina was a village built around 1500 BC in a small valley at the desert's edge, not far from [[articles/valley-of-the-kings|the Valley of the Kings]] and the Valley of the Queens in western Thebes [s1]. Its workers and their families formed a special workforce, supervised directly by the vizier, with one crucial assignment: building and decorating the royal tombs [s1].
 
 ## What does the papyrus say?
 
@@ -22,21 +22,21 @@ The authorities paid the grain due, but days later the men struck again, taking 
 
 ## Why call it the first?
 
-Because it is the earliest strike described in a surviving written record, with dates, demands and the workers' own words. The contrast with the pyramid age is sharp: there, labour was a duty owed to the state, as we explain in [who built the pyramids: slaves or workers?](/articles/who-built-the-pyramids/). Here, paid specialists could refuse work until they were fed.
+Because it is the earliest strike described in a surviving written record, with dates, demands and the workers' own words. The contrast with the pyramid age is sharp: there, labour was a duty owed to the state, as we explain in [[articles/who-built-the-pyramids|who built the pyramids: slaves or workers?]]. Here, paid specialists could refuse work until they were fed.
 
-For the tombs these men built and decorated, read [the Valley of the Kings](/articles/valley-of-the-kings/) and [photos in Egyptian tombs](/articles/photos-in-egyptian-tombs/), and see our film on [King Tut](/films/king-tut/).`,
+For the tombs these men built and decorated, read [[articles/valley-of-the-kings|the Valley of the Kings]] and [[articles/photos-in-egyptian-tombs|photos in Egyptian tombs]], and see our film on [[films/king-tut|King Tut]].`,
   },
   ar: {
     title: "متى حدث أول إضراب عمال مسجل في التاريخ؟",
-    dek: "في السنة 29 من حكم رمسيس الثالث، حين ترك عمال المقابر الملكية في دير المدينة العمل لأن حصصهم من الحبوب لم تُدفع، وساروا يهتفون «نحن جياع!» [s1]. وبردية الإضراب في تورينو، التي كتبها الكاتب أمننخت، تسجل التوقفات يومًا بيوم [s1].",
-    short: ["**المؤكد:** تؤرخ البردية التوقف بالسنة 29 من رمسيس الثالث، الذي يذكر المتحف أن حكمه كان 1187–1157 ق.م [s1].", "**المؤكد:** أضرب العمال بسبب حصص حبوب لم تُدفع، وجلسوا في معابد ملكية جنائزية، وطالبوا بالشكوى إلى الفرعون نفسه [s1].", "**المرجّح:** هذا أقدم إضراب وصلنا عنه سجل مكتوب، وهو غير أول إضراب حدث في التاريخ.", "**المجهول:** كيف انتهى النزاع أخيرًا؛ فالبردية تذكر دفعات وإضرابات متجددة، لا تسوية [s1]."],
-    known: ["تؤرخ البردية التوقف بالسنة 29 من رمسيس الثالث، الذي يذكر المتحف أن حكمه كان 1187–1157 ق.م [s1].", "أضرب العمال بسبب حصص حبوب لم تُدفع، وجلسوا في معابد ملكية جنائزية، وطالبوا بالشكوى إلى الفرعون نفسه [s1]."],
-    unknown: ["كيف انتهى النزاع أخيرًا؛ فالبردية تذكر دفعات وإضرابات متجددة، لا تسوية [s1]."],
+    dek: "في السنة 29 من حكم رمسيس الثالث، حين ترك عمال المقابر الملكية في دير المدينة العمل لأن حصصهم من الحبوب لم تُدفع، وساروا يهتفون «نحن جياع!». وبردية الإضراب في تورينو، التي كتبها الكاتب أمننخت، تسجل التوقفات يومًا بيوم.",
+    short: ["**المؤكد:** تؤرخ البردية التوقف بالسنة 29 من رمسيس الثالث، الذي يذكر المتحف أن حكمه كان 1187–1157 ق.م.", "**المؤكد:** أضرب العمال بسبب حصص حبوب لم تُدفع، وجلسوا في معابد ملكية جنائزية، وطالبوا بالشكوى إلى الفرعون نفسه.", "**المرجّح:** هذا أقدم إضراب وصلنا عنه سجل مكتوب، وهو غير أول إضراب حدث في التاريخ.", "**المجهول:** كيف انتهى النزاع أخيرًا؛ فالبردية تذكر دفعات وإضرابات متجددة، لا تسوية."],
+    known: ["تؤرخ البردية التوقف بالسنة 29 من رمسيس الثالث، الذي يذكر المتحف أن حكمه كان 1187–1157 ق.م.", "أضرب العمال بسبب حصص حبوب لم تُدفع، وجلسوا في معابد ملكية جنائزية، وطالبوا بالشكوى إلى الفرعون نفسه."],
+    unknown: ["كيف انتهى النزاع أخيرًا؛ فالبردية تذكر دفعات وإضرابات متجددة، لا تسوية."],
     body: `في السنة 29 من حكم رمسيس الثالث، حين ترك عمال المقابر الملكية في دير المدينة العمل لأن حصصهم من الحبوب لم تُدفع، وساروا يهتفون «نحن جياع!» [s1]. وبردية الإضراب في تورينو، التي كتبها أمننخت كاتب المقبرة، تسجل التوقفات كما حدثت [s1].
 
 ## من كان المضربون؟
 
-كانت دير المدينة قرية بُنيت نحو سنة 1500 ق.م في وادٍ صغير على حافة الصحراء، غير بعيدة عن [وادي الملوك](/ar/articles/valley-of-the-kings/) ووادي الملكات في طيبة الغربية [s1]. وكان عمالها وأسرهم قوة عمل خاصة، يشرف عليها الوزير مباشرة، ومهمتها الحاسمة واحدة: بناء المقابر الملكية وتزيينها [s1].
+كانت دير المدينة قرية بُنيت نحو سنة 1500 ق.م في وادٍ صغير على حافة الصحراء، غير بعيدة عن [[articles/valley-of-the-kings|وادي الملوك]] ووادي الملكات في طيبة الغربية [s1]. وكان عمالها وأسرهم قوة عمل خاصة، يشرف عليها الوزير مباشرة، ومهمتها الحاسمة واحدة: بناء المقابر الملكية وتزيينها [s1].
 
 ## ماذا تقول البردية؟
 
@@ -48,9 +48,9 @@ For the tombs these men built and decorated, read [the Valley of the Kings](/art
 
 ## لماذا نسميه الأول؟
 
-لأنه أقدم إضراب يصفه سجل مكتوب باقٍ، بتواريخ ومطالب وكلمات العمال أنفسهم. والفرق عن عصر الأهرامات حاد: هناك كان العمل واجبًا للدولة، كما نشرح في [من بنى الأهرامات: عبيد أم عمال؟](/ar/articles/who-built-the-pyramids/). وهنا استطاع متخصصون مأجورون رفض العمل حتى يُطعموا.
+لأنه أقدم إضراب يصفه سجل مكتوب باقٍ، بتواريخ ومطالب وكلمات العمال أنفسهم. والفرق عن عصر الأهرامات حاد: هناك كان العمل واجبًا للدولة، كما نشرح في [[articles/who-built-the-pyramids|من بنى الأهرامات: عبيد أم عمال؟]]. وهنا استطاع متخصصون مأجورون رفض العمل حتى يُطعموا.
 
-للقبور التي بناها هؤلاء الرجال وزيّنوها، اقرأ [وادي الملوك](/ar/articles/valley-of-the-kings/) و[التصوير في مقابر مصر](/ar/articles/photos-in-egyptian-tombs/)، وانظر فيلمنا عن [توت عنخ آمون](/ar/films/king-tut/).`,
+للقبور التي بناها هؤلاء الرجال وزيّنوها، اقرأ [[articles/valley-of-the-kings|وادي الملوك]] و[[articles/photos-in-egyptian-tombs|التصوير في مقابر مصر]]، وانظر فيلمنا عن [[films/king-tut|توت عنخ آمون]].`,
   },
   sources: {
   "s1": [

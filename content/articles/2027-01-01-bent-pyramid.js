@@ -3,8 +3,8 @@ export default {
   en: {
     title: "Why is the Bent Pyramid bent, and can you go inside?",
     dek: "Its slope changes halfway up, from 54 degrees to 43, most likely because the builders changed the design during construction. And yes, you can go inside: it reopened to visitors in 2019 through a 79-metre tunnel.",
-    short: ["**Certain:** the Bent Pyramid at Dahshur rises at 54 degrees, then continues at 43 degrees above 47 metres [s1].", "**Likely:** the angle was reduced during building, whether from instability, collapse elsewhere, or ramp geometry [s1].", "**Certain:** it opened to tourists in July 2019, for the first time since 1965, via a 79-metre tunnel [s1][s2].", "**Unknown:** the builders' exact reason; no text from Sneferu's court explains the change."],
-    known: ["the Bent Pyramid at Dahshur rises at 54 degrees, then continues at 43 degrees above 47 metres [s1].", "the angle was reduced during building, whether from instability, collapse elsewhere, or ramp geometry [s1].", "it opened to tourists in July 2019, for the first time since 1965, via a 79-metre tunnel [s1][s2]."],
+    short: ["**Certain:** the Bent Pyramid at Dahshur rises at 54 degrees, then continues at 43 degrees above 47 metres.", "**Likely:** the angle was reduced during building, whether from instability, collapse elsewhere, or ramp geometry.", "**Certain:** it opened to tourists in July 2019, for the first time since 1965, via a 79-metre tunnel.", "**Unknown:** the builders' exact reason; no text from Sneferu's court explains the change."],
+    known: ["the Bent Pyramid at Dahshur rises at 54 degrees, then continues at 43 degrees above 47 metres.", "the angle was reduced during building, whether from instability, collapse elsewhere, or ramp geometry.", "it opened to tourists in July 2019, for the first time since 1965, via a 79-metre tunnel."],
     unknown: ["the builders' exact reason; no text from Sneferu's court explains the change."],
     body: `The Bent Pyramid is bent because its builders changed the slope halfway up, most likely in response to problems during construction, and yes, you can go inside. It stands at Dahshur, about 40 kilometres south of Cairo, and was built for King Sneferu around 2600 BC as the second of his three pyramids [s1].
 
@@ -26,13 +26,13 @@ Yes. In July 2019 Egypt opened the Bent Pyramid to tourism for the first time si
 - **Likely:** a mid-build design change, not an accident of later damage.
 - **Unknown:** which problem forced the builders' hand.
 
-Combine Dahshur with our [Saqqara guide](/articles/saqqara-guide/), compare the [white casing of Giza](/articles/pyramid-casing-stones/), and watch [how the pyramids were built](/films/pyramids/).`,
+Combine Dahshur with our [[articles/saqqara-guide|Saqqara guide]], compare the [[articles/pyramid-casing-stones|white casing of Giza]], and watch [[films/pyramids|how the pyramids were built]].`,
   },
   ar: {
     title: "لماذا الهرم المنحني منحنٍ، وهل تدخله؟",
     dek: "ميله يتغير في منتصف الارتفاع، من 54 درجة إلى 43، والأرجح أن البناة غيّروا التصميم أثناء البناء. ونعم، تستطيع دخوله: أعيد فتحه للزوار عام 2019 عبر نفق طوله 79 مترًا.",
-    short: ["**المؤكد:** الهرم المنحني في دهشور يرتفع بميل 54 درجة، ثم يكمل بميل 43 درجة فوق ارتفاع 47 مترًا [s1].", "**المرجّح:** خُفف الميل أثناء البناء، لعدم استقرار أو انهيار في مكان آخر أو هندسة المنحدرات [s1].", "**المؤكد:** فُتح للسياح في يوليو 2019، أول مرة منذ 1965، عبر نفق طوله 79 مترًا [s1][s2].", "**المجهول:** سبب البناة بعينه؛ لا نص من بلاط سنفرو يشرح التغيير."],
-    known: ["الهرم المنحني في دهشور يرتفع بميل 54 درجة، ثم يكمل بميل 43 درجة فوق ارتفاع 47 مترًا [s1].", "خُفف الميل أثناء البناء، لعدم استقرار أو انهيار في مكان آخر أو هندسة المنحدرات [s1].", "فُتح للسياح في يوليو 2019، أول مرة منذ 1965، عبر نفق طوله 79 مترًا [s1][s2]."],
+    short: ["**المؤكد:** الهرم المنحني في دهشور يرتفع بميل 54 درجة، ثم يكمل بميل 43 درجة فوق ارتفاع 47 مترًا.", "**المرجّح:** خُفف الميل أثناء البناء، لعدم استقرار أو انهيار في مكان آخر أو هندسة المنحدرات.", "**المؤكد:** فُتح للسياح في يوليو 2019، أول مرة منذ 1965، عبر نفق طوله 79 مترًا.", "**المجهول:** سبب البناة بعينه؛ لا نص من بلاط سنفرو يشرح التغيير."],
+    known: ["الهرم المنحني في دهشور يرتفع بميل 54 درجة، ثم يكمل بميل 43 درجة فوق ارتفاع 47 مترًا.", "خُفف الميل أثناء البناء، لعدم استقرار أو انهيار في مكان آخر أو هندسة المنحدرات.", "فُتح للسياح في يوليو 2019، أول مرة منذ 1965، عبر نفق طوله 79 مترًا."],
     unknown: ["سبب البناة بعينه؛ لا نص من بلاط سنفرو يشرح التغيير."],
     body: `الهرم المنحني منحنٍ لأن بناته غيّروا ميله في منتصف الارتفاع، والأرجح استجابة لمشكلات أثناء البناء، ونعم تستطيع دخوله. يقف في دهشور، على بعد نحو 40 كيلومترًا جنوب القاهرة، وبُني للملك سنفرو نحو عام 2600 قبل الميلاد ثاني أهراماته الثلاثة [s1].
 
@@ -54,7 +54,7 @@ Combine Dahshur with our [Saqqara guide](/articles/saqqara-guide/), compare the 
 - **المرجّح:** تغيير تصميم أثناء البناء، لا ضرر لاحق.
 - **المجهول:** أي مشكلة أجبرت البناة.
 
-اجمع دهشور مع [دليل سقارة](/ar/articles/saqqara-guide/)، وقارن [كسوة الجيزة البيضاء](/ar/articles/pyramid-casing-stones/)، وشاهد [كيف بُنيت الأهرامات](/ar/films/pyramids/).`,
+اجمع دهشور مع [[articles/saqqara-guide|دليل سقارة]]، وقارن [[articles/pyramid-casing-stones|كسوة الجيزة البيضاء]]، وشاهد [[films/pyramids|كيف بُنيت الأهرامات]].`,
   },
   sources: {
   "s1": ["press", "Bent Pyramid contributors (2026). Bent Pyramid. Wikipedia.", "https://en.wikipedia.org/wiki/Bent_Pyramid"],

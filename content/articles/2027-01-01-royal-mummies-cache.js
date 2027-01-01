@@ -2,17 +2,17 @@ export default {
   slug: 'royal-mummies-cache', date: '2027-01-01', topic: 'egypt', cat: ["civilizations", "discoveries"], state: 'strong', pic: 'valley',
   en: {
     title: "Why were more than 50 royal mummies hidden in one tomb?",
-    dek: "Priests moved them there to protect them. Their original tombs had been disturbed or looted, so the bodies were rewrapped and gathered, over repeated moves, into one hidden tomb at Deir el-Bahari, where they were found in 1881 [s1].",
-    short: ["**Certain:** more than 50 mummies and nearly 6,000 funerary objects were cleared from the tomb in 1881 [s1].", "**Likely:** priests moved the bodies repeatedly to protect them after their original burials were disturbed or looted [s1].", "**Disputed:** whose tomb it was first cut for: Pinedjem II, or earlier for Amenhotep I [s1].", "**Unknown:** whether removing jewellery from the bodies was state-sanctioned looting by the priests who rewrapped them [s1]."],
-    known: ["more than 50 mummies and nearly 6,000 funerary objects were cleared from the tomb in 1881 [s1].", "priests moved the bodies repeatedly to protect them after their original burials were disturbed or looted [s1].", "whose tomb it was first cut for: Pinedjem II, or earlier for Amenhotep I [s1]."],
-    unknown: ["whether removing jewellery from the bodies was state-sanctioned looting by the priests who rewrapped them [s1]."],
+    dek: "Priests moved them there to protect them. Their original tombs had been disturbed or looted, so the bodies were rewrapped and gathered, over repeated moves, into one hidden tomb at Deir el-Bahari, where they were found in 1881.",
+    short: ["**Certain:** more than 50 mummies and nearly 6,000 funerary objects were cleared from the tomb in 1881.", "**Likely:** priests moved the bodies repeatedly to protect them after their original burials were disturbed or looted.", "**Disputed:** whose tomb it was first cut for: Pinedjem II, or earlier for Amenhotep I.", "**Unknown:** whether removing jewellery from the bodies was state-sanctioned looting by the priests who rewrapped them."],
+    known: ["more than 50 mummies and nearly 6,000 funerary objects were cleared from the tomb in 1881.", "priests moved the bodies repeatedly to protect them after their original burials were disturbed or looted.", "whose tomb it was first cut for: Pinedjem II, or earlier for Amenhotep I."],
+    unknown: ["whether removing jewellery from the bodies was state-sanctioned looting by the priests who rewrapped them."],
     body: `Priests moved them there to protect them. Their original tombs had been disturbed or looted, so the bodies were rewrapped and gathered, over repeated moves, into one hidden tomb at Deir el-Bahari, where they were found in 1881 [s1].
 
 ## Who was inside?
 
 The cache held royal mummies of the Seventeenth and Eighteenth Dynasties, among them Seqenenra Tao, Ahmose I, Ahmose-Nefertari, Amenhotep I, Thutmose I, II and III, Sety I, and Ramesses II and III [s1]. It also held Pinedjem II, a Twenty-first Dynasty High Priest of Amun [s1].
 
-These kings had first been buried in their own tombs, many of them in [the Valley of the Kings](/articles/valley-of-the-kings/). Later research showed those burials had been disturbed or looted in the late Ramesside Period, so the mummies were moved again and again for their protection before ending in this tomb, known as TT320 [s1] [s2].
+These kings had first been buried in their own tombs, many of them in [[articles/valley-of-the-kings|the Valley of the Kings]]. Later research showed those burials had been disturbed or looted in the late Ramesside Period, so the mummies were moved again and again for their protection before ending in this tomb, known as TT320 [s1] [s2].
 
 ## What state were they in?
 
@@ -24,21 +24,21 @@ The story begins with a goat: Ahmed Abd el-Rassul, searching for a stray animal 
 
 ## Where are they now?
 
-In 2021 the royal mummies were carried in the Pharaohs' Golden Parade to the National Museum of Egyptian Civilization in Fustat, where a hall was prepared to display each mummy beside its coffin [s3]. To choose between Cairo's museums on a visit, read [which Cairo museum should you visit?](/articles/which-cairo-museum/), and for the tombs many of these kings first lay in, see [the Valley of the Kings](/articles/valley-of-the-kings/) and our film on [King Tut](/films/king-tut/).`,
+In 2021 the royal mummies were carried in the Pharaohs' Golden Parade to the National Museum of Egyptian Civilization in Fustat, where a hall was prepared to display each mummy beside its coffin [s3]. To choose between Cairo's museums on a visit, read [[articles/which-cairo-museum|which Cairo museum should you visit?]], and for the tombs many of these kings first lay in, see [[articles/valley-of-the-kings|the Valley of the Kings]] and our film on [[films/king-tut|King Tut]].`,
   },
   ar: {
     title: "لماذا خُبئت أكثر من خمسين مومياء ملكية في قبر واحد؟",
-    dek: "نقلها الكهنة إلى هناك لحمايتها. فقد عُبث بقبورها الأصلية أو نُهبت، فأُعيد لفّ الأجساد وجُمعت، بعد نقلات متكررة، في قبر مخفي واحد بالدير البحري، حيث وُجدت سنة 1881 [s1].",
-    short: ["**المؤكد:** أُخرجت من القبر سنة 1881 أكثر من 50 مومياء ونحو 6,000 قطعة جنائزية [s1].", "**المرجّح:** نقل الكهنة الأجساد مرارًا لحمايتها بعدما عُبث بدفناتها الأصلية أو نُهبت [s1].", "**المختلف عليه:** لمن قُطع القبر أولًا: لباينجم الثاني، أم قبل ذلك لأمنحتب الأول [s1].", "**المجهول:** هل كان نزع الحلي من الأجساد نهبًا أجازته الدولة ونفّذه الكهنة الذين أعادوا لفّها [s1]."],
-    known: ["أُخرجت من القبر سنة 1881 أكثر من 50 مومياء ونحو 6,000 قطعة جنائزية [s1].", "نقل الكهنة الأجساد مرارًا لحمايتها بعدما عُبث بدفناتها الأصلية أو نُهبت [s1].", "لمن قُطع القبر أولًا: لباينجم الثاني، أم قبل ذلك لأمنحتب الأول [s1]."],
-    unknown: ["هل كان نزع الحلي من الأجساد نهبًا أجازته الدولة ونفّذه الكهنة الذين أعادوا لفّها [s1]."],
+    dek: "نقلها الكهنة إلى هناك لحمايتها. فقد عُبث بقبورها الأصلية أو نُهبت، فأُعيد لفّ الأجساد وجُمعت، بعد نقلات متكررة، في قبر مخفي واحد بالدير البحري، حيث وُجدت سنة 1881.",
+    short: ["**المؤكد:** أُخرجت من القبر سنة 1881 أكثر من 50 مومياء ونحو 6,000 قطعة جنائزية.", "**المرجّح:** نقل الكهنة الأجساد مرارًا لحمايتها بعدما عُبث بدفناتها الأصلية أو نُهبت.", "**المختلف عليه:** لمن قُطع القبر أولًا: لباينجم الثاني، أم قبل ذلك لأمنحتب الأول.", "**المجهول:** هل كان نزع الحلي من الأجساد نهبًا أجازته الدولة ونفّذه الكهنة الذين أعادوا لفّها."],
+    known: ["أُخرجت من القبر سنة 1881 أكثر من 50 مومياء ونحو 6,000 قطعة جنائزية.", "نقل الكهنة الأجساد مرارًا لحمايتها بعدما عُبث بدفناتها الأصلية أو نُهبت.", "لمن قُطع القبر أولًا: لباينجم الثاني، أم قبل ذلك لأمنحتب الأول."],
+    unknown: ["هل كان نزع الحلي من الأجساد نهبًا أجازته الدولة ونفّذه الكهنة الذين أعادوا لفّها."],
     body: `نقلها الكهنة إلى هناك لحمايتها. فقد عُبث بقبورها الأصلية أو نُهبت، فأُعيد لفّ الأجساد وجُمعت، بعد نقلات متكررة، في قبر مخفي واحد بالدير البحري، حيث وُجدت سنة 1881 [s1].
 
 ## من كان في الداخل؟
 
 ضمّت الخبيئة مومياوات ملكية من الأسرتين السابعة عشرة والثامنة عشرة، منهم سقنن رع تاو وأحمس الأول وأحمس نفرتاري وأمنحتب الأول وتحتمس الأول والثاني والثالث وسيتي الأول ورمسيس الثاني والثالث [s1]. وفيها أيضًا باينجم الثاني، كبير كهنة آمون في الأسرة الحادية والعشرين [s1].
 
-كان هؤلاء الملوك قد دُفنوا أولًا في قبورهم، وكثير منها في [وادي الملوك](/ar/articles/valley-of-the-kings/). وأظهرت أبحاث لاحقة أن تلك الدفنات عُبث بها أو نُهبت في أواخر عصر الرعامسة، فنُقلت المومياوات مرارًا لحمايتها قبل أن تنتهي في هذا القبر المعروف باسم TT320 [s1] [s2].
+كان هؤلاء الملوك قد دُفنوا أولًا في قبورهم، وكثير منها في [[articles/valley-of-the-kings|وادي الملوك]]. وأظهرت أبحاث لاحقة أن تلك الدفنات عُبث بها أو نُهبت في أواخر عصر الرعامسة، فنُقلت المومياوات مرارًا لحمايتها قبل أن تنتهي في هذا القبر المعروف باسم TT320 [s1] [s2].
 
 ## في أي حال وُجدت؟
 
@@ -50,7 +50,7 @@ In 2021 the royal mummies were carried in the Pharaohs' Golden Parade to the Nat
 
 ## أين هي الآن؟
 
-في سنة 2021 حُملت المومياوات الملكية في موكب المومياوات الملكية إلى المتحف القومي للحضارة المصرية بالفسطاط، حيث أُعدّت قاعة لعرض كل مومياء بجوار تابوتها [s3]. وللاختيار بين متاحف القاهرة في زيارتك، اقرأ [أي متاحف القاهرة تزور؟](/ar/articles/which-cairo-museum/)، وللقبور التي رقد فيها كثير من هؤلاء الملوك أولًا، انظر [وادي الملوك](/ar/articles/valley-of-the-kings/) وفيلمنا عن [توت عنخ آمون](/ar/films/king-tut/).`,
+في سنة 2021 حُملت المومياوات الملكية في موكب المومياوات الملكية إلى المتحف القومي للحضارة المصرية بالفسطاط، حيث أُعدّت قاعة لعرض كل مومياء بجوار تابوتها [s3]. وللاختيار بين متاحف القاهرة في زيارتك، اقرأ [[articles/which-cairo-museum|أي متاحف القاهرة تزور؟]]، وللقبور التي رقد فيها كثير من هؤلاء الملوك أولًا، انظر [[articles/valley-of-the-kings|وادي الملوك]] وفيلمنا عن [[films/king-tut|توت عنخ آمون]].`,
   },
   sources: {
   "s1": [

@@ -3,14 +3,14 @@ export default {
   en: {
     title: "What happened to the white casing of the pyramids?",
     dek: "Most of it was taken away and reused as building stone. The pyramids were once covered in polished white limestone; by the 19th century most of that smooth skin had been removed, leaving the stepped core you see today.",
-    short: ["**Certain:** the Great Pyramid was covered in fine white limestone from Tura, polished until it shone [s1].", "**Certain:** by the 19th century most casing stones had been removed and used for other building work [s1].", "**Certain:** some casing still survives at the foot of the Great Pyramid, and one block is displayed in Edinburgh [s1].", "**Unknown:** exactly where most individual blocks ended up; they were reused, not catalogued."],
-    known: ["the Great Pyramid was covered in fine white limestone from Tura, polished until it shone [s1].", "by the 19th century most casing stones had been removed and used for other building work [s1].", "some casing still survives at the foot of the Great Pyramid, and one block is displayed in Edinburgh [s1]."],
+    short: ["**Certain:** the Great Pyramid was covered in fine white limestone from Tura, polished until it shone.", "**Certain:** by the 19th century most casing stones had been removed and used for other building work.", "**Certain:** some casing still survives at the foot of the Great Pyramid, and one block is displayed in Edinburgh.", "**Unknown:** exactly where most individual blocks ended up; they were reused, not catalogued."],
+    known: ["the Great Pyramid was covered in fine white limestone from Tura, polished until it shone.", "by the 19th century most casing stones had been removed and used for other building work.", "some casing still survives at the foot of the Great Pyramid, and one block is displayed in Edinburgh."],
     unknown: ["exactly where most individual blocks ended up; they were reused, not catalogued."],
     body: `Most of the white casing was taken away and reused as building stone. The pyramids did not weather into steps: people stripped their smooth outer skin, and by the 19th century most of it was gone [s1].
 
 ## What did the casing look like?
 
-The Great Pyramid of Khufu, built around 2500 BC [s1], was covered in an outer layer of fine white limestone. It made the sides completely smooth and was polished until it shone, so the pyramid would have gleamed in the sun [s1]. The casing blocks came from quarries at Tura, 15 kilometres upriver from Giza [s1]. What you climb your eyes over today is the rougher core underneath, not the finished surface. For the building itself, see [how the pyramids were really built](/films/pyramids/).
+The Great Pyramid of Khufu, built around 2500 BC [s1], was covered in an outer layer of fine white limestone. It made the sides completely smooth and was polished until it shone, so the pyramid would have gleamed in the sun [s1]. The casing blocks came from quarries at Tura, 15 kilometres upriver from Giza [s1]. What you climb your eyes over today is the rougher core underneath, not the finished surface. For the building itself, see [[films/pyramids|how the pyramids were really built]].
 
 ## Where did the stones go?
 
@@ -26,19 +26,19 @@ Some casing stones can still be seen at the foot of the Great Pyramid [s1], and 
 - **Likely:** much of it went into medieval and later building in Cairo [s3].
 - **Unknown:** the fate of most individual blocks.
 
-Plan a visit with our [guide to the Giza pyramids](/articles/giza-guide/), read [who built the pyramids](/articles/who-built-the-pyramids/), and check [whether you may climb them](/articles/climb-the-pyramids/) before you go.`,
+Plan a visit with our [[articles/giza-guide|guide to the Giza pyramids]], read [[articles/who-built-the-pyramids|who built the pyramids]], and check [[articles/climb-the-pyramids|whether you may climb them]] before you go.`,
   },
   ar: {
     title: "أين ذهبت الكسوة البيضاء للأهرامات؟",
     dek: "أُخذ معظمها وأُعيد استعماله حجر بناء. كانت الأهرامات مكسوة بحجر جيري أبيض مصقول، وبحلول القرن التاسع عشر كان معظم هذه القشرة الملساء قد نُزع، فبقي القلب المتدرج الذي تراه اليوم.",
-    short: ["**المؤكد:** كان الهرم الأكبر مكسوًا بحجر جيري أبيض ناعم من طرة، مصقول حتى يلمع [s1].", "**المؤكد:** بحلول القرن التاسع عشر كان معظم حجارة الكسوة قد نُزع واستُعمل في أعمال بناء أخرى [s1].", "**المؤكد:** ما زالت حجارة كسوة باقية عند قاعدة الهرم الأكبر، وكتلة واحدة معروضة في إدنبرة [s1].", "**المجهول:** أين انتهت معظم الكتل بعينها؛ فقد أُعيد استعمالها ولم تُفهرس."],
-    known: ["كان الهرم الأكبر مكسوًا بحجر جيري أبيض ناعم من طرة، مصقول حتى يلمع [s1].", "بحلول القرن التاسع عشر كان معظم حجارة الكسوة قد نُزع واستُعمل في أعمال بناء أخرى [s1].", "ما زالت حجارة كسوة باقية عند قاعدة الهرم الأكبر، وكتلة واحدة معروضة في إدنبرة [s1]."],
+    short: ["**المؤكد:** كان الهرم الأكبر مكسوًا بحجر جيري أبيض ناعم من طرة، مصقول حتى يلمع.", "**المؤكد:** بحلول القرن التاسع عشر كان معظم حجارة الكسوة قد نُزع واستُعمل في أعمال بناء أخرى.", "**المؤكد:** ما زالت حجارة كسوة باقية عند قاعدة الهرم الأكبر، وكتلة واحدة معروضة في إدنبرة.", "**المجهول:** أين انتهت معظم الكتل بعينها؛ فقد أُعيد استعمالها ولم تُفهرس."],
+    known: ["كان الهرم الأكبر مكسوًا بحجر جيري أبيض ناعم من طرة، مصقول حتى يلمع.", "بحلول القرن التاسع عشر كان معظم حجارة الكسوة قد نُزع واستُعمل في أعمال بناء أخرى.", "ما زالت حجارة كسوة باقية عند قاعدة الهرم الأكبر، وكتلة واحدة معروضة في إدنبرة."],
     unknown: ["أين انتهت معظم الكتل بعينها؛ فقد أُعيد استعمالها ولم تُفهرس."],
     body: `أُخذ معظم الكسوة البيضاء وأُعيد استعماله حجر بناء. لم تتحول الأهرامات إلى درجات بفعل الزمن وحده: نزع الناس قشرتها الخارجية الملساء، وبحلول القرن التاسع عشر كان معظمها قد اختفى [s1].
 
 ## كيف كانت الكسوة؟
 
-كان الهرم الأكبر للملك خوفو، المبني نحو عام 2500 قبل الميلاد [s1]، مغطى بطبقة خارجية من الحجر الجيري الأبيض الناعم. جعلت هذه الطبقة الجوانب ملساء تمامًا، وصُقلت حتى لمعت، فكان الهرم يبرق في الشمس [s1]. وجاءت كتل الكسوة من محاجر طرة، على بعد 15 كيلومترًا من الجيزة بمجرى النهر [s1]. وما تراه اليوم هو القلب الأقل نعومة تحتها، لا السطح النهائي. وللبناء نفسه اقرأ [كيف بُنيت الأهرامات حقًا](/ar/films/pyramids/).
+كان الهرم الأكبر للملك خوفو، المبني نحو عام 2500 قبل الميلاد [s1]، مغطى بطبقة خارجية من الحجر الجيري الأبيض الناعم. جعلت هذه الطبقة الجوانب ملساء تمامًا، وصُقلت حتى لمعت، فكان الهرم يبرق في الشمس [s1]. وجاءت كتل الكسوة من محاجر طرة، على بعد 15 كيلومترًا من الجيزة بمجرى النهر [s1]. وما تراه اليوم هو القلب الأقل نعومة تحتها، لا السطح النهائي. وللبناء نفسه اقرأ [[films/pyramids|كيف بُنيت الأهرامات حقًا]].
 
 ## أين ذهبت الحجارة؟
 
@@ -54,7 +54,7 @@ Plan a visit with our [guide to the Giza pyramids](/articles/giza-guide/), read 
 - **المرجّح:** ذهب كثير منها إلى مبانٍ في القاهرة في العصور الوسطى وما بعدها [s3].
 - **المجهول:** مصير معظم الكتل بعينها.
 
-رتّب زيارتك مع [دليل أهرامات الجيزة](/ar/articles/giza-guide/)، واقرأ [من بنى الأهرامات](/ar/articles/who-built-the-pyramids/)، وتحقق [هل يُسمح بتسلقها](/ar/articles/climb-the-pyramids/) قبل أن تذهب.`,
+رتّب زيارتك مع [[articles/giza-guide|دليل أهرامات الجيزة]]، واقرأ [[articles/who-built-the-pyramids|من بنى الأهرامات]]، وتحقق [[articles/climb-the-pyramids|هل يُسمح بتسلقها]] قبل أن تذهب.`,
   },
   sources: {
   "s1": ["agency", "National Museums Scotland (2024). Casing stone from the Great Pyramid of Giza. National Museums Scotland.", "https://nms.ac.uk/discover-catalogue/casing-stone-from-the-great-pyramid-of-giza"],
