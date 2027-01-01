@@ -1,0 +1,42 @@
+# 8664f876b0
+T Arti karat emas: 24, 22, 18, 14, dan 10
+D Karat memberi tahu berapa banyak emas dalam sebuah perhiasan. Apa arti cap 999, 916, 750, 585, dan 417, dan mengapa karat lebih rendah lebih murah.
+S Karat menghitung bagian dari 24. Pada 18 karat, 18 bagian adalah emas dan 6 bagian logam lain.
+S Angka yang dicap pada perhiasan menyatakan hal yang sama dalam perseribu: 750 adalah 18 karat.
+S Logam lain membuat emas lebih keras dan mengubah warnanya.
+S Emas dalam satu gram 18 karat bernilai tiga perempat emas dalam satu gram 24 karat.
+===
+Dua cincin bisa sama berat, tampak serupa, dan harganya sangat berbeda. Penyebabnya sering angka kecil yang dicap di bagian dalam.
+
+## Bagian dari 24
+
+Emas murni adalah 24 karat. Setiap karat adalah satu bagian dari 24. Jadi 18 karat berarti 18 bagian emas dan 6 bagian logam lain, yaitu 75% emas [mint].
+
+Capnya sering memakai perseribu. Angka 750 berarti 750 bagian logam murni dalam setiap 1,000 [uk]. Dua cara penulisan itu mengatakan hal yang sama.
+
+| Karat | Cap | Emas dalam logam | Emas murni dalam 10 gram |
+|---|---|---|---|
+| 24 | 999 | 99.9% | 9.99 gram |
+| 22 | 916 | 91.6% | 9.16 gram |
+| 18 | 750 | 75% | 7.5 gram |
+| 14 | 585 | 58.5% | 5.85 gram |
+| 10 | 417 | 41.7% | 4.17 gram |
+| 9 | 375 | 37.5% | 3.75 gram |
+
+Keenam cap itu adalah tingkat dalam standar internasional perhiasan, ISO 9202, edisi 2014 [iso].
+
+## Mengapa tidak semuanya 24 karat?
+
+Emas murni sangat lunak dan mudah bengkok. Logam lain membuat perhiasan lebih kuat sehingga bertahan dipakai sehari-hari. Logam itu juga memberi warna: tembaga membuat rose gold, sedangkan paladium atau perak membuat white gold [mint]. White gold dan yellow gold dengan karat sama memuat porsi emas yang sama.
+
+## Setiap negara punya kebiasaannya
+
+World Gold Council menjelaskan betapa kebiasaan itu berbeda dari tempat ke tempat [wgc]. Di Amerika Serikat 14 karat paling populer, dan tidak ada yang di bawah 10 karat boleh dijual sebagai emas. Inggris dan Prancis turun sampai 9 karat, Denmark dan Yunani sampai 8. Di Tiongkok sebagian besar perhiasan emas setidaknya 99% murni.
+
+Sebagian tempat memakai tingkat yang tidak ada dalam daftar internasional 2014. Di Dubai laboratorium resminya punya cap untuk 21 karat, angka 875 [dubai]. Gelang 21 karat tidak jadi lebih buruk karena itu. Ia hanya milik tradisi lain.
+
+## Apa efek karat pada harga
+
+Pasar menetapkan harga emas murni. Nilai emas dalam sebuah perhiasan adalah harga itu dikalikan porsi emasnya. Satu gram 14 karat memuat 14 dari 24 bagian, sedikit di atas 58% emas dalam satu gram 24 karat, jadi emasnya bernilai sedikit di atas 58% dari itu.
+
+Jadi harga lebih rendah untuk satu gram 18 karat bukanlah diskon. Emasnya lebih sedikit. [[articles/gold-gram-price|Bagaimana harga satu gram dihitung]] menunjukkan seluruh perhitungannya, dan [[economy/gold-price|halaman harga]] mengerjakannya untuk Anda dengan harga hari ini.
