@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Privacy
 Un account solo se lo vuoi.
 Visite
@@ -26,7 +26,7 @@ Nulla viene caricato da YouTube finché non premi play. Da quel momento vale l�
 La prima lingua
 Quando apri aflaak.tv senza una lingua nell’indirizzo, il nostro server legge dal tuo indirizzo IP il Paese della tua connessione per scegliere la prima lingua. Non conserviamo né l’indirizzo né il Paese, e una lingua scelta da te viene sempre prima.
 Sul tuo dispositivo
-La lingua che scegli viene ricordata nel tuo browser. Puoi cancellarla in qualsiasi momento con i dati dei siti del browser. Il gioco Indovina il reperto conserva nel tuo browser le tue risposte, i tuoi punti e i tuoi giorni di fila. Ricorda anche i tuoi voti. I tuoi tentativi nel gioco restano sul tuo dispositivo; quando finisci l’oggetto del giorno, ci vengono inviati solo i tuoi punti, per mostrare come ti collochi tra i giocatori di quel giorno. La valuta che scegli in una pagina con i prezzi viene ricordata dal tuo browser.
+La lingua che scegli viene ricordata nel tuo browser. Puoi cancellarla in qualsiasi momento con i dati dei siti del browser. Il gioco Indovina il reperto conserva nel tuo browser le tue risposte, i tuoi punti e i tuoi giorni di fila. Ricorda anche i tuoi voti. I tuoi tentativi nel gioco restano sul tuo dispositivo; quando finisci l’oggetto del giorno, ci vengono inviati solo i tuoi punti, per mostrare come ti collochi tra i giocatori di quel giorno. La valuta che scegli in una pagina con i prezzi viene ricordata dal tuo browser. Quando apri la pagina del prezzo dell’oro, il tuo browser chiede il prezzo più recente a gold-api.com, e quel servizio vede quindi il tuo indirizzo IP.
 I voti e il gioco quotidiano
 Conserviamo quanti voti ha ricevuto ogni risposta e, per ogni giorno del gioco, quanti giocatori hanno raggiunto ogni punteggio. Non conserviamo chi ha votato o chi ha giocato, né un nome o un account collegato. Perché un voto o un punteggio conti una volta sola, conserviamo fino al giorno dopo codici cifrati della rete e di un numero casuale del tuo browser.
 Dove sono conservati i dati

@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Prywatność
 Konto tylko wtedy, gdy go chcesz.
 Odwiedziny
@@ -26,7 +26,7 @@ Nic nie jest wczytywane z YouTube, dopóki nie naciśniesz odtwarzania. Od tej c
 Pierwszy język
 Gdy otwierasz aflaak.tv bez języka w adresie, nasz serwer odczytuje z twojego adresu IP kraj połączenia, aby wybrać pierwszy język. Nie przechowujemy ani adresu, ani kraju, a język, który wybierzesz samodzielnie, zawsze ma pierwszeństwo.
 Na twoim urządzeniu
-Wybrany przez ciebie język zapamiętuje twoja przeglądarka. Możesz go usunąć w każdej chwili razem z danymi witryn w przeglądarce. Gra „Odgadnij zabytek” przechowuje w twojej przeglądarce twoje odpowiedzi, punkty i dni z rzędu. Pamięta też twoje głosy. Twoje próby w grze zostają na twoim urządzeniu; gdy skończysz przedmiot dnia, wysyłane są do nas tylko twoje punkty, aby pokazać, jak wypadasz na tle graczy z tego dnia. Waluta, którą wybierzesz na stronie z cenami, jest zapamiętywana w twojej przeglądarce.
+Wybrany przez ciebie język zapamiętuje twoja przeglądarka. Możesz go usunąć w każdej chwili razem z danymi witryn w przeglądarce. Gra „Odgadnij zabytek” przechowuje w twojej przeglądarce twoje odpowiedzi, punkty i dni z rzędu. Pamięta też twoje głosy. Twoje próby w grze zostają na twoim urządzeniu; gdy skończysz przedmiot dnia, wysyłane są do nas tylko twoje punkty, aby pokazać, jak wypadasz na tle graczy z tego dnia. Waluta, którą wybierzesz na stronie z cenami, jest zapamiętywana w twojej przeglądarce. Gdy otwierasz stronę z ceną złota, twoja przeglądarka pyta gold-api.com o najnowszą cenę, więc ta usługa widzi twój adres IP.
 Głosowania i codzienna gra
 Przechowujemy, ile głosów dostała każda odpowiedź, a dla każdego dnia gry, ilu graczy osiągnęło dany wynik. Nie przechowujemy, kto głosował ani kto grał, ani powiązanego z tym imienia czy konta. Aby głos lub wynik liczył się raz, do następnego dnia przechowujemy zaszyfrowane kody sieci i losowej liczby z twojej przeglądarki.
 Gdzie przechowywane są dane

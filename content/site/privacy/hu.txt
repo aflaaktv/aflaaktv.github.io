@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Adatvédelem
 Fiók csak akkor, ha szeretnél.
 Látogatások
@@ -26,7 +26,7 @@ A YouTube oldaláról semmi sem töltődik be, amíg meg nem nyomod a lejátszá
 Az első nyelv
 Amikor az aflaak.tv oldalt nyelv nélküli címmel nyitod meg, a szerverünk az IP-címedből kiolvassa a kapcsolatod országát, hogy kiválassza az első nyelvet. Sem a címet, sem az országot nem őrizzük meg, és az a nyelv, amelyet te választasz, mindig előnyt élvez.
 Az eszközödön
-A választott nyelvet a böngésződ jegyzi meg. Bármikor törölheted a böngésződ webhelyadataival együtt. A Találd ki a leletet játék a böngésződben őrzi a válaszaidat, a pontjaidat és az egymást követő napjaidat. A szavazataidra is emlékszik. A játékbeli tippjeid az eszközödön maradnak; amikor befejezed a nap tárgyát, csak a pontjaid jutnak el hozzánk, hogy megmutassuk, hol állsz az aznapi játékosok között. A pénznemet, amelyet egy árakat tartalmazó oldalon választasz, a böngésződ megjegyzi.
+A választott nyelvet a böngésződ jegyzi meg. Bármikor törölheted a böngésződ webhelyadataival együtt. A Találd ki a leletet játék a böngésződben őrzi a válaszaidat, a pontjaidat és az egymást követő napjaidat. A szavazataidra is emlékszik. A játékbeli tippjeid az eszközödön maradnak; amikor befejezed a nap tárgyát, csak a pontjaid jutnak el hozzánk, hogy megmutassuk, hol állsz az aznapi játékosok között. A pénznemet, amelyet egy árakat tartalmazó oldalon választasz, a böngésződ megjegyzi. Amikor megnyitod az arany árának oldalát, a böngésződ a gold-api.com oldaltól kéri le a legfrissebb árat, így ez a szolgáltatás látja az IP-címedet.
 Szavazások és a napi játék
 Tároljuk, hány szavazatot kapott az egyes válasz, és a játék minden napjára, hogy hány játékos ért el egy-egy pontszámot. Nem tároljuk, ki szavazott vagy ki játszott, sem hozzá tartozó nevet vagy fiókot. Hogy egy szavazat vagy pontszám egyszer számítson, a következő napig megőrizzük a hálózat és a böngésződből származó véletlen szám titkosított kódjait.
 Hol tároljuk az adatokat

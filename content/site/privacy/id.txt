@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Privasi
 Akun hanya jika Anda mau.
 Kunjungan
@@ -26,7 +26,7 @@ Tidak ada yang dimuat dari YouTube sampai Anda menekan putar. Sejak saat itu ber
 Bahasa pertama
 Saat Anda membuka aflaak.tv tanpa bahasa di alamatnya, server kami membaca negara koneksi Anda dari alamat IP Anda untuk memilih bahasa pertama. Kami tidak menyimpan alamat itu maupun negaranya, dan bahasa yang Anda pilih sendiri selalu didahulukan.
 Di perangkat Anda
-Bahasa yang Anda pilih diingat di peramban Anda. Anda dapat menghapusnya kapan saja bersama data situs peramban Anda. Permainan Tebak artefak menyimpan jawaban, poin, dan hari berturut-turut Anda di peramban Anda. Permainan ini juga mengingat suara Anda dalam pemungutan suara. Tebakan Anda dalam permainan tetap di perangkat Anda; ketika Anda menyelesaikan benda hari ini, hanya poin Anda yang dikirim kepada kami, untuk menunjukkan posisi Anda di antara pemain hari itu. Mata uang yang Anda pilih di halaman berisi harga akan diingat di browser Anda.
+Bahasa yang Anda pilih diingat di peramban Anda. Anda dapat menghapusnya kapan saja bersama data situs peramban Anda. Permainan Tebak artefak menyimpan jawaban, poin, dan hari berturut-turut Anda di peramban Anda. Permainan ini juga mengingat suara Anda dalam pemungutan suara. Tebakan Anda dalam permainan tetap di perangkat Anda; ketika Anda menyelesaikan benda hari ini, hanya poin Anda yang dikirim kepada kami, untuk menunjukkan posisi Anda di antara pemain hari itu. Mata uang yang Anda pilih di halaman berisi harga akan diingat di browser Anda. Saat Anda membuka halaman harga emas, peramban Anda meminta harga terbaru ke gold-api.com, sehingga layanan itu melihat alamat IP Anda.
 Pemungutan suara dan permainan harian
 Kami menyimpan berapa suara yang diperoleh setiap jawaban dan, untuk setiap hari permainan, berapa pemain yang mencapai setiap skor. Kami tidak menyimpan siapa yang memberi suara atau siapa yang bermain, maupun nama atau akun yang menyertainya. Agar satu suara atau skor dihitung sekali, kami menyimpan kode teracak dari jaringan dan dari sebuah angka acak di peramban Anda hingga hari berikutnya.
 Tempat data disimpan
