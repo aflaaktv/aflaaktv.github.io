@@ -20,6 +20,9 @@ export const news = mods(import.meta.glob('../../content/news/*.js', { eager: tr
 // Longer science articles (content/articles). The section stays out of the menu, the home page and the sitemap until the first one exists.
 export const articles = mods(import.meta.glob('../../content/articles/*.js', { eager: true })).sort(newest);
 attach([...videos, ...news, ...articles]);
+// A source mark such as [s1] is turned into a link in the body only. In a title, a summary or the short lists it would show as it is, so it is taken out there, in every language.
+const bare = (t) => t.replace(/\s?\[[a-z][a-z0-9]*\]/g, '');
+for (const x of [...videos, ...news, ...articles]) for (const { code } of langs) { const t = x[code]; if (!t) continue; for (const k of ['title', 'dek']) if (t[k]) t[k] = bare(t[k]); for (const k of ['short', 'known', 'unknown']) if (t[k]) t[k] = t[k].map(bare); }
 // The news page holds the newest stories; once there are more, every month gets a page of its own.
 export const SHOW = 40;
 export const newsMonths = news.length > SHOW ? [...new Set(news.map((n) => n.date.slice(0, 7)))] : [];
