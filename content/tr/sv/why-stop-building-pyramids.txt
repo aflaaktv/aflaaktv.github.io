@@ -1,0 +1,33 @@
+# 4287d8ff15
+T Varför slutade egyptierna bygga pyramider?
+D Ingen enskild orsak är bevisad. De kungliga pyramiderna slutar med Ahmose I i Abydos, och sedan gömde kungarna sina gravar i Konungarnas dal; säkerhet, hemlighållande, geografi och religion spelade sannolikt alla in.
+S **Säkert:** Ahmose I, som regerade 1550 till 1525 f.Kr., byggde den sista kända kungliga pyramiden i Egypten, i Abydos.
+S **Säkert:** kungarna begravdes därefter i Konungarnas dal nära Thebe, dagens Luxor.
+S **Sannolikt:** säkerheten spelade roll, eftersom pyramider oundvikligen plundrades, säger Peter Der Manuelian.
+S **Okänt:** hur mycket varje orsak vägde; det är inte helt klart varför de slutade.
+K Ahmose I, som regerade 1550 till 1525 f.Kr., byggde den sista kända kungliga pyramiden i Egypten, i Abydos.
+K kungarna begravdes därefter i Konungarnas dal nära Thebe, dagens Luxor.
+K säkerheten spelade roll, eftersom pyramider oundvikligen plundrades, säger Peter Der Manuelian.
+U hur mycket varje orsak vägde; det är inte helt klart varför de slutade.
+===
+Ingen enskild orsak är bevisad, och egyptologer säger det öppet. Det som är klart är ordningen: de kungliga pyramiderna går från Djosers trappstegspyramid i Saqqara till Ahmose I, som regerade från 1550 till 1525 f.Kr. och byggde den sista kända kungliga pyramiden i Egypten, i Abydos [s1]. Efter honom begravdes kungarna i stället i Konungarnas dal nära Thebe, dagens Luxor [s1]. Fyra förklaringar erbjuds, och de hänger samman i stället för att konkurrera.
+
+## Säkerhet: en pyramid annonserar sin skatt
+
+Peter Der Manuelian vid Harvard argumenterar för att eftersom pyramider oundvikligen plundrades spelade det säkert roll att gömma kungliga begravningar i en avlägsen dal, inhuggna i berg och förmodligen bevakade [s1]. Aidan Dodson vid Bristol tillägger att kungarna redan innan de gav upp pyramiderna hade slutat lägga gravkammaren under en: Ahmoses kammare låg över en halv kilometer bakom hans pyramid, längre in i öknen [s1]. Hemlighet var redan färdriktningen.
+
+## Hemlighet: byggherrens egna ord
+
+Ineni, som övervakade Thutmose I:s grav i dalen, skrev att han grävde ut kungens klippgrav ensam, utan att någon såg, utan att någon hörde. Ann Macy Roth vid New York University säger att det uppenbart tyder på att hemlighållande var ett viktigt skäl [s1]. Den tidigaste bekräftade kungliga graven i dalen är Thutmose I:s, från hans regeringstid 1504 till 1492 f.Kr. [s1].
+
+## Geografi och religion
+
+Dalen har en topp, el-Qurn, som liknar en pyramid, så som Miroslav Bárta vid Karlsuniversitetet uttrycker det låg de kungliga gravarna där på sätt och vis under en pyramid [s1]. Thebe blev också huvudstad i Nya riket, och Dodson noterar att dess mark var alldeles för trång och ojämn för nya pyramider [s1]. Bárta tillägger en religiös förskjutning: kungens nattliga resa genom underjorden blev oerhört populär och krävde sofistikerade gravar huggna i berggrunden under jord [s1].
+
+## Vad som är säkert och vad som inte är det
+
+- **Säkert:** den sista kungliga pyramiden är Ahmoses i Abydos, och dalen följde [s1].
+- **Sannolikt:** plundring, hemlighållande, trång thebansk mark och nya föreställningar tillsammans.
+- **Okänt:** vilket skäl som vägde tyngst.
+
+Enskilda personer fortsatte under tiden att bygga små pyramider, och Nubien tog upp formen i århundraden [s1]. Besök efterträdargravarna med vår [[articles/valley-of-the-kings|guide till Konungarnas dal]], jämför [[articles/who-built-the-pyramids|vilka som byggde pyramiderna]] och se [[films/pyramids|hur de byggdes]].

@@ -1,0 +1,29 @@
+# 85404667c1
+T Har Sudan fler pyramider än Egypten?
+D Ja. Sudan har minst 230 forntida pyramider som fortfarande står, vissa räkningar når 255, mot ungefär 120 till 140 i Egypten. De är kushitiska kungagravar: mindre, brantare och långt fler än Gizas jättar.
+S **Säkert:** Sudan har minst 230 bevarade forntida pyramider, vissa hävdar upp till 255, år 2025.
+S **Säkert:** Egyptens total är mellan 120 och 140 enligt samma räkning.
+S **Säkert:** Sudans pyramider var kushitiska gravar, där de döda begravdes under pyramiden i stället för inuti den.
+S **Omstritt:** de exakta talen, eftersom vad som räknas som en bevarad pyramid skiljer sig mellan inventeringar.
+K Sudan har minst 230 bevarade forntida pyramider, vissa hävdar upp till 255, år 2025.
+K Egyptens total är mellan 120 och 140 enligt samma räkning.
+K Sudans pyramider var kushitiska gravar, där de döda begravdes under pyramiden i stället för inuti den.
+U de exakta talen, eftersom vad som räknas som en bevarad pyramid skiljer sig mellan inventeringar.
+===
+Ja, Sudan har fler pyramider än Egypten, med bred marginal. Guinness World Records räknar minst 230 forntida pyramider som fortfarande står i Sudan, och vissa uppskattningar når 255, mot mellan 120 och 140 i grannlandet Egypten [s1]. Förvåningen försvinner när man ser dem: de är inte rivaler till Giza i storlek, utan en annan och senare tradition som byggde många små pyramider i stället för få enorma.
+
+## Vilka byggde dem, och varför just där?
+
+De byggdes under ungefär ett årtusende av kungariket Kush, som blomstrade i Nildalen i Nubien från omkring 780 f.Kr. till 330 e.Kr. [s1]. Kushitiska kungar styrde till och med Egypten självt en tid, och de tog med sig egyptiska föreställningar om livet efter döden hem: liksom Egyptens var Sudans pyramider gravar för kungligheter och höga ämbetsmän [s1]. En skillnad spelar roll. I Sudan lades de döda till vila under pyramiden i stället för inuti den, så pyramiden fungerar mer som en monumental gravsten över en begravning nedanför [s1][s2].
+
+## Hur ser de ut?
+
+Kushitiska pyramider är mycket mindre än Egyptens stora byggnadsverk, med brantare sidor och en spetsigare topp [s1]. Den största, pyramiden för Taharqa, som styrde Kush och Egypten från 690 till 664 f.Kr., hade en kvadratisk bas på 51,75 meter och var 40 till 50 meter hög när den var färdig [s1]. De ligger samlade vid kungliga begravningsplatser som El-Kurru, Nuri, Jebel Barkal och Meroë [s2]. Enbart vid Nuri fanns det en gång minst 82 pyramider, varav 25 fortfarande står [s1]. Meroës pyramider bär egyptiska motiv och omfattar dem för drottningar som Amanirenas och Amanishaketo [s2], även om många förlorade sina spetsiga toppar efter att en skattjägare förstörde fler än 40 av dem på 1830-talet [s2].
+
+## Vad som är säkert och vad som inte är det
+
+- **Säkert:** Sudan ligger före Egypten i bevarade forntida pyramider, minst 230 mot högst 140 [s1].
+- **Säkert:** de är mindre, brantare kushitiska gravar med begravningar nedanför [s1].
+- **Omstritt:** de exakta talen på båda sidor om gränsen.
+
+Jämför dem med [[films/pyramids|hur Egyptens pyramider byggdes]], [[articles/why-stop-building-pyramids|varför Egypten slutade bygga dem]] och [[articles/who-built-the-pyramids|vilka som byggde Gizapyramiderna]].
