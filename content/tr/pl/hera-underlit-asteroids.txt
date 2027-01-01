@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera widzi dwie skaliste planetoidy oświetlone od dołu
+D Nowe zdjęcie sondy Hera, wykonane z odległości 24,9 kilometra, pokazuje zwrócony ku kamerze krater, który sonda DART NASA pozostawiła na Dimorfosie.
+K Zdjęcie wykonano 16 grudnia 2026 r. z odległości 24,9 kilometra
+K Didymos ma 730 metrów średnicy, a Dimorfos 151 metrów
+K Krater po uderzeniu DART jest zwrócony ku kamerze i spłaszczył jedną stronę Dimorfosa
+U Czym jest cygarokształtny obiekt w kraterze
+U Co CubeSaty znajdą pod powierzchnią
+===
+Misja Hera Europejskiej Agencji Kosmicznej opublikowała zdjęcie planetoid Didymos i Dimorfos oświetlonych przez Słońce od dołu, tak że każda wypukłość i zmarszczka rzuca ukośny cień. Monochromatyczne zdjęcie z kamery kadrującej planetoidy sondy Hera wykonano rano 16 grudnia 2026 r. z odległości 24,9 kilometra, a agencja opublikowała je 31 grudnia [esa].
+
+Badacze uważają, że oba ciała są stosami gruzu: luźnymi skupiskami głazów, skał i pyłu połączonymi słabą grawitacją i kohezją. Patrick Michel, główny badacz misji Hera, zauważa, że najgładszy obszar większej planetoidy Didymos, o średnicy 730 metrów, wydaje się jej równikowym grzbietem, nad którym widać pozorne strumienie materii, być może powstałe wskutek ruchu odśrodkowego podczas jej szybkiego obrotu co 2,2 godziny [esa].
+
+Mniejsza planetoida Dimorfos, o średnicy 151 metrów, rzuca wyraźnie zarysowany cień na Didymosa. Ku kamerze zwrócony jest ogromny krater pozostawiony przez celowe uderzenie sondy DART NASA w 2022 r., które spłaszczyło jedną stronę Dimorfosa na całej jego szerokości. W środku krateru wystaje zagadkowy obiekt w kształcie cygara, wysunięty na tyle, że rzuca wyraźny cień [esa].
+
+Zdjęcie rozróżnia nieco ponad 2 metry na piksel. Hera znajduje się w fazie szczegółowej charakteryzacji i leci 13–25 kilometrów od planetoid po serii łuków hiperbolicznych z prędkością około 12 centymetrów na sekundę, ponieważ ich grawitacja jest zbyt słaba na tradycyjną orbitę [esa].
+
+W drugiej połowie stycznia 2027 r. Hera oddali się i wypuści dwa CubeSaty wielkości pudełka na buty. Włoski Juventas przeprowadzi pierwsze radarowe sondowanie wnętrza planetoidy, a następnie wyląduje, by zmierzyć grawitację; luksemburski Milani wykona spektralne obrazy powierzchni i zmierzy otaczający pył. Do czerwca przyszłego roku zespół planuje zmapować znaczną część powierzchni z dokładnością do 10 centymetrów [esa].

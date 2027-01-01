@@ -55,3 +55,6 @@ trajancamp|Mga sundalong Romano na nagtatayo ng kuta, sa Haligi ni Trajan sa Rom
 denderachurch|Mga guho ng simbahan sa bakuran ng templo sa Dendera. Ang lugar ang nasa larawan, hindi ang bagong natuklasang gusali
 tunguskaforest|Mga natumbang puno malapit sa Tunguska, kuha ng ekspedisyon ni Leonid Kulik noong Mayo 1929, 21 taon matapos ang pagsabog
 chelyabinsktrail|Ang bakas na iniwan ng bulalakaw ng Chelyabinsk noong Pebrero 15, 2013. Hindi ito larawan ng pangyayari sa Tunguska
+dimorphosdart|Ang Dimorphos na nakita ng spacecraft na DART ng NASA noong 2022, bago ang pagbangga. Hindi ito ang bagong larawan ng Hera.
+vikingbeads|Mga butil at bato ng Viking noong ikasiyam na siglo sa museo. Hindi ito ang mga butil ng Uthaug.
+mycenaeankrater|Isang krater na kampana ng Mycenae mula sa Midea, 1250-1200 BCE, sa Archaeological Museum ng Nafplio. Hindi ito mula sa Iklaina.

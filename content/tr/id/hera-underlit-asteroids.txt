@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera melihat dua asteroid berbatu yang diterangi dari bawah
+D Citra baru Hera, diambil dari 24,9 kilometer, menunjukkan kawah yang ditinggalkan wahana antariksa DART milik NASA di Dimorphos menghadap kamera.
+K Citra diambil pada 16 Desember 2026 dari 24,9 kilometer
+K Didymos lebarnya 730 meter dan Dimorphos 151 meter
+K Kawah DART menghadap kamera dan meratakan satu sisi Dimorphos
+U Apa objek berbentuk cerutu di kawah itu
+U Apa yang akan ditemukan CubeSat di bawah permukaan
+===
+Misi Hera milik Badan Antariksa Eropa telah merilis citra asteroid Didymos dan Dimorphos yang diterangi Matahari dari bawah, sehingga setiap benjolan dan kerutan menimbulkan bayangan miring. Gambar monokrom, dari Kamera Pembingkai Asteroid Hera, diambil pada pagi 16 Desember 2026 dari jarak 24,9 kilometer, dan badan itu menerbitkannya pada 31 Desember [esa].
+
+Para peneliti mengira kedua benda itu adalah tumpukan puing: kumpulan longgar bongkahan batu, batu, dan debu yang diikat gravitasi lemah dan kohesi. Patrick Michel, peneliti utama Hera, mencatat bahwa area paling halus asteroid yang lebih besar, Didymos, selebar 730 meter, tampaknya adalah punggungan khatulistiwanya, dengan aliran material yang tampak di atasnya, mungkin dari gerak sentrifugal selama putaran cepatnya 2,2 jam [esa].
+
+Asteroid yang lebih kecil, Dimorphos, selebar 151 meter, menimbulkan bayangan yang jelas pada Didymos. Menghadap kamera adalah kawah berukuran sangat besar yang ditinggalkan tumbukan sengaja wahana antariksa DART milik NASA pada 2022, yang meratakan satu sisi Dimorphos di seluruh lebarnya. Di tengah kawah, objek misterius berbentuk cerutu menonjol cukup jauh untuk menimbulkan bayangan yang jelas [esa].
+
+Citra itu membedakan sedikit lebih dari 2 meter per piksel. Hera berada dalam fase karakterisasi terperinci, terbang 13 hingga 25 kilometer dari asteroid dalam serangkaian busur hiperbolik sekitar 12 sentimeter per detik, karena gravitasi mereka terlalu lemah untuk orbit tradisional [esa].
+
+Pada paruh kedua Januari 2027 Hera akan mundur dan menyebarkan dua CubeSat seukuran kotak sepatu. Juventas buatan Italia akan melakukan penyelidikan radar bawah permukaan pertama pada asteroid lalu mendarat untuk mengukur gravitasi; Milani buatan Luksemburg akan mencitrakan permukaan secara spektral dan mengukur debu di sekitarnya. Pada Juni mendatang tim berencana memetakan sebagian besar permukaan hingga 10 sentimeter [esa].

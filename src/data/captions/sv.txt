@@ -55,3 +55,6 @@ trajancamp|Romerska soldater bygger ett fort, på Trajanuskolonnen i Rom. Avgjut
 denderachurch|Ruinen av kyrkan i tempelområdet i Dendera. Bilden visar platsen, inte den nyfunna byggnaden
 tunguskaforest|Fallna träd nära Tunguska, fotograferade av Leonid Kuliks expedition i maj 1929, 21 år efter explosionen
 chelyabinsktrail|Spåret efter Tjeljabinskmeteoren den 15 februari 2013. Bilden visar inte Tunguskahändelsen
+dimorphosdart|Dimorphos sett av Nasas DART-sond 2022, före nedslaget. Detta är inte den nya Hera-bilden.
+vikingbeads|Vikingapärlor och -stenar från 800-talet i ett museum. Detta är inte Uthaug-pärlorna.
+mycenaeankrater|En mykensk klockkrater från Midea, 1250-1200 f.Kr., i Arkeologiska museet i Nafplion. Den är inte från Iklaina.

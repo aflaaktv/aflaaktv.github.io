@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera pastdan yoritilgan ikki toshloq asteroidni ko‘radi
+D Heraning 24,9 kilometrdan olingan yangi tasviri NASAning DART apparati Dimorfosda qoldirgan krater kameraga qaraganini ko‘rsatadi.
+K Tasvir 2026-yil 16-dekabrda 24,9 kilometrdan olingan
+K Didimos diametri 730 metr, Dimorfosniki 151 metr
+K DART krateri kameraga qaragan va Dimorfosning bir tomonini tekislab qo‘ygan
+U Kraterdagi sigarasimon obyekt nima ekani
+U CubeSatlar yuza ostida nima topishi
+===
+Yevropa kosmik agentligining Hera missiyasi Quyosh pastdan yoritgan Didimos va Dimorfos asteroidlarining tasvirini e’lon qildi, shunda har bir bo‘rtma va ajin qiya soya tashlaydi. Heraning asteroidlarni suratga olish kamerasidan olingan monoxrom surat 2026-yil 16-dekabr ertalab 24,9 kilometr masofadan olingan, agentlik uni 31-dekabrda e’lon qildi [esa].
+
+Tadqiqotchilar ikki jism vayrona uyumlari deb hisoblaydi: kuchsiz gravitatsiya va kogeziya bilan bog‘langan xarsanglar, toshlar va changning bo‘sh to‘plamlari. Heraning bosh tadqiqotchisi Patrik Mishel diametri 730 metr bo‘lgan kattaroq asteroid Didimosning eng silliq hududi uning ekvatorial tizmasi bo‘lib ko‘rinishini, ustida materialning ko‘rinadigan oqimlari borligini, ehtimol uning 2,2 soatlik tez aylanishi paytidagi markazdan qochma harakatdan ekanini qayd etadi [esa].
+
+Diametri 151 metr bo‘lgan kichikroq asteroid Dimorfos Didimosga aniq belgilangan soya tashlaydi. Kameraga qaragani NASAning DART apparatining 2022-yildagi ataylab urilishi qoldirgan va Dimorfosning bir tomonini butun kengligi bo‘ylab tekislab qo‘ygan ulkan kraterdir. Krater markazida aniq soya tashlaydigan darajada cho‘zilgan sirli sigarasimon obyekt bo‘rtib turibdi [esa].
+
+Tasvir pikselga 2 metrdan biroz ko‘proqni ajratadi. Hera batafsil tavsiflash bosqichida, asteroidlardan 13 dan 25 kilometrgacha masofada, soniyasiga taxminan 12 santimetr tezlikda bir qator giperbolik yoylar bo‘ylab uchmoqda, chunki ularning gravitatsiyasi an’anaviy orbita uchun juda kuchsiz [esa].
+
+2027-yil yanvarning ikkinchi yarmida Hera orqaga chekinadi va poyabzal qutisi kattaligidagi ikki CubeSatini qo‘yib yuboradi. Italiyada tayyorlangan Juventas asteroidning birinchi yer osti radar zondini o‘tkazadi, so‘ng gravitatsiyani o‘lchash uchun qo‘nadi; Lyuksemburgda tayyorlangan Milani yuzani spektral suratga oladi va atrofdagi changni o‘lchaydi. Kelgusi iyungacha jamoa yuzaning katta qismini 10 santimetrgacha xaritalashni rejalashtirmoqda [esa].

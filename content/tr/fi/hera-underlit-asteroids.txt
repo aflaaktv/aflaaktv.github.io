@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera näkee kaksi kivistä asteroidia alhaalta valaistuina
+D Uusi Hera-kuva, otettu 24,9 kilometrin päästä, näyttää kraatterin, jonka Nasan DART-luotain jätti Dimorphokseen, kameraan päin.
+K Kuva otettiin 16. joulukuuta 2026 24,9 kilometrin päästä
+K Didymos on läpimitaltaan 730 metriä ja Dimorphos 151 metriä
+K DART-kraatteri on kameraan päin ja litisti Dimorphoksen toisen puolen
+U Mikä sikarinmuotoinen esine kraatterissa on
+U Mitä CubeSat-satelliitit löytävät pinnan alta
+===
+Euroopan avaruusjärjestön Hera-tehtävä on julkaissut kuvan asteroideista Didymos ja Dimorphos auringon alhaalta valaisemina, niin että jokainen kohouma ja ryppy heittää viiston varjon. Yksivärinen kuva, Heran asteroidikamerasta, otettiin 16. joulukuuta 2026 aamulla 24,9 kilometrin etäisyydeltä, ja järjestö julkaisi sen 31. joulukuuta [esa].
+
+Tutkijat uskovat kahden kappaleen olevan sorakasoja: löysiä lohkareiden, kivien ja pölyn kokoelmia, joita heikko painovoima ja koheesio sitovat. Patrick Michel, Heran tieteellinen johtaja, huomauttaa, että suuremman asteroidin, läpimitaltaan 730-metrisen Didymoksen, silein alue näyttää olevan sen päiväntasaajaharjanne, jonka yläpuolella on näennäisiä ainevirtoja, ehkä keskipakoliikkeestä sen nopean 2,2 tunnin pyörimisen aikana [esa].
+
+Pienempi asteroidi, läpimitaltaan 151-metrinen Dimorphos, heittää tarkkarajaisen varjon Didymokseen. Kameraan päin on valtava kraatteri, jonka Nasan DART-luotaimen tahallinen törmäys vuonna 2022 jätti ja joka litisti Dimorphoksen toisen puolen koko sen leveydeltä. Kraatterin keskellä työntyy esiin arvoituksellinen sikarinmuotoinen esine tarpeeksi pitkälle heittääkseen selvän varjon [esa].
+
+Kuva erottaa hieman yli 2 metriä pikseliä kohti. Hera on yksityiskohtaisen luonnehdinnan vaiheessaan ja lentää 13–25 kilometrin päässä asteroideista hyperbolisten kaarien sarjassa noin 12 senttimetriä sekunnissa, koska niiden painovoima on liian heikko perinteiselle kiertoradalle [esa].
+
+Tammikuun 2027 jälkipuoliskolla Hera vetäytyy ja vapauttaa kaksi kenkälaatikon kokoista CubeSat-satelliittiaan. Italiassa rakennettu Juventas tekee ensimmäisen tutkaluotauksen asteroidin pinnan alle ja laskeutuu sitten mittaamaan painovoimaa; Luxemburgissa rakennettu Milani kuvaa pintaa spektraalisesti ja mittaa ympäröivää pölyä. Ensi kesäkuuhun mennessä tiimi aikoo kartoittaa suuren osan pinnasta 10 senttimetrin erotuskyvyllä [esa].

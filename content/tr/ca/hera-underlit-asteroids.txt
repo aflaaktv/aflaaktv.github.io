@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera veu dos asteroides rocosos il·luminats des de sota
+D Una nova imatge d'Hera, presa des de 24,9 quilòmetres, mostra el cràter que la sonda DART de la NASA va deixar a Dimorphos, orientat cap a la càmera.
+K La imatge es va prendre el 16 de desembre de 2026 des de 24,9 quilòmetres
+K Didymos fa 730 metres de diàmetre i Dimorphos 151 metres
+K El cràter de DART està orientat cap a la càmera i va aplanar un costat de Dimorphos
+U Què és l'objecte en forma de cigar del cràter
+U Què trobaran els CubeSats sota la superfície
+===
+La missió Hera de l'Agència Espacial Europea ha publicat una imatge dels asteroides Didymos i Dimorphos il·luminats pel Sol des de sota, de manera que cada protuberància i cada arruga projecta una ombra inclinada. La imatge monocroma, de la càmera d'enquadrament d'asteroides d'Hera, es va prendre el matí del 16 de desembre de 2026 des de 24,9 quilòmetres de distància, i l'agència la va publicar el 31 de desembre [esa].
+
+Els investigadors creuen que els dos cossos són munts de runa: conjunts solts de blocs, roques i pols lligats per una gravetat feble i per cohesió. Patrick Michel, investigador principal d'Hera, assenyala que la zona més llisa de l'asteroide més gran, Didymos, de 730 metres de diàmetre, sembla ser la seva cresta equatorial, amb aparents corrents de material damunt, potser pel moviment centrífug durant la seva rotació ràpida de 2,2 hores [esa].
+
+L'asteroide més petit, Dimorphos, de 151 metres de diàmetre, projecta una ombra ben definida sobre Didymos. Orientat cap a la càmera hi ha l'enorme cràter deixat per l'impacte deliberat de la sonda DART de la NASA el 2022, que va aplanar un costat de Dimorphos en tota la seva amplada. Al centre del cràter sobresurt un enigmàtic objecte en forma de cigar, prou per projectar una ombra nítida [esa].
+
+La imatge resol una mica més de 2 metres per píxel. Hera és en la seva fase de caracterització detallada, volant a entre 13 i 25 quilòmetres dels asteroides en una sèrie d'arcs hiperbòlics a uns 12 centímetres per segon, perquè la seva gravetat és massa feble per a una òrbita tradicional [esa].
+
+A la segona meitat de gener de 2027, Hera s'allunyarà i desplegarà els seus dos CubeSats de la mida d'una caixa de sabates. Juventas, fabricat a Itàlia, farà la primera exploració amb radar del subsol d'un asteroide i després aterrarà per mesurar la gravetat; Milani, fabricat a Luxemburg, obtindrà imatges espectrals de la superfície i mesurarà la pols circumdant. Per al juny vinent, l'equip preveu haver cartografiat gran part de la superfície amb una resolució de 10 centímetres [esa].

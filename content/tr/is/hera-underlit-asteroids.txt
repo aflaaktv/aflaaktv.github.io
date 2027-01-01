@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera sér tvö steinsmástirni upplýst að neðan
+D Ný mynd frá Hera, tekin úr 24,9 kílómetra fjarlægð, sýnir gíginn sem DART-geimfar NASA skildi eftir í Dimorphos, snúinn að myndavélinni.
+K Myndin var tekin 16. desember 2026 úr 24,9 kílómetra fjarlægð
+K Didymos er 730 metrar í þvermál og Dimorphos 151 metri
+K DART-gígurinn snýr að myndavélinni og flatnaði aðra hlið Dimorphos
+U Hvað vindillaga hluturinn í gígnum er
+U Hvað CubeSat-gervitunglin finna undir yfirborðinu
+===
+Hera-leiðangur Geimferðastofnunar Evrópu hefur birt mynd af smástirnunum Didymos og Dimorphos upplýstum af sólinni að neðan, þannig að hver bunga og hrukka kastar skáum skugga. Einlita myndin, frá smástirnamyndavél Hera, var tekin að morgni 16. desember 2026 úr 24,9 kílómetra fjarlægð, og stofnunin birti hana 31. desember [esa].
+
+Vísindamenn telja að líkamar tveir séu rústahrúgur: laus söfnun steinblokka, steina og ryks bundin af veikri þyngd og samloðun. Patrick Michel, vísindalegur stjórnandi Hera, bendir á að sléttasta svæði stærra smástirnisins, Didymos, sem er 730 metrar í þvermál, virðist vera miðbaugshryggur hans, með sýnilegum efnisstraumum fyrir ofan, kannski vegna miðflóttahreyfingar á meðan á hröðum snúningi hans stóð í 2,2 klukkustundir [esa].
+
+Minna smástirnið, Dimorphos, 151 metri í þvermál, kastar skýrt afmörkuðum skugga á Didymos. Snúinn að myndavélinni er risavaxni gígurinn eftir viljandi árekstur DART-geimfars NASA árið 2022, sem flatnaði aðra hlið Dimorphos yfir alla breidd hans. Í miðju gígsins stendur dularfullur vindillaga hlutur nógu langt út til að kasta greinilegum skugga [esa].
+
+Myndin greinir rúmlega 2 metra á hvern mynddíla. Hera er í ítarlegum einkennisfasa sínum og flýgur 13 til 25 kílómetra frá smástirnunum í röð breiðboga á um 12 sentímetrum á sekúndu, því þyngd þeirra er of veik fyrir hefðbundna braut [esa].
+
+Á seinni hluta janúar 2027 mun Hera hörfa og setja út tvö CubeSat-gervitungl sín á stærð við skókassa. Ítalsksmíðaði Juventas mun gera fyrstu ratsjármælingu undir yfirborði smástirnis og lenda síðan til að mæla þyngdina; lúxemborgarsmíðaði Milani mun mynda yfirborðið litrófsgreint og mæla rykið umhverfis. Fyrir júní á næsta ári ætlar teymið að hafa kortlagt mikið af yfirborðinu með 10 sentímetra upplausn [esa].

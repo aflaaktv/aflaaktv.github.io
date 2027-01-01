@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera ser to steinasteroider belyst nedenfra
+D Et nytt Hera-bilde, tatt fra 24,9 kilometer, viser krateret NASAs DART-sonde etterlot i Dimorphos, vendt mot kameraet.
+K Bildet ble tatt 16. desember 2026 fra 24,9 kilometer
+K Didymos er 730 meter i diameter og Dimorphos 151 meter
+K DART-krateret vender mot kameraet og flatet ut den ene siden av Dimorphos
+U Hva den sigarformede gjenstanden i krateret er
+U Hva CubeSat-ene vil finne under overflaten
+===
+Den europeiske romfartsorganisasjonens Hera-oppdrag har offentliggjort et bilde av asteroidene Didymos og Dimorphos belyst av Solen nedenfra, slik at hver kul og rynke kaster en skrå skygge. Det monokrome bildet, fra Heras asteroidekamera, ble tatt om morgenen 16. desember 2026 fra 24,9 kilometers avstand, og organisasjonen publiserte det 31. desember [esa].
+
+Forskere tror de to legemene er grushauger: løse samlinger av steinblokker, steiner og støv bundet av svak tyngdekraft og kohesjon. Patrick Michel, vitenskapelig leder for Hera, bemerker at det jevneste området på den største asteroiden, Didymos, med diameter 730 meter, ser ut til å være ekvatorryggen dens, med tilsynelatende materialstrømmer over den, kanskje fra sentrifugalbevegelse under den raske rotasjonen på 2,2 timer [esa].
+
+Den minste asteroiden, Dimorphos, med diameter 151 meter, kaster en skarpt avgrenset skygge på Didymos. Vendt mot kameraet er det enorme krateret etter det bevisste nedslaget fra NASAs DART-sonde i 2022, som flatet ut den ene siden av Dimorphos over hele bredden. Midt i krateret stikker en gåtefull sigarformet gjenstand langt nok ut til å kaste en tydelig skygge [esa].
+
+Bildet oppløser litt mer enn 2 meter per piksel. Hera er i sin fase med detaljert karakterisering og flyr 13 til 25 kilometer fra asteroidene i en serie hyperboliske buer med omtrent 12 centimeter i sekundet, fordi tyngdekraften deres er for svak for en tradisjonell bane [esa].
+
+I andre halvdel av januar 2027 vil Hera trekke seg tilbake og sette ut sine to CubeSat-er på størrelse med skoesker. Den italienskbygde Juventas vil gjøre den første radarundersøkelsen under overflaten av en asteroide og deretter lande for å måle tyngdekraften; den luxembourgskbygde Milani vil avbilde overflaten spektralt og måle støvet rundt. Innen juni neste år planlegger teamet å ha kartlagt mye av overflaten med en oppløsning på 10 centimeter [esa].

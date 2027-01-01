@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera vede due asteroidi rocciosi illuminati dal basso
+D Una nuova immagine di Hera, scattata da 24,9 chilometri, mostra il cratere lasciato dalla sonda DART della NASA su Dimorphos, rivolto verso la fotocamera.
+K L'immagine è stata scattata il 16 dicembre 2026 da 24,9 chilometri
+K Didymos misura 730 metri di diametro e Dimorphos 151 metri
+K Il cratere di DART è rivolto verso la fotocamera e ha appiattito un lato di Dimorphos
+U Che cosa sia l'oggetto a forma di sigaro nel cratere
+U Che cosa troveranno i CubeSat sotto la superficie
+===
+La missione Hera dell'Agenzia spaziale europea ha diffuso un'immagine degli asteroidi Didymos e Dimorphos illuminati dal Sole dal basso, così che ogni protuberanza e ogni ruga proietta un'ombra inclinata. L'immagine monocromatica, della fotocamera di inquadramento degli asteroidi di Hera, è stata scattata la mattina del 16 dicembre 2026 da 24,9 chilometri di distanza, e l'agenzia l'ha pubblicata il 31 dicembre [esa].
+
+I ricercatori ritengono che i due corpi siano cumuli di detriti: insiemi sciolti di blocchi, rocce e polvere tenuti insieme da una debole gravità e dalla coesione. Patrick Michel, responsabile scientifico di Hera, osserva che l'area più liscia dell'asteroide più grande, Didymos, di 730 metri di diametro, sembra essere la sua cresta equatoriale, con apparenti flussi di materiale sopra di essa, forse dovuti al moto centrifugo durante la sua rapida rotazione di 2,2 ore [esa].
+
+L'asteroide più piccolo, Dimorphos, di 151 metri di diametro, proietta un'ombra ben definita su Didymos. Rivolto verso la fotocamera c'è l'enorme cratere lasciato dall'impatto deliberato della sonda DART della NASA nel 2022, che ha appiattito un lato di Dimorphos per tutta la sua larghezza. Al centro del cratere sporge un enigmatico oggetto a forma di sigaro, abbastanza da proiettare un'ombra netta [esa].
+
+L'immagine risolve poco più di 2 metri per pixel. Hera è nella sua fase di caratterizzazione dettagliata e vola a 13-25 chilometri dagli asteroidi in una serie di archi iperbolici a circa 12 centimetri al secondo, perché la loro gravità è troppo debole per un'orbita tradizionale [esa].
+
+Nella seconda metà di gennaio 2027 Hera si allontanerà e dispiegherà i suoi due CubeSat grandi come scatole da scarpe. Juventas, costruito in Italia, eseguirà la prima sonda radar del sottosuolo di un asteroide e poi atterrerà per misurare la gravità; Milani, costruito in Lussemburgo, riprenderà la superficie in modo spettrale e misurerà la polvere circostante. Entro il prossimo giugno la squadra prevede di aver mappato gran parte della superficie con una risoluzione di 10 centimetri [esa].

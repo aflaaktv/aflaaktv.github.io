@@ -55,3 +55,6 @@ trajancamp|Roomalaiset sotilaat rakentavat linnoitusta, Trajanuksen pylväs Room
 denderachurch|Kirkon rauniot Denderan temppelialueella. Kuvassa on paikka, ei vastikään löydetty rakennus
 tunguskaforest|Kaatuneita puita Tunguskan lähellä Leonid Kulikin retkikunnan kuvaamina toukokuussa 1929, 21 vuotta räjähdyksen jälkeen
 chelyabinsktrail|Tšeljabinskin meteorin jättämä vana 15. helmikuuta 2013. Kuvassa ei ole Tunguskan tapahtuma
+dimorphosdart|Dimorphos Nasan DART-luotaimen näkemänä vuonna 2022, ennen törmäystä. Tämä ei ole uusi Hera-kuva.
+vikingbeads|800-luvun viikinkihelmiä ja -kiviä museossa. Nämä eivät ole Uthaugin helmiä.
+mycenaeankrater|Mykeneläinen kellokrateri Mideasta, 1250-1200 eaa., Nafplion arkeologisessa museossa. Se ei ole Iklainasta.

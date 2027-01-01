@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera näeb kahte kivist asteroidi altpoolt valgustatuna
+D Uus Hera pilt, tehtud 24,9 kilomeetri kauguselt, näitab kraatrit, mille NASA DART-sond Dimorphosesse jättis, kaamera poole pööratuna.
+K Pilt tehti 16. detsembril 2026 24,9 kilomeetri kauguselt
+K Didymose läbimõõt on 730 meetrit ja Dimorphose oma 151 meetrit
+K DARTi kraater on kaamera poole ja litsus Dimorphose ühe külje lamedaks
+U Mis on sigarikujuline ese kraatris
+U Mida CubeSatid pinna alt leiavad
+===
+Euroopa Kosmoseagentuuri Hera missioon on avaldanud pildi asteroididest Didymos ja Dimorphos, mida Päike altpoolt valgustab, nii et iga kühm ja korts heidab kaldus varju. Ühevärviline pilt Hera asteroidikaamerast tehti 16. detsembri 2026 hommikul 24,9 kilomeetri kauguselt ja agentuur avaldas selle 31. detsembril [esa].
+
+Teadlased arvavad, et kaks keha on rusuhunnikud: lõdvad rahnude, kivide ja tolmu kogumid, mida seovad nõrk gravitatsioon ja kohesioon. Patrick Michel, Hera teadusjuht, märgib, et suurema asteroidi, 730-meetrise läbimõõduga Didymose, sileim ala näib olevat selle ekvaatoriharja, mille kohal on näilised materjalivoolud, ehk tsentrifugaalliikumisest selle kiire 2,2-tunnise pöörlemise ajal [esa].
+
+Väiksem asteroid, 151-meetrise läbimõõduga Dimorphos, heidab Didymosele selgelt piiritletud varju. Kaamera poole on tohutu kraater, mille NASA DART-sondi tahtlik kokkupõrge 2022. aastal jättis ja mis litsus Dimorphose ühe külje kogu selle laiuses lamedaks. Kraatri keskel ulatub välja mõistatuslik sigarikujuline ese piisavalt kaugele, et heita selget varju [esa].
+
+Pilt eristab veidi üle 2 meetri piksli kohta. Hera on üksikasjaliku iseloomustamise faasis ja lendab asteroididest 13 kuni 25 kilomeetri kaugusel hüperboolsete kaarte reas umbes 12 sentimeetrit sekundis, sest nende gravitatsioon on traditsioonilise orbiidi jaoks liiga nõrk [esa].
+
+2027. aasta jaanuari teisel poolel Hera taandub ja paneb välja oma kaks kingakarbi suurust CubeSati. Itaalias ehitatud Juventas teeb esimese radarsondeerimise asteroidi pinna alla ja maandub seejärel gravitatsiooni mõõtma; Luksemburgis ehitatud Milani kujutab pinda spektraalselt ja mõõdab ümbritsevat tolmu. Järgmiseks juuniks kavatseb meeskond kaardistada suure osa pinnast 10 sentimeetri lahutusega [esa].

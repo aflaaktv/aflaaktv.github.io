@@ -73,3 +73,6 @@ philaepylon|La gran puerta del templo de Isis en Filé, Asuán
 nefertari|El templo de Nefertari en Abu Simbel
 redpyramid|La Pirámide Roja de Dahshur con la luz de la tarde
 komshoqafa|Anubis atiende una momia, relieve de las catacumbas de Kom el-Shoqafa, Alejandría
+dimorphosdart|Dimorphos visto por la nave DART de la NASA en 2022, antes del impacto. No es la nueva imagen de Hera.
+vikingbeads|Cuentas y piedras vikingas del siglo IX en un museo. No son las cuentas de Uthaug.
+mycenaeankrater|Una crátera de campana micénica de Midea, 1250-1200 a. C., en el Museo Arqueológico de Nauplia. No procede de Iklaina.

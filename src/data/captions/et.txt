@@ -55,3 +55,6 @@ trajancamp|Rooma sõdurid ehitavad kindlust, Traianuse sammas Roomas. Valand Rum
 denderachurch|Kiriku varemed Dendera templialal. Fotol on leiukoht, mitte äsja leitud hoone
 tunguskaforest|Langenud puud Tunguska lähedal Leonid Kuliku ekspeditsiooni fotol 1929. aasta maist, 21 aastat pärast plahvatust
 chelyabinsktrail|Tšeljabinski meteoori jälg 15. veebruaril 2013. Fotol ei ole Tunguska sündmus
+dimorphosdart|Dimorphos NASA DART-sondi nähtuna 2022. aastal, enne kokkupõrget. See ei ole uus Hera pilt.
+vikingbeads|9. sajandi viikingihelmed ja -kivid muuseumis. Need ei ole Uthaugi helmed.
+mycenaeankrater|Mükene kellukujuline kraater Mideast, 1250-1200 eKr, Nafplio arheoloogiamuuseumis. See ei pärine Iklainast.

@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera melihat dua asteroid berbatu yang diterangi dari bawah
+D Imej baharu Hera, diambil dari 24.9 kilometer, menunjukkan kawah yang ditinggalkan kapal angkasa DART NASA di Dimorphos menghadap kamera.
+K Imej diambil pada 16 Disember 2026 dari 24.9 kilometer
+K Didymos lebarnya 730 meter dan Dimorphos 151 meter
+K Kawah DART menghadap kamera dan meratakan satu sisi Dimorphos
+U Apakah objek berbentuk cerut di kawah itu
+U Apa yang akan ditemui CubeSat di bawah permukaan
+===
+Misi Hera Agensi Angkasa Eropah telah mengeluarkan imej asteroid Didymos dan Dimorphos yang diterangi Matahari dari bawah, supaya setiap benjolan dan kedutan menimbulkan bayang condong. Gambar monokrom, daripada Kamera Pembingkai Asteroid Hera, diambil pada pagi 16 Disember 2026 dari jarak 24.9 kilometer, dan agensi menerbitkannya pada 31 Disember [esa].
+
+Penyelidik berpendapat kedua jasad itu timbunan puing: kumpulan longgar batu besar, batu dan debu yang diikat graviti lemah dan kohesi. Patrick Michel, penyelidik utama Hera, menyatakan kawasan paling licin asteroid yang lebih besar, Didymos, selebar 730 meter, nampaknya rabung khatulistiwanya, dengan aliran bahan yang jelas di atasnya, mungkin daripada gerakan emparan semasa putaran pantasnya 2.2 jam [esa].
+
+Asteroid yang lebih kecil, Dimorphos, selebar 151 meter, menimbulkan bayang yang jelas pada Didymos. Menghadap kamera ialah kawah bersaiz besar yang ditinggalkan hentaman sengaja kapal angkasa DART NASA pada 2022, yang meratakan satu sisi Dimorphos di seluruh lebarnya. Di tengah kawah, objek misteri berbentuk cerut menonjol cukup jauh untuk menimbulkan bayang yang jelas [esa].
+
+Imej membezakan sedikit lebih daripada 2 meter setiap piksel. Hera berada dalam fasa pencirian terperinci, terbang 13 hingga 25 kilometer dari asteroid dalam siri lengkok hiperbola pada kira-kira 12 sentimeter sesaat, kerana graviti mereka terlalu lemah untuk orbit tradisional [esa].
+
+Pada separuh kedua Januari 2027 Hera akan berundur dan mengerahkan dua CubeSat sebesar kotak kasut. Juventas buatan Itali akan membuat prob radar bawah permukaan pertama asteroid dan kemudian mendarat untuk mengukur graviti; Milani buatan Luxembourg akan mengimej permukaan secara spektrum dan mengukur debu sekeliling. Menjelang Jun depan pasukan merancang memetakan sebahagian besar permukaan hingga 10 sentimeter [esa].

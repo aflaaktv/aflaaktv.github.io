@@ -55,3 +55,6 @@ trajancamp|Soldados romanos constroem um forte, na Coluna de Trajano, em Roma. M
 denderachurch|As ruínas da igreja no recinto do templo de Dendera. A foto mostra o sítio, não o edifício recém-descoberto
 tunguskaforest|Árvores caídas perto do Tunguska, fotografadas pela expedição de Leonid Kulik em maio de 1929, 21 anos depois da explosão
 chelyabinsktrail|O rastro deixado pelo meteoro de Tcheliabinsk em 15 de fevereiro de 2013. A foto não mostra o evento de Tunguska
+dimorphosdart|Dimorphos visto pela sonda DART da NASA em 2022, antes do impacto. Não é a nova imagem da Hera.
+vikingbeads|Contas e pedras viquingues do século IX num museu. Não são as contas de Uthaug.
+mycenaeankrater|Uma cratera em sino micénica de Mideia, 1250-1200 a.C., no Museu Arqueológico de Náuplia. Não é de Iklaina.

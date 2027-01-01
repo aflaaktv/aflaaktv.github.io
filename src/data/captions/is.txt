@@ -55,3 +55,6 @@ trajancamp|Rómverskir hermenn reisa virki, á Trajanusarsúlunni í Róm. Afste
 denderachurch|Rústir kirkjunnar á musterissvæðinu í Dendera. Myndin sýnir staðinn, ekki nýfundna húsið
 tunguskaforest|Fallin tré nálægt Tunguska, ljósmynduð af leiðangri Leoníds Kúlíks í maí 1929, 21 ári eftir sprenginguna
 chelyabinsktrail|Slóðin eftir loftsteininn í Tsjeljabínsk 15. febrúar 2013. Myndin sýnir ekki atburðinn í Tunguska
+dimorphosdart|Dimorphos séður af DART-geimfari NASA árið 2022, fyrir áreksturinn. Þetta er ekki nýja Hera-myndin.
+vikingbeads|Víkingaperlur og steinar frá 9. öld á safni. Þetta eru ekki Uthaug-perlurnar.
+mycenaeankrater|Mýkenískur bjöllukrater frá Midea, 1250-1200 f.Kr., í Fornminjasafninu í Nafplio. Hann er ekki frá Iklaina.

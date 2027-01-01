@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera sheh dy asteroidë shkëmborë të ndriçuar nga poshtë
+D Një imazh i ri i Herës, i marrë nga 24,9 kilometra, tregon kraterin përballë kamerës që anija DART e NASA-s la në Dimorfos.
+K Imazhi u mor më 16 dhjetor 2026 nga 24,9 kilometra
+K Didimosi ka diametër 730 metra dhe Dimorfosi 151 metra
+K Krateri i DART-it është përballë kamerës dhe sheshoi njërën anë të Dimorfosit
+U Çfarë është objekti në formë puroje në krater
+U Çfarë do të gjejnë CubeSat-ët nën sipërfaqe
+===
+Misioni Hera i Agjencisë Evropiane të Hapësirës ka publikuar një imazh të asteroidëve Didimos dhe Dimorfos të ndriçuar nga Dielli nga poshtë, kështu që çdo gungë dhe rrudhë hedh një hije të pjerrët. Fotografia monokromatike, nga kamera e Herës për kornizimin e asteroidëve, u mor në mëngjesin e 16 dhjetorit 2026 nga 24,9 kilometra larg, dhe agjencia e publikoi më 31 dhjetor [esa].
+
+Studiuesit mendojnë se dy trupat janë grumbuj rrënojash: koleksione të lirshme gurësh të mëdhenj, shkëmbinjsh dhe pluhuri të lidhura nga graviteti i dobët dhe kohezioni. Patrick Michel, studiuesi kryesor i Herës, vëren se zona më e lëmuar e asteroidit më të madh, Didimosit, me diametër 730 metra, duket se është kreshta e tij ekuatoriale, me rrjedha të dukshme materiali mbi të, ndoshta nga lëvizja centrifugale gjatë rrotullimit të tij të shpejtë prej 2,2 orësh [esa].
+
+Asteroidi më i vogël, Dimorfosi, me diametër 151 metra, hedh një hije të përcaktuar mirë mbi Didimosin. Përballë kamerës është krateri i madh i lënë nga goditja e qëllimshme e anijes DART të NASA-s në vitin 2022, e cila sheshoi njërën anë të Dimorfosit në të gjithë gjerësinë e tij. Në qendër të kraterit del një objekt enigmatik në formë puroje, i zgjatur mjaftueshëm për të hedhur një hije të dallueshme [esa].
+
+Imazhi dallon pak më shumë se 2 metra për piksel. Hera është në fazën e karakterizimit të hollësishëm, duke fluturuar 13 deri në 25 kilometra nga asteroidët në një seri harqesh hiperbolike me rreth 12 centimetra në sekondë, sepse graviteti i tyre është shumë i dobët për një orbitë tradicionale [esa].
+
+Në gjysmën e dytë të janarit 2027 Hera do të tërhiqet dhe do të lëshojë dy CubeSat-ët e saj sa një kuti këpucësh. Juventasi, i prodhuar në Itali, do të bëjë sondën e parë radarike nën sipërfaqen e një asteroidi dhe pastaj do të ulet për të matur gravitetin; Milani, i prodhuar në Luksemburg, do të fotografojë sipërfaqen në mënyrë spektrale dhe do të masë pluhurin përreth. Deri në qershorin e ardhshëm ekipi planifikon të ketë hartuar pjesën më të madhe të sipërfaqes deri në 10 centimetra [esa].

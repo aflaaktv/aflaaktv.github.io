@@ -73,3 +73,6 @@ philaepylon|Das große Tor des Isis-Tempels von Philae, Assuan
 nefertari|Der Tempel der Nefertari in Abu Simbel
 redpyramid|Die Rote Pyramide von Dahschur im Abendlicht
 komshoqafa|Anubis versorgt eine Mumie, Relief in den Katakomben von Kom el-Schoqafa, Alexandria
+dimorphosdart|Dimorphos, gesehen von der DART-Raumsonde der NASA im Jahr 2022, vor dem Einschlag. Dies ist nicht das neue Hera-Bild.
+vikingbeads|Wikingerperlen und -steine aus dem 9. Jahrhundert in einem Museum. Dies sind nicht die Perlen von Uthaug.
+mycenaeankrater|Ein mykenischer Glockenkrater aus Midea, 1250-1200 v. Chr., im Archäologischen Museum von Nafplio. Er stammt nicht aus Iklaina.

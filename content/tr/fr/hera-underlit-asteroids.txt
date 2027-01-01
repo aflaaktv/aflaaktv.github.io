@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera voit deux astéroïdes rocheux éclairés par en dessous
+D Une nouvelle image de Hera, prise à 24,9 kilomètres, montre le cratère laissé par la sonde DART de la NASA dans Dimorphos, tourné vers l'objectif.
+K L'image a été prise le 16 décembre 2026 à 24,9 kilomètres
+K Didymos mesure 730 mètres de diamètre et Dimorphos 151 mètres
+K Le cratère de DART fait face à l'objectif et a aplati un côté de Dimorphos
+U Ce qu'est l'objet en forme de cigare dans le cratère
+U Ce que les CubeSats trouveront sous la surface
+===
+La mission Hera de l'Agence spatiale européenne a publié une image des astéroïdes Didymos et Dimorphos éclairés par le Soleil par en dessous, de sorte que chaque bosse et chaque ride projette une ombre oblique. L'image en noir et blanc, prise par la caméra de cadrage d'astéroïdes de Hera le matin du 16 décembre 2026 à 24,9 kilomètres de distance, a été publiée par l'agence le 31 décembre [esa].
+
+Les chercheurs pensent que les deux corps sont des amas de débris : des ensembles lâches de blocs, de roches et de poussière liés par une faible gravité et par la cohésion. Patrick Michel, responsable scientifique de Hera, note que la zone la plus lisse du plus grand astéroïde, Didymos, qui mesure 730 mètres de diamètre, semble être sa crête équatoriale, au-dessus de laquelle on distingue des coulées de matière, peut-être dues au mouvement centrifuge pendant sa rotation rapide de 2,2 heures [esa].
+
+Le plus petit astéroïde, Dimorphos, de 151 mètres de diamètre, projette une ombre bien définie sur Didymos. Face à l'objectif se trouve l'immense cratère laissé par l'impact délibéré de la sonde DART de la NASA en 2022, qui a aplati un côté de Dimorphos sur toute sa largeur. Au centre du cratère, un mystérieux objet en forme de cigare dépasse assez pour projeter une ombre nette [esa].
+
+L'image distingue un peu plus de 2 mètres par pixel. Hera est dans sa phase de caractérisation détaillée et vole à 13 à 25 kilomètres des astéroïdes en une série d'arcs hyperboliques à environ 12 centimètres par seconde, car leur gravité est trop faible pour une orbite classique [esa].
+
+Dans la seconde moitié de janvier 2027, Hera s'éloignera et déploiera ses deux CubeSats de la taille d'une boîte à chaussures. Juventas, fabriqué en Italie, réalisera le premier sondage radar sous la surface d'un astéroïde, puis se posera pour mesurer la gravité ; Milani, fabriqué au Luxembourg, imagera la surface par spectroscopie et mesurera la poussière environnante. D'ici juin prochain, l'équipe prévoit d'avoir cartographié une grande partie de la surface avec une résolution de 10 centimètres [esa].
