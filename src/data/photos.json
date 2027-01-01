@@ -1916,5 +1916,605 @@
    "An artist's impression of the Hanging Gardens of Babylon as terraced, planted platforms beside a river, with a ziggurat ",
    "انطباع فنان عن حدائق بابل المعلقة منصات مدرجة مزروعة بجوار نهر، وخلفها زقورة؛ ليست بقايا أثرية"
   ]
+ },
+ "pnyxathens": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#848670",
+  "by": "George E. Koronaios",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:The_Acropolis_of_Athens_from_the_Pnyx_on_January_27,_2020.jpg",
+  "cap": [
+   "The Acropolis of Athens seen from the grassy Pnyx hill, where the citizen assembly met",
+   "الأكروبوليس في أثينا كما يُرى من تل بنيكس العشبي، حيث اجتمعت جمعية المواطنين"
+  ]
+ },
+ "parthenonwest": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 45,
+  "c": "#8a806b",
+  "by": "User:Mountain",
+  "lic": "Public domain",
+  "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Parthenon_from_west.jpg",
+  "cap": [
+   "The marble columns of the Parthenon on the Acropolis against a blue sky",
+   "أعمدة البارثينون الرخامية على الأكروبوليس مقابل سماء زرقاء"
+  ]
+ },
+ "olympiastadium": {
+  "w": 1920,
+  "h": 1272,
+  "x": 50,
+  "y": 45,
+  "c": "#8c937a",
+  "by": "Carole Raddato from FRANKFURT, Germany",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:The_ancient_stadium,_ca._775_BC_-_ca._350_BC,_it_could_accommodate_up_to_40,000_spectators,_Olympia_(16148198000).jpg",
+  "cap": [
+   "The ancient stadium at Olympia, a sand track between grassy banks",
+   "الملعب القديم في أولمبيا، مضمار رملي بين ضفاف عشبية"
+  ]
+ },
+ "alexanderlouvre": {
+  "w": 1920,
+  "h": 1272,
+  "x": 50,
+  "y": 45,
+  "c": "#78664d",
+  "by": "Darafsh",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Statue_of_Alexander_the_Great,_Ma_46_(213).jpg",
+  "cap": [
+   "A marble statue identified as Alexander the Great, arm raised, in a museum",
+   "تمثال رخامي يُعرّف بأنه الإسكندر الأكبر، ذراعه مرفوعة، في متحف"
+  ]
+ },
+ "spartatheatre": {
+  "w": 1920,
+  "h": 1098,
+  "x": 50,
+  "y": 45,
+  "c": "#7c7b6d",
+  "by": "Peulle",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Ancient_Sparta_theatre_overview_(1).jpg",
+  "cap": [
+   "Stone ruins of the ancient theatre of Sparta among olive trees",
+   "أطلال حجرية لمسرح إسبرطة القديم بين أشجار الزيتون"
+  ]
+ },
+ "phoenicianship": {
+  "w": 1666,
+  "h": 1266,
+  "x": 50,
+  "y": 45,
+  "c": "#3f7d5a",
+  "by": "Bukvoed",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Phoenician-merchant-ship-1.jpg",
+  "cap": [
+   "Model of a Phoenician merchant ship with a horse-head prow, oars and a furled sail, in a museum case",
+   "نموذج سفينة تجارية فينيقية بمقدمة على هيئة رأس حصان ومجاديف وشراع مطوي، في واجهة متحف"
+  ]
+ },
+ "carthageruins": {
+  "w": 1920,
+  "h": 1278,
+  "x": 50,
+  "y": 45,
+  "c": "#d8c9a3",
+  "by": "Варвара Каминская",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Ruins_near_Carthage_national_museum,_Tunisia.jpg",
+  "cap": [
+   "Stone ruins and a marble torso above the modern town of Carthage, Tunisia",
+   "أنقاض حجرية وجذع رخامي فوق بلدة قرطاج الحديثة في تونس"
+  ]
+ },
+ "purplemurex": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#c99a6b",
+  "by": "Ryan Hodnett",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Purple_Dye_Murex_(Murice_Spinoso)_(Bolinus_brandaris)_-_Cagliari,_Italy_2024-04-01_(01).jpg",
+  "cap": [
+   "A spiny Bolinus brandaris purple-dye murex shell on sand",
+   "صدفة موركس الصبغة الأرجوانية الشوكية Bolinus brandaris على الرمل"
+  ]
+ },
+ "tyreelbass": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 45,
+  "c": "#7aa7c7",
+  "by": "Ekaterina Kvelidze",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%AD%D0%BB%D1%8C-%D0%91%D0%B0%D1%81%D1%81.jpg",
+  "cap": [
+   "Stone stands and columns of the El Bass archaeological complex at Tyre under a blue sky",
+   "مدرجات حجرية وأعمدة في مجمع البص الأثري في صور تحت سماء زرقاء"
+  ]
+ },
+ "hannibalalps": {
+  "w": 1213,
+  "h": 750,
+  "x": 50,
+  "y": 45,
+  "c": "#2b2b33",
+  "by": "J. M. W. Turner",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Snow_Storm,_Hannibal_and_his_Army_Crossing_the_Alps_-_WGA23167.jpg",
+  "cap": [
+   "Turner's painting Snow Storm: Hannibal and his Army Crossing the Alps, a dark storm over a mountain column",
+   "لوحة ترنر «عاصفة ثلجية: حنبعل وجيشه يعبرون الألب»، عاصفة مظلمة فوق رتل جبلي"
+  ]
+ },
+ "vikingsoseberg": {
+  "w": 1920,
+  "h": 1378,
+  "x": 50,
+  "y": 45,
+  "c": "#5c5956",
+  "by": "Petter Ulleland",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Osebergskipet_2016.jpg",
+  "cap": [
+   "The Oseberg ship on display at the Viking Ship Museum, Oslo.",
+   "سفينة أوسيبيرغ معروضة في متحف سفن الفايكنج في أوسلو."
+  ]
+ },
+ "vikingshipseastallion": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#877465",
+  "by": "William Murphy from Dublin, Ireland",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Sea_Stallion_-_infomatique.jpg",
+  "cap": [
+   "Close-up of the clinker-built hull of Sea Stallion from Glendalough, reconstruction of Skuldelev 2, showing overlapping strakes and iron rivets.",
+   "لقطة قريبة لبدن «حصان البحر من غليندالو» المبني بالألواح المتداخلة، إعادة بناء سكولدليف 2، تبين الصفوف المتداخلة والمسامير الحديدية."
+  ]
+ },
+ "lanseauxmeadows": {
+  "w": 1920,
+  "h": 1080,
+  "x": 50,
+  "y": 45,
+  "c": "#8f926e",
+  "by": "D. Gordon E. Robertson",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:L'Anse_aux_Meadows,_entrance_to_long_house.jpg",
+  "cap": [
+   "Entrance to a reconstructed sod long house at L'Anse aux Meadows, Newfoundland.",
+   "مدخل بيت طويل معاد بناؤه من العشب في لانس أو ميدوز بنيوفاوندلاند."
+  ]
+ },
+ "jellingrunestones": {
+  "w": 1920,
+  "h": 1275,
+  "x": 50,
+  "y": 45,
+  "c": "#75777d",
+  "by": "Ajepbah",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Jelling_rune_stones.1.ajb.jpg",
+  "cap": [
+   "The two Jelling runestones in their protective cases beside Jelling church, Denmark.",
+   "حجرا رونات يلينغ في واقيتيهما بجانب كنيسة يلينغ في الدنمارك."
+  ]
+ },
+ "bayeuxtapestryharold": {
+  "w": 1920,
+  "h": 1673,
+  "x": 50,
+  "y": 45,
+  "c": "#b9aa9e",
+  "by": "Myrabella",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg",
+  "cap": [
+   "Bayeux Tapestry scene 57: the death of King Harold at Hastings, with the Latin titulus HAROLD REX INTERFECTUS EST.",
+   "المشهد 57 من نسيج بايو: موت الملك هارولد في هاستينغز، مع العنوان اللاتيني «قُتل الملك هارولد»."
+  ]
+ },
+ "stonehengetrilithons": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#6d6e62",
+  "by": "TobyEditor",
+  "lic": "CC BY 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Stonehenge_trilithons.jpg",
+  "cap": [
+   "Sarsen uprights and lintels of Stonehenge with birds perched on top",
+   "قوائم وعتبات السارسن في ستونهنج وطيور جاثمة فوقها"
+  ]
+ },
+ "stonehengefromnorth": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#777663",
+  "by": "Sumit Surai",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Stonehenge_from_the_north.jpg",
+  "cap": [
+   "Stonehenge stone circle seen from the north under a cloudy sky",
+   "دائرة ستونهنج الحجرية كما ترى من الشمال تحت سماء غائمة"
+  ]
+ },
+ "gobeklitepeenclosure": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#805732",
+  "by": "Middle East Minorities",
+  "lic": "CC BY 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Circular_stone_enclosure_with_T-shaped_pillars_under_a_roof,_G%C3%B6bekli_Tepe,_%C5%9Eanl%C4%B1urfa_Province,_Turkey,_2024.jpg",
+  "cap": [
+   "Excavated circular enclosure at Göbekli Tepe with T-shaped limestone pillars and dry-stone walls",
+   "حظيرة دائرية منقبة في غوبكلي تبه بأعمدة حجرية جيرية على شكل T وجدران حجرية جافة"
+  ]
+ },
+ "newgrangemound": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#617c8b",
+  "by": "Allie_Caulfield",
+  "lic": "CC BY 2.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:2019-06-07_06-22_Irland_139_Br%C3%BA_na_B%C3%B3inne,_Newgrange,_Megalithic_Tomb.jpg",
+  "cap": [
+   "Grass-covered Newgrange mound with its reconstructed white quartz facade",
+   "تل نيوغرانج المغطى بالعشب وواجهته البيضاء من الكوارتز المعاد بناؤها"
+  ]
+ },
+ "moaieasterisland": {
+  "w": 1920,
+  "h": 2560,
+  "x": 50,
+  "y": 45,
+  "c": "#848475",
+  "by": "Doc James",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Easter_Island2018.jpg",
+  "cap": [
+   "Two moai statues partly buried on the grassy slope at Rano Raraku, Easter Island",
+   "تمثالا مواي مدفونان جزئيًا على منحدر عشبي في رانو راراكو بجزيرة القيامة"
+  ]
+ },
+ "mayacivilization": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 45,
+  "c": "#767a6f",
+  "by": "Wikimedia Commons contributor (see source page)",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Tikal_temple_jaguar.jpg",
+  "cap": [
+   "Temple I at Tikal, a southern lowland city abandoned in the Terminal Classic",
+   "معبد I في تيكال، مدينة في الأراضي المنخفضة الجنوبية هُجرت في أواخر الفترة الكلاسيكية"
+  ]
+ },
+ "mayacalendar": {
+  "w": 1365,
+  "h": 3220,
+  "x": 50,
+  "y": 45,
+  "c": "#afa4a4",
+  "by": "Unknown author",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Codex_Dresdensis-P10.jpg",
+  "cap": [
+   "A page of the Dresden Codex with glyphs and figures",
+   "صفحة من مخطوطة درسدن فيها رموز هيروغليفية وأشكال"
+  ]
+ },
+ "elcastillo": {
+  "w": 1920,
+  "h": 1021,
+  "x": 50,
+  "y": 45,
+  "c": "#9aa7a9",
+  "by": "Daniel Schwen",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+  "cap": [
+   "El Castillo stepped pyramid at Chichen Itza",
+   "هرم إل كاستيو المدرّج في تشيتشن إتزا"
+  ]
+ },
+ "mayaabandoned": {
+  "w": 1600,
+  "h": 1200,
+  "x": 50,
+  "y": 45,
+  "c": "#8d8c8d",
+  "by": "Gary Todd",
+  "lic": "CC0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Tikal_Temple_VI.jpg",
+  "cap": [
+   "Temple VI at Tikal rising above the forest",
+   "معبد VI في تيكال يعلو فوق الغابة"
+  ]
+ },
+ "mayawriting": {
+  "w": 1920,
+  "h": 2880,
+  "x": 50,
+  "y": 45,
+  "c": "#96836d",
+  "by": "Arian Zwegers",
+  "lic": "CC BY 2.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Copan,_Hieroglyphic_Stairway_(15958739725).jpg",
+  "cap": [
+   "Carved hieroglyphic stairway at Copan",
+   "درج منحوت بالهيروغليفية في كوبان"
+  ]
+ },
+ "ibnalhaythamrainbow": {
+  "w": 1656,
+  "h": 2152,
+  "x": 50,
+  "y": 45,
+  "c": "#bfb090",
+  "by": "Kamāl al-Dīn al-Fārisī (1267-1319)",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Kamāl_al-Dīn_al-Fārisī_-_Primary_and_secondary_rainbow_construction,_around_1300.jpg",
+  "cap": [
+   "Kamāl al-Dīn al-Fārisī: Primary and secondary rainbow construction, from Revision of the Optics of Ibn al-Haytham. Around 1300. Title: Tanqīḥ al-Manāẓir li-Ḏawī'l-Abṣār wa'l-Baṣāʾir. Creator/other: Fā",
+   "رسم قوس قزح الأولي والثانوي من كتاب تنقيح المناظر لكمال الدين الفارسي، نحو 1300"
+  ]
+ },
+ "alkhwarizmialgebramanuscript": {
+  "w": 1000,
+  "h": 722,
+  "x": 50,
+  "y": 45,
+  "c": "#a59c8c",
+  "by": "Muḥammad ibn Musa al-Khwarizmi",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Bodleian_MS._Huntington_214_roll332_frame36.jpg",
+  "cap": [
+   "Text pages from Algebra manuscript with geometrical solutions to two quadratic equations.",
+   "صفحات من مخطوطة الجبر فيها حلول هندسية لمعادلتين من الدرجة الثانية"
+  ]
+ },
+ "persepolisrelief": {
+  "w": 1920,
+  "h": 1443,
+  "x": 50,
+  "y": 45,
+  "c": "#827a72",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Persépolis,_Irán,_2016-09-24,_DD_53.jpg",
+  "cap": [
+   "This is a photo of a monument in Iran identified by the ID",
+   "نقش بارز في برسبوليس (تخت جمشيد)، إيران"
+  ]
+ },
+ "romaninsula": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 45,
+  "c": "#736657",
+  "by": "Chabe01",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Insula_Ara_Coeli_-_Rome_(IT62)_-_2021-08-27_-_1.jpg",
+  "cap": [
+   "Insula dell'Ara Coeli, Rome.",
+   "إنسولا ديلارا تشيلي، مبنى سكني روماني في روما"
+  ]
+ },
+ "colosseumhypogeum": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#6e6d6c",
+  "by": "Wilfredo Rodríguez (Wilfredor)",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "src": "https://commons.wikimedia.org/wiki/File:Hypogeum_of_the_Colosseum_seen_from_above,_Rome.jpg",
+  "cap": [
+   "The hypogeum of the Colosseum, the network of underground passages and chambers beneath the arena floor, seen from above, Rome, Italy.",
+   "الحفرة تحت أرضية الكولوسيوم وشبكة ممراتها وغرفها، من الأعلى، روما"
+  ]
+ },
+ "pompeiitemple": {
+  "w": 1920,
+  "h": 1278,
+  "x": 50,
+  "y": 45,
+  "c": "#8e9093",
+  "by": "Jebulon",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "src": "https://commons.wikimedia.org/wiki/File:Temple_of_Jupiter_Pompeii.jpg",
+  "cap": [
+   "The temple of Jupiter, Pompeii, Italy.",
+   "معبد جوبيتر في بومبي، إيطاليا"
+  ]
+ },
+ "romanforumruins": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#7f8583",
+  "by": "Jean-Pol GRANDMONT",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:0_Forum_romain_et_Voie_Sacrée_vus_du_Tabularium.JPG",
+  "cap": [
+   "The Roman Forum seen from the central arch of the Tabularium, Rome",
+   "المنتدى الروماني من قوس التابولاريوم المركزي، روما"
+  ]
+ },
+ "cyrustomb": {
+  "w": 1566,
+  "h": 2350,
+  "x": 50,
+  "y": 45,
+  "c": "#8a8478",
+  "by": "Mohammad Reza Domiri Ganji محمدرضا دومیری گنجی",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Tomb_of_Cyrus_the_Great.jpg",
+  "cap": [
+   "The tomb of Cyrus the Great at Pasargadae, Iran",
+   "ضريح كورش الكبير في باسارغاد، إيران"
+  ]
+ },
+ "houseofwisdomlibrary": {
+  "w": 1948,
+  "h": 1978,
+  "x": 50,
+  "y": 45,
+  "c": "#8a8478",
+  "by": "Zereshk",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg",
+  "cap": [
+   "A library with pupils, from the Maqamat of al-Hariri, Bibliotheque nationale de France",
+   "مخطوطة تصوّر مكتبة وتلاميذها، من مقامات الحريري، محفوظة في المكتبة الوطنية الفرنسية"
+  ]
+ },
+ "induscity": {
+  "w": 1920,
+  "h": 1440,
+  "x": 55,
+  "y": 40,
+  "c": "#c8b1ab",
+  "by": "Saqib Qayyum",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg",
+  "cap": [
+   "The ruins of Mohenjo-daro, with the Buddhist stupa mound on the citadel rising behind the brick streets",
+   "أطلال موهينجو دارو، وتظهر خلف شوارعها المبنية بالطوب كومة الستوبا البوذية على القلعة"
+  ]
+ },
+ "greatbath": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 45,
+  "c": "#cca291",
+  "by": "Saqib Qayyum",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG",
+  "cap": [
+   "The Great Bath at Mohenjo-daro, a brick-lined tank with steps at each end",
+   "الحوض الكبير في موهينجو دارو، حوض مبطّن بالطوب وفي طرفيه سلالم"
+  ]
+ },
+ "indusseal": {
+  "w": 1406,
+  "h": 708,
+  "x": 50,
+  "y": 50,
+  "c": "#ab9b89",
+  "by": "The Metropolitan Museum of Art",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "src": "https://commons.wikimedia.org/wiki/File:Stamp_seal_and_modern_impression-_unicorn_and_incense_burner_%28%3F%29_MET_DP23101_%28cropped%29.jpg",
+  "cap": [
+   "An Indus seal and a modern impression: a short-horned bull below signs of the undeciphered script",
+   "ختم من حضارة السند وطبعته الحديثة: ثور قصير القرنين تحت علامات من الكتابة التي لم تُفكّ"
+  ]
+ },
+ "ashokapillar": {
+  "w": 1920,
+  "h": 2878,
+  "x": 50,
+  "y": 35,
+  "c": "#ada1a6",
+  "by": "Rohit Sharma",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Ananda_Stupa_with_Ashok_lion_pillar_at_vaishali%2C_Bihar_02.jpg",
+  "cap": [
+   "The lion capital of Ashoka's pillar at Sarnath, among the brick remains of stupas",
+   "تاج الأسد على عمود أشوكا في سارناث، بين بقايا الستوبات الطوبية"
+  ]
+ },
+ "ajantacaves": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 55,
+  "c": "#686455",
+  "by": "Amitabha Gupta",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_Ajanta_Caves_from_View_Point%2C_Maharashtra%2C_India_81.jpg",
+  "cap": [
+   "The Ajanta caves cut into the basalt cliff above the Waghora gorge",
+   "كهوف أجانتا المحفورة في جرف البازلت فوق وادي واغورا"
+  ]
+ },
+ "trajancolumnlegion": {
+  "w": 1920,
+  "h": 1481,
+  "x": 50,
+  "y": 45,
+  "c": "#9a8f80",
+  "by": "Joe Mabel",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Trajan's_Column_-_NMR_-_panel_057_A.jpg",
+  "cap": [
+   "Roman legionaries building a fort, a cast from Trajan's Column",
+   "جنود من الفيالق الرومانية يبنون حصناً، قالب من عمود ترايان"
+  ]
  }
 }
