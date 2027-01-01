@@ -1,0 +1,33 @@
+# bcb3dd55c5
+T Varför är Den böjda pyramiden böjd, och kan man gå in?
+D Lutningen ändras halvvägs upp, från 54 grader till 43, troligen för att byggarna ändrade designen under bygget. Och ja, man kan gå in: den öppnade igen för besökare 2019 genom en 79 meter lång tunnel.
+S **Säkert:** Den böjda pyramiden vid Dahshur reser sig i 54 grader och fortsätter i 43 grader ovanför 47 meter.
+S **Sannolikt:** vinkeln sänktes under bygget, antingen på grund av instabilitet, ett ras någon annanstans eller rampens geometri.
+S **Säkert:** den öppnade för turister i juli 2019, för första gången sedan 1965, via en 79 meter lång tunnel.
+S **Okänt:** byggarnas exakta skäl; ingen text från Sneferus hov förklarar ändringen.
+K den böjda pyramiden vid Dahshur reser sig i 54 grader och fortsätter i 43 grader ovanför 47 meter.
+K vinkeln sänktes under bygget, antingen på grund av instabilitet, ett ras någon annanstans eller rampens geometri.
+K den öppnade för turister i juli 2019, för första gången sedan 1965, via en 79 meter lång tunnel.
+U byggarnas exakta skäl; ingen text från Sneferus hov förklarar ändringen.
+===
+Den böjda pyramiden är böjd därför att byggarna ändrade lutningen halvvägs upp, troligen som svar på problem under bygget, och ja, man kan gå in. Den står vid Dahshur, omkring 40 kilometer söder om Kairo, och byggdes för kung Sneferu omkring 2600 f.Kr. som den andra av hans tre pyramider [s1].
+
+## Vad är det egentligen som böjs?
+
+Pyramiden reser sig ur öknen med 54 graders lutning, men ovanför 47 meter är den övre delen byggd med den flackare vinkeln 43 grader, vilket ger den den synligt böjda profilen [s1]. Det är ett övergångsmonument: ett steg bort från de trappstegsformade pyramiderna mot den släta form som följde [s1]. Ovanligt nog är dess ursprungliga polerade kalkstensbeklädnad till stor del intakt, till skillnad från de avklädda pyramiderna i Giza [s1].
+
+## Varför ändra vinkeln?
+
+Flera förklaringar konkurrerar. Den klassiska säger att den branta vinkeln började visa tecken på instabilitet, vilket tvingade fram en flackare lutning för att undvika ras, och att den röda pyramiden som byggdes direkt efter använde 43 grader från basen [s1]. År 1974 föreslog Kurt Mendelssohn att ändringen var en försiktighetsåtgärd efter ett katastrofalt ras av Meidumpyramiden under bygget [s1]. Skadade stenar och ofullbordade delar inuti stöder oro för stabiliteten, men pyramiden visar ingen tydlig deformation, vilket försvagar den tolkningen [s1]. En annan studie skyller på rampens geometri: utrymmet för ramper högst upp blev ytterst begränsat, till och med omöjligt, vid brantare vinklar [s1]. En enklare idé, att Sneferu låg för döden och att byggarna hade bråttom, motsägs av att han omedelbart byggde den röda pyramiden [s1].
+
+## Kan man gå in?
+
+Ja. I juli 2019 öppnade Egypten den böjda pyramiden för turism för första gången sedan 1965 [s1][s2]. Besökare når två kamrar genom en smal 79 meter lång tunnel från den norra ingången [s1], och den lilla satellitpyramiden bredvid, 18 meter hög, öppnade också [s1]. Räkna med en brant och trång nedstigning snarare än en rymlig sal, och kontrollera öppningen samma dag, eftersom tillträdet kan ändras.
+
+## Vad som är säkert och vad som inte är det
+
+- **Säkert:** de två lutningarna, 54 och sedan 43 grader, och återöppningen 2019 [s1][s2].
+- **Sannolikt:** en designändring mitt i bygget, inte en slumpmässig senare skada.
+- **Okänt:** vilket problem som tvingade byggarna.
+
+Kombinera Dahshur med vår [[articles/saqqara-guide|Saqqaraguide]], jämför [[articles/pyramid-casing-stones|Gizas vita beklädnad]] och se [[films/pyramids|hur pyramiderna byggdes]].

@@ -1,0 +1,33 @@
+# bcb3dd55c5
+T Hvorfor er Den skæve Pyramide skæv, og kan man komme ind?
+D Hældningen skifter halvvejs oppe, fra 54 grader til 43, sandsynligvis fordi bygherrerne ændrede designet under byggeriet. Og ja, man kan komme ind: den åbnede igen for besøgende i 2019 gennem en 79 meter lang tunnel.
+S **Sikkert:** Den skæve Pyramide ved Dahshur rejser sig med 54 grader og fortsætter med 43 grader over 47 meter.
+S **Sandsynligt:** vinklen blev reduceret under byggeriet, enten på grund af ustabilitet, et sammenbrud andetsteds eller rampens geometri.
+S **Sikkert:** den åbnede for turister i juli 2019, for første gang siden 1965, via en 79 meter lang tunnel.
+S **Ukendt:** bygherrernes præcise grund; ingen tekst fra Sneferus hof forklarer ændringen.
+K den skæve Pyramide ved Dahshur rejser sig med 54 grader og fortsætter med 43 grader over 47 meter.
+K vinklen blev reduceret under byggeriet, enten på grund af ustabilitet, et sammenbrud andetsteds eller rampens geometri.
+K den åbnede for turister i juli 2019, for første gang siden 1965, via en 79 meter lang tunnel.
+U bygherrernes præcise grund; ingen tekst fra Sneferus hof forklarer ændringen.
+===
+Den skæve Pyramide er skæv, fordi bygherrerne ændrede hældningen halvvejs oppe, sandsynligvis som svar på problemer under byggeriet, og ja, man kan komme ind. Den står ved Dahshur, omkring 40 kilometer syd for Cairo, og blev bygget for kong Sneferu omkring 2600 f.Kr. som den anden af hans tre pyramider [s1].
+
+## Hvad er det præcist, der bøjer?
+
+Pyramiden rejser sig fra ørkenen med 54 graders hældning, men over 47 meter er den øverste del bygget med den fladere vinkel på 43 grader, hvilket giver den den synligt knækkede profil [s1]. Det er et overgangsmonument: et skridt væk fra de trinvise pyramider og hen mod den glatte form, der fulgte [s1]. Usædvanligt nok er dens oprindelige polerede kalkstensbeklædning stadig i vid udstrækning intakt, i modsætning til de afklædte pyramider i Giza [s1].
+
+## Hvorfor ændre vinklen?
+
+Flere forklaringer konkurrerer. Den klassiske siger, at den stejle vinkel begyndte at vise tegn på ustabilitet, hvilket tvang en fladere hældning for at undgå sammenbrud, og at den Røde Pyramide, der blev bygget umiddelbart efter, brugte 43 grader fra bunden [s1]. I 1974 foreslog Kurt Mendelssohn, at ændringen var en forholdsregel efter et katastrofalt sammenbrud af Meidum-pyramiden under byggeriet [s1]. Beskadigede sten og ufærdige dele indeni støtter bekymringen om stabilitet, men pyramiden viser ingen tydelig deformation, hvilket svækker den læsning [s1]. En anden undersøgelse giver rampens geometri skylden: manøvreplads til ramper i toppen blev yderst begrænset, endda umulig, ved stejlere vinkler [s1]. En enklere idé, at Sneferu var døende, og at bygherrerne skyndte sig, modsiges af, at han straks byggede den Røde Pyramide [s1].
+
+## Kan man komme ind?
+
+Ja. I juli 2019 åbnede Egypten Den skæve Pyramide for turisme for første gang siden 1965 [s1][s2]. Besøgende når to kamre gennem en smal 79 meter lang tunnel fra den nordlige indgang [s1], og den lille satellitpyramide ved siden af, 18 meter høj, åbnede også [s1]. Forvent en stejl og trang nedstigning snarere end en rummelig sal, og tjek åbningen på dagen, da adgangen kan ændre sig.
+
+## Hvad der er sikkert, og hvad der ikke er
+
+- **Sikkert:** de to hældninger, 54 og derefter 43 grader, og genåbningen i 2019 [s1][s2].
+- **Sandsynligt:** en designændring midt i byggeriet, ikke en tilfældig senere skade.
+- **Ukendt:** hvilket problem der tvang bygherrerne.
+
+Kombiner Dahshur med vores [[articles/saqqara-guide|Saqqara-guide]], sammenlign [[articles/pyramid-casing-stones|Gizas hvide beklædning]], og se [[films/pyramids|hvordan pyramiderne blev bygget]].
