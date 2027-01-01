@@ -1,0 +1,43 @@
+# 56a993e6be
+T Apakah tulisan paku benar-benar tulisan pertama di dunia?
+D Tulisan paku tumbuh dari kumpulan tulisan awal terbesar yang masih bertahan, yang dibuat di Mesopotamia selatan pada akhir milenium keempat SM. Hieroglif Mesir muncul hampir bersamaan, jadi perebutan tempat pertama tidak bisa dipastikan ke satu tahun tertentu.
+S **Pasti:** lempeng tanah liat tulisan paku purba dari dunia Uruk mencatat barang, angka, dan pejabat, dan aksara ini kemudian menulis banyak bahasa selama lebih dari 3000 tahun.
+S **Kemungkinan besar:** pembuatnya adalah pengurus kuil dan kota yang butuh catatan yang bisa dipercaya.
+S **Diperdebatkan:** apakah tulisan Mesopotamia atau Mesir yang benar-benar lebih tua, dan kapan tulisan paku purba pertama kali mencatat ujaran, bukan benda.
+S **Belum diketahui:** nama penemunya, dan apakah lempeng paling awal dimaksudkan dibaca dalam satu bahasa tertentu.
+K lempeng tanah liat tulisan paku purba dari dunia Uruk mencatat barang, angka, dan pejabat, dan aksara ini kemudian menulis banyak bahasa selama lebih dari 3000 tahun.
+K pembuatnya adalah pengurus kuil dan kota yang butuh catatan yang bisa dipercaya.
+K apakah tulisan Mesopotamia atau Mesir yang benar-benar lebih tua, dan kapan tulisan paku purba pertama kali mencatat ujaran, bukan benda.
+U nama penemunya, dan apakah lempeng paling awal dimaksudkan dibaca dalam satu bahasa tertentu.
+===
+Tulisan paku tumbuh dari kumpulan tulisan awal terbesar yang masih bertahan, yang dibuat di Mesopotamia selatan pada akhir milenium keempat SM. Hieroglif Mesir muncul hampir bersamaan, jadi perebutan tempat pertama tidak bisa dipastikan ke satu tahun tertentu. Yang bisa dikatakan adalah bahwa bukti Mesopotamia menunjukkan, langkah demi langkah, bagaimana tanda pembukuan menjadi aksara yang mampu mencatat bahasa.
+
+## Apa yang ada sebelum tanda berbentuk baji?
+
+Tahap pertama disebut tulisan paku purba. Di Uruk, perkebunan kuil yang besar perlu menghitung pemasukan dan membagi barang, jadi data ekonomi dicatat pada lempeng tanah liat [s1]. Tandanya mula-mula piktograf dan tanda abstrak yang digambar dengan buluh atau tongkat di tanah liat basah [s1]. Baru kemudian cetakan berbentuk baji ditekan ke permukaan dengan ujung stilus, sehingga namanya diambil dari kata Latin untuk baji [s1].
+
+Sebuah lempeng yang bertarikh sekitar 3100–2900 SM, mungkin dari Uruk, mencatat pembagian jelai [s2]. Cetakan bundar mewakili angka, sedangkan tanda lain digambar ke dalam tanah liat [s2]. Benda kecil dengan akibat besar: satu kiriman kini bisa diperiksa setelah orang-orang yang mengirimnya pulang.
+
+## Kapan gambar menjadi tulisan?
+
+Gambar biji-bijian bisa mencatat biji-bijian, tetapi sulit mencatat nama, kata kerja, atau gagasan abstrak. Museum Metropolitan menyebut prinsip rebus sebagai lompatan besar: sebuah tanda bisa mewakili bunyi sekaligus makna asalnya [s1]. Beberapa contoh muncul antara 3200 dan 3000 SM, tetapi tulisan fonetis yang taat asas baru terlihat setelah 2600 SM [s1].
+
+Itu sebabnya sejarawan berdebat soal tanggal lahir persisnya. Kalau tulisan berarti tanda tahan lama untuk barang dan angka, tulisan paku purba sudah memenuhi syarat sangat awal. Kalau berarti sistem yang bisa mencatat kata dan bunyi sebuah bahasa, peralihannya memakan berabad-abad. Menjelang pertengahan milenium ketiga SM, tulisan paku dipakai untuk dokumen ekonomi, keagamaan, politik, sastra, dan keilmuan [s1].
+
+## Seberapa jauh tulisan paku menyebar?
+
+Aksara ini tidak tetap menjadi alat pembukuan lokal. British Museum mencatat bahwa tulisan dimulai di kota-kota Sumeria sekitar 3200 SM untuk mencatat pengumpulan dan pembagian pasokan pangan [s3]. Piktogram disederhanakan menjadi tanda berbentuk baji, satu tanda bisa mewakili suku kata atau kata utuh, dan akhirnya ada lebih dari 600 lambang [s3]. Tulisan paku pertama mewakili bahasa Sumeria; kemudian orang Akkadia, Asyur, dan Babilonia memakainya untuk bahasa mereka sendiri [s3].
+
+Aksara ini dipakai di Mesopotamia lebih dari 3000 tahun, dan menurut British Museum pemakaian terakhir yang diketahui adalah teks astronomi Babilonia dari abad kedua Masehi [s3]. Universitas Hamburg memberi titik akhir berbeda, dengan menyebut ditinggalkan sepenuhnya pada abad pertama SM [s4]. Perselisihannya soal jejak terakhir yang bertahan, bukan soal usia aksara yang luar biasa itu.
+
+## Bagaimana tulisan paku dibaca kembali?
+
+Setelah ditinggalkan, sejarah Mesopotamia hampir sepenuhnya terlupakan [s4]. Sarjana abad kesembilan belas bekerja dari prasasti tiga bahasa, tetapi tidak seperti Batu Rosetta, ketiga versinya ditulis dengan tanda tulisan paku [s4]. Henry Rawlinson menyalin prasasti raksasa Darius I di Behistun dan menuntaskan pembacaan bahasa Persia Kuno [s4].
+
+Empat sarjana lalu bekerja bersamaan pada bahasa Akkadia. Pada 1857 terjemahan tersegel mereka atas prasasti Tiglat-Pileser I dibuka dan sebagian besar sama, menandai berhasilnya pembacaan tulisan paku Akkadia [s4]. Bahasa Sumeria, bahasa yang lebih tua di balik aksara itu, dikenali lewat lempeng dua bahasa dan daftar kata [s4].
+
+## Jadi apakah ini yang pertama?
+
+Nenek moyang tulisan paku termasuk tulisan paling awal yang masih bisa kami periksa, dan perkembangannya terdokumentasi luar biasa baik. Sekitar 6000 lempeng tulisan paku purba dengan lebih dari 38000 baris kini diketahui dari kawasan yang terkait budaya Uruk [s1]. Label paling awal Mesir begitu dekat tarikhnya sehingga menyebut pemenang mutlak akan melampaui bukti.
+
+Untuk kisah yang lebih luas, mulailah dengan [[articles/who-invented-writing|Siapa yang menemukan tulisan?]]. Lalu bandingkan [[articles/rosetta-stone-deciphered|bagaimana Batu Rosetta dibaca]] dan [[articles/undeciphered-ancient-scripts|aksara kuno yang masih belum bisa dibaca]].
