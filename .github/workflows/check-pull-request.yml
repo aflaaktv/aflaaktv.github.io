@@ -1,0 +1,33 @@
+name: Check a pull request
+# Reads the articles and stories of every pull request and refuses what must not go live: no source, no picture or a blank one,
+# a missing language, a subject the site already has, or words that stay out of our texts. The rules are in scripts/gate.mjs.
+# This file and the rules always come from main, so a pull request cannot switch the check off or soften it.
+# The files of the pull request are only read, never run; the job holds no secret and cannot write anything.
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+permissions: {}
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  articles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: The rules, from main
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          path: main
+          persist-credentials: false
+      - name: The site as it would be after the merge
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: refs/pull/${{ github.event.pull_request.number }}/merge
+          path: after
+          persist-credentials: false
+      - run: node main/scripts/gate.mjs after main
