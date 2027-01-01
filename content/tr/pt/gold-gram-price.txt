@@ -1,0 +1,32 @@
+# e24432d0ef
+T Como calcular o preço de um grama de ouro a partir da onça
+D As notícias dão o ouro em dólares por onça. As lojas vendem-no ao grama. Três passos levam de um número ao outro.
+S Divida o preço da onça por 31.1034768 e obtém o grama de ouro puro em dólares.
+S Multiplique pelo câmbio da sua moeda e depois pelo quilate a dividir por 24.
+S A onça do ouro é a onça troy. É mais pesada do que a onça usada na comida.
+S A loja acrescenta o custo do trabalho, o seu lucro e, por vezes, um imposto.
+===
+A notícia diz que o ouro está a tantos dólares. A montra mostra outro número, o do grama, na sua moeda. Os dois podem estar certos, e pode conferir um com o outro na calculadora do telemóvel.
+
+## Primeiro, qual onça?
+
+O ouro é cotado em dólares por onça troy fina. «Fina» quer dizer que só conta o ouro puro, seja qual for o aspeto da barra [lbma]. Uma onça troy são 31.1034768 gramas. A onça comum de um pacote de comida é mais leve, cerca de 28,35 gramas [perth]. Com a onça errada, o resultado sai cerca de 10% acima.
+
+## Os três passos
+
+Tomemos um preço de 3.600 dólares a onça. É um número redondo escolhido para o exemplo, não o preço de hoje.
+
+- **De onça para grama:** 3.600 ÷ 31.1034768 = 115,74 dólares por um grama de ouro puro.
+- **Quilate:** para 18 quilates, 115,74 × 18 ÷ 24 = 86,81 dólares.
+- **Moeda:** multiplique pelo câmbio. Se um dólar compra 0,90 da sua moeda, o grama fica em 86,81 × 0,90 = 78,13.
+
+
+Para 22 quilates use 22 ÷ 24, e para 14 quilates use 14 ÷ 24. [[articles/gold-karats|O que os quilates significam]] está explicado numa página própria.
+
+## Porque é que a loja pede mais
+
+O resultado é o valor só do metal. Uma peça acabada leva ainda o custo do trabalho, o lucro da loja e, em muitos países, um imposto. Uma barra lisa precisa de pouco trabalho. Uma corrente fina de elos pequenos precisa de muito.
+
+Para comparar duas lojas, divida o preço total de cada peça pelo seu peso e ponha o resultado ao lado do preço do grama no mesmo quilate. O que sobra é o que paga acima do ouro.
+
+A [[economy/gold-price|página de preços]] faz estes passos com o preço do dia. Pode escrever o peso, o quilate e o custo do trabalho.
