@@ -1,11 +1,12 @@
 import { videos, news, articles } from './content.js';
+import { economy } from '../data/economy.js';
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // A link to one of our own pieces stays in the reader's language when that piece is translated, and goes to the English
 // page when it is not, so a translated article never points at a page that does not exist yet.
 const linkTo = (lang, to) => {
   const [dir, slug] = to.split('/'), list = dir === 'articles' ? articles : dir === 'news' ? news : dir === 'films' ? videos : null;
   const x = list && list.find((v) => v.slug === slug);
-  const own = !x || !!x[lang];
+  const own = to === 'economy/gold-price' ? !!economy[lang] : !x || !!x[lang];
   return (own ? (lang === 'en' ? '/' : `/${lang}/`) : '/') + to + '/';
 };
 // Turns an article body into HTML, one part per section, so that photos can stand between them. "## " starts a heading; a block of lines with "- " is a list, **…** its bold name; a block of "| … |" lines with a "|---|---|" second line is a table; [id] cites a source from the article's list; [[articles/slug|words]] links to one of our own pieces in the same language.
