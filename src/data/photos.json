@@ -1796,5 +1796,125 @@
    "A phone on a charger. On iPhone 15 and later the charge limit can stop charging at a level you pick, from 80 to 100 percent.",
    "هاتف على الشاحن. وفي iPhone 15 وما بعده يستطيع حد الشحن أن يوقف الشحن عند مستوى تختاره، من 80 إلى 100%."
   ]
+ },
+ "terracottaarmy": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#66615e",
+  "by": "Gary Todd",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/http://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Warriors,_Pit_1_01.jpg",
+  "cap": [
+   "Terracotta warriors in Pit 1 at the mausoleum of Qin Shi Huang, Xi'an",
+   "محاربو الطين في الحفرة الأولى بضريح تشين شي هوانغ، شيان"
+  ]
+ },
+ "greatwallchina": {
+  "w": 1920,
+  "h": 1437,
+  "x": 50,
+  "y": 45,
+  "c": "#7b897c",
+  "by": "Velatrix",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/http://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+  "cap": [
+   "The Great Wall at Jinshanling, north of Beijing",
+   "سور الصين العظيم عند جينشانلينغ شمال بكين"
+  ]
+ },
+ "diamondsutra": {
+  "w": 1920,
+  "h": 1342,
+  "x": 50,
+  "y": 45,
+  "c": "#8e8571",
+  "by": "The colophon, at the inner end, reads: Reverently [caused to be] made for universal free distribution by Wang Jie on behalf of his two parents on the 13th of the 4th moon of the 9th year of Xiantong [i.e. 11th May, CE 868 ].",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Jingangjing.jpg",
+  "cap": [
+   "The Diamond Sutra, printed in 868 AD, from Dunhuang",
+   "سوترا الماس، طُبعت سنة 868م، من دونهوانغ"
+  ]
+ },
+ "forbiddencity": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#988d87",
+  "by": "CEphoto, Uwe Aranas",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Beijing_China_Forbidden-City-03.jpg",
+  "cap": [
+   "The Hall of Supreme Harmony inside the Forbidden City, Beijing",
+   "قاعة الانسجام الأعظم داخل المدينة المحرمة في بكين"
+  ]
+ },
+ "zhangqian": {
+  "w": 1450,
+  "h": 1056,
+  "x": 50,
+  "y": 45,
+  "c": "#8a7a5e",
+  "by": "PHG (19th-century engraving)",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:ZhangQianTravels.jpg",
+  "cap": [
+   "Zhang Qian, the Han envoy whose missions opened the Silk Road, in a 19th-century engraving",
+   "زانغ تشيان، مبعوث أسرة هان الذي فتحت رحلاته طريق الحرير، في نقش من القرن التاسع عشر"
+  ]
+ },
+ "urziggurat": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 50,
+  "c": "#a39894",
+  "by": "Alli Khalil",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Site_in_Nasiriyah_19.jpg",
+  "cap": [
+   "The restored brick facade of the Ziggurat of Ur in southern Iraq, lit by low sun",
+   "واجهة زقورة أور المرممة من الطوب في جنوب العراق، مضيئة بشمس منخفضة"
+  ]
+ },
+ "hammurabistele": {
+  "w": 1215,
+  "h": 2000,
+  "x": 50,
+  "y": 50,
+  "c": "#807d7e",
+  "by": "Mbzt",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+  "cap": [
+   "The black stone stele of Hammurabi in the Louvre, with the king before the seated sun god Shamash above columns of cunei",
+   "مسلة حمورابي الحجرية السوداء في اللوفر، والملك أمام إله الشمس شمش الجالس فوق أعمدة مسمارية"
+  ]
+ },
+ "hanginggardens": {
+  "w": 1450,
+  "h": 1004,
+  "x": 50,
+  "y": 50,
+  "c": "#928e83",
+  "by": "Unknown author",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon.jpg",
+  "cap": [
+   "An artist's impression of the Hanging Gardens of Babylon as terraced, planted platforms beside a river, with a ziggurat ",
+   "انطباع فنان عن حدائق بابل المعلقة منصات مدرجة مزروعة بجوار نهر، وخلفها زقورة؛ ليست بقايا أثرية"
+  ]
  }
 }
