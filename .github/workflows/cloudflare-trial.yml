@@ -86,7 +86,9 @@ jobs:
       - run: tar -xzf trial.tgz dist
       - name: Every page, letter by letter
         run: |
-          set -o pipefail
-          node cloudflare/compare.mjs dist "$URL" 100 | tee out.txt || true
+          set -o pipefail; ok=0
+          node cloudflare/compare.mjs dist "$URL" 100 | tee out.txt || ok=1
           echo "::notice title=compare::$(tr '\n' ' ' < out.txt | cut -c1-900)"
-      - run: node cloudflare/speed.mjs world "$URL"
+          exit $ok
+      - if: always()
+        run: node cloudflare/speed.mjs world "$URL"
