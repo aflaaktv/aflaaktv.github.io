@@ -1,0 +1,42 @@
+# f95e6a1865
+T Kota mana yang pertama di Mesopotamia?
+D Eridu, Uruk, dan Ur, di tepi berawa Sungai Tigris dan Efrat, adalah tempat kehidupan kota, tulisan, dan ziggurat pertama kali bertemu. Reruntuhan bata lumpurnya masih berdiri di Irak selatan.
+S **Pasti:** Uruk, Ur, dan Eridu bermula di tepi rawa air tawar dan menjadi pusat kota besar di Mesopotamia selatan [s1].
+S **Pasti:** di kota-kota inilah tulisan serta kuil bata lumpur megah dan ziggurat mulai muncul [s1].
+S **Kemungkinan besar:** kuil dan gudangnya menimbulkan kebutuhan akan pembukuan, dan pembukuan melahirkan tulisan.
+S **Diperdebatkan:** kota mana yang pantas disebut kota pertama; jawabannya bergantung pada apa yang dianggap kota.
+K Uruk, Ur, dan Eridu bermula di tepi rawa air tawar lalu tumbuh menjadi pusat kota besar [s1].
+K tulisan, kuil megah, dan ziggurat berasal dari kota-kota ini [s1].
+K Ur-Nammu dari Ur membangun ziggurat di Ur, Eridu, Uruk, dan Nippur sekitar 2100 SM [s2].
+U kota mana yang benar-benar pertama, dan sebesar apa penduduk masing-masing pada puncaknya.
+===
+Kota-kota pertama Mesopotamia tumbuh di tempat dua sungai melambat menjadi rawa. Eridu, Uruk, dan Ur berdiri di tepi rawa air tawar di kawasan yang kini Irak selatan, dan UNESCO menyebut dataran delta berawa itu sebagai jantung tempat kota-kota pertama berkembang [s1]. Antara sekitar 5000 dan 3000 SM laut masuk jauh ke daratan, dan kota-kota itu terletak di antara air, gelagah, ikan, dan tanah yang bisa diairi [s1]. Ketika laut kemudian surut dan iklim mengering, kota-kota yang sama merosot, itulah sebabnya reruntuhan bata lumpurnya kini berdiri di gurun [s1].
+
+## Mengapa kota dimulai di sini?
+
+Karena tanahnya sekaligus subur dan sulit. Air banjir harus dialirkan ke ladang lewat kanal, gandum harus disimpan untuk tahun yang buruk, dan perahu mengangkut barang menyusuri sungai serta rawa. UNESCO mendaftar apa yang menyusul: ziggurat, kuil, istana, tembok kota dan bangunan air, masyarakat berkelas, makam raja, kawasan suci, gudang umum, dan permukiman penduduk yang luas [s1]. Sebuah desa bisa menghidupi dirinya dari ingatan. Kota berisi ribuan orang tidak bisa, jadi kota memerlukan pejabat, takaran, jatah, dan catatan.
+
+Kebutuhan itulah penjelasan lazim bagi tulisan. UNESCO menyatakannya langsung: pengendalian terpusat atas sumber daya dan surplus melahirkan sistem tulisan pertama dan arsip administrasi [s1]. Lempeng tanah liat paling awal bukan puisi. Isinya catatan tentang gandum, hewan, tenaga kerja, dan barang, ditekan ke tanah liat yang tersedia tanpa habis di Mesopotamia selatan.
+
+## Apa yang diberikan tiap kota?
+
+| Kota | Yang membuatnya terkenal | Yang masih tersisa |
+| --- | --- | --- |
+| Eridu | Salah satu pusat kota tertua, dengan kuil yang dibangun ulang di tempat suci yang sama [s1] | Sisa bata lumpur yang terkikis dan sebuah ziggurat, sebagian besar ditimbun kembali setelah penggalian [s1] |
+| Uruk | Tulisan awal, kompleks kuil megah, dan kota Gilgames dalam epos [s1][s3] | Gundukan tanah raksasa dan sisa zigguratnya [s1] |
+| Ur | Makam Kerajaan, dan ziggurat paling terawat di Irak [s4] | Ziggurat besar Ur-Nammu, dengan tingkat bawahnya dipugar [s2] |
+
+Ur menunjukkan kekayaan yang bisa dikumpulkan sebuah kota. Penggalian Leonard Woolley pada 1920-an dan 1930-an, kerja sama British Museum dan Penn Museum, menemukan lebih dari 2.000 makam, di antaranya 16 yang berdiri terpisah sebagai makam raja, termasuk makam Ratu Puabi dengan hiasan kepala emasnya [s4]. Beberapa abad setelah makam-makam itu, sekitar 2100 SM, Ur-Nammu menjadikan Ur ibu kota sebuah kerajaan dan membangun ziggurat di Ur, Eridu, Uruk, dan Nippur [s2]. Menara di Ur, diselesaikan putranya Shulgi dan dibangun ulang sekitar 1.500 tahun kemudian oleh Nabonidus, masih menjadi menara kuil paling terawat di Irak [s4].
+
+## Benarkah itu kota-kota pertama?
+
+Tergantung definisinya. Jika kota berarti permukiman besar dan padat dengan bangunan umum megah, kerajinan khusus, administrasi, dan tulisan, maka Uruk pada akhir milenium keempat SM termasuk kasus jelas paling awal di mana pun, dan urutan kuil di Eridu menjangkau lebih awal lagi. Jika kota hanya berarti permukiman tetap berisi beberapa ratus orang, maka desa pertanian di tempat lain lebih tua. Klaim yang jujur lebih sempit dan lebih kuat: di Mesopotamia selatan, beberapa kota sejati paling awal di dunia muncul bersamaan, dan kota-kota itu meninggalkan tulisan pertama yang bisa kita baca.
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** Uruk, Ur, dan Eridu adalah pusat keagamaan, politik, ekonomi, dan budaya yang besar, dan tulisan serta ziggurat bermula di dunia ini [s1].
+- **Kemungkinan besar:** gudang kuil dan jatah negara menciptakan tekanan pembukuan yang melahirkan tulisan.
+- **Diperdebatkan:** urutan ketiga kota itu dan jumlah penduduk tepatnya, karena bata lumpur terkikis dan baru sebagian yang digali [s1].
+- **Belum diketahui:** bagaimana pemerintahan kota pertama benar-benar bekerja sehari-hari, sebelum ada naskah yang menggambarkannya.
+
+Dari sini, baca [[articles/hammurabi-code|Kode Hammurabi]], [[articles/gilgamesh-epic|Epos Gilgames]], [[articles/ziggurats-explained|untuk apa ziggurat]] dan [[articles/babylon-hanging-gardens|Taman Gantung Babilonia]].
