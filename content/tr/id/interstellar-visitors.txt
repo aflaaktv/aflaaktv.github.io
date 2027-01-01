@@ -1,0 +1,42 @@
+# 241e23eab5
+T Tiga pengunjung dari bintang lain: ʻOumuamua, Borisov dan 3I/ATLAS
+D Hanya tiga benda yang diketahui datang dari luar tata surya kita. Dua jelas komet. Yang pertama, ʻOumuamua, aneh, dan penjelasan alami cocok dengannya.
+S ʻOumuamua datang pada 2017, Borisov pada 2019 dan ATLAS pada 2025.
+S Kita tahu mereka pendatang dari kecepatannya: Matahari tidak bisa menahan mereka.
+S Tidak satu pun pernah berbahaya bagi Bumi, dan ketiganya pergi untuk selamanya.
+S Pencarian radio pada 3I/ATLAS tidak menemukan sinyal yang berasal darinya.
+K Ketiganya menempuh jalur terbuka yang tidak menutup mengelilingi Matahari.
+K Borisov dan ATLAS melepaskan gas dan debu seperti komet.
+K 3I/ATLAS tidak lebih dekat dari 270 juta kilometer dari kita.
+U Dari bintang mana masing-masing berasal.
+U ʻOumuamua terbuat dari apa. Tidak ada yang punya foto dekatnya.
+U Berapa banyak yang lewat tanpa terlihat setiap tahun.
+===
+Tiga benda dari bintang lain telah terlihat melintasi tata surya kita [esa]. Angka di depan setiap nama adalah urutannya dalam daftar, dan huruf I berarti antarbintang.
+
+## Apa itu tiga benda antarbintang ini?
+
+| | 1I/ʻOumuamua | 2I/Borisov | 3I/ATLAS |
+|---|---|---|---|
+| Ditemukan | 19 Oktober 2017, Hawaii [oum] | 30 Agustus 2019, oleh astronom amatir [bor] | 1 Juli 2025, Chili [atl] |
+| Ukuran | Panjang hingga 400 m, mungkin sepuluh kali lebih panjang daripada lebarnya [oum] | Inti kurang dari sekitar 1 km [bor] | Antara 440 m dan 5,6 km [atl] |
+| Rupanya | Titik cahaya, tanpa ekor [oum] | Komet biasa | Komet bergas dan berdebu |
+| Asalnya | Bintang tak dikenal | Bintang tak dikenal | Bintang tak dikenal |
+
+## Bagaimana kita tahu mereka dari luar?
+Dari kecepatannya. Benda milik Matahari hanya bisa bergerak secepat itu sebelum lepas. Ketiganya tiba lebih cepat dari batas itu. 3I/ATLAS bergerak sekitar 58 km per detik saat masih jauh dari Matahari [age]. Pada titik terdekatnya ke Matahari, di akhir Oktober 2025, ia mencapai sekitar 250 ribu kilometer per jam [esa]. Lacak jalurnya ke belakang, dan jalur itu tidak pernah menutup [atl].
+
+## Apakah ʻOumuamua pesawat alien?
+Tidak ada bukti bahwa itu. Gagasan itu tumbuh dari teka-teki nyata: benda itu sedikit bertambah cepat saat pergi, seperti komet ketika gas mendorongnya, tetapi tidak ada gas yang terlihat.
+
+Pada 2023 dua peneliti menawarkan jawaban sederhana. Es yang telah lama berada di antara bintang-bintang dihantam radiasi, yang mengunci hidrogen di dalamnya. Ketika Matahari menghangatkan ʻOumuamua, hidrogen itu lolos dan memberi dorongan lembut. Hidrogen tak terlihat bagi teleskop yang mengamati [hyd]. Ini cocok dengan pengukuran, meski kini tak bisa diuji karena benda itu jauh di luar jangkauan kita.
+
+## Dan 3I/ATLAS?
+Itu komet, dan ESA mengatakannya dengan jelas: bentuk dan perilakunya adalah benda berisi es yang mengeluarkan gas dan debu [esa]. Teleskop radio Green Bank juga mendengarkannya, pada 18 Desember 2025, sehari sebelum benda itu paling dekat dengan kita. Pencarian itu akan menangkap pemancar sepersepuluh watt, lebih lemah dari ponsel. Ia tidak menemukan sinyal dari komet ini [gbt].
+
+Yang membuatnya luar biasa adalah usianya. Geraknya menunjukkan usianya antara 3 dan 11 miliar tahun [age]. Matahari berusia 4,6 miliar tahun. Mungkin kita menyaksikan sesuatu yang lebih tua dari tata surya kita sendiri lewat.
+
+## Akankah ada yang keempat?
+Sangat mungkin, dan segera. Observatorium Rubin di Chili kini memindai langit malam demi malam. Perkiraan apa yang akan ditemukannya dalam sepuluh tahun berkisar dari lima sampai seratus [ng]. Pada Juni 2026 sebuah kemungkinan pengunjung keempat dilaporkan dari datanya, lalu ditarik kembali ketika tim observatorium itu sendiri membuktikan titik-titik cahaya itu bukan satu benda yang sama [rub].
+
+Sebagian besar batu yang lewat dekat kita berasal dari sini. Salah satunya akan sangat dekat pada 2029: [[articles/apophis-2029|akankah Apophis menabrak Bumi?]] Dan sinyal paling aneh yang pernah dianggap pesan dari bintang punya halamannya sendiri: [[articles/wow-signal|sinyal Wow!]].
