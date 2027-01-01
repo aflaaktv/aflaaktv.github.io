@@ -1098,5 +1098,20 @@
    "A Huawei store. The nova 17 Super Edition goes on sale in China on 5 January.",
    "متجر هواوي. يُطرح nova 17 Super Edition في الصين في 5 يناير."
   ]
+ },
+ "siliconwafer": {
+  "w": 1732,
+  "h": 1750,
+  "x": 50,
+  "y": 50,
+  "c": "#2b4a5a",
+  "by": "Inductiveload",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Silicon_wafer.jpg",
+  "cap": [
+   "A silicon wafer. The new law moves the rules on advanced chip exports from regulation into statute.",
+   "رقاقة سيليكون. ينقل القانون الجديد قواعد تصدير الرقائق المتقدمة من اللوائح إلى نص القانون."
+  ]
  }
 }
