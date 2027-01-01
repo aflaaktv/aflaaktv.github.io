@@ -1053,5 +1053,50 @@
    "كراتير ميسيني من ميديا، 1250-1200 قبل الميلاد، في متحف نافبليو الأثري. ليس من إكلاينا."
   ],
   "tall": 1100
+ },
+ "serverhall": {
+  "w": 2048,
+  "h": 1360,
+  "x": 50,
+  "y": 50,
+  "c": "#2b3a46",
+  "by": "BalticServers.com",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+  "cap": [
+   "A data centre hall. Grok 5 was trained on the Colossus supercluster.",
+   "قاعة في مركز بيانات. دُرّب Grok 5 على عنقود كولوسوس العملاق."
+  ]
+ },
+ "laptopcode": {
+  "w": 6000,
+  "h": 4000,
+  "x": 50,
+  "y": 50,
+  "c": "#3a4a5a",
+  "by": "Marc Mueller",
+  "lic": "CC0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Macro_laptop_coding_(Unsplash).jpg",
+  "cap": [
+   "A laptop screen of code. The app sent uncommitted changes from Git repositories.",
+   "شاشة حاسوب مليئة بالشيفرة. أرسل التطبيق تغييرات غير محفوظة من مستودعات Git."
+  ]
+ },
+ "huaweistore": {
+  "w": 1800,
+  "h": 1200,
+  "x": 50,
+  "y": 45,
+  "c": "#7a1f2b",
+  "by": "Windmemories",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:20211213_Huawei_store_at_Yoyo_Park.jpg",
+  "cap": [
+   "A Huawei store. The nova 17 Super Edition goes on sale in China on 5 January.",
+   "متجر هواوي. يُطرح nova 17 Super Edition في الصين في 5 يناير."
+  ]
  }
 }
