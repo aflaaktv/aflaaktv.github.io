@@ -4,29 +4,29 @@ on:
     branches: [cloudflare-trial]
     paths: ['cloudflare/**', '.github/workflows/cloudflare-trial.yml']
 permissions: {}
-concurrency:
-  group: cloudflare-trial
-  cancel-in-progress: true
 jobs:
-  # Public look-ups only, no key: what a name server move has to carry over, and how the live site answers today.
-  look:
+  # Tries how one job takes over the files another one made for GitHub Pages. Publishes nothing.
+  make:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 3
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - run: mkdir -p dist/a && echo hello > dist/a/index.html
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
-          persist-credentials: false
-      - run: bash cloudflare/domain.sh
-  # Says only whether the trial's key is still stored. Never the key.
-  key:
+          path: dist
+  take:
+    needs: make
     runs-on: ubuntu-latest
-    timeout-minutes: 2
-    environment: cloudflare-trial
-    permissions: {}
+    timeout-minutes: 3
+    permissions:
+      contents: read
+      actions: read
     steps:
       - env:
-          STORED: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          echo "::notice title=key::stored: $STORED"
+          gh run download "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY" -n github-pages -D got
+          mkdir dist && tar -xf got/artifact.tar -C dist && rm -r got
+          echo "::notice title=take::$(cat dist/a/index.html)"
