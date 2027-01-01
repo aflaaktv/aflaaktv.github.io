@@ -1,0 +1,65 @@
+# 732810072c
+T Bulan purnama 2027: setiap tanggal dan waktu, dan supermoon
+D Bulan purnama terbesar 2027 pada 22 Januari. Yang terkecil pada 18 Juli, dan tahun ini punya 12 bulan purnama dan 13 bulan baru.
+S Bulan purnama 22 Januari adalah yang terdekat tahun ini, sekitar 357,600 km.
+S Bulan purnama 20 Februari (21 Februari di Asia) adalah supermoon kedua dan terakhir 2027.
+S Bulan purnama 20 Mei adalah bulan biru musiman.
+S Bulan purnama 18 Juli yang terjauh, sekitar 406,000 km.
+S Tak satu pun dari tiga gerhana bulan 2027 memerahkan Bulan. Ketiganya peredupan samar.
+K Waktu setiap bulan purnama dan bulan baru sepanjang tahun, sampai ke menitnya.
+K Supermoon tampak paling banyak 14% lebih lebar daripada bulan purnama terkecil.
+K Bulan tampak besar di dekat horizon pada bulan purnama mana pun, super atau bukan.
+U Mengapa otak melihat Bulan lebih besar di dekat horizon. Ilmuwan belum sepakat pada satu penjelasan.
+U Hari pertama bulan Islam, sebelum hilal diumumkan. Bulan baru di sini adalah yang astronomis, bukan yang terlihat.
+===
+Bulan purnama berikutnya pada 22 Januari 2027 pukul 12:17 UTC, yaitu 7:17 AM di New York dan 5:47 PM di Delhi [usno]. Itu juga bulan purnama terdekat tahun ini [nasa]. Tabelnya memberi sepanjang tahun.
+
+## Tanggal bulan purnama dan bulan baru pada 2027
+Waktu UTC berasal dari Observatorium Angkatan Laut Amerika Serikat [usno], dan kami mengubahnya menjadi waktu jam setempat. London sama dengan UTC pada musim dingin, dan satu jam lebih maju dari 28 Maret sampai 30 Oktober. Namanya nama tradisional Amerika Utara [names].
+
+| Nama | Purnama, UTC | New York | Delhi | Bulan baru, UTC |
+| --- | --- | --- | --- | --- |
+| Wolf Moon | 22 Jan, 12:17 | 22 Jan, 7:17 AM | 22 Jan, 5:47 PM | 7 Jan, 20:24 |
+| Snow Moon | 20 Feb, 23:23 | 20 Feb, 6:23 PM | 21 Feb, 4:53 AM | 6 Feb, 15:56 |
+| Worm Moon | 22 Mar, 10:44 | 22 Mar, 6:44 AM | 22 Mar, 4:14 PM | 8 Mar, 09:29 |
+| Pink Moon | 20 Apr, 22:27 | 20 Apr, 6:27 PM | 21 Apr, 3:57 AM | 6 Apr, 23:51 |
+| Flower Moon | 20 Mei, 10:59 | 20 Mei, 6:59 AM | 20 Mei, 4:29 PM | 6 Mei, 10:58 |
+| Strawberry Moon | 19 Jun, 00:44 | 18 Jun, 8:44 PM | 19 Jun, 6:14 AM | 4 Jun, 19:40 |
+| Buck Moon | 18 Jul, 15:45 | 18 Jul, 11:45 AM | 18 Jul, 9:15 PM | 4 Jul, 03:02 |
+| Sturgeon Moon | 17 Agu, 07:29 | 17 Agu, 3:29 AM | 17 Agu, 12:59 PM | 2 Agu, 10:05 dan 31 Agu, 17:41 |
+| Harvest Moon | 15 Sep, 23:03 | 15 Sep, 7:03 PM | 16 Sep, 4:33 AM | 30 Sep, 02:36 |
+| Hunter's Moon | 15 Okt, 13:47 | 15 Okt, 9:47 AM | 15 Okt, 7:17 PM | 29 Okt, 13:36 |
+| Beaver Moon | 14 Nov, 03:26 | 13 Nov, 10:26 PM | 14 Nov, 8:56 AM | 28 Nov, 03:24 |
+| Cold Moon | 13 Des, 16:09 | 13 Des, 11:09 AM | 13 Des, 9:39 PM | 27 Des, 20:12 |
+
+Jika saat tepatnya jatuh pada siang hari Anda, lihatlah malam terdekat dengannya. Bulan tampak purnama sekitar satu hari di tiap sisinya.
+
+Agustus punya dua bulan baru. Yang 2 Agustus adalah Bulan yang menutup Matahari dalam [[articles/eclipse-2027-cities|gerhana total dari Spanyol ke Yaman]].
+
+## Apakah ada bulan biru pada 2027?
+Ada, pada 20 Mei, meski Bulannya tidak biru. Ada dua arti. Yang lebih tua adalah bulan purnama ketiga dalam satu musim yang punya empat, dan itulah yang 20 Mei. Yang lebih baru adalah bulan purnama kedua dalam satu bulan kalender, dan 2027 tidak punya. Yang jenis itu berikutnya pada 31 Desember 2028 [blue], dan ia memerah pada malam yang sama, dalam [[articles/next-blood-moon|gerhana bulan total berikutnya]].
+
+## Bulan purnama mana yang supermoon?
+Tergantung definisinya. Fred Espenak, yang bertahun-tahun membuat tabel gerhana NASA, menghitung bulan purnama sebagai super bila ia sudah menempuh setidaknya 90% jalan dari titik terjauh orbitnya ke titik terdekat [perigee]. Dua bulan purnama 2027 lulus ujian itu:
+
+| Bulan purnama | Jarak |
+| --- | --- |
+| 22 Januari | 357,644 km [perigee] |
+| 20 Februari | 363,306 km [perigee] |
+| 18 Juli, yang terjauh tahun ini | 405,973 km [apogee] |
+
+Bulan Januari bukan rekor. Bulan purnama 24 Desember 2026 lebih dekat, 356,740 km, dan yang 10 Februari 2028 akan lebih dekat lagi, 356,720 km [perigee].
+
+## Apakah Anda akan menyadari bedanya?
+Hampir tidak. Supermoon bisa tampak 14% lebih lebar daripada bulan purnama terkecil dan sampai 30% lebih terang, tetapi tak ada yang melihat keduanya berdampingan [jpl]. Yang benar-benar mencolok adalah Bulan yang baru terbit. Ia tampak sangat besar di samping rumah dan bukit, lalu seperti menyusut saat naik. Itu terjadi pada setiap bulan purnama, dan ilmuwan masih belum yakin mengapa [jpl].
+
+Jadi lihatlah ke timur sekitar matahari terbenam pada tanggal-tanggal di tabel. Itu lebih penting daripada kata "super". Apa lagi yang dibawa tahun ini ada di [[articles/sky-2027|langit 2027, bulan demi bulan]].
+
+## Apakah ada gerhana bulan pada 2027?
+Tiga, dan semuanya penumbra: Bulan melewati bagian luar bayangan Bumi yang pucat dan tidak memerah [eclipses].
+
+| Tanggal | Apa yang bisa Anda lihat |
+| --- | --- |
+| 20 Februari, 23:13 UTC | Peredupan tipis di satu tepi, terlihat dari Amerika, Eropa, Afrika dan Asia |
+| 18 Juli, 16:03 UTC | Tidak ada: Bulan hampir tak menyentuh bayangan |
+| 17 Agustus, 07:14 UTC | Peredupan sangat samar, terlihat dari Amerika dan Pasifik |
