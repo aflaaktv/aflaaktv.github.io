@@ -1128,5 +1128,20 @@
    "The Virginia State Capitol in Richmond, where the governor signed Executive Order 27 on 31 December.",
    "مبنى كابيتول ولاية فرجينيا في ريتشموند، حيث وقّعت الحاكمة الأمر التنفيذي 27 في 31 ديسمبر."
   ]
+ },
+ "mathboard": {
+  "w": 1600,
+  "h": 1200,
+  "x": 50,
+  "y": 50,
+  "c": "#2f3b33",
+  "by": "Wallpoper",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Pure-mathematics-formulæ-blackboard.jpg",
+  "cap": [
+   "A blackboard of mathematical formulas. The repository states its claims in Lean, not in prose.",
+   "سبورة مليئة بالصيغ الرياضية. يعرض المستودع ادعاءاته بلغة Lean لا بالنثر."
+  ]
  }
 }
