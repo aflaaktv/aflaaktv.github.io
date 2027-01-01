@@ -1,0 +1,46 @@
+# 1ece664f0e
+T Apakah kendi Baghdad benar-benar baterai kuno?
+D Replika kendi itu bisa menghasilkan tegangan kecil, tetapi tidak ada kawat, penyambung, teks, atau benda berlapis listrik yang menunjukkan ada orang zaman kuno memakainya sebagai baterai. Kerabatnya berisi mantra pelindung, dan ke sanalah bukti menunjuk.
+S **Pasti:** kendi itu berisi silinder tembaga dan batang besi yang disegel dengan bitumen, dan wadah serupa berisi papirus.
+S **Kemungkinan besar:** itu wadah untuk mantra pelindung, seperti kerabatnya dari Ctesiphon dan Seleucia.
+S **Diperdebatkan:** tanggal persisnya, Parthia atau Sasan, karena penggaliannya tercatat buruk.
+S **Tidak diketahui:** apa tepatnya yang dimasukkan ke kendi ini, dan di mana aslinya sekarang.
+K Kendi itu berisi silinder tembaga dan batang besi yang disegel dengan bitumen, dan wadah serupa berisi papirus.
+K Itu kemungkinan wadah untuk mantra pelindung, seperti kerabatnya dari Ctesiphon dan Seleucia.
+K Tidak ada benda berlapis listrik dari masa itu yang dikenal.
+U Apa tepatnya yang dimasukkan ke kendi ini, tanggal persisnya, dan di mana aslinya sekarang.
+===
+Replika kendi Baghdad bisa menghasilkan tegangan kecil, tetapi tidak ada kawat, penyambung, teks, atau benda berlapis listrik yang menunjukkan ada orang zaman kuno memakainya sebagai baterai. Kerabatnya berisi mantra pelindung, dan ke sanalah bukti menunjuk. Ini salah satu kasus yang ditimbang dalam [[articles/are-ancient-mystery-objects-real|tinjauan kami atas klaim misteri kuno]].
+
+## Apa yang ditemukan, dan di mana?
+
+Bendanya berasal dari Khujut Rabu, dekat Baghdad dan tidak jauh dari Ctesiphon kuno, dalam penggalian pada 1936 [s1]. Wilhelm König, yang bekerja di Museum Irak, menggambarkan vas tanah liat kuning cerah setinggi sekitar 15 sentimeter, lehernya dibuang, dengan silinder tembaga setinggi 9 sentimeter dan garis tengah 26 milimeter dipasang di dalamnya dengan aspal, dan batang besi yang teroksidasi sepenuhnya ditahan di dalam silinder oleh sumbat aspal [s1].
+
+Bahkan tanggalnya lunak. König menempatkannya pada periode Parthia, tetapi St John Simpson dari British Museum mengatakan buktinya sangat lemah dan gaya tembikarnya Sasan, dari abad-abad setelah Parthia [s2]. Penggalian awal dan konteksnya tidak tercatat baik [s2], jadi kendi itu masuk sejarah dengan labelnya sudah separuh hilang.
+
+## Dari mana gagasan baterai berasal?
+
+Pada 1938 König menerbitkan makalah yang judulnya sendiri sebuah pertanyaan: sebuah sel galvanik dari periode Parthia? [s1]. Ia pernah melihat benda perak halus dengan lapisan emas sangat tipis dan bertanya-tanya apakah benda itu dilapis listrik, dan ia pernah melihat pandai perak Baghdad menyepuh dengan pot keramik [s1].
+
+Kedua penopang itu kemudian runtuh. Benda-benda kuno itu disepuh dengan merkuri, teknik sepuh api yang tidak perlu arus, dan Paul Craddock dari British Museum mengatakan belum pernah ada bukti tak terbantahkan untuk teori pelapisan listrik [s2]. Dan cara para pandai perak itu ternyata cocok dengan proses yang ditemukan di Birmingham pada 1839, bukan warisan dari zaman kuno [s1]. Pertanyaan König wajar pada 1938. Menjaganya sebagai fakta setelah jawaban itu tidak wajar.
+
+## Tetapi replikanya memang menghasilkan tegangan
+
+Benar. Isi salinan dengan cuka atau elektrolit lain dan tembaga serta besi membentuk sel sederhana; rekonstruksi pengajaran di Smith College dilaporkan sekitar 1,1 volt [s3]. Itu kimia nyata, dan tak seorang pun perlu menyangkalnya.
+
+Yang dibuktikan adalah kemampuan, bukan pemakaian. Dua logam berbeda dalam asam akan melakukan itu, entah pembuatnya bermaksud atau tidak. Untuk pemakaian kita akan mengharapkan perangkat lainnya: cara menyambung tabung tembaga, yang tidak menonjol melewati sumbat bitumen, kawat atau terminal, sisa cairan, dan terutama benda yang benar-benar dilapisi listrik. Tidak satu pun ditemukan. Uji Emmerich Paszthory juga menunjukkan bahwa menyegel tembaga seperti aslinya disegel membuat sel cepat berhenti, karena butuh oksigen, dan bahwa elektrode besi tererosi dengan pola yang tidak ditunjukkan batang itu [s4].
+
+## Lalu untuk apa kendi-kendi itu?
+
+Kendi itu tidak sendirian. Sepuluh wadah serupa ditemukan sebelumnya di Seleucia dan Ctesiphon, beberapa berisi silinder perunggu dengan papirus terurai di dalamnya [s4]. Satu kendi Ctesiphon yang kini di Metropolitan Museum of Art berisi sepuluh kotak jimat logam, dengan jejak papirus di salah satunya, dan museum itu membacanya sebagai teks pelindung magis pada gulungan papirus [s5].
+
+Itu memberi kendi Baghdad keluarga dan pekerjaan: wadah tersegel untuk mantra, dikubur untuk melindungi rumah atau mencelakai musuh, di dunia yang penuh mangkuk mantera. Paszthory berargumen persis begitu, bahwa tabung tembaga adalah pembungkus sakral untuk teksnya, bukan elektrode [s4]. Maka batang besi itu paku atau pasak yang menahan isinya, praktik magis yang dikenal, bukan separuh rangkaian.
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** kendi itu berisi silinder tembaga dan batang besi yang disegel bitumen, dan wadah serupa berisi papirus [s1] [s4].
+- **Kemungkinan besar:** itu wadah untuk mantra pelindung, seperti kendi Ctesiphon dengan sepuluh kotak jimatnya [s5].
+- **Diperdebatkan:** tanggal persisnya, Parthia seperti anggapan König atau Sasan seperti yang disarankan tembikarnya [s2].
+- **Tidak diketahui:** apa tepatnya yang dimasukkan ke kendi ini, dan di mana aslinya sekarang, karena keberadaannya tidak jelas sejak 2003 [s4].
+
+Kontras dengan perangkat kuno yang asli itu mendidik: [[articles/antikythera-mechanism|mekanisme Antikythera]] meninggalkan gigi yang bersambung dan prasasti yang menjelaskannya, sedangkan kendi ini tidak meninggalkan hubungan dengan apa pun. Pola benda asli yang membawa kisah belakangan terulang pada [[articles/piri-reis-map|peta Piri Reis]], seperti pola sebaliknya, buku tua asli yang maknanya masih terbuka, muncul pada [[articles/voynich-manuscript|manuskrip Voynich]]. Sebagai wadah mantra dari ibu kota yang lenyap, kendi ini sudah cukup menarik. Ia tidak perlu listrik untuk berarti.
