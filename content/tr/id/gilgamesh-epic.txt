@@ -1,0 +1,45 @@
+# 196b44ad6e
+T Tentang apa Epos Gilgames?
+D Seorang raja Uruk yang tidak bisa menerima kematian. Gilgames kehilangan sahabatnya Enkidu, menyeberangi dunia untuk mencari satu-satunya orang yang selamat dari Air Bah, dan pulang hanya dengan dinding kotanya.
+S **Pasti:** epos ini karya sastra terpanjang dalam bahasa Akkadia, dan lempeng kesebelasnya menuturkan kisah Air Bah [s1].
+S **Pasti:** Asyurbanipal, yang memerintah 669-631 SM, menyimpan perpustakaan berisi ribuan lempeng di Ninewe, termasuk Gilgames [s1].
+S **Kemungkinan besar:** seorang raja Uruk awal yang nyata ada di suatu tempat di balik legenda.
+S **Diperdebatkan:** seberapa banyak perjalanan sang pahlawan mempertahankan peristiwa sejarah.
+K lempeng kesebelas mengisahkan Gilgames bertemu Utnapishtim, yang diperingatkan tentang air bah para dewa dan membangun perahu [s1].
+K versi Babilonia Standar disusun atas dua belas lempeng [s2].
+K perpustakaan Asyurbanipal di Ninewe memelihara salinan yang paling terkenal [s1].
+U apakah perbuatan Gilgames mencatat kampanye seorang raja sejarah, dan sejauh mana.
+===
+Epos Gilgames bercerita tentang seorang raja yang belajar bahwa ia akan mati. Gilgames, penguasa legendaris Uruk, mulanya tirani yang terlalu kuat bagi kotanya sendiri, sehingga para dewa menciptakan Enkidu, manusia liar dari stepa, untuk menandinginya. Mereka bertarung, menjadi sahabat, dan bersama membunuh penjaga hutan Humbaba serta Banteng Langit. Lalu para dewa memutuskan Enkidu harus mati. Paruh kedua puisi itu adalah penolakan Gilgames menerima putusan tersebut: ia berjalan ke ujung bumi mencari Utnapishtim, satu-satunya manusia yang diberi hidup abadi, dan bertanya bagaimana lolos dari kematian. Ia gagal, dan pulang ke Uruk untuk mengagumi dinding-dindingnya, karya yang akan bertahan lebih lama darinya.
+
+## Seberapa tua puisi ini?
+
+Lebih tua daripada salinan mana pun. Puisi-puisi Sumeria tentang Gilgames beredar lebih dulu; para juru tulis Babilonia merangkainya menjadi epos Akkadia, dan versi Babilonia Standar, tersusun atas dua belas lempeng, adalah bentuk yang diikuti edisi modern [s2]. British Museum menyebutnya karya sastra terpanjang dalam bahasa Akkadia, bahasa Babilonia dan Asyur [s1][s3]. Salinan paling terkenalnya berasal dari perpustakaan Asyurbanipal di Ninewe: raja Asyur ini, yang memerintah 669-631 SM, mengumpulkan ribuan lempeng aksara paku di istananya [s1]. Ketika Ninewe jatuh, api membakar tanah liat itu sampai keras, dan itulah salah satu sebab lempeng-lempeng itu bertahan sampai digali pada abad kesembilan belas.
+
+## Apa itu Lempeng Air Bah?
+
+Lempeng kesebelas. Di dalamnya Utnapishtim menuturkan kepada Gilgames bagaimana para dewa merencanakan air bah besar, bagaimana ia diperingatkan lebih dulu, dan bagaimana ia membangun perahu serta memuatnya dengan keluarganya, hewan, dan para tukang [s1]. British Museum sendiri membandingkannya dengan Nuh dalam Alkitab Ibrani [s1]. Inti di dalam puisi itu bukan air bahnya, melainkan pengecualiannya: keabadian Utnapishtim adalah hadiah sekali saja, yang tidak akan diulang. Ia menguji Gilgames dengan memintanya berjaga enam hari tujuh malam; Gilgames langsung tertidur. Tumbuhan yang mengembalikan masa muda ditemukan di dasar laut dan dicuri seekor ular dalam perjalanan pulang. Setiap pintu menuju hidup abadi tertutup.
+
+## Apakah Gilgames pernah ada?
+
+Mungkin seorang raja Uruk dengan nama itu memang memerintah pada awal milenium ketiga SM, dan tradisi kemudian mengaitkan dinding besar kota itu dengannya. Segala hal di luar itu, keturunan ilahi, Hutan Cedar, perjalanan melewati Perairan Kematian, adalah sastra, yang dibangun di atas lebih dari seribu tahun penuturan ulang. Lapisan itulah nilai puisi ini: ia bukan babad, melainkan sebuah peradaban yang berpikir, dalam bentuk cerita, tentang persahabatan, duka, dan batas kekuasaan.
+
+| Lempeng | Apa yang terjadi |
+| --- | --- |
+| I-II | Enkidu diciptakan, dijinakkan, dan bertarung dengan Gilgames; mereka menjadi sahabat |
+| III-V | Perjalanan ke Hutan Cedar dan pembunuhan Humbaba |
+| VI | Lamaran Isytar ditolak; Banteng Langit dibunuh |
+| VII-VIII | Enkidu sakit dan mati; Gilgames berkabung |
+| IX-X | Perjalanan ke Utnapishtim di tepi dunia |
+| XI | Kisah Air Bah; tumbuhan masa muda hilang ke ular |
+| XII | Kisah Sumeria yang lebih tua tentang Enkidu dan alam baka, dilampirkan sebagai apendiks |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** epos Babilonia Standar dua belas lempeng itu ada, dan perpustakaan Ninewe milik Asyurbanipal memeliharanya [s1][s2].
+- **Pasti:** lempeng XI memuat kisah air bah dengan pembuat perahu yang diperingatkan, lebih tua daripada salinan Asyurnya [s1].
+- **Kemungkinan besar:** seorang raja Uruk yang nyata berdiri di balik sang pahlawan.
+- **Diperdebatkan:** hubungan persis antara kisah air bah dan riwayat Alkitab, meskipun sedikit yang meragukan asal Mesopotamia bagi tradisi bersama itu.
+- **Belum diketahui:** nama dan tanggal penyair yang memberi epos itu bentuk akhirnya.
+
+Uruk milik Gilgames adalah salah satu [[articles/mesopotamia-cities|kota pertama Mesopotamia]]. Untuk tatanan tertulis yang dibangun para penerusnya, lihat [[articles/hammurabi-code|Kitab Hukum Hammurabi]], dan untuk menara dunianya, [[articles/ziggurats-explained|untuk apa ziggurat didirikan]].

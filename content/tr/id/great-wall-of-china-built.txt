@@ -1,0 +1,45 @@
+# 8e17739262
+T Bagaimana Tembok Besar China dibangun?
+D Bukan oleh satu kaisar dalam satu kampanye, melainkan oleh negara-negara yang berurutan selama sekitar dua ribu tahun: tanah dipadatkan lebih dulu, lalu tembok Ming dari bata dan batu yang difoto wisatawan hari ini. UNESCO memberi panjang total lebih dari 20.000 kilometer.
+S **Pasti:** tembok dibangun dari abad ke-3 SM sampai abad ke-17 M, dengan panjang total lebih dari 20.000 kilometer [s1].
+S **Pasti:** tembok membentang dari Shanhaiguan di Hebei di timur sampai Jiayuguan di Gansu di barat [s1].
+S **Kemungkinan besar:** sebagian besar tenaga kerjanya lokal dan musiman, memakai tanah, batu dan bata di dekat setiap bagian.
+S **Diperdebatkan:** angka total yang pasti, karena hitungannya berbeda menurut apa yang dimasukkan: tembok, parit, cabang atau penghalang alami.
+K pembangunannya berlangsung dari abad ke-3 SM sampai abad ke-17 M, panjang totalnya lebih dari 20.000 kilometer [s1].
+K ujung-ujungnya adalah Shanhaiguan di timur dan Jiayuguan di barat [s1].
+K tembok Ming adalah versi batu bata yang paling dikenal [s1].
+U satu panjang persis yang tidak bergantung pada aturan penghitungan.
+===
+Tembok Besar dibangun bertahap oleh negara dan kekaisaran China yang silih berganti, bukan sebagai satu proyek berkelanjutan. UNESCO menanggali pembangunan terus-menerus di sepanjang perbatasan utara dari abad ke-3 SM sampai abad ke-17 M, dengan panjang total lebih dari 20.000 kilometer [s1][s2][s3]. Bagian awal sering berupa tanah yang dipadatkan; tembok bata dan batu dengan puncak bergerigi di punggung bukit hijau dekat Beijing sebagian besar pekerjaan Dinasti Ming, dibangun berabad-abad setelah tembok perbatasan pertama.
+
+## Siapa yang membangun tembok pertama?
+
+Sebelum penyatuan, negara-negara saling bermusuhan membangun tembok untuk melawan satu sama lain dan melawan bangsa nomad di utara. Setelah Qin Shi Huang menyatukan China pada 221 SM, rezimnya menyambung dan memperluas pertahanan utara, kaisar yang sama yang pengawal terkuburnya diuraikan dalam [[articles/terracotta-army|Tentara Terakota]]. Dinasti-dinasti kemudian, terutama Han dan Ming, membangun ulang pada garis baru seiring perbatasan bergeser. Itulah sebabnya Tembok Besar adalah sistem garis, cabang, celah dan benteng yang saling bertumpuk, bukan satu pita: UNESCO mencatat tembok, jalur kuda, menara pengawas dan tempat berlindung, serta benteng dan celah di sepanjang jalurnya [s1].
+
+## Bahan apa yang dipakai?
+
+Pembangun memakai apa yang ada di dekat garisnya. Di negeri loes mereka memadatkan tanah berlapis di antara papan, teknik yang disebut tanah dipadatkan, kadang dicampur kerikil atau buluh. Di pegunungan mereka melapisi inti tanah dengan batu, dan pada masa Ming mereka membakar bata dalam jumlah besar dan memasangnya dengan mortir untuk bagian terkuat dekat ibu kota. UNESCO membandingkan bagian tanah dipadatkan dari Han Barat yang dilestarikan di Gansu dengan keahlian batu bata Ming yang dikagumi [s1]. Perbandingan itulah intinya: satu nama menaungi teknik yang sangat berbeda.
+
+| Masa | Bahan lazim | Mengapa berubah |
+| --- | --- | --- |
+| Negara berperang dan Qin | Tanah dipadatkan, batu setempat | Garis perbatasan cepat dengan tenaga kerja setempat |
+| Han | Tanah dipadatkan yang memanjang ke barat | Melindungi jalur menuju Asia Tengah |
+| Ming | Bata dan batu dekat Beijing | Pertahanan lebih kuat terhadap serangan Mongol |
+| Seluruh sistem | Tembok, menara, celah, benteng [s1] | Jaringan pertahanan, bukan satu tembok |
+
+## Bagaimana tenaga kerjanya diatur?
+
+Tentara, petani yang dikerahkan, tahanan dan masyarakat setempat semuanya menyumbang pada masa yang berbeda, dengan pangan dan pasokan dari negara bila kampanyenya besar. Pekerjaannya musiman dan lokal: bagian dekat sebuah desa bisa didirikan orang yang mengenal batunya dan airnya, sementara celah dan menara memerlukan tukang batu dan tukang kayu terampil. Penderitaan dalam kerja itu masuk sastra China sejak awal; UNESCO mencatat Tembok Besar sebagai rujukan dalam karya dari nyanyian prajurit sekitar 200 M sampai puisi Du Fu (712–770) [s1]. Namun jumlah pekerja dan kematian dalam cerita rakyat tidak terdokumentasi seperti statistik modern dan harus diperlakukan sebagai tradisi, bukan ukuran.
+
+## Untuk apa tembok itu, dan berhasilkah?
+
+Tujuannya pertahanan dan kendali: memperlambat serangan, melindungi lahan pertanian dan jalan, memberi tanda bahaya lewat menara api, dan menyalurkan pergerakan lewat celah yang dijaga. UNESCO menyatakan tembok itu mencerminkan benturan dan pertukaran antara peradaban agraris dan nomad, dan melayani satu tujuan strategis selama 2.000 tahun sementara tekniknya menyesuaikan diri [s1]. Tembok itu tidak pernah membuat invasi mustahil. Pasukan yang bertekad bisa menjebol, memutar atau menyuap jalan mereka, dan Dinasti Ming jatuh pada abad ke-17 meskipun ada tembok. Dinilai sebagai penghalang yang menaikkan biaya penyerangan dan membeli waktu peringatan, ia sering berhasil; dinilai sebagai perisai yang tak tertembus, ia tidak.
+
+## Apa yang pasti, mungkin dan diperdebatkan?
+
+- **Pasti:** pembangunan mencakup abad ke-3 SM sampai abad ke-17 M; panjang totalnya melebihi 20.000 kilometer; ujung-ujungnya Shanhaiguan dan Jiayuguan [s1].
+- **Kemungkinan besar:** bahan setempat dan tenaga kerja musiman membangun sebagian besar bagian, dengan organisasi negara untuk celah dan menara.
+- **Diperdebatkan:** panjang persis dan jumlah tenaga kerja, yang bergantung pada definisi dan catatan yang tidak lengkap.
+- **Belum diketahui:** berapa banyak tembok awal yang telah hilang sepenuhnya ke ladang dan gurun.
+
+Baca berikutnya: [[articles/terracotta-army|Tentara Terakota]], [[articles/silk-road-origins|asal Jalur Sutra]], dan [[articles/forbidden-city-history|sejarah Kota Terlarang]].
