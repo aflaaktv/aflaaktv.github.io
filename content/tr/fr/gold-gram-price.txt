@@ -1,0 +1,32 @@
+# e24432d0ef
+T Comment calculer le prix d'un gramme d'or à partir de l'once
+D Les journaux donnent l'or en dollars l'once. Les bijoutiers le vendent au gramme. Trois étapes mènent de l'un à l'autre.
+S Divisez le prix de l'once par 31.1034768 pour obtenir le gramme d'or fin en dollars.
+S Multipliez par le taux de votre monnaie, puis par le carat divisé par 24.
+S L'once d'or est l'once troy. Elle est plus lourde que l'once des produits alimentaires.
+S Le bijoutier ajoute le prix du travail, son bénéfice et parfois une taxe.
+===
+Les journaux annoncent l'or à tant de dollars. La vitrine affiche un autre chiffre, celui du gramme, dans votre monnaie. Les deux peuvent être justes, et vous pouvez vérifier l'un par l'autre sur la calculatrice du téléphone.
+
+## D'abord, quelle once ?
+
+L'or se cote en dollars l'once troy fine. « Fine » veut dire que seul l'or pur compte, quelle que soit l'apparence du lingot [lbma]. Une once troy fait 31.1034768 grammes. L'once ordinaire d'un paquet alimentaire est plus légère, environ 28,35 grammes [perth]. Avec la mauvaise, votre résultat dépasse d'environ 10 %.
+
+## Les trois étapes
+
+Prenons un prix de 3 600 dollars l'once. C'est un chiffre rond choisi pour l'exemple, pas le prix du jour.
+
+- **De l'once au gramme :** 3 600 ÷ 31.1034768 = 115,74 dollars le gramme d'or fin.
+- **Le carat :** pour 18 carats, 115,74 × 18 ÷ 24 = 86,81 dollars.
+- **La monnaie :** multipliez par le taux. Si un dollar achète 0,90 de votre monnaie, le gramme vaut 86,81 × 0,90 = 78,13.
+
+
+Pour 22 carats, prenez 22 ÷ 24, et pour 14 carats, 14 ÷ 24. [[articles/gold-karats|Ce que veulent dire les carats]] est expliqué sur une page à part.
+
+## Pourquoi le bijoutier demande plus
+
+Le résultat est la valeur du métal seul. Une pièce finie porte en plus le prix du travail, le bénéfice de la boutique et, dans beaucoup de pays, une taxe. Un lingot lisse demande peu de travail. Une chaîne fine à petits maillons en demande beaucoup.
+
+Pour comparer deux boutiques, divisez le prix complet de chaque pièce par son poids, puis placez le résultat à côté du prix du gramme au même carat. Ce qui reste est ce que vous payez au-dessus de l'or.
+
+La [[economy/gold-price|page des prix]] fait ces étapes avec le prix du jour. Vous pouvez saisir le poids, le carat et le prix du travail.
