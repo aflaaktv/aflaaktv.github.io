@@ -1,0 +1,29 @@
+# 85404667c1
+T Ima Sudan več piramid kot Egipt?
+D Da. V Sudanu stoji vsaj 230 starodavnih piramid, nekatere ocene segajo do 255, v primerjavi s približno 120 do 140 v Egiptu. To so kušitske kraljevske grobnice: manjše, strmejše in veliko številčnejše od velikanov v Gizi.
+S **Zanesljivo:** do leta 2025 v Sudanu stoji vsaj 230 starodavnih piramid, nekatere ocene navajajo do 255.
+S **Zanesljivo:** po enakem štetju jih je v Egiptu med 120 in 140.
+S **Zanesljivo:** sudanske piramide so bile kušitske grobnice, pokojniki pa so bili pokopani pod njimi, ne v njih.
+S **Sporno:** natančno število, ker se raziskave razlikujejo v tem, kaj šteje kot ohranjena piramida.
+K Do leta 2025 v Sudanu stoji vsaj 230 starodavnih piramid, nekatere ocene navajajo do 255.
+K Po enakem štetju jih je v Egiptu med 120 in 140.
+K Sudanske piramide so bile kušitske grobnice, pokojniki pa so bili pokopani pod njimi, ne v njih.
+U natančno število, ker se raziskave razlikujejo v tem, kaj šteje kot ohranjena piramida.
+===
+Da, Sudan ima več piramid kot Egipt, in to z veliko prednostjo. Guinness World Records v Sudanu šteje vsaj 230 starodavnih piramid, ki še stojijo, nekatere ocene pa segajo do 255, v primerjavi z 120 do 140 v sosednjem Egiptu [s1]. Presenečenje izgine, ko jih zagledate: to niso tekmeci Gize po velikosti, ampak druga, poznejša tradicija, ki je zgradila veliko majhnih piramid namesto nekaj ogromnih.
+
+## Kdo jih je zgradil in zakaj prav tam?
+
+Gradili so jih približno tisoč let v kraljestvu Kuš, ki je cvetelo v nilski dolini Nubije približno od 780 pr. n. št. do 330 n. št. [s1]. Kušitski kralji so nekaj časa vladali tudi samemu Egiptu in domov prinesli egipčanske predstave o posmrtnem življenju: tako kot v Egiptu so bile tudi sudanske piramide grobnice kraljev in visokih uradnikov [s1]. Ena razlika je pomembna. V Sudanu so pokojnike položili pod piramido, ne vanjo, zato piramida deluje bolj kot monumentalni nagrobnik nad spodnjim grobom [s1][s2].
+
+## Kako izgledajo?
+
+Kušitske piramide so veliko manjše od egipčanskih veličastnih zgradb, s strmejšimi stenami in bolj koničastim vrhom [s1]. Največja, piramida Taharke, ki je vladal Kušu in Egiptu od 690 do 664 pr. n. št., je imela kvadratno osnovo 51,75 metra in je bila v celoti visoka 40 do 50 metrov [s1]. Zbirajo se na kraljevih pokopališčih, kot so El-Kurru, Nuri, Džebel Barkal in Meroe [s2]. Samo v Nuriju je bilo nekoč vsaj 82 piramid, od katerih jih stoji 25 [s1]. Merojske piramide nosijo egipčanske motive in med njimi so tudi piramide kraljic, na primer Amanirenas in Amanishaketo [s2], čeprav so mnoge izgubile koničaste vrhove, potem ko je v 1830-ih iskalec zakladov uničil več kot 40 od njih [s2].
+
+## Kaj je zanesljivo in kaj ne
+
+- **Zanesljivo:** Sudan prekaša Egipt po ohranjenih starodavnih piramidah, vsaj 230 proti največ 140 [s1].
+- **Zanesljivo:** to so manjše, strmejše kušitske grobnice s pokopi pod seboj [s1].
+- **Sporno:** natančno število na obeh straneh meje.
+
+Primerjajte s tem, [[films/pyramids|kako so gradili egipčanske piramide]], [[articles/why-stop-building-pyramids|zakaj jih je Egipt nehal graditi]] in [[articles/who-built-the-pyramids|kdo je zgradil piramide v Gizi]].
