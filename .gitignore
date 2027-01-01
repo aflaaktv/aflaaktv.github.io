@@ -4,3 +4,5 @@ preview/
 preview-test/
 .astro/
 *.whl
+cloudflare/out/
+.wrangler/
