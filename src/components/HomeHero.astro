@@ -1,0 +1,35 @@
+---
+// The opening of the home page: the message of the site, and the search over the whole encyclopedia.
+// The box is the same one the travel page uses (scripts/travel.js): it reads the site's own search index.
+import { tw, places, guideHref, guideTours } from '../data/travel.js';
+import { credit } from '../data/pictures.js';
+import { href } from '../data/langs.js';
+import { ui } from '../data/ui.js';
+import { atlas } from '../data/atlas.js';
+import { domains } from '../data/domains.js';
+import { num } from '../data/ui.js';
+const { lang, pic = 'hatdawn' } = Astro.props;
+const w = tw(lang), u = ui[lang], A = atlas(lang), p = credit(pic), egypt = guideHref(lang, 'egypt');
+const find = { lang, guides: Object.keys(guideTours), none: w.none, travel: [{ t: w.egypt, to: egypt, pic: 'giza' }, ...places(lang).map(({ name, to, pic }) => ({ t: name, to, pic }))] };
+const top = domains(lang).slice().sort((a, b) => b.n() - a.n()).slice(0, 6);
+---
+<header class="front" style={`--c:${p.c}`}>
+  <picture class="frontpic">
+    <source media="(max-width:860px)" srcset={`/photo/${pic}-door-s.webp 760w, /photo/${pic}-door-l.webp 1116w`} sizes="100vw" width="1116" height="1250" />
+    <img class="ph" src={`/photo/${pic}-1500.webp`} width={p.w} height={p.h} alt="" fetchpriority="high" decoding="async" />
+  </picture>
+  <div class="frontin">
+    <p class="kicker"><span>AFLAAK</span>{A.title}</p>
+    <h1>{u.motto}</h1>
+    <p class="dek">{A.lead}</p>
+    <form class="searchbox" id="travel-search" role="search" data-egypt={egypt} data-enc={href(lang, 'encyclopedia/')} data-q-travel={w.where} data-q-enc={w.readAbout}>
+      <div class="tabs" role="group" aria-label={u.search}>{['enc', 'travel'].map((t, i) => <button type="button" aria-pressed={String(!i)} data-tab={t}>{t === 'enc' ? w.encyclopedia : w.travel}</button>)}</div>
+      <div class="askrow"><input type="search" id="travel-q-input" placeholder={w.readAbout} aria-label={w.readAbout} autocomplete="off" />
+      <button class="searchbtn" type="submit">{u.search}</button></div>
+      <ol class="travelhits" id="travel-hits" aria-live="polite" hidden></ol>
+    </form>
+    <nav class="jump" aria-label={A.subject}>{top.map((d) => <a href={href(lang, d.to)}>{d.name} <small>{num(lang, d.n())}</small></a>)}</nav>
+  </div>
+</header>
+<script type="application/json" id="travel-index" set:html={JSON.stringify(find).replace(/</g, '\\u003c')} />
+<script>import '../scripts/travel.js';</script>
