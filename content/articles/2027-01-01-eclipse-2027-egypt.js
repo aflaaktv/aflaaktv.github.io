@@ -2,7 +2,7 @@ export default {
   slug: 'eclipse-2027-egypt', date: '2027-01-01', topic: 'space', cat: ["space", "discoveries"], state: 'established', pic: 'totaleclipse',
   en: {
     title: "Where in Egypt can you see the total solar eclipse of 2 August 2027?",
-    dek: "Luxor is the best place: about 6 minutes 20 seconds of darkness, beginning at about 1:02 p.m. [s1]. Cairo, Aswan and Hurghada see only a partial eclipse [s1].",
+    dek: "Luxor is the best place: about 6 minutes 20 seconds of darkness, beginning at about 1:02 in the afternoon [s1]. Cairo, Aswan and Hurghada see only a partial eclipse [s1].",
     short: ["Totality crosses central Egypt, from Siwa to Luxor and Sohag [s1].", "The longest duration in the table is about 6 minutes 20 seconds, at Luxor, Sohag and Abydos [s1].", "Aswan is outside the path: about 99.6% at maximum, about 1:08 p.m., is not darkness [s1].", "Cairo and Giza reach about 95%, Hurghada about 98%, and Alexandria about 93.5% [s1].", "Eclipse glasses come off only inside totality itself [s4]."],
     known: ["The duration at greatest eclipse is about 6 minutes 23 seconds [s1][s2].", "At Luxor the Sun stands about 82 degrees high during totality [s5].", "The Ministry of Tourism and Antiquities has centred its preparations on Luxor and Siwa, and formed a committee for the event [s3].", "The ministry is examining site visiting hours in Luxor for the event [s3]."],
     unknown: ["No opening hours for that day are announced [s3].", "The equipped viewing sites are not finally announced [s3].", "That day's dust cannot be known now [s5]."],
