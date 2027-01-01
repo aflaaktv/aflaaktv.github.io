@@ -50,7 +50,7 @@ const docs = all.filter((e) => e.dir === 'films' && e.x.kind === 'film').slice(0
 const sub = (e) => [u[e.x.topic] ?? '', date(lang, e.day)].filter(Boolean).join(' · ');
 const more = used.filter((c) => !['civilizations', 'discoveries', 'mysteries', 'engineering', 'tech'].includes(c));
 ---
-<Base lang={lang} title={`${w.encyclopedia} · ${u.themes}`} desc={A.lead} tone="front">
+<Base lang={lang} title={`${w.encyclopedia} · ${u.themes}`} desc={A.lead} tone="home">
   <HomeHero lang={lang} />
   <div class="paper">
 
