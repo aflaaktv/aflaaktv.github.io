@@ -5,28 +5,18 @@ on:
     paths: ['cloudflare/**', '.github/workflows/cloudflare-trial.yml']
 permissions: {}
 jobs:
-  # Tries how one job takes over the files another one made for GitHub Pages. Publishes nothing.
-  make:
+  # Public look-ups only, no key. NEW: the name servers to compare with the present ones.
+  look:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     permissions:
       contents: read
+    env:
+      NEW: salvador.ns.porkbun.com
     steps:
-      - run: mkdir -p dist/a && echo hello > dist/a/index.html
-      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
-          path: dist
-  take:
-    needs: make
-    runs-on: ubuntu-latest
-    timeout-minutes: 3
-    permissions:
-      contents: read
-      actions: read
-    steps:
-      - env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh run download "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY" -n github-pages -D got
-          mkdir dist && tar -xf got/artifact.tar -C dist && rm -r got
-          echo "::notice title=take::$(cat dist/a/index.html)"
+          persist-credentials: false
+      - run: bash cloudflare/records.sh $NEW
+      - if: always()
+        run: bash cloudflare/domain.sh
