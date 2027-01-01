@@ -1,0 +1,20 @@
+# e044a9bd38
+T Aturan ekspor chip AS resmi jadi undang-undang hari ini, Kongres menetapkan batas bawahnya
+D Undang-Undang Modernisasi Kontrol Ekspor 2026 berlaku pada 1 Januari tanpa tanda tangan presiden, setelah lolos di kedua kamar tanpa satu pun suara menolak. UU ini memindahkan aturan ekspor chip canggih dari regulasi Departemen Perdagangan ke dalam undang-undang.
+K S. 6088 berlaku pada 1 Januari 2027 tanpa tanda tangan presiden
+K Senat meloloskannya dengan persetujuan bulat dan DPR 331 berbanding 0
+K UU ini memindahkan aturan inti ekspor chip dari regulasi Departemen Perdagangan ke undang-undang
+U Bagaimana Departemen Perdagangan menerapkan rinciannya dalam praktik
+U Apa yang terjadi pada kiriman yang sudah dalam perjalanan, dan bagaimana Tiongkok menanggapi
+===
+Undang-Undang Modernisasi Kontrol Ekspor 2026, S. 6088, berlaku pada 1 Januari 2027 tanpa tanda tangan presiden. Donald Trump mengatakan pada 27 Desember bahwa ia tidak akan menandatanganinya dan tidak akan memvetonya. Kongres meloloskannya sepekan sebelumnya tanpa satu pun suara menolak: Senat dengan persetujuan bulat pada 20 Desember, dan DPR 331 berbanding 0 pada 21 Desember [congress] [tlc].
+
+Rancangan itu sampai ke presiden pada 21 Desember, dan menurut Pasal I Ayat 7 Konstitusi, rancangan yang tidak ditandatangani maupun dikembalikan dalam sepuluh hari, kecuali hari Minggu, menjadi undang-undang tanpa tanda tangannya selama Kongres masih bersidang. Masa itu berakhir pada 1 Januari, karena itu UU ini berlaku hari ini dan bukan setelah upacara penandatanganan [tlc] [congress].
+
+Yang diubahnya adalah asal aturannya. Sampai sekarang kontrol ekspor chip canggih ditetapkan oleh Biro Industri dan Keamanan Departemen Perdagangan lewat regulasi berdasarkan Undang-Undang Reformasi Kontrol Ekspor 2018, yang bisa diperketat atau dilonggarkan sendiri oleh sebuah pemerintahan. UU ini menuliskan pembatasan intinya ke dalam undang-undang, sehingga Kongres kini menetapkan batas bawahnya; biro itu tetap menjalankan kontrolnya [tlc].
+
+Cakupannya juga melebar: UU ini memperluas jangkauan ke akses jarak jauh dan komputasi awan serta ke pemasok peralatan pembuat chip dari negara sekutu, termasuk ASML di Belanda, menaikkan sanksi bagi pelanggaran, menambah pelacakan untuk chip canggih, dan mengizinkan penelusuran mundur sepuluh tahun [tlc] [ap].
+
+Trump berargumen dalam unggahan pada 27 Desember bahwa UU ini tidak perlu, bahwa cabang eksekutif sudah punya kewenangan cukup, dan bahwa UU ini akan merusak hubungan dengan Tiongkok serta komitmen Tiongkok yang masih tertunda untuk menggandakan pembelian produk pertanian Amerika; ia sempat mengatakan kepada NBC News pada 24 Desember bahwa ia akan menandatanganinya. Kementerian Perdagangan Tiongkok memperingatkan pada 25 Desember bahwa pihaknya akan mengambil langkah balasan jika rancangan itu menjadi undang-undang, dan Reuters melaporkan Beijing sedang mempertimbangkan pembatasan baru ekspor tanah jarang sebagai tanggapan [tlc]. Associated Press melaporkan langkah-langkah itu berisiko menegangkan hubungan Washington dan Beijing serta mengganggu rantai pasok semikonduktor [ap].
+
+Yang masih terbuka adalah bagaimana Biro Industri dan Keamanan menerapkan rinciannya, apa dampak UU ini pada kiriman yang sudah dalam perjalanan, dan bagaimana Beijing menjawab. Teks dan tanggal berlakunya tidak dipertanyakan; penerapannya yang dipertanyakan [tlc] [ap].
