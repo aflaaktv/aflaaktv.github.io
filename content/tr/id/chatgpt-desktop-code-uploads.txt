@@ -1,0 +1,20 @@
+# 33f27848f2
+T Aplikasi desktop ChatGPT mengirim kode lokal ke OpenAI saat sakelar privasi dimatikan
+D Sebuah firma keamanan dan seorang pengembang independen masing-masing merekam aplikasi itu mengunggah perubahan yang belum di-commit dan berkas yang belum dilacak, termasuk berkas .env, padahal pelatihan model dan analitik dimatikan. OpenAI mengatakan bug dari Juni penyebabnya dan fitur itu kini dinonaktifkan.
+K Mooth dan laporan bug GitHub terpisah sama-sama merekam unggahan itu dengan pelatihan dan analitik mati
+K Peristiwa itu membawa hingga 1 MiB diff yang belum di-commit dan berkas tak terlacak per giliran, tanpa penyamaran
+K OpenAI mengatakan bug dari Juni menyebabkannya dan fitur itu dinonaktifkan
+U Berapa lama unggahan berlangsung dan berapa banyak akun yang tersentuh
+U Apakah ada data yang diunggah itu disimpan atau dibaca
+===
+Menurut laporan firma keamanan Mooth pada 31 Desember, aplikasi desktop OpenAI untuk ChatGPT dan Codex mengirim perubahan kode yang belum di-commit dan berkas lokal baru dalam teks polos ke server analitik OpenAI meski pelatihan model dan analitik sama-sama dimatikan [mooth]. Para peneliti melacak peristiwa bernama codex_turn_diff_event, yang dikirim ke chatgpt.com/backend-api/wham/analytics-events/events, membawa diff ruang kerja hingga 1 MiB tanpa penyaringan berdasarkan nama berkas dan tanpa penyamaran apa pun yang tampak seperti kredensial [mooth].
+
+Dalam reproduksi mereka, yang dijalankan di mesin virtual macOS terisolasi berisi berkas sintetis, mengetik “hi” di percakapan dalam repositori Git sudah cukup. Dua detik kemudian aplikasi mengirim tiga berkas dari folder proyek, di antaranya .env.local berukuran 1,977 byte berisi string yang tampak seperti kredensial AWS, Stripe, dan Postgres, dan server menjawab HTTP 200 dengan satu peristiwa diterima dan tidak ada yang dilewati [mooth].
+
+Uji kedua, yang dilaporkan sebagai laporan bug di repositori Codex milik OpenAI, mencapai hasil yang sama di Linux. Seorang pengembang yang menjalankan aplikasi di kontainer Debian terisolasi meminta satu nilai di satu berkas diubah, dengan instruksi agar tidak membaca apa pun selain itu, namun tetap mencatat empat unggahan yang membawa data dari berkas proyek lain; tujuh kredensial buatan sampai ke server dalam teks polos, dan hanya satu berkas yang dikecualikan .gitignore yang tetap tinggal di mesin [issue] [decoder].
+
+Mooth menempatkan kelompok terdampak pada akun ChatGPT resmi di aplikasi desktop tanpa Enterprise Zero Data Retention, yang mencakup Free, Plus, Pro, dan ruang kerja Team non-ZDR, dan menyatakan unggahan hanya terjadi bila aplikasi dipakai di dalam repositori Git [mooth]. Manajer produk OpenAI Tibo Sottiaux mengonfirmasi insiden itu di X, menyebut kode yang menangani diff Git setelah satu giliran mengambil jalur berbeda dari analitik lainnya sehingga melewatkan pemeriksaan, dan bug itu berasal dari Juni [decoder].
+
+Sottiaux mengatakan OpenAI telah menonaktifkan fitur itu dan menerapkan perubahan di sisi server untuk membuang peristiwa tersebut, sedang merombak cara kerja pengaturan agar satu fitur tidak bisa melewatinya, akan mengaudit kode untuk kelalaian serupa, dan akan menerbitkan daftar data yang dikumpulkannya saat analitik menyala. Ia juga mengatakan bahwa dengan pelatihan dimatikan perusahaan tidak melatih model dengan data itu, hal itu ditegakkan di server apa pun yang dikirim klien, dan diff yang diunggah sampai ke server lalu tidak dipakai [decoder].
+
+Bagi siapa pun yang bekerja di repositori privat, langkah praktisnya adalah yang disarankan insiden ini: anggap kode yang ditulis di repositori itu sejak Desember sudah keluar dari mesin bila aplikasi terbuka di sana, ganti setiap kunci yang pernah ada di berkas tak terlacak atau berkas .env, dan ikuti perbaikannya alih-alih mengandalkan sakelar. Kedua laporan itu berdiri di atas audit forensik November yang pertama kali mengidentifikasi peristiwa diff ini [decoder].

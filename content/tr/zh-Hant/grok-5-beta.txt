@@ -1,0 +1,20 @@
+# 389a08a122
+T Grok 5 以測試版上線：誰能用、多少錢、成績如何
+D SpaceX 超級智慧於 12 月 31 日為 Ultra 訂閱用戶和受邀測試者開放 Grok 5 測試版，輸入每百萬 token 2 美元、輸出每百萬 token 6 美元，測試期內半價。其自家表格給這款模型在 Artificial Analysis 指數上 60 分，低於 Claude Opus 5.6。
+K Grok 5 於 2026 年 12 月 31 日以測試版向 Ultra 訂閱用戶和受邀測試者開放
+K 測試期 API 價格為輸入每百萬 token 2 美元、輸出每百萬 token 6 美元，測試期內半價
+K SpaceX 自家表格給它在 Artificial Analysis 智慧指數上 60 分，低於 Claude Opus 5.6 的 65 分
+U 在 SpaceX 和特斯拉工程測試上的領先能否在獨立測試中成立
+U 正式版何時發布，價格如何
+===
+SpaceX 的人工智慧部門 SpaceX 超級智慧於 12 月 31 日以測試版發布 Grok 5，稱它是面向程式設計、工程和知識工作的前沿模型，從晶片設計和飛行軟體到車輛模擬 [spacexsi]。測試版對 Ultra 訂閱用戶開放，也向透過測試頁面申請的測試者開放 [9to5]。
+
+測試期內，API 價格為輸入每百萬 token 2 美元、輸出每百萬 token 6 美元；願意提供回饋的人可享 50% 折扣，使用額度也大幅提高 [spacexsi] [9to5]。Ultra 在網頁上每月 200 美元；透過 App Store 購買的同一訂閱標價為 259.99 美元 [9to5]。
+
+SpaceX 自家的表格給 Grok 5 在 Artificial Analysis 的智慧指數 v5.1.1 上 60 分，而 Claude Opus 5.6 為 65 分、GPT-6.3 Astra 為 61 分、Gemini 4 Neon 為 59 分，Grok 4.7 則是從 34 分提升而來 [spacexsi]。Artificial Analysis 自己的榜單把 Claude Opus 5.6 列在最高，其後是 Claude Fable 5.2 和 GPT-6.3 Astra，所以這款新模型處在隊伍前列，而不是領先於它 [aa]。SpaceX 聲稱領先的是自家工程測試：TeslaBench 85.3%、SWE-Marathon 85.0%，以及 FrontierRSI 150 分中的 83.44 分，後者是衡量能改進人工智慧的人工智慧的基準 [spacexsi]。
+
+在 Grok Bot 裡，這款 iPhone 應用也能在 Mac 上搭配郵件、訊息和備忘錄使用，SpaceX 稱首條回覆約快 60%，一整輪對話快 25% 到 40% [9to5]。測試者還可以在前身為 Cursor 的程式設計工具 Grok Build 中使用 Grok 5，它能在虛擬 Mac 上執行 Xcode，建置並測試 iPhone 應用 [9to5]。
+
+發布演示是在一次會話裡做出的遊戲和 3D 場景：一座可玩的曼哈頓，超過 45,000 棟建築，取自照片、光達和城市資料，交通遵守號誌，地鐵可以搭乘，由 29,000 個智慧體和 450 萬行程式碼產出；一款穿越舊金山的賽車遊戲，有超過 350 個智慧體；還有一座帶流體模擬的玻璃溫室，未使用任何外部函式庫 [spacexsi]。曼哈頓場景對所有人開放，可以搭計程車穿過時代廣場，無需測試版權限 [9to5]。
+
+有兩項提醒應與這些數字一起看。幾乎全部數字都來自打造這款模型的公司，而 Artificial Analysis 指數只是多種衡量之一。而且這是測試版：存取權限、額度和價格在正式版發布前都可能變化，半價 API 明確是臨時性的 [spacexsi]。
