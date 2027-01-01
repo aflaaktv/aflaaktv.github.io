@@ -5,7 +5,7 @@ import State from './State.astro';
 import { ui, date } from '../data/ui.js';
 import { href } from '../data/langs.js';
 import '../styles/atlas.css';
-const { list, lang, shape = 'four' } = Astro.props, sub = (e) => [ui[e.lang][e.x.topic], e.kind, date(e.lang, e.day)].join(' · ');
+const { list, lang, shape = 'four' } = Astro.props, sub = (e) => [ui[e.lang][e.x.topic], date(e.lang, e.day)].join(' · ');
 ---
 {shape === 'stories' && <ol class="stories">{list.map((e, i) => <li><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}>
   <span class="frame"><Photo name={e.pic} alt="" sizes={i ? '(max-width:860px) 40vw, 30vw' : '(max-width:860px) 100vw, 60vw'} /></span>

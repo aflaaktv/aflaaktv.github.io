@@ -11,8 +11,8 @@ import { entries } from './atlas.js';
 const LIST = [
   { slug: 'ancient-history', name: 'history', pic: 'valley', topics: ['egypt', 'arch', 'hist'], cats: ['civilizations', 'mysteries', 'humans', 'claims'], also: 'map' },
   { slug: 'space-science', name: 'space', pic: 'orion', topics: ['space', 'sci', 'nature'], cats: ['space', 'discoveries', 'earth', 'theories', 'unexplained'], also: 'news' },
-  { slug: 'technology', name: 'tech', pic: 'bismuth', topics: ['tech'], mine: ['tech'], cats: ['tech', 'engineering'], also: 'news' },
-  { slug: 'economy', name: 'economy', pic: 'tutmask', topics: ['econ'], mine: ['economy'], cats: ['economy'], also: 'news' },
+  { slug: 'technology', name: 'tech', pic: 'bismuth', topics: ['tech'], mine: ['tech'], cats: ['tech', 'engineering'] },
+  { slug: 'economy', name: 'economy', pic: 'tutmask', topics: ['econ'], mine: ['economy'], cats: ['economy'] },
   { slug: 'travel', to: 'travel/', pic: 'giza' },
   { slug: 'earth-nature', name: 'nature', pic: 'vent', topics: ['nature'], cats: ['earth'], also: 'map', within: 'space-science' },
 ];
