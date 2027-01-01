@@ -1,0 +1,29 @@
+# 85404667c1
+T Apakah Sudan punya lebih banyak piramida daripada Mesir?
+D Ya. Sudan punya setidaknya 230 piramida kuno yang masih berdiri, sebagian hitungan sampai 255, sementara Mesir sekitar 120 sampai 140. Semuanya makam kerajaan Kush: lebih kecil, lebih curam, dan jauh lebih banyak daripada raksasa Giza.
+S **Pasti:** Sudan punya setidaknya 230 piramida kuno yang masih ada, sebagian menyebut sampai 255, per 2025.
+S **Pasti:** total Mesir antara 120 dan 140 dengan hitungan yang sama.
+S **Pasti:** piramida Sudan adalah makam Kush, dan yang meninggal dimakamkan di bawahnya, bukan di dalamnya.
+S **Diperdebatkan:** angka total yang tepat, karena apa yang dihitung sebagai piramida yang bertahan berbeda antarsurvei.
+K Sudan punya setidaknya 230 piramida kuno yang masih ada, sebagian menyebut sampai 255, per 2025.
+K Total Mesir antara 120 dan 140 dengan hitungan yang sama.
+K Piramida Sudan adalah makam Kush, dan yang meninggal dimakamkan di bawahnya, bukan di dalamnya.
+U Angka total yang tepat, karena apa yang dihitung sebagai piramida yang bertahan berbeda antarsurvei.
+===
+Ya, Sudan punya lebih banyak piramida daripada Mesir, dengan selisih besar. Guinness World Records menghitung setidaknya 230 piramida kuno masih berdiri di Sudan, dengan sebagian perkiraan sampai 255, sementara di Mesir tetangganya antara 120 dan 140 [s1]. Kejutannya mereda begitu melihatnya: ini bukan saingan Giza dalam ukuran, melainkan tradisi lain yang lebih kemudian, yang membangun banyak piramida kecil alih-alih beberapa yang sangat besar.
+
+## Siapa yang membangunnya, dan mengapa di sana?
+
+Semuanya dibangun selama sekitar satu milenium oleh Kerajaan Kush, yang berkembang di lembah Nil Nubia dari sekitar 780 SM sampai 330 M [s1]. Raja-raja Kush bahkan sempat memerintah Mesir sendiri, dan mereka membawa pulang gagasan Mesir tentang alam baka: seperti di Mesir, piramida Sudan adalah makam bagi keluarga kerajaan dan pejabat tinggi [s1]. Satu perbedaan penting. Di Sudan orang yang meninggal diletakkan di bawah piramida, bukan di dalamnya, sehingga piramida lebih berfungsi sebagai batu nisan monumental di atas makam di bawahnya [s1][s2].
+
+## Bagaimana bentuknya?
+
+Piramida Kush jauh lebih kecil daripada bangunan megah Mesir, dengan sisi lebih curam dan puncak lebih runcing [s1]. Yang terbesar, piramida Taharqa, yang memerintah Kush dan Mesir dari 690 sampai 664 SM, punya alas persegi 51.75 meter dan berdiri setinggi 40 sampai 50 meter saat utuh [s1]. Semuanya mengelompok di pemakaman kerajaan seperti El-Kurru, Nuri, Jebel Barkal, dan Meroë [s2]. Di Nuri saja pernah ada setidaknya 82 piramida, dan 25 masih berdiri [s1]. Piramida Meroë membawa motif Mesir dan mencakup piramida ratu seperti Amanirenas dan Amanishakheto [s2], meski banyak yang kehilangan puncaknya setelah seorang pemburu harta pada 1830-an menghancurkan lebih dari 40 piramida [s2].
+
+## Apa yang pasti dan apa yang tidak
+
+- **Pasti:** Sudan mengalahkan Mesir dalam piramida kuno yang bertahan, setidaknya 230 berbanding paling banyak 140 [s1].
+- **Pasti:** semuanya makam Kush yang lebih kecil dan lebih curam, dengan pemakaman di bawahnya [s1].
+- **Diperdebatkan:** angka total yang tepat di kedua sisi perbatasan.
+
+Bandingkan dengan [[films/pyramids|bagaimana piramida Mesir dibangun]], [[articles/why-stop-building-pyramids|mengapa Mesir berhenti membangunnya]], dan [[articles/who-built-the-pyramids|siapa yang membangun piramida Giza]].
