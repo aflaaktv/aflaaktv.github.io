@@ -18,6 +18,7 @@ import { support } from '../data/support.js';
 import Letter from '../components/Letter.astro';
 import * as early from '../data/first.js';
 import { atlas } from '../data/atlas.js';
+import { sections } from '../data/paths.js';
 import { foot } from '../data/foot.js';
 import { pageIn } from '../data/pages.js';
 import arHead from '@fontsource/readex-pro/files/readex-pro-arabic-700-normal.woff2?url';
@@ -30,14 +31,16 @@ const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code
 const to = path === '404/' || path === 'lost/' ? '' : path;
 const L = byCode[lang], u = ui[lang], home = path === '' && !noindex;
 const w = tw(lang);
-const nav = [[guideHref(lang, 'egypt'), w.destinations], [guideHref(lang, 'egypt') + '#plan', w.plan], ['encyclopedia/', w.encyclopedia], ['map/', u.map]];
+// The sections (src/data/paths.js) stand in the menu, in the footer and first under "More".
+const secs = sections.map((s) => [s.to, s.name(lang)]), nav = [...secs, ['encyclopedia/', w.encyclopedia]];
+const guides = [[guideHref(lang, 'egypt'), w.destinations], [guideHref(lang, 'egypt') + '#plan', w.plan]];
 const guided = tone === 'guide', away = guideLang(lang) !== lang; // the guides in English for the languages without them
 const moreLinks = [['films/', u.films], ['news/', u.news], ['articles/', u.articles], ['guess/', guess[lang].title], ['map/', u.map], ['letter/', letter[lang]?.title ?? letter.en.title], ['write/', write[lang].title]];
 const own = full.includes(lang) ? lang : 'en', club = community.open || path.startsWith('community/') ? say(lang) : null, cap = (s) => s[0].toUpperCase() + s.slice(1);
 // The bar at the bottom of phones: the places a thumb wants, on every page.
 const club2 = club && (u.community ?? club.community);
-const dockIcons = ['M4 11.500 12 4.500l8 7V20h-5.500v-5h-5v5H4z', 'M12 21c4.300-4.700 6.500-8.200 6.500-11.200a6.500 6.500 0 0 0-13 0C5.500 12.800 7.700 16.300 12 21zM12 7.300a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z', 'M5 5h14v15H5zM5 9.500h14M8.500 3v4M15.500 3v4', 'M5 4h13v16H5zM8.500 8h6M8.500 12h6', 'M5 12h.100M12 12h.100M19 12h.100'];
-const dock = [['', w.home],  [guideHref(lang, 'egypt'), w.destinations], [guideHref(lang, 'egypt') + '#plan', w.plan], ['encyclopedia/', w.encyclopedia], [null, w.more]].map(([p, t], i) => ({ t, d: dockIcons[i], i, to: p === null ? null : p.startsWith('/') ? p : href(lang, p), on: i === 0 ? path === '' : i === 1 ? guided : i === 3 ? path.startsWith('encyclopedia/') : false }));
+const dockIcons = ['M4 11.500 12 4.500l8 7V20h-5.500v-5h-5v5H4z', 'M4 5h16v14H4zM8 9h8M8 12h8M8 15h5', 'M5 4h13v16H5zM8.500 8h6M8.500 12h6', 'M12 21c4.300-4.700 6.500-8.200 6.500-11.200a6.500 6.500 0 0 0-13 0C5.500 12.800 7.700 16.300 12 21zM12 7.300a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z', 'M5 12h.100M12 12h.100M19 12h.100'];
+const dock = [['', w.home],  ['news/', u.news], ['encyclopedia/', w.encyclopedia], ['travel/', w.travel], [null, w.more]].map(([p, t], i) => ({ t, d: dockIcons[i], i, to: p === null ? null : href(lang, p), on: p === '' ? path === '' : p === 'travel/' ? guided || path === p : p !== null && path.startsWith(p) }));
 // The pages about the site: their names stand in the reader's language, with a small EN where the page behind is still in English.
 const [credits, rules, terms] = foot[lang] ?? [{ en: 'Picture credits', ar: 'حقوق الصور' }[lang], cap(say(lang).rules), cap(say(lang).terms)];
 const near = (p, t, page) => ({ p, t, l: page === 'evidence' ? (claimLangs.includes(lang) ? lang : 'en') : pageIn(page, lang) });
@@ -77,7 +80,7 @@ const canon = abs(lang, to);
       <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M27 3h10l17 42H43L32 15 21 45H10z" fill="currentColor" /><path d="M41 9.5C52 5 60.500 5.500 61 10.500 61.800 19 43 32 24 37.500 11 41 3 39.800 3 34.800c0-4 5-9.300 13.500-14.300C10.500 25.500 7.500 29 8 31.300c1 3.700 11 2.200 22-2.300C45 23 56 14.500 55 11c-.6-2-6-2.300-14-1.500z" fill="#e8b33a" /></svg>
       <span>{L.name}</span>
     </a>
-    <nav aria-label="AFLAAK">{nav.map(([p, t]) => <a href={p.startsWith('/') ? p : href(lang, p)} class={p === 'map/' ? 'low' : undefined} aria-current={path === p || (guided && p === guideHref(lang, 'egypt')) ? 'page' : undefined}>{t}{away && p.startsWith('/') && <small lang="en">EN</small>}</a>)}<button class="navmore" data-open="more">{w.more}</button></nav>
+    <nav aria-label="AFLAAK"><span class="navin">{nav.map(([p, t]) => <a href={href(lang, p)} aria-current={path === p || (guided && p === 'travel/') ? 'page' : undefined}>{t}</a>)}</span><button class="navmore" data-open="more">{w.more}</button></nav>
     <div class="tools">
             <button class="ic" data-open="search" aria-label={u.search}><svg viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500" /><path d="m15.500 15.500 5 5" /></svg></button>
       <button class="lang" data-open="langs" aria-label={u.language}><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z" /></svg><span>{L.own}</span></button>
@@ -85,12 +88,12 @@ const canon = abs(lang, to);
   </header>
   <main id="main"><slot /></main>
   <footer>
-    <div class="fnav">{path !== 'letter/' && <Letter lang={lang} class="foot" head="h3" />}<nav aria-label={u.about}>{nav.filter(([p]) => p !== 'map/').map(([p, t]) => <a href={p.startsWith('/') ? p : href(lang, p)}>{t}</a>)}{moreLinks.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{pages.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}{club && <a href={href(lang, 'community/')}>{club2}</a>}{club3.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}<a href={channel}>YouTube</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={href(support[lang] ? lang : 'en', 'support/')} hreflang={support[lang] ? lang : 'en'}>{(support[lang] ?? support.en).title}{!support[lang] && <small lang="en">EN</small>}</a><a href={`/rss-${lang}.xml`}>RSS</a></nav>
+    <div class="fnav">{path !== 'letter/' && <Letter lang={lang} class="foot" head="h3" />}<nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{guides.map(([p, t]) => <a href={p} hreflang={guideLang(lang)}>{t}{away && <small lang="en">EN</small>}</a>)}{moreLinks.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{pages.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}{club && <a href={href(lang, 'community/')}>{club2}</a>}{club3.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}<a href={channel}>YouTube</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={href(support[lang] ? lang : 'en', 'support/')} hreflang={support[lang] ? lang : 'en'}>{(support[lang] ?? support.en).title}{!support[lang] && <small lang="en">EN</small>}</a><a href={`/rss-${lang}.xml`}>RSS</a></nav>
     <nav class="flangs" aria-label={u.language}>{langs.map((l) => <a href={abs(alts.includes(l.code) ? l.code : l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</nav>
     </div>
   </footer>
   <nav class="dock" aria-label={w.home}>{dock.map((x) => x.to ? <a href={x.to} aria-current={x.on ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={x.d} /></svg><span>{x.t}</span></a> : <button data-open="more" aria-label={x.t}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={x.d} /></svg><span>{x.t}</span></button>)}</nav>
-  <dialog id="more"><form method="dialog"><h2>{w.more}</h2><button aria-label="×">×</button></form><div class="moregrid">{moreLinks.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{club && <a href={href(lang, 'community/')}>{club2}</a>}</div></dialog>
+  <dialog id="more"><form method="dialog"><h2>{w.more}</h2><button aria-label="×">×</button></form><div class="moregrid">{[...nav, ...moreLinks].map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{club && <a href={href(lang, 'community/')}>{club2}</a>}</div></dialog>
   <dialog id="search"><form method="dialog"><input type="search" id="q" placeholder={u.search} aria-label={u.search} autocomplete="off" /><button aria-label="×">×</button></form><ol class="hits"></ol></dialog>
   <dialog id="langs"><form method="dialog"><h2>{u.language}</h2><button aria-label="×">×</button></form><div class="grid">{langs.map((l) => <a href={abs(l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} dir={l.dir} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</div></dialog>
   <aside class="hint" id="hint" hidden><a></a><button aria-label="×">×</button></aside>

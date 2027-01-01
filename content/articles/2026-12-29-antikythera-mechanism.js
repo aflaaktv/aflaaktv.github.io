@@ -1,5 +1,5 @@
 export default {
-  slug: 'antikythera-mechanism', date: '2026-12-29', topic: 'arch', cat: ['engineering', 'civilizations'], state: 'strong', pic: 'antikythera', figs: [['antikythera2', 2]],
+  slug: 'antikythera-mechanism', date: '2026-12-29', topic: 'arch', cat: ['engineering', 'tech'], state: 'strong', pic: 'antikythera', figs: [['antikythera2', 2]],
   films: ['roman-dodecahedron'], place: [35.89, 23.31], year: -100,
   en: {
     title: 'What was the Antikythera mechanism for?',

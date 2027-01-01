@@ -1,17 +1,10 @@
 ---
-// Home: the subjects of the encyclopedia and a few pieces from different ones. Every visit starts with other pieces (site.js, discover); without scripts the first four stand there.
-import Photo from './Photo.astro';
-import State from './State.astro';
-import { ui, num } from '../data/ui.js';
-import { atlas, entries, used, count } from '../data/atlas.js';
+// Home: every subject of the encyclopedia, with the number of its pieces. The pieces themselves stand in the sections above.
+import { num } from '../data/ui.js';
+import { atlas, used, count } from '../data/atlas.js';
 import { href } from '../data/langs.js';
-import { guideTours } from '../data/travel.js'; // the guides have their own places above
 import '../styles/atlas.css';
-const { lang } = Astro.props, A = atlas(lang), all = entries(lang).filter((e) => !(e.dir === 'articles' && guideTours[e.x.slug]));
-// Twelve pieces, one subject after the other, so that no four in a row come from the same one.
-const lines = used.map((c) => all.filter((e) => e.cat[0] === c)), list = []; for (let i = 0; list.length < 12 && lines.some((l) => l[i]); i++) for (const l of lines) if (l[i] && list.length < 12) list.push(l[i]);
+const { lang } = Astro.props, A = atlas(lang);
 ---
 <section class="band atlas discover"><h2><a class="quiet" href={href(lang, 'encyclopedia/')}>{A.title}</a></h2><p class="lede">{A.lead}</p>
-  <nav class="subjects" aria-label={A.subject}>{used.map((c) => <a href={href(lang, `encyclopedia/${c}/`)}>{A.cats[c]} <small>{num(lang, count(c))}</small></a>)}</nav>
-  <ol class="entries four">{list.map((e, i) => <li hidden={i > 3}><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}><Photo name={e.pic} alt="" sizes="(max-width:860px) 34vw, 24vw" /><span class="words"><strong>{e.title}</strong><State s={e.state} lang={lang} /><span class="sub">{A.cats[e.cat[0]]} · {e.kind}</span></span></a></li>)}</ol>
-  <p class="acts" style="margin-top:28px"><a class="btn" href={href(lang, 'encyclopedia/')}>{A.title}</a><button class="btn" data-shuffle>{ui[lang].random}</button></p></section>
+  <nav class="subjects" aria-label={A.subject}>{used.map((c) => <a href={href(lang, `encyclopedia/${c}/`)}>{A.cats[c]} <small>{num(lang, count(c))}</small></a>)}</nav></section>

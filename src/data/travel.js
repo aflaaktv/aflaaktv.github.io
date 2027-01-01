@@ -108,12 +108,12 @@ const more = {
  }
 };
 
-// Places in the order of the visit: the guide, a photo of its own, the ticket (src/data/tickets.js).
+// Places in the order of the visit: the guide, a photo of its own, the ticket or tickets (src/data/tickets.js).
 const IDS = ['giza', 'gem', 'saqqara', 'kings', 'karnak', 'dendera', 'philae', 'simbel', 'alex'];
 const PLACE = {
   giza: ['giza-guide', 'sphinx2', 'giza'], gem: ['grand-egyptian-museum', 'gemramesses', 'gem'], saqqara: ['saqqara-guide', 'saqqara', 'saqqara'],
   kings: ['valley-of-the-kings', 'valley', 'valley'], karnak: ['karnak-luxor-temple', 'karnakhall', 'karnak'], dendera: ['dendera-temple', 'cleo2', 'dendera'],
-  philae: ['philae-aswan', 'philae', 'philae'], simbel: ['abu-simbel', 'abusimbel', 'abusimbel'], alex: ['alexandria-guide', 'qaitbay', null],
+  philae: ['philae-aswan', 'philae', 'philae'], simbel: ['abu-simbel', 'abusimbel', 'abusimbel'], alex: ['alexandria-guide', 'qaitbay', 'catacombs', 'citadel'],
 };
 const egp = Object.fromEntries(tickets.egypt.items.map((i) => [i.id, i.egp]));
 const KEYS = ['destinations', 'plan', 'more', 'travel', 'where', 'readAbout', 'travelLead', 'encLead', 'tours', 'bookNow', 'paid', 'commission', 'places', 'plans', 'plansSub', 'days2', 'days4', 'days7', 'ticket', 'openGuide', 'egypt'];
@@ -133,7 +133,7 @@ export const tw = (lang) => {
 export const guideLangs = ['ar', 'en', 'de', 'es', 'fr', 'it', 'pl', 'ru'];
 export const guideLang = (lang) => (guideLangs.includes(lang) ? lang : 'en');
 export const guideHref = (lang, slug) => href(guideLang(lang), `articles/${slug}/`);
-export const places = (lang) => IDS.map((id, i) => { const [slug, pic, t] = PLACE[id]; return { id, slug, pic, name: tw(lang).at[i], egp: t && egp[t], to: guideHref(lang, slug) }; });
+export const places = (lang) => IDS.map((id, i) => { const [slug, pic, ...t] = PLACE[id]; return { id, slug, pic, name: tw(lang).at[i], egp: t.reduce((a, x) => a + egp[x], 0), several: t.length > 1, to: guideHref(lang, slug) }; });
 
 // Tours: the GetYourGuide path, a photo of what the tour visits and no other card
 // shows, the places it goes to, and its name in the languages of the guides.

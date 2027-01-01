@@ -1,0 +1,45 @@
+#latest|history|space|nature|tech|economy : the sections of the site, one line for a language, in the order of this line (src/data/sections.js)
+en|Latest|Archaeology and history|Space and science|Earth and nature|AI and technology|Economy
+ar|الجديد|الآثار والتاريخ|الفضاء والعلوم|الأرض والطبيعة|الذكاء الاصطناعي والتقنية|الاقتصاد
+es|Lo último|Arqueología e historia|Espacio y ciencia|Tierra y naturaleza|IA y tecnología|Economía
+pt|Novidades|Arqueologia e história|Espaço e ciência|Terra e natureza|IA e tecnologia|Economia
+fr|Nouveautés|Archéologie et histoire|Espace et science|Terre et nature|IA et technologie|Économie
+de|Neu|Archäologie und Geschichte|Weltraum und Wissenschaft|Erde und Natur|KI und Technik|Wirtschaft
+it|Novità|Archeologia e storia|Spazio e scienza|Terra e natura|IA e tecnologia|Economia
+nl|Nieuw|Archeologie en geschiedenis|Ruimte en wetenschap|Aarde en natuur|AI en technologie|Economie
+ca|Novetats|Arqueologia i història|Espai i ciència|Terra i natura|IA i tecnologia|Economia
+ru|Новое|Археология и история|Космос и наука|Земля и природа|ИИ и технологии|Экономика
+uk|Нове|Археологія та історія|Космос і наука|Земля і природа|ШІ та технології|Економіка
+bg|Ново|Археология и история|Космос и наука|Земя и природа|ИИ и технологии|Икономика
+sr|Ново|Археологија и историја|Свемир и наука|Земља и природа|ВИ и технологија|Економија
+hr|Novo|Arheologija i povijest|Svemir i znanost|Zemlja i priroda|UI i tehnologija|Gospodarstvo
+sl|Novo|Arheologija in zgodovina|Vesolje in znanost|Zemlja in narava|UI in tehnologija|Gospodarstvo
+sk|Novinky|Archeológia a dejiny|Vesmír a veda|Zem a príroda|AI a technológie|Ekonomika
+cs|Novinky|Archeologie a historie|Vesmír a věda|Země a příroda|AI a technologie|Ekonomika
+pl|Nowości|Archeologia i historia|Kosmos i nauka|Ziemia i przyroda|AI i technologia|Gospodarka
+hu|Újdonságok|Régészet és történelem|Űr és tudomány|Föld és természet|MI és technológia|Gazdaság
+ro|Noutăți|Arheologie și istorie|Spațiu și știință|Pământ și natură|IA și tehnologie|Economie
+sq|Të rejat|Arkeologji dhe histori|Hapësirë dhe shkencë|Tokë dhe natyrë|IA dhe teknologji|Ekonomi
+el|Τα νεότερα|Αρχαιολογία και ιστορία|Διάστημα και επιστήμη|Γη και φύση|ΤΝ και τεχνολογία|Οικονομία
+tr|Yeniler|Arkeoloji ve tarih|Uzay ve bilim|Dünya ve doğa|Yapay zekâ ve teknoloji|Ekonomi
+uz|Yangilar|Arxeologiya va tarix|Koinot va fan|Yer va tabiat|Sun’iy intellekt va texnologiya|Iqtisodiyot
+ka|სიახლეები|არქეოლოგია და ისტორია|კოსმოსი და მეცნიერება|დედამიწა და ბუნება|ხელოვნური ინტელექტი და ტექნოლოგია|ეკონომიკა
+he|חדש|ארכאולוגיה והיסטוריה|חלל ומדע|כדור הארץ והטבע|בינה מלאכותית וטכנולוגיה|כלכלה
+fa|تازه‌ها|باستان‌شناسی و تاریخ|فضا و علم|زمین و طبیعت|هوش مصنوعی و فناوری|اقتصاد
+hi|नया|पुरातत्व और इतिहास|अंतरिक्ष और विज्ञान|पृथ्वी और प्रकृति|एआई और तकनीक|अर्थव्यवस्था
+th|ล่าสุด|โบราณคดีและประวัติศาสตร์|อวกาศและวิทยาศาสตร์|โลกและธรรมชาติ|AI และเทคโนโลยี|เศรษฐกิจ
+vi|Mới nhất|Khảo cổ và lịch sử|Vũ trụ và khoa học|Trái Đất và thiên nhiên|AI và công nghệ|Kinh tế
+id|Terbaru|Arkeologi dan sejarah|Antariksa dan sains|Bumi dan alam|AI dan teknologi|Ekonomi
+ms|Terbaharu|Arkeologi dan sejarah|Angkasa dan sains|Bumi dan alam|AI dan teknologi|Ekonomi
+fil|Pinakabago|Arkeolohiya at kasaysayan|Kalawakan at agham|Mundo at kalikasan|AI at teknolohiya|Ekonomiya
+zh-Hans|最新|考古与历史|太空与科学|地球与自然|人工智能与科技|经济
+zh-Hant|最新|考古與歷史|太空與科學|地球與自然|人工智慧與科技|經濟
+ja|新着|考古学と歴史|宇宙と科学|地球と自然|AIとテクノロジー|経済
+ko|최신|고고학과 역사|우주와 과학|지구와 자연|AI와 기술|경제
+sv|Nytt|Arkeologi och historia|Rymd och vetenskap|Jorden och naturen|AI och teknik|Ekonomi
+no|Nytt|Arkeologi og historie|Verdensrom og vitenskap|Jorden og naturen|KI og teknologi|Økonomi
+da|Nyt|Arkæologi og historie|Rummet og videnskab|Jorden og naturen|AI og teknologi|Økonomi
+fi|Uusimmat|Arkeologia ja historia|Avaruus ja tiede|Maa ja luonto|Tekoäly ja teknologia|Talous
+is|Nýtt|Fornleifafræði og saga|Geimur og vísindi|Jörðin og náttúran|Gervigreind og tækni|Efnahagsmál
+et|Uued|Arheoloogia ja ajalugu|Kosmos ja teadus|Maa ja loodus|Tehisaru ja tehnoloogia|Majandus
+lt|Naujausi|Archeologija ir istorija|Kosmosas ir mokslas|Žemė ir gamta|DI ir technologijos|Ekonomika

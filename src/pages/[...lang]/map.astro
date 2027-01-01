@@ -16,7 +16,7 @@ const { lang } = Astro.props;
 const u = ui[lang], maker = pageIn('credits', lang), groups = places(lang), [zin, zout, all, globe, every, prev, next] = mapWords[lang];
 const list = stories(lang).sort((a, b) => a.y - b.y);
 const items = list.map((s) => { const c = credit(s.pic); return { id: s.id, p: s.p, t: s.t, u: s.u, y: year(lang, s.y), pic: s.pic, at: `${c.x}% ${c.y}%`, film: s.film ? 1 : 0, topic: s.topic, k: s.kind ? u[s.kind] : u[s.topic], v: s.kind ? u.read : u.watch, l: lang }; });
-const topics = ['egypt', 'arch', 'hist', 'sci', 'nature', 'space'].filter((t) => list.some((s) => s.topic === t));
+const topics = ['egypt', 'arch', 'hist', 'sci', 'nature', 'space', 'tech', 'econ'].filter((t) => list.some((s) => s.topic === t));
 const json = JSON.stringify({ lang, items, earth, lands, words: { map: u.map } }).replace(/</g, '\\u003c');
 ---
 <Base lang={lang} path="map/" title={u.map} desc={u.mapLead}>

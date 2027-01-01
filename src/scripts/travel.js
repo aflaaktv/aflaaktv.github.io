@@ -1,4 +1,4 @@
-// The search on the home page: one box, two tabs. Travel looks through the places and
+// The search on the home page and the travel page: one box, two tabs. Travel looks through the places and
 // their guides, the encyclopedia through every piece. Both read the site's own search
 // (search.js), which forgives accents, the Arabic article and a slip of the hand; its
 // texts are loaded when the box is first touched.
@@ -7,7 +7,7 @@ const form = document.getElementById('travel-search');
 if (form) {
   const input = document.getElementById('travel-q-input'), hits = document.getElementById('travel-hits'), title = document.getElementById('travel-q');
   const set = JSON.parse(document.getElementById('travel-index').textContent);
-  let tab = 'travel', books, loading;
+  let tab = form.querySelector('[aria-pressed=true]').dataset.tab, books, loading;
   const load = () => (loading ??= fetch(`${globalThis.AFLAAK_BASE ?? '/'}find/${set.lang}.json`).then((r) => r.json()).then((data) => {
     const isGuide = (r) => set.guides.some((g) => r[1].endsWith(`/articles/${g}/`));
     // The country is what people mean by its own name; every other place carries the text of its guide.
@@ -29,7 +29,7 @@ if (form) {
     tab = b.dataset.tab;
     form.querySelectorAll('[data-tab]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     const q = tab === 'travel' ? form.dataset.qTravel : form.dataset.qEnc;
-    title.textContent = q; input.placeholder = q; input.setAttribute('aria-label', q);
+    if (title) title.textContent = q; input.placeholder = q; input.setAttribute('aria-label', q);
     load().then(show); input.focus();
   }));
   input.addEventListener('focus', load, { once: true });

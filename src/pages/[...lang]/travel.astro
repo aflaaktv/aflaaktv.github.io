@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import SearchHero from '../../components/SearchHero.astro';
+import TravelHome from '../../components/TravelHome.astro';
+import CurrencyNote from '../../components/CurrencyNote.astro';
+import { tw } from '../../data/travel.js';
+import { ui } from '../../data/ui.js';
+import { langPaths, abs } from '../../lib/content.js';
+export const getStaticPaths = () => langPaths();
+const { lang } = Astro.props, w = tw(lang), path = 'travel/';
+const ld = [{ '@type': 'BreadcrumbList', itemListElement: [[ui[lang].home, ''], [w.travel, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) }];
+---
+<Base lang={lang} path={path} title={`${w.travel}: ${w.places}`} desc={w.travelLead} ld={ld} tone="home2" image="https://aflaak.tv/photo/og-luxortemple.jpg">
+  <SearchHero lang={lang} first="travel" pic="luxortemple" />
+  <TravelHome lang={lang} />
+  <div class="band endnotes"><p class="note commission">{w.commission}</p><CurrencyNote /></div>
+</Base>

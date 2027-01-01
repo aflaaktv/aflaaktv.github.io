@@ -5,10 +5,12 @@ import { langs } from './langs.js';
 import { videos, news, articles, text, best, posted } from '../lib/content.js';
 import { picOf } from './pictures.js';
 import { ui } from './ui.js';
-export const CATS = ['civilizations', 'mysteries', 'discoveries', 'space', 'earth', 'humans', 'engineering', 'theories', 'unexplained', 'claims'];
+import { sectionWords } from './section-words.js';
+export const CATS = ['civilizations', 'mysteries', 'discoveries', 'space', 'earth', 'humans', 'engineering', 'theories', 'unexplained', 'claims', 'tech', 'economy'];
+const OWN = CATS.length - 2; // the last two take the name of their section
 export const STATES = ['established', 'strong', 'active', 'hypothesis', 'debated', 'fringe', 'unverified', 'conspiracy', 'debunked'];
 const keys = ['title', 'lead', 'subject', 'state', 'known', 'none', 'best', 'newest', 'cats', 'states'], named = (list, s) => Object.fromEntries(s.split(';').map((t, i) => [list[i], t]));
-const words = Object.fromEntries(fs.readFileSync('src/data/atlas.txt', 'utf8').trim().split('\n').filter((r) => !r.startsWith('#')).map((r) => { const [c, ...t] = r.split('|'); const o = Object.fromEntries(keys.map((k, i) => [k, t[i]])); if (t.length !== keys.length || t.some((x) => !x) || o.cats.split(';').length !== CATS.length || o.states.split(';').length !== STATES.length) throw new Error(`src/data/atlas.txt: texts missing for ${c}`); return [c, { ...o, cats: named(CATS, o.cats), states: named(STATES, o.states) }]; }));
+const words = Object.fromEntries(fs.readFileSync('src/data/atlas.txt', 'utf8').trim().split('\n').filter((r) => !r.startsWith('#')).map((r) => { const [c, ...t] = r.split('|'); const o = Object.fromEntries(keys.map((k, i) => [k, t[i]])); if (t.length !== keys.length || t.some((x) => !x) || o.cats.split(';').length !== OWN || o.states.split(';').length !== STATES.length) throw new Error(`src/data/atlas.txt: texts missing for ${c}`); return [c, { ...o, cats: { ...named(CATS, o.cats), tech: sectionWords[c].tech, economy: sectionWords[c].economy }, states: named(STATES, o.states) }]; }));
 for (const l of langs) if (!words[l.code]) throw new Error(`src/data/atlas.txt: no line for ${l.code}`);
 export const atlas = (lang) => words[lang];
 const all = [...videos.map((x) => ['films', x, posted(x)]), ...news.map((x) => ['news', x, x.date]), ...articles.map((x) => ['articles', x, x.date])]

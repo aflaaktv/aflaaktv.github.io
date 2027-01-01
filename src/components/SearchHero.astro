@@ -1,0 +1,27 @@
+---
+// The opening with the search over a photo: the home page starts with the encyclopedia, the travel page with the places.
+import { tw, places, guideHref, guideTours } from '../data/travel.js';
+import { credit } from '../data/pictures.js';
+import { href } from '../data/langs.js';
+import { ui } from '../data/ui.js';
+const { lang, first = 'enc', pic = 'hatdawn', door = false, title } = Astro.props;
+const w = tw(lang), egypt = guideHref(lang, 'egypt'), p = credit(pic), ask = { travel: w.where, enc: w.readAbout }, names = { travel: w.travel, enc: w.encyclopedia };
+const find = { lang, guides: Object.keys(guideTours), none: w.none, travel: [{ t: w.egypt, to: egypt, pic: 'giza' }, ...places(lang).map(({ name, to, pic }) => ({ t: name, to, pic }))] };
+---
+<section class="travelhero">
+  <picture class="heropic">
+    {door && <source media="(max-width:860px)" srcset={`/photo/${pic}-door-s.webp 760w, /photo/${pic}-door-l.webp 1116w`} sizes="66vw" width="1116" height="1250" />}
+    <img src={`/photo/${pic}-800.webp`} srcset={`/photo/${pic}-800.webp 800w, /photo/${pic}-1500.webp 1500w`} sizes="100vw" width={p.w} height={p.h} alt="" fetchpriority="high" decoding="async" />
+  </picture>
+  <h1>{title ?? <span id="travel-q">{ask[first]}</span>}</h1>
+</section>
+<div class="askbox">
+  <form class="searchbox" id="travel-search" role="search" data-egypt={egypt} data-enc={href(lang, 'encyclopedia/')} data-q-travel={w.where} data-q-enc={w.readAbout}>
+    <div class="tabs" role="group" aria-label={ui[lang].search}>{[first, first === 'enc' ? 'travel' : 'enc'].map((t, i) => <button type="button" aria-pressed={String(!i)} data-tab={t}>{names[t]}</button>)}</div>
+    <div class="askrow"><input type="search" id="travel-q-input" placeholder={ask[first]} aria-label={ask[first]} autocomplete="off" />
+    <button class="searchbtn" type="submit">{ui[lang].search}</button></div>
+    <ol class="travelhits" id="travel-hits" aria-live="polite" hidden></ol>
+  </form>
+</div>
+<script type="application/json" id="travel-index" set:html={JSON.stringify(find).replace(/</g, '\\u003c')} />
+<script>import '../scripts/travel.js';</script>
