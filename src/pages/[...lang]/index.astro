@@ -1,40 +1,127 @@
 ---
 import Base from '../../layouts/Base.astro';
-import SearchHero from '../../components/SearchHero.astro';
-import Pieces from '../../components/Pieces.astro';
+import HomeHero from '../../components/HomeHero.astro';
 import Photo from '../../components/Photo.astro';
-import Discover from '../../components/Discover.astro';
-import GuessDoor from '../../components/GuessDoor.astro';
-import Latest from '../../components/Latest.astro';
-import Card from '../../components/Card.astro';
-import { tw, places, guideHref, guideLang } from '../../data/travel.js';
-import { ui } from '../../data/ui.js';
-import { sectionWords } from '../../data/section-words.js';
-import { sections, pieces, fresh } from '../../data/paths.js';
+import State from '../../components/State.astro';
+import { ui, num, date } from '../../data/ui.js';
+import { home as words } from '../../data/home.js';
+import { domains } from '../../data/domains.js';
+import { atlas, entries, count, used } from '../../data/atlas.js';
+import { pieces, sections } from '../../data/paths.js';
+import { subject, subjectEntries } from '../../data/subjects.js';
 import { films, langPaths } from '../../lib/content.js';
-import { href } from '../../data/langs.js';
+import { href, channel, subscribe, patreon } from '../../data/langs.js';
+import { pages } from '../../data/pages.js';
+import { tw } from '../../data/travel.js';
+import '../../styles/home.css';
 export const getStaticPaths = () => langPaths();
 const { lang } = Astro.props;
-const u = ui[lang], w = tw(lang), own = guideLang(lang);
-const DOT = /^(zh|ja)/.test(lang) ? '' : ' ';
-// The newest first, then a few pieces of every section that do not stand above already.
-const top = fresh(lang, 7), shown = new Set(top.map((e) => e.path));
-const rows = sections.map((s) => { if (!s.topics) return { s }; const all = pieces(lang, s), rest = all.filter((e) => !shown.has(e.path)), list = (rest.length > 2 ? rest : all).slice(0, 4); list.forEach((e) => shown.add(e.path)); return { s, list }; });
-const spots = places(lang).filter((p) => ['giza', 'kings', 'simbel', 'philae'].includes(p.id));
+const u = ui[lang], w = tw(lang), W = words(lang), A = atlas(lang), P = pages.about[lang];
+const all = entries(lang), shown = new Set();
+// The featured story: the newest long article, else the newest film.
+const lead = all.find((e) => e.dir === 'articles' && e.dek) ?? all.find((e) => e.dir === 'films');
+if (lead) shown.add(lead.path);
+// Latest discoveries: news and articles in turn, newest first.
+const newsList = all.filter((e) => e.dir !== 'films' && !shown.has(e.path)).slice(0, 7);
+newsList.forEach((e) => shown.add(e.path));
+// Collections: the subjects of the encyclopedia that hold the most pieces, each with three of its own.
+// No piece stands in two collections: the first one that claims it keeps it.
+const colls = ['civilizations', 'discoveries', 'mysteries', 'archaeology', 'engineering', 'tech'].map((c) => {
+  const pool = c === 'archaeology' ? subjectEntries(lang, subject('archaeology')) : entries(lang, c);
+  const list = pool.filter((e) => !shown.has(e.path)).slice(0, 3), total = pool.length;
+  list.forEach((e) => shown.add(e.path));
+  return { id: c, name: c === 'archaeology' ? u.arch : A.cats[c], to: c === 'archaeology' ? 'encyclopedia/archaeology/' : `encyclopedia/${c}/`, total, list };
+}).filter((c) => c.list.length > 0).slice(0, 6);
+// Editor's picks: the pieces whose evidence stands strongest, and that the page has not shown yet.
+// A long article before a news story of the same weight, and one subject at a time: five picks that are not five pieces of one subject.
+const pool = [...all.filter((e) => e.dir === 'articles'), ...all.filter((e) => e.dir === 'news')].filter((e) => ['established', 'strong'].includes(e.state) && !shown.has(e.path));
+const spread = (list, n) => { const out = [], seen = new Set(); for (const e of list) { if (seen.has(e.cat[0])) continue; seen.add(e.cat[0]); out.push(e); } return [...out, ...list.filter((e) => !out.includes(e))].slice(0, n); };
+const picks = spread(pool, 5);
+picks.forEach((e) => shown.add(e.path));
+// Three editorial columns: history, science, technology.
+const cols = ['ancient-history', 'space-science', 'technology'].map((slug) => {
+  const s = sections.find((x) => x.slug === slug);
+  const list = pieces(lang, s).filter((e) => !shown.has(e.path)).slice(0, 3);
+  list.forEach((e) => shown.add(e.path));
+  return { name: s.name(lang), to: s.to, list };
+}).filter((c) => c.list.length > 0);
+// The documentaries: the long films, not the shorts.
+const docs = all.filter((e) => e.dir === 'films' && e.x.kind === 'film').slice(0, 6);
+const sub = (e) => [u[e.x.topic] ?? '', date(lang, e.day)].filter(Boolean).join(' · ');
+const more = used.filter((c) => !['civilizations', 'discoveries', 'mysteries', 'engineering', 'tech'].includes(c));
 ---
-<Base lang={lang} title={`${w.encyclopedia} · ${u.themes}`} desc={[w.encLead, w.travelLead].join(DOT)} tone="home2">
-  <SearchHero lang={lang} door title={u.motto} />
-  <nav class="secs" aria-label={w.encyclopedia}>{sections.map((s) => <a href={href(lang, s.to)}><Photo name={s.pic} alt="" small sizes="44px" /><span>{s.name(lang)}</span></a>)}</nav>
-  <section class="band newsband"><h2>{sectionWords[lang].latest}</h2><Pieces list={top.slice(0, 4)} lang={lang} shape="stories" /><Pieces list={top.slice(4)} lang={lang} />
-    <p class="acts"><a class="btn" href={href(lang, 'news/')}>{u.news}</a><a class="btn" href={href(lang, 'articles/')}>{u.articles}</a></p></section>
-  {rows.map(({ s, list }) => <section class="band secband" id={s.slug}>
-    <div class="headrow"><h2><a class="quiet" href={href(lang, s.to)}>{s.name(lang)}</a></h2><a class="secall" href={href(lang, s.to)} aria-label={`${w.more}: ${s.name(lang)}`}>{w.more}</a></div>
-    {s.slug !== 'travel' ? <Pieces list={list} lang={lang} /> : <><p class="lede">{w.travelLead}</p>
-      <div class="wall small">{spots.map((p) => <a class="card" href={p.to} hreflang={own}><Photo name={p.pic} alt="" sizes="(max-width:860px) 50vw, 25vw" /><span class="over"><strong>{p.name}</strong><span class="sub">{w.openGuide}{own !== lang && <small lang="en"> EN</small>}</span></span></a>)}</div>
-      <p class="acts"><a class="btn go" href={href(lang, s.to)}>{w.tours}</a><a class="btn" href={`${guideHref(lang, 'egypt')}#plan`} hreflang={own}>{w.plan}</a></p></>}
-  </section>)}
-  <Discover lang={lang} />
-  <section class="band filmband"><h2><a class="quiet" href={href(lang, 'films/')}>{u.films}</a></h2><div class="wall films">{films.slice(0, 2).map((v) => <Card v={v} lang={lang} sizes="(max-width:860px) 100vw, 50vw" />)}</div></section>
-  <GuessDoor lang={lang} />
-  <Latest lang={lang} />
+<Base lang={lang} title={`${w.encyclopedia} · ${u.themes}`} desc={A.lead} tone="front">
+  <HomeHero lang={lang} />
+  <div class="paper">
+
+  {lead && <section class="band feat" id="feat">
+    <h2 class="lab"><span>{W.featured}</span></h2>
+    <a class="featcard" href={href(lead.lang, lead.path)} lang={lead.lang} hreflang={lead.lang}>
+      <span class="featpic"><Photo name={lead.pic} alt="" eager sizes="(max-width:860px) 100vw, 56vw" /></span>
+      <span class="featwords">
+        <span class="kind">{lead.kind}{lead.x.year ? ` · ${date(lang, lead.day)}` : ''}</span>
+        <strong>{lead.title}</strong>
+        <span class="dek">{lead.dek}</span>
+        <State s={lead.state} lang={lang} />
+      </span>
+    </a>
+  </section>}
+
+  <section class="band doms" id="doms">
+    <h2 class="lab"><a href={href(lang, 'encyclopedia/')}>{A.title}</a><a class="all" href={href(lang, 'encyclopedia/')}>{w.more}</a></h2>
+    <nav class="domgrid" aria-label={A.subject}>{domains(lang).map((d) => <a href={href(lang, d.to)}>
+      <strong>{d.name}</strong><small>{num(lang, d.n())}</small>
+    </a>)}</nav>
+  </section>
+
+  {newsList.length > 0 && <section class="band latest2" id="latest2">
+    <h2 class="lab"><a href={href(lang, 'news/')}>{u.news}</a><a class="all" href={href(lang, 'news/')}>{w.more}</a></h2>
+    <ol class="stream">{newsList.map((e, i) => <li class={i === 0 ? 'lead' : ''}><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}>
+      <span class="frame"><Photo name={e.pic} alt="" sizes={i === 0 ? '(max-width:860px) 100vw, 46vw' : '(max-width:860px) 34vw, 22vw'} /></span>
+      <span class="words"><strong>{e.title}</strong>{i === 0 && <span class="dek">{e.dek}</span>}<span class="sub">{sub(e)}</span></span></a></li>)}</ol>
+  </section>}
+
+  {colls.length > 0 && <section class="band colls" id="colls">
+    <h2 class="lab"><span>{W.collections}</span></h2>
+    <div class="collgrid">{colls.map((c) => <article>
+      <h3><a href={href(lang, c.to)}>{c.name}</a> <small>{num(lang, c.total)}</small></h3>
+      <ul>{c.list.map((e) => <li><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}>{e.title}</a></li>)}</ul>
+      <a class="all" href={href(lang, c.to)}>{w.more}</a>
+    </article>)}</div>
+  </section>}
+
+  {picks.length > 0 && <section class="band picks" id="picks">
+    <h2 class="lab"><span>{W.picks}</span></h2>
+    <ol>{picks.map((e, i) => <li><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}>
+      <span class="no">{num(lang, i + 1)}</span>
+      <span class="words"><strong>{e.title}</strong><span class="dek">{e.dek}</span><span class="sub">{sub(e)}</span></span></a></li>)}</ol>
+  </section>}
+
+  {cols.length > 0 && <section class="band cols" id="cols">
+    <h2 class="lab"><span>{W.highlights}</span></h2>
+    <div class="colgrid">{cols.map((c) => <article>
+      <h3><a href={href(lang, c.to)}>{c.name}</a></h3>
+      <ol>{c.list.map((e) => <li><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}><strong>{e.title}</strong><span class="sub">{sub(e)}</span></a></li>)}</ol>
+    </article>)}</div>
+  </section>}
+
+  {docs.length > 0 && <section class="band docs" id="docs">
+    <h2 class="lab"><a href={href(lang, 'films/')}>{u.films}</a><a class="all" href={href(lang, 'films/')}>{w.more}</a></h2>
+    <div class="docgrid">{docs.map((e) => <a class="doc" href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}>
+      <span class="frame"><Photo name={e.pic} alt="" sizes="(max-width:860px) 60vw, 30vw" /></span>
+      <span class="over"><strong>{e.title}</strong><span class="sub">{e.kind}</span></span></a>)}</div>
+  </section>}
+
+  <section class="band method" id="method">
+    <div class="methin">
+      <h2>{P.t}</h2><p class="lede">{P.d}</p>
+      <ol>{[P.s[1], P.s2[2]].filter(Boolean).map(([t, d]) => <li><strong>{t}</strong><span>{d}</span></li>)}</ol>
+      <p class="acts"><a class="btn" href={href(lang, 'about/')}>{P.t}</a><a class="btn" href={href(lang, 'evidence/')}>{u.evidence}</a><a class="btn" href={href(lang, 'credits/')}>{u.sources}</a></p>
+    </div>
+    <div class="follow">
+      <h3>{W.follow}</h3>
+      <p class="acts"><a class="btn go" href={subscribe}>{u.subscribe}</a><a class="btn" href={`/rss-${lang}.xml`}>RSS</a><a class="btn" href={patreon}>Patreon</a></p>
+    </div>
+  </section>
+  </div>
 </Base>
