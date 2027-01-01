@@ -1,0 +1,20 @@
+# ebb761fb74
+T Virginie vyhlásila kybernetický stav nouze a povolala Národní gardu
+D Guvernérka Abigail Spanbergerová podepsala 31. prosince výkonný příkaz č. 27, kterým vyhlásila stav nouze kvůli eskalujícím kybernetickým útokům na státní úřady, a označila umělou inteligenci za to, co útoky zrychluje a zvětšuje. Virginie je pátým státem, který tento měsíc takový krok udělal.
+K Výkonný příkaz č. 27 byl podepsán 31. prosince 2026 a vyhlašuje stav nouze
+K Aktivuje virginský tým podpory při mimořádných událostech, umožňuje mimořádné nákupy a povolává příslušníky Národní gardy
+K Úřad guvernérky uvádí nárůst volání o pomoc při incidentech o 3000 procent od 1. prosince
+U Kdo za útoky stojí a jaká data byla odcizena
+U Zda další státy přijdou s podobnými prohlášeními
+===
+Guvernérka Abigail Spanbergerová podepsala 31. prosince výkonný příkaz č. 27 a vyhlásila stav nouze v reakci na eskalující kybernetické hrozby a probíhající útoky na úřady po celé Virginii. Její úřad označuje hrozbu za zrychlující a systémovou, ve Virginii, po celé zemi i ve světě [gov].
+
+Příkaz aktivuje virginský tým podpory při mimořádných událostech, povoluje mimořádné nákupy a opatření reakce a povolává příslušníky Virginské národní gardy na podporu kybernetických operací. Ukládá také státní a místní správě mobilizovat zdroje, aby se na útoky připravila, reagovala na ně a obnovila provoz [gov].
+
+Odůvodnění v prohlášení mluví o umělé inteligenci otevřeně. Úřad guvernérky uvádí, že rozvoj umělé inteligence podstatně zvyšuje rychlost, rozsah a optimalizaci útoků a že světoví poskytovatelé reakce na incidenty zaznamenali od 1. prosince 2026 nárůst žádostí o 3000 procent. Spanbergerová uvedla, že prohlášení Virginii umožní rychle nasadit zdroje a posílit obranu „proti zlým aktérům a agentům umělé inteligence, kteří se snaží narušit základní služby“ [gov] [nbc].
+
+Podle NBC News je Virginie pátým státem tohoto měsíce, který vyhlásil stav nouze přímo v reakci na kybernetické útoky nebo hrozby spojené s umělou inteligencí: Maryland 11. prosince kvůli útokům s umělou inteligencí, mimo jiné na systém pojištění v nezaměstnanosti, Missouri o čtyři dny později, Kansas 21. prosince poté, co útok narušil jeho systém nezaměstnanosti, a Wyoming [nbc].
+
+Co prohlášení neříká, je, kdo za útoky stojí a co bylo odcizeno. Nejmenuje žádného útočníka, neuvádí počet ztracených dat a jednotlivé incidenty nepopisuje, jen je nazývá sérií nedávných útoků na státní úřady a základní služby [gov]. Jeho praktickým účinkem jsou nákupy, koordinace a mobilizace, nikoli trestní vyšetřování [gov] [nbc].
+
+Pro každého, kdo sleduje umělou inteligenci a bezpečnost, je podstatné právě to zarámování: americký stát bere útoky za pomoci umělé inteligence jako důvod k civilnímu stavu nouze, s mimořádnými nákupy a gardou jako nástroji, ne jen jako věc policie [gov] [nbc].

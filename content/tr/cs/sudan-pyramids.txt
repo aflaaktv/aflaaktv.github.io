@@ -1,0 +1,29 @@
+# 85404667c1
+T Má Súdán víc pyramid než Egypt?
+D Ano. V Súdánu stojí nejméně 230 starověkých pyramid, některé odhady mluví až o 255, proti zhruba 120 až 140 v Egyptě. Jsou to kušitské královské hrobky: menší, strmější a mnohem početnější než giganti v Gíze.
+S **Jisté:** k roku 2025 stojí v Súdánu nejméně 230 starověkých pyramid, některé odhady uvádějí až 255.
+S **Jisté:** při stejném počítání je v Egyptě 120 až 140.
+S **Jisté:** súdánské pyramidy byly kušitské hrobky a mrtví byli pohřbeni pod nimi, ne v nich.
+S **Sporné:** přesné počty, protože průzkumy se liší v tom, co se počítá jako dochovaná pyramida.
+K K roku 2025 stojí v Súdánu nejméně 230 starověkých pyramid, některé odhady uvádějí až 255.
+K Při stejném počítání je v Egyptě 120 až 140.
+K Súdánské pyramidy byly kušitské hrobky a mrtví byli pohřbeni pod nimi, ne v nich.
+U přesné počty, protože průzkumy se liší v tom, co se počítá jako dochovaná pyramida.
+===
+Ano, Súdán má víc pyramid než Egypt, a s velkým náskokem. Guinness World Records počítá v Súdánu nejméně 230 starověkých pyramid, které stále stojí, a některé odhady mluví až o 255, proti 120 až 140 v sousedním Egyptě [s1]. Překvapení zmizí, jakmile je uvidíte: nejsou to soupeři Gízy ve velikosti, ale jiná, pozdější tradice, která postavila mnoho malých pyramid místo několika obrovských.
+
+## Kdo je postavil a proč právě tam?
+
+Stavěly se zhruba tisíc let za království Kuš, které vzkvétalo v nilském údolí Núbie přibližně od 780 př. n. l. do 330 n. l. [s1]. Kušitští králové dokonce nějaký čas vládli samotnému Egyptu a přinesli si domů egyptské představy o posmrtném životě: stejně jako v Egyptě byly súdánské pyramidy hrobkami králů a vysokých úředníků [s1]. Jeden rozdíl je podstatný. V Súdánu byli mrtví uloženi pod pyramidou, ne v ní, takže pyramida funguje spíš jako monumentální náhrobek nad pohřbem dole [s1][s2].
+
+## Jak vypadají?
+
+Kušitské pyramidy jsou mnohem menší než egyptské velkolepé stavby, se strmějšími stěnami a špičatějším vrcholem [s1]. Největší, pyramida Taharky, který vládl Kuši a Egyptu od 690 do 664 př. n. l., měla čtvercovou základnu 51,75 metru a v celku dosahovala 40 až 50 metrů výšky [s1]. Shlukují se na královských pohřebištích, jako jsou El-Kurru, Núrí, Džebel Barkal a Meroe [s2]. Jen v Núrí bylo kdysi nejméně 82 pyramid, z nichž 25 stojí [s1]. Merojské pyramidy nesou egyptské motivy a patří mezi ně i pyramidy královen, například Amanirenas a Amanishaketo [s2], i když mnohé ztratily špičaté vrcholy poté, co v 1830. letech hledač pokladů zničil víc než 40 z nich [s2].
+
+## Co je jisté a co ne
+
+- **Jisté:** Súdán vede nad Egyptem v dochovaných starověkých pyramidách, nejméně 230 ku nejvýše 140 [s1].
+- **Jisté:** jsou to menší, strmější kušitské hrobky s pohřby pod nimi [s1].
+- **Sporné:** přesné počty na obou stranách hranice.
+
+Srovnejte s tím, [[films/pyramids|jak se stavěly egyptské pyramidy]], [[articles/why-stop-building-pyramids|proč je Egypt přestal stavět]] a [[articles/who-built-the-pyramids|kdo postavil pyramidy v Gíze]].
