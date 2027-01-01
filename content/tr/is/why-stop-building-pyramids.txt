@@ -1,0 +1,33 @@
+# 4287d8ff15
+T Hvers vegna hættu Egyptar að byggja pýramída?
+D Engin ein ástæða er sönnuð. Konunglegu pýramídarnir enda með Ahmose I í Abydos, og eftir það fólu konungar grafir sínar í Dal konunganna; öryggi, leynd, landafræði og trú áttu líklega allt hlut að máli.
+S **Víst:** Ahmose I, sem réði 1550 til 1525 f.Kr., byggði síðasta þekkta konunglega pýramídann í Egyptalandi, í Abydos.
+S **Víst:** konungar voru þá grafnir í Dal konunganna nálægt Þebu, núverandi Lúxor.
+S **Líklegt:** öryggi skipti máli, því pýramídar voru óhjákvæmilega rændir, segir Peter Der Manuelian.
+S **Óþekkt:** hversu mikið hver ástæða vó; það er ekki alveg ljóst hvers vegna þeir hættu.
+K Ahmose I, sem réði 1550 til 1525 f.Kr., byggði síðasta þekkta konunglega pýramídann í Egyptalandi, í Abydos.
+K konungar voru þá grafnir í Dal konunganna nálægt Þebu, núverandi Lúxor.
+K öryggi skipti máli, því pýramídar voru óhjákvæmilega rændir, segir Peter Der Manuelian.
+U hversu mikið hver ástæða vó; það er ekki alveg ljóst hvers vegna þeir hættu.
+===
+Engin ein ástæða er sönnuð, og fornegypskufræðingar segja það opinskátt. Það sem er ljóst er röðin: konunglegu pýramídarnir ganga frá stigapýramída Djosers í Saqqara til Ahmose I, sem réði frá 1550 til 1525 f.Kr. og byggði síðasta þekkta konunglega pýramídann í Egyptalandi, í Abydos [s1]. Eftir hann voru konungar grafnir í Dal konunganna nálægt Þebu, núverandi Lúxor [s1]. Fjórar skýringar eru boðnar, og þær passa saman frekar en að keppa.
+
+## Öryggi: pýramídi auglýsir fjársjóð sinn
+
+Peter Der Manuelian við Harvard færir rök fyrir því að þar sem pýramídar voru óhjákvæmilega rændir hafi það vissulega skipt máli að fela konunglegar grafir í fjarlægum dal, höggnum í berg og að líkindum varðaðar [s1]. Aidan Dodson við Bristol bætir við að konungarnir hafi þegar áður en þeir gáfust upp á pýramída hætt að leggja grafhólfið undir einn: hólf Ahmoses var yfir hálfan kílómetra fyrir aftan pýramídann hans, dýpra inni í eyðimörkinni [s1]. Leyndin var þegar stefnan.
+
+## Leynd: orð byggingarherrans sjálfs
+
+Ineni, sem hafði umsjón með gröf Thutmose I í dalnum, skrifaði að hann hefði grafið berggröf konungsins einn, svo að enginn sá og enginn heyrði. Ann Macy Roth við New York University segir að þetta bendi greinilega til þess að leynd hafi verið mikilvæg [s1]. Elsta staðfesta konunglega gröfin í dalnum er gröf Thutmose I frá stjórnartíð hans 1504 til 1492 f.Kr. [s1].
+
+## Landafræði og trú
+
+Dalurinn hefur tind, el-Qurn, sem lítur út eins og pýramídi, svo eins og Miroslav Bárta við Karlsháskólann orðar það voru konunglegu grafirnar þar að vissu leyti undir pýramída [s1]. Þeba varð einnig höfuðborg í Nýja ríkinu, og Dodson bendir á að jörðin hafi verið allt of þröng og ójöfn fyrir nýja pýramída [s1]. Bárta bætir við trúarlegri breytingu: næturferð konungsins um undirheimana varð afar vinsæl og krafðist fágaðra grafa höggvinna í berggrunninn neðanjarðar [s1].
+
+## Hvað er víst og hvað ekki
+
+- **Víst:** síðasti konunglegi pýramídinn er Ahmoses í Abydos, og dalurinn fylgdi [s1].
+- **Líklegt:** rán, leynd, þröng Þebu-jörð og ný trú í sameiningu.
+- **Óþekkt:** hver ástæðan vó þyngst.
+
+Einkaaðilar héldu áfram að byggja litla pýramída, og Núbía tók upp formið um aldir [s1]. Heimsæktu arfgröfurnar með [[articles/valley-of-the-kings|leiðarvísinum okkar um Dal konunganna]], berðu saman [[articles/who-built-the-pyramids|hverjir byggðu pýramídana]] og sjáðu [[films/pyramids|hvernig þeir voru byggðir]].
