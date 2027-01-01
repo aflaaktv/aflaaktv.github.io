@@ -1,0 +1,46 @@
+# 82d787793d
+T Ibn al-Haytham dan ilmu melihat
+D Dalam Kitab Optika, yang ditulis pada abad ke-11, Ibn al-Haytham membalik teori penglihatan kuno: cahaya masuk ke mata dari objek, mata tidak memancarkan sinar. Ia membuktikannya dengan geometri dan mengujinya dengan alat, karena itu UNESCO menyebutnya pelopor optika modern.
+S **Pasti:** Ibn al-Haytham (965–1040) menulis Kitab Optika dalam tujuh jilid [s1].
+S **Pasti:** ia menunjukkan bahwa melihat terjadi karena cahaya masuk ke mata, bukan karena sinar yang dipancarkan mata [s2].
+S **Kemungkinan besar:** cara kerjanya merancang percobaan untuk menguji hipotesis bersifat sistematis, bukan sesekali [s1].
+S **Diperdebatkan:** seberapa adil menyebutnya pendiri metode ilmiah, mengingat sudah ada penguji sebelumnya [s1].
+K Ibn al-Haytham hidup dari 965 sampai 1040 dan dikenal di Eropa abad pertengahan sebagai Alhazen [s1].
+K Kitab Optika membahas cahaya dan penglihatan secara eksperimental dan matematis dalam tujuh jilid [s1].
+K kitab itu diterjemahkan ke bahasa Latin pada abad ke-12 atau ke-13 dan memengaruhi pemikir Eropa [s1][s2].
+U tahun persis selesainya Kitab Optika, dan rincian hidupnya di Kairo di luar laporan biografi yang belakangan.
+===
+Kita melihat karena cahaya datang kepada kita. Itulah jawaban langsung Kitab Optika karya Ibn al-Haytham, dan jawaban itu membalik alternatif kuno yang dihormati, yaitu mata mengirim sinar untuk menyentuh dunia. Abu Ali al-Hasan ibn al-Haytham, yang hidup dari 965 sampai 1040 dan dikenal di Eropa abad pertengahan sebagai Alhazen, lahir di Basra dan kemudian pindah ke Kairo Fatimiyah [s1][s2]. UNESCO memperingati 1000 tahun kitabnya pada 2015, Tahun Cahaya Internasional, dan menyebutnya pelopor optika modern yang memelopori metodologi eksperimen ilmiah [s3].
+
+## Apa yang sebenarnya ia tulis?
+
+Buku paling terkenalnya, Kitab al-Manazir, yang dalam bahasa Latin dikenal sebagai Perbendaharaan Optika, membahas dalam tujuh jilid kajian eksperimental dan matematis atas sifat-sifat cahaya, dan diterjemahkan tanpa nama ke bahasa Latin pada abad ke-12 atau ke-13 [s1]. Katalog Stanford atas terjemahan Sabra menanggali penulisannya pada kuartal kedua abad ke-11 dan mencatat bahwa tiga buku pertama membahas penglihatan garis lurus, atau langsung [s4]. Menurut kesaksiannya sendiri ia menulis 25 karya tentang ilmu matematika dan 44 tentang fisika dan metafisika [s1].
+
+## Bagaimana ia membuktikan cahaya masuk ke mata?
+
+Institute of Ismaili Studies merangkum hasil intinya: Kitab Optika menunjukkan bahwa melihat terjadi karena masuknya sinar cahaya ke mata manusia, bukan karena pancaran sinar cahaya sungguhan dari mata [s2]. Argumennya bukan slogan. Uraian UNESCO tentang metodenya menekankan perancangan percobaan untuk menguji hipotesis, bukan sekadar pengamatan, dan mendaftar hipotesis yang ia uji dengan alat yang dibuat khusus untuk cahaya matahari, cahaya senja, cahaya terpantul dan cahaya terbiaskan [s1]. Dua aturan menopang sistemnya: cahaya menjalar dalam garis lurus apa pun sumbernya, dan setiap titik benda bercahaya memancarkan cahaya sepanjang setiap garis lurus ke segala arah [s1]. Dari situ geometri dapat melacak apa yang sampai ke pupil.
+
+## Apa yang ia temukan tentang pembiasan?
+
+Dengan alat rancangannya sendiri untuk pemantulan dan pembiasan, Ibn al-Haytham menemukan delapan aturan pembiasan, yaitu pembelokan cahaya di antara medium [s1]. Ia juga menggolongkan sumber cahaya menjadi bercahaya, memantulkan dan meneruskan, lalu menerapkan penggolongan itu pada Bulan dan menyimpulkan bahwa cahaya bulan diteruskan dengan cara yang sama seperti cahaya yang dipancarkan benda yang bercahaya sendiri [s1]. Dalam pembacaan UNESCO, definisinya tentang sinar fisik, dan klaimnya bahwa sinar yang terbiaskan menempuh jalan yang lebih mudah dan lebih cepat, mendahului apa yang kemudian disebut fisika sebagai prinsip waktu tersingkat Fermat [s1].
+
+## Apakah ia penemu metode ilmiah?
+
+Di sini labelnya perlu hati-hati. UNESCO menampilkannya sebagai pelopor Galileo hampir lima abad sebelumnya, karena metodenya adalah penggunaan eksperimen secara sistematis untuk gejala-gejala tunggal bersama penyajian matematis [s1]. Kata-katanya sendiri dalam Keraguan atas Ptolemy mendukung sikap itu: pencari kebenaran, tulisnya, harus menjadikan dirinya pengkritik yang bermusuhan atas segala yang ia kaji dan mengikuti bukti, bukan pernyataan para pendahulu [s1]. Itu sikap yang nyata, bukan penemuan dari kekosongan; karyanya sampai ke Eropa dalam bahasa Latin dan memengaruhi Roger Bacon dan sesudahnya [s1][s2]. Ia berdiri pada garis yang membentang dari [[articles/house-of-wisdom-baghdad|gerakan penerjemahan Baghdad]] dan [[articles/al-khwarizmi-algebra|prosedur al-Khwarizmi]] ke Kairo, dalam busur yang lebih panjang yang dimulai dari [[articles/cyrus-and-persian-empire|kekaisaran Persia]].
+
+| Klaim | Dasar | Sumber |
+| --- | --- | --- |
+| Cahaya masuk ke mata | Pembuktian dalam Kitab Optika | [s2] |
+| Tujuh jilid | Susunan Kitab al-Manazir | [s1][s4] |
+| Penjalaran garis lurus | Aturan yang diuji pada berbagai jenis cahaya | [s1] |
+| Delapan aturan pembiasan | Alat rancangannya sendiri | [s1] |
+| Pengaruh Latin | Terjemahan anonim abad ke-12–13 | [s1] |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** Kitab Optika tujuh jilid, teori penglihatannya bahwa cahaya masuk ke mata, dan kelanjutannya di dunia Latin [s1][s2][s4].
+- **Kemungkinan besar:** eksperimen adalah alat yang disengaja dan berulang dalam optikanya, bukan hiasan [s1].
+- **Diperdebatkan:** sebutan paling tinggi seperti satu-satunya pendiri metode ilmiah [s1].
+- **Belum diketahui:** tanggal persis selesainya Kitab Optika dan banyak bagian biografinya.
+
+Baca berikutnya: [[articles/cyrus-and-persian-empire|Koresh dan Kekaisaran Persia]], [[articles/house-of-wisdom-baghdad|Bait al-Hikmah]] dan [[articles/al-khwarizmi-algebra|al-Khwarizmi dan aljabar]].

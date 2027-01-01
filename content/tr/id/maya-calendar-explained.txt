@@ -1,0 +1,47 @@
+# b58881fcc8
+T Kalender Maya dijelaskan: bukan satu kalender, melainkan beberapa
+D Bangsa Maya menjalankan beberapa hitungan sekaligus: siklus sakral 260 hari, tahun 365 hari, gabungan keduanya selama 52 tahun, dan Hitungan Panjang hari-hari sejak penciptaan mitis. Tanggal 2012 yang terkenal itu adalah siklus yang berputar, bukan ramalan kiamat.
+S **Pasti:** Tzolk'in memadukan 20 tanda hari dengan angka 1–13 sehingga menjadi 260 hari yang unik [s1].
+S **Pasti:** tahun Haab punya 18 bulan berisi 20 hari ditambah Wayeb 5 hari, seluruhnya 365 hari [s1].
+S **Pasti:** siklus 13 baktun pada Hitungan Panjang adalah 1.872.000 hari dan selesai pada 21 Desember 2012 [s1].
+S **Diperdebatkan:** mengapa siklus 260 hari dipilih; asalnya masih diperdebatkan.
+K Tzolk'in memadukan 20 tanda hari dengan angka 1–13 sehingga menjadi 260 hari yang unik [s1].
+K tahun Haab punya 18 bulan berisi 20 hari ditambah Wayeb 5 hari, seluruhnya 365 hari [s1].
+K siklus 13 baktun pada Hitungan Panjang adalah 1.872.000 hari dan selesai pada 21 Desember 2012 [s1].
+U mengapa siklus 260 hari dipilih; asalnya masih diperdebatkan.
+===
+Kalender Maya bukan satu kalender melainkan beberapa yang berjalan bersama, seperti roda gigi dengan ukuran berbeda. Museum Nasional Indian Amerika milik Smithsonian menyebut siklus yang paling dikenal sebagai Haab, Tzolk'in dan gabungan keduanya, Siklus Kalender, dengan Hitungan Panjang ditambahkan untuk menanggali peristiwa sepanjang rentang sejarah yang panjang [s1]. Setiap hitungan melakukan tugas berbeda, dan satu tanggal Maya lengkap sering memberi beberapa sekaligus. Sistem ini termasuk dunia yang lebih luas yang diuraikan dalam [[articles/maya-civilization|peradaban Maya]].
+
+## Tzolk'in 260 hari
+
+Kalender sakral, yang disebut Tzolk'in dalam bahasa Maya Yucatec dan Chol Q'ij dalam bahasa K'iche', tidak punya bulan. Dua puluh tanda hari berputar melawan angka 1 sampai 13, menghasilkan 260 hari bernama yang unik, sehingga gabungan seperti 1 Imix' baru berulang setelah 260 hari [s1]. Hitungan ini mengatur ramalan, upacara dan takdir pribadi, dan para penjaga hari di dataran tinggi Guatemala masih menjalankannya hari ini [s1]. Panjangnya juga cocok dengan sembilan siklus bulan dan kira-kira rentang kehamilan manusia, kaitan yang dicatat Smithsonian bersama hubungannya dengan matahari zenit dan siklus jagung [s1]. Mana di antara itu, bila ada, yang menjelaskan asalnya, masih diperdebatkan.
+
+## Haab 365 hari
+
+Haab mendekati tahun matahari. Ia punya 18 bulan berisi 20 hari, ditambah bulan terakhir yang pendek, Wayeb, berisi 5 hari: 18 × 20 + 5 = 365 hari [s1]. Upacara pertanian di Yucatán masih mengikuti bulan-bulan Haab, dan lima hari Wayeb dianggap masa yang halus dan berbahaya di dataran tinggi [s1]. Haab tidak punya hari kabisat, jadi selama berabad-abad ia bergeser perlahan terhadap tahun matahari yang sebenarnya, ciri sistem yang sudah diketahui, bukan kesalahan pembuatnya.
+
+## Siklus Kalender 52 tahun
+
+Jalankan hitungan 260 hari dan 365 hari bersamaan, dan pasangan tanggal tertentu, misalnya 4 Ajaw 8 Kumk'u, baru berulang setelah 52 tahun Haab [s1]. Siklus gabungan itulah Siklus Kalender, cukup untuk menanggali peristiwa dalam satu masa hidup; tradisi Maya meyakini bahwa pada usia 52 orang memperoleh kebijaksanaan seorang tua [s1]. Tetapi tanggal yang berulang setiap 52 tahun tidak dapat memastikan peristiwa dalam sejarah yang dalam, karena itu bangsa Maya juga menyimpan hitungan yang tidak pernah berulang.
+
+## Hitungan Panjang dan 2012
+
+Hitungan Panjang menomori hari dalam lima siklus nilai tempat, sebagian besar dengan kelipatan dua puluh: 20 hari menjadi satu winal, 18 winal menjadi tun 360 hari, lalu katun dan baktun di atasnya [s1]. Hitungan ini dimulai dari tanggal penciptaan mitis, 13.0.0.0.0 4 Ajaw 8 Kumk'u, yang setara dengan 11 Agustus 3114 SM [s1]. Tiga belas baktun menjadi 1.872.000 hari, sekitar 5.125 tahun tropis, dan siklus itu selesai pada 21 Desember 2012 sebagai 13.0.0.0.0 4 Ajaw 3 K'ank'in [s1]. Tidak ada prasasti Maya yang meramalkan bencana pada tanggal itu; kepanikan itu ciptaan modern, dan para penjaga hari Maya menandainya sebagai pembaruan. Tanggal Hitungan Panjang terakhir yang dipahat pada monumen Klasik ada di Toniná, setara dengan 909 M, ketika kerajaan-kerajaan selatan memudar [s2], dunia yang akhirnya dikaji dalam [[articles/why-maya-cities-were-abandoned|mengapa kota-kota Maya ditinggalkan]]. Tanda-tanda yang membawa tanggal itu [s3] menjadi pokok bahasan [[articles/maya-writing-deciphered|bagaimana tulisan Maya dipecahkan]].
+
+## Hitungan-hitungan berdampingan
+
+| Hitungan | Panjang | Kegunaan utama |
+| --- | --- | --- |
+| Tzolk'in | 260 hari (20 tanda × 13 angka) [s1] | Hari sakral, ramalan, upacara |
+| Haab | 365 hari (18 × 20 + 5) [s1] | Tahun matahari, pertanian, kehidupan sipil |
+| Siklus Kalender | 52 tahun Haab [s1] | Penanggalan dalam satu masa hidup |
+| Hitungan Panjang | 1.872.000 hari per 13 baktun [s1] | Penanggalan sejarah yang mutlak |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** aritmetika hitungan-hitungan itu dan cara mereka saling mengunci, dibaca langsung dari prasasti dan praktik yang masih hidup [s1].
+- **Pasti:** 21 Desember 2012 menuntaskan satu siklus Hitungan Panjang; tidak ada ramalan kiamat yang melekat padanya dalam sumber Maya [s1].
+- **Kemungkinan besar:** hitungan itu melayani tujuan ritual, pertanian dan sejarah sekaligus, bukan satu tujuan masing-masing.
+- **Diperdebatkan:** alasan semula memilih 260 hari.
+
+Baca berikutnya: [[articles/maya-civilization|peradaban Maya]], [[articles/maya-writing-deciphered|bagaimana tulisan Maya dipecahkan]], dan [[articles/chichen-itza-el-castillo|El Castillo di Chichén Itzá]], tempat angka-angka kalender mungkin dipahat ke dalam batu.

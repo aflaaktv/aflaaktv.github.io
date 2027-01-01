@@ -1,0 +1,45 @@
+# d925a0e217
+T Bagaimana teknik Romawi bekerja?
+D Teknik Romawi bekerja dengan menyambung beberapa gagasan yang tahan lama: lengkungan, beton yang bisa mengeras di dalam air, perataan yang teliti, dan pemeliharaan yang terorganisasi. Tidak satu pun darinya sendiri menjelaskan jalan, saluran air dan kubah yang masih berdiri.
+S **Pasti:** lengkungan, beton berlapis bata, air yang dialirkan gravitasi dan jalan yang disurvei membentuk satu sistem bangunan yang saling terhubung.
+S **Pasti:** kubah Pantheon berdiameter sekitar 43,2 meter dan tak tertandingi diameternya sampai abad kesembilan belas.
+S **Kemungkinan besar:** bahan standar dan bentuk yang berulang memungkinkan tenaga kerja setempat membangun karya besar tanpa setiap bagian dipotong dari batu.
+S **Belum diketahui:** untuk banyak bangunan besar kita tidak tahu perancah, mesin pengangkat atau urutan kerja harian yang persis.
+K lengkungan, beton berlapis bata, air yang dialirkan gravitasi dan jalan yang disurvei membentuk satu sistem bangunan yang saling terhubung.
+K kubah Pantheon berdiameter sekitar 43,2 meter.
+K bahan standar dan bentuk yang berulang memungkinkan karya besar dibangun tanpa setiap bagian dipotong dari batu.
+U untuk banyak bangunan besar kita tidak tahu perancah, mesin pengangkat atau urutan kerja harian yang persis.
+===
+Teknik Romawi bekerja dengan menyambung beberapa gagasan yang tahan lama: lengkungan, beton yang bisa mengeras di dalam air, perataan yang teliti, dan pemeliharaan yang terorganisasi. Itu bukan satu penemuan rahasia, dan tidak bergantung pada mesin yang lebih kuat daripada otot, air dan gravitasi [s1].
+
+## Apa yang menahan bebannya?
+
+Orang Romawi mengambil lengkungan batu sungguhan dari orang Etruria dan memakainya jauh lebih luas [s1]. Lengkungan mengubah beban ke bawah menjadi tekanan yang berjalan sepanjang lengkungnya ke tumpuan di kedua sisi. Ulangi lengkung itu sepanjang aula dan Anda mendapat kubah lengkung; putar mengelilingi pusat dan Anda mendapat kubah bundar. Lengkungan batu pada bangunan Romawi yang bertahan biasanya hanya membentang sekitar 4 sampai 7 meter, jadi ruang dalam yang besar memerlukan bahan lain [s1].
+
+Bahan itu adalah beton. Sejak abad kedua SM, para pembangun menambahkan pozzolana, bubuk vulkanik yang dinamai menurut Puteoli dekat Napoli, ke mortir kapur; dicampur batu dan bata pecah, ia menjadi beton Romawi [s1]. Kami menjelaskan resep dan bongkahan kapur yang menyembuhkan dirinya sendiri di [[articles/roman-concrete-secret|Mengapa beton Romawi bertahan begitu lama?]].
+
+## Bagaimana bahan cair menjadi kubah?
+
+Beton mulanya massa berat yang mudah dibentuk dan bisa dimasukkan ke cetakan kayu atau di antara lapisan bata [s1]. Begitu mengeras, cetakannya bisa dilepas dan bentuknya tetap. Ini membebaskan pembangun dari balok lurus dan barisan kolom yang membatasi bangunan batu.
+
+Hasil paling jelas adalah Pantheon di Roma, dibangun pada masa Hadrian sekitar 118–128 M [s1]. Kubah betonnya selebar 43,2 meter, naik 43,2 meter di atas lantai, dan bertumpu pada dinding beton berlapis bata setebal 6 meter [s1]. Lubang di puncaknya, oculus, meringankan mahkota kubah yang akan menambah berat bila berupa tutup padat, dan memasukkan cahaya utama bangunan [s1]. Diameter kubah itu tak tertandingi sampai abad kesembilan belas [s1].
+
+## Bagaimana air datang tanpa pompa?
+
+Setiap sistem air Romawi bekerja dengan gravitasi [s1]. Juru ukur memilih sumber yang lebih tinggi daripada kota, lalu menjaga kemiringan yang landai dan terus-menerus di sepanjang saluran. Di tempat tanah menurun, lengkungan menopang saluran pada ketinggian yang diperlukan; di tempat bukit menghalangi, saluran menembus atau memutarinya. Karena itu deretan lengkungan yang terkenal hanyalah bagian yang terlihat dari jalur yang sebagian besar terkubur, seperti ditunjukkan [[articles/roman-aqueducts-how|Bagaimana akuaduk Romawi membawa air tanpa pompa?]].
+
+Frontinus, yang mengelola pasokan air Roma pada masa Nerva, mendaftar sembilan akuaduk yang masuk ke kota dan mencatat berapa banyak dari masing-masing berjalan di bawah tanah, di atas struktur penopang atau di atas lengkungan [s3]. Bukunya juga buku petunjuk pemeliharaan: ia mengukur aliran, memburu sambungan liar dan menetapkan hukum untuk melindungi salurannya [s3]. Teknik di sini sama banyaknya dengan administrasi seperti halnya pemasangan batu.
+
+## Bagaimana jalan tetap lurus dan kering?
+
+Juru ukur menetapkan garis lurus panjang di tempat tanah mengizinkan, lalu pembangun mengangkat jalan di atas tanggul yang dikeringkan dengan permukaan melengkung agar hujan mengalir ke parit di kedua sisi [s2]. Via Appia, dimulai pada 312 SM dan berkembang sampai abad keempat M, tumbuh melebihi 800 kilometer dan mula-mula dirancang sebagai jalan militer strategis . [[articles/roman-roads-straight|Mengapa jalan Romawi begitu lurus?]] mengikuti pekerjaan pengukuran dan lapisan di bawah perkerasan.
+
+## Bagaimana ruangan dipanaskan dari bawah?
+
+Di pemandian dan rumah orang kaya, tungku mengirim gas panas ke bawah lantai yang ditinggikan di atas tumpukan pendek bata atau batu, lalu naik melalui bata berongga di dinding [s4]. Lantai dan dinding menjadi radiator, sementara asap tetap di luar ruangan yang dipakai [s1]. English Heritage menyebut ruangan terpanas sekitar 40°C dan ruangan hangat sekitar 30°C [s4]. Jalur lengkap panasnya ditelusuri di [[articles/roman-hypocaust-heating|Bagaimana pemanas lantai Romawi bekerja?]].
+
+## Sistem itu bergantung pada apa?
+
+Pada pengulangan dan perawatan. Bata diproduksi massal dan lebih murah daripada batu potong, dan lengkungan bata bisa membentang bukaan di dinding tanpa balok lintel [s1]. Mortir pozzolana kuat, murah, dan bisa dipasang oleh pekerja berketerampilan rendah, sehingga dinding besar dapat berdiri di antara lapisan bata yang tipis [s1]. Jalan, saluran dan tungku semuanya memerlukan regu untuk membersihkan parit, menambal kebocoran dan memberi bahan bakar; ketika organisasi itu gagal, karya-karyanya merosot meski pasangan batunya sehat.
+
+Benda-benda Romawi yang kecil masih bisa membingungkan kita, seperti dodekahedron Romawi, tetapi karya besarnya tidak misterius. Prinsipnya terlihat pada sisa-sisanya dan diuraikan oleh penulis Romawi. Yang sering tidak bisa kami pulihkan adalah bagian sementaranya: bekisting kayu dan mesin pengangkat di balik lengkungan besar, yang tidak meninggalkan catatan [s1].
