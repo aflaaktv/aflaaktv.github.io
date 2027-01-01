@@ -1871,5 +1871,50 @@
    "Zhang Qian, the Han envoy whose missions opened the Silk Road, in a 19th-century engraving",
    "زانغ تشيان، مبعوث أسرة هان الذي فتحت رحلاته طريق الحرير، في نقش من القرن التاسع عشر"
   ]
+ },
+ "urziggurat": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 50,
+  "c": "#a39894",
+  "by": "Alli Khalil",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Site_in_Nasiriyah_19.jpg",
+  "cap": [
+   "The restored brick facade of the Ziggurat of Ur in southern Iraq, lit by low sun",
+   "واجهة زقورة أور المرممة من الطوب في جنوب العراق، مضيئة بشمس منخفضة"
+  ]
+ },
+ "hammurabistele": {
+  "w": 1215,
+  "h": 2000,
+  "x": 50,
+  "y": 50,
+  "c": "#807d7e",
+  "by": "Mbzt",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+  "cap": [
+   "The black stone stele of Hammurabi in the Louvre, with the king before the seated sun god Shamash above columns of cunei",
+   "مسلة حمورابي الحجرية السوداء في اللوفر، والملك أمام إله الشمس شمش الجالس فوق أعمدة مسمارية"
+  ]
+ },
+ "hanginggardens": {
+  "w": 1450,
+  "h": 1004,
+  "x": 50,
+  "y": 50,
+  "c": "#928e83",
+  "by": "Unknown author",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon.jpg",
+  "cap": [
+   "An artist's impression of the Hanging Gardens of Babylon as terraced, planted platforms beside a river, with a ziggurat ",
+   "انطباع فنان عن حدائق بابل المعلقة منصات مدرجة مزروعة بجوار نهر، وخلفها زقورة؛ ليست بقايا أثرية"
+  ]
  }
 }
