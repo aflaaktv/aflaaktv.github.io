@@ -1,6 +1,6 @@
 #motto|topics|proof
-en|Beyond what we know|History, science and space|Evidence, not hype
-ar|أبعد مما نعرف|التاريخ والعلم والكون|أدلة لا مبالغات
+en|Beyond what we know|History, science, space, AI and economy|Evidence, not hype
+ar|أبعد مما نعرف|التاريخ والعلم والكون والذكاء الاصطناعي والاقتصاد|أدلة لا مبالغات
 es|Más allá de lo que sabemos|Historia, ciencia y espacio|Pruebas, no humo
 pt|Além do que sabemos|História, ciência e espaço|Evidências, não exageros
 fr|Au-delà du connu|Histoire, science et espace|Des preuves, pas du sensationnel
