@@ -5,14 +5,14 @@ on:
     paths: ['cloudflare/**', '.github/workflows/cloudflare-trial.yml']
 permissions: {}
 jobs:
-  # Public look-ups only, no key. NEW: the name servers to compare with the present ones.
+  # Public look-ups only, no key. NEW: eric.ns.cloudflare.com simone.ns.cloudflare.com
   look:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
       contents: read
     env:
-      NEW: salvador.ns.porkbun.com
+      NEW: eric.ns.cloudflare.com simone.ns.cloudflare.com
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
