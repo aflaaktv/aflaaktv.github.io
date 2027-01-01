@@ -59,12 +59,6 @@ jobs:
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: dist
-      # The same pages once more, in the form Cloudflare serves (cloudflare/pack.mjs).
-      - run: node cloudflare/pack.mjs dist cloudflare/out && tar -czf cloudflare.tgz cloudflare/out
-      - uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
-        with:
-          path: cloudflare.tgz
-          key: cloudflare-${{ github.run_id }}-${{ github.run_attempt }}
   # Holds the right to publish, and runs nothing but GitHub's own step.
   publish:
     needs: build
@@ -90,6 +84,7 @@ jobs:
     environment: cloudflare
     permissions:
       contents: read
+      actions: read
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -97,13 +92,14 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: 22
-      - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
-        with:
-          path: cloudflare.tgz
-          key: cloudflare-${{ github.run_id }}-${{ github.run_attempt }}
-          fail-on-cache-miss: true
-      # Only pages and pictures are taken over from the first job, no program.
-      - run: tar -xzf cloudflare.tgz cloudflare/out && cd cloudflare && npm ci --ignore-scripts
+      # The very files GitHub Pages gets, packed here, so that a fault in the packing cannot stop GitHub Pages.
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY" -n github-pages -D got
+          mkdir dist && tar -xf got/artifact.tar -C dist && rm -r got
+          node cloudflare/pack.mjs dist cloudflare/out
+          cd cloudflare && npm ci --ignore-scripts
       - working-directory: cloudflare
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
