@@ -1,0 +1,30 @@
+# 88e3684bb5
+T Kapan pemogokan pertama yang tercatat dalam sejarah?
+D Pada tahun 29 Ramesses III, ketika para pekerja makam kerajaan di Deir el-Medina meletakkan alat karena jatah gandum mereka belum dibayar, lalu berbaris sambil berseru “Kami lapar!”. Papirus Pemogokan Turin, yang ditulis juru tulis Amunnakht, mencatat pemogokan itu hari demi hari.
+S **Pasti:** papirus itu mencantumkan pemogokan pada tahun 29 Ramesses III, yang masa pemerintahannya menurut museum adalah 1187–1157 SM.
+S **Pasti:** para pekerja mogok karena jatah gandum tak dibayar, duduk di kuil pemakaman kerajaan, dan menuntut mengadu langsung kepada firaun.
+S **Kemungkinan besar:** ini pemogokan paling awal yang punya catatan tertulis, yang tidak sama dengan pemogokan pertama yang pernah terjadi.
+S **Tidak diketahui:** bagaimana sengketa itu akhirnya berakhir; papirus mencatat pembayaran dan pemogokan ulang, bukan penyelesaian.
+K Papirus itu mencantumkan pemogokan pada tahun 29 Ramesses III, yang masa pemerintahannya menurut museum adalah 1187–1157 SM.
+K Para pekerja mogok karena jatah gandum tak dibayar, duduk di kuil pemakaman kerajaan, dan menuntut mengadu langsung kepada firaun.
+U Bagaimana sengketa itu akhirnya berakhir; papirus mencatat pembayaran dan pemogokan ulang, bukan penyelesaian.
+===
+Pada tahun 29 Ramesses III, para pekerja makam kerajaan di Deir el-Medina meletakkan alat karena jatah gandum mereka belum dibayar, lalu berbaris sambil berseru “Kami lapar!” [s1]. Papirus Pemogokan Turin, yang ditulis Amunnakht, juru tulis makam, mencatat pemogokan itu seperti terjadinya [s1].
+
+## Siapa yang mogok?
+
+Deir el-Medina adalah desa yang dibangun sekitar 1500 SM di lembah kecil di tepi gurun, tidak jauh dari [[articles/valley-of-the-kings|Lembah Para Raja]] dan Lembah Para Ratu di tepi barat Thebes [s1]. Para pekerjanya dan keluarga mereka membentuk tenaga kerja khusus, diawasi langsung oleh wazir, dengan satu tugas penting: membangun dan menghias makam kerajaan [s1].
+
+## Apa kata papirus itu?
+
+Orang-orang itu pertama kali menghentikan pekerjaan pada November dan menghabiskan beberapa hari di nekropolis Thebes, lalu di kuil Thutmose III dan Ramesses II, menuntut gandum yang belum dibayar bulan itu; pemogokan terakhir dalam papirus bertanggal Januari tahun berikutnya [s1].
+
+Juru tulis itu mengutip mereka langsung: “Tahun 29, bulan kedua Banjir, hari 10. Hari ini regu kerja melewati pos pemeriksaan sambil berseru ‘kami lapar!’ Sudah 18 hari bulan ini (orang-orang) pergi duduk di belakang kuil pemakaman Thutmose III.” [s1]
+
+Pihak berwenang membayar gandum yang terutang, tetapi beberapa hari kemudian orang-orang itu mogok lagi, berlindung di kuil Sety I [s1]. Diperintahkan kembali ke desa, mereka menolak, mengatakan ingin mengadu soal kondisi mereka langsung kepada firaun: “Kami di sini karena lapar dan haus. Kami tidak biasa tanpa minyak wangi, ikan, dan sayuran. Tulislah kepada firaun, tuan kami yang sempurna, catat kata-kata kami, dan tulislah kepada wazir, atasan kami, karena kami kekurangan jatah.” [s1]
+
+## Mengapa disebut yang pertama?
+
+Karena inilah pemogokan paling awal yang diuraikan dalam catatan tertulis yang bertahan, dengan tanggal, tuntutan, dan kata-kata para pekerja sendiri. Kontrasnya dengan zaman piramida tajam: di sana tenaga kerja adalah kewajiban kepada negara, seperti kami jelaskan di [[articles/who-built-the-pyramids|siapa yang membangun piramida: budak atau pekerja?]]. Di sini, pekerja ahli yang dibayar bisa menolak bekerja sampai mereka diberi makan.
+
+Untuk makam yang dibangun dan dihias orang-orang ini, baca [[articles/valley-of-the-kings|Lembah Para Raja]] dan [[articles/photos-in-egyptian-tombs|foto di makam Mesir]], dan tonton film kami tentang [[films/king-tut|King Tut]].

@@ -1,0 +1,46 @@
+# b969016d0e
+T Apakah Cleopatra mati karena gigitan ular?
+D Tidak ada yang tahu pasti, dan itulah yang dikatakan penulis kuno sendiri [s1][s2]. Kisah racun dan kisah ular sama-sama kuno, dan satu ular membunuh tiga perempuan sulit dipercaya [s1][s3].
+S Sumber tertua yang bertahan, Strabo, memberi dua kisah dan tidak memilih satu pun [s1].
+S Plutarch, lebih dari satu abad kemudian, mengakhiri kisahnya dengan mengatakan tidak ada yang tahu kebenarannya [s1][s2].
+S Horace menulis puisi dalam satu dekade setelah Actium, dan menyebut dua ular, bukan satu [s1].
+S Peneliti Manchester menganggap ular tidak mungkin: terlalu besar untuk disembunyikan, dengan peluang kematian sekitar 10% dari gigitan [s3].
+S Encyclopaedia Romana menyebut racun lebih mungkin daripada gigitan ular, tetapi belum terbukti [s1].
+K Kisah kuno berselisih sejak sumber paling awal: ular atau racun [s1].
+K Tidak ada ular yang terlihat di dalam kamar, kata Plutarch, meski jejaknya dikatakan terlihat di dekat laut [s2].
+K Lengannya dikatakan memiliki dua tusukan kecil dan samar [s2].
+K Pawai kemenangan Caesar membawa gambar Cleopatra dengan asp yang melilitnya, dan itu menancapkan gambaran di benak orang [s2].
+U Kita tidak tahu pasti apakah ular atau racun [s1][s2].
+U Kita tidak tahu berapa ular, jika memang ular: Horace menyebut dua, kisah lain satu [s1].
+U Kita tidak tahu apa yang membuat dua tusukan kecil di lengannya, atau apakah itu dari gigitan [s1][s2].
+===
+## Para saksi
+Para saksi ini penulis kuno, bukan saksi mata. Kami mengurutkan mereka dari yang paling dekat dengan kematiannya ke yang paling jauh, seperti dijelaskan Encyclopaedia Romana [s1].
+
+| Penulis | Kapan menulis? | Apa katanya? |
+| --- | --- | --- |
+| Horace | Dalam satu dekade setelah Actium [s1] | Satu baris puisi, bukan kesaksian: dua ular [s1] |
+| Strabo | Sumber tertua yang bertahan, mungkin di Aleksandria saat ia meninggal [s1] | Dua kisah, gigitan ular atau racun, dan tidak memilih [s1] |
+| Plutarch | Lebih dari satu abad kemudian [s1] | Kisah ular dan kisah racun; "tidak ada yang tahu" kebenarannya [s2] |
+| Suetonius | Sezaman dengan Plutarch [s1] | Ia mati karena gigitan asp [s1] |
+| Galen | Pada abad kedua Masehi [s1] | Racun, bukan ular, dalam kisahnya [s1] |
+| Dio | Sekitar satu abad setelah Plutarch [s1] | Ia mengomentari tanda di lengannya; kedua kisah tetap ada [s1] |
+
+Baca tabel dari atas ke bawah dan satu hal menonjol: kepastian tidak bertambah dengan waktu. Penulis terdekat, Strabo, ragu antara dua kisah [s1]. Plutarch, lebih dari satu abad kemudian, mengumpulkan kisah-kisah itu dan berkata tidak ada yang tahu kebenarannya [s2]. Hanya Suetonius, dalam tabel ini, menyajikan ular sebagai fakta pasti [s1]. Horace seorang penyair, barisnya citra sastra bukan laporan, dan ularnya dua, bukan satu [s1].
+
+## Mengapa satu ular sulit dipercaya
+Kisah-kisah menyebut dua dayang juga mati bersamanya [s3]. Jika hanya ada satu ular, ia membunuh tiga perempuan berturut-turut. Itu keberatan Andrew Gray; ia Kurator Herpetologi di Museum Manchester. Kobra biasanya panjangnya sekitar 5 sampai 6 kaki dan bisa tumbuh sampai 8 kaki, terlalu besar untuk disembunyikan atau masuk istana tanpa terlihat [s3].
+
+Ia menambahkan bahwa peluang mati karena gigitan ular hanya sekitar 10%, karena sebagian besar gigitan tidak menyuntikkan bisa, dan waktunya terlalu sedikit untuk membunuh dua atau tiga orang berturut-turut [s3]. Jadi ular tunggal itu harus berhasil tiga kali berturut-turut, cepat, tanpa terlihat sebelum dan sesudahnya. Plutarch sendiri mengatakan reptil itu tidak terlihat di dalam kamar [s2].
+
+Itu tidak membuktikan racun, tetapi melemahkan ular. Encyclopaedia Romana berkata terus terang bahwa racun tampak lebih mungkin daripada ketidakpastian gigitan ular [s1]. Galen, sang tabib, memilih racun dan bukan ular [s1].
+
+## Mengapa citra ular bertahan
+Karena itu citra yang kuat, dan karena dibawa dalam pawai kemenangan. Plutarch berkata Caesar tampaknya percaya kisah tusukan itu, dan gambar Cleopatra dengan asp yang melilitnya dibawa dalam prosesi kemenangannya [s2]. Mereka yang tak pernah melihat kamar itu melihat gambar itu.
+
+Ular juga membawa makna Mesir: Cleopatra dikaitkan dengan ular, seperti banyak raja dan ratu Mesir, dan percaya ia menjelma dewi Isis, yang dapat mengambil bentuk ular [s3]. Jadi ular menjadi lambang ratu, bukan penyebab kematiannya yang terbukti.
+
+## Putusannya
+Yang kita tahu adalah kedua kisah itu kuno, dan sumber paling awal tidak memilih satu pun [s1]. Yang tidak kita tahu adalah apa yang terjadi di dalam kamar. Jawaban jujurnya: mungkin racun, mungkin ular, dan satu ular yang membunuh tiga perempuan adalah kisah paling lemah dari semuanya [s1][s3].
+
+Di mana ratu dimakamkan adalah pertanyaan lain, tidak diulang di sini: baca [[films/cleopatra-tomb|Di mana makam Cleopatra?]]. Untuk kota tempat ia meninggal, baca [[articles/alexandria-guide|panduan Aleksandria kami]].

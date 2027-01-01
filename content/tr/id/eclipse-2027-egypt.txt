@@ -1,0 +1,64 @@
+# 2b6af75a35
+T Di mana di Mesir gerhana matahari total 2 Agustus 2027 bisa dilihat?
+D Luxor tempat terbaik: sekitar 6 menit 20 detik kegelapan, mulai sekitar pukul 1:02 siang waktu setempat [s1]. Kairo, Aswan dan Hurghada hanya melihat gerhana sebagian [s1].
+S Totalitas melintasi Mesir tengah, dari Siwa ke Luxor dan Sohag [s1].
+S Durasi terpanjang dalam tabel sekitar 6 menit 20 detik, di Luxor, Sohag dan Abydos [s1].
+S Aswan di luar jalur: sekitar 99.6% pada puncaknya, sekitar pukul 1:08 siang, bukan kegelapan [s1].
+S Kairo dan Giza mencapai sekitar 95%, Hurghada sekitar 98%, dan Aleksandria sekitar 93.5% [s1].
+S Kacamata gerhana hanya dilepas di dalam totalitas itu sendiri [s4].
+K Durasi pada gerhana terbesar sekitar 6 menit 23 detik [s1][s2].
+K Di Luxor Matahari berdiri sekitar 82 derajat tinggi selama totalitas [s5].
+K Kementerian Pariwisata dan Barang Antik memusatkan persiapannya pada Luxor dan Siwa, dan membentuk komite untuk acara itu [s3].
+K Kementerian sedang menelaah jam kunjungan situs di Luxor untuk acara itu [s3].
+U Belum ada jam buka untuk hari itu yang diumumkan [s3].
+U Situs pengamatan yang dilengkapi belum diumumkan secara final [s3].
+U Debu pada hari itu belum bisa diketahui sekarang [s5].
+===
+## Tabelnya: di mana hari menjadi gelap
+Kami menghitung tabel ini dari elemen Fred Espenak dan memeriksanya terhadap angka Luxor, Siwa dan Assiut yang diterbitkan [s3][s5]. Durasi bersifat "sekitar", dibulatkan ke 5 detik. Waktu adalah waktu musim panas Mesir.
+
+| Tempat | Total? | Durasi | Kegelapan mulai |
+| --- | --- | --- | --- |
+| Luxor dan Karnak | Ya | sekitar 6:20 | sekitar pukul 1:02 siang |
+| Sohag | Ya | sekitar 6:20 | sekitar pukul 12:59 siang |
+| Abydos | Ya | sekitar 6:20 | sekitar pukul 1:00 siang |
+| Oasis Bahariya | Ya | sekitar 6:15 | sekitar pukul 12:50 siang |
+| Dendera | Ya | sekitar 6:15 | sekitar pukul 1:01 siang |
+| Qena | Ya | sekitar 6:10 | sekitar pukul 1:02 siang |
+| Assiut | Ya | sekitar 6:05 | sekitar pukul 12:57 siang |
+| Esna | Ya | sekitar 5:45 | sekitar pukul 1:03 siang |
+| Edfu | Ya | sekitar 5:30 | sekitar pukul 1:04 siang |
+| Siwa | Ya | sekitar 5:30 | sekitar pukul 12:43 siang |
+| Marsa Alam | Ya | sekitar 5:25 | sekitar pukul 1:08 siang |
+| Minya | Ya | sekitar 4:10 | sekitar pukul 12:56 siang |
+| Kom Ombo | Ya | sekitar 3:25 | sekitar pukul 1:06 siang |
+| El Quseir | Ya | sekitar 2:30 | sekitar pukul 1:07 siang |
+| Aswan | Tidak, sekitar 99.6% diameter Matahari | — | Puncak sekitar pukul 1:08 siang |
+| Hurghada | Tidak, sekitar 98% | — | Puncak sekitar pukul 1:05 siang |
+| Kairo dan Giza | Tidak, sekitar 95% | — | Puncak sekitar pukul 12:56 siang |
+| Aleksandria | Tidak, sekitar 93.5% | — | Puncak sekitar pukul 12:52 siang |
+| Abu Simbel | Tidak, sekitar 92.4% | — | Puncak sekitar pukul 1:09 siang |
+
+Prediksi gerhana oleh Fred Espenak, EclipseWise.com — https://eclipsewise.com/solar/SEprime/2001-2100/SE2027Aug02Tprime.html
+
+Awas Aswan: banyak yang akan mengira kota itu di dalam jalur, padahal di luar. Sekitar 99.6% bukan kegelapan, dan kacamata tidak pernah dilepas di sana [s1][s4]. Jika Anda menginap di sana dan ingin kegelapan, bergeserlah ke utara ke Edfu atau lebih jauh [s1].
+
+## Di mana berdiri di Luxor
+Anda tidak perlu horizon terbuka: Matahari sekitar 82 derajat tinggi, hampir di atas kepala [s5]. Tak ada kuil yang akan berada di bawahnya dalam satu foto kecuali dengan lensa sangat lebar, karena Matahari di atas Anda dan kuil di depan Anda.
+
+Tunggulah di tempat teduh, lalu keluarlah beberapa menit sebelum totalitas ke tempat yang tidak ada apa pun di atas kepala. Berdiri di [[articles/karnak-luxor-temple|Karnak dan Kuil Luxor]] atau menyeberang ke [[articles/valley-of-the-kings|Lembah Raja-raja]] memberi durasi hampir sama [s1]. Di Qena, Dendera dekat, sekitar 6 menit 15 detik; baca [[articles/dendera-temple|panduan Kuil Dendera kami]] sebelum memutuskan.
+
+## Panas dan keteduhan
+Totalitas datang pada tengah hari di bulan Agustus, saat suhu bisa mencapai sekitar 43 derajat Celsius [s5]. Frekuensi awan Luxor sekitar 0.7%, dalam analisis yang dilaporkan Space.com, tetapi debu mungkin [s5].
+
+Rencanakan untuk panas: keteduhan, air, topi dan tabir surya, karena Anda bisa berada di bawah matahari langsung selama berjam-jam [s4]. Capai tempat Anda lebih awal.
+
+## Keselamatan
+Pada fase sebagian, lihat Matahari hanya melalui kacamata gerhana atau penampil surya yang aman. Kacamata hitam biasa tidak cukup; penampil yang layak harus memenuhi ISO 12312-2 [s4].
+
+Kacamata dilepas hanya di dalam totalitas, dan dipakai lagi begitu cahaya terang kembali [s4]. Di setiap tempat sebagian, momen itu tidak pernah datang [s1][s4]. Kamera dan binokular perlu filter surya sendiri [s4].
+
+## Apa yang sudah dan belum diumumkan kementerian
+Kementerian mengatakan Luxor dan Siwa menjadi fokus acara pengamatan yang direncanakan; komite yang dibentuk pada Mei bertemu pertama kali pada September, dipimpin Menteri Sherif Fathy [s3]. Rapat itu membahas situs pengamatan, layanan, transportasi dan keselamatan [s3].
+
+Jam pada hari itu belum diumumkan: pejabat sedang menelaah jam kunjungan situs, dan laporan itu tidak memberi satu pun waktu [s3]. Pilih kota Anda dari tabel; tunggu pengumuman jam yang jelas.

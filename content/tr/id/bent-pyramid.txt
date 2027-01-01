@@ -1,0 +1,33 @@
+# bcb3dd55c5
+T Mengapa Piramida Bengkok itu bengkok, dan bisakah Anda masuk?
+D Kemiringannya berubah di tengah ketinggian, dari 54 derajat menjadi 43, kemungkinan besar karena para pembangun mengubah rancangan saat pembangunan. Dan ya, Anda bisa masuk: piramida itu dibuka kembali untuk pengunjung pada 2019 lewat terowongan sepanjang 79 meter.
+S **Pasti:** Piramida Bengkok di Dahshur naik pada 54 derajat, lalu berlanjut pada 43 derajat di atas 47 meter.
+S **Kemungkinan besar:** sudutnya dikurangi selama pembangunan, entah karena ketidakstabilan, keruntuhan di tempat lain, atau geometri ramp.
+S **Pasti:** dibuka untuk wisatawan pada Juli 2019, pertama sejak 1965, lewat terowongan 79 meter.
+S **Tidak diketahui:** alasan tepat para pembangun; tidak ada teks dari istana Sneferu yang menjelaskan perubahan itu.
+K Piramida Bengkok di Dahshur naik pada 54 derajat, lalu berlanjut pada 43 derajat di atas 47 meter.
+K Sudutnya dikurangi selama pembangunan, entah karena ketidakstabilan, keruntuhan di tempat lain, atau geometri ramp.
+K Dibuka untuk wisatawan pada Juli 2019, pertama sejak 1965, lewat terowongan 79 meter.
+U Alasan tepat para pembangun; tidak ada teks dari istana Sneferu yang menjelaskan perubahan itu.
+===
+Piramida Bengkok itu bengkok karena para pembangunnya mengubah kemiringan di tengah ketinggian, kemungkinan besar sebagai tanggapan atas masalah selama pembangunan, dan ya, Anda bisa masuk. Piramida ini berdiri di Dahshur, sekitar 40 kilometer selatan Kairo, dan dibangun untuk Raja Sneferu sekitar 2600 SM sebagai yang kedua dari tiga piramidanya [s1].
+
+## Di mana tepatnya yang bengkok?
+
+Piramida itu naik dari gurun pada kemiringan 54 derajat, tetapi di atas 47 meter bagian atasnya dibangun pada sudut yang lebih landai, 43 derajat, sehingga tampak jelas bengkok [s1]. Ini monumen peralihan: satu langkah dari piramida bersisi bertingkat menuju bentuk bersisi rata yang menyusul [s1]. Yang tak biasa, pelapis batu kapur yang dipoles masih sebagian besar utuh, berbeda dari piramida Giza yang telah dikupas [s1].
+
+## Mengapa sudutnya diubah?
+
+Beberapa penjelasan bersaing. Yang klasik menyebut sudut curam mulai menunjukkan tanda ketidakstabilan sehingga lereng harus dilandai agar tidak runtuh, dan Piramida Merah yang dibangun tepat sesudahnya memakai 43 derajat sejak dasarnya [s1]. Pada 1974 Kurt Mendelssohn mengusulkan perubahan itu sebagai tindakan pencegahan setelah Piramida Meidum runtuh dahsyat saat pembangunan [s1]. Batu yang rusak dan bagian belum selesai di dalamnya mendukung kekhawatiran stabilitas, namun piramida itu tidak menunjukkan deformasi jelas, yang melemahkan tafsir tersebut [s1]. Studi lain menyalahkan geometri ramp: ruang gerak untuk ramp di bagian atas menjadi sangat terbatas, bahkan mustahil, pada sudut yang lebih curam [s1]. Gagasan yang lebih sederhana, bahwa Sneferu sedang sekarat dan para pembangun bergegas, dibantah oleh fakta ia langsung membangun Piramida Merah [s1].
+
+## Bisakah Anda masuk?
+
+Bisa. Pada Juli 2019 Mesir membuka Piramida Bengkok untuk wisatawan pertama kali sejak 1965 [s1][s2]. Pengunjung mencapai dua ruang lewat terowongan sempit sepanjang 79 meter dari pintu masuk utara [s1], dan piramida satelit kecil di sebelahnya, setinggi 18 meter, juga dibuka [s1]. Siapkan penurunan yang curam dan sempit, bukan aula lapang, dan periksa jam buka pada hari itu karena akses bisa berubah.
+
+## Apa yang pasti dan apa yang tidak
+
+- **Pasti:** dua kemiringan, 54 lalu 43 derajat, dan pembukaan kembali 2019 [s1][s2].
+- **Kemungkinan besar:** perubahan rancangan di tengah pembangunan, bukan kerusakan yang datang belakangan.
+- **Tidak diketahui:** masalah mana yang memaksa para pembangun.
+
+Gabungkan Dahshur dengan [[articles/saqqara-guide|panduan Saqqara]] kami, bandingkan [[articles/pyramid-casing-stones|pelapis putih Giza]], dan tonton [[films/pyramids|bagaimana piramida dibangun]].

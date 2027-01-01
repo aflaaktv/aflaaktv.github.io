@@ -1,0 +1,41 @@
+# 7d3e70413c
+T Kapan manusia mendarat di Bulan lagi? Paling cepat 2028
+D NASA merencanakan pendaratan berikutnya pada awal 2028, dengan Artemis IV. Tiongkok menargetkan 2030. Artemis III pada 2027 tetap dekat Bumi dan tidak pergi ke Bulan.
+S Orang-orang terakhir di Bulan meninggalkannya pada 14 Desember 1972.
+S Empat astronaut terbang mengelilingi Bulan pada April 2026, tanpa mendarat.
+S Artemis III pada 2027 menguji pendarat di orbit sekitar Bumi.
+S Pendaratan bergantung pada dua pendarat yang belum pernah menyentuh Bulan.
+K Langkah berikutnya dan urutan rencananya, yang diterbitkan NASA.
+K Wilayah pendaratan: dekat kutub selatan Bulan.
+U Apakah pendarat SpaceX dan Blue Origin akan siap tepat waktu. Masing-masing harus mendarat tanpa awak lebih dulu.
+U Siapa yang akan melangkah lebih dulu. NASA belum menyebut kru pendaratan.
+===
+Jawaban resmi hari ini adalah **awal 2028** [a4]. Dua astronaut akan turun dekat kutub selatan Bulan selama sekitar sepekan sementara dua tetap di orbit. Ini akan menjadi pendaratan pertama sejak Desember 1972 [a17].
+
+## Mengapa Artemis III tidak mendarat?
+Banyak artikel lama menyebut Artemis III sebagai pendaratan. Rencananya berubah. Artemis III kini uji coba di orbit rendah Bumi, pada 2027. Kru akan berlatih bertemu dan berlabuh dengan salah satu atau kedua pendarat yang dibutuhkan misi berikutnya [a3]. Pendaratannya bergeser satu misi, ke Artemis IV.
+
+## Rencananya, langkah demi langkah
+
+| Kapan | Apa | Ada orang? |
+|---|---|---|
+| April 2026 | Artemis II terbang mengelilingi Bulan dan pulang | Ya, empat. Selesai |
+| Awal 2027 | Pendarat kargo kecil Blue Origin, Blue Moon MK1, mencoba ke Bulan [land] | Tidak |
+| Sepanjang 2027 | Artemis III: uji berlabuh di orbit Bumi [a3] | Ya, empat |
+| Akhir 2027 | Pendarat Starship SpaceX mencoba mendarat di Bulan [land] | Tidak |
+| Awal 2028 | Pendarat besar Blue Origin mencoba mendarat [land] | Tidak |
+| Awal 2028 | Artemis IV: pendaratan [a4] | Ya, dua turun |
+| Menjelang 2030 | Pendaratan pertama Tiongkok [cn] | Ya |
+
+Baca empat baris terakhir bersama-sama dan kesulitannya jelas. Kedua pendarat harus berhasil tanpa kru hanya beberapa pekan atau bulan sebelum kru bergantung pada salah satunya. Tanggal seperti ini biasanya mundur.
+
+## Apa yang dilakukan Artemis II pada April 2026?
+Reid Wiseman, Victor Glover, Christina Koch, dan Jeremy Hansen berangkat pada 1 April dan mendarat di Pasifik pada 10 April. Di perjalanan mereka mencapai 252,756 mil dari rumah, sekitar 406,800 km, lebih jauh daripada siapa pun sebelumnya [a2]. Gambar di atas milik mereka: Bumi terbenam di balik Bulan.
+
+## Apakah Tiongkok akan lebih dulu?
+Tiongkok bertahun-tahun mengatakan akan mendarat pada 2030 [cn], dan bergerak selangkah demi selangkah. Rencana 2027-nya mencakup penerbangan pertama tanpa awak kapal kru Mengzhou, uji roket Long March-10, dan uji pendarat Lanyue [cn27]. Jika pendarat Amerika terlambat dua tahun, kedua tanggal itu bertemu.
+
+## Mengapa tidak ada yang kembali lebih dari lima puluh tahun?
+Bukan karena dilupakan, dan bukan karena tidak pernah terjadi. Apollo adalah perlombaan, dan dibayar sebagai perlombaan. Setelah dimenangkan, uangnya berhenti, dan roket serta pendaratnya dipensiunkan. Untuk kembali, semuanya harus dibangun lagi, kali ini untuk tinggal lebih lama: dekat kutub selatan ada kawah yang tidak pernah dijangkau Matahari, cukup dingin untuk menyimpan es, dan sebuah basis bisa memakainya [pole].
+
+Sementara itu teleskop sudah jauh lebih jauh daripada manusia. Yang terbaru bekerja 1.5 juta km dari sini: lihat [[articles/roman-hubble-webb|bagaimana Roman berbeda dari Hubble dan Webb]]. Dan Anda bisa mengikuti Bulan itu sendiri tahun ini dengan [[articles/full-moons-2027|tanggal setiap bulan purnama]].

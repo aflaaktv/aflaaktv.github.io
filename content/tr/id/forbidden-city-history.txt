@@ -1,0 +1,46 @@
+# fe8fab2511
+T Kota Terlarang: lima abad di balik tembok merah
+D Dibangun antara 1406 dan 1420 untuk kaisar Ming Zhu Di, Kota Terlarang menampung 14 kaisar Ming dan 10 kaisar Qing selama 505 tahun. Sejak 1925 ia menjadi Museum Istana, bukan istana.
+S **Pasti:** ia dibangun antara 1406 dan 1420 oleh kaisar Ming Zhu Di [s1].
+S **Pasti:** 14 kaisar Ming dan 10 kaisar Qing naik takhta di sana selama 505 tahun [s1].
+S **Mungkin:** angka terkenal 9,999 kamar adalah pepatah tradisional; bilik yang dihitung sekitar 8,700 pada sekitar 980 bangunan [s2].
+S **Diperdebatkan:** jumlah kamar yang tepat, karena jian bukan kamar ala Barat.
+K pembangunan berlangsung 1406–1420 di bawah Zhu Di [s1].
+K 14 kaisar Ming dan 10 kaisar Qing selama 505 tahun [s1].
+K menjadi Museum Istana pada 1925 [s1].
+U satu jumlah kamar pasti yang diterima semua survei.
+===
+Kota Terlarang di pusat Beijing adalah pusat kekuasaan kekaisaran Tiongkok selama lima abad. UNESCO menetapkan pembangunannya pada 1406–1420 di bawah kaisar Ming Zhu Di, dan menghitung penobatan 14 kaisar Ming dan 10 kaisar Qing di sana selama 505 tahun berikutnya [s1][s3]. Tembok merah dan paritnya membuatnya terlarang bagi rakyat biasa, tetapi denahnya memang untuk dibaca: kedudukan, ritual dan kosmologi ditata sepanjang sumbu tengah.
+
+## Mengapa dibangun di Beijing?
+
+Zhu Di, Kaisar Yongle, memindahkan ibu kota Ming ke utara dari Nanjing ke Beijing, pangkalan kekuasaannya dahulu dan kota yang menghadap perbatasan, lebih dekat ke ancaman Mongol di balik [[articles/great-wall-of-china-built|Tembok Besar]]. Istana baru mengumumkan pemerintahan baru dan ibu kota baru. UNESCO menyebut Kota Terlarang model tertinggi dalam perkembangan istana Tiongkok kuno, dengan sumbu tengah, rancangan simetris, pelataran luar di depan dan pelataran dalam di belakang [s1]. Upacara berlangsung di selatan; keluarga kekaisaran tinggal di utara.
+
+## Berapa banyak kamarnya?
+
+Jawaban populer, 9,999 kamar, adalah cerita rakyat yang dikaitkan dengan 10,000 di surga. Dihitung dengan benar, kompleks ini memiliki sekitar 980 bangunan yang bertahan seluas 720,000 meter persegi, dengan 8,707 bilik kamar dalam survei yang biasa dikutip [s2]. Bilik, jian, adalah ruang di antara tiang, bukan kamar berpintu, jadi penghitung berbeda mencapai jumlah berbeda. Ringkasan jujurnya sekitar 8,700 bilik, menakjubkan tanpa legenda.
+
+| Angka | Nilai | Sumber |
+| --- | --- | --- |
+| Pembangunan | 1406–1420 [s1] | UNESCO |
+| Kaisar yang naik takhta | 14 Ming + 10 Qing [s1] | UNESCO |
+| Bangunan | Sekitar 980 [s2] | Tradisi survei Museum Istana |
+| Bilik kamar | 8,707 [s2] | Jian yang dihitung, bukan legenda 9,999 |
+| Dinyatakan museum | 1925 [s1] | UNESCO |
+
+## Apa yang terjadi setelah kekaisaran jatuh?
+
+Dinasti Qing runtuh pada 1912, dan kaisar terakhir, Puyi, diusir dari istana pada 1924. Pada 1925 kompleks itu dinyatakan Museum Istana [s1], membuka koleksi kekaisaran: lebih dari satu juta benda berharga menurut hitungan UNESCO, ditambah arsip gambar dan model teknik [s1]. Perubahan itu menyelamatkan istana kayu dari nasib banyak situs kekaisaran, meski perang, kelalaian dan pariwisata massal masing-masing mengancamnya sejak itu.
+
+## Bagaimana hubungannya dengan Tiongkok yang lebih awal?
+
+Kota Terlarang adalah Tiongkok kekaisaran akhir, bukan Tiongkok kuno, namun ia mewarisi gagasan yang tampak dalam [[articles/terracotta-army|Pasukan Terakota]]: penguasa di pusat kosmos bertembok dan berkedudukan, dilindungi tembok dan ritual. Qin Shi Huang membangun kota untuk kematian, Zhu Di membangun untuk pemerintahan. Keduanya memakai skala sebagai argumen tentang keabsahan.
+
+## Apa yang pasti, mungkin dan diperdebatkan?
+
+- **Pasti:** pembangunan 1406–1420, 24 kaisar selama 505 tahun, status museum sejak 1925 [s1].
+- **Mungkin:** sumbu dan hierarki pelataran sengaja memamerkan kedudukan kepada setiap pengunjung yang diizinkan masuk.
+- **Diperdebatkan:** jumlah kamar dan bangunan yang tepat, dan berapa banyak pekerja yang membangunnya, di mana angka populer melampaui catatan.
+- **Tidak diketahui:** perabotan asli lengkap sebagian besar aula, yang tersebar atau hilang setelah 1912.
+
+Baca berikutnya: [[articles/terracotta-army|Pasukan Terakota]], [[articles/great-wall-of-china-built|cara Tembok Besar dibangun]], dan [[articles/silk-road-origins|asal Jalur Sutra]].

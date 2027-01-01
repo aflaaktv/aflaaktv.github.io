@@ -1,0 +1,48 @@
+# c7246abc82
+T Mengapa Colossi of Memnon bernyanyi, dan mengapa berhenti?
+D Setelah patung utara retak, ia mengeluarkan bunyi saat fajar, mungkin dari embun dan panas di batu yang merekah. Ia terdiam setelah perbaikan, dan belum terdengar lagi sejak itu.
+S Kedua patung berdiri di depan pintu masuk kuil makam Amenhotep III, kuil makam terbesar di Kerajaan Baru [s1].
+S Gempa yang meretakkannya bertanggal 27 SM dalam satu sumber dan abad pertama Masehi dalam sumber lain [s1][s2].
+S Orang-orang kuno mendengar bunyi itu sebagai Memnon memanggil ibunya Eos saat fajar [s1][s2].
+S Patung itu terdiam setelah diperbaiki, dan kisah umum menyebut Septimius Severus sebagai yang memperbaikinya [s1].
+K Pada masa Yunani-Romawi patung utara dikenal sebagai Colossus of Memnon, karena prenomen Amenhotep III, Nebmaatra, dilafalkan dekat dengan "Memnon" [s1].
+K Dalam mitos Memnon memimpin sekutu Etiopia Troya dan dibunuh Achilles [s1].
+K Peziarah meninggalkan prasasti Yunani dan Latin di kakinya; edisi standar mengumpulkan 107 di antaranya [s2].
+K Hadrian dan istrinya Vibia Sabina berkunjung pada November 130, bersama penyair Balbilla, yang memahat puisinya di kaki itu [s2].
+U Kita tidak tahu tanggal gempanya dengan pasti: kedua sumber berbeda antara 27 SM dan abad pertama Masehi [s1][s2].
+U Kita tidak tahu siapa yang memperbaikinya dengan pasti: Septimius Severus dalam kisah umum [s1], "upaya perbaikan" tanpa nama dalam kajian modern [s2].
+===
+## Dua patung di depan kuil raksasa
+Patung-patung itu berdiri di depan pintu masuk kuil makam Amenhotep III, yang terbesar di antara kuil makam Kerajaan Baru, tetapi dibangun agak tergesa-gesa: dinding bata lumpurnya meleleh seiring waktu, dan penguasa kemudian mengambil batu yang mereka temukan [s1].
+
+Yang berdiri hari ini adalah dua sosok duduk, tanah lapang di belakangnya, dan hampir tidak ada sisa kuil. Kekosongan itu bagian dari kisahnya: bunyi itu keluar dari batu yang dibiarkan sendiri.
+
+## Dari Amenhotep ke Memnon
+Pada masa Yunani-Romawi nama Memnon melekat pada patung utara [s1]. Alasannya kebahasaan: prenomen Amenhotep III, Nebmaatra, dilafalkan Nimmaria atau Mimmaria, dan bunyi itu dicampur dengan nama Memnon [s1].
+
+Memnon dalam mitos bukan orang Mesir: ia putra Eos, fajar, memimpin sekutu Etiopia Troya, Achilles membunuhnya di Troya, lalu Zeus memberinya keabadian [s1][s2]. Jadi ketika bunyi itu datang pada cahaya pertama, maknanya sudah siap: seorang putra memanggil ibunya.
+
+## Bunyinya: kata orang kuno dan kata batunya
+Orang mendengarnya saat fajar dan membacanya sebagai Memnon menyapa ibunya [s1][s2]. Kajian modern menambahkan bahwa mendengarnya dianggap tanda kemurahan ilahi, dan peziarah berbondong ke Thebes pada dua abad pertama Masehi untuk mendengarnya [s2].
+
+Penjelasan fisiknya sedikit berbeda di kedua sumber: satu menyebut kemungkinan penyebabnya embun malam menguap dalam panas pagi yang naik [s1]; yang lain menyebut alas batunya, mungkin memuai karena panas matahari terbit, mulai mengeluarkan bunyi misterius [s2]. Yang sama: batu merekah, panas naik, kelembapan. Keduanya berkata "mungkin", dan tak satu pun melaporkan percobaan yang mereproduksi bunyi itu.
+
+## Kapan ia terdiam?
+Ia berhenti setelah diperbaiki [s1]. Kisah umum memberi penghargaan kepada kaisar Septimius Severus [s1]; kajian modern menyebut bunyi berhenti setelah dua abad, "mungkin karena upaya memperbaiki kerusakan", tanpa menyebut nama [s2].
+
+Jadi tanggal pasti keheningannya belum tuntas. Yang tuntas: tak seorang pun mendengarnya sejak itu.
+
+## Apa yang ditinggalkan pengunjung di kakinya
+Prasasti Yunani dan Latin memenuhi kaki itu, ditinggalkan mereka yang datang mendengar [s2]. André dan Étienne Bernand mengumpulkannya dalam edisi standar, seluruhnya 107 [s2]. Di antara pengunjung itu Hadrian dan Sabina pada November 130, bersama Balbilla, dayang Sabina dan seorang penyair, yang memahat puisinya sendiri di kaki yang sama [s2].
+
+Prasasti itu bukti paling telanjang bahwa bunyi tersebut adalah peristiwa yang orang tempuh perjalanan jauh, bukan legenda belakangan.
+
+## Garis waktu
+- Sekitar 1400 SM: patung-patung dipahat untuk Amenhotep III [s2].
+- Akhir abad pertama SM: yang utara dihubungkan dengan Memnon [s2].
+- 27 SM atau abad pertama Masehi: gempa meretakkannya [s1][s2].
+- Abad pertama dan kedua Masehi: peziarah dan prasasti [s2].
+- November 130: kunjungan Hadrian, Sabina dan Balbilla [s2].
+- Sekitar dua abad setelah bunyi mulai: hening setelah perbaikan [s1][s2].
+
+Untuk kunjungan praktis, baca [[articles/valley-of-the-kings|panduan Lembah Raja-raja kami]] dan [[articles/karnak-luxor-temple|panduan kuil Karnak dan Luxor kami]]; patung-patung itu berdiri di jalan di antara keduanya.

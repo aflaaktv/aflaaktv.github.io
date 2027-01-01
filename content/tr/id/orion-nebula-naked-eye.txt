@@ -1,0 +1,48 @@
+# 4128d210cb
+T Bisakah Anda melihat Nebula Orion dengan mata telanjang? Bisa, ini caranya
+D Temukan tiga bintang sabuk Orion, lalu lihat tepat di bawahnya. “Bintang” tengah pedang yang kabur itu adalah Nebula Orion, dan malam Januari paling baik.
+S Anda perlu langit gelap dan sekitar 20 menit jauh dari cahaya, bukan teleskop.
+S Di mata ia bercak kelabu kecil. Merah muda dan merah hanya ada di foto.
+S Teropong biasa sudah menunjukkan awan bercahaya dengan bintang di dalamnya.
+S Malam paling gelap musim ini sekitar 7 Januari, 6 Februari, dan 8 Maret 2027.
+K Apa itu: awan gas dan debu selebar sekitar 24 tahun cahaya tempat bintang sedang terbentuk.
+K Di mana: sekitar 1,500 tahun cahaya jauhnya, di pedang Orion.
+U Apakah langit Anda cukup gelap. Pusat kota yang terang bisa menyembunyikannya sepenuhnya.
+===
+Bisa. Nebula Orion, juga disebut Messier 42, bermagnitudo 4, dan Januari bulan terbaiknya [hub]. Di langit gelap mata melihat bintang yang jauh lebih redup daripada itu. Ini tempat besar terdekat tempat bintang sedang lahir, dan Anda bisa melihatnya malam ini.
+
+## Menemukan Nebula Orion dalam tiga langkah
+1. **Temukan sabuknya.** Antara Desember dan Maret, carilah tiga bintang dengan terang sama dalam satu garis lurus pendek. Tidak ada tiga bintang lain yang seperti itu. Dari Eropa, Amerika Utara, dan Afrika Utara pada malam hari mereka ada di selatan, dan dari Australia, Afrika Selatan, serta Amerika Selatan mereka di utara.
+2. **Pergi ke pedangnya.** Deretan pendek bintang yang lebih redup menggantung dari sabuk. Di belahan utara dunia ia menggantung ke bawah, dan di belahan selatan menunjuk ke atas.
+3. **Berhenti di tengahnya.** Titik tengah pedang tidak tajam. Kaburnya itulah nebula [nsn].
+
+Lihat sedikit ke sampingnya, jangan lurus ke arahnya. Pinggir mata lebih baik menangkap cahaya lemah.
+
+## Apa yang benar-benar akan Anda lihat?
+
+| Dengan | Seperti apa |
+|---|---|
+| Mata telanjang | Bercak kelabu kecil, seperti bintang yang tidak fokus |
+| Teropong 7×50 atau 10×50 | Awan bercahaya lembut di sekitar beberapa bintang |
+| Teleskop kecil | Awan bersayap, dengan empat bintang berdesakan di jantungnya: Trapezium [nsn] |
+| Kamera di tripod, beberapa detik | Petunjuk pertama merah muda |
+| Eksposur panjang di dudukan pelacak | Warna seperti foto di atas |
+
+## Mengapa kelabu dan bukan merah muda?
+Mata punya dua jenis sel. Yang melihat warna butuh banyak cahaya. Pada malam hari yang lain mengambil alih, dan mereka hanya melihat nuansa kelabu [ast]. Kamera mengumpulkan cahaya selama beberapa menit, jadi merah hidrogen muncul. Warnanya nyata. Matanya saja tidak dibuat untuk menangkapnya.
+
+## Kapan melihat pada 2027
+Cahaya bulan memudarkan nebula, jadi pilih pekan sekitar bulan baru.
+
+| Bulan baru | Jam malam terbaik |
+|---|---|
+| 7 Januari | 9 malam sampai tengah malam |
+| 6 Februari | 7 sampai 10 malam |
+| 8 Maret | Dari petang sampai 9 malam |
+
+Menjelang Mei, Orion hilang dalam matahari terbenam, dan kembali ke langit pagi pada akhir musim panas. Jamnya perkiraan kami untuk lintang tengah utara, dan bulan baru lainnya ada di [[articles/full-moons-2027|daftar lengkap untuk 2027]].
+
+## Apa yang terjadi di dalamnya?
+Awan itu begitu besar sehingga cahaya butuh sekitar 24 tahun untuk melintasinya [nsn]. Empat bintang Trapezium meneranginya dan meniup rongga di dalamnya. Di sekitar salah satu bintang muda, teleskop Hubble memotret cakram debu gelap, mungkin planet yang sedang terbentuk [hub]. Pada Desember 2026 [[articles/roman-hubble-webb|Teleskop Luar Angkasa Roman]] yang baru mengarah ke awan yang sama untuk salah satu foto pertamanya [rom].
+
+Cahaya yang Anda lihat meninggalkan nebula sekitar 1,500 tahun lalu. Untuk pemandangan lain tahun ini, lihat [[articles/sky-2027|langit 2027, bulan demi bulan]].

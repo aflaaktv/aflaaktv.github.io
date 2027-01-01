@@ -1,0 +1,44 @@
+# 5f663fd506
+T Apa itu sinyal Wow!?
+D Kita masih belum tahu. Sebuah teleskop di Ohio menangkapnya pada 1977 dan sinyal itu tak pernah berulang; penjelasan terkuat yang diajukan adalah awan hidrogen dingin, tetapi belum terbukti [s2][s3].
+S Proyek SETI Ohio State University mendeteksi sinyal itu pada 15 Agustus 1977 [s1], dekat garis hidrogen pada 1420 MHz.
+S Astronom Jerry Ehman menulis "Wow!" pada cetakan data, dan sinyal itu mengambil namanya dari catatan tersebut [s1].
+S Sinyal itu belum pernah teramati lagi, meski pengamatan lanjutan dilakukan luas [s1][s2].
+S Sebuah tim pada 2025 menganalisis ulang data arsip puluhan tahun yang belum pernah diterbitkan dan merevisi intensitas, frekuensi dan lokasinya [s1].
+S Awan hidrogen kecil dan dingin dapat menghasilkan sinyal pita sempit serupa, yang menunjukkan kemungkinan asal yang sama [s1].
+K Ia muncul di salah satu dari dua tanduk; tanduk mana yang tidak diketahui, jadi asalnya terletak di dua medan yang berdekatan [s1].
+K Ketidakhadirannya di tanduk lain menunjukkan ia menyala atau mati dalam sekitar 3 menit [s1].
+K Tim 2025 tidak menemukan bukti bahwa sinyal itu disebabkan gangguan radio eksternal atau internal [s1].
+K Pengamatan arsip menemukan awan hidrogen dingin padat yang menghasilkan sinyal serupa, lebih lemah, selebar 10 kHz [s1].
+U Kita tidak tahu sumbernya; belum ada padanan astrofisika yang pasti teridentifikasi [s3].
+U Kita tidak tahu dari medan mana di antara keduanya ia datang, karena tanduk yang menerimanya tidak diketahui [s1].
+U Kita tidak tahu apakah ia sekali kejadian atau kembali pada selang yang tak diketahui; pengamatan lanjutan tidak menemukan apa pun [s1][s2].
+===
+## Apa yang berubah pada 2025? [s1]
+Nilai lama dan baru berdampingan, semuanya dari studi 2025 itu sendiri [s1].
+
+| Nilai | Lama | Baru |
+|---|---|---|
+| Frekuensi | 1420.455 ± 0.005 MHz | 1420.726 ± 0.005 MHz |
+| Intensitas | 54 atau 212 Jy | Lebih dari 250 Jy, perkiraan studi adalah batas bawah 256 ± 63 Jy |
+| Lokasi, asensio rekta | 19:25:31 ± 10 detik atau 19:28:22 ± 10 detik | 19:25:02 ± 3 detik atau 19:27:55 ± 3 detik |
+| Durasi | Setidaknya 72 detik | Setidaknya 73.4 ± 0.5 detik |
+| Kecepatan radial | Tidak ada nilai lama di tabel studi [s1] | -84 ± 1 km/s menuju Matahari |
+
+Frekuensi berubah karena kesalahan urutan kanal yang lama: frekuensi turun seiring nomor kanal, berlawanan dengan anggapan semula [s1]. Kesalahan penunjukan turun menjadi sekitar sepertiga, sehingga posisinya menyempit dan sedikit bergeser [s1]. Frekuensi baru berarti kecepatan radial jauh lebih tinggi, cocok dengan awan hidrogen berkecepatan menengah [s1].
+
+## Penjelasannya, dan apa yang melawan masing-masing
+| Penjelasan | Apa yang mendukungnya | Apa yang membantah atau melemahkannya |
+|---|---|---|
+| Pancaran dari peradaban luar bumi [s2] | Kekuatannya, lebar pitanya yang sempit, dan kedekatannya dengan garis hidrogen [s2] | Tak pernah berulang; tak ada modulasi atau pengodean, yang seharusnya tampak pada pancaran yang disengaja [s2] |
+| Awan hidrogen dingin yang tiba-tiba menjadi terang [s2] | Sinyal pita sempit serupa teridentifikasi sebagai awan hidrogen dingin kecil [s2][s1] | Sinyal serupa dua orde lebih lemah [s2]; belum ada padanan yang dikonfirmasi [s3]; perlu pemicu kuat seperti semburan magnetar [s2] |
+| Gangguan radio terestrial [s1][s2] | Kekuatannya yang besar membuat sumber terestrial menjadi kemungkinan yang harus diperiksa [s1] | Bentuknya cocok dengan sumber jauh yang tetap di langit, jauh di luar orbit Bumi [s1]; tak ada sumber terestrial yang diketahui cocok [s2] |
+| Satelit, atau pantulan dari sampah antariksa [s2] | Pantulan dari benda di dekatnya adalah gagasan yang muncul dalam literatur [s2] | Satelit geostasioner tak bisa mencapai deklinasinya; satelit cepat melintasi berkas dalam sepersekian detik, bukan 72 detik [s1] |
+| Aktivitas Matahari, atau artefak internal [s1] | Matahari memancarkan semburan radio, dan naik-turun penguatan teleskop bisa menghasilkan sinyal [s1] | Aktivitas Matahari saat itu sangat rendah dan tak ada jenis semburan surya yang cocok [s1]; perubahan penguatan lebih lebar dan memengaruhi semua frekuensi [s1] |
+
+## Mengapa awan hidrogen itu penting?
+Di Arecibo antara Februari dan Mei 2020 [s2], tim menemukan sinyal pita sempit serupa, dua orde lebih lemah, yang dapat dikenali sebagai awan hidrogen dingin kecil [s2]. Tim itu mengusulkan kecerahan mendadak garis hidrogen pada awan semacam itu, dipicu semburan magnetar melalui emisi terstimulasi mirip maser [s2].
+
+Studi 2025 menambahkan bahwa kecepatannya cocok dengan awan hidrogen berkecepatan menengah [s1]; metodenya diuji pada awan yang sudah diketahui, tetapi belum ada padanan pasti yang teridentifikasi [s3]. Lebih kuat, tetapi belum terbukti.
+
+Untuk pertanyaan terdekat yang belum ada jawaban akhirnya, baca [[articles/dark-matter|Apa itu materi gelap?]] dan [[films/orion-roman|halaman Orion kami]].

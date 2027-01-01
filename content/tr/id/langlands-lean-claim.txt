@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T Akun anonim mengklaim bukti Lean atas resiproksitas Langlands. Enam dari delapan pemeriksaan komputer lolos
+D Repositori berisi 18.16 juta baris kode Lean, diunggah pada 29 Desember, mengklaim sebagian besar program Langlands untuk GL(n) atas medan bilangan. Seorang matematikawan MIT telah memeriksa bahwa buktinya cocok dengan pernyataan penulisnya, belum bahwa pernyataan itu berarti seperti namanya.
+K Repositori itu publik, anonim, dan berisi 18,164,373 baris Lean pada commit yang diperiksa
+K Sutherland melaporkan 6 dari 8 pemeriksaan lolos dan 2 tanpa putusan, tanpa satu pun ditolak
+K Pemeriksaan mencakup 3,858 pernyataan, 29 di antaranya hasil utama
+U Apakah 37,779 baris definisi menangkap konjektur itu sepenuhnya
+U Siapa yang menulis buktinya, dan apakah AI dipakai untuk menghasilkannya
+===
+Pada 29 Desember sebuah akun GitHub anonim, constantterm, mempublikasikan repositori kode Lean yang mengklaim bukti sebagian besar program Langlands untuk grup linear umum atas medan bilangan. Pada commit yang diperiksa Andrew Sutherland, repositori itu berisi 129,496 berkas Lean dan 18,164,373 baris. Penulisnya tidak menerbitkan makalah pendamping; README-nya beberapa baris, ditandatangani “anonymous” [suth] [fork].
+
+Sutherland, matematikawan di MIT, membangun pustakanya di mesin terisolasi dengan jaringan diputus, mengekspor buktinya, lalu memeriksa ekspor itu di mesin kedua yang tidak pernah menerima sumbernya. Halamannya, terakhir diperbarui pada 31 Desember pukul 23:42 UTC, mencatat 6 dari 8 pemeriksaan lolos dan 2 tanpa putusan karena ekspornya terlalu besar bagi salah satu alat. Tidak ada yang ditolak [suth].
+
+Yang ditetapkan pemeriksaan itu lebih sempit daripada judul beritanya. Pemeriksaan menunjukkan bukti cocok dengan 3,858 pernyataan di berkas tantangan penulis, 29 di antaranya hasil utama, dengan aksioma yang sama. Pemeriksaan tidak menunjukkan pernyataan itu berarti seperti namanya: tantangan itu mendefinisikan semua yang dipakainya dalam 37,779 baris, dan satu definisi yang diam-diam mempersempit konjektur akan menyisakan bukti sah untuk teorema yang lebih lemah. Membaca definisi itulah tinjauan yang masih harus dilakukan, oleh orang dan bukan oleh kernel [suth] [fork].
+
+Klaimnya, seperti diringkas Michael Rubinstein dari Waterloo, adalah Langlands lokal untuk GL(n); resiproksitas dua arah dan fungsionalitas untuk hasil kali pembatasan skalar; automorfi motif, Hasse-Weil dan bobot-monodromi; serta konjektur analitik yang menyertainya, termasuk hipotesis Riemann yang diperumum, Ramanujan di setiap tempat, konjektur nilai eigen Selberg, dan Sato-Tate [rubin].
+
+Siapa yang menulisnya, dan dengan bantuan apa, tidak diketahui. README hanya menyebut “anonymous”, dan Lean memeriksa bukti siapa pun atau apa pun yang menghasilkannya. Ikhtisar Rubinstein tentang repositori itu dan makalah 279 halaman tentang struktur buktinya ditulis oleh model AI, Claude Opus 5.6, Codex Astra 6.3, dan Gemini Neon, atas permintaannya; itu menjelaskan dokumentasinya, bukan bagaimana buktinya sendiri dibuat. ForkLog menyebut klaim awal Desember soal bukti berbantuan AI, oleh Levent Alpoge dan rekan-rekannya serta dalam pracetak OpenAI, dan melaporkan tidak ada kaitan yang mapan dengan repositori ini [rubin] [fork].
+
+Dua hal perlu dipisahkan. Jika definisinya lolos tinjauan, ini akan menjadi hasil yang oleh matematikawan diperkirakan baru datang jauh lebih lama; Hector Pasten dari Pontifical Catholic University of Chile mengatakan itu kepada Scientific American. Dan tidak ada apa pun di sini yang memecahkan enkripsi atau menyelesaikan konjektur lewat siaran pers: hipotesis Riemann termasuk di antara klaimnya, dan klaim itulah statusnya sampai matematikawan membaca definisi dan makalah yang menyertainya [fork].
