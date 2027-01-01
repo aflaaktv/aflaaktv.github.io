@@ -1,0 +1,45 @@
+#featured|collections|picks|follow|highlights : the words of the new home page, one line for a language (src/data/home.js). A missing line falls back to English.
+en|Featured story|Collections|Editor's picks|Follow AFLAAK|Highlights
+ar|قصة مختارة|مجموعات|اختيارات المحررين|تابع أفلاك|أبرز المواد
+es|Reportaje destacado|Colecciones|Selección editorial|Sigue a AFLAAK|Destacados
+pt|Reportagem em destaque|Coleções|Escolhas da redação|Siga a AFLAAK|Destaques
+fr|Reportage à la une|Collections|Sélection de la rédaction|Suivez AFLAAK|À découvrir
+de|Titelgeschichte|Sammlungen|Auswahl der Redaktion|AFLAAK folgen|Höhepunkte
+it|Storia in evidenza|Collezioni|Scelti dalla redazione|Segui AFLAAK|In evidenza
+nl|Uitgelicht verhaal|Collecties|Keuze van de redactie|Volg AFLAAK|Uitgelicht
+ca|Reportatge destacat|Col·leccions|Selecció de la redacció|Segueix AFLAAK|Destacats
+ru|Главный материал|Коллекции|Выбор редакции|Следить за AFLAAK|Главное
+uk|Головний матеріал|Колекції|Вибір редакції|Стежити за AFLAAK|Головне
+bg|Основна история|Колекции|Избор на редакцията|Следвайте AFLAAK|Акценти
+sr|Главна прича|Колекције|Избор редакције|Пратите AFLAAK|Изабрано
+hr|Glavna priča|Zbirke|Izbor urednika|Prati AFLAAK|Izdvojeno
+sl|Osrednja zgodba|Zbirke|Izbira uredništva|Sledi AFLAAK|Poudarki
+sk|Hlavný príbeh|Zbierky|Výber redakcie|Sledovať AFLAAK|Výber
+cs|Hlavní příběh|Sbírky|Výběr redakce|Sledovat AFLAAK|Výběr
+pl|Główny materiał|Kolekcje|Wybór redakcji|Obserwuj AFLAAK|Najważniejsze
+hu|Kiemelt történet|Gyűjtemények|A szerkesztőség válogatása|Kövesd az AFLAAK-ot|Kiemelt
+ro|Reportaj principal|Colecții|Selecția redacției|Urmărește AFLAAK|Repere
+sq|Reportazhi kryesor|Koleksione|Zgjedhja e redaksisë|Ndiq AFLAAK|Theksuar
+el|Κύριο θέμα|Συλλογές|Επιλογές της σύνταξης|Ακολουθήστε το AFLAAK|Ξεχωριστά
+tr|Öne çıkan dosya|Koleksiyonlar|Editörün seçtikleri|AFLAAK'ı takip et|Öne çıkanlar
+uz|Asosiy maqola|Toʻplamlar|Muharrir tanlovi|AFLAAKni kuzatish|Muhim mavzular
+ka|მთავარი სტატია|კოლექციები|რედაქციის არჩევანი|მიყევით AFLAAK-ს|შერჩეული
+he|כתבה נבחרת|אוספים|בחירת המערכת|עקבו אחרי אפלאק|נבחרים
+fa|گزارش ویژه|مجموعه‌ها|انتخاب تحریریه|دنبال کردن افلاک|برگزیده‌ها
+hi|प्रमुख रिपोर्ट|संग्रह|संपादक की पसंद|AFLAAK को फ़ॉलो करें|मुख्य
+th|เรื่องเด่น|คอลเลกชัน|บรรณาธิการคัดสรร|ติดตาม AFLAAK|ไฮไลต์
+vi|Bài nổi bật|Bộ sưu tập|Biên tập chọn|Theo dõi AFLAAK|Nổi bật
+id|Laporan utama|Koleksi|Pilihan editor|Ikuti AFLAAK|Sorotan
+ms|Laporan pilihan|Koleksi|Pilihan editor|Ikuti AFLAAK|Sorotan
+fil|Tampok na ulat|Mga koleksyon|Pinili ng editor|Sundan ang AFLAAK|Mga highlight
+zh-Hans|精选报道|专题合集|编辑推荐|关注阿弗拉克|精彩内容
+zh-Hant|精選報導|專題合集|編輯推薦|關注阿弗拉克|精彩內容
+ja|特集記事|コレクション|編集部の選びもの|AFLAAKをフォロー|注目の記事
+ko|주요 기사|컬렉션|편집자 추천|AFLAAK 팔로우|주목할 기사
+sv|Huvudreportage|Samlingar|Redaktionens val|Följ AFLAAK|Höjdpunkter
+no|Hovedsak|Samlinger|Redaksjonens valg|Følg AFLAAK|Høydepunkter
+da|Hovedsag|Samlinger|Redaktionens valg|Følg AFLAAK|Højdepunkter
+fi|Pääjuttu|Kokoelmat|Toimituksen valinnat|Seuraa AFLAAKia|Kohokohdat
+is|Aðalfrétt|Söfn|Val ritstjórnar|Fylgdu AFLAAK|Hápunktar
+et|Põhilugu|Kogud|Toimetuse valik|Jälgi AFLAAKi|Tipphetked
+lt|Pagrindinė istorija|Rinkiniai|Redakcijos pasirinkimas|Sekite AFLAAK|Svarbiausia
