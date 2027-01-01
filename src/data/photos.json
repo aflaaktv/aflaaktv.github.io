@@ -1805,7 +1805,7 @@
   "c": "#66615e",
   "by": "Gary Todd",
   "lic": "CC0",
-  "licUrl": "https://creativecommons.org/http://creativecommons.org/publicdomain/zero/1.0/",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
   "src": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Warriors,_Pit_1_01.jpg",
   "cap": [
    "Terracotta warriors in Pit 1 at the mausoleum of Qin Shi Huang, Xi'an",
@@ -1820,7 +1820,7 @@
   "c": "#7b897c",
   "by": "Velatrix",
   "lic": "CC0",
-  "licUrl": "https://creativecommons.org/http://creativecommons.org/publicdomain/zero/1.0/",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
   "src": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
   "cap": [
    "The Great Wall at Jinshanling, north of Beijing",
@@ -1833,13 +1833,13 @@
   "x": 50,
   "y": 45,
   "c": "#8e8571",
-  "by": "The colophon, at the inner end, reads: Reverently [caused to be] made for universal free distribution by Wang Jie on behalf of his two parents on the 13th of the 4th moon of the 9th year of Xiantong [i.e. 11th May, CE 868 ].",
+  "by": "Wang Jie, 868 CE, British Library",
   "lic": "Public domain",
   "licUrl": "",
   "src": "https://commons.wikimedia.org/wiki/File:Jingangjing.jpg",
   "cap": [
-   "The Diamond Sutra, printed in 868 AD, from Dunhuang",
-   "سوترا الماس، طُبعت سنة 868م، من دونهوانغ"
+   "The Diamond Sutra, printed in 868 AD, from Dunhuang. Its colophon records that Wang Jie commissioned it on 11 May 868 for his parents.",
+   "سوترا الماس، طُبعت سنة 868م، من دونهوانغ. يسجّل خاتمتها أن وانغ جيه أمر بطباعتها في 11 مايو 868 لأجل والديه."
   ]
  },
  "forbiddencity": {
