@@ -1195,9 +1195,9 @@
   "cap": [
    "The original printout of the Wow! signal, with Jerry Ehman's handwritten note.",
    "الورقة الأصلية لإشارة «واو» وعليها ملاحظة جيري إيمان بخط يده."
- ]
+  ]
  },
-    "serverhall": {
+ "serverhall": {
   "w": 2048,
   "h": 1360,
   "x": 50,
@@ -1285,6 +1285,141 @@
   "cap": [
    "A blackboard of mathematical formulas. The repository states its claims in Lean, not in prose.",
    "سبورة مليئة بالصيغ الرياضية. يعرض المستودع ادعاءاته بلغة Lean لا بالنثر."
+  ]
+ },
+ "meteorspruce": {
+  "w": 1344,
+  "h": 784,
+  "x": 68,
+  "y": 58,
+  "c": "#3a4658",
+  "by": "NASA/Bill Ingalls",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Meteor_Shower_(NHQ202508030001).jpg",
+  "cap": [
+   "A meteor over the trees of Spruce Knob, West Virginia, on 3 August 2025, in a 30-second exposure",
+   "شهاب فوق أشجار سبروس نوب في ولاية وست فرجينيا، 3 أغسطس 2025، بتعريض 30 ثانية"
+  ]
+ },
+ "supermoonlondon": {
+  "w": 1399,
+  "h": 786,
+  "x": 72,
+  "y": 50,
+  "c": "#1f4f9a",
+  "by": "Colin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Super_moon_over_City_of_London_from_Tate_Modern_2018-01-31_4.jpg",
+  "cap": [
+   "The supermoon of 31 January 2018 rising between the towers of London",
+   "القمر العملاق يوم 31 يناير 2018 يشرق بين أبراج لندن"
+  ]
+ },
+ "earthset": {
+  "w": 1527,
+  "h": 759,
+  "x": 46,
+  "y": 38,
+  "c": "#5b6f86",
+  "by": "NASA, crew of Artemis II",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Earthset_(art002e009288).jpg",
+  "cap": [
+   "The Earth setting behind the Moon, photographed by the crew of Artemis II in April 2026",
+   "الأرض تغيب خلف القمر، بعدسة طاقم أرتميس 2 في أبريل 2026"
+  ]
+ },
+ "cometatlas": {
+  "w": 1360,
+  "h": 760,
+  "x": 78,
+  "y": 50,
+  "c": "#8a7a5a",
+  "by": "International Gemini Observatory/NOIRLab/NSF/AURA/K. Meech (IfA/U. Hawaii). Image processing: Jen Miller and Mahdi Zamani (NSF NOIRLab)",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Comet_3I-ATLAS_Seen_With_Gemini_North_(noirlab2522a).jpg",
+  "cap": [
+   "Comet 3I/ATLAS seen by the Gemini North telescope in July 2025. On the left the comet moves across the field of stars, on the right a close-up",
+   "مذنّب أطلس 3I كما رصده تلسكوب جيميناي الشمالي في يوليو 2025. يسارًا يتحرك بين النجوم، ويمينًا صورة مقرّبة له"
+  ]
+ },
+ "bennu": {
+  "w": 1398,
+  "h": 786,
+  "x": 50,
+  "y": 48,
+  "c": "#6d6d6d",
+  "by": "NASA/Goddard/University of Arizona",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx.jpg",
+  "cap": [
+   "The asteroid Bennu, photographed by the spacecraft that is now on its way to Apophis. No close-up of Apophis exists yet",
+   "الكويكب بينو، بعدسة المركبة المتجهة الآن إلى أبوفيس. لا توجد صورة قريبة لأبوفيس بعد"
+  ]
+ },
+ "romancentre": {
+  "w": 1514,
+  "h": 767,
+  "x": 37,
+  "y": 70,
+  "c": "#a5672a",
+  "by": "NASA, STScI, Caltech/IPAC",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Galactic_Center_(1532620)_by_Nancy_Grace_Roman_Space_Telescope,_2026.jpg",
+  "cap": [
+   "Part of the heart of the Milky Way in one of the first images from the Roman telescope, December 2026",
+   "جزء من قلب درب التبانة في إحدى أولى صور تلسكوب رومان، ديسمبر 2026"
+  ]
+ },
+ "eclipse2017": {
+  "w": 1514,
+  "h": 767,
+  "x": 53,
+  "y": 49,
+  "c": "#7f8f95",
+  "by": "NASA/Carla Thomas",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-005).jpg",
+  "cap": [
+   "The total solar eclipse of 21 August 2017, photographed from an aircraft. It is not the eclipse of 2027",
+   "الكسوف الكلي يوم 21 أغسطس 2017 من طائرة. ليست هذه صورة كسوف 2027"
+  ]
+ },
+ "orionm42": {
+  "w": 1514,
+  "h": 767,
+  "x": 45,
+  "y": 40,
+  "c": "#a2475c",
+  "by": "Astroclubkosova",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_(M42)_–_Brod,_Dragash_–_Long-Exposure_DSLR_Astrophotography.jpg",
+  "cap": [
+   "The Orion Nebula through an ordinary camera with a long exposure. The eye sees it grey",
+   "سديم الجبار بكاميرا عادية وتعريض طويل. العين تراه رماديًا"
+  ]
+ },
+ "bloodmoon": {
+  "w": 1415,
+  "h": 826,
+  "x": 48,
+  "y": 52,
+  "c": "#a5502f",
+  "by": "NASA, Michoud Assembly Facility",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Total_Lunar_Eclipse_2026_–_New_Orleans_(MAF_20260303_LunarEclipse_01).jpg",
+  "cap": [
+   "The Moon turning red in the total eclipse of 3 March 2026, seen from New Orleans",
+   "القمر يحمرّ في الخسوف الكلي يوم 3 مارس 2026، من نيو أورلينز"
   ]
  }
 }
