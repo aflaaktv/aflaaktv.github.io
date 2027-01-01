@@ -1,0 +1,33 @@
+# bcb3dd55c5
+T Hvers vegna er Boginn pýramídi boginn, og er hægt að fara inn?
+D Halli hans breytist hálfa leið upp, úr 54 gráðum í 43, að líkindum vegna þess að byggingarmennirnir breyttu hönnuninni í byggingunni. Og já, hægt er að fara inn: hann opnaði aftur gestum árið 2019 um 79 metra langan göng.
+S **Víst:** Boginn pýramídi við Dahshur rís í 54 gráðum og heldur áfram í 43 gráðum yfir 47 metrum.
+S **Líklegt:** horninu var lækkað í byggingunni, hvort sem var vegna óstöðugleika, hruns annars staðar eða rúmfræði rampsins.
+S **Víst:** hann opnaði ferðamönnum í júlí 2019, í fyrsta sinn síðan 1965, um 79 metra langan göng.
+S **Óþekkt:** nákvæm ástæða byggingarmannanna; enginn texti frá hirð Sneferu skýrir breytinguna.
+K Boginn pýramídi við Dahshur rís í 54 gráðum og heldur áfram í 43 gráðum yfir 47 metrum.
+K horninu var lækkað í byggingunni, hvort sem var vegna óstöðugleika, hruns annars staðar eða rúmfræði rampsins.
+K hann opnaði ferðamönnum í júlí 2019, í fyrsta sinn síðan 1965, um 79 metra langan göng.
+U nákvæm ástæða byggingarmannanna; enginn texti frá hirð Sneferu skýrir breytinguna.
+===
+Boginn pýramídi er boginn vegna þess að byggingarmennirnir breyttu hallanum hálfa leið upp, að líkindum til að svara vandamálum í byggingunni, og já, hægt er að fara inn. Hann stendur við Dahshur, um 40 kílómetra suður af Kaíró, og var byggður fyrir Sneferu konung um 2600 f.Kr. sem annar af þremur pýramídum hans [s1].
+
+## Hvað er það nákvæmlega sem beygist?
+
+Pýramídinn rís úr eyðimörkinni í 54 gráða halla, en yfir 47 metrum er efri hlutinn byggður í grynnri horninu 43 gráður, sem gefur honum hið sýnilega bogaða snið [s1]. Hann er umbreytingarminnisvarði: skref frá stigpýramídunum í átt að slétta forminu sem fylgdi [s1]. Óvenjulegt er að upprunalega fágaða kalksteinshúðin er enn að mestu heil, ólíkt afklæddum pýramídunum í Giza [s1].
+
+## Hvers vegna að breyta horninu?
+
+Nokkrar skýringar keppa. Hin klassíska segir að bratti hallinn hafi farið að sýna merki um óstöðugleika, sem neyddi fram grynnri halla til að komast hjá hruni, og að Rauði pýramídinn, sem byggður var strax á eftir, hafi notað 43 gráður frá grunni [s1]. Árið 1974 lagði Kurt Mendelssohn til að breytingin hefði verið varúðarráðstöfun eftir stórkostlegt hrun Meidum-pýramídans í byggingunni [s1]. Skemmdir steinar og ókláruðir hlutar inni styðja áhyggjur af stöðugleika, en pýramídinn sýnir enga skýra aflögun, sem veikir þá túlkun [s1]. Önnur rannsókn kennir rúmfræði rampsins um: hreyfirými fyrir rampa efst varð afar takmarkað, jafnvel ómögulegt, við brattari horn [s1]. Einfaldari hugmynd, að Sneferu hafi verið að deyja og byggingarmennirnir hafi flýtt sér, er hrakin af því að hann byggði Rauða pýramídann umsvifalaust [s1].
+
+## Er hægt að fara inn?
+
+Já. Í júlí 2019 opnaði Egyptaland Bogna pýramídann fyrir ferðamennsku í fyrsta sinn síðan 1965 [s1][s2]. Gestir ná tveimur hólfum um þröng 79 metra löng göng frá norðurinnganginum [s1], og litli fylgipýramídinn við hliðina, 18 metra hár, opnaði líka [s1]. Búast má við brattri og þröngri niðurferð frekar en rúmgóðum sal, og athugaðu opnun sama dag, því aðgangur getur breyst.
+
+## Hvað er víst og hvað ekki
+
+- **Víst:** hallarnir tveir, 54 og síðan 43 gráður, og enduropnunin 2019 [s1][s2].
+- **Líklegt:** hönnunarbreyting í miðri byggingu, ekki tilviljunarkennd síðari skemmd.
+- **Óþekkt:** hvaða vandamál neyddi byggingarmennina.
+
+Sameinaðu Dahshur [[articles/saqqara-guide|Saqqara-leiðarvísinum okkar]], berðu saman [[articles/pyramid-casing-stones|hvítu húð Giza]] og sjáðu [[films/pyramids|hvernig pýramídarnir voru byggðir]].
