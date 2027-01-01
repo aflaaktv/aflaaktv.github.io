@@ -1,0 +1,46 @@
+# 53d40ca936
+T Bait al-Hikmah di Baghdad: perpustakaan atau akademi?
+D Bait al-Hikmah adalah perpustakaan kerajaan para khalifah Abbasiyah di Baghdad, diperkaya pada masa Harun al-Rasyid dan al-Ma'mun dan dihancurkan bersama perpustakaan-perpustakaan kota itu pada 1258. Akademi besar dalam bayangan populer, yang mengarahkan seluruh gerakan penerjemahan Yunani ke Arab, adalah bagian yang tidak didukung bukti.
+S **Pasti:** Bait al-Hikmah adalah perpustakaan kerajaan yang dipelihara para khalifah Abbasiyah di Baghdad [s1].
+S **Pasti:** perpustakaan itu berkembang pada masa Harun al-Rasyid (786–809) dan al-Ma'mun (813–833) [s1].
+S **Kemungkinan besar:** perpustakaan itu meniru perpustakaan istana Sasania dan menyimpan bahan Persia dalam terjemahan Arab [s1].
+S **Diperdebatkan:** bahwa itu sebuah akademi yang mengarahkan penerjemahan Yunani; Britannica menemukan sedikit bukti bahwa ia berdiri di pusat gerakan itu [s1].
+K Bait al-Hikmah adalah perpustakaan kerajaan yang dipelihara para khalifah Abbasiyah di Baghdad [s1].
+K al-Khwarizmi termasuk di antara para sarjana yang terkait dengannya pada masa al-Ma'mun [s1].
+K apa pun yang tersisa dari koleksinya dihancurkan dalam penjarahan Baghdad oleh Mongol pada 1258 [s1].
+U lokasi persisnya di Baghdad, ukuran koleksinya, dan seberapa banyak pekerjaan para sarjana yang namanya tercatat dilakukan di dalamnya dan bukan di tempat lain [s1].
+===
+Bait al-Hikmah adalah perpustakaan kerajaan di Baghdad Abbasiyah, dan kalimat sederhana itu sekaligus fakta yang kokoh dan koreksinya. Perpustakaan itu berkembang pada masa khalifah Harun al-Rasyid, yang memerintah dari 786 sampai 809, dan putranya al-Ma'mun, yang memerintah dari 813 sampai 833, dan para sarjana seperti [[articles/al-khwarizmi-algebra|al-Khwarizmi]] terkait dengannya [s1]. Yang diperdebatkan para sejarawan modern adalah gambaran yang akrab: sebuah akademi raksasa dengan departemen-departemen, yang mempekerjakan para penerjemah yang mengubah ilmu Yunani menjadi bahasa Arab.
+
+## Dari mana gagasan itu datang?
+
+Baghdad dipilih khalifah Abbasiyah kedua, al-Mansur, yang memerintah dari 754 sampai 775, di dekat bekas ibu kota Sasania, Ktesifon, dan kekuasaan Abbasiyah menampilkan dirinya sebagai kebangkitan kekaisaran Sasania [s1]. Bait al-Hikmah tampaknya meniru praktik Sasania itu: naskah Persia Pertengahan menyebutkan simpanan kerajaan berisi buku tentang agama, sejarah dinasti dan pengetahuan ilmiah, yang disimpan dalam perbendaharaan [s1]. Koleksinya memuat terjemahan Arab atas kronik dan sejarah astrologi Persia Pertengahan, stafnya mencakup para penyalin dan penjilid buku, dan penerjemahan di sana hampir seluruhnya dari bahasa Persia ke bahasa Arab, bukan fungsi utamanya [s1]. Dalam arti itu perpustakaan tersebut adalah keturunan langsung budaya istana [[articles/cyrus-and-persian-empire|Persia kuno]], yang diwariskan melalui Sasania.
+
+## Lalu siapa yang menerjemahkan buku-buku Yunani?
+
+Baghdad memang menjadi tuan rumah gerakan penerjemahan yang sangat besar, dan al-Ma'mun memang mensponsori penerjemahan filsafat Yunani ke bahasa Arab [s1]. Perselisihannya soal alamat. Penilaian Britannica terus terang: meskipun keilmuan dan penerjemahan berkembang di Baghdad abad ke-8 dan ke-9, sedikit bukti bahwa Bait al-Hikmah berada di pusat kecenderungan itu, dan karya para penerjemah Yunani-Arab seperti Hunayn ibn Ishaq dan al-Kindi berlangsung di tempat lain [s1]. Patronase datang dari para khalifah, wazir, pejabat istana dan keluarga kaya di seluruh kota, jadi gerakan itu sebuah ekosistem, bukan satu lembaga. Ringkasan MacTutor yang lebih tua, bahwa al-Ma'mun mendirikan akademi bernama Bait al-Hikmah tempat karya Yunani diterjemahkan, menunjukkan bagaimana versi populer mengeras di buku rujukan [s2].
+
+## Siapa yang sebenarnya terkait?
+
+Pada masa al-Ma'mun kegiatan perpustakaan dan jangkauan sarjana yang terkait dengannya meluas [s1]. Nama paling terkenal adalah Muhammad ibn Musa al-Khwarizmi, matematikawan dan astronom, yang sering disebut bapak aljabar [s1]. Nama lain yang disebut dalam tarikan napas yang sama termasuk astronom Yahya ibn Abi Mansur dan saudara-saudara Bani Musa, yang membuat langkah penting dalam mekanika [s1]. Britannica menambahkan catatan jujur bahwa tidak jelas berapa banyak dari produksi pengetahuan mereka terjadi di Bait al-Hikmah dan bukan di tempat lain [s1]. Keterkaitan terdokumentasi; daftar staf dengan ruang kerja tidak.
+
+## Bagaimana akhirnya?
+
+Penyebutan perpustakaan itu hampir sepenuhnya berhenti setelah kematian al-Ma'mun pada 833 [s1]. Perpustakaan itu tetap di Baghdad ketika ibu kota pindah ke Samarra, tetapi koleksinya mungkin tidak ditambah sesudahnya, dan apa pun yang tersisa pada 1258 dihancurkan dalam penjarahan Baghdad oleh Mongol [s1]. Namun warisannya nyata: dinasti-dinasti saingan membangun perpustakaan besar mereka sendiri, termasuk Dar al-Ilm di Kairo Fatimiyah, yang didirikan pada masa al-Hakim, yang memerintah dari 996 sampai 1021, kota tempat [[articles/ibn-al-haytham-optics|Ibn al-Haytham]] kemudian bekerja [s1][s3].
+
+| Pertanyaan | Bukti | Bacaan |
+| --- | --- | --- |
+| Apa itu? | Perpustakaan kerajaan para khalifah Abbasiyah [s1] | Perpustakaan, bukan universitas |
+| Meniru siapa? | Simpanan buku kerajaan Sasania [s1] | Tradisi istana Persia |
+| Puncak | Harun al-Rasyid (786–809), al-Ma'mun (813–833) [s1] | Patronase istana |
+| Penerjemahan Yunani | Disponsori al-Ma'mun, sebagian besar di tempat lain [s1] | Gerakan seantero kota |
+| Akhir | Sisanya dihancurkan pada 1258 [s1] | Bersama perpustakaan Baghdad |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** ada perpustakaan kerajaan di Baghdad, memuncak pada masa al-Ma'mun, dan lenyap pada 1258 [s1].
+- **Kemungkinan besar:** koleksi inti dan susunan stafnya mengikuti model perpustakaan istana Sasania [s1].
+- **Diperdebatkan:** citra akademi, dan apakah ia mengarahkan penerjemahan Yunani ke Arab [s1][s2].
+- **Belum diketahui:** lokasinya, katalognya dan ukuran sebenarnya.
+
+Baca berikutnya: [[articles/cyrus-and-persian-empire|Koresh dan Kekaisaran Persia]], [[articles/persepolis-ancient-city|Persepolis]] dan [[articles/ibn-al-haytham-optics|optika Ibn al-Haytham]].
