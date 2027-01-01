@@ -1,0 +1,54 @@
+# 3482a1b7b6
+T Hujan meteor 2027: tanggal, dan mana yang layak
+D Tiga hujan meteor 2027 mendapat langit gelap: Quadrantid sebelum fajar pada 4 Januari, Eta Aquariid pada 6 Mei dan Delta Aquariid pada 31 Juli.
+S Quadrantid memuncak pada 4 Januari sekitar 03:25 UTC, dengan Bulan hanya sabit tipis.
+S Eta Aquariid pada 6 Mei jatuh tepat pada bulan baru.
+S Perseid pada 13 Agustus punya sekitar dua jam gelap, antara terbenamnya Bulan dan fajar.
+S Geminid, biasanya yang terkuat dalam setahun, bertemu bulan purnama pada 14 Desember.
+K Tanggal setiap puncak, karena Bumi melintasi setiap aliran di titik yang sama pada orbitnya.
+K Seberapa terang Bulan pada malam-malam itu.
+K Tidak perlu teleskop: pandangan luas ke langit gelap menunjukkan paling banyak.
+U Berapa meteor yang benar-benar akan Anda lihat. Ramalan memberi rata-rata, dan beberapa tahun mengejutkan.
+U Menit tepat sebuah puncak. Untuk Quadrantid ketidakpastiannya sekitar dua setengah jam.
+===
+Hujan meteor bagus pertama 2027 adalah Quadrantid, sebelum fajar pada Senin 4 Januari. Langit gelap terbaik setelah itu pada 6 Mei dan 31 Juli. Dua yang terkenal, Perseid pada Agustus dan Geminid pada Desember, harus berbagi langit dengan Bulan [imo].
+
+## Kalender hujan meteor 2027
+Laju adalah jumlah yang akan dihitung seorang pengamat dalam satu jam di bawah langit sempurna dengan hujan di atas kepala. Perkirakan hanya sebagian darinya.
+
+| Hujan | Malam | Laju ideal sejam [cal] | Bulan malam itu [ams] | Layak? |
+| --- | --- | --- | --- | --- |
+| Quadrantid | 3 sampai 4 Januari | 80 | 18% bersinar | Ya, sebelum fajar |
+| Lyrid | 22 sampai 23 April | 18 | Hampir purnama | Lemah |
+| Eta Aquariid | 5 sampai 6 Mei | 50 | 2% bersinar | Ya, jam terakhir sebelum fajar |
+| Delta Aquariid selatan | 30 sampai 31 Juli | 25 | 14% bersinar | Ya, setelah tengah malam |
+| Perseid | 12 sampai 13 Agustus | 100 atau lebih | 79% bersinar | Setelah Bulan terbenam |
+| Orionid | 21 sampai 22 Oktober | 20 | 67% bersinar | Lemah |
+| Leonid | 17 sampai 18 November | 15 | Sekitar 90% bersinar | Lemah |
+| Geminid | 13 sampai 14 Desember | 150 | Purnama | Hanya yang paling terang |
+| Ursid | 22 sampai 23 Desember | 10 | Kurang dari separuh bersinar | Tenang, tetapi gelap sebagian malam |
+
+## Kapan mencari Quadrantid pada 4 Januari
+Hujan ini kuat hanya beberapa jam, sementara sebagian besar bertahan sekitar dua hari [quad]. Puncaknya diperkirakan dekat 03:25 UTC, lebih kurang dua setengah jam [cal]. Jadi negara Anda menentukan apa yang Anda dapat.
+
+| Di mana Anda | Waktu jam puncak | Apa yang harus dilakukan |
+| --- | --- | --- |
+| Inggris, Irlandia, Portugal, Maroko | 3:25 pagi | Langit sepenuhnya gelap: amati dari sekitar pukul 1 pagi sampai fajar |
+| Eropa barat dan tengah, Aljazair, Tunisia | 4:25 pagi | Tempat terbaik tahun ini: gelap, dengan hujan tinggi di langit |
+| Yunani, Mesir | 5:25 pagi | Puncak datang pada kegelapan terakhir: amati dari sekitar pukul 3 pagi |
+| Turki, Yordania, Irak, Arab Saudi | 6:25 pagi | Bagus di Turki. Lebih ke selatan fajar sudah mulai, jadi amati sebelumnya |
+| India dan lebih ke timur | Siang | Amati sebelum fajar, dengan meteor lebih sedikit |
+| Amerika Utara bagian timur | 10:25 malam pada 3 Januari | Hujan masih di horizon: amati dari sekitar pukul 2 pagi sampai fajar |
+| Amerika Utara bagian barat | 7:25 malam pada 3 Januari | Puncaknya sudah lama lewat saat fajar: beberapa meteor terlambat |
+
+Kegelapan dan ketinggian dalam tabel ini adalah hitungan kami sendiri untuk satu atau dua kota di tiap kelompok. Di selatan daerah tropis hujan ini hampir tidak terbit.
+
+Saran NASA adalah menjauh dari lampu jalan, berbaring telentang dengan kaki ke timur laut, dan memberi mata 30 menit dalam gelap [quad]. Layar ponsel membatalkan 30 menit itu. Di tempat gelap, sekitar 25 sejam adalah hitungan biasa untuk hujan ini [ams].
+
+## Cara menyelamatkan Perseid
+Pada malam 12 sampai 13 Agustus Bulan terang, tetapi ia terbenam jauh sebelum fajar: sekitar pukul 1:20 pagi di London, 2:20 pagi di New York dan Roma, dan 2:50 pagi di Los Angeles. Itu menyisakan sekitar dua jam gelap, dan itulah yang harus dijaga. Di bawah langit pedesaan yang baik, Perseid memberi 30 sampai 50 sejam pada puncaknya [ams]. Sepuluh hari sebelumnya datang [[articles/eclipse-2027-cities|gerhana matahari total 2 Agustus]].
+
+## Dari mana meteor datang?
+Sebagian besar hujan adalah debu komet. Perseid datang dari komet Swift-Tuttle dan Leonid dari Tempel-Tuttle [ams]. Quadrantid aneh: induknya asteroid 2003 EH1, yang mungkin komet yang sudah mati [quad]. Butir-butir itu terbakar tinggi di udara dan tidak mencapai tanah.
+
+Tanggal lain dalam setahun ada di [[articles/sky-2027|langit 2027, bulan demi bulan]]. Batu yang lebih besar cerita lain, seperti [[articles/tunguska-event|Tunguska pada 1908]] atau asteroid [[articles/apophis-2029|Apophis, yang lewat dekat pada 2029]].
