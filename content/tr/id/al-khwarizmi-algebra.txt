@@ -1,0 +1,48 @@
+# bd9c7b8359
+T Al-Khwarizmi: orang di balik aljabar dan algoritma
+D Bekerja di Baghdad Abbasiyah di bawah al-Ma'mun, Muhammad ibn Musa al-Khwarizmi menulis buku yang memberi nama bagi aljabar dan, lewat terjemahan Latinnya, memberi algoritma namanya sendiri. Kebaruannya adalah metode: mereduksi setiap persamaan linear dan kuadrat menjadi satu bentuk baku, lalu menyelesaikannya dengan prosedur yang dinyatakan.
+S **Pasti:** risalah aljabarnya, Hisab al-jabr w'al-muqabala, memberi kita kata aljabar [s1].
+S **Pasti:** kata algoritma berasal dari namanya, lewat bukunya tentang angka Hindu-Arab [s1].
+S **Kemungkinan besar:** ia bekerja di bawah patronase al-Ma'mun dan mempersembahkan risalah aljabar serta astronominya kepada khalifah itu [s1].
+S **Diperdebatkan:** seberapa orisinal ia; para sarjana yang dikutip MacTutor berkisar dari tak tertandingi sampai biasa saja [s1].
+K Al-Khwarizmi hidup sekitar 780 sampai sekitar 850 [s1].
+K ia mereduksi persamaan linear dan kuadrat menjadi enam bentuk baku [s1].
+K persamaannya ditulis sepenuhnya dengan kata-kata, tanpa simbol [s1].
+U tempat lahir dan garis keturunannya; bahkan gelar-gelarnya dalam al-Tabari dibaca dengan cara yang saling bertentangan [s1].
+===
+Dua kata sehari-hari menyimpan seorang sarjana Baghdad. Aljabar berasal dari al-jabr dalam judul risalahnya, dan algoritma berasal dari namanya, al-Khwarizmi, dilatinkan dalam judul bukunya tentang angka Hindu-Arab [s1]. Muhammad ibn Musa al-Khwarizmi hidup sekitar 780 sampai sekitar 850, bekerja di bawah patronase khalifah al-Ma'mun, dan mempersembahkan risalah aljabar serta astronominya kepadanya [s1]. Ia termasuk dunia keilmuan di sekitar [[articles/house-of-wisdom-baghdad|Bait al-Hikmah]], di kota yang mewarisi tradisi istana [[articles/cyrus-and-persian-empire|Persia]].
+
+## Masalah apa yang dipecahkan buku aljabar itu?
+
+Buku itu praktis. Dalam tujuan yang ia nyatakan sendiri, dikutip MacTutor dari terjemahan Rosen, ia bermaksud mengajarkan apa yang terus-menerus dibutuhkan orang dalam warisan, wasiat, pembagian, perkara hukum, dan perdagangan, serta dalam mengukur tanah dan menggali kanal [s1]. Hanya bagian pertama yang aljabar dalam arti modern; sisanya membahas pengukuran dan masalah warisan [s1]. Aljabar di sini adalah prosedur yang dapat diandalkan untuk membagi tanah dan ladang.
+
+## Apa yang baru dalam metodenya?
+
+Persamaannya linear atau kuadrat, tersusun dari satuan, akar, dan kuadrat, dan ia lebih dulu mereduksi setiap persamaan menjadi salah satu dari enam bentuk baku [s1]. Reduksinya memakai dua operasi: al-jabr, penyempurnaan, yang menghilangkan suku negatif, dan al-muqabala, penyeimbangan, yang mengurangi suku positif berpangkat sama di kedua sisi [s1]. Lalu ia menyelesaikan setiap tipe baku dengan metode aljabar dan geometri, meski semuanya dikerjakan dengan kata-kata tanpa satu simbol pun [s1]. Contoh x² + 10x = 39 menunjukkan gayanya: bagi dua akarnya menjadi 5, kuadratkan menjadi 25, tambahkan ke 39 menjadi 64, ambil akar kuadratnya 8, kurangi 5, dan akarnya 3 [s1]. Catatan terpisah MacTutor tentang x² + 21 = 10x menegaskan bahwa ia tahu persamaan semacam itu punya dua penyelesaian, 3 dan 7, dan ia mengajarkan metode umum, bukan satu jawaban [s2].
+
+## Apakah ia menemukan aljabar, atau angka-angkanya?
+
+Kedua klaim tidak bertahan dalam bentuk sederhananya, dan sumbernya sendiri mengatakan begitu. MacTutor menyebut risalahnya, dalam satu pengertian, buku pertama yang ditulis tentang aljabar, sekaligus mencatat perdebatan keilmuan soal orisinalitas, dari pujian Sarton sampai putusan Toomer bahwa pencapaiannya paling baik pun biasa saja namun luar biasa berpengaruh [s1]. Soal angka, teks Arabnya hilang dan versi Latinnya, Algoritmi de numero Indorum, jauh berbeda dari aslinya; teks itu menjelaskan sistem nilai tempat Hindu berdasarkan 1 sampai 9 dan 0, dan Toomer menilai karya al-Khwarizmi sebagai yang pertama menjelaskan sistem itu secara sistematis [s1]. Angkanya India; penjelasan sistematis yang membawanya ke barat adalah miliknya.
+
+## Mengapa ia masih penting?
+
+Operasi yang bernama, bentuk baku, dan contoh yang dikerjakan bisa diajarkan dan diterjemahkan, dan buku-bukunya demikian [s1]. Kebiasaan berpikir yang sama, yaitu nyatakan aturannya lalu uji kasusnya, muncul kemudian dalam [[articles/ibn-al-haytham-optics|optika Ibn al-Haytham]], dua abad setelahnya. Al-Khwarizmi juga menulis tentang astronomi dan geografi, jadi aljabar hanyalah satu alat dalam program perhitungan yang lebih luas bagi sebuah kekaisaran yang membutuhkan kalender, peta, dan daftar pajak [s1].
+
+| Butir | Rincian | Sumber |
+| --- | --- | --- |
+| Kehidupan | Sekitar 780 sampai sekitar 850 | [s1] |
+| Patron | Khalifah al-Ma'mun; dua risalah dipersembahkan kepadanya | [s1] |
+| Bentuk baku | Enam tipe persamaan linear dan kuadrat | [s1] |
+| Operasi | Al-jabr (penyempurnaan) dan al-muqabala (penyeimbangan) | [s1] |
+| Contoh | x² + 10x = 39 memberi akar 3 | [s1] |
+| Dua penyelesaian | x² + 21 = 10x memberi 3 dan 7 | [s2] |
+| Angka | Nilai tempat Hindu dengan 0, dijelaskan sistematis | [s1] |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** enam bentuk baku, dua operasi yang bernama, dan asal kata aljabar serta algoritma [s1].
+- **Kemungkinan besar:** buku itu ditulis untuk administrasi praktis di bawah al-Ma'mun [s1].
+- **Diperdebatkan:** orisinalitasnya, dan rincian asal-usul serta garis keturunannya [s1].
+- **Tidak diketahui:** teks Arab asli bukunya tentang angka, dan sebagian besar riwayat hidupnya [s1].
+
+Baca berikutnya: [[articles/cyrus-and-persian-empire|Koresh dan Kekaisaran Persia]], [[articles/house-of-wisdom-baghdad|Bait al-Hikmah]], dan [[articles/ibn-al-haytham-optics|optika Ibn al-Haytham]].
