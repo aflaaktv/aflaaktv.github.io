@@ -1,0 +1,29 @@
+# 85404667c1
+T Má Sudán viac pyramíd ako Egypt?
+D Áno. V Sudáne stojí najmenej 230 starovekých pyramíd, niektoré odhady hovoria až o 255, oproti zhruba 120 až 140 v Egypte. Sú to kušitské kráľovské hrobky: menšie, strmšie a oveľa početnejšie než giganti v Gíze.
+S **Isté:** k roku 2025 stojí v Sudáne najmenej 230 starovekých pyramíd, niektoré odhady uvádzajú až 255.
+S **Isté:** pri rovnakom počítaní je v Egypte 120 až 140.
+S **Isté:** sudánske pyramídy boli kušitské hrobky a mŕtvi boli pochovaní pod nimi, nie v nich.
+S **Sporné:** presné počty, pretože prieskumy sa líšia v tom, čo sa počíta ako zachovaná pyramída.
+K K roku 2025 stojí v Sudáne najmenej 230 starovekých pyramíd, niektoré odhady uvádzajú až 255.
+K Pri rovnakom počítaní je v Egypte 120 až 140.
+K Sudánske pyramídy boli kušitské hrobky a mŕtvi boli pochovaní pod nimi, nie v nich.
+U presné počty, pretože prieskumy sa líšia v tom, čo sa počíta ako zachovaná pyramída.
+===
+Áno, Sudán má viac pyramíd ako Egypt, a s veľkým náskokom. Guinness World Records počíta v Sudáne najmenej 230 starovekých pyramíd, ktoré stále stoja, a niektoré odhady hovoria až o 255, oproti 120 až 140 v susednom Egypte [s1]. Prekvapenie zmizne, len čo ich uvidíte: nie sú to súperi Gízy vo veľkosti, ale iná, neskoršia tradícia, ktorá postavila mnoho malých pyramíd namiesto niekoľkých obrovských.
+
+## Kto ich postavil a prečo práve tam?
+
+Stavali sa zhruba tisíc rokov za kráľovstva Kuš, ktoré prekvitalo v nílskom údolí Núbie približne od 780 pred n. l. do 330 n. l. [s1]. Kušitskí králi dokonca istý čas vládli samotnému Egyptu a priniesli si domov egyptské predstavy o posmrtnom živote: tak ako v Egypte, aj sudánske pyramídy boli hrobkami kráľov a vysokých úradníkov [s1]. Jeden rozdiel je podstatný. V Sudáne boli mŕtvi uložení pod pyramídou, nie v nej, takže pyramída funguje skôr ako monumentálny náhrobok nad pohrebom dole [s1][s2].
+
+## Ako vyzerajú?
+
+Kušitské pyramídy sú oveľa menšie než egyptské veľkolepé stavby, so strmšími stenami a špicatejším vrcholom [s1]. Najväčšia, pyramída Taharku, ktorý vládol Kuši a Egyptu od 690 do 664 pred n. l., mala štvorcovú základňu 51,75 metra a v celku dosahovala 40 až 50 metrov výšky [s1]. Zoskupujú sa na kráľovských pohrebiskách, ako sú El-Kurru, Núrí, Džebel Barkal a Meroe [s2]. Len v Núrí bolo kedysi najmenej 82 pyramíd, z ktorých stojí 25 [s1]. Merojské pyramídy nesú egyptské motívy a patria medzi ne aj pyramídy kráľovien, napríklad Amanirenas a Amanishaketo [s2], hoci mnohé stratili špicaté vrcholy po tom, čo v 1830. rokoch hľadač pokladov zničil viac než 40 z nich [s2].
+
+## Čo je isté a čo nie
+
+- **Isté:** Sudán vedie nad Egyptom v zachovaných starovekých pyramídach, najmenej 230 ku najviac 140 [s1].
+- **Isté:** sú to menšie, strmšie kušitské hrobky s pohrebmi pod nimi [s1].
+- **Sporné:** presné počty na oboch stranách hranice.
+
+Porovnajte s tým, [[films/pyramids|ako sa stavali egyptské pyramídy]], [[articles/why-stop-building-pyramids|prečo ich Egypt prestal stavať]] a [[articles/who-built-the-pyramids|kto postavil pyramídy v Gíze]].

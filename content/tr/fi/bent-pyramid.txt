@@ -1,0 +1,33 @@
+# bcb3dd55c5
+T Miksi Vinopyramidi on vino, ja pääseekö sinne sisään?
+D Kaltevuus muuttuu puolivälissä, 54 asteesta 43:een, todennäköisesti siksi, että rakentajat muuttivat suunnitelmaa rakennustöiden aikana. Ja kyllä, sisään pääsee: se avattiin jälleen vierailijoille vuonna 2019 79 metriä pitkän tunnelin kautta.
+S **Varmaa:** Dahshurin Vinopyramidi nousee 54 asteen kulmassa ja jatkuu 43 asteessa 47 metrin yläpuolella.
+S **Todennäköistä:** kulmaa pienennettiin rakentamisen aikana, joko epävakauden, muualla tapahtuneen sortuman tai rampin geometrian vuoksi.
+S **Varmaa:** se avattiin turisteille heinäkuussa 2019, ensimmäisen kerran vuoden 1965 jälkeen, 79 metriä pitkän tunnelin kautta.
+S **Tuntematonta:** rakentajien tarkka syy; mikään Sneferun hovin teksti ei selitä muutosta.
+K Dahshurin Vinopyramidi nousee 54 asteen kulmassa ja jatkuu 43 asteessa 47 metrin yläpuolella.
+K kulmaa pienennettiin rakentamisen aikana, joko epävakauden, muualla tapahtuneen sortuman tai rampin geometrian vuoksi.
+K se avattiin turisteille heinäkuussa 2019, ensimmäisen kerran vuoden 1965 jälkeen, 79 metriä pitkän tunnelin kautta.
+U rakentajien tarkka syy; mikään Sneferun hovin teksti ei selitä muutosta.
+===
+Vinopyramidi on vino, koska rakentajat muuttivat kaltevuutta puolivälissä, todennäköisesti vastauksena rakentamisen aikaisiin ongelmiin, ja kyllä, sisään pääsee. Se seisoo Dahshurissa noin 40 kilometriä Kairosta etelään, ja kuningas Sneferu rakennutti sen noin 2600 eaa. kolmesta pyramidistaan toisena [s1].
+
+## Mikä oikeastaan taittuu?
+
+Pyramidi nousee aavikolta 54 asteen kaltevuudessa, mutta 47 metrin yläpuolella yläosa on rakennettu loivemmalla 43 asteen kulmalla, mikä antaa sille näkyvästi taittuneen profiilin [s1]. Se on siirtymämonumentti: askel poispäin porrasmuotoisista pyramideista kohti seurannutta sileää muotoa [s1]. Epätavallista on, että sen alkuperäinen hiottu kalkkikiviverhous on yhä suurelta osin ehjä, toisin kuin Gizan riisutut pyramidit [s1].
+
+## Miksi kulmaa muutettiin?
+
+Useat selitykset kilpailevat. Klassinen selitys sanoo, että jyrkkä kulma alkoi osoittaa epävakauden merkkejä, mikä pakotti loivempaan kaltevuuteen sortuman välttämiseksi, ja että heti sen jälkeen rakennettu Punainen pyramidi käytti 43 astetta jo alustasta [s1]. Vuonna 1974 Kurt Mendelssohn esitti, että muutos oli varotoimi Meidumin pyramidin katastrofaalisen sortuman jälkeen rakentamisen aikana [s1]. Vaurioituneet kivet ja keskeneräiset osat sisällä tukevat huolta vakaudesta, mutta pyramidi ei osoita selvää muodonmuutosta, mikä heikentää sitä tulkintaa [s1]. Eräs tutkimus syyttää rampin geometriaa: liikkumatila rampeille huipulla kävi äärimmäisen ahtaaksi, jopa mahdottomaksi, jyrkemmillä kulmilla [s1]. Yksinkertaisempi ajatus, että Sneferu oli kuolemaisillaan ja rakentajilla oli kiire, kumoutuu sillä, että hän rakensi heti Punaisen pyramidin [s1].
+
+## Pääseekö sinne sisään?
+
+Kyllä. Heinäkuussa 2019 Egypti avasi Vinopyramidin turismille ensimmäisen kerran vuoden 1965 jälkeen [s1][s2]. Vierailijat pääsevät kahteen kammioon kapeaa 79 metrin tunnelia pitkin pohjoisesta sisäänkäynnistä [s1], ja myös vieressä oleva pieni satelliittipyramidi, 18 metriä korkea, avattiin [s1]. Odotettavissa on jyrkkä ja ahdas laskeutuminen, ei avara sali, ja aukiolo kannattaa tarkistaa samana päivänä, koska pääsy voi muuttua.
+
+## Mikä on varmaa ja mikä ei
+
+- **Varmaa:** kaksi kaltevuutta, 54 ja sitten 43 astetta, sekä vuoden 2019 uudelleenavaus [s1][s2].
+- **Todennäköistä:** suunnitelman muutos kesken rakentamisen, ei myöhempi satunnainen vaurio.
+- **Tuntematonta:** mikä ongelma pakotti rakentajat.
+
+Yhdistä Dahshur [[articles/saqqara-guide|Saqqaran oppaaseemme]], vertaa [[articles/pyramid-casing-stones|Gizan valkoista verhousta]] ja katso [[films/pyramids|miten pyramidit rakennettiin]].

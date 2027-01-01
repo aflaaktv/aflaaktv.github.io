@@ -1,0 +1,33 @@
+# 4287d8ff15
+T Pourquoi les Égyptiens ont-ils cessé de bâtir des pyramides ?
+D Aucune raison unique n'est prouvée. Les pyramides royales s'arrêtent avec Ahmosé Ier à Abydos, puis les rois ont caché leurs tombes dans la Vallée des Rois ; la sécurité, le secret, la géographie et la religion y ont probablement tous joué un rôle.
+S **Certain :** Ahmosé Ier, qui a régné de 1550 à 1525 av. J.-C., a bâti à Abydos la dernière pyramide royale connue d'Égypte.
+S **Certain :** les rois ont ensuite été enterrés dans la Vallée des Rois près de Thèbes, l'actuelle Louxor.
+S **Probable :** la sécurité comptait, car les pyramides étaient inévitablement pillées, selon Peter Der Manuelian.
+S **Inconnu :** le poids exact de chaque raison ; on ne sait pas entièrement pourquoi ils se sont arrêtés.
+K Ahmosé Ier, qui a régné de 1550 à 1525 av. J.-C., a bâti à Abydos la dernière pyramide royale connue d'Égypte.
+K les rois ont ensuite été enterrés dans la Vallée des Rois près de Thèbes, l'actuelle Louxor.
+K la sécurité comptait, car les pyramides étaient inévitablement pillées, selon Peter Der Manuelian.
+U le poids exact de chaque raison ; on ne sait pas entièrement pourquoi ils se sont arrêtés.
+===
+Aucune raison unique n'est prouvée, et les égyptologues le disent ouvertement. Ce qui est clair, c'est la suite : les pyramides royales vont de la pyramide à degrés de Djéser à Saqqarah jusqu'à Ahmosé Ier, qui a régné de 1550 à 1525 av. J.-C. et a bâti à Abydos la dernière pyramide royale connue d'Égypte [s1]. Après lui, les rois ont été enterrés dans la Vallée des Rois près de Thèbes, l'actuelle Louxor [s1]. Quatre explications sont avancées, et elles s'emboîtent plutôt qu'elles ne se concurrencent.
+
+## La sécurité : une pyramide annonce son trésor
+
+Peter Der Manuelian, de Harvard, soutient que, les pyramides étant inévitablement pillées, cacher les sépultures royales dans une vallée lointaine, taillées dans la roche et sans doute gardées, a sûrement joué un rôle [s1]. Aidan Dodson, de Bristol, ajoute qu'avant même de renoncer aux pyramides, les rois avaient cessé de placer la chambre funéraire sous l'une d'elles : celle d'Ahmosé se trouvait à plus d'un demi-kilomètre derrière sa pyramide, plus loin dans le désert [s1]. Le secret était déjà la direction prise.
+
+## Le secret : les mots du bâtisseur lui-même
+
+Ineni, qui a surveillé la tombe de Thoutmosis Ier dans la vallée, a écrit qu'il avait creusé seul la tombe du roi dans la falaise, sans que personne voie ni entende. Ann Macy Roth, de l'université de New York, dit que cela suggère de toute évidence que le secret était une considération majeure [s1]. La plus ancienne tombe royale confirmée de la vallée est celle de Thoutmosis Ier, de son règne de 1504 à 1492 av. J.-C. [s1].
+
+## Géographie et religion
+
+La vallée a un sommet, el-Qourn, qui ressemble à une pyramide ; aussi, comme le formule Miroslav Bárta, de l'université Charles, les tombes royales y étaient en quelque sorte placées sous une pyramide [s1]. Thèbes est aussi devenue la capitale au Nouvel Empire, et Dodson note que son sol était bien trop resserré et inégal pour de nouvelles pyramides [s1]. Bárta ajoute un tournant religieux : le voyage nocturne du roi à travers l'au-delà est devenu extrêmement populaire et exigeait des tombes élaborées, taillées dans le roc sous terre [s1].
+
+## Ce qui est certain et ce qui ne l'est pas
+
+- **Certain :** la dernière pyramide royale est celle d'Ahmosé à Abydos, et la vallée a suivi [s1].
+- **Probable :** pillage, secret, terrain thébain exigu et nouvelles croyances se sont combinés.
+- **Inconnu :** quelle raison a le plus pesé.
+
+Les particuliers, eux, ont continué à bâtir de petites pyramides, et la Nubie a repris la forme pendant des siècles [s1]. Visitez les tombes qui ont suivi avec notre [[articles/valley-of-the-kings|guide de la Vallée des Rois]], comparez [[articles/who-built-the-pyramids|qui a bâti les pyramides]], et regardez [[films/pyramids|comment elles ont été bâties]].

@@ -1,0 +1,33 @@
+# 4287d8ff15
+T Hvorfor holdt egypterne op med at bygge pyramider?
+D Ingen enkelt årsag er bevist. De kongelige pyramider slutter med Ahmose I i Abydos, og derefter skjulte kongerne deres grave i Kongernes Dal; sikkerhed, hemmeligholdelse, geografi og religion spillede sandsynligvis alle ind.
+S **Sikkert:** Ahmose I, der regerede 1550 til 1525 f.Kr., byggede den sidste kendte kongelige pyramide i Egypten, i Abydos.
+S **Sikkert:** kongerne blev derefter begravet i Kongernes Dal nær Theben, det nuværende Luxor.
+S **Sandsynligt:** sikkerhed betød noget, fordi pyramider uundgåeligt blev plyndret, siger Peter Der Manuelian.
+S **Ukendt:** hvor meget hver årsag vejede; det er ikke helt klart, hvorfor de stoppede.
+K Ahmose I, der regerede 1550 til 1525 f.Kr., byggede den sidste kendte kongelige pyramide i Egypten, i Abydos.
+K kongerne blev derefter begravet i Kongernes Dal nær Theben, det nuværende Luxor.
+K sikkerhed betød noget, fordi pyramider uundgåeligt blev plyndret, siger Peter Der Manuelian.
+U hvor meget hver årsag vejede; det er ikke helt klart, hvorfor de stoppede.
+===
+Ingen enkelt årsag er bevist, og egyptologer siger det åbent. Det, der er klart, er rækkefølgen: de kongelige pyramider går fra Djosers trappepyramide i Saqqara til Ahmose I, som regerede fra 1550 til 1525 f.Kr. og byggede den sidste kendte kongelige pyramide i Egypten, i Abydos [s1]. Efter ham blev kongerne i stedet begravet i Kongernes Dal nær Theben, det nuværende Luxor [s1]. Der findes fire forklaringer, og de passer sammen snarere end at konkurrere.
+
+## Sikkerhed: en pyramide reklamerer for sin skat
+
+Peter Der Manuelian fra Harvard argumenterer for, at eftersom pyramider uundgåeligt blev plyndret, spillede det helt sikkert en rolle at skjule kongelige begravelser i en fjern dal, hugget ind i klippen og formodentlig bevogtet [s1]. Aidan Dodson fra Bristol tilføjer, at kongerne allerede før de opgav pyramiderne var holdt op med at lægge gravkammeret under en: Ahmoses kammer lå over en halv kilometer bag hans pyramide, dybere inde i ørkenen [s1]. Hemmeligholdelse var allerede retningen.
+
+## Hemmeligholdelse: bygherrens egne ord
+
+Ineni, som havde tilsyn med Thutmose I's grav i dalen, skrev, at han udgravede kongens klippegrav alene, uden at nogen så det, uden at nogen hørte det. Ann Macy Roth fra New York University siger, at det tydeligt peger på, at hemmeligholdelse var et væsentligt hensyn [s1]. Den tidligste bekræftede kongelige grav i dalen er Thutmose I's, fra hans regeringstid 1504 til 1492 f.Kr. [s1].
+
+## Geografi og religion
+
+Dalen har en top, el-Qurn, der ligner en pyramide, så som Miroslav Bárta fra Karlsuniversitetet formulerer det, lå de kongelige grave der på en måde under en pyramide [s1]. Theben blev også hovedstad i Det Nye Rige, og Dodson bemærker, at dens grund var alt for indskrænket og ujævn til nye pyramider [s1]. Bárta tilføjer et religiøst skift: kongens natlige rejse gennem underverdenen blev yderst populær og krævede raffinerede grave hugget i grundfjeldet under jorden [s1].
+
+## Hvad der er sikkert, og hvad der ikke er
+
+- **Sikkert:** den sidste kongelige pyramide er Ahmoses i Abydos, og dalen fulgte [s1].
+- **Sandsynligt:** plyndring, hemmeligholdelse, trang thebansk grund og nye forestillinger i forening.
+- **Ukendt:** hvilken årsag der vejede mest.
+
+Private byggede i mellemtiden stadig små pyramider, og Nubien tog formen op i århundreder [s1]. Besøg efterfølgergravene med vores [[articles/valley-of-the-kings|guide til Kongernes Dal]], sammenlign [[articles/who-built-the-pyramids|hvem der byggede pyramiderne]], og se [[films/pyramids|hvordan de blev bygget]].

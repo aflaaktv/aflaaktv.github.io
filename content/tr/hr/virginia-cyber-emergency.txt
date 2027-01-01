@@ -1,0 +1,20 @@
+# ebb761fb74
+T Virginia proglasila kibernetično izvanredno stanje i pozvala Nacionalnu gardu
+D Guvernerka Abigail Spanberger potpisala je 31. prosinca Izvršnu naredbu 27, kojom je zbog eskalirajućih kibernetičkih napada na državna tijela proglasila izvanredno stanje i navela umjetnu inteligenciju kao ono što napade čini bržima i većima. Virginia je peta savezna država koja je ovaj mjesec napravila takav korak.
+K Izvršna naredba 27 potpisana je 31. prosinca 2026. i proglašava izvanredno stanje
+K Aktivira virginijski tim za potporu u izvanrednim situacijama, dopušta hitne nabave i aktivira pripadnike Nacionalne garde
+K Ured guvernerke navodi rast poziva za odgovor na incidente od 3000 posto od 1. prosinca
+U Tko stoji iza napada i koji su podaci ukradeni
+U Hoće li i druge države donijeti slične izjave
+===
+Guvernerka Abigail Spanberger potpisala je 31. prosinca Izvršnu naredbu 27 i proglasila izvanredno stanje kao odgovor na eskalirajuće kibernetičke prijetnje i napade koji pogađaju tijela diljem Virginije. Njezin ured prijetnju opisuje kao ubrzanu i sustavnu, u Virginiji, diljem zemlje i u svijetu [gov].
+
+Naredba aktivira virginijski tim za potporu u izvanrednim situacijama, dopušta hitne nabave i mjere odgovora te aktivira pripadnike Virginijske nacionalne garde za potporu kibernetičkim operacijama. Državnoj i lokalnoj vlasti također nalaže da mobiliziraju sredstva za pripremu za napade, odgovor na njih i oporavak [gov].
+
+Obrazloženje u izjavi otvoreno govori o umjetnoj inteligenciji. Ured guvernerke navodi da razvoj umjetne inteligencije bitno povećava brzinu, opseg i optimizaciju napada te da su svjetski pružatelji odgovora na incidente od 1. prosinca 2026. zabilježili rast poziva od 3000 posto. Spanberger je rekla da izjava Virginiji omogućuje brzo raspoređivanje sredstava i jačanje obrane „protiv zlonamjernih aktera i agenata umjetne inteligencije koji rade na tome da poremete osnovne usluge“ [gov] [nbc].
+
+Prema NBC Newsu, Virginia je peta država ovog mjeseca koja je proglasila izvanredno stanje izravno kao odgovor na kibernetičke napade ili prijetnje povezane s umjetnom inteligencijom: Maryland 11. prosinca zbog napada uz pomoć umjetne inteligencije, među ostalim na sustav osiguranja za slučaj nezaposlenosti, Missouri četiri dana poslije, Kansas 21. prosinca nakon što je napad poremetio njegov sustav za nezaposlenost, i Wyoming [nbc].
+
+Ono što izjava ne kaže jest tko stoji iza napada i što je ukradeno. Ne imenuje nijednog napadača, ne navodi broj izgubljenih podataka i ne opisuje pojedinačne incidente, samo ih naziva nizom nedavnih napada na državna tijela i osnovne usluge [gov]. Njezin je praktični učinak nabava, koordinacija i mobilizacija, a ne kaznena istraga [gov] [nbc].
+
+Za svakoga tko prati umjetnu inteligenciju i sigurnost, važan je upravo okvir: američka država napade uz pomoć umjetne inteligencije tretira kao razlog za civilno izvanredno stanje, s hitnim nabavama i gardom kao polugama, a ne samo kao stvar policije [gov] [nbc].

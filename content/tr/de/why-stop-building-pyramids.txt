@@ -1,0 +1,33 @@
+# 4287d8ff15
+T Warum hörten die Ägypter auf, Pyramiden zu bauen?
+D Kein einzelner Grund ist bewiesen. Die königlichen Pyramiden enden mit Ahmose I. in Abydos, danach versteckten die Könige ihre Gräber im Tal der Könige; Sicherheit, Geheimhaltung, Geografie und Religion spielten wohl alle eine Rolle.
+S **Sicher:** Ahmose I., der von 1550 bis 1525 v. Chr. regierte, baute in Abydos die letzte bekannte königliche Pyramide Ägyptens.
+S **Sicher:** Danach wurden die Könige im Tal der Könige bei Theben, dem heutigen Luxor, bestattet.
+S **Wahrscheinlich:** Sicherheit zählte, weil Pyramiden unweigerlich geplündert wurden, sagt Peter Der Manuelian.
+S **Unbekannt:** das genaue Gewicht der einzelnen Gründe; ganz klar ist nicht, warum sie aufhörten.
+K Ahmose I., der von 1550 bis 1525 v. Chr. regierte, baute in Abydos die letzte bekannte königliche Pyramide Ägyptens.
+K Danach wurden die Könige im Tal der Könige bei Theben, dem heutigen Luxor, bestattet.
+K Sicherheit zählte, weil Pyramiden unweigerlich geplündert wurden, sagt Peter Der Manuelian.
+U das genaue Gewicht der einzelnen Gründe; ganz klar ist nicht, warum sie aufhörten.
+===
+Kein einzelner Grund ist bewiesen, und die Ägyptologen sagen das offen. Klar ist die Abfolge: Die königlichen Pyramiden reichen von Djosers Stufenpyramide in Sakkara bis zu Ahmose I., der von 1550 bis 1525 v. Chr. regierte und in Abydos die letzte bekannte königliche Pyramide Ägyptens baute [s1]. Nach ihm wurden die Könige stattdessen im Tal der Könige bei Theben, dem heutigen Luxor, bestattet [s1]. Vier Erklärungen werden angeboten, und sie greifen ineinander statt zu konkurrieren.
+
+## Sicherheit: eine Pyramide zeigt ihren Schatz an
+
+Peter Der Manuelian von Harvard argumentiert, dass, da Pyramiden unweigerlich geplündert wurden, das Verstecken königlicher Bestattungen in einem fernen Tal, in den Fels gehauen und vermutlich bewacht, gewiss eine Rolle spielte [s1]. Aidan Dodson aus Bristol ergänzt, dass die Könige schon vor dem Ende der Pyramiden aufgehört hatten, die Grabkammer unter eine zu legen: Ahmoses Kammer lag über einen halben Kilometer hinter seiner Pyramide, tiefer in der Wüste [s1]. Geheimhaltung war bereits die Richtung.
+
+## Geheimhaltung: die Worte des Baumeisters selbst
+
+Ineni, der das Grab Thutmosis' I. im Tal beaufsichtigte, schrieb, er habe das Felsengrab des Königs allein ausgehauen, niemand sah, niemand hörte. Ann Macy Roth von der New York University sagt, das lege offensichtlich nahe, dass Geheimhaltung ein wichtiger Gesichtspunkt war [s1]. Das früheste bestätigte Königsgrab im Tal ist das Thutmosis' I. aus seiner Regierungszeit von 1504 bis 1492 v. Chr. [s1].
+
+## Geografie und Religion
+
+Das Tal hat einen Gipfel, el-Qurn, der wie eine Pyramide aussieht; wie Miroslav Bárta von der Karlsuniversität es formuliert, lagen die Königsgräber dort gewissermaßen unter einer Pyramide [s1]. Theben wurde im Neuen Reich zudem die Hauptstadt, und Dodson merkt an, sein Boden sei viel zu eng und uneben für neue Pyramiden gewesen [s1]. Bárta fügt einen religiösen Wandel hinzu: Die nächtliche Reise des Königs durch die Unterwelt wurde äußerst beliebt und verlangte aufwendige, in den Fels gehauene Gräber unter der Erde [s1].
+
+## Was sicher ist und was nicht
+
+- **Sicher:** Die letzte königliche Pyramide ist die des Ahmose in Abydos, danach kam das Tal [s1].
+- **Wahrscheinlich:** Plünderung, Geheimhaltung, der enge Boden Thebens und neue Glaubensvorstellungen wirkten zusammen.
+- **Unbekannt:** welcher Grund am meisten wog.
+
+Private Leute bauten unterdessen weiter kleine Pyramiden, und Nubien übernahm die Form für Jahrhunderte [s1]. Besuchen Sie die Nachfolgegräber mit unserem [[articles/valley-of-the-kings|Reiseführer zum Tal der Könige]], vergleichen Sie [[articles/who-built-the-pyramids|wer die Pyramiden baute]], und sehen Sie [[films/pyramids|wie sie gebaut wurden]].

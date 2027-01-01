@@ -1,0 +1,33 @@
+# bcb3dd55c5
+T Pourquoi la pyramide rhomboïdale est-elle brisée, et peut-on entrer ?
+D Sa pente change à mi-hauteur, de 54 degrés à 43, très probablement parce que les bâtisseurs ont modifié le plan en cours de chantier. Et oui, on peut entrer : elle a rouvert aux visiteurs en 2019 par un tunnel de 79 mètres.
+S **Certain :** la pyramide rhomboïdale de Dahchour monte à 54 degrés, puis continue à 43 degrés au-dessus de 47 mètres.
+S **Probable :** l'angle a été réduit pendant la construction, que ce soit pour une instabilité, un effondrement ailleurs ou la géométrie des rampes.
+S **Certain :** elle a ouvert aux touristes en juillet 2019, pour la première fois depuis 1965, par un tunnel de 79 mètres.
+S **Inconnu :** la raison exacte des bâtisseurs ; aucun texte de la cour de Snéfrou n'explique le changement.
+K la pyramide rhomboïdale de Dahchour monte à 54 degrés, puis continue à 43 degrés au-dessus de 47 mètres.
+K l'angle a été réduit pendant la construction, que ce soit pour une instabilité, un effondrement ailleurs ou la géométrie des rampes.
+K elle a ouvert aux touristes en juillet 2019, pour la première fois depuis 1965, par un tunnel de 79 mètres.
+U la raison exacte des bâtisseurs ; aucun texte de la cour de Snéfrou n'explique le changement.
+===
+La pyramide rhomboïdale est brisée parce que ses bâtisseurs ont changé la pente à mi-hauteur, très probablement en réponse à des problèmes pendant le chantier, et oui, on peut entrer. Elle se dresse à Dahchour, à environ 40 kilomètres au sud du Caire, et a été bâtie pour le roi Snéfrou vers 2600 av. J.-C. comme la deuxième de ses trois pyramides [s1].
+
+## Qu'est-ce qui se brise, exactement ?
+
+La pyramide s'élève du désert avec une inclinaison de 54 degrés, mais au-dessus de 47 mètres la partie haute est bâtie à l'angle plus doux de 43 degrés, ce qui lui donne son profil visiblement brisé [s1]. C'est un monument de transition : un pas des pyramides à degrés vers la forme à faces lisses qui a suivi [s1]. Fait rare, son parement d'origine en calcaire poli reste en grande partie intact, contrairement aux pyramides de Gizeh dépouillées du leur [s1].
+
+## Pourquoi changer l'angle ?
+
+Plusieurs explications se concurrencent. La classique dit que l'angle raide a commencé à montrer des signes d'instabilité, imposant une pente plus douce pour éviter l'effondrement, et que la pyramide Rouge, bâtie juste après, a utilisé 43 degrés dès sa base [s1]. En 1974, Kurt Mendelssohn a avancé que le changement était une précaution après l'effondrement catastrophique de la pyramide de Meïdoum pendant sa construction [s1]. Des pierres abîmées et des parties inachevées à l'intérieur appuient l'inquiétude sur la stabilité, mais la pyramide ne montre aucune déformation nette, ce qui affaiblit cette lecture [s1]. Une autre étude accuse la géométrie des rampes : l'espace de manœuvre pour les rampes au sommet devenait extrêmement réduit, voire impossible, avec des angles plus raides [s1]. Une idée plus simple, celle de bâtisseurs pressés parce que Snéfrou se mourait, se heurte au fait qu'il a bâti la pyramide Rouge juste après [s1].
+
+## Peut-on entrer ?
+
+Oui. En juillet 2019, l'Égypte a ouvert la pyramide rhomboïdale au tourisme pour la première fois depuis 1965 [s1][s2]. Les visiteurs atteignent deux chambres par un étroit tunnel de 79 mètres depuis l'entrée nord [s1], et la petite pyramide satellite voisine, haute de 18 mètres, a ouvert aussi [s1]. Attendez-vous à une descente raide et resserrée plutôt qu'à une salle vaste, et vérifiez l'ouverture le jour même, car l'accès peut changer.
+
+## Ce qui est certain et ce qui ne l'est pas
+
+- **Certain :** les deux pentes, 54 puis 43 degrés, et la réouverture de 2019 [s1][s2].
+- **Probable :** un changement de plan en cours de chantier, non un dommage postérieur.
+- **Inconnu :** quel problème a forcé la main des bâtisseurs.
+
+Combinez Dahchour avec notre [[articles/saqqara-guide|guide de Saqqarah]], comparez le [[articles/pyramid-casing-stones|parement blanc de Gizeh]] et regardez [[films/pyramids|comment les pyramides ont été bâties]].
