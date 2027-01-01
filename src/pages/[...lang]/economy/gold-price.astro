@@ -1,0 +1,58 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Photo from '../../../components/Photo.astro';
+import Credit from '../../../components/Credit.astro';
+import CurrencyBar from '../../../components/CurrencyBar.astro';
+import CurrencyNote from '../../../components/CurrencyNote.astro';
+import Pieces from '../../../components/Pieces.astro';
+import Views from '../../../components/Views.astro';
+import { economy, economyLangs, TABLE } from '../../../data/economy.js';
+import { sections, pieces } from '../../../data/paths.js';
+import gold from '../../../data/gold.json';
+import rates from '../../../data/rates.json';
+import { KARATS, current, before, change, gram, money, plain, rateOf, series, chart, day } from '../../../lib/gold.js';
+import { fresh, localeOf } from '../../../lib/currency.js';
+import { langPaths, abs } from '../../../lib/content.js';
+import { href, site } from '../../../data/langs.js';
+import { credit, caption } from '../../../data/pictures.js';
+import { art as artWords } from '../../../data/art.js';
+import { ui } from '../../../data/ui.js';
+import '../../../styles/gold.css';
+// The gold price of the day. The page is built with the last price read, so it is never empty, and src/scripts/gold.js
+// asks the price service for a newer one when a reader opens it.
+export const getStaticPaths = () => langPaths(economyLangs);
+const { lang } = Astro.props, w = economy[lang], u = ui[lang], path = 'economy/gold-price/', pic = 'psusennes', url = abs(lang, path);
+const home = sections.find((s) => s.slug === 'economy'), texts = pieces(lang, home, ['articles']).slice(0, 8);
+const now = current(gold), prev = before(gold.days, now.at), moved = now.bank ? null : change(lang, w, now.usd, prev);
+const K = (k) => w.karat.replace('{k}', k), live = fresh(rates) ? rates.rates : null, rows = series(gold.nbp), from = (n) => rows.filter(([d]) => Date.parse(rows.at(-1)[0]) - Date.parse(d) <= n * 864e5);
+const names = new Intl.DisplayNames([localeOf(lang)], { type: 'currency' }), list = TABLE.filter((c) => c === 'USD' || rateOf(live, c));
+const COLS = [24, 22, 18, 14]; // the columns of the table: more would not fit a phone
+const big = (v) => (lang === 'ar' ? plain(lang, v) : money(lang, v, 'USD'));
+const clock = now.bank ? day(lang, now.at) : `${new Intl.DateTimeFormat(localeOf(lang), { dateStyle: 'long', timeStyle: 'short', timeZone: 'UTC' }).format(new Date(now.at))} ${w.utc}`;
+const length = (Date.parse(rows.at(-1)[0]) - Date.parse(rows[0][0])) / 864e5, spans = Object.keys(w.periods).map(Number).filter((n, i, l) => i === 0 || length > l[i - 1] * 1.5); // a period is offered once the days fill it
+const words = Object.fromEntries(['up', 'down', 'same', 'read', 'saved', 'top', 'low', 'end', 'chartSay'].map((k) => [k, w[k]]));
+const data = JSON.stringify({ lang, now, prev, days: gold.days, rows, w: words }).replace(/</g, '\\u003c');
+const ld = [{ '@type': 'WebPage', name: w.goldTitle, description: w.goldDek, url, inLanguage: lang, dateModified: now.at, publisher: { '@id': site + '/#org' } }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [home.name(lang), home.to], [w.gold, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) }];
+---
+<Base lang={lang} path={path} title={w.goldTitle} desc={w.goldDek} alts={economyLangs} ld={ld} modified={now.at} image={`${site}/photo/og-${pic}.jpg`}>
+  <header class="hero slim" style={`--c:${credit(pic).c}`}><div class="cam"><Photo name={pic} alt="" eager /></div><div class="say"><h1>{w.gold}</h1><p class="dek">{w.goldDek}</p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, home.to)}>{home.name(lang)}</a><Views lang={lang} page="economy/gold-price" /></span></p></div></header>
+  <section class="band goldtop" aria-label={w.gold}>
+    <div class="goldbar"><CurrencyBar lang={lang} /><p class="moved" data-way={moved?.way} hidden={!moved}>{moved?.text}</p></div>
+    <p class="ounce">{w.ounce} <b data-gold="oz">{money(lang, now.usd, 'USD', true)}</b></p>
+    <h2 class="gramhead">{w.perGram}</h2>
+    <dl class="facts karats">{KARATS.map(([k, f]) => <div><dt>{K(k)}</dt><dd><span data-gold={k} data-big>{big(gram(now.usd, k))}</span>{lang === 'ar' && <small data-unit>{names.of('USD')}</small>}<small>{w.fine.replace('{f}', f)}</small></dd></div>)}</dl>
+    <p class="note when" data-when>{w[now.bank ? 'bank' : 'read'].replace('{t}', clock)}</p>
+    <p class="note">{w.source}: {now.bank ? <a href="https://nbp.pl/en/">nbp.pl</a> : <a href="https://gold-api.com/" rel="noopener">gold-api.com</a>}. {w.closed}</p>
+    <p class="goldnote">{w.world}</p>
+  </section>
+  <section class="band goldcalc"><div class="calc" data-goldcalc><h2>{w.calc}</h2><p class="note">{w.calcSub}</p>
+    <div class="people"><label>{w.weight} <input type="number" name="weight" min="0" max="100000" step="any" value="10" inputmode="decimal" /></label><label>{w.kind} <select name="karat">{KARATS.map(([k]) => <option value={k} selected={k === 18}>{k}</option>)}</select></label><label><span>{w.work} <small data-code>USD</small></span> <input type="number" name="work" min="0" max="1000000" step="any" value="0" inputmode="decimal" /></label></div>
+    <p class="sumline"><span>{w.metal}</span> <output data-sum="metal">{money(lang, gram(now.usd, 18) * 10, 'USD')}</output></p><p class="sumline"><span>{w.making}</span> <output data-sum="work">{money(lang, 0, 'USD')}</output></p>
+    <p class="calc-total-line">{w.total}: <output data-sum="total">{money(lang, gram(now.usd, 18) * 10, 'USD')}</output></p><p class="note">{w.none}</p></div></section>
+  <section class="band goldchart"><div class="headrow"><h2>{w.chart}</h2>{spans.length > 1 && <div class="pickspan" role="group" aria-label={w.chart}>{spans.map((n) => <button type="button" data-span={n} aria-pressed={n === 92 ? 'true' : 'false'}>{w.periods[n]}</button>)}</div>}</div><p class="note">{w.chartSub}</p>
+    <div data-chart set:html={chart(from(92), lang, w)} /><p class="note">{w.chartSource.replace('{d}', day(lang, rows.at(-1)[0]))}</p></section>
+  {list.length > 1 && <section class="band goldtable"><h2>{w.table}</h2><p class="note">{w.tableSub}</p><div class="tbl"><table><thead><tr><th>{w.currency}</th>{COLS.map((k) => <th>{K(k)}</th>)}</tr></thead><tbody>{list.map((c) => <tr><th scope="row">{names.of(c)}</th>{COLS.map((k) => <td data-gold={k} data-cur={c}>{plain(lang, gram(now.usd, k) * rateOf(live, c))}</td>)}</tr>)}</tbody></table></div><CurrencyNote /></section>}
+  <section class="band"><h2>{w.texts}</h2><Pieces list={texts} lang={lang} /><p class="advice">{w.advice}</p><p class="note">{w.asks}</p><p class="note">{artWords(lang).pic}: {caption(pic, lang).replace(/\.$/, '')}. <Credit name={pic} lang={lang} link /></p></section>
+  <script type="application/json" id="gold-data" set:html={data} />
+  <script>import '../../../scripts/gold.js';</script>
+</Base>

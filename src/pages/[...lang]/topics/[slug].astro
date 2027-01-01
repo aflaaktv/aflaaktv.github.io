@@ -4,6 +4,7 @@ import Card from '../../../components/Card.astro';
 import Pieces from '../../../components/Pieces.astro';
 import Photo from '../../../components/Photo.astro';
 import Doors from '../../../components/Doors.astro';
+import GoldDoor from '../../../components/GoldDoor.astro';
 import { ui, num } from '../../../data/ui.js';
 import { paths, pieces, fresh } from '../../../data/paths.js';
 import { atlas, used, count } from '../../../data/atlas.js';
@@ -21,6 +22,7 @@ const ld = [{ '@type': 'CollectionPage', name, url: abs(lang, path), inLanguage:
   <header class="hero slim" style={`--c:${credit(p.pic).c}`}><div class="cam"><Photo name={p.pic} alt="" eager /></div><div class="say"><h1>{name}</h1>{p.also && <p class="acts" style="margin-top:22px"><a class="btn" href={href(lang, `${p.also}/`)}>{u[p.also]}</a></p>}</div></header>
   <section class="band atlas" style="padding-top:34px">
     <nav class="subjects" aria-label={A.subject}>{p.cats.filter((c) => used.includes(c)).map((c) => <a href={href(lang, `encyclopedia/${c}/`)}>{A.cats[c]} <small>{num(lang, count(c))}</small></a>)}{paths.filter((x) => x.within === slug).map((x) => <a href={href(lang, x.to)}>{x.name(lang)}</a>)}</nav>
+    {slug === 'economy' && <GoldDoor lang={lang} />}
     <div class="secpieces"><Pieces list={top} lang={lang} shape="stories" />{more.length > 0 && <Pieces list={more} lang={lang} />}</div>
   </section>
   {p.films.length > 0 && <section class="band" style="padding-top:10px"><h2>{u.films}</h2><div class="wall films">{p.films.map((v, i) => <Card v={v} lang={lang} sizes={p.films.length === 1 ? '100vw' : i < 2 ? '(max-width:860px) 100vw, 56vw' : '(max-width:860px) 100vw, 33vw'} />)}</div></section>}

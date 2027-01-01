@@ -1195,9 +1195,9 @@
   "cap": [
    "The original printout of the Wow! signal, with Jerry Ehman's handwritten note.",
    "الورقة الأصلية لإشارة «واو» وعليها ملاحظة جيري إيمان بخط يده."
- ]
+  ]
  },
-    "serverhall": {
+ "serverhall": {
   "w": 2048,
   "h": 1360,
   "x": 50,
@@ -1286,5 +1286,37 @@
    "A blackboard of mathematical formulas. The repository states its claims in Lean, not in prose.",
    "سبورة مليئة بالصيغ الرياضية. يعرض المستودع ادعاءاته بلغة Lean لا بالنثر."
   ]
+ },
+ "goldbars": {
+  "w": 1790,
+  "h": 1343,
+  "x": 55,
+  "y": 55,
+  "c": "#a98628",
+  "by": "istara, edited by Mielon",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Gold-295938.jpg",
+  "cap": [
+   "Small cast gold bars with the stamp of The Perth Mint, Australia",
+   "سبائك ذهب صغيرة مسبوكة عليها ختم دار سك بيرث في أستراليا"
+  ],
+  "tall": 1116
+ },
+ "goldrings": {
+  "w": 1790,
+  "h": 1343,
+  "x": 48,
+  "y": 45,
+  "c": "#9c6a2b",
+  "by": "Rgaudin",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Two_golden_wedding_rings.jpg",
+  "cap": [
+   "Two wedding rings made from 6 grams of gold from Mali",
+   "خاتما زواج صُنعا من 6 جرامات من ذهب مالي"
+  ],
+  "tall": 1116
  }
 }

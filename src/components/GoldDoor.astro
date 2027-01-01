@@ -1,0 +1,10 @@
+---
+// The gold price of the day, as the door to its page (economy/gold-price/). Languages without the page open the English one.
+import { economy } from '../data/economy.js';
+import gold from '../data/gold.json';
+import { current, gram, money, day } from '../lib/gold.js';
+import { href } from '../data/langs.js';
+import '../styles/gold.css';
+const own = economy[Astro.props.lang] ? Astro.props.lang : 'en', w = economy[own], now = current(gold);
+---
+<a class="golddoor" href={href(own, 'economy/gold-price/')} lang={own} hreflang={own} dir={own === 'ar' ? 'rtl' : 'ltr'}><span>{w.gold}</span><strong>{money(own, gram(now.usd), 'USD')}</strong><small>{w.card} · {day(own, now.at)}</small><b>{w.open}</b></a>

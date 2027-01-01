@@ -12,6 +12,8 @@ import { posts, thin as short } from '../community/pages.js';
 import { support } from '../data/support.js';
 import { community } from '../community/config.js';
 import { clubs } from '../community/words.js';
+import { economyLangs } from '../data/economy.js';
+import gold from '../data/gold.json';
 const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export async function sitemapEntries() {
   const all = langs.map((l) => l.code), out = [];
@@ -25,6 +27,7 @@ export async function sitemapEntries() {
   for (const n of news) add(`news/${n.slug}/`, tongues(n), n.updated ?? n.date);
   if (articles.length) add('articles/', articleLangs, articles[0].date);
   for (const n of articles) add(`articles/${n.slug}/`, tongues(n), n.updated ?? n.date);
+  add('economy/gold-price/', economyLangs, gold.spot.at.slice(0, 10));
   for (const m of newsMonths) add(`news/archive/${m}/`, newsLangs);
   return out;
 }
