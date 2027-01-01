@@ -73,3 +73,6 @@ philaepylon|La grande porte du temple d’Isis à Philae, Assouan
 nefertari|Le temple de Néfertari à Abou Simbel
 redpyramid|La Pyramide rouge de Dahchour dans la lumière du soir
 komshoqafa|Anubis veille sur une momie, relief des catacombes de Kôm el-Chouqafa, Alexandrie
+dimorphosdart|Dimorphos vu par la sonde DART de la NASA en 2022, avant l'impact. Ce n'est pas la nouvelle image de Hera.
+vikingbeads|Perles et pierres vikings du IXe siècle dans un musée. Ce ne sont pas les perles d'Uthaug.
+mycenaeankrater|Un cratère en cloche mycénien de Midéa, 1250-1200 av. J.-C., au musée archéologique de Nauplie. Il ne vient pas d'Iklaina.

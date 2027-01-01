@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera vidí dva skalnaté asteroidy osvětlené zespodu
+D Nový snímek sondy Hera, pořízený ze vzdálenosti 24,9 kilometru, ukazuje ke kameře obrácený kráter, který sonda DART NASA zanechala na Dimorfosu.
+K Snímek byl pořízen 16. prosince 2026 ze vzdálenosti 24,9 kilometru
+K Didymos měří 730 metrů a Dimorfos 151 metrů
+K Kráter po dopadu DART je obrácen ke kameře a zploštil jednu stranu Dimorfosu
+U Co je doutníkovitý objekt v kráteru
+U Co CubeSaty najdou pod povrchem
+===
+Mise Hera Evropské kosmické agentury zveřejnila snímek asteroidů Didymos a Dimorfos osvětlených Sluncem zespodu, takže každý hrbol a vráska vrhá šikmý stín. Jednobarevný snímek z kamery sondy Hera pro snímání asteroidů byl pořízen ráno 16. prosince 2026 ze vzdálenosti 24,9 kilometru a agentura jej zveřejnila 31. prosince [esa].
+
+Výzkumníci se domnívají, že obě tělesa jsou hromady suti: volné soubory balvanů, kamenů a prachu spojené slabou gravitací a soudržností. Patrick Michel, hlavní řešitel mise Hera, poznamenává, že nejhladší oblast většího asteroidu Didymos o průměru 730 metrů se zdá být jeho rovníkovým hřebenem, nad nímž jsou patrné proudy materiálu, možná z odstředivého pohybu během jeho rychlé rotace jednou za 2,2 hodiny [esa].
+
+Menší asteroid Dimorfos o průměru 151 metrů vrhá na Didymos dobře vymezený stín. Ke kameře je obrácen obrovský kráter zanechaný záměrným dopadem sondy DART NASA v roce 2022, který zploštil jednu stranu Dimorfosu po celé jeho šířce. Uprostřed kráteru vyčnívá záhadný objekt ve tvaru doutníku natolik, že vrhá výrazný stín [esa].
+
+Snímek rozlišuje o něco více než 2 metry na pixel. Hera je ve fázi podrobné charakterizace a letí 13 až 25 kilometrů od asteroidů po řadě hyperbolických oblouků rychlostí asi 12 centimetrů za sekundu, protože jejich gravitace je příliš slabá pro tradiční oběžnou dráhu [esa].
+
+Ve druhé polovině ledna 2027 se Hera vzdálí a vypustí své dva CubeSaty velikosti krabice od bot. V Itálii vyrobený Juventas provede první radarový průzkum podpovrchu asteroidu a poté přistane, aby změřil gravitaci; v Lucembursku vyrobený Milani bude spektrálně snímat povrch a měřit okolní prach. Do příštího června tým plánuje zmapovat velkou část povrchu s rozlišením 10 centimetrů [esa].

@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera, alttan aydınlanan iki kayalık asteroid görüyor
+D Hera'nın 24,9 kilometreden çekilen yeni görüntüsü, NASA'nın DART uzay aracının Dimorphos'ta bıraktığı kraterin kameraya dönük olduğunu gösteriyor.
+K Görüntü 16 Aralık 2026'da 24,9 kilometreden çekildi
+K Didymos 730 metre, Dimorphos 151 metre çapında
+K DART krateri kameraya dönük ve Dimorphos'un bir yanını düzleştirdi
+U Kraterdeki puro biçimli nesnenin ne olduğu
+U CubeSat'ların yüzeyin altında ne bulacağı
+===
+Avrupa Uzay Ajansı'nın Hera görevi, Güneş tarafından alttan aydınlanan Didymos ve Dimorphos asteroidlerinin, her tümsek ve kırışığın eğik bir gölge düşürdüğü bir görüntüsünü yayımladı. Hera'nın Asteroid Çerçeveleme Kamerası'ndan alınan tek renkli fotoğraf, 16 Aralık 2026 sabahı 24,9 kilometre uzaktan çekildi ve ajans bunu 31 Aralık'ta yayımladı [esa].
+
+Araştırmacılar iki cismin moloz yığınları olduğunu düşünüyor: zayıf kütleçekimi ve kohezyonla bağlı gevşek kaya, taş ve toz toplulukları. Hera'nın baş araştırmacısı Patrick Michel, 730 metre çapındaki daha büyük asteroid Didymos'un en pürüzsüz alanının, üzerinde belirgin malzeme akıntıları bulunan ekvator sırtı gibi göründüğünü, bunların belki de 2,2 saatlik hızlı dönüşü sırasındaki merkezkaç hareketinden kaynaklandığını belirtiyor [esa].
+
+151 metre çapındaki daha küçük asteroid Dimorphos, Didymos üzerine belirgin bir gölge düşürüyor. Kameraya dönük olan, NASA'nın DART uzay aracının 2022'deki kasıtlı çarpmasının bıraktığı ve Dimorphos'un bir yanını tüm genişliği boyunca düzleştiren dev kraterdir. Kraterin merkezinde, belirgin bir gölge düşürecek kadar uzanan gizemli puro biçimli bir nesne çıkıntı yapıyor [esa].
+
+Görüntü, piksel başına 2 metreden biraz daha fazlasını ayırt ediyor. Hera, ayrıntılı karakterizasyon aşamasında, asteroidlerden 13 ila 25 kilometre uzakta, saniyede yaklaşık 12 santimetre hızla bir dizi hiperbolik yayda uçuyor, çünkü kütleçekimleri geleneksel bir yörünge için çok zayıf [esa].
+
+2027 Ocak ayının ikinci yarısında Hera geri çekilecek ve ayakkabı kutusu büyüklüğündeki iki CubeSat'ını bırakacak. İtalya yapımı Juventas, bir asteroidin ilk yüzey altı radar sondajını yapacak ve ardından kütleçekimini ölçmek için inecek; Lüksemburg yapımı Milani, yüzeyi spektral olarak görüntüleyecek ve çevredeki tozu ölçecek. Gelecek Haziran'a kadar ekip, yüzeyin büyük bölümünü 10 santimetreye kadar haritalamayı planlıyor [esa].

@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera ser två stenasteroider belysta underifrån
+D En ny Hera-bild, tagen från 24,9 kilometer, visar kratern som Nasas DART-sond lämnade i Dimorphos, vänd mot kameran.
+K Bilden togs den 16 december 2026 från 24,9 kilometer
+K Didymos är 730 meter i diameter och Dimorphos 151 meter
+K DART-kratern vänder sig mot kameran och plattade till den ena sidan av Dimorphos
+U Vad det cigarrformade föremålet i kratern är
+U Vad CubeSat-satelliterna kommer att hitta under ytan
+===
+Europeiska rymdorganisationens Hera-uppdrag har offentliggjort en bild av asteroiderna Didymos och Dimorphos belysta av solen underifrån, så att varje bula och rynka kastar en sned skugga. Den monokroma bilden, från Heras asteroidkamera, togs på morgonen den 16 december 2026 från 24,9 kilometers avstånd, och organisationen publicerade den den 31 december [esa].
+
+Forskare tror att de två kropparna är grushögar: lösa samlingar av stenblock, stenar och stoft bundna av svag gravitation och kohesion. Patrick Michel, vetenskaplig ledare för Hera, noterar att det jämnaste området på den större asteroiden, Didymos, med en diameter på 730 meter, verkar vara dess ekvatorsrygg, med skenbara materialströmmar över den, kanske från centrifugalrörelse under dess snabba rotation på 2,2 timmar [esa].
+
+Den mindre asteroiden, Dimorphos, med en diameter på 151 meter, kastar en skarpt avgränsad skugga på Didymos. Vänd mot kameran är den enorma krater som det avsiktliga nedslaget från Nasas DART-sond 2022 lämnade och som plattade till den ena sidan av Dimorphos över hela dess bredd. Mitt i kratern sticker ett gåtfullt cigarrformat föremål ut tillräckligt för att kasta en tydlig skugga [esa].
+
+Bilden upplöser lite mer än 2 meter per pixel. Hera befinner sig i sin fas av detaljerad karakterisering och flyger 13 till 25 kilometer från asteroiderna i en serie hyperboliska bågar med ungefär 12 centimeter i sekunden, eftersom deras gravitation är för svag för en traditionell omloppsbana [esa].
+
+Under andra hälften av januari 2027 kommer Hera att dra sig tillbaka och sätta ut sina två CubeSat-satelliter i storlek med skokartonger. Den italienskbyggda Juventas kommer att göra den första radarundersökningen under ytan på en asteroid och sedan landa för att mäta gravitationen; den luxemburgskbyggda Milani kommer att avbilda ytan spektralt och mäta stoftet omkring. Till juni nästa år planerar teamet att ha kartlagt mycket av ytan med en upplösning på 10 centimeter [esa].

@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera vidí dva skalnaté asteroidy osvetlené zdola
+D Nová snímka sondy Hera, urobená zo vzdialenosti 24,9 kilometra, ukazuje ku kamere obrátený kráter, ktorý sonda DART NASA zanechala na Dimorfose.
+K Snímka bola urobená 16. decembra 2026 zo vzdialenosti 24,9 kilometra
+K Didymos meria 730 metrov a Dimorfos 151 metrov
+K Kráter po dopade DART je obrátený ku kamere a sploštil jednu stranu Dimorfosu
+U Čo je cigarovitý objekt v kráteri
+U Čo CubeSaty nájdu pod povrchom
+===
+Misia Hera Európskej vesmírnej agentúry zverejnila snímku asteroidov Didymos a Dimorfos osvetlených Slnkom zdola, takže každý hrboľ a vráska vrhá šikmý tieň. Jednofarebná snímka z kamery sondy Hera na snímanie asteroidov bola urobená ráno 16. decembra 2026 zo vzdialenosti 24,9 kilometra a agentúra ju zverejnila 31. decembra [esa].
+
+Výskumníci sa domnievajú, že obe telesá sú hromady sutiny: voľné súbory balvanov, kameňov a prachu spojené slabou gravitáciou a súdržnosťou. Patrick Michel, hlavný riešiteľ misie Hera, poznamenáva, že najhladšia oblasť väčšieho asteroidu Didymos s priemerom 730 metrov sa zdá byť jeho rovníkovým hrebeňom, nad ktorým sú viditeľné prúdy materiálu, možno z odstredivého pohybu počas jeho rýchlej rotácie raz za 2,2 hodiny [esa].
+
+Menší asteroid Dimorfos s priemerom 151 metrov vrhá na Didymos dobre vymedzený tieň. Ku kamere je obrátený obrovský kráter zanechaný zámerným dopadom sondy DART NASA v roku 2022, ktorý sploštil jednu stranu Dimorfosu po celej jeho šírke. Uprostred krátera vyčnieva záhadný objekt v tvare cigary natoľko, že vrhá výrazný tieň [esa].
+
+Snímka rozlišuje o niečo viac než 2 metre na pixel. Hera je vo fáze podrobnej charakterizácie a letí 13 až 25 kilometrov od asteroidov po sérii hyperbolických oblúkov rýchlosťou asi 12 centimetrov za sekundu, pretože ich gravitácia je príliš slabá na tradičnú obežnú dráhu [esa].
+
+V druhej polovici januára 2027 sa Hera vzdiali a vypustí svoje dva CubeSaty veľkosti škatule od topánok. V Taliansku vyrobený Juventas vykoná prvý radarový prieskum podpovrchu asteroidu a potom pristane, aby zmeral gravitáciu; v Luxembursku vyrobený Milani bude spektrálne snímať povrch a merať okolitý prach. Do budúceho júna tím plánuje zmapovať veľkú časť povrchu s rozlíšením 10 centimetrov [esa].

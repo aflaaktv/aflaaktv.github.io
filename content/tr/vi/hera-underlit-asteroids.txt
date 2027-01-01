@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera nhìn thấy hai tiểu hành tinh đá được chiếu sáng từ bên dưới
+D Một hình ảnh mới của Hera, chụp từ 24,9 kilômét, cho thấy miệng hố mà tàu vũ trụ DART của NASA để lại trên Dimorphos đang hướng về máy ảnh.
+K Hình ảnh được chụp vào ngày 16 tháng 12 năm 2026 từ 24,9 kilômét
+K Didymos rộng 730 mét và Dimorphos rộng 151 mét
+K Miệng hố của DART hướng về máy ảnh và đã làm phẳng một phía của Dimorphos
+U Vật thể hình xì gà trong miệng hố là gì
+U Các CubeSat sẽ tìm thấy gì dưới bề mặt
+===
+Sứ mệnh Hera của Cơ quan Vũ trụ Châu Âu đã công bố hình ảnh các tiểu hành tinh Didymos và Dimorphos được Mặt Trời chiếu sáng từ bên dưới, khiến mọi chỗ lồi và nếp nhăn đều đổ bóng xiên. Bức ảnh đơn sắc, từ Máy ảnh Khung hình Tiểu hành tinh của Hera, được chụp vào sáng ngày 16 tháng 12 năm 2026 từ khoảng cách 24,9 kilômét, và cơ quan đã công bố vào ngày 31 tháng 12 [esa].
+
+Các nhà nghiên cứu cho rằng hai thiên thể là đống đổ nát: các tập hợp lỏng lẻo của tảng đá, đá và bụi được giữ bởi lực hấp dẫn yếu và sự gắn kết. Patrick Michel, nhà nghiên cứu chính của Hera, lưu ý rằng vùng mịn nhất của tiểu hành tinh lớn hơn, Didymos, rộng 730 mét, dường như là gờ xích đạo của nó, với các dòng vật chất rõ ràng phía trên, có lẽ từ chuyển động ly tâm trong lúc nó quay nhanh 2,2 giờ [esa].
+
+Tiểu hành tinh nhỏ hơn, Dimorphos, rộng 151 mét, đổ bóng rõ nét lên Didymos. Hướng về máy ảnh là miệng hố quá khổ do va chạm có chủ ý của tàu vũ trụ DART của NASA vào năm 2022 để lại, đã làm phẳng một phía của Dimorphos trên toàn bộ chiều rộng. Ở trung tâm miệng hố, một vật thể bí ẩn hình xì gà nhô ra đủ để đổ bóng rõ rệt [esa].
+
+Hình ảnh phân giải hơn 2 mét mỗi pixel một chút. Hera đang ở giai đoạn mô tả chi tiết, bay cách các tiểu hành tinh từ 13 đến 25 kilômét theo một loạt cung hyperbol với tốc độ khoảng 12 centimét mỗi giây, vì lực hấp dẫn của chúng quá yếu cho một quỹ đạo truyền thống [esa].
+
+Trong nửa sau của tháng 1 năm 2027, Hera sẽ lùi lại và triển khai hai CubeSat cỡ hộp giày. Juventas do Ý chế tạo sẽ thực hiện thăm dò radar dưới bề mặt đầu tiên của một tiểu hành tinh rồi hạ cánh để đo lực hấp dẫn; Milani do Luxembourg chế tạo sẽ chụp ảnh bề mặt theo phổ và đo bụi xung quanh. Đến tháng 6 tới, nhóm dự định lập bản đồ phần lớn bề mặt xuống tới 10 centimét [esa].

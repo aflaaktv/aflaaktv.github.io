@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera ziet twee rotsachtige asteroïden van onderen belicht
+D Een nieuw beeld van Hera, gemaakt vanaf 24,9 kilometer, toont de krater die NASA's DART-ruimtesonde in Dimorphos achterliet, naar de camera gericht.
+K Het beeld werd op 16 december 2026 gemaakt vanaf 24,9 kilometer
+K Didymos is 730 meter in doorsnede en Dimorphos 151 meter
+K De DART-krater is naar de camera gericht en drukte één kant van Dimorphos plat
+U Wat het sigaarvormige object in de krater is
+U Wat de CubeSats onder het oppervlak zullen vinden
+===
+De Hera-missie van het Europees Ruimteagentschap heeft een beeld vrijgegeven van de asteroïden Didymos en Dimorphos, door de Zon van onderen belicht, zodat elke bult en rimpel een schuine schaduw werpt. Het monochrome beeld, van Hera's asteroïdenkadercamera, werd in de ochtend van 16 december 2026 gemaakt vanaf 24,9 kilometer afstand, en het agentschap publiceerde het op 31 december [esa].
+
+Onderzoekers denken dat de twee lichamen puinhopen zijn: losse verzamelingen van rotsblokken, stenen en stof, bijeengehouden door zwakke zwaartekracht en cohesie. Patrick Michel, hoofdonderzoeker van Hera, merkt op dat het gladste gebied van de grotere asteroïde, Didymos, met een doorsnede van 730 meter, zijn equatoriale richel lijkt te zijn, met schijnbare materiaalstromen erboven, misschien door de centrifugale beweging tijdens zijn snelle rotatie van 2,2 uur [esa].
+
+De kleinere asteroïde, Dimorphos, met een doorsnede van 151 meter, werpt een scherp afgetekende schaduw op Didymos. Naar de camera gericht is de enorme krater die de opzettelijke inslag van NASA's DART-ruimtesonde in 2022 achterliet en die één kant van Dimorphos over de volle breedte platdrukte. In het midden van de krater steekt een raadselachtig sigaarvormig object ver genoeg uit om een duidelijke schaduw te werpen [esa].
+
+Het beeld onderscheidt iets meer dan 2 meter per pixel. Hera bevindt zich in zijn fase van gedetailleerde karakterisering en vliegt 13 tot 25 kilometer van de asteroïden in een reeks hyperbolische bogen met ongeveer 12 centimeter per seconde, omdat hun zwaartekracht te zwak is voor een traditionele baan [esa].
+
+In de tweede helft van januari 2027 zal Hera zich terugtrekken en zijn twee CubeSats ter grootte van een schoenendoos uitzetten. De in Italië gebouwde Juventas zal de eerste radarsondering onder het oppervlak van een asteroïde uitvoeren en daarna landen om de zwaartekracht te meten; de in Luxemburg gebouwde Milani zal het oppervlak spectraal in beeld brengen en het omringende stof meten. Tegen juni aanstaande wil het team een groot deel van het oppervlak in kaart hebben gebracht met een resolutie van 10 centimeter [esa].

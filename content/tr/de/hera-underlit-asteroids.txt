@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera sieht zwei felsige Asteroiden von unten beleuchtet
+D Ein neues Hera-Bild, aufgenommen aus 24,9 Kilometern, zeigt den Krater, den die DART-Raumsonde der NASA in Dimorphos hinterließ, der Kamera zugewandt.
+K Das Bild wurde am 16. Dezember 2026 aus 24,9 Kilometern aufgenommen
+K Didymos ist 730 Meter groß und Dimorphos 151 Meter
+K Der DART-Krater ist der Kamera zugewandt und drückte eine Seite von Dimorphos flach
+U Was das zigarrenförmige Objekt im Krater ist
+U Was die CubeSats unter der Oberfläche finden werden
+===
+Die Hera-Mission der Europäischen Weltraumorganisation hat ein Bild der Asteroiden Didymos und Dimorphos veröffentlicht, von der Sonne von unten beleuchtet, sodass jede Erhebung und jede Falte einen schrägen Schatten wirft. Das monochrome Bild, von Heras Kamera zur Asteroidenabbildung, wurde am Morgen des 16. Dezember 2026 aus 24,9 Kilometern Entfernung aufgenommen, und die Agentur veröffentlichte es am 31. Dezember [esa].
+
+Forschende glauben, dass die beiden Körper Geröllhaufen sind: lose Ansammlungen von Felsbrocken, Steinen und Staub, zusammengehalten durch schwache Schwerkraft und Kohäsion. Patrick Michel, wissenschaftlicher Leiter von Hera, merkt an, dass der glatteste Bereich des größeren Asteroiden, Didymos, mit 730 Metern Durchmesser, sein Äquatorrücken zu sein scheint, mit scheinbaren Materialströmen darüber, vielleicht von der Fliehkraftbewegung während seiner schnellen Drehung von 2,2 Stunden [esa].
+
+Der kleinere Asteroid, Dimorphos, mit 151 Metern Durchmesser, wirft einen scharf begrenzten Schatten auf Didymos. Der Kamera zugewandt ist der riesige Krater, den der absichtliche Einschlag der DART-Raumsonde der NASA im Jahr 2022 hinterließ und der eine Seite von Dimorphos über ihre ganze Breite flach drückte. In der Mitte des Kraters ragt ein rätselhaftes zigarrenförmiges Objekt weit genug heraus, um einen deutlichen Schatten zu werfen [esa].
+
+Das Bild löst etwas mehr als 2 Meter pro Pixel auf. Hera befindet sich in seiner Phase der detaillierten Charakterisierung und fliegt 13 bis 25 Kilometer von den Asteroiden entfernt in einer Reihe hyperbolischer Bögen mit etwa 12 Zentimetern pro Sekunde, weil ihre Schwerkraft für eine traditionelle Umlaufbahn zu schwach ist [esa].
+
+In der zweiten Januarhälfte 2027 wird Hera sich zurückziehen und seine beiden schuhschachtelgroßen CubeSats aussetzen. Der in Italien gebaute Juventas wird die erste Radarsondierung unter der Oberfläche eines Asteroiden vornehmen und dann landen, um die Schwerkraft zu messen; der in Luxemburg gebaute Milani wird die Oberfläche spektral abbilden und den umgebenden Staub messen. Bis zum kommenden Juni plant das Team, einen Großteil der Oberfläche mit einer Auflösung von 10 Zentimetern kartiert zu haben [esa].

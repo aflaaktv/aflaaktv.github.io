@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera vede doi asteroizi stâncoși iluminați de jos
+D O nouă imagine de la Hera, făcută de la 24,9 kilometri, arată craterul lăsat de sonda DART a NASA pe Dimorphos, îndreptat spre cameră.
+K Imaginea a fost făcută pe 16 decembrie 2026 de la 24,9 kilometri
+K Didymos are 730 de metri în diametru, iar Dimorphos 151 de metri
+K Craterul DART este îndreptat spre cameră și a aplatizat o parte a lui Dimorphos
+U Ce este obiectul în formă de trabuc din crater
+U Ce vor găsi CubeSat-urile sub suprafață
+===
+Misiunea Hera a Agenției Spațiale Europene a publicat o imagine a asteroizilor Didymos și Dimorphos iluminați de Soare de jos, astfel încât fiecare denivelare și fiecare rid proiectează o umbră oblică. Imaginea monocromă, de la camera de încadrare a asteroizilor a lui Hera, a fost făcută în dimineața zilei de 16 decembrie 2026 de la 24,9 kilometri distanță, iar agenția a publicat-o pe 31 decembrie [esa].
+
+Cercetătorii cred că cele două corpuri sunt grămezi de moloz: adunături libere de bolovani, roci și praf legate de o gravitație slabă și de coeziune. Patrick Michel, cercetătorul principal al lui Hera, observă că zona cea mai netedă a asteroidului mai mare, Didymos, cu diametrul de 730 de metri, pare a fi creasta sa ecuatorială, cu aparente curgeri de material deasupra ei, poate din mișcarea centrifugă în timpul rotației sale rapide de 2,2 ore [esa].
+
+Asteroidul mai mic, Dimorphos, cu diametrul de 151 de metri, proiectează o umbră bine definită pe Didymos. Îndreptat spre cameră este craterul uriaș lăsat de impactul deliberat al sondei DART a NASA în 2022, care a aplatizat o parte a lui Dimorphos pe toată lățimea sa. În centrul craterului iese în afară un obiect enigmatic în formă de trabuc, suficient cât să proiecteze o umbră clară [esa].
+
+Imaginea rezolvă puțin mai mult de 2 metri pe pixel. Hera se află în faza sa de caracterizare detaliată, zburând la 13-25 de kilometri de asteroizi într-o serie de arce hiperbolice cu circa 12 centimetri pe secundă, deoarece gravitația lor este prea slabă pentru o orbită tradițională [esa].
+
+În a doua jumătate a lunii ianuarie 2027, Hera se va îndepărta și își va desfășura cei doi CubeSat de mărimea unei cutii de pantofi. Juventas, construit în Italia, va face prima sondare radar a subsolului unui asteroid și apoi va ateriza pentru a măsura gravitația; Milani, construit în Luxemburg, va imagina suprafața spectral și va măsura praful din jur. Până în iunie viitor, echipa plănuiește să fi cartografiat mare parte din suprafață cu o rezoluție de 10 centimetri [esa].

@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera vidi dva skalnata asteroida, osvetljena od spodaj
+D Nova slika sonde Hera, posneta z razdalje 24,9 kilometra, prikazuje proti kameri obrnjen krater, ki ga je sonda DART Nase pustila na Dimorfosu.
+K Slika je bila posneta 16. decembra 2026 z razdalje 24,9 kilometra
+K Didymos meri 730 metrov, Dimorfos pa 151 metrov
+K Krater po trku DART je obrnjen proti kameri in je sploščil eno stran Dimorfosa
+U Kaj je cigari podoben predmet v kraterju
+U Kaj bosta CubeSata našla pod površjem
+===
+Misija Hera Evropske vesoljske agencije je objavila sliko asteroidov Didymos in Dimorfos, ki ju Sonce osvetljuje od spodaj, tako da vsaka izboklina in guba meče poševno senco. Enobarvna slika s Herine kamere za snemanje asteroidov je bila posneta zjutraj 16. decembra 2026 z razdalje 24,9 kilometra, agencija pa jo je objavila 31. decembra [esa].
+
+Raziskovalci menijo, da sta telesi kupi ruševin: ohlapne zbirke balvanov, kamnov in prahu, povezane s šibko gravitacijo in kohezijo. Patrick Michel, glavni raziskovalec misije Hera, ugotavlja, da je najgladkejše območje večjega asteroida Didymos s premerom 730 metrov videti njegov ekvatorialni greben, nad njim pa so navidezni tokovi snovi, morda zaradi centrifugalnega gibanja med njegovim hitrim vrtenjem enkrat na 2,2 ure [esa].
+
+Manjši asteroid Dimorfos s premerom 151 metrov meče jasno opredeljeno senco na Didymos. Proti kameri je obrnjen ogromen krater, ki ga je leta 2022 pustil namerni trk Nasine sonde DART in ki je sploščil eno stran Dimorfosa po vsej njegovi širini. V središču kraterja štrli skrivnosten predmet v obliki cigare, izstopajoč dovolj, da meče izrazito senco [esa].
+
+Slika loči nekaj več kot 2 metra na slikovno piko. Hera je v fazi podrobne karakterizacije in leti od 13 do 25 kilometrov od asteroidov v vrsti hiperboličnih lokov s hitrostjo približno 12 centimetrov na sekundo, ker je njuna gravitacija prešibka za tradicionalno orbito [esa].
+
+V drugi polovici januarja 2027 se bo Hera umaknila in izpustila svoja dva CubeSata velikosti škatle za čevlje. V Italiji izdelani Juventas bo opravil prvo radarsko sondiranje podpovršja asteroida in nato pristal za merjenje gravitacije; v Luksemburgu izdelani Milani bo spektralno slikal površje in meril okoliški prah. Do prihodnjega junija ekipa načrtuje kartiranje velikega dela površja do 10 centimetrov [esa].

@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera mato du iš apačios apšviestus uolinius asteroidus
+D Naujoje Hera nuotraukoje, padarytoje iš 24,9 kilometro, matyti į kamerą atsuktas krateris, kurį NASA erdvėlaivis DART paliko Dimorfe.
+K Nuotrauka padaryta 2026 m. gruodžio 16 d. iš 24,9 kilometro
+K Didimo skersmuo yra 730 metrų, o Dimorfo – 151 metras
+K DART krateris atsuktas į kamerą ir suplokštino vieną Dimorfo pusę
+U Kas yra cigaro formos objektas krateryje
+U Ką CubeSat palydovai ras po paviršiumi
+===
+Europos kosmoso agentūros misija Hera paskelbė asteroidų Didimo ir Dimorfo nuotrauką, kurioje juos iš apačios apšviečia Saulė, todėl kiekvienas gumbas ir raukšlė meta pasvirų šešėlį. Monochrominė nuotrauka, padaryta Hera asteroidų kadravimo kamera, buvo užfiksuota 2026 m. gruodžio 16 d. rytą iš 24,9 kilometro, o agentūra ją paskelbė gruodžio 31 d. [esa].
+
+Tyrėjai mano, kad abu kūnai yra griuvėsių krūvos: laisvi riedulių, akmenų ir dulkių telkiniai, kuriuos laiko silpna gravitacija ir sankiba. Hera pagrindinis tyrėjas Patrickas Michelis pažymi, kad lygiiausia didesniojo asteroido Didimo, kurio skersmuo 730 metrų, vieta, atrodo, yra jo pusiaujo ketera, virš kurios matyti medžiagos srautai, galbūt susidarę dėl išcentrinio judėjimo jam greitai sukantis kas 2,2 valandos [esa].
+
+Mažesnysis asteroidas Dimorfas, kurio skersmuo 151 metras, meta aiškiai apibrėžtą šešėlį ant Didimo. Į kamerą atsuktas didžiulis krateris, kurį 2022 m. paliko tyčinis NASA erdvėlaivio DART smūgis, suplokštinęs vieną Dimorfo pusę per visą jo plotį. Kraterio centre kyšo paslaptingas cigaro formos objektas, išsikišęs tiek, kad meta aiškų šešėlį [esa].
+
+Nuotraukoje skiriamoji geba yra šiek tiek didesnė nei 2 metrai vienam pikseliui. Hera dabar yra išsamaus apibūdinimo etape ir skrenda 13–25 kilometrų atstumu nuo asteroidų hiperbolinių lankų serija maždaug 12 centimetrų per sekundę greičiu, nes jų gravitacija per silpna tradicinei orbitai [esa].
+
+2027 m. sausio antroje pusėje Hera atsitrauks ir išleis du batų dėžės dydžio CubeSat palydovus. Italijoje pagamintas Juventas atliks pirmąjį asteroido gelmių radarų zondavimą, o tada nusileis gravitacijai matuoti; Liuksemburge pagamintas Milani spektriniu būdu fotografuos paviršių ir matuos aplinkines dulkes. Iki kitų metų birželio komanda planuoja didelę paviršiaus dalį kartografuoti 10 centimetrų tikslumu [esa].

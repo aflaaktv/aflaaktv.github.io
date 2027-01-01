@@ -1,0 +1,18 @@
+# e6a480ffb3
+T A Hera két alulról megvilágított sziklás aszteroidát lát
+D A Hera új képe, 24,9 kilométerről készítve, azt a krátert mutatja a kamera felé fordulva, amelyet a NASA DART űrszondája hagyott a Dimorphoson.
+K A kép 2026. december 16-án készült 24,9 kilométerről
+K A Didymos 730 méter, a Dimorphos 151 méter széles
+K A DART krátere a kamera felé fordul, és ellapította a Dimorphos egyik oldalát
+U Mi a szivar alakú tárgy a kráterben
+U Mit találnak a CubeSatok a felszín alatt
+===
+Az Európai Űrügynökség Hera-küldetése képet tett közzé a Didymos és Dimorphos aszteroidákról, amelyeket a Nap alulról világít meg, így minden dudor és ránc ferde árnyékot vet. A monokróm képet, a Hera aszteroida-képalkotó kamerájáról, 2026. december 16-án reggel készítették 24,9 kilométer távolságról, az ügynökség pedig december 31-én tette közzé [esa].
+
+A kutatók úgy gondolják, a két égitest törmelékhalom: sziklák, kövek és por laza gyűjteményei, amelyeket gyenge gravitáció és kohézió köt össze. Patrick Michel, a Hera vezető kutatója megjegyzi, hogy a nagyobb aszteroida, a 730 méter széles Didymos legsimább területe az egyenlítői gerince lehet, felette anyag látható áramlásaival, talán a gyors, 2,2 órás forgása alatti centrifugális mozgástól [esa].
+
+A kisebb aszteroida, a 151 méter széles Dimorphos jól körülhatárolt árnyékot vet a Didymosra. A kamera felé fordul a túlméretezett kráter, amelyet a NASA DART űrszondájának szándékos becsapódása hagyott 2022-ben, és amely ellapította a Dimorphos egyik oldalát teljes szélességében. A kráter közepén rejtélyes szivar alakú tárgy annyira kiáll, hogy határozott árnyékot vet [esa].
+
+A kép valamivel több mint 2 métert old fel pixelenként. A Hera részletes jellemzési szakaszában jár, 13–25 kilométerre repül az aszteroidáktól hiperbolikus ívek sorozatában, körülbelül 12 centiméter per másodperc sebességgel, mert gravitációjuk túl gyenge a hagyományos pályához [esa].
+
+2027 januárjának második felében a Hera visszahúzódik, és kihelyezi két cipősdoboz méretű CubeSatját. Az olasz gyártmányú Juventas elvégzi egy aszteroida első felszín alatti radarvizsgálatát, majd leszáll gravitációt mérni; a luxemburgi gyártmányú Milani spektrálisan képezi le a felszínt, és méri a környező port. Jövő júniusra a csapat a felszín nagy részét 10 centiméterig feltérképezi [esa].

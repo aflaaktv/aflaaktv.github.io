@@ -73,3 +73,6 @@ philaepylon|La grande porta del tempio di Iside a File, Assuan
 nefertari|Il tempio di Nefertari ad Abu Simbel
 redpyramid|La Piramide Rossa di Dahshur nella luce della sera
 komshoqafa|Anubi si prende cura di una mummia, rilievo nelle catacombe di Kom el-Shoqafa, Alessandria
+dimorphosdart|Dimorphos visto dalla sonda DART della NASA nel 2022, prima dell'impatto. Non è la nuova immagine di Hera.
+vikingbeads|Perle e pietre vichinghe del IX secolo in un museo. Non sono le perle di Uthaug.
+mycenaeankrater|Un cratere a campana miceneo di Midea, 1250-1200 a.C., nel Museo archeologico di Nauplia. Non proviene da Iklaina.

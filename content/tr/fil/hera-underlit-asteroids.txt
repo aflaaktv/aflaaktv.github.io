@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Nakikita ng Hera ang dalawang mabatong asteroid na iniilawan mula sa ibaba
+D Ang bagong larawan ng Hera, kuha mula sa 24.9 kilometro, ay nagpapakita ng bunganga na iniwan ng spacecraft na DART ng NASA sa Dimorphos na nakaharap sa camera.
+K Kinunan ang larawan noong 16 Disyembre 2026 mula sa 24.9 kilometro
+K Ang Didymos ay 730 metro ang lapad at ang Dimorphos ay 151 metro
+K Nakaharap sa camera ang bunganga ng DART at pinatag nito ang isang panig ng Dimorphos
+U Ano ang bagay na hugis-tabako sa bunganga
+U Ano ang matatagpuan ng mga CubeSat sa ilalim ng ibabaw
+===
+Naglabas ang misyong Hera ng European Space Agency ng larawan ng mga asteroid na Didymos at Dimorphos na iniilawan ng Araw mula sa ibaba, kaya bawat umbok at kulubot ay naghahagis ng pahilig na anino. Ang monochrome na larawan, mula sa Asteroid Framing Camera ng Hera, ay kinunan noong umaga ng 16 Disyembre 2026 mula sa 24.9 kilometro ang layo, at inilathala ito ng ahensya noong 31 Disyembre [esa].
+
+Iniisip ng mga mananaliksik na ang dalawang katawan ay mga tumpok ng guho: maluwag na koleksyon ng mga malalaking bato, bato at alabok na binibigkis ng mahinang grabidad at kohesyon. Binanggit ni Patrick Michel, punong mananaliksik ng Hera, na ang pinakamakinis na lugar ng mas malaking asteroid, ang Didymos, na 730 metro ang lapad, ay tila ang ekwatoryal na tagaytay nito, na may hayag na agos ng materyal sa itaas nito, marahil mula sa sentripugal na paggalaw sa mabilis nitong 2.2-oras na pag-ikot [esa].
+
+Ang mas maliit na asteroid, ang Dimorphos, na 151 metro ang lapad, ay naghahagis ng malinaw na anino sa Didymos. Nakaharap sa camera ang napakalaking bunganga na iniwan ng sinadyang pagbangga ng spacecraft na DART ng NASA noong 2022, na nagpatag sa isang panig ng Dimorphos sa buong lapad nito. Sa gitna ng bunganga, isang misteryosong bagay na hugis-tabako ang nakausli nang sapat upang maghagis ng natatanging anino [esa].
+
+Nilulutas ng larawan ang kaunti pang higit sa 2 metro bawat pixel. Nasa yugto ng detalyadong paglalarawan ang Hera, lumilipad nang 13 hanggang 25 kilometro mula sa mga asteroid sa serye ng mga hyperbolikong arko sa humigit-kumulang 12 sentimetro bawat segundo, dahil masyadong mahina ang kanilang grabidad para sa tradisyonal na orbita [esa].
+
+Sa ikalawang kalahati ng Enero 2027, uurong ang Hera at ilalabas ang dalawang CubeSat nitong kasinglaki ng kahon ng sapatos. Ang Juventas na gawa sa Italya ang gagawa ng unang radar probe sa ilalim ng ibabaw ng asteroid at pagkatapos ay lalapag upang sukatin ang grabidad; ang Milani na gawa sa Luxembourg ay kukuha ng larawan ng ibabaw nang spectral at susukat sa nakapaligid na alabok. Sa susunod na Hunyo, plano ng pangkat na imapa ang malaking bahagi ng ibabaw hanggang 10 sentimetro [esa].

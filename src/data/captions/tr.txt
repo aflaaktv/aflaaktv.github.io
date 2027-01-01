@@ -55,3 +55,6 @@ trajancamp|Kale inşa eden Roma askerleri, Roma'daki Traianus Sütunu. Romanya U
 denderachurch|Dendera’daki tapınak alanında bulunan kilisenin kalıntıları. Fotoğraf alanı gösteriyor, yeni bulunan yapıyı değil
 tunguskaforest|Tunguska yakınında devrilmiş ağaçlar. Fotoğrafı, patlamadan 21 yıl sonra, Mayıs 1929’da Leonid Kulik’in seferi çekti
 chelyabinsktrail|Çelyabinsk meteorunun 15 Şubat 2013’te bıraktığı iz. Fotoğraf Tunguska olayını göstermiyor
+dimorphosdart|NASA'nın DART uzay aracının 2022'de, çarpma öncesi gördüğü Dimorphos. Bu, Hera'nın yeni görüntüsü değil.
+vikingbeads|Bir müzede 9. yüzyıl Viking boncukları ve taşları. Bunlar Uthaug boncukları değil.
+mycenaeankrater|Nafplio Arkeoloji Müzesi'nde, Midea'dan MÖ 1250-1200 tarihli bir Miken çan krateri. Iklaina'dan değil.

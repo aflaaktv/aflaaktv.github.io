@@ -1005,5 +1005,53 @@
    "Anubis tends a mummy, carved in the catacombs of Kom el-Shoqafa, Alexandria",
    "أنوبيس يعتني بمومياء، نقش في مقابر كوم الشقافة بالإسكندرية"
   ]
+ },
+ "dimorphosdart": {
+  "w": 1920,
+  "h": 1200,
+  "x": 50,
+  "y": 50,
+  "c": "#8a7f72",
+  "by": "NASA/Johns Hopkins APL",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Dimorphos_North-Up_Image_Composition_(final_10_full-frame_images).png",
+  "cap": [
+   "Dimorphos seen by NASA's DART spacecraft in 2022, before impact. This is not the new Hera image.",
+   "ديمورفوس كما رآته مركبة DART التابعة لناسا عام 2022 قبل الاصطدام. ليست هذه صورة هيرا الجديدة."
+  ],
+  "tall": 1100
+ },
+ "vikingbeads": {
+  "w": 1920,
+  "h": 1276,
+  "x": 50,
+  "y": 45,
+  "c": "#c47b2a",
+  "by": "Joe Mabel",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:The_Vikings_Begin_11_-_9th-century_beads_and_stones.jpg",
+  "cap": [
+   "Ninth-century Viking beads and stones in a museum. These are not the Uthaug beads.",
+   "خرز وأحجار فايكنغ من القرن التاسع في متحف. ليست هذه خرز أوتهاوغ."
+  ],
+  "tall": 1100
+ },
+ "mycenaeankrater": {
+  "w": 1920,
+  "h": 1278,
+  "x": 50,
+  "y": 45,
+  "c": "#a9824a",
+  "by": "Zde",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Bell_krater,_Midea,_1250-1200_BC,_AM_of_Nafplio,_202167.jpg",
+  "cap": [
+   "A Mycenaean bell krater from Midea, 1250-1200 BC, in the Archaeological Museum of Nafplio. It is not from Iklaina.",
+   "كراتير ميسيني من ميديا، 1250-1200 قبل الميلاد، في متحف نافبليو الأثري. ليس من إكلاينا."
+  ],
+  "tall": 1100
  }
 }

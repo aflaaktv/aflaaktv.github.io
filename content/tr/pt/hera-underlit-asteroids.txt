@@ -1,0 +1,18 @@
+# e6a480ffb3
+T Hera vê dois asteroides rochosos iluminados por baixo
+D Uma nova imagem da Hera, captada a 24,9 quilómetros, mostra a cratera que a sonda DART da NASA deixou em Dimorphos, virada para a câmara.
+K A imagem foi captada a 16 de dezembro de 2026 a 24,9 quilómetros
+K Didymos tem 730 metros de diâmetro e Dimorphos 151 metros
+K A cratera da DART está virada para a câmara e achatou um lado de Dimorphos
+U O que é o objeto em forma de charuto na cratera
+U O que os CubeSats encontrarão sob a superfície
+===
+A missão Hera da Agência Espacial Europeia divulgou uma imagem dos asteroides Didymos e Dimorphos iluminados pelo Sol por baixo, de modo que cada saliência e cada ruga projeta uma sombra inclinada. A imagem monocromática, da câmara de enquadramento de asteroides da Hera, foi captada na manhã de 16 de dezembro de 2026 a 24,9 quilómetros de distância, e a agência publicou-a a 31 de dezembro [esa].
+
+Os investigadores pensam que os dois corpos são montes de entulho: conjuntos soltos de blocos, rochas e poeira ligados por uma gravidade fraca e por coesão. Patrick Michel, investigador principal da Hera, observa que a zona mais lisa do asteroide maior, Didymos, com 730 metros de diâmetro, parece ser a sua crista equatorial, com aparentes fluxos de material acima dela, talvez do movimento centrífugo durante a sua rotação rápida de 2,2 horas [esa].
+
+O asteroide menor, Dimorphos, com 151 metros de diâmetro, projeta uma sombra bem definida sobre Didymos. Virada para a câmara está a enorme cratera deixada pelo impacto deliberado da sonda DART da NASA em 2022, que achatou um lado de Dimorphos em toda a sua largura. No centro da cratera, um enigmático objeto em forma de charuto sobressai o suficiente para projetar uma sombra nítida [esa].
+
+A imagem resolve pouco mais de 2 metros por pixel. A Hera está na sua fase de caracterização detalhada, voando a 13 a 25 quilómetros dos asteroides numa série de arcos hiperbólicos a cerca de 12 centímetros por segundo, porque a gravidade deles é demasiado fraca para uma órbita tradicional [esa].
+
+Na segunda metade de janeiro de 2027, a Hera afastar-se-á e libertará os seus dois CubeSats do tamanho de uma caixa de sapatos. O Juventas, fabricado em Itália, fará a primeira sondagem por radar do subsolo de um asteroide e depois pousará para medir a gravidade; o Milani, fabricado no Luxemburgo, obterá imagens espectrais da superfície e medirá a poeira circundante. Até junho próximo, a equipa planeia ter mapeado grande parte da superfície com uma resolução de 10 centímetros [esa].
