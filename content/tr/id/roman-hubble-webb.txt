@@ -1,0 +1,48 @@
+# c12583011f
+T Roman, Hubble dan Webb: apa yang paling baik dilihat tiap teleskop antariksa
+D Hubble melihat dengan tajam dalam cahaya tampak dan ultraviolet. Webb melihat paling dalam, dalam inframerah. Roman melihat paling luas: satu gambar mencakup sekitar 100 kali pandangan Hubble.
+S Roman tidak menggantikan Hubble atau Webb. Ketiganya bekerja pada saat yang sama.
+S Cermin Roman persis selebar Hubble, 2.4 m, tetapi kameranya menangkap langit jauh lebih banyak.
+S Cermin Webb 6.5 m dan menangkap lebih dari enam kali cahaya Hubble.
+S Roman menemukan, Webb mengamati dari dekat: begitulah keduanya bekerja bersama.
+K Ukuran, tempat dan cahaya tiap teleskop.
+K Roman diluncurkan pada 30 Agustus 2026, dan gambar pertamanya keluar pada 7 Desember.
+U Berapa lama Hubble akan bertahan. Ia diluncurkan pada 1990 dan tidak ada penerbangan perbaikan yang direncanakan.
+U Apa yang akan dikatakan Roman tentang energi gelap, pertanyaan yang menjadi alasan ia dibangun. Surveinya baru saja dimulai.
+===
+Bayangkan tiga cara memandang sebuah kota. Hubble adalah kamera bagus dengan lensa panjang. Webb lebih besar dan melihat panas menembus asap. Roman adalah yang memotret seluruh kota dalam satu bingkai, setajam Hubble memperlihatkan satu jalan.
+
+## Roman, Hubble dan Webb dibandingkan
+
+| | Hubble | Webb | Roman |
+|---|---|---|---|
+| Diluncurkan | 1990 | 25 Desember 2021 | 30 Agustus 2026 |
+| Cermin | 2.4 m [hr] | 6.5 m [hw] | 2.4 m [hr] |
+| Cahaya yang dilihatnya | Ultraviolet, tampak, inframerah dekat: 0.1 sampai 2.5 mikron [hw] | Inframerah: 0.6 sampai 28.5 mikron [hw] | Merah tampak dan inframerah dekat: 0.48 sampai 2.3 mikron [hr] |
+| Pandangan kamera lebarnya | 0.056 derajat [hr] | Kecil, seperti Hubble | 0.8 kali 0.4 derajat [hr] |
+| Letaknya | 483 km di atas Bumi [hr] | 1.5 juta km jauhnya [hw] | 1.5 juta km jauhnya [hr] |
+| Paling baik untuk | Gambar berwarna yang tajam dalam cahaya yang dikenal mata kita | Galaksi paling awal, udara planet di sekitar bintang lain | Peta kawasan luas, dan hal-hal yang berubah atau bergerak |
+
+## Seberapa luas pandangan Roman?
+Bulan purnama lebarnya sekitar setengah derajat. Kamera Hubble menangkap bidang yang jauh lebih kecil. Roman menangkap lebih dari seluruh Bulan dalam satu jepretan.
+
+NASA memberi contoh galaksi Andromeda, tetangga besar kita. Roman dapat memetakannya hampir 1,500 kali lebih cepat daripada Hubble. Dalam lima tahun pertamanya ia seharusnya mencakup sekitar 50 kali lipat langit yang dicakup Hubble dalam tiga puluh tahun [hr].
+
+Gambar pertamanya dari [[articles/orion-nebula-naked-eye|Nebula Orion]] memakan waktu sekitar 11 jam. Teleskop yang lebih tua akan perlu sampai beberapa minggu untuk kawasan dan kerincian yang sama [ori].
+
+## Apakah Webb lebih baik daripada Hubble?
+Ia lebih baik untuk hal lain. Cermin Webb menangkap lebih dari enam kali cahaya, dan inframerah menembus debu serta datang dari galaksi paling jauh [hw]. Tetapi Webb tidak bisa melihat ultraviolet atau cahaya biru sama sekali. Untuk itu kita masih hanya punya Hubble di antariksa.
+
+Hubble punya satu keunggulan lagi: ia cukup dekat sehingga para astronaut bisa memperbaikinya, dan mereka melakukannya. Webb tidak dibangun untuk dikunjungi [hw].
+
+## Apa yang akan dicari Roman?
+- **Energi gelap dan materi gelap.** Ini tugas utamanya [launch]. Dengan memetakan banyak sekali galaksi ia bisa menunjukkan bagaimana alam semesta memanjang. Kami punya halaman tentang [[articles/dark-matter|apa itu materi gelap dan apa yang belum kita ketahui]].
+- **Planet di bintang lain** [launch]. Salah satu surveinya kembali berulang-ulang ke bintang-bintang padat ke arah pusat galaksi, arah gambar di atas [sur].
+- **Apa pun yang berubah.** Survei lain mengulang bidang langit yang sama, untuk menangkap apa yang menjadi terang atau memudar [sur].
+
+Roman mengirim turun sekitar 1.4 terabyte data setiap hari. Ketika NASA memperlihatkan gambar-gambar pertama, ia memperkirakan kerja ilmiah penuh mulai pada 1 Januari 2027 [first].
+
+## Siapa Roman?
+Nancy Grace Roman adalah kepala astronomi pertama NASA. Tugasnya yang paling sulit adalah memenangkan persetujuan untuk Hubble, dan karena itu rekan-rekannya menyebutnya ibu Hubble [who].
+
+Tidak satu pun dari ketiga teleskop ini bisa memperlihatkan jejak kaki di Bulan. Untuk itu orang harus pergi: lihat [[articles/when-humans-return-to-moon|kapan manusia akan mendarat di sana lagi]].
