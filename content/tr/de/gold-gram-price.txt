@@ -1,0 +1,32 @@
+# e24432d0ef
+T So rechnen Sie den Preis eines Gramms Gold aus dem Unzenpreis
+D In den Nachrichten steht Gold in Dollar je Unze. Juweliere verkaufen es grammweise. Drei Schritte führen von einem zum anderen.
+S Teilen Sie den Unzenpreis durch 31.1034768, und Sie haben den Preis eines Gramms Feingold in Dollar.
+S Multiplizieren Sie mit dem Kurs Ihrer Währung und dann mit dem Karat geteilt durch 24.
+S Die Goldunze ist die Feinunze. Sie ist schwerer als die Unze, mit der Lebensmittel gewogen werden.
+S Der Händler schlägt die Arbeit, seinen Gewinn und manchmal eine Steuer auf.
+===
+In den Nachrichten steht, Gold koste so und so viele Dollar. Im Schaufenster steht eine andere Zahl, für ein Gramm, in Ihrer Währung. Beide können stimmen, und Sie können die eine mit der anderen auf dem Taschenrechner prüfen.
+
+## Zuerst: welche Unze?
+
+Gold wird in US-Dollar je Feinunze notiert. „Fein“ heißt, dass nur das reine Gold zählt, wie die Barre auch aussieht [lbma]. Eine Feinunze sind 31.1034768 Gramm. Die gewöhnliche Unze auf einer Lebensmittelpackung ist leichter, etwa 28,35 Gramm [perth]. Mit der falschen liegt Ihr Ergebnis rund 10% zu hoch.
+
+## Die drei Schritte
+
+Nehmen wir einen Preis von 3.600 Dollar je Unze. Es ist eine runde Zahl für das Beispiel, nicht der Preis von heute.
+
+- **Unze in Gramm:** 3.600 ÷ 31.1034768 = 115,74 Dollar für ein Gramm Feingold.
+- **Karat:** bei 18 Karat 115,74 × 18 ÷ 24 = 86,81 Dollar.
+- **Währung:** mit dem Kurs multiplizieren. Wenn ein Dollar 0,90 Ihrer Währung kauft, kostet das Gramm 86,81 × 0,90 = 78,13.
+
+
+Für 22 Karat rechnen Sie mit 22 ÷ 24, für 14 Karat mit 14 ÷ 24. [[articles/gold-karats|Was die Karatzahlen bedeuten]] steht auf einer eigenen Seite.
+
+## Warum der Händler mehr verlangt
+
+Das Ergebnis ist der Wert des Metalls allein. Ein fertiges Stück trägt dazu die Arbeit, den Gewinn des Händlers und in vielen Ländern eine Steuer. Eine glatte Barre braucht wenig Arbeit. Eine feine Kette mit kleinen Gliedern braucht viel.
+
+Um zwei Händler zu vergleichen, teilen Sie den vollen Preis jedes Stücks durch sein Gewicht und stellen das Ergebnis neben den Grammpreis im selben Karat. Was übrig bleibt, zahlen Sie über das Gold hinaus.
+
+Die [[economy/gold-price|Preisseite]] macht diese Schritte mit dem Preis des Tages. Sie können Gewicht, Karat und den Aufschlag für die Arbeit eingeben.
