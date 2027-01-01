@@ -1,0 +1,100 @@
+# c4569f5ce4
+T Gerhana matahari total 2 Agustus 2027: berapa lama di setiap kota
+D Dari Cádiz sampai Sanaa, kegelapan berlangsung dari kurang dari dua menit sampai 6 menit 20 detik. Luxor paling lama, Tarifa paling lama di daratan Spanyol.
+S Jalur gerhana melintasi Spanyol selatan, Gibraltar, Maroko, Aljazair, Tunisia, Libya, Mesir, Arab Saudi, Yaman dan Somalia.
+S Terbaik di Eropa: Tarifa, sekitar 4 menit 39 detik mulai pukul 10:45.
+S Terbaik dari semua: Luxor dan Sohag di Mesir, sekitar 6 menit 20 detik mulai sekitar pukul 1 siang.
+S Sevilla, Madrid, Tunis, Kairo dan Riyadh di luar jalur. Di sana kacamata tidak pernah dilepas.
+S Di Maroko, kurangi satu jam dari waktu di panduan lama: negara itu mengubah jamnya pada September 2026.
+K Kota mana yang berada di dalam jalur. Ini dihitung dari gerak Bulan dan Matahari.
+K Titik terpanjang gerhana ini berlangsung 6 menit 23 detik, di Mesir.
+U Detik persis di dekat tepi jalur. Di Málaga, Ronda, Taif dan Sanaa, kecamatan tempat Anda berdiri mengubah waktunya.
+U Awan dan debu pada hari itu.
+===
+Temukan kota Anda di tabel pertama. Kalau ada di sana, hari itu menjadi gelap pada waktu yang tertera. Kalau ada di tabel kedua, Matahari hanya tergigit, hari tetap terang, dan perjalanan ke sana sepadan.
+
+## Berapa lama totalitas di setiap kota?
+Angka-angka ini perhitungan kami sendiri untuk pusat setiap kota, dari elemen yang diterbitkan Fred Espenak [esp]. Barisnya mengikuti bayangan dari barat ke timur. Waktunya waktu jam setempat pada hari itu.
+
+| Kota | Negara | Kegelapan berlangsung | Mulai pukul |
+|---|---|---|---|
+| Cádiz | Spanyol | 2 mnt 53 dtk | 10:45 |
+| Tarifa | Spanyol | 4 mnt 39 dtk | 10:45 |
+| Algeciras | Spanyol | 4 mnt 27 dtk | 10:45 |
+| Gibraltar | Gibraltar | 4 mnt 27 dtk | 10:45 |
+| Ceuta | Spanyol | 4 mnt 48 dtk | 10:45 |
+| Marbella | Spanyol | 3 mnt 18 dtk | 10:47 |
+| Ronda | Spanyol | Sekitar 1 mnt 20 dtk, tergantung kecamatan | 10:47 |
+| Málaga | Spanyol | Sekitar 1 mnt 50 dtk, tergantung kecamatan | 10:48 |
+| Melilla | Spanyol | 4 mnt 33 dtk | 10:48 |
+| Tangier dan Tetouan | Maroko | 4 mnt 50 dtk | 8:45 |
+| Al Hoceima | Maroko | 4 mnt 26 dtk | 8:47 |
+| Nador | Maroko | 4 mnt 15 dtk | 8:48 |
+| Oran | Aljazair | 5 mnt 7 dtk | 9:51 |
+| Batna | Aljazair | 5 mnt 16 dtk | 10:01 |
+| Sfax | Tunisia | 5 mnt 39 dtk | 10:09 |
+| Djerba | Tunisia | 4 mnt 26 dtk | 10:10 |
+| Benghazi | Libya | 6 mnt 9 dtk | 11:28 |
+| Siwa | Mesir | 5 mnt 30 dtk | 12:43 |
+| Sohag | Mesir | 6 mnt 20 dtk | 12:59 |
+| Luxor | Mesir | 6 mnt 20 dtk | 1:02 |
+| Jeddah | Arab Saudi | 5 mnt 58 dtk | 1:22 |
+| Mekah | Arab Saudi | 5 mnt 6 dtk | 1:24 |
+| Taif | Arab Saudi | Sekitar 4 mnt, tergantung kecamatan | 1:26 |
+| Abha | Arab Saudi | 6 mnt 4 dtk | 1:34 |
+| Najran | Arab Saudi | 5 mnt 30 dtk | 1:39 |
+| Sanaa | Yaman | Sekitar 2 mnt 20 dtk, tergantung kecamatan | 1:44 |
+| Bosaso | Somalia | 3 mnt 59 dtk | 1:58 |
+
+[[articles/eclipse-2027-egypt|Kota-kota Mesir punya tabelnya sendiri yang lebih panjang]], dari Alexandria sampai Abu Simbel.
+
+Maroko kembali ke GMT untuk seterusnya pada 20 September 2026 [mar]. Panduan yang ditulis sebelum itu menyebut totalitas di Tangier pukul 9:45. Jam di sana akan menunjukkan 8:45.
+
+## Kota mana yang hanya melihat gerhana sebagian?
+Angkanya adalah berapa bagian lebar Matahari yang ditutup Bulan pada saat paling dalam.
+
+| Kota | Tertutup | Saat paling dalam |
+|---|---|---|
+| Almería, Spanyol | 99,9% | 10:51 |
+| Tripoli, Libya | 99,9% | 11:17 |
+| Aljir, Aljazair | 99,6% | 9:59 |
+| Sevilla, Spanyol | 98% | 10:47 |
+| Valletta, Malta | 97% | 11:18 |
+| Tunis, Tunisia | 97% | 10:10 |
+| Kairo, Mesir | 95% | 12:56 |
+| Lisbon, Portugal | 93% | 9:45 |
+| Madrid, Spanyol | 88% | 10:51 |
+| Barcelona, Spanyol | 84% | 10:58 |
+| Athena, Yunani | 82% | 12:33 |
+| Riyadh, Arab Saudi | 80% | 1:32 |
+| Roma, Italia | 79% | 11:13 |
+| Istanbul, Turki | 66% | 12:39 |
+| Dubai, UEA | 61% | 2:44 |
+| Paris, Prancis | 60% | 11:01 |
+| London, Inggris | 52% | 10:00 |
+| Berlin, Jerman | 45% | 11:14 |
+| Mumbai, India | 43% | 4:42 |
+| Karachi, Pakistan | 41% | 3:57 |
+| Delhi, India | 17% | 4:29 |
+
+Di Amerika Utara hanya Kanada timur dan Maine utara yang mendapat gerhana sebagian kecil [nasa].
+
+## Apakah 99% hampir sama dengan total?
+Tidak, dan inilah kesalahan yang membuat orang kehilangan gerhananya. Sepotong terakhir Matahari masih terlalu terang untuk dilihat, dan langit tetap biru. Cakram hitam, cahaya putih di sekelilingnya dan bintang-bintang di siang hari hanya muncul di dalam jalur. Almería, Tripoli dan Aljir melewatkannya hanya sejauh perjalanan mobil sebentar.
+
+## Spanyol atau Mesir: ke mana sebaiknya pergi?
+
+| | Spanyol selatan | Mesir hulu |
+|---|---|---|
+| Kegelapan terlama | 4 mnt 39 dtk, Tarifa | 6 mnt 20 dtk, Luxor atau Sohag |
+| Peluang awan pada musim ini [space] | Sekitar 30% di sekitar Selat Gibraltar | Sekitar 0,7% di Luxor |
+| Ketinggian Matahari | 38 derajat: mudah ditonton dan mudah difoto bersama lanskap | 82 derajat: hampir tepat di atas kepala |
+
+Ada dua tempat di antara keduanya. Tangier memberi 11 detik lebih banyak daripada Tarifa, di seberang air. Sfax di Tunisia memberi 5 menit 39 detik dengan Matahari pada 56 derajat. Untuk Libya, Yaman dan Somalia, baca dulu saran perjalanan pemerintah Anda.
+
+Kalau Anda sama sekali tidak akan pergi, tanggal berikutnya yang perlu diingat tidak menuntut perjalanan bagi sebagian besar dunia: [[articles/next-blood-moon|Bulan merah pada akhir 2028]].
+
+## Kapan kacamata boleh dilepas?
+Pakai kacamata gerhana yang memenuhi standar ISO 12312-2 selama bagian Matahari mana pun masih terlihat. Kacamata hitam biasa tidak cukup. Di dalam jalur, dan hanya selama Matahari tertutup sepenuhnya, Anda boleh melihat tanpa kacamata [safe]. Di kota-kota pada tabel kedua saat itu tidak pernah datang.
+
+Peristiwa langit lain tahun ini ada di [[articles/sky-2027|langit 2027, bulan demi bulan]].
