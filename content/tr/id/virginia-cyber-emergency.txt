@@ -1,0 +1,20 @@
+# ebb761fb74
+T Virginia menyatakan darurat siber dan memanggil Garda Nasional
+D Gubernur Abigail Spanberger menandatangani Perintah Eksekutif 27 pada 31 Desember, menyatakan keadaan darurat atas serangan siber yang meningkat terhadap instansi negara bagian dan menyebut kecerdasan buatan sebagai penyebab serangan menjadi lebih cepat dan lebih besar. Virginia adalah negara bagian kelima yang mengambil langkah seperti ini bulan ini.
+K Perintah Eksekutif 27 ditandatangani pada 31 Desember 2026 dan menyatakan keadaan darurat
+K Perintah ini mengaktifkan Tim Dukungan Darurat Virginia, mengizinkan pengadaan darurat, dan mengaktifkan anggota Garda Nasional
+K Kantor gubernur menyebut kenaikan 3,000 persen panggilan tanggap insiden sejak 1 Desember
+U Siapa di balik serangan itu, dan data apa yang diambil
+U Apakah negara bagian lain menyusul dengan pernyataan serupa
+===
+Gubernur Abigail Spanberger menandatangani Perintah Eksekutif 27 pada 31 Desember, menyatakan keadaan darurat sebagai tanggapan atas ancaman siber yang meningkat dan serangan berkelanjutan yang mengenai instansi di seluruh Virginia. Kantornya menggambarkan ancaman itu sebagai makin cepat dan sistemik, di Virginia, di seluruh negeri, dan di seluruh dunia [gov].
+
+Perintah itu mengaktifkan Tim Dukungan Darurat Virginia, mengesahkan pengadaan dan langkah tanggap darurat, serta mengaktifkan anggota Garda Nasional Virginia untuk mendukung operasi siber. Perintah itu juga memerintahkan pemerintah negara bagian dan daerah mengerahkan sumber daya untuk bersiap menghadapi serangan, menanggapinya, dan memulihkan keadaan [gov].
+
+Alasan dalam pernyataan itu tegas soal kecerdasan buatan. Kantor gubernur menyatakan perkembangan kecerdasan buatan secara nyata menaikkan kecepatan, skala, dan optimasi serangan, dan penyedia tanggap insiden global mencatat kenaikan 3,000 persen panggilan tanggap insiden sejak 1 Desember 2026. Spanberger mengatakan pernyataan itu memungkinkan Virginia mengerahkan sumber daya dengan cepat dan memperkuat pertahanannya “terhadap pelaku jahat dan agen kecerdasan buatan yang berupaya mengganggu layanan penting” [gov] [nbc].
+
+Menurut NBC News, Virginia adalah negara bagian kelima bulan ini yang menyatakan keadaan darurat sebagai tanggapan langsung atas serangan siber atau ancaman siber terkait kecerdasan buatan: Maryland pada 11 Desember karena serangan berbasis kecerdasan buatan, termasuk pada sistem asuransi penganggurannya, Missouri empat hari kemudian, Kansas pada 21 Desember setelah serangan melumpuhkan sistem penganggurannya, dan Wyoming [nbc].
+
+Yang tidak disebutkan pernyataan itu adalah siapa di balik serangan dan apa yang diambil. Tidak ada pelaku yang disebut, tidak ada angka data yang hilang, dan tidak ada uraian peristiwa selain menyebutnya rangkaian serangan terbaru pada instansi negara bagian dan layanan penting [gov]. Efek praktisnya adalah pengadaan, koordinasi, dan mobilisasi, bukan penyelidikan pidana [gov] [nbc].
+
+Bagi siapa pun yang mengikuti kecerdasan buatan dan keamanan, bagian yang menonjol adalah cara membingkainya: sebuah negara bagian Amerika memperlakukan serangan berbantuan kecerdasan buatan sebagai dasar keadaan darurat sipil, dengan pembelian darurat dan Garda Nasional sebagai tuasnya, bukan semata urusan penegakan hukum [gov] [nbc].
