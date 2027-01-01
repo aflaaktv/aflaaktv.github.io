@@ -1,0 +1,33 @@
+# 4287d8ff15
+T Porque é que os egípcios deixaram de construir pirâmides?
+D Nenhuma razão única está provada. As pirâmides reais terminam com Ahmose I em Abidos, e depois os reis esconderam as suas tumbas no Vale dos Reis; a segurança, o segredo, a geografia e a religião provavelmente tiveram todos o seu papel.
+S **Certo:** Ahmose I, que reinou de 1550 a 1525 a.C., construiu em Abidos a última pirâmide real conhecida do Egito.
+S **Certo:** depois os reis foram enterrados no Vale dos Reis, perto de Tebas, a atual Luxor.
+S **Provável:** a segurança contou, porque as pirâmides acabavam saqueadas, diz Peter Der Manuelian.
+S **Desconhecido:** o peso exato de cada razão; não é de todo claro porque pararam.
+K Ahmose I, que reinou de 1550 a 1525 a.C., construiu em Abidos a última pirâmide real conhecida do Egito.
+K depois os reis foram enterrados no Vale dos Reis, perto de Tebas, a atual Luxor.
+K a segurança contou, porque as pirâmides acabavam saqueadas, diz Peter Der Manuelian.
+U o peso exato de cada razão; não é de todo claro porque pararam.
+===
+Nenhuma razão única está provada, e os egiptólogos dizem-no abertamente. O que está claro é a sequência: as pirâmides reais vão da pirâmide em degraus de Djoser em Sacará até Ahmose I, que reinou de 1550 a 1525 a.C. e construiu em Abidos a última pirâmide real conhecida do Egito [s1]. Depois dele, os reis foram enterrados no Vale dos Reis, perto de Tebas, a atual Luxor [s1]. Oferecem-se quatro explicações, e encaixam umas nas outras em vez de competir.
+
+## Segurança: uma pirâmide anuncia o seu tesouro
+
+Peter Der Manuelian, de Harvard, defende que, como as pirâmides acabavam saqueadas, esconder os enterros reais num vale distante, escavados na rocha e decerto vigiados, teve certamente o seu papel [s1]. Aidan Dodson, de Bristol, acrescenta que, mesmo antes de desistirem das pirâmides, os reis já tinham deixado de pôr a câmara funerária debaixo de uma: a de Ahmose ficava a mais de meio quilómetro atrás da sua pirâmide, mais para dentro do deserto [s1]. O segredo já era o caminho.
+
+## Segredo: as palavras do próprio construtor
+
+Ineni, que supervisionou a tumba de Tutmés I no vale, escreveu que escavou sozinho a tumba do rei na falésia, sem que ninguém visse nem ouvisse. Ann Macy Roth, da Universidade de Nova Iorque, diz que isto sugere obviamente que o segredo foi uma consideração importante [s1]. A tumba real confirmada mais antiga do vale é a de Tutmés I, do seu reinado de 1504 a 1492 a.C. [s1].
+
+## Geografia e religião
+
+O vale tem um pico, el-Qurn, que parece uma pirâmide, por isso, como diz Miroslav Bárta, da Universidade Carolina, as tumbas reais ali ficavam de certo modo debaixo de uma pirâmide [s1]. Tebas também passou a capital no Império Novo, e Dodson nota que o seu terreno era demasiado apertado e irregular para novas pirâmides [s1]. Bárta acrescenta uma viragem religiosa: a viagem noturna do rei pelo além tornou-se muito popular e exigia tumbas elaboradas, escavadas na rocha debaixo da terra [s1].
+
+## O que é certo e o que não é
+
+- **Certo:** a última pirâmide real é a de Ahmose em Abidos, e o vale veio depois [s1].
+- **Provável:** o saque, o segredo, o terreno apertado de Tebas e as novas crenças combinaram-se.
+- **Desconhecido:** que razão pesou mais.
+
+Entretanto, os particulares continuaram a construir pequenas pirâmides, e a Núbia adotou a forma durante séculos [s1]. Visite as tumbas sucessoras com o nosso [[articles/valley-of-the-kings|guia do Vale dos Reis]], compare [[articles/who-built-the-pyramids|quem construiu as pirâmides]] e veja [[films/pyramids|como foram construídas]].

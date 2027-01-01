@@ -1,0 +1,33 @@
+# bcb3dd55c5
+T Porque é que a Pirâmide Curvada está curvada, e pode-se entrar?
+D A inclinação muda a meio da altura, de 54 graus para 43, muito provavelmente porque os construtores alteraram o projeto durante a obra. E sim, pode-se entrar: reabriu aos visitantes em 2019 através de um túnel de 79 metros.
+S **Certo:** a Pirâmide Curvada de Dachur sobe a 54 graus e continua a 43 graus acima dos 47 metros.
+S **Provável:** o ângulo foi reduzido durante a construção, seja por instabilidade, por um colapso noutro local ou pela geometria das rampas.
+S **Certo:** abriu ao turismo em julho de 2019, pela primeira vez desde 1965, através de um túnel de 79 metros.
+S **Desconhecido:** o motivo exato dos construtores; nenhum texto da corte de Sneferu explica a mudança.
+K a Pirâmide Curvada de Dachur sobe a 54 graus e continua a 43 graus acima dos 47 metros.
+K o ângulo foi reduzido durante a construção, seja por instabilidade, por um colapso noutro local ou pela geometria das rampas.
+K abriu ao turismo em julho de 2019, pela primeira vez desde 1965, através de um túnel de 79 metros.
+U o motivo exato dos construtores; nenhum texto da corte de Sneferu explica a mudança.
+===
+A Pirâmide Curvada está curvada porque os seus construtores mudaram a inclinação a meio da altura, muito provavelmente em resposta a problemas durante a obra, e sim, pode-se entrar. Ergue-se em Dachur, cerca de 40 quilómetros a sul do Cairo, e foi construída para o rei Sneferu por volta de 2600 a.C. como a segunda das suas três pirâmides [s1].
+
+## O que se curva, exatamente?
+
+A pirâmide sobe do deserto com 54 graus de inclinação, mas acima dos 47 metros a parte superior foi construída com o ângulo mais suave de 43 graus, o que lhe dá o perfil visivelmente curvado [s1]. É um monumento de transição: um passo das pirâmides em degraus para a forma de faces lisas que se seguiu [s1]. De forma pouco comum, o seu revestimento original de calcário polido conserva-se em grande parte, ao contrário das pirâmides de Gizé, despidas do seu [s1].
+
+## Porque mudar o ângulo?
+
+Várias explicações competem. A clássica diz que o ângulo acentuado começou a mostrar sinais de instabilidade, o que obrigou a uma inclinação mais suave para evitar o colapso, e que a Pirâmide Vermelha, construída logo depois, usou 43 graus desde a base [s1]. Em 1974 Kurt Mendelssohn sugeriu que a mudança foi uma precaução depois do colapso catastrófico da pirâmide de Meidum durante a construção [s1]. Pedras danificadas e partes inacabadas no interior apoiam a preocupação com a estabilidade, mas a pirâmide não mostra deformação clara, o que enfraquece essa leitura [s1]. Outro estudo culpa a geometria das rampas: o espaço de manobra para rampas no topo tornava-se muito limitado, até impossível, com ângulos mais acentuados [s1]. Uma ideia mais simples, a de que Sneferu estava a morrer e os construtores tinham pressa, é contrariada por ele ter construído a Pirâmide Vermelha logo a seguir [s1].
+
+## Pode-se entrar?
+
+Sim. Em julho de 2019 o Egito abriu a Pirâmide Curvada ao turismo pela primeira vez desde 1965 [s1][s2]. Os visitantes chegam a duas câmaras por um túnel estreito de 79 metros a partir da entrada norte [s1], e a pequena pirâmide satélite ao lado, com 18 metros de altura, também abriu [s1]. Conte com uma descida inclinada e apertada, não com uma sala ampla, e confirme a abertura no próprio dia, porque o acesso pode mudar.
+
+## O que é certo e o que não é
+
+- **Certo:** as duas inclinações, 54 e depois 43 graus, e a reabertura de 2019 [s1][s2].
+- **Provável:** uma mudança de projeto a meio da obra, não um dano posterior.
+- **Desconhecido:** que problema forçou a mão dos construtores.
+
+Combine Dachur com o nosso [[articles/saqqara-guide|guia de Sacará]], compare o [[articles/pyramid-casing-stones|revestimento branco de Gizé]] e veja [[films/pyramids|como as pirâmides foram construídas]].
