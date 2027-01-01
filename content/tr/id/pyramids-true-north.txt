@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Bagaimana orang Mesir menyejajarkan piramida ke utara?
+D Hampir pasti dengan astronomi, tetapi metode tepatnya masih diperdebatkan. Sisi timur Piramida Agung hanya menyimpang sekitar tiga menit busur dari garis utara-selatan sejati, dan dua penjelasan yang bersaing, bintang dan bayangan ekuinoks, sama-sama cocok dengan galat itu.
+S **Pasti:** sisi timur Piramida Agung sekitar tiga menit busur dari garis utara-selatan sejati.
+S **Kemungkinan besar:** metode astronomis menetapkan meridian, karena ketelitian seperti itu sulit dicapai hanya dengan mata.
+S **Diperdebatkan:** Kate Spence mengusulkan dua bintang, Mizar dan Kochab, yang sejajar vertikal.
+S **Diperdebatkan:** Glen Dash mengusulkan bayangan tongkat pada ekuinoks musim gugur, dengan galat serupa dalam eksperimennya.
+K Sisi timur Piramida Agung sekitar tiga menit busur dari garis utara-selatan sejati.
+K Metode astronomis menetapkan meridian, karena ketelitian seperti itu sulit dicapai hanya dengan mata.
+K Kate Spence mengusulkan dua bintang, Mizar dan Kochab, yang sejajar vertikal.
+U Metode mana yang benar-benar dipakai para pembangun; tidak ada teks Mesir yang menjelaskannya dalam sumber kami.
+===
+Hampir pasti dengan astronomi, tetapi metode tepatnya masih diperdebatkan. Sisi timur Piramida Agung hanya menyimpang tiga menit busur dari garis utara-selatan sejati, seperdua puluh derajat, dan piramida Giza lainnya tidak jauh lebih buruk [s1]. Ketelitian seperti itu membuat metode astronomis untuk menemukan meridian nyaris pasti [s1].
+
+## Mengapa begitu sulit?
+
+Tidak ada bintang terang yang duduk di kutub langit utara untuk dibidik para pembangun. Polaris sekitar 43 menit busur dari kutub hari ini, dan pada zaman piramida jaraknya sekitar 25 derajat [s1]. Metode matahari yang paling jelas, membagi dua arah terbit dan terbenam, gagal dalam praktik: perlu cakrawala yang benar-benar rata, yang tidak dimiliki Giza, udara membelokkan bayangan matahari di dekat cakrawala, dan posisi matahari berubah sepanjang hari [s1].
+
+## Metode dua bintang
+
+Pada 2000 ahli Mesir Kate Spence mengusulkan bahwa para pembangun memakai dua bintang di sisi berlawanan dari kutub, Mizar dan Kochab. Garis yang menghubungkan keduanya hampir melewati kutub, jadi ketika keduanya sejajar vertikal, tali unting yang dijatuhkan saat itu akan menandai utara di tanah [s1]. Bukti terkuatnya adalah pola: galat kecil piramida Giza berubah sistematis mengikuti tanggal para raja, persis seperti yang disebabkan pergeseran lambat kutub, presesi [s1]. Kelemahannya praktis. Tali untingnya harus sangat panjang, pengamatnya jauh, dan garisnya sulit dilihat di langit gelap [s1].
+
+## Metode bayangan ekuinoks
+
+Insinyur Glen Dash mengusulkan alternatif matahari: sebuah tongkat yang bayangannya diukur pada ekuinoks musim gugur, saat siang dan malam hampir sama. Ia menguji teknik itu di Connecticut dan mendapat galat serupa dengan galat penyejajaran piramida [s2]. Piramida Agung, piramida Khafre, dan Piramida Merah di Dahshur semuanya sejajar dalam seperlima belas derajat [s2]. Dash sendiri mencatat matahari dan bintang, atau gabungan keduanya, mungkin dipakai [s2].
+
+## Apa yang pasti dan apa yang tidak
+
+- **Pasti:** penyejajarannya akurat sampai beberapa menit busur [s1][s2].
+- **Kemungkinan besar:** astronomi, bukan terkaan, yang menetapkan arahnya [s1].
+- **Tidak diketahui:** bintang, bayangan, atau keduanya.
+
+Lihat hasilnya di lokasi dengan [[articles/giza-guide|panduan Giza]] kami, baca [[articles/who-built-the-pyramids|siapa yang membangun piramida]], dan tonton [[films/pyramids|bagaimana semuanya dibangun]].

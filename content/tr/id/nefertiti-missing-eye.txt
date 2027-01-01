@@ -1,0 +1,25 @@
+# 6452cd65be
+T Mengapa patung Nefertiti kehilangan satu mata?
+D Tidak ada yang tahu pasti. Saat patung itu ditemukan pada 1912, tatahan mata kirinya sudah hilang, dan penyisiran puing tidak menemukan jejaknya. Penggalinya menyimpulkan mata itu tidak pernah dibuat, tetapi museum Berlin sendiri menyatakan kesimpulan itu kini dibahas secara kritis dan pertanyaannya masih terbuka.
+S **Pasti:** tatahan mata kiri sudah hilang saat patung ditemukan pada 6 Desember 1912, dan pencarian serta penyaringan puing tidak menemukan jejaknya.
+S **Pasti:** tidak ada jejak bahan perekat yang terdeteksi di rongga mata kiri, dan dasarnya rata, tidak cekung untuk tatahan.
+S **Diperdebatkan:** apakah mata itu tidak pernah dibuat karena patung itu model pematung; museum menyebut ini pertanyaan terbuka.
+S **Tidak diketahui:** mengapa mata kiri dibiarkan kosong, jika memang sengaja dikosongkan.
+K Tatahan mata kiri sudah hilang saat patung ditemukan pada 6 Desember 1912, dan pencarian serta penyaringan puing tidak menemukan jejaknya.
+K Tidak ada jejak bahan perekat yang terdeteksi di rongga mata kiri, dan dasarnya rata, tidak cekung untuk tatahan.
+U Apakah mata itu tidak pernah dibuat karena patung itu model pematung; museum menyebut ini pertanyaan terbuka.
+U Mengapa mata kiri dibiarkan kosong, jika memang sengaja dikosongkan.
+===
+Tidak ada yang tahu pasti. Saat patung itu ditemukan pada 1912, tatahan mata kirinya sudah hilang, dan penyisiran puing tidak menemukan jejaknya [s1]. Penggalinya menyimpulkan mata itu tidak pernah dibuat, tetapi museum Berlin sendiri menyatakan kesimpulan itu kini dibahas secara kritis dan pertanyaannya masih terbuka [s1].
+
+## Apa yang ditemukan penggalinya?
+
+Patung itu ditemukan di Tell el-Amarna pada 6 Desember 1912, di sebuah rumah yang dicatat para penggali sebagai P 47.2, kamar 19 [s1]. Ludwig Borchardt, yang memimpin penggalian, dalam buku hariannya hari itu menyebutnya patung ratu berukuran sebenarnya yang dicat [s1]. Museum menanggalkan karya itu pada sekitar 1351–1334 SM, Dinasti Kedelapan Belas, dan menyebut tingginya 49 cm; intinya batu kapur di bawah stuko dicat, dengan kuarsa dan lilin di matanya [s1].
+
+Segera setelah penemuan, Borchardt memerintahkan pencarian tatahan mata kiri yang hilang [s1]. Dalam publikasi rincinya yang pertama, pada 1923, ia menulis bahwa puing, bahkan yang sudah disingkirkan, telah dicari dan sebagian disaring: beberapa pecahan telinga lagi muncul, tetapi bukan tatahan matanya, dan ia menyimpulkan tatahan itu tidak pernah ada [s1]. Buktinya adalah rongga mata itu sendiri: tidak ada jejak bahan perekat yang terdeteksi, dan dasarnya rata serta tidak cekung untuk menampung tatahan [s1]. Sebaliknya, mata kanannya memiliki iris dan pupil dari lilin lebah berwarna hitam di bawah kristal batu yang dipoles [s1].
+
+## Apakah itu model pematung?
+
+Borchardt berargumen patung itu model pematung, dan mata yang hilang adalah salah satu buktinya: tatahan itu tak perlu dibuat, katanya, karena hanya akan meniru mata kanan [s1]. Museum berhati-hati di sini. Ia menyatakan bahwa kepastian kesimpulannya kini dibahas secara kritis, dan apakah mata yang hilang membuktikan teori model itu “masih pertanyaan terbuka”, dengan penyelidikan terbaru tidak memberi bukti yang menentukan [s1]. Museum juga mencatat patung Nefertiti dan Akhenaten tampak hampir sepenuhnya selesai, berbeda dari kepala model tanpa cat yang ditemukan bersama keduanya, jadi tidak ada tafsir yang jelas menang [s1].
+
+Untuk lebih banyak ratu Mesir, baca [[articles/how-did-cleopatra-die|bagaimana Cleopatra meninggal?]] dan [[articles/hatshepsut-statues-broken|mengapa patung-patung Hatshepsut dihancurkan?]], pilih museum dengan [[articles/which-cairo-museum|museum Kairo mana yang sebaiknya Anda kunjungi?]], dan tonton film kami tentang [[films/king-tut|King Tut]].
