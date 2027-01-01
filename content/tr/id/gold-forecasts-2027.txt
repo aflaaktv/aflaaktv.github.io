@@ -1,0 +1,45 @@
+# 2739a57e8c
+T Ramalan harga emas 2027: apa kata bank-bank, dengan nama dan tanggal
+D Sembilan nama dan apa yang mereka harapkan dari emas pada 2027, masing-masing dengan angkanya, periodenya, dan halaman tempat kami membacanya. Dan bagaimana ramalan tahun lalu berakhir.
+S Untuk akhir 2027 angkanya berkisar dari $4,100 sampai $5,000 per ounce.
+S Semuanya di atas harga akhir 2026, yang sekitar $3,570.
+S Setahun lalu Goldman Sachs dan J.P. Morgan mengharapkan jauh lebih tinggi untuk 2026 daripada yang dicapai emas.
+S Kami tidak menambahkan ramalan sendiri.
+===
+Bank menerbitkan ramalan emas dan mengubahnya beberapa kali setahun. Berikut yang terbaru yang bisa kami baca, dalam dolar AS per troy ounce. Lihat periodenya sebelum membandingkan: rata-rata setahun penuh dan harga bulan terakhirnya adalah dua hal berbeda.
+
+| Siapa | Ramalan | Untuk | Diterbitkan |
+|---|---|---|---|
+| J.P. Morgan Wealth Management | sekitar $4,600 | akhir 2027 | 29 Des 2026 [jpm] |
+| Standard Chartered | $4,500 | rata-rata, Januari sampai Maret 2027 | 28 Des 2026 [stan] |
+| ING | $4,200 | rata-rata 2027 | 21 Des 2026 [ing] |
+| ING | $4,500 | rata-rata, Oktober sampai Desember 2027 | 21 Des 2026 [ing] |
+| Commerzbank | $4,100 | akhir 2027 | 16 Des 2026 [commerz] |
+| Bank of America | $4,438 | rata-rata 2027 | 3 Des 2026 [bofa] |
+| UBS | $5,000 | Desember 2027 | 18 Nov 2026 [ubs] |
+| Goldman Sachs | $4,650 | Desember 2027 | 14 Nov 2026 [goldman] |
+| Bank Dunia | $4,250 | rata-rata 2027 | Oktober 2026 [world] |
+| Survei Reuters terhadap 30 analis dan pedagang | $4,650 | ramalan tengah untuk 2027 | 27 Okt 2026 [poll] |
+
+Tanggalnya adalah tanggal laporan tempat kami membaca angkanya. J.P. Morgan memberi rentang di sekitar angkanya, dari $4,450 sampai $4,750 [jpm].
+
+## Mengapa angkanya berbeda
+
+Sebagian besar selisihnya datang dari satu pertanyaan: kapan Federal Reserve Amerika berhenti menaikkan suku bunga? [[articles/why-gold-moves|Suku bunga tinggi menekan emas]], dan tiap bank membaca kalender dengan caranya sendiri.
+
+- **Goldman Sachs** memperkirakan satu kenaikan lagi pada Maret 2027 dan pemotongan pertama baru pada Desember. Angkanya diturunkan dari $4,800 [goldman].
+- **ING** memperkirakan kenaikan pada Januari dan pemotongan pada kuartal terakhir, jadi sebagian besar pemulihannya datang di akhir tahun [ing].
+- **Commerzbank** melihat kenaikan berakhir pada kuartal pertama dan tidak ada pemotongan sebelum 2028. Bulan Juli pihaknya menyebut $5,000 [commerz].
+- **Bank Dunia** paling hati-hati. Rata-rata 2027-nya lebih rendah daripada $4,600 yang diberikannya untuk 2026, dan memperkirakan $4,000 untuk 2028 [world].
+
+## Bagaimana ramalan tahun lalu?
+
+Pada Januari 2026 Goldman Sachs menaikkan angkanya untuk Desember 2026 menjadi $5,400 [goldman26]. Pada Februari J.P. Morgan menyebut $6,300 pada akhir tahun [jpm26]. Pada pagi 31 Desember emas berada di $3,571.76 [reuters]. Itu sekitar sepertiga di bawah angka pertama dan lebih dari 40% di bawah angka kedua.
+
+Tidak ada yang menyembunyikan apa pun. Bank menulis dengan apa yang mereka tahu di musim dingin, lalu perang, minyak yang lebih mahal, dan dua kenaikan suku bunga mengubah tahun itu. Inilah alasan terbaik membaca ramalan sebagai pendapat bertanggal, bukan janji.
+
+## Bagaimana kami menjaga halaman ini
+
+Kami hanya mencantumkan lembaga yang mencantumkan namanya pada sebuah angka, dengan halaman tempat kami membacanya. Kami tidak merata-ratakannya dan tidak menambahkan ramalan sendiri. Tidak ada apa pun di sini yang menyuruh Anda membeli atau menjual.
+
+Untuk harganya sendiri, lihat [[economy/gold-price|emas hari ini]].
