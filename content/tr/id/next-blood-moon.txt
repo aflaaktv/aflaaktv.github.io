@@ -1,0 +1,61 @@
+# 406852aff3
+T Kapan gerhana bulan total berikutnya? Bukan pada 2027, melainkan 31 Desember 2028
+D Gerhana bulan total berikutnya pada 31 Desember 2028, malam tahun baru. Eropa, Afrika, Asia dan Australia akan melihatnya. Sebagian besar Amerika menunggu sampai Juni 2029.
+S Totalitas pada 31 Desember 2028 berlangsung sekitar 1 jam 12 menit, dari 16:16 sampai 17:28 UTC.
+S Ini juga bulan biru: bulan purnama kedua pada Desember itu.
+S Yang berikutnya untuk Amerika adalah malam 25 sampai 26 Juni 2029.
+S 2027 punya tiga gerhana bulan samar dan tak satu pun memerahkan Bulan.
+K Tanggal dan jam setiap gerhana bulan berabad-abad ke depan.
+K Aman dilihat dengan mata telanjang, dari awal sampai akhir.
+U Seberapa merah Bulan nanti. Awan dan debu vulkanik di udara tinggi bisa mengubahnya dari jingga menjadi hampir hitam.
+U Cuaca pada malam itu.
+===
+Gerhana bulan total terakhir pada 3 Maret 2026. Yang berikutnya pada **31 Desember 2028**, hampir tiga tahun kemudian [nasa]. Di antaranya hanya gerhana samar atau sebagian.
+
+## Di mana gerhana bulan 31 Desember 2028 bisa dilihat?
+Bulan merah sepenuhnya selama 1 jam 12 menit [wise]. Waktu di bawah ini waktu setempat, dan ketinggian Bulan adalah hitungan kami sendiri.
+
+| Kota | Merah penuh dari, sampai | Posisi Bulan |
+|---|---|---|
+| London | 4:16 sampai 5:28 sore | Sedang terbit: cari pandangan terbuka ke timur laut |
+| Paris, Berlin, Roma | 5:16 sampai 6:28 sore | Rendah di timur |
+| Madrid | 5:48 sampai 6:28 sore | Terbit sudah merah |
+| Athena, Kairo | 6:16 sampai 7:28 malam | Rendah, lalu naik |
+| Istanbul, Nairobi, Mekah | 7:16 sampai 8:28 malam | Naik di timur |
+| Dubai | 8:16 sampai 9:28 malam | Tinggi |
+| Delhi | 9:46 sampai 10:58 malam | Tinggi |
+| Jakarta | 11:16 malam sampai 12:28 dini hari | Tinggi |
+| Beijing | 12:16 sampai 1:28 dini hari, 1 Januari | Hampir tepat di atas |
+| Tokyo | 1:16 sampai 2:28 dini hari, 1 Januari | Tinggi |
+| Sydney | 3:16 sampai 4:28 dini hari, 1 Januari | Rendah di barat |
+| New York, Los Angeles, São Paulo | Tidak terlihat | Saat itu siang |
+
+Di Asia dan Australia, Bulan yang merah menggantung di atas kembang api tahun baru atau terbit tepat setelahnya.
+
+## Kapan gerhana bulan total berikutnya di Amerika?
+Pada malam 25 sampai 26 Juni 2029. Totalitasnya 1 jam 42 menit, salah satu yang panjang [nasa]. Ia mulai sekitar pukul 10:31 malam di New York dan pukul 9:31 malam di Chicago. Di Los Angeles Bulan terbit sudah dalam gerhana. Eropa Barat dan Afrika melihatnya sebelum fajar pada 26 Juni.
+
+## Setiap gerhana bulan sampai 2029
+
+| Tanggal | Jenis | Apakah Bulan menjadi merah? |
+|---|---|---|
+| 20 Februari 2027 | Penumbra | Tidak, hanya sedikit meredup |
+| 18 Juli 2027 | Penumbra | Tidak, tak ada yang terlihat |
+| 17 Agustus 2027 | Penumbra | Tidak, hampir tak terlihat |
+| 12 Januari 2028 | Sebagian, 56 menit | Tidak, sedikit tergigit |
+| 6 Juli 2028 | Sebagian, 2 jam 21 menit | Gigitan gelap, sedikit tembaga di tepinya |
+| **31 Desember 2028** | **Total, 1 jam 12 menit** | **Ya** |
+| 26 Juni 2029 | Total, 1 jam 42 menit | Ya |
+| 20 Desember 2029 | Total, 54 menit | Ya, di seluruh Eropa, Afrika, Asia dan Amerika |
+
+Tanggal dalam UTC dan berasal dari daftar NASA [nasa].
+
+## Mengapa Bulan menjadi merah?
+Bumi berdiri di antara Matahari dan Bulan dan menghalangi cahaya langsung. Sedikit cahaya masih dibelokkan melalui udara Bumi, dan udara itu sebagian besar meloloskan warna merah. NASA mengatakannya dengan baik: seolah semua matahari terbit dan terbenam di dunia diproyeksikan ke Bulan [why].
+
+Jadi warnanya adalah laporan tentang langit kita sendiri. Setelah letusan gunung berapi besar, Bulan bisa menjadi sangat gelap.
+
+## Perlu kacamata atau teleskop?
+Tidak perlu keduanya. Gerhana bulan adalah cahaya bulan, dan cahaya bulan aman. Binokular membuat warnanya lebih kaya [why]. Hanya gerhana Matahari yang perlu pelindung, seperti [[articles/eclipse-2027-cities|yang pada 2 Agustus 2027]].
+
+Untuk apa yang bisa Anda lihat sebelum itu, lihat [[articles/sky-2027|langit 2027, bulan demi bulan]], atau tanggal [[articles/full-moons-2027|setiap bulan purnama 2027]].

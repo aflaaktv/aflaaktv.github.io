@@ -1,0 +1,52 @@
+# 9a2ab09586
+T Akankah Apophis menabrak Bumi pada 2029? Tidak, tetapi Anda mungkin melihatnya lewat
+D Apophis akan melewati Bumi pada 13 April 2029 dengan jarak kurang dari 32000 km, lebih dekat daripada beberapa satelit. Di Eropa dan Afrika Anda bisa melihatnya dengan mata telanjang.
+S Tidak ada risiko: NASA dan ESA telah menyingkirkan kemungkinan tabrakan selama setidaknya 100 tahun.
+S Saat terdekat adalah 21:45 UTC pada Jumat 13 April 2029.
+S Ia akan tampak seperti bintang biasa yang terlihat bergerak, bukan bola api.
+S Benda sebesar ini datang sedekat ini hanya sekali dalam ribuan tahun.
+K Jalurnya pada 2029, sampai dalam beberapa kilometer.
+K Bahwa ia lewat di dalam cincin satelit geostasioner.
+U Ukuran dan bentuk persisnya: 340 m dan 375 m keduanya sudah diterbitkan, dan bentuknya lebih panjang daripada lebarnya.
+U Bagaimana tarikan Bumi mengubah putaran dan permukaannya. Dua wahana antariksa akan menyelidikinya.
+===
+Apophis tidak akan menabrak Bumi pada 2029, dan NASA menyatakan tidak ada risiko selama setidaknya 100 tahun [jpl]. Yang akan terjadi lebih langka daripada kedengarannya: batu selebar lebih dari 300 meter akan melintas di antara kita dan satelit televisi kita sendiri.
+
+## Seberapa dekat Apophis akan datang?
+
+| | Jarak dari permukaan Bumi |
+|---|---|
+| Stasiun antariksa | Sekitar 400 km |
+| **Apophis, 13 April 2029** | **Kurang dari 32000 km** [jpl] |
+| Satelit geostasioner | Sekitar 36000 km |
+| Bulan | Sekitar 384000 km dari pusat ke pusat |
+
+ESA memperkirakan benda sebesar ini datang sedekat ini hanya sekali dalam 5000 sampai 10000 tahun [ramses].
+
+## Di mana dan kapan Apophis bisa dilihat?
+Anda perlu tempat gelap di sisi Bumi yang menghadapnya: Eropa, Afrika atau Asia barat. Ia paling terang pada sekitar 20:35 UTC, satu jam sebelum saat terdekat, dengan magnitudo 3.1 [space]. Itu seperti salah satu bintang redup di Biduk. Langit pedesaan yang gelap menampakkannya dengan mudah. Kota bisa menyembunyikannya.
+
+| Tempat | Paling terang | Terdekat |
+|---|---|---|
+| Kepulauan Canaria, Inggris, Portugal | 9:35 malam | 10:45 malam |
+| Maroko, Mauritania | 8:35 malam | 9:45 malam |
+| Spanyol, Prancis, Jerman, Italia, Mesir | 10:35 malam | 11:45 malam |
+| Yunani, Turki, Arab Saudi, Kenya | 11:35 malam | 12:45 dini hari, 14 April |
+| Amerika, Asia timur, Australia | Bukan yang terbaik: siang, atau terlalu larut | |
+
+Tenerife, Mauritania dan Maroko adalah tempat yang disarankan seorang penulis Space.com, karena udara kering dan sedikit awan [space]. Malam itu tanpa bulan, yang membantu.
+
+Apa yang harus dicari? Bintang yang tidak ada di peta. Amati ia terhadap tetangganya dan dalam 5 sampai 10 menit Anda melihatnya telah bergerak [space]. Ia tidak meninggalkan ekor dan tidak memancarkan kilatan.
+
+## Mengapa orang mengira benda ini akan menabrak kita?
+Apophis ditemukan pada 19 Juni 2004, dan perhitungan pertama belum bisa menyingkirkan kemungkinan tabrakan [nasa]. Dengan lebih banyak pengamatan, tabrakan 2029 disingkirkan, tetapi peluang kecil pada 2068 masih ada. Pada Maret 2021 antena radar mengukur jaraknya sampai dalam 150 meter saat benda itu berjarak 17 juta km. Itu menutup kemungkinan terakhir [jpl].
+
+Jika benda sebesar ini benar-benar menabrak, kerusakannya akan mencapai beberapa ratus kilometer [plan]. Ia tidak akan mengakhiri kehidupan di Bumi. Ledakan [[articles/tunguska-event|Tunguska pada 1908]] berasal dari benda yang jauh lebih kecil.
+
+## Apa yang akan dilakukan wahana antariksa di sana?
+- **Ramses** adalah wahana Eropa, dibangun bersama Jepang. Ia harus berangkat pada April 2028 untuk tiba pada Februari 2029, dan akan berada di samping Apophis selama seluruh lintasan dekat itu [ramses].
+- **OSIRIS-APEX** adalah wahana Amerika. Ia sudah membawa pulang sampel asteroid Bennu, yang ada di gambar di atas. Ia mencapai Apophis tak lama setelah saat terdekat [nasa].
+
+Pertanyaan ini berguna, bukan hanya penasaran. Untuk mendorong asteroid berbahaya suatu hari nanti, kita harus tahu apakah ia batu padat atau tumpukan batu lepas.
+
+Pengunjung yang lebih kecil datang setiap tahun sebagai bintang jatuh: lihat [[articles/meteor-showers-2027|hujan meteor mana yang layak pada 2027]]. Dan tiga benda datang dari jauh lebih jauh, [[articles/interstellar-visitors|dari luar tata surya]].
