@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Privatësia
 Një llogari vetëm nëse e do.
 Vizitat
@@ -26,7 +26,7 @@ Nga YouTube nuk ngarkohet asgjë derisa të shtypësh butonin e luajtjes. Që ng
 Gjuha e parë
 Kur e hap aflaak.tv pa një gjuhë në adresë, serveri ynë e lexon nga adresa jote IP vendin e lidhjes sate për të zgjedhur gjuhën e parë. Nuk ruajmë as adresën, as vendin, dhe një gjuhë që e zgjedh vetë ka gjithmonë përparësi.
 Në pajisjen tënde
-Gjuha që zgjedh mbahet mend në shfletuesin tënd. Mund ta fshish në çdo kohë bashkë me të dhënat e sajteve në shfletues. Loja Gjej objektin i ruan në shfletuesin tënd përgjigjet, pikët dhe ditët e tua radhazi. Ajo mban mend edhe votat e tua. Hamendjet e tua në lojë mbeten në pajisjen tënde; kur e mbaron objektin e ditës, na dërgohen vetëm pikët e tua, për të treguar si qëndron mes lojtarëve të asaj dite. Monedha që zgjidhni në një faqe me çmime mbahet mend në shfletuesin tuaj.
+Gjuha që zgjedh mbahet mend në shfletuesin tënd. Mund ta fshish në çdo kohë bashkë me të dhënat e sajteve në shfletues. Loja Gjej objektin i ruan në shfletuesin tënd përgjigjet, pikët dhe ditët e tua radhazi. Ajo mban mend edhe votat e tua. Hamendjet e tua në lojë mbeten në pajisjen tënde; kur e mbaron objektin e ditës, na dërgohen vetëm pikët e tua, për të treguar si qëndron mes lojtarëve të asaj dite. Monedha që zgjidhni në një faqe me çmime mbahet mend në shfletuesin tuaj. Kur hap faqen e çmimit të arit, shfletuesi yt i kërkon çmimin më të ri gold-api.com, prandaj ai shërbim e sheh adresën tënde IP.
 Votimet dhe loja e përditshme
 Ruajmë sa vota mori çdo përgjigje dhe, për çdo ditë të lojës, sa lojtarë arritën çdo rezultat. Nuk ruajmë kush votoi ose kush luajti, as një emër ose llogari bashkë me të. Që një votë ose rezultat të numërohet një herë, ruajmë deri të nesërmen kode të koduara të rrjetit dhe të një numri të rastit nga shfletuesi yt.
 Ku ruhen të dhënat

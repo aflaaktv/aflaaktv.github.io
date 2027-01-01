@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Personvern
 En konto bare hvis du vil ha en.
 Besøk
@@ -26,7 +26,7 @@ Ingenting lastes fra YouTube før du trykker på spill av. Fra da av gjelder per
 Det første språket
 Når du åpner aflaak.tv uten et språk i adressen, leser serveren vår landet for tilkoblingen din fra IP-adressen din for å velge det første språket. Vi beholder verken adressen eller landet, og et språk du selv velger, går alltid først.
 På enheten din
-Språket du velger, huskes i nettleseren din. Du kan slette det når som helst sammen med nettleserens nettstedsdata. Spillet Gjett gjenstanden lagrer svarene, poengene og dagene dine på rad i nettleseren din. Det husker også stemmene dine. Gjetningene dine i spillet blir på enheten din; når du er ferdig med dagens gjenstand, sendes bare poengene dine til oss, for å vise hvordan du ligger an sammenlignet med spillerne den dagen. Valutaen du velger på en side med priser, huskes i nettleseren din.
+Språket du velger, huskes i nettleseren din. Du kan slette det når som helst sammen med nettleserens nettstedsdata. Spillet Gjett gjenstanden lagrer svarene, poengene og dagene dine på rad i nettleseren din. Det husker også stemmene dine. Gjetningene dine i spillet blir på enheten din; når du er ferdig med dagens gjenstand, sendes bare poengene dine til oss, for å vise hvordan du ligger an sammenlignet med spillerne den dagen. Valutaen du velger på en side med priser, huskes i nettleseren din. Når du åpner siden med gullprisen, henter nettleseren din den nyeste prisen fra gold-api.com, og den tjenesten ser derfor IP-adressen din.
 Avstemninger og det daglige spillet
 Vi lagrer hvor mange stemmer hvert svar fikk, og for hver dag i spillet hvor mange spillere som nådde hver poengsum. Vi lagrer ikke hvem som stemte eller spilte, og heller ikke et navn eller en konto sammen med det. For at en stemme eller en poengsum skal telle én gang, beholder vi krypterte koder for nettverket og for et tilfeldig tall fra nettleseren din til neste dag.
 Hvor opplysningene lagres

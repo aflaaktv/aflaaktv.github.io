@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Datenschutz
 Ein Konto nur, wenn du eins willst.
 Besuche
@@ -26,7 +26,7 @@ Von YouTube wird nichts geladen, bis du auf Abspielen drückst. Ab dann gilt die
 Die erste Sprache
 Wenn du aflaak.tv ohne eine Sprache in der Adresse öffnest, liest unser Server aus deiner IP-Adresse das Land deiner Verbindung, um die erste Sprache zu wählen. Wir bewahren weder die Adresse noch das Land auf, und eine Sprache, die du selbst wählst, hat immer Vorrang.
 Auf deinem Gerät
-Die Sprache, die du wählst, merkt sich dein Browser. Du kannst sie jederzeit mit den Websitedaten deines Browsers löschen. Das Spiel „Errate das Fundstück“ bewahrt deine Antworten, deine Punkte und deine Tage in Folge in deinem Browser auf. Es merkt sich auch deine Abstimmungen. Deine Tipps im Spiel bleiben auf deinem Gerät; wenn du das Objekt des Tages beendest, werden nur deine Punkte an uns geschickt, um zu zeigen, wie du im Vergleich zu den Spielern dieses Tages stehst. Die Währung, die du auf einer Seite mit Preisen wählst, merkt sich dein Browser.
+Die Sprache, die du wählst, merkt sich dein Browser. Du kannst sie jederzeit mit den Websitedaten deines Browsers löschen. Das Spiel „Errate das Fundstück“ bewahrt deine Antworten, deine Punkte und deine Tage in Folge in deinem Browser auf. Es merkt sich auch deine Abstimmungen. Deine Tipps im Spiel bleiben auf deinem Gerät; wenn du das Objekt des Tages beendest, werden nur deine Punkte an uns geschickt, um zu zeigen, wie du im Vergleich zu den Spielern dieses Tages stehst. Die Währung, die du auf einer Seite mit Preisen wählst, merkt sich dein Browser. Wenn du die Seite zum Goldpreis öffnest, fragt dein Browser bei gold-api.com nach dem neuesten Preis; dieser Dienst sieht deshalb deine IP-Adresse.
 Abstimmungen und das tägliche Spiel
 Wir speichern, wie viele Stimmen jede Antwort bekommen hat und für jeden Tag des Spiels, wie viele Spieler welche Punktzahl erreicht haben. Wir speichern nicht, wer abgestimmt oder gespielt hat, und auch keinen Namen und kein Konto dazu. Damit eine Stimme oder ein Ergebnis nur einmal zählt, bewahren wir bis zum nächsten Tag verschlüsselte Codes des Netzwerks und einer Zufallszahl aus deinem Browser auf.
 Wo die Daten liegen

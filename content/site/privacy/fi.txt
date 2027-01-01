@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Tietosuoja
 Tili vain, jos haluat sellaisen.
 Käynnit
@@ -26,7 +26,7 @@ Mitään ei ladata palvelusta YouTube ennen kuin painat toistopainiketta. Siitä
 Ensimmäinen kieli
 Kun avaat aflaak.tv-sivuston ilman kieltä osoitteessa, palvelimemme lukee IP-osoitteestasi yhteytesi maan valitakseen ensimmäisen kielen. Emme säilytä osoitetta emmekä maata, ja itse valitsemasi kieli on aina etusijalla.
 Laitteellasi
-Valitsemasi kieli muistetaan selaimessasi. Voit tyhjentää sen milloin tahansa selaimesi sivustotietojen mukana. Arvaa esine -peli säilyttää vastauksesi, pisteesi ja peräkkäiset päiväsi selaimessasi. Se muistaa myös äänesi. Arvauksesi pelissä pysyvät laitteellasi; kun saat päivän esineen valmiiksi, meille lähetetään vain pisteesi, jotta voimme näyttää, miten pärjäät sen päivän pelaajiin verrattuna. Valuutta, jonka valitset hintasivulla, muistetaan selaimessasi.
+Valitsemasi kieli muistetaan selaimessasi. Voit tyhjentää sen milloin tahansa selaimesi sivustotietojen mukana. Arvaa esine -peli säilyttää vastauksesi, pisteesi ja peräkkäiset päiväsi selaimessasi. Se muistaa myös äänesi. Arvauksesi pelissä pysyvät laitteellasi; kun saat päivän esineen valmiiksi, meille lähetetään vain pisteesi, jotta voimme näyttää, miten pärjäät sen päivän pelaajiin verrattuna. Valuutta, jonka valitset hintasivulla, muistetaan selaimessasi. Kun avaat kullan hinnan sivun, selaimesi hakee uusimman hinnan osoitteesta gold-api.com, joten tuo palvelu näkee IP-osoitteesi.
 Äänestykset ja päivittäinen peli
 Säilytämme, kuinka monta ääntä kukin vastaus sai, ja jokaiselta pelin päivältä, kuinka moni pelaaja sai minkäkin pistemäärän. Emme säilytä, kuka äänesti tai pelasi, emmekä siihen liittyvää nimeä tai tiliä. Jotta ääni tai tulos laskettaisiin kerran, säilytämme verkon ja selaimesi satunnaisluvun salattuja koodeja seuraavaan päivään.
 Missä tietoja säilytetään

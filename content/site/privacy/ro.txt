@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Confidențialitate
 Un cont doar dacă vrei unul.
 Vizite
@@ -26,7 +26,7 @@ Nimic nu se încarcă de pe YouTube până nu apeși redarea. Din acel moment se
 Prima limbă
 Când deschizi aflaak.tv fără o limbă în adresă, serverul nostru citește din adresa ta IP țara conexiunii tale, ca să aleagă prima limbă. Nu păstrăm nici adresa, nici țara, iar o limbă aleasă de tine are întotdeauna prioritate.
 Pe dispozitivul tău
-Limba pe care o alegi este ținută minte în browserul tău. O poți șterge oricând împreună cu datele site-urilor din browser. Jocul Ghicește obiectul păstrează în browserul tău răspunsurile, punctele și zilele tale la rând. Ține minte și voturile tale. Încercările tale din joc rămân pe dispozitivul tău; când termini obiectul zilei, ni se trimit doar punctele tale, ca să arătăm cum stai față de jucătorii din acea zi. Moneda pe care o alegeți pe o pagină cu prețuri este reținută în browserul dumneavoastră.
+Limba pe care o alegi este ținută minte în browserul tău. O poți șterge oricând împreună cu datele site-urilor din browser. Jocul Ghicește obiectul păstrează în browserul tău răspunsurile, punctele și zilele tale la rând. Ține minte și voturile tale. Încercările tale din joc rămân pe dispozitivul tău; când termini obiectul zilei, ni se trimit doar punctele tale, ca să arătăm cum stai față de jucătorii din acea zi. Moneda pe care o alegeți pe o pagină cu prețuri este reținută în browserul dumneavoastră. Când deschizi pagina cu prețul aurului, browserul tău cere cel mai nou preț de la gold-api.com, așa că acel serviciu îți vede adresa IP.
 Voturile și jocul zilnic
 Păstrăm câte voturi a primit fiecare răspuns și, pentru fiecare zi a jocului, câți jucători au atins fiecare scor. Nu păstrăm cine a votat sau cine a jucat, nici un nume sau un cont legat de asta. Pentru ca un vot sau un scor să se numere o singură dată, păstrăm până a doua zi coduri cifrate ale rețelei și ale unui număr aleatoriu din browserul tău.
 Unde sunt păstrate datele

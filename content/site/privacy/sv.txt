@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Integritet
 Ett konto bara om du vill ha ett.
 Besök
@@ -26,7 +26,7 @@ Ingenting laddas från YouTube förrän du trycker på spela. Från och med då 
 Det första språket
 När du öppnar aflaak.tv utan ett språk i adressen läser vår server av din anslutnings land från din IP-adress för att välja det första språket. Vi sparar varken adressen eller landet, och ett språk du själv väljer går alltid först.
 På din enhet
-Språket du väljer sparas i din webbläsare. Du kan rensa det när som helst tillsammans med webbläsarens webbplatsdata. Spelet Gissa föremålet sparar dina svar, dina poäng och dina dagar i rad i din webbläsare. Det minns också dina röster. Dina gissningar i spelet stannar på din enhet; när du har klarat dagens föremål skickas bara dina poäng till oss, för att visa hur du ligger till jämfört med den dagens spelare. Valutan du väljer på en sida med priser sparas i din webbläsare.
+Språket du väljer sparas i din webbläsare. Du kan rensa det när som helst tillsammans med webbläsarens webbplatsdata. Spelet Gissa föremålet sparar dina svar, dina poäng och dina dagar i rad i din webbläsare. Det minns också dina röster. Dina gissningar i spelet stannar på din enhet; när du har klarat dagens föremål skickas bara dina poäng till oss, för att visa hur du ligger till jämfört med den dagens spelare. Valutan du väljer på en sida med priser sparas i din webbläsare. När du öppnar sidan med guldpriset hämtar din webbläsare det senaste priset från gold-api.com, och den tjänsten ser därför din IP-adress.
 Omröstningar och det dagliga spelet
 Vi sparar hur många röster varje svar fick och, för varje dag i spelet, hur många spelare som nådde varje poängtal. Vi sparar inte vem som röstade eller spelade, och inte heller något namn eller konto med det. För att en röst eller ett resultat ska räknas en gång sparar vi krypterade koder för nätverket och för ett slumptal från din webbläsare till nästa dag.
 Var uppgifterna finns

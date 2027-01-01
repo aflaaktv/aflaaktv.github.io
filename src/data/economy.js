@@ -1,4 +1,7 @@
-// The words of the gold price page (economy/gold-price/) and of its door. It is written in English and Arabic.
+// The words of the gold price page (economy/gold-price/) and of its door: English and Arabic here, the other languages in economy.txt
+// (a block for each language: `== code`, then one line for each key below, in this order; a missing line stops the build).
+import fs from 'node:fs';
+const KEYS = 'gold goldTitle goldDek card open texts karat fine perGram ounce up down same read utc saved bank source closed world asks calc calcSub weight kind work metal making total none chart chartSub 31 92 366 top low end chartSay chartSource table tableSub currency advice'.split(' ');
 export const economy = {
   en: {
     name: 'Economy', lead: 'The price of gold in your own currency, why it rises and falls, and what the banks expect. Figures with their sources, in plain words.',
@@ -33,6 +36,12 @@ export const economy = {
     advice: 'هذه الصفحات للمعلومات فقط. ليست نصيحة استثمارية، والسعر الماضي لا يَعِد بشيء عن السعر القادم.', on: 'في هذه الصفحة', more: 'اقرأ أيضًا',
   },
 };
+const marks = (t) => (t.match(/\{\w\}/g) ?? []).sort().join(), base = (k) => (/^\d/.test(k) ? economy.en.periods[k] : economy.en[k]);
+for (const b of fs.readFileSync('src/data/economy.txt', 'utf8').split(/^== /m).slice(1)) {
+  const [code, ...t] = b.trim().split('\n'), o = { periods: {} };
+  if (t.length !== KEYS.length || t.some((x, i) => !x.trim() || marks(x) !== marks(base(KEYS[i])))) throw new Error(`src/data/economy.txt: ${code} has ${t.length} of ${KEYS.length} lines, or a {mark} is missing in: ${KEYS.filter((k, i) => marks(t[i] ?? '') !== marks(base(k))).join(' ')}`);
+  KEYS.forEach((k, i) => { if (/^\d/.test(k)) o.periods[k] = t[i]; else o[k] = t[i]; }); economy[code] = o;
+}
 // The currencies of the table on the gold page: one order for every language.
 export const TABLE = ['USD', 'EUR', 'GBP', 'INR', 'JPY', 'CNY', 'CAD', 'AUD', 'CHF', 'BRL', 'MXN', 'TRY', 'IDR', 'ZAR', 'PKR', 'AED', 'SAR'];
 export const economyLangs = Object.keys(economy);
