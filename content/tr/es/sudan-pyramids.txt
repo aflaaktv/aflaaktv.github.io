@@ -1,0 +1,29 @@
+# 85404667c1
+T ¿Tiene Sudán más pirámides que Egipto?
+D Sí. En Sudán siguen en pie al menos 230 pirámides antiguas, y algunas cuentas llegan a 255, frente a unas 120 o 140 en Egipto. Son tumbas reales kushitas: más pequeñas, más empinadas y mucho más numerosas que los gigantes de Guiza.
+S **Confirmado:** en Sudán siguen en pie al menos 230 pirámides antiguas, y algunas cuentas llegan a 255, a fecha de 2025.
+S **Confirmado:** el total de Egipto está entre 120 y 140 con el mismo criterio.
+S **Confirmado:** las pirámides de Sudán eran tumbas kushitas, con el difunto enterrado debajo y no dentro.
+S **Discutido:** los totales exactos, porque lo que cuenta como pirámide conservada varía de un estudio a otro.
+K En Sudán siguen en pie al menos 230 pirámides antiguas, y algunas cuentas llegan a 255, a fecha de 2025.
+K El total de Egipto está entre 120 y 140 con el mismo criterio.
+K Las pirámides de Sudán eran tumbas kushitas, con el difunto enterrado debajo y no dentro.
+U los totales exactos, porque lo que cuenta como pirámide conservada varía de un estudio a otro.
+===
+Sí, Sudán tiene más pirámides que Egipto, y por un margen amplio. Guinness World Records cuenta al menos 230 pirámides antiguas en pie en Sudán, con estimaciones que llegan a 255, frente a entre 120 y 140 en el vecino Egipto [s1]. La sorpresa se disipa al verlas: no compiten con Guiza en tamaño, sino que son una tradición distinta y posterior, que levantó muchas pirámides pequeñas en lugar de unas pocas enormes.
+
+## ¿Quiénes las construyeron y por qué allí?
+
+Las levantó a lo largo de unos mil años el reino de Kush, que floreció en el valle del Nilo de Nubia desde alrededor del 780 a. C. hasta el 330 d. C. [s1]. Los reyes kushitas llegaron a gobernar Egipto durante un tiempo y se llevaron a casa las ideas egipcias sobre el más allá: como las de Egipto, las pirámides de Sudán eran tumbas de reyes y altos funcionarios [s1]. Hay una diferencia que importa. En Sudán el difunto se depositaba bajo la pirámide y no dentro de ella, así que la pirámide funciona más bien como una lápida monumental sobre un enterramiento inferior [s1][s2].
+
+## ¿Cómo son?
+
+Las pirámides kushitas son mucho más pequeñas que las grandes construcciones de Egipto, con las caras más empinadas y la cúspide más puntiaguda [s1]. La mayor, la pirámide de Taharqa, que gobernó Kush y Egipto del 690 al 664 a. C., tenía una base cuadrada de 51,75 metros y alcanzaba entre 40 y 50 metros de altura cuando estaba completa [s1]. Se agrupan en cementerios reales como El-Kurru, Nuri, Jebel Barkal y Meroe [s2]. Solo en Nuri hubo una vez al menos 82 pirámides, de las que quedan 25 en pie [s1]. Las de Meroe llevan motivos egipcios y entre ellas están las de reinas como Amanirenas y Amanishaketo [s2], aunque muchas perdieron la punta cuando un buscador de tesoros destruyó más de 40 en la década de 1830 [s2].
+
+## Lo que es seguro y lo que no
+
+- **Seguro:** Sudán supera a Egipto en pirámides antiguas en pie, al menos 230 frente a un máximo de 140 [s1].
+- **Seguro:** son tumbas kushitas más pequeñas y empinadas, con el enterramiento debajo [s1].
+- **Discutido:** los totales exactos a ambos lados de la frontera.
+
+Compárelas con [[films/pyramids|cómo se construyeron las pirámides de Egipto]], [[articles/why-stop-building-pyramids|por qué Egipto dejó de construirlas]] y [[articles/who-built-the-pyramids|quién construyó las pirámides de Guiza]].

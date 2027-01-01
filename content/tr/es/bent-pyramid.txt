@@ -1,0 +1,33 @@
+# bcb3dd55c5
+T ¿Por qué está doblada la Pirámide Acodada y se puede entrar?
+D Su pendiente cambia a media altura, de 54 grados a 43, muy probablemente porque los constructores cambiaron el diseño durante la obra. Y sí, se puede entrar: reabrió a los visitantes en 2019 por un túnel de 79 metros.
+S **Confirmado:** la Pirámide Acodada de Dahshur sube a 54 grados y luego sigue a 43 grados por encima de los 47 metros.
+S **Probable:** el ángulo se redujo durante la construcción, fuera por inestabilidad, por un derrumbe en otra obra o por la geometría de las rampas.
+S **Confirmado:** abrió al turismo en julio de 2019, por primera vez desde 1965, a través de un túnel de 79 metros.
+S **Desconocido:** el motivo exacto de los constructores; ningún texto de la corte de Sneferu explica el cambio.
+K la Pirámide Acodada de Dahshur sube a 54 grados y luego sigue a 43 grados por encima de los 47 metros.
+K el ángulo se redujo durante la construcción, fuera por inestabilidad, por un derrumbe en otra obra o por la geometría de las rampas.
+K abrió al turismo en julio de 2019, por primera vez desde 1965, a través de un túnel de 79 metros.
+U el motivo exacto de los constructores; ningún texto de la corte de Sneferu explica el cambio.
+===
+La Pirámide Acodada está doblada porque sus constructores cambiaron la pendiente a media altura, muy probablemente en respuesta a problemas durante la obra, y sí, se puede entrar. Se alza en Dahshur, unos 40 kilómetros al sur de El Cairo, y la mandó construir el rey Sneferu hacia el 2600 a. C. como la segunda de sus tres pirámides [s1].
+
+## ¿Qué se dobla exactamente?
+
+La pirámide se eleva desde el desierto con 54 grados de inclinación, pero por encima de los 47 metros la parte superior se construyó con el ángulo más suave de 43 grados, lo que le da su perfil visiblemente acodado [s1]. Es un monumento de transición: un paso de las pirámides escalonadas hacia la forma de caras lisas que vino después [s1]. De forma poco habitual, su revestimiento original de caliza pulida se conserva en gran parte, a diferencia de las pirámides de Guiza, despojadas del suyo [s1].
+
+## ¿Por qué cambiar el ángulo?
+
+Compiten varias explicaciones. La clásica dice que el ángulo pronunciado empezó a mostrar signos de inestabilidad, lo que obligó a una pendiente más suave para evitar el derrumbe, y que la Pirámide Roja, construida justo después, usó 43 grados desde la base [s1]. En 1974 Kurt Mendelssohn propuso que el cambio fue una precaución tras el derrumbe catastrófico de la pirámide de Meidum durante su construcción [s1]. Las piedras dañadas y las partes sin terminar del interior apoyan la preocupación por la estabilidad, pero la pirámide no muestra una deformación clara, lo que debilita esa lectura [s1]. Otro estudio culpa a la geometría de las rampas: el espacio para maniobrar con rampas en lo alto se volvía muy limitado, incluso imposible, con ángulos más pronunciados [s1]. Una idea más simple, que Sneferu se estaba muriendo y los constructores tenían prisa, choca con que levantara la Pirámide Roja justo después [s1].
+
+## ¿Se puede entrar?
+
+Sí. En julio de 2019 Egipto abrió la Pirámide Acodada al turismo por primera vez desde 1965 [s1][s2]. Los visitantes llegan a dos cámaras por un túnel estrecho de 79 metros desde la entrada norte [s1], y también abrió la pequeña pirámide satélite que hay al lado, de 18 metros de altura [s1]. Cuente con un descenso empinado y angosto, no con una sala amplia, y confirme la apertura el mismo día, porque el acceso puede cambiar.
+
+## Lo que es seguro y lo que no
+
+- **Seguro:** las dos pendientes, 54 y luego 43 grados, y la reapertura de 2019 [s1][s2].
+- **Probable:** un cambio de diseño a mitad de obra, no un daño posterior.
+- **Desconocido:** qué problema forzó la decisión de los constructores.
+
+Combine Dahshur con nuestra [[articles/saqqara-guide|guía de Saqqara]], compare el [[articles/pyramid-casing-stones|revestimiento blanco de Guiza]] y vea [[films/pyramids|cómo se construyeron las pirámides]].
