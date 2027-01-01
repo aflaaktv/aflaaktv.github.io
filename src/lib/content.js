@@ -15,7 +15,8 @@ export const videos = mods(import.meta.glob('../../content/videos/*.js', { eager
 for (const v of videos) { const body = (v.en?.body ?? '') + (v.ar?.body ?? ''), said = new Set([...(v.en?.claims ?? []), ...(v.ar?.claims ?? [])].map((c) => c[4])), all = Object.entries(v.sources ?? {}); v.more = body ? all.map(([k]) => k).filter((k) => !body.includes(`[${k}]`) && !said.has(k)) : []; if (v.more.length) v.sources = Object.fromEntries([...all.filter(([k]) => !v.more.includes(k)), ...all.filter(([k]) => v.more.includes(k))]); }
 // Newest day first; inside a day the story with the smallest `rank` leads (1 = the main story of that day).
 const newest = (a, b) => (a.date !== b.date ? (a.date < b.date ? 1 : -1) : (a.rank ?? 5) - (b.rank ?? 5) || ((a.event ?? '') < (b.event ?? '') ? 1 : -1));
-export const minutes = (body) => Math.max(1, Math.round(body.split(/\s+/).length / 200));
+// Chinese and Japanese are read at about 450 signs a minute, and Thai writes no spaces between its words.
+export const minutes = (body) => { let t = body, n = 0; for (const [sign, pace] of [[/[\u3040-\u30ff\u3400-\u9fff]/g, 450], [/[\u0e00-\u0e7f]/g, 900]]) { n += (t.match(sign) ?? []).length / pace; t = t.replace(sign, ' '); } return Math.max(1, Math.round(n + (t.match(/[\p{L}\p{N}][^\s]*/gu) ?? []).length / 200)); };
 export const news = mods(import.meta.glob('../../content/news/*.js', { eager: true })).sort(newest);
 // Longer science articles (content/articles). The section stays out of the menu, the home page and the sitemap until the first one exists.
 export const articles = mods(import.meta.glob('../../content/articles/*.js', { eager: true })).sort(newest);
@@ -26,6 +27,8 @@ for (const x of [...news, ...articles]) for (const { code } of langs) { const a 
 // The news page holds the newest stories; once there are more, every month gets a page of its own.
 export const SHOW = 40;
 export const newsMonths = news.length > SHOW ? [...new Set(news.map((n) => n.date.slice(0, 7)))] : [];
+// The list of articles: so many on a page.
+export const ARTICLES = 48, articlePages = Math.max(1, Math.ceil(articles.length / ARTICLES));
 export const films = videos.filter((v) => v.kind === 'film');
 export const shorts = videos.filter((v) => v.kind === 'short');
 // The two languages that the team writes in. The pages about the site itself: src/data/pages.js.

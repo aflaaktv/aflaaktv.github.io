@@ -1,19 +1,6 @@
 ---
-import Base from '../../../layouts/Base.astro';
-import ArticleCard from '../../../components/ArticleCard.astro';
-import Photo from '../../../components/Photo.astro';
-import { art, readIn } from '../../../data/art.js';
-import Tongues from '../../../components/Tongues.astro';
-import { ui } from '../../../data/ui.js';
-import { articles, articleLangs, best, langPaths, abs } from '../../../lib/content.js';
-import { picOf, credit } from '../../../data/pictures.js';
+import ArticleList from '../../../components/ArticleList.astro';
+import { articles, langPaths } from '../../../lib/content.js';
 export const getStaticPaths = () => (articles.length ? langPaths() : []);
-const { lang } = Astro.props;
-const u = ui[lang], own = articleLangs.includes(lang) ? lang : 'en', pic = picOf(articles[0]);
-const lead = articleLangs.includes(lang) ? art(lang).artLead : null;
-const ld = [{ '@type': 'ItemList', itemListElement: articles.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(best(a, lang), `articles/${a.slug}/`), name: a[best(a, lang)].title })) }];
 ---
-<Base lang={lang} path="articles/" title={articleLangs.includes(lang) ? art(lang).artTitle : u.articles} desc={lead ?? articles.map((a) => a[best(a, lang)].title).join(' · ')} noindex={!articleLangs.includes(lang)} seo={articleLangs} ld={ld}>
-  <header class="hero slim" style={`--c:${credit(pic).c}`}><div class="cam"><Photo name={pic} alt="" eager /></div><div class="say"><h1>{u.articles}</h1><p>{lead ?? <>{readIn[lang]} <Tongues codes={articleLangs} path="articles/" /></>}</p></div></header>
-  <section class="band"><div class="wall films">{articles.map((a) => <ArticleCard a={a} lang={lang} />)}</div></section>
-</Base>
+<ArticleList lang={Astro.props.lang} />

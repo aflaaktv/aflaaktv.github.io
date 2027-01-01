@@ -21,3 +21,6 @@ print(len(pages),'pages; noindex',len(no));print('broken',links.most_common(20))
 lost=[f'/photo/{n}-{s}.webp' for n,v in json.load(open('src/data/photos.json',encoding='utf8')).items() for s in['1500','800','400']+(['tall-l','tall-s'] if v.get('tall') else [])]
 lost=sorted({f for f in lost+list(shared) if f not in files})
 if lost:sys.exit('Photos without a file: '+', '.join(lost))
+# GitHub Pages holds a site of at most 1 GB.
+size=sum(os.path.getsize(os.path.join(a,x)) for a,_,b in os.walk(D) for x in b)/1e6
+print(f'size {size:.0f} MB of 1000'+('  WARNING: less than 150 MB left. New pages may soon not be published.' if size>850 else ''))

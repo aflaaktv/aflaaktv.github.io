@@ -2,28 +2,35 @@
 import Base from '../../../layouts/Base.astro';
 import Photo from '../../../components/Photo.astro';
 import State from '../../../components/State.astro';
-import { ui, date, num } from '../../../data/ui.js';
+import Entries from '../../../components/Entries.astro';
+import Pager from '../../../components/Pager.astro';
+import { ui, num } from '../../../data/ui.js';
 import { atlas, entries, used, usedStates, count, thin } from '../../../data/atlas.js';
-import { subjects, subject, subjectEntries } from '../../../data/subjects.js';
+import { subjects, subject, subjectEntries, pagesOf, PER } from '../../../data/subjects.js';
 import { pages } from '../../../data/pages.js';
 import { langPaths, abs } from '../../../lib/content.js';
 import { href } from '../../../data/langs.js';
 import { credit } from '../../../data/pictures.js';
 import { tw } from '../../../data/travel.js';
 import '../../../styles/atlas.css';
-export const getStaticPaths = () => langPaths().flatMap((p) => [undefined, ...used, ...subjects.map((x) => x.slug)].map((cat) => ({ params: { ...p.params, cat }, props: { ...p.props, cat } })));
-const { lang, cat } = Astro.props;
-const u = ui[lang], A = atlas(lang), S = subject(cat), list = S ? subjectEntries(lang, S) : entries(lang, cat), title = S ? S.name(lang) : cat ? A.cats[cat] : A.title, path = `encyclopedia/${cat ? `${cat}/` : ''}`, pic = list[0]?.pic ?? 'lascaux', states = usedStates.filter((s) => list.some((e) => e.state === s));
-const crumbs = [[u.home, ''], [A.title, 'encyclopedia/'], ...(cat ? [[title, path]] : [])];
-const ld = [{ '@type': 'CollectionPage', name: title, url: abs(lang, path), inLanguage: lang, mainEntity: { '@type': 'ItemList', itemListElement: list.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(e.lang, e.path), name: e.title })) } }, { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, x], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: abs(lang, x) })) }];
+// A long list stands on pages of its own: encyclopedia/space/, encyclopedia/space/page-2/ and so on.
+export const getStaticPaths = () => langPaths().flatMap((p) => [undefined, ...used, ...subjects.map((x) => x.slug)].flatMap((cat) => Array.from({ length: pagesOf(cat) }, (_, i) => ({ params: { ...p.params, cat: [cat, i ? `page-${i + 1}` : ''].filter(Boolean).join('/') || undefined }, props: { ...p.props, cat, n: i + 1 } }))));
+const { lang, cat, n } = Astro.props;
+const u = ui[lang], A = atlas(lang), S = subject(cat), whole = S ? subjectEntries(lang, S) : entries(lang, cat), last = pagesOf(cat), list = whole.slice((n - 1) * PER, n * PER), title = S ? S.name(lang) : cat ? A.cats[cat] : A.title, first = `encyclopedia/${cat ? `${cat}/` : ''}`, page = (x) => `${first}${x > 1 ? `page-${x}/` : ''}`, path = page(n), pic = whole[0]?.pic ?? 'lascaux', states = usedStates.filter((s) => whole.some((e) => e.state === s));
+const crumbs = [[u.home, ''], [A.title, 'encyclopedia/'], ...(cat ? [[title, first]] : [])];
+const ld = [{ '@type': 'CollectionPage', name: title, url: abs(lang, path), inLanguage: lang, mainEntity: { '@type': 'ItemList', itemListElement: list.map((e, i) => ({ '@type': 'ListItem', position: (n - 1) * PER + i + 1, url: abs(e.lang, e.path), name: e.title })) } }, { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, x], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: abs(lang, x) })) }];
+// Every page says what it is before it lists its pieces, those in the reader's language first, so that no two pages carry the same title or description.
+const mine = [...list.filter((e) => e.lang === lang), ...list.filter((e) => e.lang !== lang)], nth = n > 1 ? ` · ${num(lang, n)}` : '';
+const names = [...used.map((c) => A.cats[c]), ...subjects.map((x) => x.name(lang))];
 ---
-<Base lang={lang} path={path} title={title} desc={cat ? list.map((e) => e.title).join(' · ') : A.lead} ld={ld} noindex={!!cat && (S ? list.length < 3 : thin(cat))} image={`https://aflaak.tv/photo/og-${pic}.jpg`}>
+<Base lang={lang} path={path} title={`${cat ? `${title} · ${A.title}` : title}${nth}`} desc={cat || n > 1 ? `${title} · ${A.title}${nth}: ${mine.map((e) => e.title).join(' · ')}` : `${A.title}: ${names.join(' · ')}`} ld={ld} noindex={!!cat && (S ? whole.length < 3 : thin(cat))} image={`https://aflaak.tv/photo/og-${pic}.jpg`}>
   <header class="hero slim" style={`--c:${credit(pic).c}`}><div class="cam"><Photo name={pic} alt="" eager /></div><div class="say"><h1>{title}</h1><p class="acts" style="margin-top:22px"><button class="btn" data-lucky>{u.random}</button></p></div></header>
-  <section class="band atlas" style="padding-top:34px">
+  <section class="band atlas" style="padding-top:34px" data-cat={S ? undefined : cat}>
     <button class="encfind" type="button" data-open="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500" /><path d="m15.500 15.500 5 5" /></svg>{tw(lang).readAbout}</button>
-    {!cat && <p class="lede">{A.lead}</p>}
+    {!cat && n === 1 && <p class="lede">{A.lead}</p>}
     <nav class="subjects" aria-label={A.subject}><a href={href(lang, 'encyclopedia/')} aria-current={cat ? undefined : 'page'}>{pages.evidence[lang].every} <small>{num(lang, entries(lang).length)}</small></a>{used.map((c) => <a href={href(lang, `encyclopedia/${c}/`)} aria-current={c === cat ? 'page' : undefined}>{A.cats[c]} <small>{num(lang, count(c))}</small></a>)}{subjects.map((x) => <a href={href(lang, `encyclopedia/${x.slug}/`)} aria-current={x.slug === cat ? 'page' : undefined}>{x.name(lang)} <small>{num(lang, subjectEntries(lang, x).length)}</small></a>)}</nav>
     {states.length > 1 && <><h2 class="small">{A.state}</h2><div class="filter" role="group" aria-label={A.state} data-states><button data-s="" aria-pressed="true">{pages.evidence[lang].every}</button>{states.map((s) => <button data-s={s} aria-pressed="false"><State s={s} lang={lang} /></button>)}</div></>}
-    <ol class="entries">{list.map((e) => <li data-s={e.state}><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}><Photo name={e.pic} alt="" sizes="(max-width:860px) 34vw, 24vw" /><span class="words"><strong>{e.title}</strong><span class="dek">{e.dek}</span><State s={e.state} lang={lang} /><span class="sub">{A.cats[e.cat[0]]} · {e.kind} · {date(lang, e.day)}</span></span></a></li>)}</ol>
+    <Entries list={list} lang={lang} />
+    <Pager lang={lang} n={n} last={last} to={(x) => href(lang, page(x))} label={title} />
   </section>
 </Base>

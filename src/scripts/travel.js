@@ -2,13 +2,13 @@
 // their guides, the encyclopedia through every piece. Both read the site's own search
 // (search.js), which forgives accents, the Arabic article and a slip of the hand; its
 // texts are loaded when the box is first touched.
-import { norm, index } from './search.js';
+import { norm, index, rowsFor } from './search.js';
 const form = document.getElementById('travel-search');
 if (form) {
   const input = document.getElementById('travel-q-input'), hits = document.getElementById('travel-hits'), title = document.getElementById('travel-q');
   const set = JSON.parse(document.getElementById('travel-index').textContent);
   let tab = form.querySelector('[aria-pressed=true]').dataset.tab, books, loading;
-  const load = () => (loading ??= fetch(`${globalThis.AFLAAK_BASE ?? '/'}find/${set.lang}.json`).then((r) => r.json()).then((data) => {
+  const load = () => (loading ??= rowsFor(set.lang).then((data) => {
     const isGuide = (r) => set.guides.some((g) => r[1].endsWith(`/articles/${g}/`));
     // The country is what people mean by its own name; every other place carries the text of its guide.
     const rows = set.travel.map(({ t, to, pic }, i) => { const g = data.rows.find((r) => r[1] === to); return [t, to, '', i && g ? g[3] : '', pic, [], '', '', g ? `${g[0]} ${g[8] ?? ''}` : '']; });

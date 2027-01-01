@@ -1,0 +1,24 @@
+---
+// One page of the list of articles: the newest four large on the first page, the rest as a list (articles/ and articles/page/N/).
+import Base from '../layouts/Base.astro';
+import ArticleCard from './ArticleCard.astro';
+import Entries from './Entries.astro';
+import Pager from './Pager.astro';
+import Photo from './Photo.astro';
+import Tongues from './Tongues.astro';
+import { art, readIn } from '../data/art.js';
+import { ui, num } from '../data/ui.js';
+import { entries } from '../data/atlas.js';
+import { articles, articleLangs, articlePages as last, ARTICLES as PER, best, abs } from '../lib/content.js';
+import { href } from '../data/langs.js';
+import { picOf, credit } from '../data/pictures.js';
+const { lang, n = 1 } = Astro.props;
+const u = ui[lang], read = articleLangs.includes(lang), pic = picOf(articles[0]), page = (x) => `articles/${x > 1 ? `page/${x}/` : ''}`;
+const list = articles.slice((n - 1) * PER, n * PER), big = n === 1 ? list.slice(0, 4) : [], rows = new Map(entries(lang).filter((e) => e.dir === 'articles').map((e) => [e.x, e])), rest = list.slice(big.length).map((a) => rows.get(a));
+const lead = read ? art(lang).artLead : null, nth = n > 1 ? ` · ${num(lang, n)}` : '', title = (read ? art(lang).artTitle : u.articles) + nth, names = list.map((a) => a[best(a, lang)].title).join(' · ');
+const ld = [{ '@type': 'ItemList', itemListElement: list.map((a, i) => ({ '@type': 'ListItem', position: (n - 1) * PER + i + 1, url: abs(best(a, lang), `articles/${a.slug}/`), name: a[best(a, lang)].title })) }];
+---
+<Base lang={lang} path={page(n)} title={title} desc={n === 1 ? lead ?? names : `${u.articles}${nth}: ${names}`} noindex={!read} seo={articleLangs} ld={ld}>
+  <header class="hero slim" style={`--c:${credit(pic).c}`}><div class="cam"><Photo name={pic} alt="" eager /></div><div class="say"><h1>{u.articles}{nth}</h1>{n === 1 && <p>{lead ?? <>{readIn[lang]} <Tongues codes={articleLangs} path="articles/" /></>}</p>}</div></header>
+  <section class="band">{big.length > 0 && <div class="wall films">{big.map((a) => <ArticleCard a={a} lang={lang} />)}</div>}<Entries list={rest} lang={lang} /><Pager lang={lang} n={n} last={last} to={(x) => href(lang, page(x))} label={u.articles} /></section>
+</Base>

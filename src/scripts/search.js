@@ -31,6 +31,12 @@ export function index(data) {
     },
   };
 }
+// The rows for a reader: those in the language of the page, and after them, from the English file, the pieces that have no text in that language yet.
+export async function rowsFor(lang) {
+  const get = (l) => fetch(`${globalThis.AFLAAK_BASE ?? '/'}find/${l}.json`).then((r) => r.json()), data = await get(lang); if (!data.more) return data;
+  const key = (u) => u.replace(/^.*?\/(?=(films|news|articles)\/)/, ''), have = new Set(data.rows.map((r) => key(r[1]))), en = await get('en').catch(() => null);
+  return { ...data, rows: [...data.rows, ...(en?.rows ?? []).filter((r) => r[4] && !have.has(key(r[1])))] };
+}
 // The piece of the text around the word that was found, as it is written there.
 function around(t, k) {
   let n = '', at = -1; const from = []; if (k) for (let i = 0; i < t.length && at < 0; i++) { const c = norm(t[i]); for (let j = 0; j < c.length; j++) from.push(i); n += c; if (n.endsWith(k)) at = from[n.length - k.length]; }
@@ -39,7 +45,7 @@ function around(t, k) {
 }
 export async function open(lang) {
   const d = document.querySelector('#search'), q = d.querySelector('#q'), hits = d.querySelector('.hits');
-  const data = await fetch(`${globalThis.AFLAAK_BASE ?? '/'}find/${lang}.json`).then((r) => r.json()), book = index(data), W = data.w;
+  const data = await rowsFor(lang), book = index(data), W = data.w;
   const pick = (name, label, all) => { const s = document.createElement('select'); s.setAttribute('aria-label', label); s.append(...[['', all], ...name].map(([v, t]) => new Option(t, v))); return s; };
   const bar = document.createElement('div'), seen = (o, f) => Object.entries(o).filter(([k]) => book.rows.some((r) => f(r, k))); bar.className = 'sift';
   const cat = pick(seen(W.cats, (r, k) => r.cats.includes(k)), W.subject, `${W.subject}: ${W.all}`), state = pick(seen(W.states, (r, k) => r.state === k), W.state, `${W.state}: ${W.all}`), sort = pick([['new', W.newest]], W.best, W.best);

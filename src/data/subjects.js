@@ -11,3 +11,5 @@ export const subjects = [
 export const subject = (slug) => subjects.find((s) => s.slug === slug);
 // The pieces of a subject, newest first, in the reader's language where there is one: the same list the encyclopedia shows for a `cat`.
 export const subjectEntries = (lang, s) => entries(lang).filter(s.of);
+// A page of the encyclopedia lists so many pieces; the rest stand on page-2/, page-3/ and so on.
+export const PER = 48, pagesOf = (cat) => Math.max(1, Math.ceil((subject(cat) ? subjectEntries('en', subject(cat)) : entries('en', cat)).length / PER));

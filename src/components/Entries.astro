@@ -1,0 +1,11 @@
+---
+// A list of pieces: photo, title, summary, state of the evidence, subject and day.
+import Photo from './Photo.astro';
+import State from './State.astro';
+import { date } from '../data/ui.js';
+import { atlas } from '../data/atlas.js';
+import { href } from '../data/langs.js';
+import '../styles/atlas.css';
+const { list, lang } = Astro.props, A = atlas(lang);
+---
+<ol class="entries">{list.map((e) => <li data-s={e.state}><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}><Photo name={e.pic} alt="" sizes="(max-width:860px) 34vw, 24vw" /><span class="words"><strong>{e.title}</strong><span class="dek">{e.dek}</span><State s={e.state} lang={lang} /><span class="sub">{A.cats[e.cat[0]]} · {e.kind} · {date(lang, e.day)}</span></span></a></li>)}</ol>

@@ -5,7 +5,6 @@ import Credit from '../../../components/Credit.astro';
 import CurrencyBar from '../../../components/CurrencyBar.astro';
 import CurrencyNote from '../../../components/CurrencyNote.astro';
 import Pieces from '../../../components/Pieces.astro';
-import Views from '../../../components/Views.astro';
 import { economy, economyLangs, TABLE } from '../../../data/economy.js';
 import { sections, pieces } from '../../../data/paths.js';
 import gold from '../../../data/gold.json';
@@ -35,7 +34,7 @@ const data = JSON.stringify({ lang, now, prev, days: gold.days, rows, w: words }
 const ld = [{ '@type': 'WebPage', name: w.goldTitle, description: w.goldDek, url, inLanguage: lang, dateModified: now.at, publisher: { '@id': site + '/#org' } }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [home.name(lang), home.to], [w.gold, path]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(lang, p) })) }];
 ---
 <Base lang={lang} path={path} title={w.goldTitle} desc={w.goldDek} alts={economyLangs} ld={ld} modified={now.at} image={`${site}/photo/og-${pic}.jpg`}>
-  <header class="hero slim" style={`--c:${credit(pic).c}`}><div class="cam"><Photo name={pic} alt="" eager /></div><div class="say"><h1>{w.gold}</h1><p class="dek">{w.goldDek}</p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, home.to)}>{home.name(lang)}</a><Views lang={lang} page="economy/gold-price" /></span></p></div></header>
+  <header class="hero slim" style={`--c:${credit(pic).c}`}><div class="cam"><Photo name={pic} alt="" eager /></div><div class="say"><h1>{w.gold}</h1><p class="dek">{w.goldDek}</p><p class="acts"><span class="sub" style="margin:0"><a href={href(lang, home.to)}>{home.name(lang)}</a></span></p></div></header>
   <section class="band goldtop" aria-label={w.gold}>
     <div class="goldbar"><CurrencyBar lang={lang} /><p class="moved" data-way={moved?.way} hidden={!moved}>{moved?.text}</p></div>
     <p class="ounce">{w.ounce} <b data-gold="oz">{money(lang, now.usd, 'USD', true)}</b></p>

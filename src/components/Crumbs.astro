@@ -1,0 +1,5 @@
+---
+// Where a piece stands: section, subject. The same path goes to search engines (src/lib/trail.js).
+const { trail } = Astro.props;
+---
+<nav class="crumbs"><ol>{trail.slice(0, -1).map(([name, to]) => <li><a href={to}>{name}</a></li>)}</ol></nav>

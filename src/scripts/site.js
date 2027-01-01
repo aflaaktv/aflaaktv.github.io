@@ -77,10 +77,15 @@ function quiz() {
   $$('.filter button').forEach((b) => (b.onclick = () => { $$('.filter button').forEach((x) => x.setAttribute('aria-pressed', x === b)); $$('.claims.index li').forEach((l) => (l.hidden = b.dataset.f !== '' && l.dataset.n !== b.dataset.f)); }));
 }
 // The search loads with its first opening (search.js).
-function search(lang) { let on; for (const b of $$('[data-open=search]')) b.addEventListener('click', () => (on ??= import('./search.js').then((m) => m.open(lang)).catch(() => (on = null)))); }
+let loaded; const book = () => (loaded ??= import('./search.js').then((m) => m.open(document.body.dataset.lang)).catch(() => (loaded = null)));
+function search() { for (const b of $$('[data-open=search]')) b.addEventListener('click', book); }
+// A list of several pages can't be sifted on one of them: the search does it, over the whole encyclopedia.
+function sift(state) { const d = $('#search'); if (!d.open) d.showModal(); book().then(() => { const [cat, st] = $$('.sift select', d), c = $('.atlas')?.dataset.cat; if (!st) return; if (c && [...cat.options].some((o) => o.value === c)) cat.value = c; st.value = state; st.onchange(); }); }
 // The encyclopedia: one state of the evidence at a time (also from an address such as #debunked), and a piece picked by chance.
 function atlas() {
   const all = $$('.entries li[data-s]'), box = $('[data-states]'), go = $('[data-lucky]'); if (!all.length) return;
+  const states = box ? $$('button', box).map((b) => b.dataset.s).filter(Boolean) : [];
+  if ($('.pager')) { if (box) $$('button', box).forEach((b) => (b.onclick = () => sift(b.dataset.s))); const look = () => { const s = location.hash.slice(1); if (states.includes(s)) sift(s); }; addEventListener('hashchange', look); look(); if (go) go.onclick = () => $('a', all[Math.floor(Math.random() * all.length)]).click(); return; }
   const pick = (s) => { const on = box && $$('button', box).some((b) => b.dataset.s === s) ? s : ''; if (box) $$('button', box).forEach((b) => b.setAttribute('aria-pressed', b.dataset.s === on)); all.forEach((l) => (l.hidden = !!on && l.dataset.s !== on)); };
   if (box) $$('button', box).forEach((b) => (b.onclick = () => { pick(b.dataset.s); history.replaceState(null, '', b.dataset.s ? `#${b.dataset.s}` : location.pathname); }));
   const look = () => pick(location.hash.slice(1)); addEventListener('hashchange', look); if (location.hash) look();
@@ -111,7 +116,7 @@ export function init() {
   $$('.share').forEach((x) => (x.onclick = async () => { const { url, title, done } = x.dataset; try { if (navigator.share) return await navigator.share({ url, title }); await navigator.clipboard.writeText(url); const s = $('span', x), t = s.textContent; s.textContent = done; setTimeout(() => (s.textContent = t), 1600); } catch {} }));
   if (innerWidth < 1000) $$('.chap,.toc').forEach((l) => (l.closest('details').open = false));
   $$('.world').forEach((w) => (w.scrollLeft = w.scrollWidth * 0.585 - w.clientWidth / 2));
-  stage(); halls(); opening(); player(); quiz(); search(lang); atlas(); account(path); bar(); dock(path); mailme(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
+  stage(); halls(); opening(); player(); quiz(); search(); atlas(); account(path); bar(); dock(path); mailme(path); fresh(); comments(); seen(); question(); visits(api, lang, path);
   if (k) {
     // The sources address of a film (/s/): the page is built in English and turns into the reader's language here. What it says about the film stands in the page itself.
     const v = m[k], text = (q, d) => { const a = $(q), b = d.querySelector(q); if (a && b) a.innerHTML = b.innerHTML; }, attrs = (q, names, d) => { const a = $(q), b = d.querySelector(q); if (a && b) for (const n of names) b.hasAttribute(n) ? a.setAttribute(n, b.getAttribute(n)) : a.removeAttribute(n); };
@@ -127,11 +132,13 @@ export function init() {
   const nf = $('#nf'); if (nf) {
     // The sources page of a film that came out this minute: say so, look again every 15 seconds for ten minutes, and open it as soon as it is there.
     if (/^\/s\/[a-z0-9-]+\/?$/.test(location.pathname)) { const w = nf.textContent, u = location.pathname.replace(/\/?$/, '/'); let n = 0; nf.textContent = nf.dataset.soon; const t = setInterval(async () => { const r = await fetch(`${u}?n=${Date.now()}`, { cache: 'no-store' }).catch(() => null); if (r?.ok) { clearInterval(t); location.replace(`${u}?n=${Date.now()}`); } else if (++n > 40) { clearInterval(t); nf.textContent = w; } }, 15000); } }
-  const h = $('#hint'), hs = $('#hints'); if (h && hs && !sl && !store.get('lang') && !store.get('nohint')) { const m = JSON.parse(hs.textContent), k = wanted((x) => x === lang || m[x]); if (k && k !== lang) { const a = $('a', h); a.textContent = m[k][0]; a.href = m[k][1]; a.lang = k; a.onclick = () => store.set('lang', k); $('button', h).onclick = () => { h.hidden = true; store.set('nohint', 1); }; h.hidden = false;
+  const h = $('#hint'), other = (c) => $(`link[rel=alternate][hreflang="${c}"]`);
+  // The languages of a page stand in its head; the words of the hint are one small file for the whole site, asked for only when there is something to say.
+  if (h && !sl && !store.get('lang') && !store.get('nohint')) { const k = wanted((x) => x === lang || !!other(x)); if (k && k !== lang) fetch('/data/suggest.json').then((r) => r.json()).then((m) => { const a = $('a', h); a.textContent = m[k]; a.href = new URL(other(k).href).pathname; a.lang = k; a.onclick = () => store.set('lang', k); $('button', h).onclick = () => { h.hidden = true; store.set('nohint', 1); }; h.hidden = false;
     // It leaves by itself: after ten seconds on screen, or as soon as reading starts, and comes back at most three times. The language menu keeps the choice.
     const n = +(store.get('hintn') || 0) + 1; store.set('hintn', n); if (n >= 3) store.set('nohint', 1);
     const go = () => { if (!h.matches(':hover,:focus-within')) h.hidden = true; }; setTimeout(go, 10000); h.addEventListener('pointerleave', () => setTimeout(go, 3000));
-    addEventListener('scroll', () => { if (scrollY > Math.min(160, innerHeight * 0.6)) h.hidden = true; }, { passive: true }); } }
+    addEventListener('scroll', () => { if (scrollY > Math.min(160, innerHeight * 0.6)) h.hidden = true; }, { passive: true }); }).catch(() => {}); }
 }
 grow();
 if (!globalThis.AFLAAK_PREVIEW) { motion(); init(); }

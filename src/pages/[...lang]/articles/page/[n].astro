@@ -1,0 +1,7 @@
+---
+// The older articles: articles/page/2/ and so on.
+import ArticleList from '../../../../components/ArticleList.astro';
+import { articlePages, langPaths } from '../../../../lib/content.js';
+export const getStaticPaths = () => langPaths().flatMap((p) => Array.from({ length: articlePages - 1 }, (_, i) => ({ params: { ...p.params, n: String(i + 2) }, props: { ...p.props, n: i + 2 } })));
+---
+<ArticleList lang={Astro.props.lang} n={Astro.props.n} />

@@ -47,7 +47,9 @@ const near = (p, t, page) => ({ p, t, l: page === 'evidence' ? (claimLangs.inclu
 const pages = [near('evidence/', u.evidence, 'evidence'), near('about/', u.method, 'about'), near('credits/', credits, 'credits'), near('privacy/', u.privacy, 'privacy')], club3 = club ? [near('community/rules/', rules, 'rules'), near('community/terms/', terms, 'terms')] : [];
 const org = { '@type': 'Organization', '@id': site + '/#org', name: 'AFLAAK', alternateName: ['أفلاك'], url: site + '/', logo: site + '/media/logo.png', sameAs: [channel, patreon], email: 'contact@aflaak.tv' };
 const graph = { '@context': 'https://schema.org', '@graph': [org, ...(home ? [{ '@type': 'WebSite', '@id': site + '/#site', url: site + '/', name: 'AFLAAK', alternateName: ['أفلاك', L.name], inLanguage: lang, publisher: { '@id': site + '/#org' } }] : []), ...ld] };
-const pageTitle = home ? `${L.name === 'AFLAAK' ? 'AFLAAK' : `${L.name} | AFLAAK`}: ${title}` : `${title} | ${L.name}`;
+// A long title stands alone: a search result cuts it after about 60 letters (30 in Chinese, Japanese and Korean) and shows the site's name by itself.
+const wide = (t) => [...t].length * (L.script === 'cjk' ? 2 : 1);
+const pageTitle = home ? `${L.name === 'AFLAAK' ? 'AFLAAK' : `${L.name} | AFLAAK`}: ${title}` : wide(title) > 52 ? title : `${title} | ${L.name}`;
 const canon = abs(lang, to);
 ---
 <!doctype html>
@@ -74,7 +76,7 @@ const canon = abs(lang, to);
   <meta property="og:url" content={canon} /><meta property="og:image" content={image} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:locale" content={lang.replace('-', '_')} />
   {published && <meta property="article:published_time" content={published} />}{modified && <meta property="article:modified_time" content={modified} />}
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="color-scheme" content="only light" /><meta name="theme-color" content="#06525b" />
+  <meta name="color-scheme" content="only light" /><meta name="theme-color" content="#08192a" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="apple-touch-icon" href="/media/logo.png" /><link rel="manifest" href="/manifest.webmanifest" />
   <link rel="alternate" type="application/rss+xml" title="AFLAAK" href={`/rss-${lang}.xml`} />
   <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
@@ -97,7 +99,7 @@ const canon = abs(lang, to);
   <main id="main"><slot /></main>
   <footer>
     <div class="fnav">{path !== 'letter/' && <Letter lang={lang} class="foot" head="h3" />}<nav aria-label={u.about}>{nav.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{guides.map(([p, t]) => <a href={p} hreflang={guideLang(lang)}>{t}{away && <small lang="en">EN</small>}</a>)}{moreLinks.map(([p, t]) => <a href={href(lang, p)}>{t}</a>)}{pages.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}{club && <a href={href(lang, 'community/')}>{club2}</a>}{club3.map(({ p, t, l }) => <a href={href(l, p)} hreflang={l}>{t}{l !== lang && <small lang="en">EN</small>}</a>)}<a href={channel}>YouTube</a><a href="mailto:contact@aflaak.tv">contact@aflaak.tv</a><a href={href(support[lang] ? lang : 'en', 'support/')} hreflang={support[lang] ? lang : 'en'}>{(support[lang] ?? support.en).title}{!support[lang] && <small lang="en">EN</small>}</a><a href={`/rss-${lang}.xml`}>RSS</a></nav>
-    <nav class="flangs" aria-label={u.language}>{langs.map((l) => <a href={abs(alts.includes(l.code) ? l.code : l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</nav>
+    <p class="flangs"><button type="button" data-open="langs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z" /></svg><span>{u.language}: {L.own}</span></button></p>
     </div>
   </footer>
   <nav class="dock" aria-label={w.home}>{dock.map((x) => x.to ? <a href={x.to} aria-current={x.on ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={x.d} /></svg><span>{x.t}</span></a> : <button data-open="more" aria-label={x.t}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={x.d} /></svg><span>{x.t}</span></button>)}</nav>
@@ -105,7 +107,6 @@ const canon = abs(lang, to);
   <dialog id="search"><form method="dialog"><input type="search" id="q" placeholder={u.search} aria-label={u.search} autocomplete="off" /><button aria-label="×">×</button></form><ol class="hits"></ol></dialog>
   <dialog id="langs"><form method="dialog"><h2>{u.language}</h2><button aria-label="×">×</button></form><div class="grid">{langs.map((l) => <a href={abs(l.code, alts.includes(l.code) ? to : '').replace(site, '')} hreflang={l.code} lang={l.code} dir={l.dir} data-setlang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.own}</a>)}</div></dialog>
   <aside class="hint" id="hint" hidden><a></a><button aria-label="×">×</button></aside>
-  <script type="application/json" id="hints" set:html={JSON.stringify(Object.fromEntries(alts.filter((c) => c !== lang).map((c) => [c, [ui[c].suggest, href(c, to)]])))} />
   <script src="../scripts/site.js"></script>
 </body>
 </html>

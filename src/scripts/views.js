@@ -35,6 +35,7 @@ export function sight(el, id, done) {
   marks.set(el, { id: +id, done, wait: 0 }); eye.observe(el);
 }
 export async function views(el) {
-  const show = (n) => { if (!(n > 0)) return; const t = written(n, document.documentElement.lang || 'en'); el.querySelector('b').textContent = t; el.setAttribute('aria-label', `${el.dataset.word}: ${t}`); el.setAttribute('role', 'text'); el.title = el.dataset.word; el.hidden = false; };
-  count({ p_page: el.dataset.page }, show); show((await ask(`views?select=n&page=eq.${encodeURIComponent(el.dataset.page)}`))?.[0]?.n);
+  let top = -1; const show = (n) => { if (!(n > top)) return; top = n; el.querySelector('b').textContent = written(n, document.documentElement.lang || 'en'); el.classList.add('on'); };
+  // An answer without a row is a page nobody has opened yet: a true zero. No answer at all shows nothing.
+  count({ p_page: el.dataset.page }, show); const got = await ask(`views?select=n&page=eq.${encodeURIComponent(el.dataset.page)}`); if (got) show(got[0]?.n ?? 0);
 }

@@ -6,7 +6,7 @@
    Other scripts keep the font list that already follows it. */
 :root{
   color-scheme:only light;
-  --teal:#06525b;--teal-dark:#043b42;--teal-soft:#e7f3f2;
+  --navy:#08192a;--teal:#06525b;--teal-dark:#043b42;--teal-soft:#e7f3f2;
   --book:#c8370f;--book-hover:#a92c0a;--gold:#f6bb3a;
   --bg:#fff;--ink:#10282c;--soft:#4c6266;--rule:#d3dfdf;--black:#043b42;
   --tint:var(--teal-soft);--deep:var(--teal-dark);
@@ -31,13 +31,13 @@ a{color:var(--teal)}a.quiet,.stories a,.entries a{color:var(--ink)}
 :focus-visible{outline-color:var(--teal)}
 
 /* header: solid teal, destinations first, no sign-in here */
-.top{background:var(--teal);color:#fff;padding:10px var(--pad);gap:clamp(12px,2.4vw,32px)}
+.top{background:var(--navy);color:#fff;padding:10px var(--pad);gap:clamp(12px,2.4vw,32px)}
 .top a{color:#fff}
 .top nav a{font-size:16px;padding:12px 0;min-height:44px}
 .top nav a:hover,.top nav a[aria-current]{border-color:var(--gold)}
 .brand{font-size:26px}.brand svg{width:42px}
 .tools .acc{display:none}
-body>footer{background:var(--teal-dark);color:#e7f3f2}
+body>footer{background:var(--navy);color:#e7f3f2}
 
 /* phone dock: home, destinations, plan, encyclopedia, more */
 @media(max-width:860px){
@@ -52,7 +52,7 @@ body>footer{background:var(--teal-dark);color:#e7f3f2}
 
 /* home: the search over a photo, then plans, places and tours */
 body.home2>.top{background:linear-gradient(#043b42cc,#043b4200);padding-bottom:40px}
-.top.stuck,body.home2>.top.stuck{background:var(--teal);padding-bottom:9px}
+.top.stuck,body.home2>.top.stuck{background:var(--navy);padding-bottom:9px}
 .travelhero{position:relative;height:min(72svh,640px);min-height:480px;overflow:hidden;color:#fff;background:#8a5d3a}
 .heropic,.heropic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
 .travelhero::after{content:'';position:absolute;inset:0;background:linear-gradient(#043b42c7,#043b4259 40%,#043b4200 62%)}

@@ -1,13 +1,13 @@
 ---
 import Photo from './Photo.astro';
-import { ui, mins } from '../data/ui.js';
+import { ui, mins, date } from '../data/ui.js';
 import { best, minutes } from '../lib/content.js';
 import { href } from '../data/langs.js';
 import { picOf, credit } from '../data/pictures.js';
-const { a, lang, sizes = '(max-width:860px) 100vw, 50vw' } = Astro.props;
+const { a, lang, dir = 'articles', sizes = '(max-width:860px) 100vw, 50vw' } = Astro.props;
 const own = best(a, lang), pic = picOf(a), u = ui[own];
 ---
-<a class="card film" href={href(own, `articles/${a.slug}/`)} lang={own} hreflang={own} style={`--c:${credit(pic).c}`}>
+<a class="card film" href={href(own, `${dir}/${a.slug}/`)} lang={own} hreflang={own} style={`--c:${credit(pic).c}`}>
   <Photo name={pic} alt="" sizes={sizes} />
-  <span class="over"><strong>{a[own].title}</strong><span class="sub">{u[a.topic]} · {mins(own, minutes(a[own].body))}</span></span>
+  <span class="over"><strong>{a[own].title}</strong><span class="sub">{u[a.topic]} · {dir === 'news' ? date(own, a.date) : mins(own, minutes(a[own].body))}</span></span>
 </a>

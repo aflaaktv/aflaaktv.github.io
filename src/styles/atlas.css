@@ -6,3 +6,6 @@
 .entries .dek{color:var(--soft);font-size:16px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 @media(max-width:700px){.entries{gap:0}.entries a{display:grid;grid-template-columns:34vw minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--rule)}.entries .ph{aspect-ratio:1}.entries .words{padding-top:0;align-content:start}.entries strong{font-size:18px}.entries .dek{-webkit-line-clamp:2;font-size:15px}}
 .discover h2{margin-bottom:.35em}.discover .subjects{margin-bottom:30px}@media(min-width:1000px){.entries.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* the pages of a long list */
+.pager{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:clamp(34px,5vw,60px)}.pager a,.pager span{display:grid;place-items:center;min-width:48px;height:48px;padding:0 10px;border-radius:10px;font-weight:600;text-decoration:none;color:var(--ink)}.pager a{background:var(--tint)}.pager a:hover{text-decoration:underline}.pager a[aria-current]{background:var(--ink);color:var(--bg)}.pager svg{width:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}[dir=rtl] .pager svg{transform:scaleX(-1)}.wall+.entries{margin-top:34px}

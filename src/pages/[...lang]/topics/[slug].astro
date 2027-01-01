@@ -18,7 +18,7 @@ const u = ui[lang], p = paths.find((x) => x.slug === slug), name = p.name(lang),
 const top = fresh(lang, 4, p), more = pieces(lang, p, ['news', 'articles']).filter((e) => !top.includes(e) && !top.some((t) => t.path === e.path)).slice(0, 12);
 const ld = [{ '@type': 'CollectionPage', name, url: abs(lang, path), inLanguage: lang, mainEntity: { '@type': 'ItemList', itemListElement: all.slice(0, 40).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(e.lang, e.path), name: e.title })) } }, { '@type': 'BreadcrumbList', itemListElement: [[u.home, ''], [name, path]].map(([n, x], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: abs(lang, x) })) }];
 ---
-<Base lang={lang} path={path} title={name} desc={all.slice(0, 8).map((e) => e.title).join(' · ')} ld={ld} image={`https://aflaak.tv/photo/og-${p.pic}.jpg`}>
+<Base lang={lang} path={path} title={name} desc={`${name}: ${p.cats.filter((c) => used.includes(c) && A.cats[c] !== name).map((c) => `${A.cats[c]} · `).join('')}${all.slice(0, 8).map((e) => e.title).join(' · ')}`} ld={ld} image={`https://aflaak.tv/photo/og-${p.pic}.jpg`}>
   <header class="hero slim" style={`--c:${credit(p.pic).c}`}><div class="cam"><Photo name={p.pic} alt="" eager /></div><div class="say"><h1>{name}</h1>{p.also && <p class="acts" style="margin-top:22px"><a class="btn" href={href(lang, `${p.also}/`)}>{u[p.also]}</a></p>}</div></header>
   <section class="band atlas" style="padding-top:34px">
     <nav class="subjects" aria-label={A.subject}>{p.cats.filter((c) => used.includes(c)).map((c) => <a href={href(lang, `encyclopedia/${c}/`)}>{A.cats[c]} <small>{num(lang, count(c))}</small></a>)}{paths.filter((x) => x.within === slug).map((x) => <a href={href(lang, x.to)}>{x.name(lang)}</a>)}</nav>
