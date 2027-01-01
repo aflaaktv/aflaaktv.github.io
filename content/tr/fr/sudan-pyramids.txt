@@ -1,0 +1,29 @@
+# 85404667c1
+T Le Soudan a-t-il plus de pyramides que l'Égypte ?
+D Oui. Le Soudan compte au moins 230 pyramides antiques encore debout, certains décomptes allant jusqu'à 255, contre environ 120 à 140 en Égypte. Ce sont des tombes royales koushites : plus petites, plus escarpées et bien plus nombreuses que les géantes de Gizeh.
+S **Certain :** le Soudan compte au moins 230 pyramides antiques encore debout, certains avancent jusqu'à 255, état de 2025.
+S **Certain :** le total de l'Égypte se situe entre 120 et 140 selon le même décompte.
+S **Certain :** les pyramides du Soudan étaient des tombes koushites, les morts étant enterrés dessous et non dedans.
+S **Contesté :** les totaux exacts, car ce qui compte comme pyramide conservée varie d'un relevé à l'autre.
+K Le Soudan compte au moins 230 pyramides antiques encore debout, certains avancent jusqu'à 255, état de 2025.
+K Le total de l'Égypte se situe entre 120 et 140 selon le même décompte.
+K Les pyramides du Soudan étaient des tombes koushites, les morts étant enterrés dessous et non dedans.
+U les totaux exacts, car ce qui compte comme pyramide conservée varie d'un relevé à l'autre.
+===
+Oui, le Soudan a plus de pyramides que l'Égypte, et de loin. Le Guinness World Records compte au moins 230 pyramides antiques encore debout au Soudan, certaines estimations allant jusqu'à 255, contre 120 à 140 dans l'Égypte voisine [s1]. La surprise tombe dès qu'on les voit : ce ne sont pas des rivales de Gizeh en taille, mais une tradition différente et plus tardive, qui a bâti beaucoup de petites pyramides au lieu de quelques énormes.
+
+## Qui les a bâties, et pourquoi là ?
+
+Elles ont été élevées sur environ un millénaire par le royaume de Koush, qui a prospéré dans la vallée du Nil de Nubie d'environ 780 av. J.-C. à 330 apr. J.-C. [s1]. Les rois koushites ont même gouverné l'Égypte un temps, et ils ont rapporté chez eux les idées égyptiennes sur l'au-delà : comme en Égypte, les pyramides du Soudan étaient des tombes pour les rois et les hauts fonctionnaires [s1]. Une différence compte. Au Soudan, le mort reposait sous la pyramide et non dedans : la pyramide fait plutôt office de pierre tombale monumentale au-dessus d'une sépulture en dessous [s1][s2].
+
+## À quoi ressemblent-elles ?
+
+Les pyramides koushites sont bien plus petites que les grands édifices d'Égypte, avec des faces plus escarpées et un sommet plus pointu [s1]. La plus grande, la pyramide de Taharqa, qui a régné sur Koush et l'Égypte de 690 à 664 av. J.-C., avait une base carrée de 51,75 mètres et atteignait 40 à 50 mètres de haut une fois achevée [s1]. Elles se groupent dans des cimetières royaux comme El-Kourrou, Nouri, Djebel Barkal et Méroé [s2]. À Nouri seule, il y a eu au moins 82 pyramides, dont 25 tiennent encore debout [s1]. Celles de Méroé portent des motifs égyptiens et comptent celles de reines comme Amanirenas et Amanishakheto [s2], mais beaucoup ont perdu leur pointe après qu'un chasseur de trésors en a détruit plus de 40 dans les années 1830 [s2].
+
+## Ce qui est certain et ce qui ne l'est pas
+
+- **Certain :** le Soudan devance l'Égypte en pyramides antiques debout, au moins 230 contre 140 au plus [s1].
+- **Certain :** ce sont des tombes koushites plus petites et plus escarpées, avec les sépultures en dessous [s1].
+- **Contesté :** les totaux précis des deux côtés de la frontière.
+
+Comparez-les avec [[films/pyramids|comment les pyramides d'Égypte ont été bâties]], [[articles/why-stop-building-pyramids|pourquoi l'Égypte a cessé d'en bâtir]] et [[articles/who-built-the-pyramids|qui a bâti les pyramides de Gizeh]].
