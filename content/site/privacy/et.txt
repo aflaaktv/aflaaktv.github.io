@@ -1,4 +1,4 @@
-# af8429a2f4
+# 7b8ed3b717
 Privaatsus
 Konto ainult siis, kui sa seda tahad.
 Külastused
@@ -26,7 +26,7 @@ YouTube’ist ei laadita midagi enne, kui vajutad esitamist. Sealtpeale kehtivad
 Esimene keel
 Kui avad aflaak.tv ilma keeleta aadressis, loeb meie server sinu IP-aadressist sinu ühenduse riigi, et valida esimene keel. Me ei hoia ei aadressi ega riiki ning keel, mille ise valid, on alati eespool.
 Sinu seadmes
-Valitud keel jääb meelde sinu brauserisse. Võid selle igal ajal kustutada koos brauseri saidiandmetega. Mäng „Arva ära ese“ hoiab sinu vastuseid, punkte ja järjestikuseid päevi sinu brauseris. See mäletab ka sinu hääli. Sinu arvamised mängus jäävad sinu seadmesse; kui lõpetad päeva eseme, saadetakse meile ainult sinu punktid, et näidata, kuidas sul selle päeva mängijate seas läks. Valuuta, mille valite hindadega lehel, jäetakse teie brauseris meelde.
+Valitud keel jääb meelde sinu brauserisse. Võid selle igal ajal kustutada koos brauseri saidiandmetega. Mäng „Arva ära ese“ hoiab sinu vastuseid, punkte ja järjestikuseid päevi sinu brauseris. See mäletab ka sinu hääli. Sinu arvamised mängus jäävad sinu seadmesse; kui lõpetad päeva eseme, saadetakse meile ainult sinu punktid, et näidata, kuidas sul selle päeva mängijate seas läks. Valuuta, mille valite hindadega lehel, jäetakse teie brauseris meelde. Kui avad kulla hinna lehe, küsib sinu brauser uusimat hinda saidilt gold-api.com, nii et see teenus näeb sinu IP-aadressi.
 Hääletused ja igapäevane mäng
 Hoiame alles, mitu häält iga vastus sai, ja mängu iga päeva kohta, mitu mängijat iga punktisummani jõudis. Me ei hoia, kes hääletas või mängis, ega sellega seotud nime või kontot. Et hääl või tulemus läheks arvesse üks kord, hoiame võrgu ja sinu brauserist pärit juhuarvu krüpteeritud koode järgmise päevani.
 Kus andmeid hoitakse
