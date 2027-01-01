@@ -8,6 +8,7 @@ import { home as words } from '../../data/home.js';
 import { domains } from '../../data/domains.js';
 import { atlas, entries, count, used } from '../../data/atlas.js';
 import { pieces, sections } from '../../data/paths.js';
+import { subject, subjectEntries } from '../../data/subjects.js';
 import { films, langPaths } from '../../lib/content.js';
 import { href, channel, subscribe, patreon } from '../../data/langs.js';
 import { pages } from '../../data/pages.js';
@@ -26,10 +27,11 @@ newsList.forEach((e) => shown.add(e.path));
 // Collections: the subjects of the encyclopedia that hold the most pieces, each with three of its own.
 // No piece stands in two collections: the first one that claims it keeps it.
 const colls = ['civilizations', 'discoveries', 'mysteries', 'archaeology', 'engineering', 'tech'].map((c) => {
-  const list = entries(lang, c).filter((e) => !shown.has(e.path)).slice(0, 3), total = count(c);
+  const pool = c === 'archaeology' ? subjectEntries(lang, subject('archaeology')) : entries(lang, c);
+  const list = pool.filter((e) => !shown.has(e.path)).slice(0, 3), total = pool.length;
   list.forEach((e) => shown.add(e.path));
   return { id: c, name: c === 'archaeology' ? u.arch : A.cats[c], to: c === 'archaeology' ? 'encyclopedia/archaeology/' : `encyclopedia/${c}/`, total, list };
-}).filter((c) => c.list.length > 0).slice(0, 4);
+}).filter((c) => c.list.length > 0).slice(0, 6);
 // Editor's picks: the pieces whose evidence stands strongest, and that the page has not shown yet.
 // A long article before a news story of the same weight, and one subject at a time: five picks that are not five pieces of one subject.
 const pool = [...all.filter((e) => e.dir === 'articles'), ...all.filter((e) => e.dir === 'news')].filter((e) => ['established', 'strong'].includes(e.state) && !shown.has(e.path));
