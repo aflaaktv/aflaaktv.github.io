@@ -1,0 +1,39 @@
+# 0b3b045a0f
+T Mengapa harga emas naik dan turun?
+D Suku bunga, dolar, ketakutan, dan pembelian bank sentral: empat tenaga yang menggerakkan emas, dan bagaimana semuanya bertemu pada 2026.
+S Emas tidak memberi bunga. Ketika suku bunga setelah inflasi naik, menyimpannya lebih mahal.
+S Harganya dalam dolar. Dolar yang lebih kuat membuatnya lebih mahal di setiap mata uang lain.
+S Ketakutan akan inflasi atau ekonomi lemah mendorong sebagian orang ke emas.
+S Pada 2026 emas mencetak rekor di Januari dan tetap kehilangan 17% sepanjang tahun.
+===
+Satu gram emas hari ini adalah logam yang sama seperti tahun lalu, namun harganya bisa berubah setiap menit. Yang berubah adalah apa yang orang lebih suka pegang. Empat tenaga menjelaskan sebagian besarnya, meski tidak semuanya.
+
+## Suku bunga
+
+Emas tidak memberi bunga dan tidak membagi laba. Uang di bank atau di obligasi pemerintah memberi. Jadi bagi investor besar pertanyaannya sederhana: berapa yang saya lepaskan dengan memegang emas?
+
+Jawabannya adalah suku bunga riil, yaitu suku bunga setelah inflasi dikeluarkan. Ekonom di Federal Reserve Bank of Chicago meneliti puluhan tahun harga dan menemukan emas bergerak kuat ke arah berlawanan dengan suku bunga riil jangka panjang [chicago]. Ketika suku bunga riil naik, emas cenderung turun.
+
+## Dolar
+
+Harga emas dunia dikutip dalam dolar AS per troy ounce [lbma]. Ketika dolar menguat, ounce yang sama menjadi lebih mahal dalam euro, pound, atau rupee, dan pembeli di luar Amerika Serikat mundur. Reuters menyebut ini di antara alasan penurunan 2026, ketika dolar mencapai level tertinggi dalam 22 bulan [reuters].
+
+## Ketakutan
+
+Orang beralih ke emas ketika mereka memperkirakan inflasi akan memakan tabungan atau ekonomi melemah. Dalam studi Chicago, inflasi yang diharapkan satu poin persentase lebih tinggi selama sepuluh tahun berjalan bersama harga emas riil 37% lebih tinggi [chicago]. Itu rata-rata masa lalu, bukan aturan untuk bulan depan.
+
+## Bank sentral dan perhiasan
+
+Bank sentral menyimpan emas dalam cadangannya, dan mereka terus membeli. Pada kuartal ketiga 2026 mereka menambah 321 ton, 42% lebih banyak daripada setahun sebelumnya. Perhiasan bergerak sebaliknya: permintaan turun 17% menjadi 313 ton, kuartal ketiga terlemah dalam catatan, karena harga tinggi menjauhkan pembeli [wgc].
+
+## Apa yang terjadi pada 2026
+
+Tahun itu menunjukkan bagaimana tenaga-tenaga ini bisa saling menarik. Emas mencapai rekor $5,594.82 per ounce pada Januari. Pada pagi 31 Desember harganya $3,571.76, sekitar 17% lebih rendah daripada setahun sebelumnya, tahun terburuknya sejak 2013 [reuters].
+
+Banyak orang mengira perang mengangkat emas. Kali ini perang melakukan sebaliknya. Perang di Iran menaikkan harga minyak, minyak yang lebih mahal menaikkan inflasi, dan bank sentral menjawab dengan suku bunga lebih tinggi. Federal Reserve Amerika menaikkan suku bunganya dua kali, ke kisaran 4% sampai 4.25% [reuters]. Suku bunga yang lebih tinggi mengalahkan ketakutan.
+
+## Apa yang luput dari model
+
+World Gold Council memakai model yang memilah penyebab pergerakan tiap bulan ke dalam empat kelompok: pertumbuhan ekonomi, risiko, biaya memegang emas, dan momentum harga itu sendiri. Sebagian pergerakan selalu tetap tanpa penjelasan. Pada Oktober 2026 emas turun 6.3%, dan model tidak sepenuhnya menangkapnya [wgcoct].
+
+Jadi alasan yang jelas setelah kejadian tidak sama dengan ramalan. Untuk apa yang diharapkan bank-bank, dengan nama dan tanggalnya, lihat [[articles/gold-forecasts-2027|ramalan untuk 2027]].

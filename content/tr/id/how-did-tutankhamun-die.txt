@@ -1,0 +1,37 @@
+# b68a3dbeee
+T Bagaimana Tutankhamun meninggal?
+D Kita tidak tahu penyebabnya dengan pasti. Penjelasan paling dikenal, dari studi 2010 [s1], adalah malaria bersama penyakit tulang di kaki dan kaki yang patah, dan ilmuwan lain menjawab bahwa malaria biasanya tidak membunuh orang seusianya [s3].
+S Sebuah studi 2010 [s1] memeriksa mumi kerajaan dengan DNA dan pemindaian untuk mencari penyebab kematiannya [s1].
+S Studi itu menemukan jejak parasit malaria dan penyakit tulang di kaki, dan menyatakan keduanya sendiri tidak akan menyebabkan kematian [s1].
+S Dua spesialis kedokteran tropis menjawab bahwa malaria terutama mengancam anak-anak, bukan pria berusia 18 atau 19 [s3].
+S Sebuah tim Jerman mengusulkan penyakit sel sabit dan menyerukan lebih banyak uji DNA untuk memastikan atau menyangkal klaimnya [s3].
+S Tidak satu pun penjelasan itu terbukti; penyebab tepatnya tetap tidak diketahui.
+K Zahi Hawass dan rekan-rekannya mempelajari 11 [s1] mumi kerajaan untuk kekerabatan, penyakit bawaan dan menular, serta penyebab kematian [s1].
+K Gen parasit malaria Plasmodium falciparum muncul pada 4 [s1] mumi, termasuk milik Tutankhamun [s1].
+K Ia menderita penyakit tulang kaki Köhler II, dengan nekrosis tulang avaskular akibat pasokan darah buruk [s1].
+K Tongkat dan apotek akhirat di makamnya, bagi para peneliti, mendukung gangguan berjalan dan penyakit [s1].
+U Kita tidak tahu penyakit atau cedera mana yang memulai akhirnya, atau urutan peristiwa di hari-hari terakhirnya.
+U Kita tidak tahu apakah patah kakinya berasal dari jatuh, atau berapa lama sebelum kematiannya; studi hanya mengatakan “mungkin” [s1].
+U Kita tidak tahu apakah ia menderita penyakit sel sabit; tim yang mengusulkannya menyerukan uji yang hasilnya tidak dilaporkan sumber terbuka [s3].
+===
+## Empat penjelasan
+Tiap penjelasan, siapa yang mengusulkannya, buktinya, dan apa yang melemahkannya:
+
+| Penjelasan | Siapa yang mengusulkan | Bukti | Apa yang melemahkannya |
+|---|---|---|---|
+| Pembunuhan dengan pukulan ke belakang kepala | Sebagian sarjana sebelum studi 2010 [s1] | Kedua sumber terbuka tidak menyajikan bukti untuk itu | Studi 2010 [s1] menawarkan penjelasan medis; AFP menyebutnya mengakhiri teori pembunuhan [s3] |
+| Cedera dan patah tulang femur, lalu sepsis atau emboli lemak | Sebagian sarjana sebelum studi 2010 [s1]; tim Hawass juga menyebut patah kaki mendadak, mungkin karena jatuh [s1] | Patahnya sendiri [s1] | Patah tulang saja tidak menjelaskan kematian; patah itu menjadi mengancam nyawa bersama malaria [s1], dan jatuhnya hanya kemungkinan [s1] |
+| Malaria dengan penyakit tulang kaki | Zahi Hawass dan rekan, 2010 [s1] | Gen parasit di muminya [s1], penyakit Köhler II dan nekrosis tulang [s1], serta tongkat di makam [s1] | Di daerah endemis malaria mengancam anak sampai usia 6 hingga 9 [s3], bukan pria semi-imun berusia 18 atau 19 [s3]; ahli lain juga mempertanyakan malaria dan osteonekrosis [s2] |
+| Penyakit sel sabit | Tim Jerman dari Bernhard Nocht Institute for Tropical Medicine di Hamburg [s3] | Tim itu meninjau ulang uji DNA dan pemindaian CT yang dipakai studi 2010 [s3] | Tidak ada uji pengonfirmasi yang dilaporkan; tim menyerukan uji untuk memastikan atau menyangkalnya [s3] |
+
+## Apa tepatnya kata studi 2010 [s1] itu?
+Studi itu tidak mengatakan malaria sendirian membunuhnya: beberapa patologi didiagnosis, termasuk penyakit Köhler II, tak satu pun fatal sendiri [s1]. Nekrosis tulang bersama malaria adalah penyebab paling mungkin [s1].
+
+Satu mata rantai terakhir yang mungkin: patah kaki mendadak, mungkin karena jatuh, bisa menjadi mengancam nyawa bersama malaria [s1]. “Mungkin” itu penting: jatuhnya diusulkan, bukan terdokumentasi.
+
+## Di mana posisi jawabannya?
+Timmann dan Meyer tidak membantah keberadaan parasit: fragmen gen mungkin membuktikannya, tetapi mereka tidak yakin itu penyebab utama [s3]. Di tempat malaria endemis, bahayanya jatuh pada anak sampai usia 6 hingga 9 [s3], bukan pada orang berusia 18 atau 19 yang semi-imun [s3].
+
+Karena itu usulan penyakit sel sabit [s3], yang sendiri masih menunggu uji penentu [s3]. Penjelasan terkenal yang ditantang, alternatif yang belum tuntas, dan kisah pembunuhan tanpa bukti dalam sumber kami: kasusnya belum tertutup.
+
+Untuk gambaran lebih luas tentang raja dan makamnya, baca [[films/king-tut|halaman Tutankhamun kami]]; untuk melihat hartanya, baca [[articles/grand-egyptian-museum|panduan Grand Egyptian Museum kami]]; dan untuk kisah yang menyusul para penemu makam, baca [[articles/curse-of-the-pharaohs|apakah kutukan firaun itu nyata?]].

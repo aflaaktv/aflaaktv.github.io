@@ -1,0 +1,29 @@
+# de07cc190b
+T Bagaimana orang Mesir membuat mumi?
+D Juru balsam ahli mengeringkan jasad dengan natron, mengeluarkan otak dan organ dalam, lalu mengolahnya dengan minyak, resin, dan lemak yang melawan pembusukan dan bau; seluruh prosesnya bisa sampai 70 hari. Residu dalam wadah berlabel dari bengkel Saqqara kini menunjukkan persis zat apa yang mereka campur, dan dari mana zat itu datang.
+S **Pasti:** pembalsaman menggabungkan pengeringan dengan natron, pengeluaran otak dan organ, serta balsam antibakteri dan antijamur; prosesnya bisa sampai 70 hari.
+S **Pasti:** wadah di bengkel Saqqara, bertanggal sekitar 664–525 SM, memuat petunjuk seperti “untuk dioleskan ke kepalanya” dan “balut atau balsam dengan ini”.
+S **Kemungkinan besar:** sebagian besar zat diimpor, sebagian dari jauh: cedar dan juniper atau cypress dari Mediterania, bitumen mungkin dari Laut Mati, dan resin dari hutan hujan Asia atau Afrika.
+S **Tidak diketahui:** resep tepat di balik setiap nama zat kuno; studi menunjukkan sebagian nama, seperti antiu, adalah campuran buatan para juru balsam, bukan satu bahan mentah.
+K Pembalsaman menggabungkan pengeringan dengan natron, pengeluaran otak dan organ, serta balsam antibakteri dan antijamur; prosesnya bisa sampai 70 hari.
+K Wadah di bengkel Saqqara, bertanggal sekitar 664–525 SM, memuat petunjuk seperti “untuk dioleskan ke kepalanya” dan “balut atau balsam dengan ini”.
+K Sebagian besar zat diimpor, sebagian dari jauh: cedar dan juniper atau cypress dari Mediterania, bitumen mungkin dari Laut Mati, dan resin dari hutan hujan Asia atau Afrika.
+U Resep tepat di balik setiap nama zat kuno; studi menunjukkan sebagian nama, seperti antiu, adalah campuran buatan para juru balsam, bukan satu bahan mentah.
+===
+Juru balsam ahli mengeringkan jasad dengan natron, mengeluarkan otak dan organ dalam, lalu mengolahnya dengan minyak, resin, dan lemak yang melawan pembusukan dan bau; seluruh prosesnya bisa sampai 70 hari [s1].
+
+## Apa yang terjadi pada jasadnya?
+
+Dalam prosedur Firaun yang sudah berkembang, para juru balsam mengeringkan jasad dengan natron, mengeluarkan otak dan organ dalam, lalu memakai zat yang melawan bakteri dan jamur, menutup kulit, dan menyatukan jaringan [s1].
+
+## Apa yang diungkap bengkel Saqqara?
+
+Sebuah bengkel pembalsaman di Saqqara mengubah gambaran itu. Bertanggal sekitar 664–525 SM dan terletak beberapa meter di selatan piramida Raja Unas [s1]. Bengkel itu punya ruang bawah tanah untuk mengeluarkan organ dan bangunan di atas tanah, dan tembikarnya mencakup 121 gelas dan mangkuk bertuliskan petunjuk serta nama zat, seperti “untuk dioleskan ke kepalanya” atau “balut atau balsam dengan ini” [s1]. Para peneliti menganalisis residu di wadah itu dan mencocokkan tiap campuran dengan labelnya [s1].
+
+Campuran berbeda untuk bagian berbeda: sebagian untuk kepala, sebagian untuk pembalut linen, sebagian untuk mencuci jasad, melembutkan kulit, atau mengobati hati dan lambung [s1]. Bahannya mencakup minyak atau tar juniper atau cypress dan cedar, lemak hewan, minyak nabati, lilin lebah, serta resin seperti elemi, Pistacia, dan dammar [s1]. Semuanya bukan hiasan: resin, bitumen, dan lilin lebah melawan mikroba dan bau, lemak dan minyak melembapkan kulit, dan tar serta resin menutup pori dan mengolah pembalutnya [s1].
+
+## Dari mana zat-zat itu datang?
+
+Sebagian besar dari luar negeri. Cedar, juniper, cypress, zaitun, dan Pistacia tidak tumbuh di Mesir; produknya kemungkinan besar datang dari Levant dan cekungan Mediterania [s1]. Bitumen kemungkinan besar dari Laut Mati [s1]. Resin dammar hanya berasal dari hutan tropis Asia, dan elemi dari hutan hujan Asia atau Afrika, jadi pembalsaman bergantung pada jalur dagang yang menjangkau jauh melampaui Mesir [s1]. Studi itu juga memecahkan teka-teki penamaan: antiu, yang sering diterjemahkan sebagai mur, di Saqqara adalah campuran yang dibuat para juru balsam dari minyak atau tar konifer dan lemak hewan [s1].
+
+Untuk mengunjungi nekropolis tempat bengkel itu berdiri, baca [[articles/saqqara-guide|panduan Saqqara]] kami; untuk raja yang muminya masih menarik orang banyak, lihat [[films/king-tut|King Tut]], dan untuk apa yang terjadi pada mumi kerajaan berabad-abad kemudian, baca [[articles/royal-mummies-cache|mengapa lebih dari 50 mumi kerajaan disembunyikan dalam satu makam]] dan [[articles/how-did-tutankhamun-die|bagaimana Tutankhamun meninggal]].
