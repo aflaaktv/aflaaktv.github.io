@@ -13,12 +13,12 @@ const w = tw(lang), u = ui[lang], A = atlas(lang), p = credit(pic), egypt = guid
 const find = { lang, guides: Object.keys(guideTours), none: w.none, travel: [{ t: w.egypt, to: egypt, pic: 'giza' }, ...places(lang).map(({ name, to, pic }) => ({ t: name, to, pic }))] };
 const top = domains(lang).slice().sort((a, b) => b.n() - a.n()).slice(0, 6);
 ---
-<header class="front" style={`--c:${p.c}`}>
-  <picture class="frontpic">
+<header class="opener" style={`--c:${p.c}`}>
+  <picture class="openerpic">
     <source media="(max-width:860px)" srcset={`/photo/${pic}-door-s.webp 760w, /photo/${pic}-door-l.webp 1116w`} sizes="100vw" width="1116" height="1250" />
     <img class="ph" src={`/photo/${pic}-1500.webp`} width={p.w} height={p.h} alt="" fetchpriority="high" decoding="async" />
   </picture>
-  <div class="frontin">
+  <div class="openerin">
     <p class="kicker"><span>AFLAAK</span>{A.title}</p>
     <h1>{u.motto}</h1>
     <p class="dek">{A.lead}</p>
