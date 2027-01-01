@@ -1,0 +1,31 @@
+# e24432d0ef
+T Cara menghitung harga satu gram emas dari ounce
+D Berita menyebut emas dalam dolar per ounce. Toko menjualnya per gram. Tiga langkah membawa Anda dari yang satu ke yang lain.
+S Bagi harga ounce dengan 31.1034768 untuk mendapat harga satu gram emas murni dalam dolar.
+S Kalikan dengan kurs mata uang Anda, lalu dengan karat dibagi 24.
+S Ounce emas adalah troy ounce. Beratnya lebih dari ounce yang dipakai untuk makanan.
+S Toko menambahkan biaya pengerjaan, keuntungannya, dan kadang pajak.
+===
+Berita menyebut emas berdiri di sekian dolar. Etalase toko menampilkan angka lain, per gram, dalam mata uang Anda sendiri. Keduanya bisa benar, dan Anda bisa saling memeriksanya dengan kalkulator ponsel.
+
+## Pertama, ounce yang mana?
+
+Emas dikutip dalam dolar AS per troy ounce murni. “Murni” berarti hanya emasnya yang dihitung, apa pun bentuk batangnya [lbma]. Satu troy ounce adalah 31.1034768 gram. Ounce biasa pada kemasan makanan lebih ringan, sekitar 28.35 gram [perth]. Memakai yang salah membuat hasil Anda sekitar 10% terlalu tinggi.
+
+## Tiga langkah
+
+Ambil harga $3,600 per ounce. Itu angka bulat untuk contoh, bukan harga hari ini.
+
+- **Ounce ke gram:** 3,600 ÷ 31.1034768 = $115.74 untuk satu gram emas murni.
+- **Karat:** untuk 18 karat, 115.74 × 18 ÷ 24 = $86.81.
+- **Mata uang:** kalikan dengan kurs. Jika satu dolar membeli 0.90 mata uang Anda, satu gramnya 86.81 × 0.90 = 78.13.
+
+Untuk 22 karat pakai 22 ÷ 24, dan untuk 14 karat pakai 14 ÷ 24. [[articles/gold-karats|Apa arti karat]] dijelaskan di halaman tersendiri.
+
+## Mengapa toko meminta lebih
+
+Hasil itu adalah nilai logamnya saja. Perhiasan jadi juga membawa biaya pengerjaan, keuntungan toko, dan di banyak negara pajak. Batang polos butuh sedikit pengerjaan. Rantai halus dengan mata kecil butuh banyak.
+
+Untuk membandingkan dua toko, bagi harga penuh tiap perhiasan dengan beratnya, lalu letakkan hasilnya di samping harga gram pada karat yang sama. Sisanya adalah yang Anda bayar di atas emas itu sendiri.
+
+[[economy/gold-price|Halaman harga]] melakukan langkah ini dengan harga hari itu. Anda bisa mengetik berat, karat, dan biaya pengerjaan.

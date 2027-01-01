@@ -1,0 +1,39 @@
+# 06c8989c59
+T Bisakah Anda memanjat piramida?
+D Tidak. Memanjat tanpa izin adalah pelanggaran sejak amandemen 2020, dengan hukuman paling sedikit satu bulan penjara dan denda hingga 100,000 pound Mesir, atau salah satunya. Masuk ke dalam Piramida Agung diperbolehkan, dengan tiket terpisah.
+S Memanjat dinyatakan terlarang sejak Maret 2020; sebelumnya tidak ada larangan tertulis [s1].
+S Hukuman dalam undang-undang yang berlaku: penjara tidak kurang dari satu bulan, dan denda tidak melebihi 100,000 pound Mesir, atau salah satunya [s3].
+S Surat kabar yang meliput amandemen itu menyebut dendanya 10,000 sampai 100,000 pound [s1][s2].
+S Masuk ke dalam Piramida Agung butuh tiket tambahan: 1,500 pound untuk dewasa asing, 150 untuk orang Mesir, dibeli bersama tiket dataran [s5].
+S Fotografi dengan ponsel di dataran Giza gratis [s5].
+K Parlemen menyetujui amandemen itu pada 5 November 2019, setelah insiden yang oleh seorang anggota komite legislatif disebut “tindakan preman” terhadap benda purbakala [s1].
+K Pada Mei tahun itu seorang pria Mesir memanjat sampai puncak Piramida Agung, melepas sebagian papan kayu pengukur tingginya dan melempar batu ke penjaga [s1].
+K Pada November 2018 sepasang suami istri Denmark memanjat piramida dan berfoto telanjang; menteri purbakala menyebutnya “pelanggaran moral publik” [s1].
+K Pasal itu juga menghukum berada di situs arkeologi atau museum tanpa izin, bukan hanya memanjat [s3].
+U Tidak ada angka resmi yang diterbitkan tentang berapa orang yang dihukum di bawah amandemen itu.
+U Tidak ada kasus terbit yang diketahui ketika penggandaan hukuman karena moral publik diterapkan [s2][s3].
+===
+## Apa kata undang-undang
+Undang-undang yang diamandemen adalah Undang-Undang Perlindungan Benda Purbakala Nomor 117 Tahun 1983 [s3]. Egypt Independent melaporkan amandemen itu sebagai menyentuh “undang-undang nomor 177 tahun 1983” [s2]; angka itu keliru. Undang-undang yang berlaku dan pasal yang ditambahkan sama-sama bernomor 117.
+
+Pasal yang ditambahkan adalah 45 bis (1): siapa pun yang berada di situs arkeologi atau museum tanpa izin, atau memanjat benda purbakala tanpa lisensi, menghadapi penjara tidak kurang dari satu bulan dan denda tidak melebihi 100,000 pound Mesir, atau salah satu dari keduanya; hukumannya berlipat dua bila perbuatan itu terkait pelanggaran kesusilaan umum atau penghinaan terhadap negara [s3].
+
+## Mengapa dua angka itu berbeda
+Pasal itu hanya menetapkan batas atas: denda “tidak melebihi 100,000 pound” [s3]. Pers yang meliput amandemen menyebut batas bawah 10,000 pound, jadi angka mereka berkisar 10,000 sampai 100,000 [s1][s2]. Bedanya hanya pada batas bawah.
+
+## Apa yang diperbolehkan di dataran Giza hari ini
+
+| Perbuatan | Aturan | Sumber |
+|---|---|---|
+| Memanjat piramida atau benda purbakala | Dilarang, dan dapat dihukum | [s1][s3] |
+| Berada di situs tanpa izin | Dapat dihukum | [s3] |
+| Masuk ke Piramida Agung | Diperbolehkan dengan tiket tambahan | [s5] |
+| Masuk ke piramida Khafre | Diperbolehkan dengan tiket tambahan yang lebih murah | [s5] |
+| Fotografi dengan ponsel | Gratis | [s5] |
+
+Di halaman pemesanan resmi dataran Giza, masuk dataran 700 pound untuk dewasa asing dan 350 untuk pelajar, serta 60 dan 30 untuk orang Mesir. Tambahan: Piramida Agung 1,500 dan 150, Khafre 280 dan 30, makam Meresankh 200 dan 20 [s5]. Jadi pengunjung yang ingin melihat bagian dalam membayar tiket lain; tidak ada yang memanjat bagian luar.
+
+## Di mana melihatnya
+Dataran dibuka pukul 07:00 dan masuk terakhir pukul 16:00, musim panas maupun musim dingin. Masuk gratis untuk anak di bawah enam tahun, orang Mesir dengan kebutuhan khusus, dan orang Mesir di atas enam puluh tahun [s5].
+
+Untuk sehari penuh, dari tiket sampai Sphinx, baca [[articles/giza-guide|panduan dataran Giza kami]]. Dan untuk tahu apa yang ada di dalam Piramida Agung sebelum membayar tiket tambahan, baca [[articles/inside-the-great-pyramid|Di dalam Piramida Agung]].
