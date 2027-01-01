@@ -19,3 +19,14 @@ jobs:
         with:
           persist-credentials: false
       - run: bash cloudflare/domain.sh
+  # Says only whether the trial's key is still stored. Never the key.
+  key:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    environment: cloudflare-trial
+    permissions: {}
+    steps:
+      - env:
+          STORED: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+        run: |
+          echo "::notice title=key::stored: $STORED"
