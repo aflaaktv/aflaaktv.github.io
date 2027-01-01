@@ -1,0 +1,48 @@
+# 6c0867d396
+T Apakah benda misterius kuno benar-benar seperti yang diklaim orang?
+D Sebagian asli dan menakjubkan, sebagian benda asli dengan kisah yang salah menempel, dan sebagian dibuat baru-baru ini agar tampak tua. Bendanya, tanggalnya, dan klaim tentangnya adalah tiga pertanyaan terpisah, dan masing-masing perlu buktinya sendiri.
+S **Pasti:** mekanisme Antikythera adalah kalkulator bergir kuno yang asli, sedangkan tengkorak kristal terkenal yang diperiksa di laboratorium adalah ukiran modern.
+S **Kemungkinan besar:** kendi Baghdad adalah wadah untuk mantra pelindung, bukan baterai yang dipakai.
+S **Diperdebatkan:** apakah manuskrip Voynich berisi bahasa sungguhan, sandi, atau tulisan tanpa makna yang dibuat agar tampak seperti bahasa.
+S **Tidak diketahui:** tujuan persis beberapa benda, bahkan ketika usianya sudah pasti.
+K Mekanisme Antikythera adalah kalkulator bergir kuno yang asli, dan tengkorak kristal terkenal yang diperiksa di laboratorium adalah ukiran modern.
+K Kendi Baghdad kemungkinan wadah untuk mantra pelindung, bukan baterai yang dipakai.
+K Peta Piri Reis adalah bagan asli tahun 1513, dan pesisir selatannya bukan Antarktika yang bebas es.
+U Apakah manuskrip Voynich berisi bahasa sungguhan, sandi, atau tulisan tanpa makna, dan tujuan persis kendi Baghdad.
+===
+Sebagian benda misterius kuno asli dan menakjubkan, sebagian benda asli dengan kisah yang salah menempel, dan sebagian dibuat baru-baru ini agar tampak tua. Bendanya, tanggalnya, dan klaim tentangnya adalah tiga pertanyaan terpisah, dan masing-masing perlu buktinya sendiri.
+
+## Apa arti "asli" sebenarnya?
+
+Kendi tanah liat bisa kendi kuno asli dan tetap bukan baterai. Peta bisa bagan asli tahun 1513 dan tetap tidak menunjukkan Antarktika. Buku bisa buku abad pertengahan asli dan tetap tidak memuat rahasia yang bisa dibaca. Kebingungan paling sering mulai ketika satu jawaban dipakai untuk ketiga pertanyaan itu: karena bendanya ada dan tampak aneh, kisah paling berani tentangnya dianggap terbukti.
+
+Jadi kami bertanya, berurutan: Bendanya terbuat dari apa, dan kapan? Di mana ditemukan, dan siapa yang mencatatnya? Tanda apa yang ditinggalkan pembuatan dan pemakaiannya? Baru setelah itu: apakah klaim terkenal itu menjelaskan fakta-fakta tersebut lebih baik daripada penjelasan biasa? Empat kasus dalam kelompok ini menunjukkan betapa berbedanya jawabannya.
+
+## Ketika klaimnya ternyata benar
+
+[[articles/antikythera-mechanism|Mekanisme Antikythera]] adalah peringatan terkuat agar tidak menolak setiap benda aneh. Penyelam spons Yunani menemukannya di bangkai kapal era Romawi pada 1901, dan hanya sekitar sepertiganya bertahan, terbagi menjadi 82 keping dengan 30 roda gigi perunggu [s1]. Pencitraan sinar-X menunjukkan prasasti dan mekanisme gigi untuk Matahari, Bulan, planet, dan gerhana, dan tim peneliti di University College London membangun model yang cocok dengan bukti yang tersisa dan prasasti pada perangkat itu sendiri [s1].
+
+Di sini klaim luar biasa itu bertahan dari pengujian karena buktinya fisik dan bisa diulang: giginya bersambung, jumlah giginya menyandikan siklus astronomi yang dikenal, dan teks pada penutupnya menjelaskan tampilannya. Kekaguman itu wajar, tetapi diperoleh perlahan, keping demi keping.
+
+## Ketika bendanya asli tetapi kisahnya tidak
+
+[[articles/baghdad-battery|Kendi Baghdad]] adalah wadah kuno yang asli, namun tidak ada kawat, penyambung, atau benda berlapis listrik yang ditemukan bersamanya atau dengan kerabatnya. Kendi serupa dari Ctesiphon berisi selongsong logam dengan jejak papirus, mungkin teks pelindung [s2]. Replika bisa menghasilkan tegangan kecil, tetapi itu hanya membuktikan tembaga dan besi dalam asam berperilaku seperti kata kimia. Itu tidak membuktikan ada orang memakai kendi itu dengan cara begitu.
+
+[[articles/piri-reis-map|Peta Piri Reis]] menceritakan kisah sejenis di atas perkamen. Itu bagan Utsmaniyah asli tahun 1513, ditemukan di Perpustakaan Istana Topkapi pada 1929, dan UNESCO menyebutnya salah satu karya paling awal yang menunjukkan benua selatan yang dibayangkan, Terra Australis [s3]. Tafsir Antarktika muncul berabad-abad kemudian, dari menggambar ulang satu garis pantai yang bengkok dan mengabaikan catatan yang tertulis di tanah itu sendiri.
+
+## Ketika belum ada yang bisa memastikan
+
+[[articles/voynich-manuscript|Manuskrip Voynich]] adalah kasus tengah yang jujur. Perpustakaan Beinecke Yale menyimpannya sebagai MS 408, ditulis dalam aksara yang belum dikenali oleh penulis tak dikenal, dan menyatakan pendekatan kriptografi gagal menguraikannya [s4]. Perkamennya bertarikh awal abad kelima belas, jadi ini bukan pemalsuan modern, tetapi itu menetapkan usia kulitnya, bukan makna tulisannya. Bahasa, sandi, dan tulisan tanpa makna yang rumit semuanya masih mungkin, dan berpura-pura sebaliknya adalah klaim tanpa bukti.
+
+## Ketika bendanya sendiri modern
+
+[[articles/crystal-skulls|Tengkorak kristal]] gagal pada pertanyaan pertama. Smithsonian menyatakan bahwa tidak satu pun spesimen yang disediakan untuk kajian ilmiah telah diautentikasi sebagai pra-Columbus, dan tidak satu pun diambil dari situs arkeologi [s5]. Di bawah mikroskop permukaannya membawa bekas alat putar modern, jadi tidak mungkin diukir sebelum pertengahan abad kesembilan belas [s5]. Ukirannya kerajinan yang nyata; asal kunonya bukan.
+
+## Cara menilai klaim berikutnya yang Anda temui
+
+- **Pasti:** usia, asal, dan tujuan adalah pertanyaan terpisah, dan penampilan yang aneh tidak menjawab satu pun.
+- **Kemungkinan besar:** klaim yang membutuhkan kawat yang hilang, teks yang hilang, atau garis pantai yang digambar ulang lebih lemah daripada klaim yang cocok dengan apa yang bertahan.
+- **Diperdebatkan:** benda seperti manuskrip Voynich, yang bahannya bertarikh tetapi maknanya tidak.
+- **Tidak diketahui:** tujuan persis kendi Baghdad, dan apakah ada teks yang belum terbaca akan pernah terbaca.
+
+Tanyakan siapa yang menemukannya, apa yang benar-benar diukur laboratorium, dan bagaimana bentuk benda itu jika penjelasan biasa yang benar. Jika kisah berani itu bertahan dari pertanyaan-pertanyaan itu, seperti mekanisme Antikythera, percayalah. Jika ia bertahan hanya dengan mengabaikannya, yang Anda lihat adalah kisah tentang sebuah benda, bukan sejarah bendanya.
