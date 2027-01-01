@@ -1,0 +1,40 @@
+# b26c8e6c34
+T Apakah tengkorak kristal itu artefak Maya atau Aztec kuno?
+D Bukan. Setiap tengkorak kristal terkenal yang disediakan untuk kajian ilmiah membawa bekas alat putar modern, tidak satu pun digali dari situs arkeologi, dan kisah asal-usul yang paling terkenal runtuh di hadapan catatan lelang.
+S **Pasti:** tengkorak British Museum dan Smithsonian diukir dengan roda putar, dan yang di Smithsonian dengan abrasif sintetis modern.
+S **Kemungkinan besar:** tengkorak British Museum dikerjakan di Eropa pada abad kesembilan belas.
+S **Diperdebatkan:** bengkel dan pembuat persis setiap tengkorak.
+S **Tidak diketahui:** siapa yang mengukirnya, dan berapa tengkorak lebih kecil di tangan pribadi yang akan gagal dalam uji yang sama.
+K Tengkorak British Museum dan Smithsonian diukir dengan roda putar, dan yang di Smithsonian dengan abrasif sintetis modern.
+K Tengkorak British Museum kemungkinan dikerjakan di Eropa pada abad kesembilan belas.
+K Tidak ada tengkorak kristal yang pernah diambil dari penggalian arkeologi.
+U Siapa yang mengukir setiap tengkorak, di bengkel mana, dan berapa banyak tengkorak yang belum diperiksa.
+===
+Tengkorak kristal bukan artefak Maya atau Aztec kuno. Setiap tengkorak terkenal yang disediakan untuk kajian ilmiah membawa bekas alat putar modern, tidak satu pun digali dari situs arkeologi, dan kisah asal-usul yang paling terkenal runtuh di hadapan catatan lelang. Ini kasus modern paling jelas dalam [[articles/are-ancient-mystery-objects-real|tinjauan kami atas klaim misteri kuno]].
+
+## Apa yang diklaim tentangnya?
+
+Tengkorak itu adalah tengkorak manusia yang diukir dari kuarsa bening atau keruh, disebut kristal batu, dan diklaim sebagai karya Mesoamerika pra-Columbus, Aztec, Toltec, Mixtec, atau kadang Maya [s1]. Yang paling terkenal, tengkorak Mitchell-Hedges, dikatakan ditemukan Anna Mitchell-Hedges di antara reruntuhan Maya di Lubaantun, di Belize sekarang. Kisah kekuatan penyembuhan dan ramalan kemudian berkumpul di sekitarnya, dibantu fiksi dan film [s1].
+
+Terhadap itu ada satu fakta sederhana dari Smithsonian: tidak satu pun spesimen yang disediakan untuk kajian ilmiah telah diautentikasi sebagai pra-Columbus, dan tidak satu pun pernah diambil dari situs arkeologi; belum ada arkeolog yang menggali tengkorak semacam ini dari tanah [s1]. Benda kuno asli biasanya datang dengan tempat penemuan, lapisan, dan benda pendamping. Ini datang bersama pedagang.
+
+## Apa yang ditemukan laboratorium?
+
+Jane MacLaren Walsh dari Smithsonian dan Margaret Sax dari British Museum meneliti bagaimana tengkorak itu dipotong, memakai mikroskop elektron pemindai pada bekas alatnya, dan menerbitkan penelitian bersama itu di Journal of Archaeological Science [s1] [s2]. Kristal batu Mesoamerika asli, seperti cangkir Mixtec dari konteks yang pasti, tidak menunjukkan roda pengasah batu; benda itu dikerjakan dengan alat batu dan kayu yang diberi abrasif [s2]. Kedua tengkorak itu, sebaliknya, diukir dengan roda putar [s2].
+
+Rinciannya menentukan tarikhnya. Tengkorak British Museum dikerjakan dengan abrasif keras seperti korundum atau intan, kuarsanya mungkin berasal dari Brasil atau Madagaskar, jauh di luar jaringan dagang pra-Columbus, dan penelitian arsip menunjukkan benda itu ditolak sebagai artefak modern oleh Museo Nacional de Mexico pada 1885 ketika pedagang Eugène Boban menawarkannya untuk dijual [s2]. Tim itu menyimpulkan benda itu dikerjakan di Eropa selama abad kesembilan belas [s2]. Tengkorak Smithsonian, yang tiba tanpa nama pada 1992 dengan surat yang menyatakan itu Aztec dan dibeli di Meksiko pada 1960, membawa jejak karborundum, abrasif sintetis modern, dan mungkin dibuat tak lama sebelum penjualan itu [s1] [s2]. Teknologi pemolesannya baru tersedia setelah Perang Dunia Kedua [s3].
+
+## Bagaimana dengan tengkorak Mitchell-Hedges?
+
+Walsh sendiri memeriksanya pada 2007 dan 2008, dengan mikroskop cahaya dan elektron serta pemindaian CT [s4]. Ia menemukan alur paralel yang terpotong dalam akibat abrasif intan yang tertanam, potongan dari alat setebal kurang dari satu milimeter, dan bekas roda di gigi selebar kurang dari satu milimeter [s4]. Pemahat pra-Columbus menggosok batu dengan batu, kayu, dan kemudian alat tembaga serta pasir abrasif, meninggalkan garis kasar yang sedikit berpilin; garis yang benar-benar lurus dengan alur paralel berarti alat putar berkecepatan tinggi [s4]. Ia menyimpulkan teknologinya abad kedua puluh dan tengkorak itu mungkin dibuat sekitar masa benda itu pertama muncul, pada 1930-an [s4].
+
+Proporsinya juga membocorkannya: diukur pada 1936, benda itu hampir persis sama dengan tengkorak British Museum, seolah disalin darinya, dan Walsh yakin memang begitu [s4]. Salinan ukiran abad kesembilan belas tidak bisa menjadi relik Maya kuno, apa pun kisah yang diceritakan di meja makan.
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** tengkorak yang diperiksa diukir dengan roda putar, dan yang di Smithsonian dengan abrasif sintetis modern [s2].
+- **Kemungkinan besar:** tengkorak British Museum dikerjakan di Eropa pada abad kesembilan belas [s2], dan tengkorak Mitchell-Hedges menyalinnya pada abad kedua puluh [s4].
+- **Diperdebatkan:** bengkel dan pembuat persis setiap tengkorak.
+- **Tidak diketahui:** berapa tengkorak lebih kecil di tangan pribadi yang akan gagal dalam uji yang sama, karena hanya yang diserahkan untuk diteliti bisa dinilai [s1].
+
+Semua ini tidak membuat ukirannya tak berharga. Memotong tengkorak seukuran asli dari kuarsa adalah kerja pengasah batu yang terampil, dan tengkorak itu bukti nyata pengoleksian abad kesembilan belas dan kedua puluh, ketika pembeli ingin Meksiko kuno di atas rak. Tetapi sebagai arkeologi, benda itu tidak mengatakan apa pun tentang Maya atau Aztec. Bandingkan [[articles/voynich-manuscript|manuskrip Voynich]], buku tua asli yang maknanya masih terbuka, dan [[articles/piri-reis-map|peta Piri Reis]], bagan asli dengan pembacaan palsu yang menempel. Tengkorak ini gagal lebih awal daripada keduanya: pada batunya sendiri.
