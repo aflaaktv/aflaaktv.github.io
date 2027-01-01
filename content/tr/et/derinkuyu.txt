@@ -1,12 +1,36 @@
-# cc82bc718c
-T Kas Derinkuyud tõesti ei tuntud enne 1963. aastat?
-D Üks mees lõhkus seina ja sattus oma linnakese all teisele linnale. 1916. aastal trükitud raamat oli seda juba kirjeldanud.
+# e6b8078011
+T Miks ehitati Derinkuyu maa alla ja kuidas inimesed seal elasid?
+D See oli linnakese all asuv kaitstud pelgupaik: all loomad, toiduvarud, kaevud, õhušahtid, köögid ja kirikud, peal tavaline elu.
 C Enne 1963. aastat ei teadnud Derinkuyu maa-alusest linnast keegi | 1916. aastal Cambridge’is trükitud raamat kirjeldab selle käikude külastust.
 C Inimesed kasutasid Derinkuyu maa-aluseid ruume pelgupaigana | Neid kaitsevad seestpoolt suletavad kiviuksed ja piirkonna külaelanikud nimetasid selliseid kohti pelgupaikadeks.
 C Derinkuyu maa-alune linn mahutas 20 000 inimest | Avaldatud arvud ulatuvad 3000-st 50 000-ni. Me pole leidnud ühegi taga arvutust.
 C Derinkuyu maa-aluse linna kaevasid hetiidid | Mõni autor väidab nii. Me pole leidnud sealt pärit dateeritud eset, mis seda tõestaks.
 C Töölised avastasid 1995. aastal sfinksini viivad tunnelid | Väide pärineb ühest lühikesest 2011. aasta lõigust. Me pole leidnud kaevamisaruannet.
 ===
+Derinkuyu ehitati linnakese all asuvaks kaitstud pelgupaigaks, mitte tavaliseks linnaks, kus elati aasta läbi. Ohu korral võisid inimesed koos loomade ja toiduvarudega alla minna, sulgeda enda järel rasked kiviuksed, võtta vett, hingata püstšahtide kaudu, süüa teha, palvetada ja oodata, kuni rüüstajad lahkuvad [museum] [unesco] [bixio]. Kes raius esimesed ruumid, kui palju inimesi sinna mahtus ja kui kaua nad seal viibida võisid, on endiselt teadmata [survey].
+
+## Miks ehitati see maa alla?
+
+Kapadookias on 150–200 erineva suurusega maa-alust asulat, millest enamik on raiutud allapoole pehmesse vulkaanilisse tufi. Kultuuri- ja turismiministeerium nimetab nende ehitamise kaht põhjust: kindlat pelgupaika ohu või rünnaku korral ning kohta, mis on suvel loomulikult jahe ja talvel soe [museum]. UNESCO kirjeldab samuti Kaymaklıt ja Derinkuyud maa-aluste linnakutena, mis olid pelgupaigaks araabia sissetungide eest [unesco].
+
+Nende pelgupaikade laienemise selgeim ajalooline kontekst on araabia rüüsteretkede aeg Bütsantsi Kapadookiasse, seitsmenda sajandi keskpaigast üheteistkümnenda sajandi alguseni [bixio]. See ei tõesta, et iga ruum Derinkuyus raiuti just siis. Varasemaid õõnsusi võidi uuesti kasutada ja hilisemad põlvkonnad võisid neid laiendada [bixio].
+
+## Kuidas inimesed seal elasid?
+
+Elu oli korraldatud sügavuse järgi. Pinnale lähimad korrused olid enamasti tallid, sest loomi oli raske sügavamale viia, allpool aga asusid keldrid, söögisaalid, kirikud ja koht melassi keetmiseks [museum]. Köögid ja viinamarjade töötlemise kohad asusid ülemistel korrustel, kuhu oli varusid kergem sisse kanda, ning köökide arv viitab toiduvalmistamisele kogukonna, mitte ühe perekonna jaoks [museum].
+
+Ka usuelu läks maa alla. Ministeerium määratleb teisel korrusel misjonikooli [museum] ning kolmanda ja neljanda korruse järel jõutakse treppi mööda ristplaaniga kirikusse [turkishmuseums]. See on ettevalmistus enamaks kui mõnetunniseks peitmiseks, kuid ei tõesta, et keegi elas all aasta läbi.
+
+Õhk ja vesi olid sisse ehitatud. Loendatud on üle 50 ventilatsioonišahti [nyvlt] ning üht umbes 55 meetri sügavust, pinnaga ühendatud šahti kasutati ka veekaevuna [museum]. Kaitse tugines peidetud sissepääsudele, kitsastele käikudele ja 1–1,6 meetri laiustele kiviustele, mis suleti seestpoolt [survey] [dawkins]. Kõiki korruseid ei saanud sulgeda: esimesel tasandil selliseid uksi ei leitud [survey].
+
+## Kinnitatud, tõenäoline, teadmata
+
+**Kinnitatud:** Derinkuyu on suur kaljusse raiutud kompleks tallide, keldrite, köökide, panipaikade, kirikute, ventilatsioonišahtide, kaevude ja veerevate kiviustega [museum] [survey] ning seda kirjeldati trükis 1916. aastal [dawkins].
+
+**Tõenäoline:** selle suur laienemine korraldatud pelgupaigaks kuulub araabia rüüsteretkede Bütsantsi sajanditesse, umbes seitsmenda sajandi keskpaigast üheteistkümnenda alguseni [bixio] [unesco], ja inimesed kasutasid seda hädaolukordades, samal ajal kui tavaline elu jäi pinnale.
+
+**Teadmata:** kes raius esimese ruumi, täielik plaan, tegelik mahutavus ja kui kaua tuhanded inimesed oleksid saanud all viibida [survey].
+
 Lugu mahub ühte lausesse. 1963. aastal lõhkus üks mees Türgi linnakeses Derinkuyus oma maja seina ja leidis tee alla maa-alusesse linna. Linn on päris. Sõna „leidis“ väärib teist pilku.
 
 ## Mees ilma nimeta

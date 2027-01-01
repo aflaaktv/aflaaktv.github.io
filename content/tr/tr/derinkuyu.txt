@@ -1,12 +1,36 @@
-# cc82bc718c
-T Derinkuyu 1963'ten önce gerçekten bilinmiyor muydu?
-D Bir adam bir duvarı yıktı ve kasabasının altında bir şehirle karşılaştı. 1916'da basılan bir kitap onu çoktan anlatmıştı.
+# e6b8078011
+T Derinkuyu neden yer altında inşa edildi ve insanlar orada nasıl yaşadı?
+D Kasabanın altında korunan bir sığınaktı: hayvanlar, saklanan yiyecekler, kuyular, hava bacaları, mutfaklar ve kiliseler aşağıda, olağan yaşam yukarıdaydı.
 C 1963'ten önce Derinkuyu yeraltı şehrini kimse bilmiyordu | Cambridge'de 1916'da basılan bir kitap, galerilerine yapılan bir ziyareti anlatır.
 C İnsanlar Derinkuyu'nun yeraltı odalarını sığınak olarak kullandı | İçeriden kapanan taş kapılar onları korur; bölgenin köylüleri de böyle yerlere sığınak derdi.
 C Derinkuyu yeraltı şehri 20.000 kişiyi barındırabiliyordu | Yayımlanan sayılar 3.000 ile 50.000 arasında değişir. Hiçbirinin arkasında bir hesap bulamadık.
 C Derinkuyu yeraltı şehrini Hititler kazdı | Bazı yazarlar böyle söyler. Bunu kanıtlayan, oradan çıkmış tarihlendirilmiş bir buluntuya rastlamadık.
 C İşçiler 1995'te Sfenks'e giden tüneller ortaya çıkardı | İddia 2011 tarihli kısa bir bölüme dayanır. Bir kazı raporu bulamadık.
 ===
+Derinkuyu, kasabanın altında korunan bir sığınak olarak inşa edildi; bütün yıl yaşanılan olağan bir şehir olarak değil. Tehlike geldiğinde insanlar hayvanları ve sakladıkları yiyeceklerle aşağı inebilir, arkalarından ağır taş kapıları kapatabilir, su çekebilir, dikey bacalardan nefes alabilir, yemek pişirebilir, ibadet edebilir ve akıncıların gitmesini bekleyebilirdi [museum] [unesco] [bixio]. İlk odaları kimin oyduğu, kaç kişiyi alabildiği ve insanların ne kadar kalabildiği hâlâ bilinmiyor [survey].
+
+## Neden yer altında inşa edildi?
+
+Kapadokya'da büyüklükleri farklı, 150 ile 200 arasında yeraltı yerleşimi vardır; çoğu yumuşak volkanik tüfe doğru aşağı oyulmuştur. Kültür ve Turizm Bakanlığı bunların inşa edilmesi için iki neden verir: bir tehdit ya da saldırı sırasında güvenli bir sığınak olması ve yazın doğal olarak serin, kışın sıcak bir yer olması [museum]. UNESCO da Kaymaklı ile Derinkuyu'yu, Arap istilalarına karşı sığınak işlevi görmüş yeraltı kasabaları olarak anlatır [unesco].
+
+Bu sığınakların genişlemesinin en açık tarihsel bağlamı, yedinci yüzyılın ortasından on birinci yüzyılın başına kadar Bizans Kapadokya'sına düzenlenen Arap akınları dönemidir [bixio]. Bu, Derinkuyu'daki her odanın o zaman oyulduğunu kanıtlamaz. Daha eski boşluklar yeniden kullanılmış, sonraki kuşaklar da onları büyütmüş olabilir [bixio].
+
+## İnsanlar orada nasıl yaşadı?
+
+Yaşam derinliğe göre düzenlenmişti. Yüzeye en yakın katlar çoğunlukla ahırdı, çünkü hayvanları daha aşağı indirmek zordu; kilerler, yemek salonları, kiliseler ve pekmez kaynatılan bir yer ise aşağıdaydı [museum]. Mutfaklar ile üzüm işlenen yerler, erzak taşımanın daha kolay olduğu üst katlardaydı ve mutfakların sayısı, tek bir aile için değil bir topluluk için yemek pişirildiğini düşündürür [museum].
+
+Dini yaşam da aşağı indi. Bakanlık ikinci katta bir misyoner okulu bulunduğunu belirtir [museum]; haç planlı bir kiliseye de üçüncü ve dördüncü katlardan sonra merdivenlerle ulaşılır [turkishmuseums]. Bu, birkaç saatlik saklanmadan fazlasına hazırlıktır, ama kimsenin bütün yıl aşağıda yaşadığını kanıtlamaz.
+
+Hava ve su da yapının parçasıydı. 50'den fazla havalandırma bacası sayılmıştır [nyvlt] ve yüzeye bağlı, yaklaşık 55 metre derinliğindeki bir baca su kuyusu olarak da kullanılıyordu [museum]. Savunma gizli girişlere, dar geçitlere ve içeriden kapanan, 1 ila 1,6 metre genişliğindeki taş kapılara dayanıyordu [survey] [dawkins]. Her kat kapatılamıyordu: ilk düzeyde böyle kapılar bulunmadı [survey].
+
+## Kesin, olası, bilinmeyen
+
+**Kesin:** Derinkuyu; ahırları, kilerleri, mutfakları, depo odaları, kiliseleri, havalandırma bacaları, kuyuları ve yuvarlanan taş kapıları olan büyük bir kaya oyma komplekstir [museum] [survey] ve 1916'da basılı olarak anlatılmıştır [dawkins].
+
+**Olası:** düzenli bir sığınak olarak büyük genişlemesi, kabaca yedinci yüzyılın ortasından on birinci yüzyılın başına kadar Arap akınlarının yaşandığı Bizans yüzyıllarına aittir [bixio] [unesco] ve insanlar onu acil durumlarda kullanırken olağan yaşam yüzeyde sürmüştür.
+
+**Bilinmeyen:** ilk odayı kimin oyduğu, eksiksiz plan, gerçek kapasite ve binlerce kişinin aşağıda ne kadar kalabildiği [survey].
+
 Hikâye tek cümleye sığar. 1963'te Derinkuyu kasabasında bir adam evinin bir duvarını yıktı ve bir yeraltı şehrine inen bir yol buldu. Şehir gerçek. “Buldu” sözcüğüne ise bir daha bakmak gerekir.
 
 ## Adı bilinmeyen adam

@@ -1,12 +1,36 @@
-# cc82bc718c
-T A ishte vërtet e panjohur Derinkuju para vitit 1963?
-D Një burrë çau një mur dhe hasi në një qytet nën qytezën e tij. Një libër i shtypur në vitin 1916 e kishte përshkruar tashmë.
+# e6b8078011
+T Pse u ndërtua Derinkuju nën tokë dhe si jetonin njerëzit atje?
+D Ishte një strehë e mbrojtur nën qytezë: kafshë, ushqim i ruajtur, puse, kanale ajrimi, kuzhina dhe kisha poshtë, jeta e zakonshme sipër.
 C Askush nuk e dinte qytetin nëntokësor të Derinkujusë para vitit 1963 | Një libër i shtypur në Kembrixh në vitin 1916 përshkruan një vizitë në galeritë e tij.
 C Njerëzit i përdornin dhomat nëntokësore të Derinkujusë si strehë | I mbrojnë dyer guri që mbyllen nga brenda, dhe fshatarët e zonës i quanin streha këto vende.
 C Qyteti nëntokësor i Derinkujusë mund të strehonte 20 000 njerëz | Shifrat e botuara shkojnë nga 3000 deri në 50 000. Nuk kemi gjetur llogaritje pas asnjërës prej tyre.
 C Qytetin nëntokësor të Derinkujusë e gërmuan hititët | Kështu thonë disa autorë. Nuk kemi gjetur asnjë objekt të datuar nga vendi që ta vërtetojë.
 C Në vitin 1995 punëtorët zbuluan tunele që të çojnë te Sfinksi | Pohimi vjen nga një pasazh i shkurtër i vitit 2011. Nuk kemi gjetur raport gërmimi.
 ===
+Derinkuju u ndërtua si strehë e mbrojtur nën qytezë, jo si qytet i zakonshëm ku jetohej gjithë vitin. Kur vinte rreziku, njerëzit mund të zbrisnin me kafshët dhe ushqimin e ruajtur, të mbyllnin pas vetes dyer të rënda guri, të merrnin ujë, të merrnin frymë përmes kanaleve vertikale, të gatuanin, të luteshin dhe të prisnin largimin e sulmuesve [museum] [unesco] [bixio]. Kush i preu dhomat e para, sa njerëz mund të strehonte dhe sa gjatë mund të qëndronin atje ende nuk dihet [survey].
+
+## Pse u ndërtua nën tokë?
+
+Kapadokia ka nga 150 deri në 200 vendbanime nëntokësore me madhësi të ndryshme, shumica të gdhendura poshtë në tuf vullkanik të butë. Ministria e Kulturës dhe Turizmit jep dy arsye për ndërtimin e tyre: një strehë të sigurt gjatë kërcënimit ose sulmit dhe një vend natyrshëm të freskët në verë e të ngrohtë në dimër [museum]. UNESCO po ashtu i përshkruan Kaymaklı-në dhe Derinkujunë si qyteza nëntokësore që shërbyen si streha kundër pushtimeve arabe [unesco].
+
+Konteksti historik më i qartë për zgjerimin e këtyre strehave është koha e sulmeve arabe në Kapadokinë bizantine, nga mesi i shekullit VII deri në fillim të shekullit XI [bixio]. Kjo nuk vërteton se çdo dhomë në Derinkuju u pre atëherë. Zgavra më të hershme mund të jenë ripërdorur dhe brezat e mëvonshëm mund t'i kenë zgjeruar [bixio].
+
+## Si jetonin njerëzit atje?
+
+Jeta ishte rregulluar sipas thellësisë. Katet më pranë sipërfaqes ishin kryesisht stalla, sepse kafshët ishte vështirë të çoheshin më poshtë, ndërsa poshtë ndodheshin qilarë, salla ngrënieje, kisha dhe një vend për zierjen e melasës [museum]. Kuzhinat dhe vendet për përpunimin e rrushit ndodheshin në katet e sipërme, ku furnizimet silleshin më lehtë, dhe numri i kuzhinave tregon gatim për një bashkësi e jo për një familje të vetme [museum].
+
+Edhe jeta fetare zbriti poshtë. Ministria përcakton një shkollë misionare në katin e dytë [museum], dhe te një kishë me plan kryqi arrihet me shkallë pas kateve të tretë dhe të katërt [turkishmuseums]. Kjo është përgatitje për më shumë se pak orë fshehje, por nuk vërteton se dikush jetonte poshtë gjithë vitin.
+
+Ajri dhe uji ishin pjesë e ndërtimit. Janë numëruar më shumë se 50 kanale ajrimi [nyvlt], dhe një kanal rreth 55 metra i thellë, i lidhur me sipërfaqen, përdorej edhe si pus uji [museum]. Mbrojtja mbështetej në hyrje të fshehura, kalime të ngushta dhe dyer guri 1 deri në 1,6 metra të gjera, që mbylleshin nga brenda [survey] [dawkins]. Jo çdo kat mund të mbyllej plotësisht: në nivelin e parë nuk u gjetën dyer të tilla [survey].
+
+## E konfirmuar, me gjasë, e panjohur
+
+**E konfirmuar:** Derinkuju është një kompleks i madh i gdhendur në shkëmb, me stalla, qilarë, kuzhina, dhoma magazinimi, kisha, kanale ajrimi, puse dhe dyer guri rrotulluese [museum] [survey], dhe u përshkrua në shtyp në vitin 1916 [dawkins].
+
+**Me gjasë:** zgjerimi i tij i madh si strehë e organizuar i përket shekujve bizantinë të sulmeve arabe, afërsisht nga mesi i shekullit VII deri në fillim të shekullit XI [bixio] [unesco], dhe njerëzit e përdornin në raste urgjence, ndërsa jeta e zakonshme mbetej në sipërfaqe.
+
+**E panjohur:** kush e preu dhomën e parë, plani i plotë, kapaciteti i vërtetë dhe sa gjatë mund të qëndronin poshtë mijëra njerëz [survey].
+
 Historia zë vend në një fjali. Në vitin 1963 një burrë në qytezën turke të Derinkujusë rrëzoi një mur të shtëpisë së tij dhe gjeti një rrugë që zbriste në një qytet nëntokësor. Qyteti është i vërtetë. Fjala «gjeti» meriton një vështrim të dytë.
 
 ## Njeriu pa emër

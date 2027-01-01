@@ -1,12 +1,36 @@
-# cc82bc718c
-T Oliko Derinkuyu todella tuntematon ennen vuotta 1963?
-D Mies puhkaisi seinän ja löysi kaupungin kotipaikkansa alta. Vuonna 1916 painettu kirja oli jo kuvannut sen.
+# e6b8078011
+T Miksi Derinkuyu rakennettiin maan alle, ja miten ihmiset elivät siellä?
+D Se oli puolustettu turvapaikka pikkukaupungin alla: alhaalla eläimiä, ruokavarastoja, kaivoja, ilmakuiluja, keittiöitä ja kirkkoja, ylhäällä tavallinen elämä.
 C Kukaan ei tiennyt Derinkuyun maanalaisesta kaupungista ennen vuotta 1963 | Cambridgessa vuonna 1916 painettu kirja kuvaa käyntiä sen käytävissä.
 C Ihmiset käyttivät Derinkuyun maanalaisia huoneita turvapaikkana | Niitä suojaavat sisältä suljettavat kiviovet, ja seudun kyläläiset kutsuivat tällaisia paikkoja turvapaikoiksi.
 C Derinkuyun maanalaiseen kaupunkiin mahtui 20 000 ihmistä | Julkaistut luvut vaihtelevat 3 000:sta 50 000:een. Emme ole löytäneet laskelmaa yhdenkään takaa.
 C Heettiläiset kaivoivat Derinkuyun maanalaisen kaupungin | Jotkut kirjoittajat sanovat niin. Emme ole löytäneet paikalta ajoitettua esinettä, joka todistaisi sen.
 C Työmiehet paljastivat vuonna 1995 sfinksille johtavia tunneleita | Väite on peräisin lyhyestä kohdasta vuodelta 2011. Emme ole löytäneet kaivausraporttia.
 ===
+Derinkuyu rakennettiin puolustetuksi turvapaikaksi pikkukaupungin alle, ei tavalliseksi kaupungiksi, jossa asuttaisiin ympäri vuoden. Vaaran uhatessa ihmiset saattoivat laskeutua alas eläimineen ja ruokavarastoineen, sulkea raskaat kiviovet jälkeensä, nostaa vettä, hengittää pystysuorien kuilujen kautta, laittaa ruokaa, rukoilla ja odottaa ryöstäjien lähtöä [museum] [unesco] [bixio]. Kuka louhi ensimmäiset huoneet, kuinka monta ihmistä sinne mahtui ja kuinka kauan he saattoivat viipyä, on yhä tuntematonta [survey].
+
+## Miksi se rakennettiin maan alle?
+
+Kappadokiassa on 150–200 erikokoista maanalaista asutusta, joista useimmat on louhittu alaspäin pehmeään vulkaaniseen tuffiin. Kulttuuri- ja matkailuministeriö antaa niiden rakentamiselle kaksi syytä: turvallisen turvapaikan uhan tai hyökkäyksen aikana sekä paikan, joka on luonnostaan viileä kesällä ja lämmin talvella [museum]. UNESCO kuvaa samoin Kaymaklıa ja Derinkuyua maanalaisiksi pikkukaupungeiksi, jotka toimivat turvapaikkoina arabihyökkäyksiä vastaan [unesco].
+
+Näiden turvapaikkojen laajenemisen selvin historiallinen yhteys on arabien ryöstöretkien aika Bysantin Kappadokiaan, 600-luvun puolivälistä 1000-luvun alkuun [bixio]. Se ei todista, että jokainen Derinkuyun huone louhittiin tuolloin. Vanhempia onteloita on voitu käyttää uudelleen, ja myöhemmät sukupolvet ovat voineet laajentaa niitä [bixio].
+
+## Miten ihmiset elivät siellä?
+
+Elämä järjestettiin syvyyden mukaan. Pintaa lähimmät kerrokset olivat enimmäkseen talleja, koska eläimiä oli vaikea viedä syvemmälle, kun taas kellarit, ruokasalit, kirkot ja paikka melassin keittämiseen sijaitsivat alempana [museum]. Keittiöt ja rypäleiden käsittelypaikat olivat ylemmissä kerroksissa, joihin muonaa oli helpompi kantaa, ja keittiöiden määrä viittaa ruoanlaittoon yhteisölle eikä yhdelle perheelle [museum].
+
+Myös uskonnollinen elämä siirtyi maan alle. Ministeriö tunnistaa toisessa kerroksessa lähetyskoulun [museum], ja kolmannen ja neljännen kerroksen jälkeen portaat vievät pohjakaavaltaan ristinmuotoiseen kirkkoon [turkishmuseums]. Tämä on varautumista pidempään kuin muutaman tunnin piileskelyyn, mutta se ei todista, että kukaan asui alhaalla ympäri vuoden.
+
+Ilma ja vesi oli rakennettu sisään. Ilmanvaihtokuiluja on laskettu yli 50 [nyvlt], ja yhtä noin 55 metriä syvää, pintaan yhteydessä olevaa kuilua käytettiin myös vesikaivona [museum]. Puolustus perustui kätkettyihin sisäänkäynteihin, kapeisiin käytäviin ja 1–1,6 metriä leveisiin kivioviin, jotka suljettiin sisältä päin [survey] [dawkins]. Kaikkia kerroksia ei voitu sulkea: ensimmäiseltä tasolta ei löydetty tällaisia ovia [survey].
+
+## Vahvistettua, todennäköistä, tuntematonta
+
+**Vahvistettua:** Derinkuyu on suuri kallioon louhittu kokonaisuus, jossa on talleja, kellareita, keittiöitä, varastohuoneita, kirkkoja, ilmanvaihtokuiluja, kaivoja ja vieriviä kiviovia [museum] [survey], ja se kuvattiin painettuna vuonna 1916 [dawkins].
+
+**Todennäköistä:** sen suuri laajeneminen järjestäytyneeksi turvapaikaksi kuuluu arabien ryöstöretkien bysanttilaisiin vuosisatoihin, suunnilleen 600-luvun puolivälistä 1000-luvun alkuun [bixio] [unesco], ja ihmiset käyttivät sitä hätätilanteissa tavallisen elämän pysyessä pinnalla.
+
+**Tuntematonta:** kuka louhi ensimmäisen huoneen, täydellinen pohjapiirros, todellinen kapasiteetti ja kuinka kauan tuhannet ihmiset olisivat voineet viipyä alhaalla [survey].
+
 Tarina mahtuu yhteen virkkeeseen. Vuonna 1963 mies turkkilaisessa Derinkuyun pikkukaupungissa hajotti talonsa seinän ja löysi reitin alas maanalaiseen kaupunkiin. Kaupunki on todellinen. Sanaa ”löysi” kannattaa katsoa uudestaan.
 
 ## Mies, jolla ei ole nimeä

@@ -1,12 +1,36 @@
-# cc82bc718c
-T Var Derinkuyu virkelig ukendt før 1963?
-D En mand brød gennem en væg og stødte på en by under sin egen. En bog trykt i 1916 havde allerede beskrevet den.
+# e6b8078011
+T Hvorfor blev Derinkuyu bygget under jorden, og hvordan levede folk der?
+D Det var et forsvaret tilflugtssted under byen: dyr, oplagrede fødevarer, brønde, ventilationsskakter, køkkener og kirker nedenunder, almindeligt liv ovenfor.
 C Ingen kendte den underjordiske by Derinkuyu før 1963 | En bog trykt i Cambridge i 1916 beskriver et besøg i dens gange.
 C Folk brugte de underjordiske rum i Derinkuyu som tilflugtssted | Stendøre, der lukkes indefra, beskytter dem, og egnens landsbyfolk kaldte sådanne steder for tilflugtssteder.
 C Den underjordiske by Derinkuyu kunne huse 20.000 mennesker | De offentliggjorte tal går fra 3.000 til 50.000. Vi har ikke fundet nogen beregning bag nogen af dem.
 C Hittitterne gravede den underjordiske by Derinkuyu | Nogle forfattere siger det. Vi har ikke fundet nogen dateret genstand fra stedet, som beviser det.
 C Arbejdere afdækkede i 1995 tunneler, der fører til sfinksen | Påstanden går tilbage til en kort passage fra 2011. Vi har ikke fundet nogen udgravningsrapport.
 ===
+Derinkuyu blev bygget som et forsvaret tilflugtssted under byen, ikke som en almindelig by, der var beboet hele året. Når faren kom, kunne folk gå ned med deres dyr og oplagrede fødevarer, lukke tunge stendøre bag sig, hente vand, ånde gennem lodrette skakter, lave mad, bede og vente på, at angriberne forsvandt [museum] [unesco] [bixio]. Hvem der huggede de første rum ud, hvor mange mennesker det kunne rumme, og hvor længe de kunne blive der, vides stadig ikke [survey].
+
+## Hvorfor blev det bygget under jorden?
+
+Kappadokien har mellem 150 og 200 underjordiske bebyggelser af forskellig størrelse, hvoraf de fleste er hugget nedad i blød vulkansk tuf. Kultur- og turistministeriet angiver to grunde til at bygge dem: et sikkert tilflugtssted under en trussel eller et angreb og et sted, der naturligt er køligt om sommeren og varmt om vinteren [museum]. UNESCO beskriver ligeledes Kaymaklı og Derinkuyu som underjordiske byer, der tjente som tilflugtssteder mod arabiske invasioner [unesco].
+
+Den klareste historiske sammenhæng for udvidelsen af disse tilflugtssteder er tiden med arabiske angreb på det byzantinske Kappadokien, fra midten af det syvende til begyndelsen af det ellevte århundrede [bixio]. Det beviser ikke, at ethvert rum i Derinkuyu blev hugget ud dengang. Ældre hulrum kan være blevet genbrugt, og senere generationer kan have udvidet dem [bixio].
+
+## Hvordan levede folk der?
+
+Livet var indrettet efter dybden. Etagen nærmest overfladen var mest stalde, fordi det var svært at få dyr længere ned, mens kældre, spisesale, kirker og et sted til at koge melasse lå nedenunder [museum]. Køkkener og steder til forarbejdning af druer lå på de øvre etager, hvor forsyninger var lettere at bære ind, og antallet af køkkener tyder på madlavning til et fællesskab snarere end til én familie [museum].
+
+Også det religiøse liv gik nedenunder. Ministeriet angiver en missionsskole på anden etage [museum], og en kirke med korsformet grundplan nås ad trapper efter tredje og fjerde etage [turkishmuseums]. Det er forberedelse til mere end nogle få timers skjul, men det beviser ikke, at nogen boede nedenunder hele året.
+
+Luft og vand var indbygget. Der er talt mere end 50 ventilationsskakter [nyvlt], og en skakt på omkring 55 meters dybde, forbundet med overfladen, blev også brugt som vandbrønd [museum]. Forsvaret hvilede på skjulte indgange, snævre gange og stendøre på 1 til 1,6 meter i diameter, som lukkedes indefra [survey] [dawkins]. Ikke hver etage kunne forsegles: på det første niveau blev der ikke fundet sådanne døre [survey].
+
+## Bekræftet, sandsynligt, ukendt
+
+**Bekræftet:** Derinkuyu er et stort kompleks hugget i klippen med stalde, kældre, køkkener, lagerrum, kirker, ventilationsskakter, brønde og rullende stendøre [museum] [survey], og det blev beskrevet på tryk i 1916 [dawkins].
+
+**Sandsynligt:** dets store udvidelse som et organiseret tilflugtssted hører til de byzantinske århundreder med arabiske angreb, omtrent fra midten af det syvende til begyndelsen af det ellevte århundrede [bixio] [unesco], og folk brugte det i nødsituationer, mens det almindelige liv forblev på overfladen.
+
+**Ukendt:** hvem der huggede det første rum ud, den fuldstændige plan, den virkelige kapacitet, og hvor længe tusinder kunne være blevet nedenunder [survey].
+
 Historien kan være i én sætning. I 1963 slog en mand i den tyrkiske by Derinkuyu hul i en væg i sit hus og fandt en vej ned til en underjordisk by. Byen er ægte. Ordet »fandt« trænger til et ekstra blik.
 
 ## Manden uden navn

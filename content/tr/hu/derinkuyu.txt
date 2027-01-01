@@ -1,12 +1,36 @@
-# cc82bc718c
-T Valóban ismeretlen volt Derinkuyu 1963 előtt?
-D Egy férfi áttört egy falat, és városra bukkant a saját városkája alatt. Egy 1916-ban nyomtatott könyv azonban már leírta.
+# e6b8078011
+T Miért épült Derinkuyu a föld alatt, és hogyan éltek ott az emberek?
+D Védett menedék volt a városka alatt: állatok, eltett élelmiszer, kutak, szellőzőaknák, konyhák és templomok lent, a mindennapi élet fent.
 C 1963 előtt senki sem tudott Derinkuyu föld alatti városáról | Egy Cambridge-ben 1916-ban nyomtatott könyv leírja, milyen volt a járataiban járni.
 C Az emberek menedékként használták Derinkuyu föld alatti helyiségeit | Belülről zárható kőajtók védik őket, és a környék falusi lakói menedéknek hívták az ilyen helyeket.
 C Derinkuyu föld alatti városa 20 000 embert tudott befogadni | A közölt számok 3000 és 50 000 között mozognak. Egyik mögött sem találtunk számítást.
 C Derinkuyu föld alatti városát a hettiták ásták | Egyes szerzők ezt állítják. Nem találtunk onnan származó, keltezett tárgyat, amely bizonyítaná.
 C 1995-ben munkások a szfinxhez vezető alagutakat tártak fel | Az állítás egy 2011-es rövid szövegrészre megy vissza. Ásatási jelentést nem találtunk.
 ===
+Derinkuyu védett menedéknek épült a városka alatt, nem olyan közönséges városnak, amelyben egész évben laktak. Veszély esetén az emberek lemehettek állataikkal és eltett élelmiszerükkel, maguk mögött bezárhatták a nehéz kőajtókat, vizet meríthettek, függőleges aknákon át lélegezhettek, főzhettek, istentiszteletet tarthattak, és megvárhatták, amíg a fosztogatók távoznak [museum] [unesco] [bixio]. Továbbra sem tudni, ki vágta ki az első helyiségeket, hány embert tudott befogadni, és mennyi ideig maradhattak lent [survey].
+
+## Miért épült a föld alatt?
+
+Kappadókiában 150 és 200 közötti, különböző méretű föld alatti település van, amelyek többségét lefelé vájták a puha vulkáni tufába. A Kulturális és Turisztikai Minisztérium két okot ad meg építésükre: biztonságos menedéket fenyegetés vagy támadás idején, és olyan helyet, amely nyáron természeténél fogva hűvös, télen pedig meleg [museum]. Az UNESCO Kaymaklıt és Derinkuyut szintén olyan föld alatti városokként írja le, amelyek az arab inváziók elleni menedékként szolgáltak [unesco].
+
+E menedékek bővítésének legvilágosabb történeti összefüggése a bizánci Kappadókia elleni arab portyák kora, a hetedik század közepétől a tizenegyedik század elejéig [bixio]. Ez nem bizonyítja, hogy Derinkuyu minden helyiségét akkor vájták ki. Korábbi üregeket újra felhasználhattak, későbbi nemzedékek pedig kibővíthették őket [bixio].
+
+## Hogyan éltek ott az emberek?
+
+Az életet a mélység szerint rendezték el. A felszínhez legközelebbi szintek többnyire istállók voltak, mert az állatokat nehéz volt lejjebb vinni, míg a pincék, étkezőtermek, templomok és egy melaszfőző hely lejjebb feküdtek [museum]. A konyhák és a szőlőfeldolgozó helyek a felső szinteken voltak, ahová könnyebb volt bevinni az ellátmányt, és a konyhák száma arra utal, hogy közösségnek főztek, nem egyetlen családnak [museum].
+
+A vallási élet is leköltözött. A minisztérium a második szinten missziós iskolát azonosít [museum], egy kereszt alaprajzú templomhoz pedig a harmadik és negyedik szint után lépcsőn lehet eljutni [turkishmuseums]. Ez több mint néhány órás rejtőzködésre való felkészülés, de nem bizonyítja, hogy bárki egész évben lent élt volna.
+
+A levegőt és a vizet beépítették. Több mint 50 szellőzőaknát számoltak össze [nyvlt], és egy körülbelül 55 méter mély, a felszínnel összekötött akna vízkútként is szolgált [museum]. A védelem rejtett bejáratokon, szűk folyosókon és 1–1,6 méter széles, belülről zárható kőajtókon alapult [survey] [dawkins]. Nem minden szintet lehetett hermetikusan lezárni: az első szinten nem találtak ilyen ajtókat [survey].
+
+## Megerősített, valószínű, ismeretlen
+
+**Megerősített:** Derinkuyu nagy, sziklába vágott együttes istállókkal, pincékkel, konyhákkal, raktárhelyiségekkel, templomokkal, szellőzőaknákkal, kutakkal és gördülő kőajtókkal [museum] [survey], és 1916-ban nyomtatásban is leírták [dawkins].
+
+**Valószínű:** szervezett menedékként való nagy bővítése az arab portyák bizánci évszázadaihoz tartozik, nagyjából a hetedik század közepétől a tizenegyedik század elejéig [bixio] [unesco], és az emberek vészhelyzetekben használták, miközben a mindennapi élet a felszínen maradt.
+
+**Ismeretlen:** ki vágta ki az első helyiséget, a teljes alaprajz, a valódi befogadóképesség, és hogy mennyi ideig maradhatott volna lent több ezer ember [survey].
+
 A történet elfér egyetlen mondatban. 1963-ban egy férfi a törökországi Derinkuyu városkában kiütötte háza egyik falát, és utat talált lefelé egy föld alatti városba. A város valódi. A „talált” szót viszont érdemes még egyszer megnézni.
 
 ## A névtelen férfi

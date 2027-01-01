@@ -1,12 +1,36 @@
-# cc82bc718c
-T Ninguém conhecia mesmo Derinkuyu antes de 1963?
-D Um homem quebrou uma parede e deu com uma cidade debaixo da sua. Um livro impresso em 1916 já a havia descrito.
+# e6b8078011
+T Por que Derinkuyu foi construída no subsolo, e como as pessoas viviam lá?
+D Era um refúgio defendido sob a cidadezinha: animais, comida armazenada, poços, dutos de ar, cozinhas e igrejas embaixo, vida comum na superfície.
 C Ninguém conhecia a cidade subterrânea de Derinkuyu antes de 1963 | Um livro de Cambridge impresso em 1916 descreve uma visita às suas galerias.
 C As pessoas usaram as salas subterrâneas de Derinkuyu como refúgio | Portas de pedra que se fecham por dentro as protegem, e os aldeões da região chamavam esses lugares de refúgios.
 C A cidade subterrânea de Derinkuyu podia abrigar 20.000 pessoas | Os números publicados vão de 3.000 a 50.000. Não encontramos nenhum cálculo por trás deles.
 C Os hititas escavaram a cidade subterrânea de Derinkuyu | Alguns autores dizem isso. Não encontramos nenhum objeto datado do sítio que o prove.
 C Operários descobriram em 1995 túneis que levam à Esfinge | A afirmação remonta a um trecho curto de 2011. Não encontramos um relatório de escavação.
 ===
+Derinkuyu foi construída como um refúgio defendido sob a cidadezinha, não como uma cidade comum habitada o ano todo. Quando o perigo chegava, as pessoas podiam descer com seus animais e a comida armazenada, fechar atrás de si pesadas portas de pedra, tirar água, respirar por poços verticais, cozinhar, cultuar e esperar os invasores partirem [museum] [unesco] [bixio]. Quem escavou as primeiras salas, quantas pessoas o lugar podia abrigar e por quanto tempo elas podiam ficar ainda é desconhecido [survey].
+
+## Por que foi construída no subsolo?
+
+A Capadócia tem entre 150 e 200 assentamentos subterrâneos de tamanhos diferentes, a maioria escavada para baixo em tufo vulcânico macio. O Ministério da Cultura e do Turismo apresenta duas razões para construí-los: um refúgio seguro durante uma ameaça ou ataque, e um lugar naturalmente fresco no verão e quente no inverno [museum]. A UNESCO também descreve Kaymaklı e Derinkuyu como cidadezinhas subterrâneas que serviam de refúgio contra invasões árabes [unesco].
+
+O contexto histórico mais claro para a expansão desses refúgios é a época das incursões árabes na Capadócia bizantina, de meados do século VII ao início do XI [bixio]. Isso não prova que todas as salas de Derinkuyu tenham sido escavadas então. Cavidades mais antigas podem ter sido reutilizadas, e gerações posteriores podem tê-las ampliado [bixio].
+
+## Como as pessoas viviam lá?
+
+A vida era organizada por profundidade. Os andares mais próximos da superfície eram em sua maioria estábulos, porque era difícil levar os animais para mais baixo, enquanto adegas, refeitórios, igrejas e um lugar para ferver melaço ficavam embaixo [museum]. Cozinhas e lugares para processar uvas ficavam nos andares superiores, onde era mais fácil levar provisões, e o número de cozinhas sugere comida feita para uma comunidade, e não para uma só família [museum].
+
+A vida religiosa também desceu. O ministério identifica uma escola missionária no segundo andar [museum], e uma igreja de planta em cruz é alcançada por escadas depois do terceiro e do quarto andar [turkishmuseums]. Isso é preparação para mais do que algumas horas de esconderijo, mas não prova que alguém vivesse embaixo o ano todo.
+
+Ar e água faziam parte da construção. Foram contados mais de 50 poços de ventilação [nyvlt], e um poço de cerca de 55 metros de profundidade, ligado à superfície, também era usado como poço de água [museum]. A defesa se apoiava em entradas escondidas, passagens estreitas e portas de pedra de 1 a 1,6 metro de diâmetro que se fechavam por dentro [survey] [dawkins]. Nem todo andar podia ser fechado: nenhuma porta assim foi encontrada no primeiro nível [survey].
+
+## Confirmado, provável, desconhecido
+
+**Confirmado:** Derinkuyu é um grande complexo escavado na rocha, com estábulos, adegas, cozinhas, depósitos, igrejas, poços de ventilação, poços e portas de pedra rolantes [museum] [survey], e foi descrito em texto impresso em 1916 [dawkins].
+
+**Provável:** sua grande expansão como refúgio organizado pertence aos séculos bizantinos das incursões árabes, aproximadamente de meados do século VII ao início do XI [bixio] [unesco], e as pessoas o usavam em emergências, enquanto a vida comum permanecia na superfície.
+
+**Desconhecido:** quem escavou a primeira sala, a planta completa, a capacidade verdadeira e por quanto tempo milhares de pessoas poderiam ter ficado embaixo [survey].
+
 A história cabe em uma frase. Em 1963, um homem da cidadezinha turca de Derinkuyu derrubou uma parede de sua casa e encontrou um caminho que descia para uma cidade subterrânea. A cidade é real. A palavra “encontrou” pede um segundo olhar.
 
 ## O homem sem nome

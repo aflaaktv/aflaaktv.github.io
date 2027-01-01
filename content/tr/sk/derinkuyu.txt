@@ -1,12 +1,36 @@
-# cc82bc718c
-T Naozaj pred rokom 1963 o Derinkuyu nikto nevedel?
-D Muž prerazil stenu a narazil na mesto pod svojím mestečkom. Kniha vytlačená v roku 1916 ho už opisovala.
+# e6b8078011
+T Prečo bolo Derinkuyu postavené pod zemou a ako tam ľudia žili?
+D Bolo to bránené útočisko pod mestečkom: zvieratá, uskladnené jedlo, studne, vetracie šachty, kuchyne a kostoly dole, bežný život hore.
 C O podzemnom meste Derinkuyu pred rokom 1963 nikto nevedel | Kniha vytlačená v Cambridgei v roku 1916 opisuje návštevu jeho chodieb.
 C Ľudia používali podzemné miestnosti v Derinkuyu ako útočisko | Chránia ich kamenné dvere, ktoré sa zatvárajú zvnútra, a dedinčania z okolia nazývali takéto miesta útočiskami.
 C Podzemné mesto Derinkuyu mohlo prijať 20 000 ľudí | Zverejnené čísla siahajú od 3 000 do 50 000. Pri žiadnom sme nenašli výpočet.
 C Podzemné mesto Derinkuyu vykopali Chetiti | Tvrdia to niektorí autori. Nenašli sme žiadny datovaný predmet z tohto miesta, ktorý by to dokazoval.
 C V roku 1995 robotníci odkryli tunely vedúce k Sfinge | Tvrdenie pochádza z krátkej pasáže z roku 2011. Správu o vykopávkach sme nenašli.
 ===
+Derinkuyu bolo postavené ako bránené útočisko pod mestečkom, nie ako bežné mesto obývané po celý rok. Keď prišlo nebezpečenstvo, ľudia mohli zísť dolu so svojimi zvieratami a uskladneným jedlom, zatvoriť za sebou ťažké kamenné dvere, nabrať vodu, dýchať cez zvislé šachty, variť, modliť sa a čakať, kým nájazdníci odídu [museum] [unesco] [bixio]. Kto vysekal prvé miestnosti, koľko ľudí mohlo prijať a ako dlho tam mohli zostať, sa stále nevie [survey].
+
+## Prečo bolo postavené pod zemou?
+
+Kapadócia má 150 až 200 podzemných sídel rôznej veľkosti, väčšina z nich je vysekaná smerom nadol do mäkkého sopečného tufu. Ministerstvo kultúry a cestovného ruchu uvádza dva dôvody ich výstavby: bezpečné útočisko pri hrozbe alebo útoku a miesto prirodzene chladné v lete a teplé v zime [museum]. UNESCO podobne opisuje Kaymaklı a Derinkuyu ako podzemné mestečká, ktoré slúžili ako útočiská pred arabskými vpádmi [unesco].
+
+Najjasnejším historickým kontextom rozširovania týchto útočísk je obdobie arabských nájazdov do byzantskej Kapadócie, od polovice 7. storočia do začiatku 11. storočia [bixio]. To nedokazuje, že každá miestnosť v Derinkuyu bola vysekaná vtedy. Staršie dutiny mohli byť znovu použité a neskoršie generácie ich mohli zväčšiť [bixio].
+
+## Ako tam ľudia žili?
+
+Život bol usporiadaný podľa hĺbky. Poschodia najbližšie k povrchu boli väčšinou maštale, pretože zvieratá bolo ťažké viesť nižšie, zatiaľ čo dole boli pivnice, jedálne, kostoly a miesto na varenie melasy [museum]. Kuchyne a miesta na spracovanie hrozna stáli na horných poschodiach, kam bolo ľahšie nosiť zásoby, a počet kuchýň naznačuje varenie pre spoločenstvo, a nie pre jednu rodinu [museum].
+
+Aj náboženský život zišiel pod zem. Ministerstvo určuje misijnú školu na druhom poschodí [museum] a ku kostolu s pôdorysom kríža sa ide po schodoch za tretím a štvrtým poschodím [turkishmuseums]. To je príprava na viac než niekoľko hodín ukrývania, ale nedokazuje to, že niekto žil dole po celý rok.
+
+Vzduch a voda boli súčasťou stavby. Napočítalo sa viac než 50 vetracích šácht [nyvlt] a jedna šachta hlboká asi 55 metrov, spojená s povrchom, slúžila aj ako studňa [museum]. Obrana spočívala na skrytých vchodoch, úzkych chodbách a kamenných dverách širokých 1 až 1,6 metra, ktoré sa zatvárali zvnútra [survey] [dawkins]. Nie každé poschodie sa dalo uzavrieť: na prvej úrovni sa takéto dvere nenašli [survey].
+
+## Potvrdené, pravdepodobné, neznáme
+
+**Potvrdené:** Derinkuyu je veľký komplex vysekaný do skaly s maštaľami, pivnicami, kuchyňami, skladovacími miestnosťami, kostolmi, vetracími šachtami, studňami a valivými kamennými dverami [museum] [survey] a bol opísaný v tlači v roku 1916 [dawkins].
+
+**Pravdepodobné:** jeho veľké rozšírenie ako organizovaného útočiska patrí do byzantských storočí arabských nájazdov, približne od polovice 7. do začiatku 11. storočia [bixio] [unesco], a ľudia ho používali v núdzových situáciách, zatiaľ čo bežný život zostával na povrchu.
+
+**Neznáme:** kto vysekal prvú miestnosť, úplný plán, skutočná kapacita a ako dlho mohli tisíce ľudí zostať dole [survey].
+
 Príbeh sa zmestí do jednej vety. V roku 1963 muž v tureckom mestečku Derinkuyu prerazil stenu svojho domu a našiel cestu nadol do podzemného mesta. Mesto je skutočné. Slovo „našiel“ si zaslúži druhý pohľad.
 
 ## Muž bez mena

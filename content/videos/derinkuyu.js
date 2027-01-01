@@ -1,9 +1,33 @@
 export default {
-  id: '3yBWPiHkAw4', slug: 'derinkuyu', code: 'derinkuyu', kind: 'short', topic: 'arch', cat: ['civilizations', 'claims'], state: 'debunked', date: '2026-12-25', dur: 46, year: 1963, place: [38.3735, 34.7351],
+  id: '3yBWPiHkAw4', slug: 'derinkuyu', code: 'derinkuyu', kind: 'short', topic: 'arch', cat: ['civilizations', 'claims'], state: 'debunked', date: '2026-12-25', updated: '2026-12-30', dur: 46, year: 1963, place: [38.3735, 34.7351],
   en: {
-    title: 'Was Derinkuyu really unknown before 1963?',
-    dek: 'A man broke through a wall and came upon a city under his town. A book printed in 1916 had already described it.',
-    body: `The story fits in one sentence. In 1963 a man in the Turkish town of Derinkuyu knocked through a wall of his house and found a way down into an underground city. The city is real. The word "found" needs a second look.
+    title: 'Why was Derinkuyu built underground, and how did people live there?',
+    dek: 'It was a defended refuge under the town: animals, stored food, wells, air shafts, kitchens and churches below, ordinary life above.',
+    body: `Derinkuyu was built as a defended refuge under the town, not as an ordinary city lived in all year. When danger came, people could go down with their animals and stored food, close heavy stone doors behind them, draw water, breathe through vertical shafts, cook, worship and wait for raiders to leave [museum] [unesco] [bixio]. Who cut the first rooms, how many people it could hold and how long they could stay are still unknown [survey].
+
+## Why was it built underground?
+
+Cappadocia has between 150 and 200 underground settlements of different sizes, most of them carved downward into soft volcanic tuff. The Ministry of Culture and Tourism gives two reasons for building them: a secure refuge during a threat or attack, and a place naturally cool in summer and warm in winter [museum]. UNESCO likewise describes Kaymaklı and Derinkuyu as subterranean towns that served as places of refuge against Arab invasions [unesco].
+
+The clearest historical context for the expansion of these shelters is the age of Arab raids into Byzantine Cappadocia, from the middle of the seventh century to the early eleventh [bixio]. That does not prove every room at Derinkuyu was cut then. Earlier cavities may have been reused, and later generations may have enlarged them [bixio].
+
+## How did people live there?
+
+Life was arranged by depth. The floors nearest the surface were mostly stables, because animals were hard to take lower, while cellars, dining halls, churches and a place for boiling molasses lay below [museum]. Kitchens and places for processing grapes stood on upper floors, where provisions were easier to carry in, and the number of kitchens suggests cooking for a community rather than for one family [museum].
+
+Religious life went below too. The ministry identifies a missionary school on the second floor [museum], and a cross-planned church is reached by stairs after the third and fourth floors [turkishmuseums]. That is preparation for more than a few hours of hiding, but it does not prove that anyone lived below all year.
+
+Air and water were built in. More than 50 ventilation shafts have been counted [nyvlt], and one shaft about 55 metres deep, connected to the surface, was also used as a water well [museum]. Defence rested on hidden entrances, narrow passages and stone doors 1 to 1.6 metres across that closed from the inside [survey] [dawkins]. Not every floor could be sealed: no such doors were found on the first level [survey].
+
+## Confirmed, likely, unknown
+
+**Confirmed:** Derinkuyu is a large rock-cut complex with stables, cellars, kitchens, storage rooms, churches, ventilation shafts, wells and rolling stone doors [museum] [survey], and it was described in print in 1916 [dawkins].
+
+**Likely:** its great expansion as an organised refuge belongs to the Byzantine centuries of Arab raids, roughly the middle of the seventh to the early eleventh century [bixio] [unesco], and people used it in emergencies while ordinary life stayed on the surface.
+
+**Unknown:** who cut the first room, the complete plan, the true capacity, and how long thousands could have stayed below [survey].
+
+The story fits in one sentence. In 1963 a man in the Turkish town of Derinkuyu knocked through a wall of his house and found a way down into an underground city. The city is real. The word "found" needs a second look.
 
 ## The man without a name
 
@@ -54,9 +78,33 @@ A complete investigation of Derinkuyu is not yet available [survey]. Who cut the
     ],
   },
   ar: {
-    title: 'هل كانت مدينة ديرينكويو مجهولة قبل 1963؟',
-    dek: 'كسر رجل جدارًا فوجد مدينة تحت بلدته. لكن كتابًا طُبع عام 1916 كان قد وصفها.',
-    body: `تكفي القصة جملة واحدة. في عام 1963 هدم رجل في بلدة ديرينكويو التركية جدارًا في بيته، فوجد طريقًا ينزل إلى مدينة تحت الأرض. المدينة حقيقية. أما كلمة «وجد» فتحتاج إلى نظرة ثانية.
+    title: 'لماذا بُنيت ديرينكويو تحت الأرض، وكيف عاش الناس فيها؟',
+    dek: 'كانت ملجأً محصّنًا تحت البلدة: حيوانات وطعام مخزّن وآبار ومطابخ وكنائس في الأسفل، وحياة عادية على السطح.',
+    body: `بُنيت ديرينكويو ملجأً محصّنًا تحت البلدة، لا مدينة عادية تُسكن طوال العام. فعند الخطر كان الناس ينزلون مع حيواناتهم وطعامهم المخزّن، ويغلقون خلفهم أبوابًا حجرية ثقيلة، ويستقون الماء، ويتنفسون عبر آبار عمودية، ويطبخون ويصلّون وينتظرون رحيل المهاجمين [museum] [unesco] [bixio]. أما من نحت الغرف الأولى، وكم إنسانًا كانت تسع، وكم كانوا يستطيعون البقاء، فما يزال مجهولًا [survey].
+
+## لماذا بُنيت تحت الأرض؟
+
+في قبادوقيا ما بين 150 و200 مستوطنة تحت الأرض مختلفة الأحجام، نُحت معظمها نزولًا في طفّ بركاني لين. وتذكر وزارة الثقافة والسياحة سببين لبنائها: ملجأ آمن عند التهديد أو الهجوم، ومكان بارد صيفًا ودافئ شتاءً بطبيعته [museum]. وتصف UNESCO كذلك قايماقلي وديرينكويو بأنهما بلدتان تحت الأرض استُخدمتا ملجأين في مواجهة الغزوات العربية [unesco].
+
+وأوضح سياق تاريخي لتوسّع هذه الملاجئ هو زمن الغارات العربية على قبادوقيا البيزنطية، من منتصف القرن السابع إلى أوائل القرن الحادي عشر [bixio]. ولا يثبت هذا أن كل غرفة في ديرينكويو نُحتت عندئذ. فقد أُعيد استخدام تجاويف أقدم، ووسّعها أهل أزمنة لاحقة [bixio].
+
+## كيف عاش الناس فيها؟
+
+نُظمت الحياة بحسب العمق. فكانت الطوابق الأقرب إلى السطح إسطبلات غالبًا، لصعوبة إنزال الحيوانات إلى ما هو أعمق، بينما وقعت في الأسفل المخازن وقاعات الطعام والكنائس ومكان لغلي الدبس [museum]. وكانت المطابخ وأماكن معالجة العنب في الطوابق العليا، حيث يسهل إدخال المؤن، ويشير عدد المطابخ إلى طبخ لجماعة لا لأسرة واحدة [museum].
+
+ونزلت الحياة الدينية أيضًا إلى الأسفل. تحدّد الوزارة مدرسة تبشيرية في الطابق الثاني [museum]، ويُنزل بدرج بعد الطابقين الثالث والرابع إلى كنيسة على مخطط صليبي [turkishmuseums]. هذا استعداد لأكثر من ساعات قليلة من الاختباء، لكنه لا يثبت أن أحدًا عاش في الأسفل طوال العام.
+
+وكان الهواء والماء جزءًا من البناء. أُحصي أكثر من 50 بئر تهوية [nyvlt]، وكانت بئر عمقها نحو 55 مترًا ومتصلة بالسطح تُستخدم أيضًا بئر ماء [museum]. واعتمد الدفاع على مداخل مخفية وممرات ضيقة وأبواب حجرية قطرها بين متر و1.6 متر تُغلق من الداخل [survey] [dawkins]. ولم يكن كل طابق قابلًا للإغلاق: فلم توجد أبواب كهذه في المستوى الأول [survey].
+
+## المؤكد والمرجّح والمجهول
+
+**المؤكد:** ديرينكويو مجمع كبير منحوت في الصخر، فيه إسطبلات ومخازن ومطابخ وغرف تخزين وكنائس وآبار تهوية وآبار ماء وأبواب حجرية متدحرجة [museum] [survey]، وقد وُصف مطبوعًا عام 1916 [dawkins].
+
+**المرجّح:** يعود توسّعها الكبير ملجأً منظمًا إلى قرون الغارات العربية على البيزنطيين، من منتصف القرن السابع إلى أوائل القرن الحادي عشر تقريبًا [bixio] [unesco]، وأن الناس استخدموها في الطوارئ بينما بقيت الحياة العادية على السطح.
+
+**المجهول:** من نحت الغرفة الأولى، والمخطط الكامل، والسعة الحقيقية، وكم كان آلاف الناس يستطيعون البقاء في الأسفل [survey].
+
+تكفي القصة جملة واحدة. في عام 1963 هدم رجل في بلدة ديرينكويو التركية جدارًا في بيته، فوجد طريقًا ينزل إلى مدينة تحت الأرض. المدينة حقيقية. أما كلمة «وجد» فتحتاج إلى نظرة ثانية.
 
 ## الرجل الذي لا نعرف اسمه
 
@@ -114,6 +162,8 @@ A complete investigation of Derinkuyu is not yet available [survey]. Who cut the
     nyvlt: ['study', 'Nývlt V., Musílek J., Čejka J., Stopka O. (2016). The Study of Derinkuyu Underground City in Cappadocia Located in Pyroclastic Rock Materials. Procedia Engineering 161, 2253–2258.', 'https://www.researchgate.net/publication/309276135_The_Study_of_Derinkuyu_Underground_City_in_Cappadocia_Located_in_Pyroclastic_Rock_Materials'],
     kocalar: ['study', 'Kocalar A. C. (2018). Archeological Underground Settlements and Conservation Problems: Nevşehir Underground Cities, in Turkish. Journal of Awareness 3(3), 25–46.', 'https://dergipark.org.tr/en/download/article-file/656823'],
     museum: ['agency', 'Republic of Türkiye, Ministry of Culture and Tourism. Derinkuyu Underground City.', 'https://muze.gov.tr/muze-detay?DistId=DKY&SectionId=DKY01'],
+    unesco: ['agency', 'UNESCO World Heritage Centre. Göreme National Park and the Rock Sites of Cappadocia.', 'https://whc.unesco.org/en/list/357'],
+    turkishmuseums: ['museum', 'Turkish Museums, Republic of Türkiye Ministry of Culture and Tourism. Nevşehir Derinkuyu Underground City.', 'https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2203-nevsehir-derinkuyu-underground-city/2203/4'],
     okuyucu: ['ref', 'Okuyucu D. (2019). Derinkuyu Yeraltı Şehri, in Turkish. Türkiye Turizm Ansiklopedisi.', 'https://turkiyeturizmansiklopedisi.com/derinkuyu-yeralti-sehri'],
     haughton: ['ref', 'Haughton B. (2011). The Mystery of the Great Sphinx. World History Encyclopedia.', 'https://www.worldhistory.org/article/236/the-mystery-of-the-great-sphinx/'],
     bigthink: ['press', 'Jacobs F. (2022, updated 2023). Derinkuyu: Mysterious underground city in Turkey found in man’s basement. Big Think.', 'https://bigthink.com/strange-maps/derinkuyu-underground-city/'],

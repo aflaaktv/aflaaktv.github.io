@@ -1,12 +1,36 @@
-# cc82bc718c
-T Talaga bang walang nakaaalam sa Derinkuyu bago ang 1963?
-D Isang lalaki ang bumutas ng dingding at napadpad sa isang lungsod sa ilalim ng kaniyang bayan. Nailarawan na ito ng isang aklat na inilimbag noong 1916.
+# e6b8078011
+T Bakit itinayo ang Derinkuyu sa ilalim ng lupa, at paano namuhay roon ang mga tao?
+D Isa itong ipinagtatanggol na kanlungan sa ilalim ng bayan: sa ibaba ang mga hayop, nakaimbak na pagkain, mga balon, mga daluyan ng hangin, mga kusina at mga simbahan; sa itaas ang karaniwang buhay.
 C Walang nakaaalam sa lungsod sa ilalim ng lupa ng Derinkuyu bago ang 1963 | Inilalarawan ng isang aklat na inilimbag sa Cambridge noong 1916 ang isang pagbisita sa mga lagusan nito.
 C Ginamit ng mga tao bilang kanlungan ang mga silid sa ilalim ng lupa ng Derinkuyu | Ipinagtatanggol ang mga ito ng mga pintong bato na isinasara mula sa loob, at kanlungan ang tawag ng mga taganayon sa rehiyon sa ganitong mga lugar.
 C Kayang magkanlong ng 20,000 tao ang lungsod sa ilalim ng lupa ng Derinkuyu | Mula 3,000 hanggang 50,000 ang mga nailathalang bilang. Wala kaming nakitang kalkulasyon sa likod ng alinman sa mga ito.
 C Ang mga Hitita ang humukay sa lungsod sa ilalim ng lupa ng Derinkuyu | Ganito ang sabi ng ilang manunulat. Wala kaming nakitang bagay mula sa lugar na natukoy ang panahon at nagpapatunay nito.
 C Nakatuklas ang mga manggagawa noong 1995 ng mga lagusang patungo sa Sphinx | Nagmula ang pahayag sa isang maikling talata mula 2011. Wala kaming nakitang ulat ng paghuhukay.
 ===
+Itinayo ang Derinkuyu bilang ipinagtatanggol na kanlungan sa ilalim ng bayan, hindi bilang karaniwang lungsod na tinitirhan sa buong taon. Kapag may panganib, maaaring bumaba ang mga tao kasama ang kanilang mga hayop at nakaimbak na pagkain, isara sa likuran nila ang mabibigat na pintong bato, sumalok ng tubig, huminga sa pamamagitan ng mga patayong daluyan, magluto, sumamba at hintaying umalis ang mga manlulusob [museum] [unesco] [bixio]. Hindi pa rin nalalaman kung sino ang umukit ng mga unang silid, kung ilang tao ang kasya rito at kung gaano katagal sila maaaring manatili [survey].
+
+## Bakit ito itinayo sa ilalim ng lupa?
+
+May 150 hanggang 200 pamayanan sa ilalim ng lupa na iba-iba ang laki sa Cappadocia, at karamihan sa mga ito ay inukit pababa sa malambot na bulkanikong tuff. Dalawang dahilan ang ibinibigay ng Ministeryo ng Kultura at Turismo sa pagtatayo ng mga ito: isang ligtas na kanlungan sa panahon ng banta o pag-atake, at isang lugar na likas na malamig sa tag-init at mainit sa taglamig [museum]. Inilalarawan din ng UNESCO ang Kaymaklı at Derinkuyu bilang mga bayan sa ilalim ng lupa na nagsilbing kanlungan laban sa mga pananakop ng mga Arabe [unesco].
+
+Ang pinakamalinaw na kontekstong pangkasaysayan ng paglawak ng mga kanlungang ito ay ang panahon ng mga pagsalakay ng mga Arabe sa Cappadociang Bisantino, mula kalagitnaan ng ikapitong siglo hanggang simula ng ikalabing-isa [bixio]. Hindi nito pinatutunayang inukit noon ang bawat silid sa Derinkuyu. Maaaring muling ginamit ang mas matatandang uka, at maaaring pinalawak ang mga ito ng mga sumunod na salinlahi [bixio].
+
+## Paano namuhay roon ang mga tao?
+
+Inayos ang buhay ayon sa lalim. Ang mga palapag na pinakamalapit sa ibabaw ay karaniwang mga kuwadra, sapagkat mahirap ibaba pa ang mga hayop, samantalang nasa ibaba ang mga bodega, mga bulwagang kainan, mga simbahan at isang lugar para sa pagpapakulo ng melasa [museum]. Nasa matataas na palapag ang mga kusina at mga lugar para sa pagproseso ng ubas, kung saan mas madaling ipasok ang mga panustos, at ipinahihiwatig ng dami ng mga kusina na para sa isang pamayanan, hindi para sa isang pamilya, ang pagluluto [museum].
+
+Bumaba rin ang buhay panrelihiyon. Tinutukoy ng ministeryo ang isang paaralang misyonero sa ikalawang palapag [museum], at nararating sa pamamagitan ng hagdan, pagkatapos ng ikatlo at ikaapat na palapag, ang isang simbahang hugis-krus ang plano [turkishmuseums]. Paghahanda ito para sa higit pa sa ilang oras na pagtatago, ngunit hindi nito pinatutunayang may namuhay sa ibaba sa buong taon.
+
+Nakapaloob na sa pagkakagawa ang hangin at tubig. Mahigit 50 daluyan ng bentilasyon ang nabilang [nyvlt], at ginamit din bilang balon ng tubig ang isang daluyang may lalim na mga 55 metro at nakakonekta sa ibabaw [museum]. Nakaasa ang pagtatanggol sa mga nakatagong pasukan, makikitid na daanan at mga pintong batong may lapad na 1 hanggang 1.6 metro na isinasara mula sa loob [survey] [dawkins]. Hindi maaaring isara ang bawat palapag: walang natagpuang ganitong pinto sa unang antas [survey].
+
+## Nakumpirma, malamang, hindi nalalaman
+
+**Nakumpirma:** Isang malaking kompleks na inukit sa bato ang Derinkuyu, na may mga kuwadra, bodega, kusina, silid-imbakan, simbahan, daluyan ng bentilasyon, balon at gumugulong na pintong bato [museum] [survey], at inilarawan ito sa limbag noong 1916 [dawkins].
+
+**Malamang:** kabilang ang malaking paglawak nito bilang organisadong kanlungan sa mga siglong Bisantino ng mga pagsalakay ng mga Arabe, humigit-kumulang mula kalagitnaan ng ikapitong siglo hanggang simula ng ikalabing-isa [bixio] [unesco], at ginamit ito ng mga tao sa mga kagipitan habang nanatili sa ibabaw ang karaniwang buhay.
+
+**Hindi nalalaman:** kung sino ang umukit ng unang silid, ang kumpletong plano, ang tunay na kapasidad, at kung gaano katagal maaaring nanatili sa ibaba ang libu-libong tao [survey].
+
 Kasya sa isang pangungusap ang kuwento. Noong 1963, isang lalaki sa bayan ng Derinkuyu sa Turkiya ang gumiba ng dingding ng kaniyang bahay at nakakita ng daang pababa sa isang lungsod sa ilalim ng lupa. Totoo ang lungsod. Ang salitang “nakakita” ang kailangang tingnang muli.
 
 ## Ang lalaking walang pangalan
