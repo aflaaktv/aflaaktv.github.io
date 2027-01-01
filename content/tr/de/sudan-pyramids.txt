@@ -1,0 +1,29 @@
+# 85404667c1
+T Hat der Sudan mehr Pyramiden als Ägypten?
+D Ja. Im Sudan stehen mindestens 230 antike Pyramiden, manche Zählungen kommen auf 255, gegenüber etwa 120 bis 140 in Ägypten. Es sind kuschitische Königsgräber: kleiner, steiler und viel zahlreicher als die Riesen von Gizeh.
+S **Sicher:** Im Sudan stehen mindestens 230 antike Pyramiden, manche rechnen mit bis zu 255, Stand 2025.
+S **Sicher:** Ägyptens Gesamtzahl liegt bei gleicher Zählweise zwischen 120 und 140.
+S **Sicher:** Die Pyramiden des Sudan waren kuschitische Gräber, die Toten lagen darunter, nicht darin.
+S **Umstritten:** die genauen Zahlen, weil je nach Erhebung anderes als erhaltene Pyramide zählt.
+K Im Sudan stehen mindestens 230 antike Pyramiden, manche rechnen mit bis zu 255, Stand 2025.
+K Ägyptens Gesamtzahl liegt bei gleicher Zählweise zwischen 120 und 140.
+K Die Pyramiden des Sudan waren kuschitische Gräber, die Toten lagen darunter, nicht darin.
+U die genauen Zahlen, weil je nach Erhebung anderes als erhaltene Pyramide zählt.
+===
+Ja, der Sudan hat mehr Pyramiden als Ägypten, und mit großem Abstand. Guinness World Records zählt mindestens 230 noch stehende antike Pyramiden im Sudan, manche Schätzungen reichen bis 255, gegenüber 120 bis 140 im Nachbarland Ägypten [s1]. Die Überraschung legt sich, sobald man sie sieht: Sie sind keine Rivalen von Gizeh in der Größe, sondern eine andere, spätere Tradition, die viele kleine Pyramiden baute statt weniger gewaltiger.
+
+## Wer sie baute und warum dort
+
+Gebaut wurden sie über rund ein Jahrtausend vom Königreich Kusch, das vom Niltal Nubiens aus etwa von 780 v. Chr. bis 330 n. Chr. blühte [s1]. Kuschitische Könige herrschten zeitweise sogar über Ägypten und nahmen die ägyptischen Vorstellungen vom Jenseits mit nach Hause: Wie in Ägypten waren die Pyramiden des Sudan Gräber für Könige und hohe Beamte [s1]. Ein Unterschied zählt. Im Sudan wurde der Tote unter der Pyramide beigesetzt, nicht in ihr; die Pyramide wirkt also eher wie ein monumentaler Grabstein über einem Begräbnis darunter [s1][s2].
+
+## Wie sehen sie aus?
+
+Die kuschitischen Pyramiden sind viel kleiner als die großen Bauten Ägyptens, mit steileren Seiten und einer spitzeren Spitze [s1]. Die größte, die Pyramide des Taharqa, der von 690 bis 664 v. Chr. über Kusch und Ägypten herrschte, hatte eine quadratische Grundfläche von 51,75 Metern und war vollendet 40 bis 50 Meter hoch [s1]. Sie stehen in Gruppen auf Königsgräberfeldern wie El-Kurru, Nuri, Dschebel Barkal und Meroe [s2]. Allein in Nuri gab es einst mindestens 82 Pyramiden, von denen 25 stehen [s1]. Die von Meroe tragen ägyptische Motive und schließen die von Königinnen wie Amanirenas und Amanishaketo ein [s2], doch viele verloren ihre Spitze, als ein Schatzsucher in den 1830er Jahren mehr als 40 von ihnen zerstörte [s2].
+
+## Was sicher ist und was nicht
+
+- **Sicher:** Der Sudan liegt bei erhaltenen antiken Pyramiden vor Ägypten, mindestens 230 gegen höchstens 140 [s1].
+- **Sicher:** Es sind kleinere, steilere kuschitische Gräber, die Bestattungen liegen darunter [s1].
+- **Umstritten:** die genauen Zahlen auf beiden Seiten der Grenze.
+
+Vergleichen Sie sie mit [[films/pyramids|wie die Pyramiden Ägyptens gebaut wurden]], [[articles/why-stop-building-pyramids|warum Ägypten aufhörte, sie zu bauen]], und [[articles/who-built-the-pyramids|wer die Pyramiden von Gizeh baute]].

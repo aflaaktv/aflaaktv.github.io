@@ -1,0 +1,33 @@
+# bcb3dd55c5
+T Warum ist die Knickpyramide geknickt, und kann man hinein?
+D Ihre Neigung ändert sich auf halber Höhe, von 54 Grad auf 43, sehr wahrscheinlich weil die Baumeister den Entwurf während des Baus änderten. Und ja, man kann hinein: 2019 wurde sie über einen 79 Meter langen Tunnel wieder für Besucher geöffnet.
+S **Sicher:** Die Knickpyramide von Dahschur steigt mit 54 Grad an und läuft über 47 Metern mit 43 Grad weiter.
+S **Wahrscheinlich:** Der Winkel wurde während des Baus verringert, sei es wegen Instabilität, eines Einsturzes anderswo oder der Geometrie der Rampen.
+S **Sicher:** Sie öffnete im Juli 2019 erstmals seit 1965 für Touristen, über einen 79 Meter langen Tunnel.
+S **Unbekannt:** der genaue Grund der Baumeister; kein Text aus dem Hof des Snofru erklärt die Änderung.
+K die Knickpyramide von Dahschur steigt mit 54 Grad an und läuft über 47 Metern mit 43 Grad weiter.
+K der Winkel wurde während des Baus verringert, sei es wegen Instabilität, eines Einsturzes anderswo oder der Geometrie der Rampen.
+K sie öffnete im Juli 2019 erstmals seit 1965 für Touristen, über einen 79 Meter langen Tunnel.
+U der genaue Grund der Baumeister; kein Text aus dem Hof des Snofru erklärt die Änderung.
+===
+Die Knickpyramide ist geknickt, weil ihre Baumeister die Neigung auf halber Höhe änderten, sehr wahrscheinlich als Reaktion auf Probleme während des Baus, und ja, man kann hinein. Sie steht in Dahschur, etwa 40 Kilometer südlich von Kairo, und wurde für König Snofru um 2600 v. Chr. als die zweite seiner drei Pyramiden gebaut [s1].
+
+## Was genau knickt?
+
+Die Pyramide steigt mit 54 Grad Neigung aus der Wüste, doch über 47 Metern ist der obere Teil im flacheren Winkel von 43 Grad gemauert, was ihr das sichtbar geknickte Profil gibt [s1]. Sie ist ein Übergangsbau: ein Schritt weg von den Stufenpyramiden hin zur glatten Form, die danach kam [s1]. Ungewöhnlich ist, dass ihr ursprünglicher Verkleidungsmantel aus poliertem Kalkstein weitgehend erhalten ist, anders als bei den abgetragenen Pyramiden von Gizeh [s1].
+
+## Warum der Winkelwechsel?
+
+Mehrere Erklärungen stehen nebeneinander. Die klassische sagt, der steile Winkel habe erste Anzeichen von Instabilität gezeigt, was eine flachere Neigung erzwang, um den Einsturz abzuwenden, und die gleich danach gebaute Rote Pyramide nutzte von der Basis an 43 Grad [s1]. 1974 schlug Kurt Mendelssohn vor, die Änderung sei eine Vorsichtsmaßnahme nach dem katastrophalen Einsturz der Meidum-Pyramide während des Baus gewesen [s1]. Beschädigte Steine und unfertige Partien im Inneren stützen die Sorge um die Stabilität, doch die Pyramide zeigt keine klare Verformung, was diese Lesart schwächt [s1]. Eine andere Studie macht die Geometrie der Rampen verantwortlich: Der Rangierraum für Rampen oben wurde bei steileren Winkeln äußerst knapp, ja unmöglich [s1]. Eine einfachere Idee, Snofru sei im Sterben gelegen und die Baumeister hätten es eilig gehabt, widerlegt sich dadurch, dass er unmittelbar danach die Rote Pyramide baute [s1].
+
+## Kann man hinein?
+
+Ja. Im Juli 2019 öffnete Ägypten die Knickpyramide erstmals seit 1965 für den Tourismus [s1][s2]. Besucher erreichen zwei Kammern durch einen engen 79 Meter langen Tunnel vom Nordeingang [s1], und auch die kleine Nebenpyramide daneben, 18 Meter hoch, wurde geöffnet [s1]. Rechnen Sie mit einem steilen, engen Abstieg statt einer geräumigen Halle, und prüfen Sie die Öffnung am selben Tag, denn der Zugang kann sich ändern.
+
+## Was sicher ist und was nicht
+
+- **Sicher:** die zwei Neigungen, 54 und dann 43 Grad, und die Wiedereröffnung 2019 [s1][s2].
+- **Wahrscheinlich:** ein Entwurfswechsel mitten im Bau, kein späterer Schaden.
+- **Unbekannt:** welches Problem die Baumeister zum Umplanen zwang.
+
+Verbinden Sie Dahschur mit unserem [[articles/saqqara-guide|Saqqara-Reiseführer]], vergleichen Sie die [[articles/pyramid-casing-stones|weiße Verkleidung von Gizeh]] und sehen Sie [[films/pyramids|wie die Pyramiden gebaut wurden]].
