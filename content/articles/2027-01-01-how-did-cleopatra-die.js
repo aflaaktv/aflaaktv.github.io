@@ -3,11 +3,11 @@ export default {
   en: {
     title: "Did Cleopatra die from a snake bite?",
     dek: "Nobody knows for certain, and that is what the ancient writers themselves say [s1][s2]. The poison and snake accounts are both ancient, and one snake killing three women is hard to believe [s1][s3].",
-    short: ["The earliest surviving source, Strabo, gives two accounts and chooses neither [s1].", "Plutarch, more than a century later, ends his accounts by saying nobody knows the truth [s1][s2].", "Horace wrote poetry within a decade after Actium, and spoke of two snakes, not one [s1].", "Manchester researchers think a snake unlikely: too large to hide easily, with about a 10% chance of death from a bite [s3].", "The University of Chicago calls poison more probable than a snake bite, but not proven [s1]."],
+    short: ["The earliest surviving source, Strabo, gives two accounts and chooses neither [s1].", "Plutarch, more than a century later, ends his accounts by saying nobody knows the truth [s1][s2].", "Horace wrote poetry within a decade after Actium, and spoke of two snakes, not one [s1].", "Manchester researchers think a snake unlikely: too large to hide easily, with about a 10% chance of death from a bite [s3].", "Encyclopaedia Romana calls poison more probable than a snake bite, but not proven [s1]."],
     known: ["The ancient accounts disagreed from the earliest one: snake or poison [s1].", "No snake was seen inside the chamber, Plutarch says, though traces of one were said to be seen near the sea [s2].", "Her arm was said to bear two slight, indistinct punctures [s2].", "Caesar's triumph carried an image of Cleopatra with the asp clinging to her, fixing the picture in people's minds [s2]."],
     unknown: ["We do not know for certain whether it was a snake or poison [s1][s2].", "We do not know how many snakes, if a snake it was: Horace said two, other accounts one [s1].", "We do not know what made the two slight punctures on her arm, or whether they came from a bite at all [s1][s2]."],
     body: `## The witnesses
-These witnesses are ancient writers, not eyewitnesses. We order them from closest to her death to furthest, as the University of Chicago describes them [s1].
+These witnesses are ancient writers, not eyewitnesses. We order them from closest to her death to furthest, as Encyclopaedia Romana describes them [s1].
 
 | Writer | When did he write? | What did he say? |
 |---|---|---|
@@ -25,7 +25,7 @@ The accounts say two serving maids died with her as well [s3]. If there was one 
 
 He adds that the chance of dying from a snake bite is only about 10%, because most bites inject no venom, and that there would be too little time to kill two or three people one after another [s3]. So the single snake must succeed three times in a row, quickly, unseen before and after. Plutarch himself says the reptile was not seen inside the chamber [s2].
 
-That does not prove poison, but it weakens the snake. The University of Chicago says plainly that poison seems more probable than the uncertainty of a serpent's bite [s1]. Galen, the physician, went with poison rather than a snake [s1].
+That does not prove poison, but it weakens the snake. Encyclopaedia Romana says plainly that poison seems more probable than the uncertainty of a serpent's bite [s1]. Galen, the physician, went with poison rather than a snake [s1].
 
 ## Why the snake image survived
 Because it is a strong image, and because it was carried in a triumph. Plutarch says Caesar seems to have believed the punctures story, and that an image of Cleopatra with the asp clinging to her was carried in his triumphal procession [s2]. Those who never saw the chamber saw the picture.
@@ -40,11 +40,11 @@ Where the queen was buried is another question, not repeated here: read [[films/
   ar: {
     title: "هل ماتت كليوباترا بلدغة أفعى؟",
     dek: "لا أحد يعرف يقينًا، وهذا قول القدماء أنفسهم [s1][s2]. روايتا السم والأفعى قديمتان معًا، وموت ثلاث نساء بأفعى واحدة صعب التصديق [s1][s3].",
-    short: ["أقدم مصدر باقٍ، سترابو، يذكر روايتين ولا يختار بينهما [s1].", "بلوتارخ، بعد أكثر من قرن، يختم رواياته بأن الحقيقة لا يعرفها أحد [s1][s2].", "هوراس كتب شعرًا خلال عقد بعد أكتيوم، وذكر أفعيين لا أفعى واحدة [s1].", "باحثون في مانشستر يرون الأفعى غير مرجحة: كبيرة يصعب إخفاؤها، واحتمال الموت من لدغتها نحو 10% [s3].", "السم عند جامعة شيكاغو أرجح من لدغة أفعى، لكنه ليس ثابتًا [s1]."],
+    short: ["أقدم مصدر باقٍ، سترابو، يذكر روايتين ولا يختار بينهما [s1].", "بلوتارخ، بعد أكثر من قرن، يختم رواياته بأن الحقيقة لا يعرفها أحد [s1][s2].", "هوراس كتب شعرًا خلال عقد بعد أكتيوم، وذكر أفعيين لا أفعى واحدة [s1].", "باحثون في مانشستر يرون الأفعى غير مرجحة: كبيرة يصعب إخفاؤها، واحتمال الموت من لدغتها نحو 10% [s3].", "السم عند موسوعة رومانا أرجح من لدغة أفعى، لكنه ليس ثابتًا [s1]."],
     known: ["اختلفت الروايات القديمة منذ أقدمها: أفعى أو سم [s1].", "لم تُرَ أفعى داخل الغرفة بحسب بلوتارخ، وقيل إن أثرًا لها شوهد قرب البحر [s2].", "قيل إن على ذراعها ثقبين خفيفين غير واضحين [s2].", "حمل موكب نصر قيصر صورة كليوباترا والأفعى ملتصقة بها، فثبتت الصورة في أذهان الناس [s2]."],
     unknown: ["لا نعرف يقينًا هل كانت أفعى أم سمًّا [s1][s2].", "لا نعرف عدد الأفاعي إن كانت أفعى: هوراس ذكر اثنتين، وروايات أخرى ذكرت واحدة [s1].", "لا نعرف مصدر الثقبين الخفيفين على ذراعها، ولا هل كانا من لدغة أصلًا [s1][s2]."],
     body: `## جدول الشهود
-الشهود هنا كتّاب قدماء، لا شهود عيان. رتبناهم من الأقرب إلى موتها إلى الأبعد، كما تصفهم جامعة شيكاغو [s1].
+الشهود هنا كتّاب قدماء، لا شهود عيان. رتبناهم من الأقرب إلى موتها إلى الأبعد، كما تصفهم موسوعة رومانا [s1].
 
 | الكاتب | متى كتب؟ | ماذا قال؟ |
 |---|---|---|
@@ -62,7 +62,7 @@ Where the queen was buried is another question, not repeated here: read [[films/
 
 ويضيف أن احتمال الموت من لدغة أفعى نحو 10% فقط، لأن أكثر اللدغات لا تحقن سمًّا، وأن الوقت لا يكفي لقتل امرأتين أو ثلاث واحدة بعد أخرى [s3]. فالأفعى الواحدة مطالبة بأن تنجح ثلاث مرات متتالية، في وقت قصير، دون أن تُرى قبلها أو بعدها. وبلوتارخ نفسه يقول إن الأفعى لم تُرَ داخل الغرفة [s2].
 
-هذا لا يثبت السم، لكنه يضعف الأفعى. وجامعة شيكاغو تقول صراحة إن السم أرجح من عدم يقين لدغة أفعى [s1]. وجالينوس، الطبيب، ذهب إلى السم لا الأفعى [s1].
+هذا لا يثبت السم، لكنه يضعف الأفعى. وموسوعة رومانا تقول صراحة إن السم أرجح من عدم يقين لدغة أفعى [s1]. وجالينوس، الطبيب، ذهب إلى السم لا الأفعى [s1].
 
 ## لماذا بقيت صورة الأفعى؟
 لأنها صورة قوية، ولأنها رُفعت في موكب نصر. يقول بلوتارخ إن قيصر بدا مصدقًا رواية الثقبين، وإن صورة كليوباترا والأفعى ملتصقة بها حُملت في موكب نصره [s2]. فمن لم يرَ الغرفة رأى الصورة.
@@ -76,18 +76,18 @@ Where the queen was buried is another question, not repeated here: read [[films/
   },
   sources: {
   "s1": [
-    "agency",
-    "University encyclopaedia | \"Strabo is the earliest source for Cleopatra's suicide\" |.",
+    "ref",
+    "James Grout (2017). The Death of Cleopatra. Encyclopaedia Romana.",
     "https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/cleopatra/rixens.html"
   ],
   "s2": [
-    "press",
-    "Ancient text in translation | \"But the truth of the matter no one knows\" |.",
+    "archive",
+    "Plutarch. Life of Antony. LacusCurtius (University of Chicago).",
     "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony*.html"
   ],
   "s3": [
     "agency",
-    "University news report | \"Snake unlikely to have killed Cleopatra\" |.",
+    "The University of Manchester (2015). Snake unlikely to have killed Cleopatra. The University of Manchester.",
     "https://www.manchester.ac.uk/about/news/snake-unlikely-to-have-killed-cleopatra/"
   ]
 },
