@@ -1,9 +1,11 @@
 // Hands out the pages that pack.mjs put together. Photos, styles and the home pages never come here: Cloudflare serves those by itself.
 import langs from './langs.json';
 const known = new Set(langs);
+// The trial may not reach any other server: no visit is counted, nothing is written to the community, the letter or the votes.
+const trial = { 'x-robots-tag': 'noindex, nofollow', 'content-security-policy': "connect-src 'self'; form-action 'self'" };
 export default {
   async fetch(request, env) {
-    const url = new URL(request.url), extra = env.TRIAL ? { 'x-robots-tag': 'noindex, nofollow' } : {};
+    const url = new URL(request.url), extra = env.TRIAL ? trial : {};
     const text = (body, status, more) => new Response(body, { status, headers: { ...extra, ...more } });
     if (request.method !== 'GET' && request.method !== 'HEAD') return text('', 405, { allow: 'GET, HEAD' });
     const lost = async () => {

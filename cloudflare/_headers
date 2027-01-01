@@ -6,3 +6,4 @@
   Cache-Control: public, max-age=86400
 /*
   X-Robots-Tag: noindex, nofollow
+  Content-Security-Policy: connect-src 'self'; form-action 'self'
