@@ -2,12 +2,12 @@ export default {
   slug: 'eclipse-2027-egypt', date: '2027-01-01', topic: 'space', cat: ["space", "discoveries"], state: 'established', pic: 'totaleclipse',
   en: {
     title: "Where in Egypt can you see the total solar eclipse of 2 August 2027?",
-    dek: "Luxor is the best place: about 6 minutes 20 seconds of darkness, beginning at about 1:02 p.m. [s1]. Cairo, Aswan and Hurghada see only a partial eclipse [s1].",
+    dek: "Luxor is the best place: about 6 minutes 20 seconds of darkness, beginning at about 1:02 p.m. local time [s1]. Cairo, Aswan and Hurghada see only a partial eclipse [s1].",
     short: ["Totality crosses central Egypt, from Siwa to Luxor and Sohag [s1].", "The longest duration in the table is about 6 minutes 20 seconds, at Luxor, Sohag and Abydos [s1].", "Aswan is outside the path: about 99.6% at maximum, about 1:08 p.m., is not darkness [s1].", "Cairo and Giza reach about 95%, Hurghada about 98%, and Alexandria about 93.5% [s1].", "Eclipse glasses come off only inside totality itself [s4]."],
     known: ["The duration at greatest eclipse is about 6 minutes 23 seconds [s1][s2].", "At Luxor the Sun stands about 82 degrees high during totality [s5].", "The Ministry of Tourism and Antiquities has centred its preparations on Luxor and Siwa, and formed a committee for the event [s3].", "The ministry is examining site visiting hours in Luxor for the event [s3]."],
     unknown: ["No opening hours for that day are announced [s3].", "The equipped viewing sites are not finally announced [s3].", "That day's dust cannot be known now [s5]."],
     body: `## The table: where the day goes dark
-We calculated the table from Fred Espenak's elements [s1] and checked it against published Luxor, Siwa and Assiut figures [s3][s5]. Durations are "about", rounded to 5 seconds. Times are Egypt summer time.
+We calculated the table from Fred Espenak's elements and checked it against published Luxor, Siwa and Assiut figures [s3][s5]. Durations are "about", rounded to 5 seconds. Times are Egypt summer time.
 
 | Place | Total? | Duration | Darkness begins |
 |---|---|---|---|
@@ -38,7 +38,7 @@ Watch out for Aswan: many will assume it lies inside the path, but it is outside
 ## Where to stand in Luxor
 You do not need an open horizon: the Sun is about 82 degrees high, almost overhead [s5]. No temple will sit beneath it in one photograph except with a very wide lens, because the Sun is above you and the temple in front of you.
 
-Choose shade, with nothing overhead. Standing at [[articles/karnak-luxor-temple|Karnak and Luxor Temple]] or crossing to the [[articles/valley-of-the-kings|Valley of the Kings]] gives much the same duration [s1]. In Qena, Dendera is close, at about 6 minutes 15 seconds; read [[articles/dendera-temple|our Dendera Temple guide]] before deciding.
+Wait in the shade, then step out a few minutes before totality to a spot with nothing overhead. Standing at [[articles/karnak-luxor-temple|Karnak and Luxor Temple]] or crossing to the [[articles/valley-of-the-kings|Valley of the Kings]] gives much the same duration [s1]. In Qena, Dendera is close, at about 6 minutes 15 seconds; read [[articles/dendera-temple|our Dendera Temple guide]] before deciding.
 
 ## Heat and shade
 Totality comes at midday in August, when temperatures can reach about 43 degrees Celsius [s5]. Luxor's cloud frequency is about 0.7%, in an analysis reported by Space.com, but dust is possible [s5].
@@ -93,7 +93,7 @@ Eclipse predictions by Fred Espenak, EclipseWise.com — https://eclipsewise.com
 ## أين تقف في الأقصر؟
 لا تحتاج أفقًا مفتوحًا: الشمس على ارتفاع نحو 82 درجة، فوق رأسك تقريبًا [s5]. ولن يظهر معبد تحتها في صورة واحدة إلا بعدسة واسعة جدًا، لأن الشمس فوقك والمعبد أمامك.
 
-اختر مكانًا في الظل، بلا عائق فوقك. من يقف في [[articles/karnak-luxor-temple|الكرنك ومعبد الأقصر]] أو يعبر إلى [[articles/valley-of-the-kings|وادي الملوك]] يرى المدة نفسها تقريبًا، فالفرق داخل المدينة ثوانٍ [s1]. ومن كان في قنا، فدندرة قريبة ومدتها نحو 6 دقائق و15 ثانية؛ اقرأ [[articles/dendera-temple|دليل معبد دندرة]] قبل أن تقرر.
+انتظر في الظل، ثم اخرج قبل الظلام ببضع دقائق إلى مكان مكشوف لا شيء فوقه. من يقف في [[articles/karnak-luxor-temple|الكرنك ومعبد الأقصر]] أو يعبر إلى [[articles/valley-of-the-kings|وادي الملوك]] يرى المدة نفسها تقريبًا، فالفرق داخل المدينة ثوانٍ [s1]. ومن كان في قنا، فدندرة قريبة ومدتها نحو 6 دقائق و15 ثانية؛ اقرأ [[articles/dendera-temple|دليل معبد دندرة]] قبل أن تقرر.
 
 ## الحر والظل
 الظلام وقت الظهر في أغسطس. قد تصل حرارة النهار في مصر إلى نحو 43 درجة مئوية عند الظهر [s5]. وسماء الأقصر صافية غالبًا: نسبة الغيوم فيها نحو 0.7% بحسب تحليل مناخي نقله Space.com، لكن الغبار ممكن [s5].
@@ -111,30 +111,10 @@ Eclipse predictions by Fred Espenak, EclipseWise.com — https://eclipsewise.com
 أما مواعيد ذلك اليوم فلم تُعلن: الخبر يقول إن مسؤولي الأقصر يدرسون مواعيد زيارة المتاحف والمواقع الأثرية وقت الحدث، ولا يذكر موعدًا واحدًا [s3]. فاختر مدينتك من الجدول، واترك موعد الموقع الأثري حتى يصدر إعلان صريح.`,
   },
   sources: {
-  "s1": [
-    "press",
-    "Eclipse predictions | \"an exceptionally long total eclipse with a duration at greatest eclipse of 06m23s\" |.",
-    "https://eclipsewise.com/solar/SEprime/2001-2100/SE2027Aug02Tprime.html"
-  ],
-  "s2": [
-    "agency",
-    "Official astronomical data | \"Central Duration: 06m23s\" |.",
-    "https://eclipse.gsfc.nasa.gov/OH/OH2027.html"
-  ],
-  "s3": [
-    "press",
-    "News report | \"Luxor, Siwa preparing for extended totality during 2027 solar eclipse\" |.",
-    "https://english.ahram.org.eg/News/577603.aspx"
-  ],
-  "s4": [
-    "agency",
-    "Official safety guidance | \"it is never safe to look directly at the eclipse without proper eye protection\" |.",
-    "https://science.nasa.gov/eclipses/safety/"
-  ],
-  "s5": [
-    "press",
-    "Specialist guide | \"Luxor, Egypt | 6m 19s | 1:02 p.m. EEST | 82° above south-southwest\" |.",
-    "https://www.space.com/total-solar-eclipse-2027-complete-guide-where-when-how-to-see-it"
-  ]
-},
+    s1: ["expert", "Espenak F. Total solar eclipse of 2027 August 2. EclipseWise.com.", "https://eclipsewise.com/solar/SEprime/2001-2100/SE2027Aug02Tprime.html"],
+    s2: ["agency", "NASA Goddard Space Flight Center. Eclipses during 2027.", "https://eclipse.gsfc.nasa.gov/OH/OH2027.html"],
+    s3: ["press", "Ahram Online. Luxor, Siwa preparing for extended totality during 2027 solar eclipse.", "https://english.ahram.org.eg/News/577603.aspx"],
+    s4: ["agency", "NASA. Eclipse viewing safety.", "https://science.nasa.gov/eclipses/safety/"],
+    s5: ["press", "Space.com. Total solar eclipse 2027: a complete guide to where, when and how to see it.", "https://www.space.com/total-solar-eclipse-2027-complete-guide-where-when-how-to-see-it"],
+  },
 };
