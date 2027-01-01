@@ -1,0 +1,47 @@
+# 512212e181
+T Bagaimana tulisan Maya dipecahkan: suku kata, raja dan perpustakaan yang terbakar
+D Selama puluhan tahun para sarjana mengira glif Maya hanya mencatat kalender dan astronomi. Seorang ahli bahasa Soviet pada 1952 menunjukkan banyak tanda adalah suku kata, dan seorang pengkaji Piedras Negras pada 1960 menunjukkan monumennya mencatat kehidupan raja. Bersama-sama keduanya membuka sebuah sejarah.
+S **Pasti:** tulisan Maya punya sekitar 800 tanda yang memadukan lambang kata utuh dan suku kata, berakar pada bahasa Yucatec, Ch'olan dan Ch'orti' [s1].
+S **Pasti:** Yuri Knorozov pada 1952 berpendapat glif adalah logogram atau tanda fonetis konsonan-vokal; tzu + lu dibaca tzul, 'anjing' [s2].
+S **Pasti:** makalah Tatiana Proskouriakoff tahun 1960 tentang Piedras Negras menjadi titik balik, menunjukkan prasasti mencatat kehidupan nyata [s3].
+S **Diperdebatkan:** pembacaan sejumlah tanda langka atau rusak masih belum pasti, meski sebagian besar teks kini dapat dibaca.
+K tulisan Maya punya sekitar 800 tanda yang memadukan lambang kata utuh dan suku kata, berakar pada bahasa Yucatec, Ch'olan dan Ch'orti' [s1].
+K Yuri Knorozov pada 1952 berpendapat glif adalah logogram atau tanda fonetis konsonan-vokal; tzu + lu dibaca tzul, 'anjing' [s2].
+K makalah Tatiana Proskouriakoff tahun 1960 tentang Piedras Negras menjadi titik balik, menunjukkan prasasti mencatat kehidupan nyata [s3].
+U pembacaan sejumlah tanda langka atau rusak masih belum pasti, meski sebagian besar teks kini dapat dibaca.
+===
+Tulisan Maya dipecahkan oleh dua wawasan yang bertemu di tengah: aksara ini sebagian fonetis, dan monumennya mencatat sejarah. Aksara itu sendiri, sekitar 800 tanda hieroglif yang memadukan lambang kata utuh dengan suku kata dan mengodekan bahasa yang berkerabat dengan Yucatec, Ch'olan dan Ch'orti', dipahat di batu, dilukis di keramik dan ditulis dalam kodeks kertas kulit kayu [s1]. Itulah aksara kerajaan-kerajaan yang diuraikan dalam [[articles/maya-civilization|peradaban Maya]], dan selama berabad-abad setelah penaklukan Spanyol hampir tidak ada yang bisa membacanya.
+
+## Rintangan: astronom yang damai
+
+Menjelang pertengahan abad ke-20 pandangan dominan, yang dikaitkan dengan J. Eric S. Thompson, menyatakan glif sebagian besar adalah lambang waktu dan kosmologi yang tidak fonetis. Tanggal dan tanda kalender memang terbaca, yaitu hitungan yang dijelaskan di [[articles/maya-calendar-explained|kalender Maya dijelaskan]], dan itu justru menguatkan anggapan bahwa sisanya mistisisme. Dalam pandangan ini bangsa Maya adalah astronom yang damai, dan raja-raja yang dipahat adalah pendeta yang merenungkan keabadian. Kedua belah gambaran itu ternyata keliru.
+
+## Knorozov dan suku kata
+
+Yuri Knorozov, ahli bahasa Soviet yang bekerja di Leningrad, menerbitkan artikel terobosan pada 1952 yang menyatakan glif Maya terdiri atas logogram, tanda untuk kata utuh, atau tanda fonetis yang masing-masing mewakili suku kata konsonan-vokal [s2]. Ia lebih jauh menunjukkan bahwa kata konsonan-vokal-konsonan ditulis dengan dua tanda suku kata, vokal kedua tidak dilafalkan: tzu ditambah lu dibaca tzul, kata untuk 'anjing' [s2]. Kuncinya adalah 'abjad' abad ke-16 dari Uskup Diego de Landa, yang lama dianggap omong kosong: seorang juru tulis Maya yang diminta menuliskan huruf Spanyol menuliskan suku kata dari nama huruf-huruf itu. Hipotesis fonetis Knorozov diterima luas pada 1970-an dan memungkinkan banyak prasasti dibaca penuh [s2]. Smithsonian juga menanggali penemuan kunci aksara itu pada 1952 [s4].
+
+## Proskouriakoff dan para raja
+
+Tatiana Proskouriakoff, seniman arsitektur yang menjadi sarjana di Carnegie Institution dan kemudian di Peabody Museum Harvard, mendekat dari monumennya sendiri. Kajian glifnya yang teliti menghasilkan makalah 1960, 'Implikasi Historis dari Pola Tanggal di Piedras Negras, Guatemala', yang disebut Penn Museum sebagai titik balik dalam pemecahan aksara [s3]. Ia menunjukkan pola tanggal pada stela Piedras Negras mengelompok menjadi rentang hidup manusia, yaitu kelahiran, naik takhta dan kematian para penguasa, membuktikan prasasti itu sejarah dinasti, bukan hanya astronomi. Pada masa yang sama Heinrich Berlin mengidentifikasi glif lambang yang menamai kerajaan, sehingga peta politik itu punya nama.
+
+## Apa yang diubah pemecahan itu
+
+Begitu teks bisa dibaca, astronom yang damai berubah menjadi raja dinasti yang berperang: prasasti mencatat tawanan, persekutuan, pernikahan, ritual dan kekalahan, termasuk persaingan di balik penelantaran yang dikaji dalam [[articles/why-maya-cities-were-abandoned|mengapa kota-kota Maya ditinggalkan]]. Sejak 1950-an para sarjana telah memecahkan sebagian besar hieroglif, mencocokkan tanda dengan bahasa yang dikodekannya [s1]. Pembacaan berjalan dalam kolom berpasangan, kiri ke kanan dan atas ke bawah, mentranskripsikan bunyi sebelum menerjemahkan [s1]. Sebagian besar teks yang bertahan kini dapat dibaca, meski tanda langka, bagian rusak dan sejumlah rincian tata bahasa masih diperdebatkan.
+
+## Dua kunci, satu gembok
+
+| Wawasan | Sarjana dan tahun | Apa yang dibuktikan |
+| --- | --- | --- |
+| Tanda suku kata | Knorozov, 1952 [s2][s4] | Glif mengeja kata lisan secara fonetis |
+| Isi sejarah | Proskouriakoff, 1960 [s3] | Monumen mencatat kehidupan penguasa |
+| Daftar tanda | Sekitar 800 tanda [s1] | Sistem logo-silabis, bukan abjad |
+| Penerimaan | Meluas pada 1970-an [s2] | Prasasti lengkap menjadi terbaca |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** aksara itu logo-silabis dan mencatat sejarah nyata, termasuk biografi kerajaan [s1][s2][s3].
+- **Pasti:** terobosan 1952 dan 1960, dari arah berlawanan, memungkinkan pemecahannya [s2][s3].
+- **Kemungkinan besar:** sebagian besar teks yang bertahan dapat dibaca dengan yakin, seperti disiratkan keterangan Smithsonian tentang bagian besar yang telah dipecahkan [s1].
+- **Diperdebatkan:** pembacaan langka satu per satu dan nilai persis sejumlah tanda.
+
+Baca berikutnya: [[articles/maya-civilization|peradaban Maya]], [[articles/maya-calendar-explained|kalender Maya dijelaskan]], dan [[articles/chichen-itza-el-castillo|El Castillo di Chichén Itzá]].
