@@ -3101,5 +3101,170 @@
    "The facade and dome of St. Peter's Basilica above the steps of St. Peter's Square, Vatican City.",
    "واجهة كاتدرائية القديس بطرس وقبّتها فوق درج ساحة القديس بطرس في مدينة الفاتيكان."
   ]
+ },
+ "bloodcellssem": {
+  "w": 1800,
+  "h": 2239,
+  "x": 50,
+  "y": 40,
+  "c": "#888888",
+  "by": "Bruce Wetzel (photographer). Harry Schaefer (photographer)",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:SEM_blood_cells.jpg",
+  "cap": [
+   "A scanning electron micrograph of blood cells: red blood cells, a lymphocyte and a platelet.",
+   "صورة بالمجهر الإلكتروني الماسح لخلايا الدم: كريات حمراء وخلايا لمفاوية وصفيحة دموية."
+  ]
+ },
+ "neutrophilsem": {
+  "w": 1920,
+  "h": 2002,
+  "x": 50,
+  "y": 40,
+  "c": "#132040",
+  "by": "Volker Brinkmann",
+  "lic": "CC BY 2.5",
+  "licUrl": "https://creativecommons.org/licenses/by/2.5/",
+  "src": "https://commons.wikimedia.org/wiki/File:Neutrophil_with_anthrax_copy.jpg",
+  "cap": [
+   "A false-colour scanning electron micrograph of a neutrophil (yellow) with anthrax bacteria (orange).",
+   "صورة بالمجهر الإلكتروني الماسح بألوان غير حقيقية لخلية عدلة (بالأصفر) مع بكتيريا الجمرة الخبيثة (بالبرتقالي)."
+  ]
+ },
+ "antibodyvials": {
+  "w": 1920,
+  "h": 1282,
+  "x": 50,
+  "y": 40,
+  "c": "#735f3e",
+  "by": "Jean-Etienne Minh-Duy Poirrier from USA",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Antibodies_vials_inside_the_broken_cool-pack_(408060886).jpg",
+  "cap": [
+   "Vials of laboratory-produced antibodies packed with cool packs for shipping.",
+   "قوارير من أجسام مضادة مُنتجة معمليًا معبأة مع وسائد تبريد للشحن."
+  ]
+ },
+ "thermometerfever": {
+  "w": 1663,
+  "h": 946,
+  "x": 50,
+  "y": 40,
+  "c": "#f5f5f7",
+  "by": "Jacek Halicki",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Digital_thermometer_displaying_40.2_°C.jpg",
+  "cap": [
+   "A digital thermometer reading 40.2 °C.",
+   "ترمومتر رقمي يسجل 40.2 درجة مئوية."
+  ]
+ },
+ "vaccinationarm": {
+  "w": 1920,
+  "h": 1729,
+  "x": 50,
+  "y": 40,
+  "c": "#8b8b8b",
+  "by": "U.S. Army photo by Candy C Knight",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:2d_TSB_Leadership_volunteers_for_COVID-19_vaccinations_(6504944).jpg",
+  "cap": [
+   "A soldier giving a COVID-19 vaccine to a seated man at a mass vaccination site.",
+   "جندي يعطي لقاح كوفيد-19 لرجل جالس في موقع تلقيح جماعي."
+  ]
+ },
+ "radiagram": {
+  "w": 1920,
+  "h": 1836,
+  "x": 50,
+  "y": 40,
+  "c": "#ffffff",
+  "by": "Cutolo M, Campitiello R, Gotelli E and Soldano S",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Representation_of_acute_Rheumatoid_Arthritis_inflammation_and_remission.jpg",
+  "cap": [
+   "A diagram from a 2020 review contrasting the immune cells present in an inflamed joint in active rheumatoid arthritis and in remission.",
+   "مخطط من مراجعة سنة 2020 يقارن الخلايا المناعية في مفصل ملتهب في التهاب المفاصل الروماتويدي النشط وفي الهدأة."
+  ]
+ },
+ "lymphnodesection": {
+  "w": 1920,
+  "h": 1229,
+  "x": 50,
+  "y": 40,
+  "c": "#2d230a",
+  "by": "Doc. RNDr. Josef Reischig, CSc.",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Lymph_node_(254_06)_Mammal.jpg",
+  "cap": [
+   "A microscope section through a mammalian lymph node, the tissue where immune cells meet antigen.",
+   "مقطع مجهري في عقدة لمفية لثديي، وهو النسيج الذي تلتقي فيه الخلايا المناعية بمولد الضد."
+  ]
+ },
+ "kneeeffusion": {
+  "w": 1920,
+  "h": 1475,
+  "x": 50,
+  "y": 40,
+  "c": "#abb4b3",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Kneeffusion.JPG",
+  "cap": [
+   "A knee with an effusion: fluid collecting in the joint, marked by the arrow.",
+   "رُكبة فيها انصباب: سائل يتجمع في المفصل، ويشير إليه السهم."
+  ]
+ },
+ "cultureplate": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 40,
+  "c": "#49453a",
+  "by": "DFID - UK Department for International Development",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Antimicrobial_resistance.jpg",
+  "cap": [
+   "A gloved hand holding a culture plate with bacterial colonies growing on agar.",
+   "يد بقفاز تحمل طبق زرع بمستعمرات بكتيرية تنمو على الأغار."
+  ]
+ },
+ "handwashingchild": {
+  "w": 1920,
+  "h": 1282,
+  "x": 50,
+  "y": 40,
+  "c": "#d8cdbb",
+  "by": "Shixart1985",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:A_child_is_carefully_washing_their_hands_under_a_running_faucet_in_a_well-lit_bathroom.jpg",
+  "cap": [
+   "Hands being washed under a running tap.",
+   "يدان تُغسلان تحت صنبور ماء جارٍ."
+  ]
+ },
+ "vitruvianman": {
+  "w": 2258,
+  "h": 3070,
+  "x": 50,
+  "y": 40,
+  "c": "#cdad75",
+  "by": "Leonardo da Vinci, photographed by Luc Viatour",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+  "cap": [
+   "Leonardo da Vinci's drawing of a male figure in two superimposed poses, arms and legs spread to fit inside both a circle and a square, with mirror-written notes above and below.",
+   "رسم ليوناردو دا فينشي لرجل في وضعين متراكبين، ذراعاه وساقاه ممدودتان ليملأ بهما دائرة ومربعًا، وفوق الرسم وتحته ملاحظات بخطّه المعكوس."
+  ]
  }
 }

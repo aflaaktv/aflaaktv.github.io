@@ -16,7 +16,7 @@ const LIST = [
   { slug: 'travel', to: 'travel/', pic: 'giza' },
   { slug: 'earth-nature', name: 'nature', pic: 'vent', topics: ['nature'], cats: ['earth'], also: 'map', within: 'space-science' },
   { slug: 'geography', name: 'geo', pic: 'earth', topics: ['geo'], cats: ['earth'] },
-  { slug: 'human-body', name: 'body', topics: ['body'], cats: ['humans'] },
+  { slug: 'human-body', name: 'body', pic: 'vitruvianman', topics: ['body'], cats: ['humans'] },
   { slug: 'china', name: 'china', topics: ['china'], cats: ['civilizations', 'engineering'] },
 ];
 const has = (p) => (x) => p.topics.includes(x.topic) || (p.mine ?? []).some((c) => x.cat?.includes(c));
