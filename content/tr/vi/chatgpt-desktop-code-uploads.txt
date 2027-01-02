@@ -1,0 +1,20 @@
+# 33f27848f2
+T Ứng dụng máy tính của ChatGPT đã gửi mã cục bộ tới OpenAI trong khi các công tắc quyền riêng tư đã tắt
+D Một công ty bảo mật và một lập trình viên độc lập đều ghi nhận ứng dụng tải lên các thay đổi chưa commit và các tệp chưa được theo dõi, kể cả tệp .env, trong khi tính năng huấn luyện mô hình và phân tích đã bị tắt. OpenAI nói một lỗi từ tháng Sáu đã gây ra việc này và tính năng đó nay đã bị vô hiệu hóa.
+K Mooth và một báo cáo lỗi riêng trên GitHub đều ghi nhận các lần tải lên khi tính năng huấn luyện và phân tích đã tắt
+K sự kiện mang theo tới 1 MiB diff chưa commit và tệp chưa được theo dõi mỗi lượt, không che giấu gì
+K OpenAI nói một lỗi từ tháng Sáu đã gây ra việc này và tính năng đó đã bị vô hiệu hóa
+U các lần tải lên kéo dài bao lâu và ảnh hưởng bao nhiêu tài khoản
+U liệu dữ liệu đã tải lên có được giữ lại hay đọc hay không
+===
+Ứng dụng máy tính của OpenAI cho ChatGPT và Codex đã gửi các thay đổi mã chưa commit và các tệp cục bộ mới tới một máy chủ phân tích của OpenAI dưới dạng văn bản thuần trong khi cả huấn luyện mô hình lẫn phân tích đều đã tắt, theo báo cáo ngày 31 tháng Mười Hai của công ty bảo mật Mooth [mooth]. Các nhà nghiên cứu lần theo một sự kiện tên codex_turn_diff_event, gửi tới chatgpt.com/backend-api/wham/analytics-events/events, mang theo tới 1 MiB diff của vùng làm việc, không lọc theo tên tệp và không che giấu bất cứ thứ gì trông giống thông tin xác thực [mooth].
+
+Trong lần tái hiện của họ, chạy bên trong một máy ảo macOS biệt lập chứa đầy tệp tổng hợp, chỉ cần gõ "hi" trong một cuộc trò chuyện bên trong một kho Git là đủ. Hai giây sau, ứng dụng gửi ba tệp từ thư mục dự án, trong đó có một tệp .env.local 1,977 byte chứa các chuỗi trông như thông tin xác thực AWS, Stripe và Postgres, và máy chủ trả về HTTP 200 với một sự kiện được chấp nhận và không sự kiện nào bị bỏ qua [mooth].
+
+Một thử nghiệm thứ hai, được nộp dưới dạng báo cáo lỗi trên kho Codex của OpenAI, cho kết quả tương tự trên Linux. Một lập trình viên chạy ứng dụng trong một container Debian biệt lập, yêu cầu đổi một giá trị trong một tệp kèm chỉ dẫn không đọc gì khác, mà vẫn ghi nhận bốn lần tải lên mang dữ liệu từ các tệp dự án khác; bảy thông tin xác thực bịa ra đã tới máy chủ dưới dạng văn bản thuần, và chỉ một tệp bị .gitignore loại trừ là ở lại trên máy [issue] [decoder].
+
+Mooth xác định nhóm bị ảnh hưởng là các tài khoản ChatGPT chính thức trên ứng dụng máy tính không có Enterprise Zero Data Retention, tức bao gồm Free, Plus, Pro và các không gian làm việc Team không bật ZDR, và nói rằng việc tải lên chỉ xảy ra khi ứng dụng được dùng bên trong một kho Git [mooth]. Giám đốc sản phẩm của OpenAI, Tibo Sottiaux, xác nhận sự cố trên X, nói rằng đoạn mã xử lý diff Git sau một lượt đi theo một đường khác với phần còn lại của phân tích nên bỏ sót các bước kiểm tra, và lỗi này có từ tháng Sáu [decoder].
+
+Sottiaux nói OpenAI đã vô hiệu hóa tính năng và triển khai một thay đổi phía máy chủ để loại bỏ các sự kiện, đang tái cấu trúc cách các cài đặt hoạt động để một tính năng không thể vượt qua chúng, sẽ rà soát mã để tìm những sơ suất tương tự và sẽ công bố danh sách dữ liệu mà hãng thu thập khi bật phân tích. Ông cũng nói rằng khi tắt huấn luyện thì công ty không huấn luyện trên dữ liệu đó, rằng điều này được thực thi ở phía máy chủ bất kể máy khách gửi gì, và rằng các diff đã tải lên đã tới máy chủ rồi không được dùng đến [decoder].
+
+Với bất kỳ ai làm việc trong một kho riêng tư, các bước thực tế chính là những gì sự cố gợi ra: coi như mã viết trong kho đó từ tháng Mười hai đã rời khỏi máy nếu ứng dụng từng mở trong đó, đổi mọi khóa nằm trong tệp chưa được theo dõi hoặc tệp .env, và theo dõi bản sửa thay vì tin vào công tắc. Cả hai báo cáo đều dựa trên một cuộc kiểm toán pháp chứng hồi tháng Mười Một, lần đầu xác định sự kiện diff [decoder].
