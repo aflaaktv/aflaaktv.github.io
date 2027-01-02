@@ -58,3 +58,6 @@ chelyabinsktrail|O rastro deixado pelo meteoro de Tcheliabinsk em 15 de fevereir
 dimorphosdart|Dimorphos visto pela sonda DART da NASA em 2022, antes do impacto. Não é a nova imagem da Hera.
 vikingbeads|Contas e pedras viquingues do século IX num museu. Não são as contas de Uthaug.
 mycenaeankrater|Uma cratera em sino micénica de Mideia, 1250-1200 a.C., no Museu Arqueológico de Náuplia. Não é de Iklaina.
+guadalajarawall|Muros do alcázar de Guadalajara. Não é a torre recém-encontrada.
+lmlkseals|Selos LMLK mais antigos em asas de jarros numa vitrine de museu. Não são as asas hasmoneias yršlm.
+richatiss|A Estrutura de Richat na Mauritânia, fotografada a partir da Estação Espacial Internacional. Não é a colagem de 2027 da NASA.

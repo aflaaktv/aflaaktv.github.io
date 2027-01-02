@@ -58,3 +58,6 @@ chelyabinsktrail|Sled čeljabinskega meteorja 15. februarja 2013. Fotografija ne
 dimorphosdart|Dimorfos, kot ga je leta 2022 pred trkom videla Nasina sonda DART. To ni nova Herina slika.
 vikingbeads|Vikinške kroglice in kamni iz 9. stoletja v muzeju. To niso kroglice iz Uthauga.
 mycenaeankrater|Mikenski zvonasti krater iz Mideje, 1250–1200 pr. n. št., v Arheološkem muzeju v Navplionu. Ni iz Iklaine.
+guadalajarawall|Zidovi alkazarja v Guadalajari. To ni na novo najdeni stolp.
+lmlkseals|Starejši pečati LMLK na ročajih vrčev v muzejski vitrini. To niso hasmonejski ročaji z napisom yršlm.
+richatiss|Struktura Richat v Mavretaniji, fotografirana z Mednarodne vesoljske postaje. To ni Nasin kolaž iz leta 2027.

@@ -58,3 +58,6 @@ chelyabinsktrail|Slóðin eftir loftsteininn í Tsjeljabínsk 15. febrúar 2013.
 dimorphosdart|Dimorphos séður af DART-geimfari NASA árið 2022, fyrir áreksturinn. Þetta er ekki nýja Hera-myndin.
 vikingbeads|Víkingaperlur og steinar frá 9. öld á safni. Þetta eru ekki Uthaug-perlurnar.
 mycenaeankrater|Mýkenískur bjöllukrater frá Midea, 1250-1200 f.Kr., í Fornminjasafninu í Nafplio. Hann er ekki frá Iklaina.
+guadalajarawall|Veggir Alcázar í Guadalajara. Þetta er ekki nýfundni turninn.
+lmlkseals|Eldri LMLK-innsigli á krukkuhandföngum í safnskáp. Þetta eru ekki hasmóneísku yršlm-handföngin.
+richatiss|Richat-myndunin í Máritaníu, mynduð frá Alþjóðlegu geimstöðinni. Þetta er ekki 2027-klippsafn NASA.

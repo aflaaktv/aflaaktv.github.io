@@ -58,3 +58,6 @@ chelyabinsktrail|A cseljabinszki meteor nyoma 2013. február 15-én. A képen ne
 dimorphosdart|A Dimorphos, ahogyan a NASA DART űrszondája látta 2022-ben, a becsapódás előtt. Ez nem a Hera új képe.
 vikingbeads|9. századi viking gyöngyök és kövek múzeumban. Ezek nem az uthaug-i gyöngyök.
 mycenaeankrater|Mükénéi harangkráter Mideából, Kr. e. 1250–1200, a nafpliói Régészeti Múzeumban. Nem Iklainából származik.
+guadalajarawall|A guadalajarai Alcázar falai. Ez nem az újonnan talált torony.
+lmlkseals|Régebbi LMLK-pecsétek edényfüleken egy múzeumi vitrinben. Ezek nem a Hasmoneus yršlm-fülek.
+richatiss|A mauritániai Richat-szerkezet a Nemzetközi Űrállomásról fényképezve. Ez nem a NASA 2027-es kollázsa.

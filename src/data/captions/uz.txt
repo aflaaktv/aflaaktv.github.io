@@ -58,3 +58,6 @@ chelyabinsktrail|Chelyabinsk meteori 2013-yil 15-fevralda qoldirgan iz. Suratda 
 dimorphosdart|NASAning DART apparati 2022-yilda, urilishdan oldin ko‘rgan Dimorfos. Bu Heraning yangi tasviri emas.
 vikingbeads|Muzeydagi 9-asr viking munchoqlari va toshlari. Bular Uthaug munchoqlari emas.
 mycenaeankrater|Nafplion arxeologiya muzeyidagi Mideyadan miloddan avvalgi 1250–1200-yillarga oid Miken qo‘ng‘iroq krateri. U Iklainadan emas.
+guadalajarawall|Gvadalaxara Alkasarining devorlari. Bu yangi topilgan minora emas.
+lmlkseals|Muzey vitrinasida koʻza dastalaridagi eskiroq LMLK muhrlari. Bular Xashmoniy yršlm dastalari emas.
+richatiss|Xalqaro kosmik stansiyadan suratga olingan Mavritaniyadagi Richat tuzilmasi. Bu NASAning 2027-yil kollaji emas.
