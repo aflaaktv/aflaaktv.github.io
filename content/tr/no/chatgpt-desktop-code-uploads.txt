@@ -1,0 +1,20 @@
+# 33f27848f2
+T ChatGPTs skrivebordsapp sendte lokal kode til OpenAI med personvernbryterne av
+D Et sikkerhetsfirma og en uavhengig utvikler fanget hver for seg appen i å laste opp ikke-committede endringer og usporede filer, blant dem .env-filer, mens modelltrening og analyse var slått av. OpenAI sier at en feil fra juni forårsaket det, og at funksjonen nå er slått av.
+K Mooth og en egen GitHub-feilrapport fanget begge opplastingene med trening og analyse slått av
+K Hendelsen bar opptil 1 MiB ikke-committede diff-er og usporede filer per tur, uten maskering
+K OpenAI sier at en feil fra juni forårsaket det, og at funksjonen er slått av
+U Hvor lenge opplastingene pågikk og hvor mange kontoer de traff
+U Om noe av de opplastede dataene ble beholdt eller lest
+===
+OpenAIs skrivebordsapp for ChatGPT og Codex sendte ikke-committede kodeendringer og nye lokale filer til en OpenAI-server for analyse i klartekst mens både modelltrening og analyse var slått av, ifølge en rapport fra sikkerhetsfirmaet Mooth 31. desember [mooth]. Forskerne sporet en hendelse kalt codex_turn_diff_event, sendt til chatgpt.com/backend-api/wham/analytics-events/events, som bar opptil 1 MiB arbeidsområdediff-er uten filtrering på filnavn og uten maskering av noe som lignet en påloggingsnøkkel [mooth].
+
+I deres gjengivelse, kjørt i en isolert virtuell macOS-maskin fylt med syntetiske filer, var det nok å skrive «hei» i en chat inne i et Git-arkiv. To sekunder senere sendte appen tre filer fra prosjektmappen, blant dem en .env.local på 1 977 byte med strenger som lignet AWS-, Stripe- og Postgres-opplysninger, og serveren svarte HTTP 200 med én hendelse godtatt og ingen hoppet over [mooth].
+
+En annen test, levert som feilrapport på OpenAIs Codex-arkiv, nådde samme resultat på Linux. En utvikler som kjørte appen i en isolert Debian-container ba om at én verdi i én fil skulle endres, med instruks om ikke å lese noe annet, og registrerte likevel fire opplastinger med data fra andre prosjektfiler; sju oppdiktede påloggingsnøkler nådde serveren i klartekst, og bare en fil som var utelukket av .gitignore, ble igjen på maskinen [issue] [decoder].
+
+Mooth anslår den rammede gruppen til offisielle ChatGPT-kontoer i skrivebordsappen uten Enterprise Zero Data Retention, som dekker Free, Plus, Pro og Team-arbeidsområder uten ZDR, og sier at opplastinger bare skjer når appen brukes inne i et Git-arkiv [mooth]. OpenAIs produktleder Tibo Sottiaux bekreftet hendelsen på X og sa at koden som håndterer Git-diff-er etter en tur tok en annen vei enn resten av analysen og bommet på kontrollene, og at feilen stammer fra juni [decoder].
+
+Sottiaux sa at OpenAI har slått av funksjonen og rullet ut en endring på serversiden for å forkaste hendelsene, holder på å legge om hvordan innstillingene virker slik at én funksjon ikke kan omgå dem, vil gå gjennom koden for lignende forglemmelser og vil publisere listen over data selskapet samler inn når analysen er på. Han sa også at selskapet med trening slått av ikke trener på dataene, at det håndheves på serveren uansett hva klienten sender, og at de opplastede diff-ene nådde serverne og deretter ikke ble brukt [decoder].
+
+For alle som arbeider i et privat arkiv, er de praktiske stegene dem hendelsen peker på: behandle kode skrevet i det arkivet siden desember som borte fra maskinen hvis appen var åpen i det, bytt enhver nøkkel som lå i en usporet fil eller en .env-fil, og følg rettelsen i stedet for å stole på bryteren. Begge rapportene bygger på en kriminalteknisk gjennomgang i november som først identifiserte diff-hendelsen [decoder].
