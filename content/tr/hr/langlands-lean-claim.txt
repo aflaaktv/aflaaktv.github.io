@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T Anonimni račun tvrdi da ima dokaz Langlandsove recipročnosti u Leanu. Šest od osam računalnih provjera je prošlo
+D Repozitorij s 18,16 milijuna redaka koda u Leanu, objavljen 29. prosinca, polaže pravo na velik dio Langlandsova programa za GL(n) nad brojevnim poljima. Matematičar s MIT-a provjerio je da se dokazi slažu s autorovim tvrdnjama, ali još ne da tvrdnje znače ono na što upućuju njihova imena.
+K Repozitorij je javan, anoniman i u provjerenom commitu sadrži 18 164 373 retka Leana
+K Sutherland izvješćuje o 6 od 8 prošlih provjera i 2 bez presude, ništa nije odbijeno
+K Provjere pokrivaju 3 858 tvrdnji, 29 od njih su glavni rezultati
+U Da li 37 779 redaka definicija obuhvaća pretpostavke u cijelosti
+U Tko je napisao dokaze i je li za njihovu izradu korištena umjetna inteligencija
+===
+29. prosinca anonimni račun na GitHubu constantterm objavio je repozitorij koda u Leanu koji polaže pravo na dokaze velikog dijela Langlandsova programa za opću linearnu grupu nad brojevnim poljima. U commitu koji je provjerio Andrew Sutherland repozitorij sadrži 129 496 datoteka Leana i 18 164 373 retka. Autor nije objavio nikakav popratni rad; README ima nekoliko redaka i potpisan je s „anonymous“ [suth] [fork].
+
+Sutherland, matematičar na MIT-u, izgradio je knjižnicu na izoliranom stroju s isključenom mrežom, izvezao dokaze i izvoz provjerio na drugom stroju koji izvore nikada nije dobio. Njegova stranica, posljednji put ažurirana 31. prosinca u 23:42 UTC, bilježi 6 od 8 prošlih provjera i 2 koje nisu dale presudu jer je izvoz bio prevelik za jedan od alata. Ništa nije odbijeno [suth].
+
+Ono što te provjere dokazuju uže je od naslova. Pokazuju da se dokazi slažu s 3 858 tvrdnji u autorovoj datoteci izazova, 29 od njih su glavni rezultati, s istim aksiomima. Ne pokazuju da tvrdnje znače ono na što upućuju njihova imena: izazov u 37 779 redaka definira sve što koristi, a jedna definicija koja tiho suzi pretpostavku ostavila bi valjan dokaz slabijeg teorema. Upravo je to čitanje definicija recenzija koju tek trebaju obaviti ljudi, a ne jezgre [suth] [fork].
+
+Tvrdnje, kako ih sažima Michael Rubinstein s Waterlooa, jesu lokalni Langlands za GL(n); recipročnost u oba smjera i funktorialnost za produkte restrikcija skalara; automorfnost motiva, Hasse-Weilova i težinska monodromija; te analitičke pretpostavke koje idu s njima, uključujući općenitu Riemannovu hipotezu, Ramanujan na svakom mjestu, Selbergovu pretpostavku o svojstvenim vrijednostima i Sato-Tate [rubin].
+
+Tko je to napisao i uz kakvu pomoć, nije poznato. README kaže samo „anonymous“, a Lean provjerava dokaz bez obzira na to tko ili što ga je proizveo. Rubinsteinov pregled repozitorija i 279-stranski rad o strukturi dokaza napisali su na njegov zahtjev jezični modeli Claude Opus 5.6, Codex Astra 6.3 i Gemini Neon; to opisuje dokumentaciju, ne kako su sami dokazi nastali. ForkLog spominje prosinačke tvrdnje o dokazima uz pomoć umjetne inteligencije Leventa Alpogea s kolegama i u pretiscima OpenAI te navodi da s ovim repozitorijem nije utvrđena veza [rubin] [fork].
+
+Dvije stvari valja držati odvojeno. Ako definicije prođu recenziju, to bi bio rezultat na koji su matematičari čekali mnogo dulje; Héctor Pastén s Papinskog katoličkog sveučilišta u Čileu to je rekao za Scientific American. I ništa ovdje ne razbija šifriranje ni rješava pretpostavku priopćenjem za javnost: Riemannova je hipoteza među tvrdnjama i tvrdnjom ostaje dok matematičari ne pročitaju definicije i radove koji idu s njima [fork].

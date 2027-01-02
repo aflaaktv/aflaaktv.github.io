@@ -1,0 +1,20 @@
+# 389a08a122
+T Grok 5 je vani u beta verziji: tko ga može isprobati, koliko stoji i kako se kotira
+D SpaceX Super Intelligence otvorila je Grok 5 u beta verziji 31. prosinca za pretplatnike Ultra i pozvane testere, po 2 dolara za milijun ulaznih tokena i 6 dolara za milijun izlaznih, tijekom bete po pola cijene. Njezina vlastita tablica stavlja model na 60 u indeksu Artificial Analysis, ispod Claude Opus 5.6.
+K Grok 5 otvoren je u beta verziji 31. prosinca 2026. za pretplatnike Ultra i pozvane testere
+K Cijena API-ja u beti je 2 dolara za milijun ulaznih tokena i 6 dolara za milijun izlaznih, tijekom bete po pola cijene
+K Vlastita tablica SpaceXa ocjenjuje ga sa 60 u indeksu inteligencije Artificial Analysis, ispod Claude Opus 5.6 sa 65
+U Hoće li prednost na inženjerskim testovima SpaceXa i Tesle izdržati u neovisnom testiranju
+U Kada dolazi puno izdanje i koliko će stajati
+===
+SpaceX Super Intelligence, SpaceXov ogranak za umjetnu inteligenciju, objavio je 31. prosinca Grok 5 u beta verziji, nazvavši ga graničnim modelom za programiranje, inženjering i rad sa znanjem, od dizajna čipova i letnog softvera do simulacije vozila [spacexsi]. Beta je otvorena pretplatnicima Ultra i testerima koji se prijave preko stranice bete [9to5].
+
+Tijekom bete API stoji 2 dolara za milijun ulaznih tokena i 6 dolara za milijun izlaznih, uz popust od 50 posto i znatno više limite za svakoga tko je spreman slati povratne informacije [spacexsi] [9to5]. Ultra stoji 200 dolara mjesečno na webu; ista pretplata kupljena preko App Storea navedena je na 259,99 dolara [9to5].
+
+Vlastita tablica SpaceXa stavlja Grok 5 na 60 u indeksu inteligencije v5.1.1 Artificial Analysisa, prema 65 za Claude Opus 5.6, 61 za GPT-6.3 Astra i 59 za Gemini 4 Neon, i to je uspon s 34 za Grok 4.7 [spacexsi]. Sam Artificial Analysis najviše stavlja Claude Opus 5.6, pa Claude Fable 5.2 i GPT-6.3 Astra, tako da novi model stoji blizu čela polja, a ne ispred njega [aa]. Prednost SpaceX tvrdi na svojim inženjerskim testovima: 85,3 % na TeslaBenchu, 85,0 % na SWE-Marathonu i 83,44 od 150 na FrontierRSI, testu za umjetnu inteligenciju koja poboljšava umjetnu inteligenciju [spacexsi].
+
+U Grok Botu, aplikaciji za iPhone koja radi i na Macu s Mail, Messages i Notes, SpaceX navodi da prvi odgovor stiže oko 60 posto brže, a cijela razmjena 25 do 40 posto brže [9to5]. Testeri bete mogu Grok 5 koristiti i u Grok Buildu, alatu za programiranje koji se prije zvao Cursor i koji pokreće Xcode na virtualnom Macu da bi izgradio i testirao aplikacije za iPhone [9to5].
+
+Predstavljačke demonstracije su igre i 3D prizori izgrađeni u jednoj sesiji: igrivi Manhattan s više od 45 000 zgrada iz fotografija, lidara i gradskih podataka, s prometom koji sluša semafore i podzemnom željeznicom kojom se može voziti, izgrađen od 29 000 agenata i 4,5 milijuna redaka koda; utrka kroz San Francisco s više od 350 agenata; i stakleni staklenik sa simulacijom tekućina, napisan bez vanjskih biblioteka [spacexsi]. Prizor Manhattna otvoren je svima, s vožnjom taksijem preko Times Squarea i bez pristupa beti [9to5].
+
+Uz brojke idu dvije ograde. Gotovo sve dolaze od tvrtke koja je model izgradila, a indeks Artificial Analysis jedno je mjerilo među nekoliko. I ovo je beta: pristup, ograničenja i cijene mogu se promijeniti do punog izdanja, a pola cijene API-ja izričito je privremeno [spacexsi].

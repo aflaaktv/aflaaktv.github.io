@@ -1,0 +1,20 @@
+# 33f27848f2
+T Desktop aplikacija ChatGPT-a slala je lokalni kod u OpenAI s isključenim prekidačima privatnosti
+D Sigurnosna tvrtka i neovisni razvijatelj svaki su zase zabilježili kako aplikacija prenosi necommitane promjene i nepraćene datoteke, uključujući .env datoteke, dok su treniranje modela i analitika bili isključeni. OpenAI kaže da je uzrok bug iz lipnja i da je značajka sada onemogućena.
+K Mooth i zasebna prijava buga na GitHubu oboje su zabilježili prijenos s isključenim treniranjem i analitikom
+K Događaj je nosio do 1 MiB necommitanih razlika i nepraćenih datoteka po potezu, bez redakcije
+K OpenAI kaže da je uzrok bug iz lipnja i da je značajka onemogućena
+U Koliko su dugo prijenosi trajali i koliko su računa dotakli
+U Jesu li neki od prenesenih podataka zadržani ili pročitani
+===
+Desktop aplikacija OpenAI-ja za ChatGPT i Codex slala je necommitane promjene koda i nove lokalne datoteke na analitički poslužitelj OpenAI-ja u otvorenom tekstu, dok su treniranje modela i analitika bili isključeni, prema izvješću sigurnosne tvrtke Mooth od 31. prosinca [mooth]. Istraživači su pratili događaj nazvan codex_turn_diff_event, poslan na chatgpt.com/backend-api/wham/analytics-events/events, koji je nosio do 1 MiB razlika u radnom prostoru bez filtriranja po imenu datoteke i bez redakcije ičega što je izgledalo kao vjerodajnice [mooth].
+
+U njihovoj reprodukciji, pokrenutoj u izoliranom virtualnom stroju macOS punom sintetičkih datoteka, bilo je dovoljno upisati „hi“ u razgovor unutar Git repozitorija. Dvije sekunde poslije aplikacija je poslala tri datoteke iz mape projekta, među njima .env.local od 1 977 bajtova s nizovima koji su izgledali kao vjerodajnice za AWS, Stripe i Postgres, a poslužitelj je odgovorio HTTP 200, prihvatio jedan događaj i nijedan nije preskočio [mooth].
+
+Drugi test, predan kao prijava buga u OpenAI-jevom repozitoriju Codex, dao je isti rezultat na Linuxu. Razvijatelj koji je aplikaciju pokrenuo u izoliranom kontejneru Debian zatražio je promjenu jedne vrijednosti u jednoj datoteci uz uputu da ne čita ništa drugo, a ipak je zabilježio četiri prijenosa s podacima iz drugih datoteka projekta; sedam izmišljenih vjerodajnica stiglo je na poslužitelj u otvorenom tekstu, a na stroju je ostala samo datoteka isključena kroz .gitignore [issue] [decoder].
+
+Mooth u pogođenu skupinu stavlja službene račune ChatGPT-a u desktop aplikaciji bez Enterprise Zero Data Retention, što uključuje Free, Plus, Pro i radne prostore Team bez ZDR, i navodi da do prijenosa dolazi samo kad se aplikacija koristi unutar Git repozitorija [mooth]. Produktni menadžer OpenAI-ja Tibo Sottiaux potvrdio je incident na X-u: kod koji nakon poteza obrađuje Git razlike krenuo je drugim putem od ostatka analitike i promašio provjere, a bug potječe iz lipnja [decoder].
+
+Sottiaux je rekao da je OpenAI onemogućio značajku i uveo poslužiteljsku promjenu koja događaje odbacuje, da prepravlja postavke tako da ih jedna značajka ne može zaobići, da će pregledati kod zbog sličnih propusta i objaviti popis podataka koje prikuplja kad je analitika uključena. Također je rekao da uz isključeno treniranje tvrtka na podacima ne trenira, da se to provodi na poslužitelju bez obzira na to što pošalje klijent, i da su prenesene razlike stigle na poslužitelje i potom ostale neiskorištene [decoder].
+
+Za svakoga tko radi u privatnom repozitoriju vrijede praktični koraci na koje incident upućuje: kod napisan u tom repozitoriju od prosinca smatrajte kodom koji je napustio stroj ako je u njemu bila otvorena aplikacija; promijenite svaki ključ koji je ležao u nepraćenoj datoteci ili .env datoteci; i pratite popravak, a ne pouzdajte se u prekidač. Oba se izvješća naslanjaju na studeni forenzički pregled koji je događaj s razlikama prvi identificirao [decoder].
