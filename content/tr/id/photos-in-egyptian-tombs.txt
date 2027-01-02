@@ -1,0 +1,50 @@
+# 3870a1f837
+T Bolehkah memotret di makam dan museum Mesir?
+D Boleh, untuk keperluan pribadi, dengan ponsel atau kamera, dan tanpa blitz di dalam ruangan. Fotografi komersial dan peralatan berat perlu izin.
+S Fotografi pribadi diizinkan di dalam setiap museum dan situs arkeologi yang dikelola kementerian, dengan ponsel dan kamera biasa atau digital, tanpa blitz di dalam ruangan [s1].
+S Di tempat umum tidak diperlukan izin sebelumnya untuk fotografi pribadi, baik Anda orang Mesir, wisatawan, maupun penduduk [s1][s2].
+S Payung lampu profesional, pencahayaan industri, dan peralatan yang menghalangi jalan perlu izin [s1][s2].
+S Memotret anak-anak tidak diizinkan, dan memotret warga negara memerlukan persetujuan tertulis mereka [s1][s2].
+S Halaman pemesanan resmi Lembah Para Raja dan dataran Giza tidak menjual tiket kamera saat ini [s3][s4].
+K keputusan kabinet yang menetapkan aturan fotografi pribadi keluar pada Juli 2022 dan dilaporkan dari rapat kabinet [s1].
+K fotografi di dalam situs dan museum bersandar pada keputusan dewan Supreme Council of Antiquities pada Agustus 2019 [s1].
+K pada Agustus 2021 dewan itu menyetujui kendali baru untuk fotografi komersial, periklanan, dan sinematik, serta paket fotografi [s1].
+K daftar tanya jawab kementerian pariwisata menyebut kamera profesional perlu izin dari loket tiket dengan biaya 50 pound Mesir [s6].
+U keputusan-keputusan itu tidak menyebut apakah tiket kamera dijual di makam tertentu, dan halaman pemesanan resmi tidak memuat baris semacam itu [s3][s4]; jawaban di loket adalah yang final.
+U tidak ada daftar resmi yang diterbitkan tentang makam yang fotografi sama sekali dilarang saat ini.
+===
+## Di dalam situs dan museum
+Keputusan Agustus 2019 mengizinkan fotografi dan video pribadi serta kenangan, dengan ponsel dan kamera biasa atau digital, di dalam semua museum dan situs arkeologi, asalkan tidak memakai blitz di dalam ruangan [s1].
+
+Itulah dasar dari apa yang dilihat pengunjung hari ini: memotret dengan ponsel di makam atau aula museum, tanpa blitz, tanpa peralatan. Apa pun di luar itu pindah ke jalur lain: pada Agustus 2021 dewan menetapkan kendali bagi fotografi komersial, periklanan, dan sinematik, dengan paket dan izin yang diminta melalui situs kementerian [s1].
+
+## Di tempat umum dan di jalan
+Keputusan kabinet Juli 2022 lebih luas daripada urusan barang antik: fotografi pribadi di tempat umum diizinkan bagi orang Mesir, wisatawan, dan penduduk asing, dengan segala jenis kamera tradisional dan digital serta kamera video, tanpa izin sebelumnya [s1].
+
+Pengecualiannya tertulis: peralatan yang perlu izin berarti payung lampu profesional, pencahayaan industri di luar ruangan, dan perlengkapan yang menempati jalan umum [s1][s2]. Memotret atau menerbitkan adegan yang merugikan keamanan atau citra negara dilarang [s1][s2]. Memotret anak-anak dilarang, dan warga negara hanya boleh difoto dengan persetujuan tertulis mereka [s1][s2].
+
+## Kamera profesional: 50 pound di loket
+Keputusan kabinet berbicara tentang "fotografi pribadi"; daftar tanya jawab kementerian pariwisata berbicara tentang "kamera profesional": pemegangnya harus meminta izin khusus di loket tiket sebelum tur, izin itu berbiaya 50 pound Mesir, dan izin khusus dikeluarkan Departemen Hubungan Budaya di Supreme Council of Antiquities, Minggu sampai Kamis, 9:00 sampai 15:00 [s6].
+
+Jadi aturan praktisnya: ponsel atau kamera kecil untuk keperluan pribadi, tanpa blitz, tanpa izin. Kamera profesional atau perlengkapan yang perlu dipasang: izin dari loket. Angka itu berasal dari kementerian, bukan dari teks hukum.
+
+## Apa yang dijual halaman pemesanan resmi hari ini
+Pada dua halaman pemesanan resmi, dibaca pada 1 Januari 2027: Lembah Para Raja hanya mencantumkan tiket masuk dan tambahan makam (Ay, Tutankhamun, Ramesses V dan VI, Seti I), dan kebijakan masuk gratisnya menyebut "Fotografi dengan ponsel gratis" [s3]. Dataran Giza mencantumkan tiket dataran serta tambahan piramida dan makam, dengan kalimat yang sama tentang ponsel [s4]. Keduanya tidak punya baris tiket kamera.
+
+Di Grand Egyptian Museum, dua jenis tiket yang dijual hari ini adalah tiket masuk dan tur berpemandu [s5]. Aturan situs itu menyebut fotografi dan videografi pribadi, termasuk kamera dan perangkat seluler, diizinkan kecuali di area tertentu di dalam Galeri Tutankhamun, bahwa blitz, tripod, tongkat selfie, drone, dan siaran langsung tidak diizinkan, dan bahwa penggunaan komersial perlu izin tertulis sebelumnya [s5].
+
+## Tabel: diizinkan, dilarang, dengan izin
+
+| Kasus | Aturan | Sumber |
+|---|---|---|
+| Fotografi ponsel di situs atau museum | Diizinkan untuk keperluan pribadi | [s1][s3][s4] |
+| Kamera biasa atau digital | Diizinkan untuk keperluan pribadi di dalam situs dan museum | [s1] |
+| Blitz di dalam ruangan | Dilarang | [s1][s5] |
+| Tripod, tongkat selfie, drone, siaran langsung | Dilarang di Grand Egyptian Museum | [s5] |
+| Payung fotografi, pencahayaan industri, perlengkapan penghalang jalan | Dengan izin sebelumnya | [s1][s2] |
+| Memotret anak-anak | Dilarang | [s1][s2] |
+| Memotret warga negara | Dengan persetujuan tertulis mereka | [s1][s2] |
+| Kamera profesional di situs | Izin dari loket, 50 pound menurut kementerian | [s6] |
+| Fotografi komersial | Dengan izin kementerian | [s1][s5] |
+
+Untuk rincian praktis di dua tempat paling banyak dikunjungi, baca [[articles/valley-of-the-kings|panduan Lembah Para Raja kami]] dan [[articles/grand-egyptian-museum|panduan Grand Egyptian Museum kami]].
