@@ -15,6 +15,8 @@ const LIST = {
     writing: 'who-invented-writing cuneiform-first-writing who-invented-the-alphabet rosetta-stone-deciphered undeciphered-ancient-scripts',
     phoenicia: 'phoenician-sailors phoenician-purple-dye ancient-tyre carthage-rise-and-fall hannibal-crossing-alps',
     maya: 'maya-civilization maya-writing-deciphered maya-calendar-explained chichen-itza-el-castillo why-maya-cities-were-abandoned',
+    aztec: 'aztec-empire-explained aztec-calendar-stone tenochtitlan-lake-city chinampas-floating-gardens fall-of-tenochtitlan-1521',
+    inca: 'inca-empire-explained inca-road-system inca-stonework-without-mortar machu-picchu-built-why quipu-inca-knot-records',
     vikings: 'vikings-explained viking-ships-how-built viking-runestones vikings-in-north-america norman-conquest-1066',
     stones: 'gobekli-tepe newgrange-passage-tomb stonehenge-how-it-was-built stonehenge-purpose unfinished-obelisk easter-island-moai-moved',
     india: 'indus-valley-civilization mohenjo-daro-ancient-city indus-script-undeciphered ashoka-pillars ajanta-caves',

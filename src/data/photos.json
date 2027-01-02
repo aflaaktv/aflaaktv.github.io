@@ -3416,5 +3416,155 @@
    "A volunteer wearing sleep-monitoring sensors and a portable recorder.",
    "متطوع يرتدي حساسات مراقبة النوم وجهاز تسجيل محمول."
   ]
+ },
+ "aztecempire": {
+  "w": 1920,
+  "h": 1281,
+  "x": 50,
+  "y": 50,
+  "c": "#828077",
+  "by": "Luisalvaz",
+  "lic": "CC0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Catedral_y_Templo_mayor_desde_el_Museo_del_Templo_mayor_01.jpg",
+  "cap": [
+   "Ruins of the Templo Mayor beside Mexico City Cathedral, built over the Mexica sacred precinct",
+   "أطلال المعبد الكبير بجانب كاتدرائية مدينة مكسيكو المبنية فوق الحرم المقدس للمكسيكا"
+  ]
+ },
+ "tenochtitlan": {
+  "w": 1920,
+  "h": 960,
+  "x": 50,
+  "y": 50,
+  "c": "#5e5846",
+  "by": "Thomas Kole",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Tlatelolco_tenochtitlan_hd.jpg",
+  "cap": [
+   "Digital reconstruction of Tenochtitlan-Tlatelolco on Lake Texcoco by Thomas Kole",
+   "إعادة بناء رقمية لمدينة تينوتشتيتلان-تلاتيلولكو على بحيرة تيشكوكو، من عمل توماس كوله"
+  ]
+ },
+ "azteccalendarstone": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 50,
+  "c": "#8e7f6b",
+  "by": "Gary Todd",
+  "lic": "CC0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Aztec_Sun_Stone_or_Calendar_Stone.jpg",
+  "cap": [
+   "The Mexica Sun Stone, often called the Aztec Calendar Stone, in the National Museum of Anthropology",
+   "حجر الشمس المكسيكي، المسمى غالبًا حجر تقويم الأزتيك، في المتحف الوطني للأنثروبولوجيا"
+  ]
+ },
+ "chinampas": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 50,
+  "c": "#7d807e",
+  "by": "Emmanuel Eslava",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Paisaje_del_canal_y_chinampas_en_Xochimilco.JPG",
+  "cap": [
+   "A canal and chinampa fields in Xochimilco, Mexico City",
+   "قناة وحقول تشينامبا في شوشيميلكو بمدينة مكسيكو"
+  ]
+ },
+ "falltenochtitlan": {
+  "w": 1920,
+  "h": 1217,
+  "x": 50,
+  "y": 50,
+  "c": "#9d927a",
+  "by": "Hernán Cortés",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Map_of_Tenochtitlan_and_Gulf_of_Mexico,_1524.jpg",
+  "cap": [
+   "The 1524 European printed map of Tenochtitlan and the Gulf of Mexico",
+   "الخريطة الأوروبية المطبوعة عام 1524 لمدينة تينوتشتيتلان وخليج المكسيك"
+  ]
+ },
+ "incaempire": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 50,
+  "c": "#83807a",
+  "by": "Laslovarga",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Sacsayhuaman_Fortress,_Cusco,_Peru_-_Laslovarga_(38).jpg",
+  "cap": [
+   "Inca stone walls at Sacsayhuaman overlooking Cusco under storm clouds",
+   "جدران حجرية إنكية في ساكسايهوامان تطل على كوسكو تحت غيوم عاصفة"
+  ]
+ },
+ "machupicchu": {
+  "w": 1920,
+  "h": 1874,
+  "x": 50,
+  "y": 50,
+  "c": "#755f3b",
+  "by": "Martin St-Amant (S23678)",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg",
+  "cap": [
+   "Machu Picchu stone terraces and buildings below Huayna Picchu",
+   "مدرجات ماتشو بيتشو الحجرية ومبانيها أسفل واينا بيتشو"
+  ]
+ },
+ "incaroad": {
+  "w": 1920,
+  "h": 1272,
+  "x": 50,
+  "y": 50,
+  "c": "#7d806e",
+  "by": "Aga Khan (IT)",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Inka_suspension_bridge_Qeswachaka_DSC_2730.jpg",
+  "cap": [
+   "The Qeswachaka grass suspension bridge over the Apurimac gorge",
+   "جسر كيسواتشاكا المعلق المصنوع من العشب فوق وادي أبوريماك"
+  ]
+ },
+ "incastonework": {
+  "w": 1920,
+  "h": 1441,
+  "x": 50,
+  "y": 50,
+  "c": "#9e8777",
+  "by": "Unukorno",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Cusco_Piedra_de_los_doce_angulos.jpg",
+  "cap": [
+   "The twelve-angled stone in an Inca wall in Cusco",
+   "الحجر ذو الزوايا الاثنتي عشرة في جدار إنكي في كوسكو"
+  ]
+ },
+ "quipu": {
+  "w": 1920,
+  "h": 1358,
+  "x": 50,
+  "y": 50,
+  "c": "#61534a",
+  "by": "Daderot",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Fragmentary_quipu_(khipu),_a_main_cord_with_top,_subsidiary,_&_tertiary_cords,_Inca,_Peru,_Late_Horizon,_1476-1534_AD,_cotton,_plant_&_camelid_fiber,_indigo_&_red_dye_-_Dallas_Museum_of_Art_-_DSC04704.jpg",
+  "cap": [
+   "A fragmentary Inca quipu with knotted pendant cords",
+   "كيبو إنكي جزئي بحبال متدلية معقودة"
+  ]
  }
 }
