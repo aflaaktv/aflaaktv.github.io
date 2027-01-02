@@ -1,0 +1,20 @@
+# 389a08a122
+T Nasa beta na ang Grok 5: sino ang makakasubok, magkano ito at ano ang iskor
+D Binuksan ng SpaceX Super Intelligence ang Grok 5 sa beta noong 31 Disyembre para sa mga Ultra subscriber at inimbita na tester, sa $2 kada milyong input token at $6 kada milyong output token, kalahating presyo habang beta. Inilalagay ng sariling table ng kumpanya ang modelo sa 60 sa Artificial Analysis index, mas mababa sa Claude Opus 5.6.
+K Binuksan ang Grok 5 sa beta noong 31 Disyembre 2026 para sa mga Ultra subscriber at inimbita na tester
+K $2 kada milyong input token at $6 kada milyong output token ang presyo ng beta API, kalahating presyo habang beta
+K Iniiskor ito ng sariling table ng SpaceX sa 60 sa Artificial Analysis Intelligence Index, mas mababa sa Claude Opus 5.6 na 65
+U Kung mananatili ba sa malayang pagsubok ang pangunguna sa engineering tests ng SpaceX at Tesla
+U Kailan darating ang buong release, at magkano ito
+===
+Inilabas ng SpaceX Super Intelligence, ang AI arm ng SpaceX, ang Grok 5 sa beta noong 31 Disyembre, at tinawag itong frontier model para sa coding, engineering at knowledge work, mula sa disenyo ng chip at flight software hanggang sa simulation ng sasakyan [spacexsi]. Bukas ang beta sa mga Ultra subscriber at sa mga tester na mag-aplay sa beta page [9to5].
+
+Sa panahon ng beta, ang API ay $2 kada milyong input token at $6 kada milyong output token, may 50% diskwento at mas mataas na limitasyon sa paggamit para sa sinumang handang magpadala ng feedback [spacexsi] [9to5]. Ang Ultra ay $200 kada buwan sa web; ang parehong subscription na binili sa App Store ay nakalista sa $259.99 [9to5].
+
+Inilalagay ng sariling table ng SpaceX ang Grok 5 sa 60 sa Intelligence Index v5.1.1 ng Artificial Analysis, laban sa 65 ng Claude Opus 5.6, 61 ng GPT-6.3 Astra at 59 ng Gemini 4 Neon, at mula 34 ng Grok 4.7 [spacexsi]. Inililista mismo ng Artificial Analysis ang Claude Opus 5.6 bilang pinakamataas, sinusundan ng Claude Fable 5.2 at GPT-6.3 Astra, kaya malapit sa unahan ng larangan ang bagong modelo sa halip na nauuna rito [aa]. Ang pinagsasabi ng SpaceX na pangunguna ay sa sarili nitong engineering tests: 85.3% sa TeslaBench, 85.0% sa SWE-Marathon at 83.44 sa 150 sa FrontierRSI, isang benchmark para sa AI na nagpapabuti ng AI [spacexsi].
+
+Sa Grok Bot, ang iPhone app na gumagana rin sa Mac kasama ang Mail, Messages at Notes, sinabi ng SpaceX na dumarating ang unang sagot nang mga 60% na mas mabilis at ang isang buong palitan ay 25% hanggang 40% na mas mabilis [9to5]. Puwede ring gamitin ng mga beta tester ang Grok 5 sa Grok Build, ang coding tool na dating tinatawag na Cursor, na makakapagpatakbo ng Xcode sa isang virtual na Mac para bumuo at mag-test ng iPhone apps [9to5].
+
+Ang mga demo sa paglulunsad ay mga laro at 3D scene na ginawa sa isang session: isang nalalarong Manhattan na may mahigit 45,000 gusali mula sa mga larawan, lidar at city data, may trapikong sumusunod sa mga signal at subway na masasakyan, na nagawa mula sa 29,000 agent at 4.5 milyong linya ng code; isang racing game sa San Francisco na may mahigit 350 agent; at isang glass conservatory na may fluid simulation, na isinulat nang walang panlabas na library [spacexsi]. Bukas ang Manhattan scene sa kahit sino, may taxi ride sa Times Square at hindi kailangan ng beta access [9to5].
+
+May dalawang paalala na kasama ng mga numerong ito. Halos lahat ng ito ay galing sa kumpanyang gumawa ng modelo, at ang index ng Artificial Analysis ay isang sukatan lamang sa ilan. At beta ito: puwedeng magbago ang access, limitasyon at presyo bago ang buong release, at ang kalahating-presyong API ay tahasang pansamantala [spacexsi].
