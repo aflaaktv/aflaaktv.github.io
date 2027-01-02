@@ -1,0 +1,45 @@
+# 98213a2056
+T Tentara Terakota: pasukan yang dikubur untuk kaisar pertama Tiongkok
+D Prajurit, kuda, dan senjata perunggu dari tanah liat seukuran aslinya dikubur di timur makam Qin Shi Huang untuk menjaganya setelah mati. Sekitar 8.000 prajurit diperkirakan berada di tiga lubang, tetapi baru sebagian yang digali dan kamar kaisar sendiri masih tertutup.
+S **Pasti:** makam itu dimulai pada 246 SM, terletak 35 kilometer timur laut Xi'an, dan meliputi 56,25 kilometer persegi [s1].
+S **Pasti:** sekitar 2.000 prajurit telah diangkat dalam studi UCL, dari perkiraan total hingga 8.000 [s2].
+S **Kemungkinan besar:** patung-patung itu dibuat di bengkel terorganisasi, lalu diindividualkan lewat wajah, gaya rambut, dan cat.
+S **Diperdebatkan:** apa yang ada di dalam makam pusat yang belum digali, termasuk sungai air raksa yang diuraikan Sima Qian [s1].
+K makam itu dimulai pada 246 SM, 35 kilometer timur laut Xi'an [s1].
+K sekitar 2.000 prajurit diangkat dari perkiraan 8.000 [s2].
+K lebih dari 40.000 mata panah perunggu diangkat bersama para prajurit [s2].
+U apa yang ada di dalam kamar makam pusat yang belum digali.
+===
+Tentara Terakota adalah penjaga yang dikubur untuk Qin Shi Huang, penguasa yang menyatukan Tiongkok pada 221 SM dan meninggal pada 210 SM [s1][s3]. Prajurit tanah liat seukuran aslinya, kuda, kereta, dan senjata perunggu sungguhan ditempatkan di lubang-lubang di timur makamnya, siap, menurut keyakinan istana, melindungi dan melayaninya di alam baka. Barisan yang terkenal itu hanya bagian yang sudah diangkat dari sebuah kota pemakaman yang lebih besar.
+
+## Di mana letaknya, dan seberapa besar kompleksnya?
+
+UNESCO menempatkan makam itu di kaki utara Gunung Lishan, 35 kilometer timur laut Xi'an di Provinsi Shaanxi [s1]. Pekerjaan dimulai pada 246 SM, ketika calon kaisar masih raja Qin, dan gundukan kubur yang bertahan masih menjulang 51,3 meter [s1]. Hampir 200 lubang pendamping, makam, dan sisa arsitektur berjumlah lebih dari 600 situs di dalam kawasan properti seluas 56,25 kilometer persegi [s1]. Jadi lubang prajurit adalah satu bagian, bagian paling terkenal, dari ibu kota bawah tanah terencana yang meniru ibu kota Qin, Xianyang [s1].
+
+## Berapa banyak prajuritnya?
+
+Jawaban yang jujur memisahkan perkiraan dari penggalian. Sebuah studi University College London bersama museum situs melaporkan sekitar 2.000 prajurit yang dibuat satu per satu telah diangkat dari tiga lubang, meski jumlahnya bisa mencapai 8.000 [s2]. Studi yang sama menghitung lebih dari 40.000 mata panah perunggu di antara senjata yang diangkat, selain pemicu busur silang, pedang, tombak, dan halberd [s2]. Jadi ketika sebuah judul menyebut 8.000 prajurit, itu berarti perkiraan arkeologis untuk seluruh pasukan, bukan 8.000 patung yang berdiri terpulihkan di aula hari ini.
+
+| Klaim | Bukti | Bacaan |
+| --- | --- | --- |
+| 8.000 prajurit | Perkiraan untuk tiga lubang [s2] | Total yang masuk akal, bukan hitungan patung terpulihkan |
+| 2.000 prajurit | Diangkat saat studi UCL ditulis [s2] | Hanya bagian yang sudah digali |
+| 40.000 mata panah | Senjata perunggu yang diangkat [s2] | Senjata asli, bukan tiruan tanah liat |
+| 56,25 km² | Kawasan properti UNESCO [s1] | Seluruh lanskap makam, bukan satu lubang |
+
+## Bagaimana dibuatnya?
+
+Patung-patung itu menggabungkan standardisasi dengan rincian individual. Tubuh, baju zirah, dan senjata dibuat dalam tipe yang dapat diulang, sehingga ribuan dapat dihasilkan dalam waktu kurang dari empat dekade antara 246 dan 210 SM [s2]. Wajah, gaya rambut, kumis, dan permukaan bercat lalu membuat hasilnya berbeda-beda, sehingga tak ada dua prajurit yang tampak persis sama. UNESCO menyebut prajurit dan kuda itu karya besar dalam sejarah patung Tiongkok sebelum Dinasti Han, dan menekankan rinciannya mulai dari seragam dan senjata sampai tali kekang kuda [s1]. Rincian itu juga bukti: ia menyimpan organisasi militer, pakaian, dan teknik kerajinan Qin dalam tiga dimensi.
+
+## Mengapa dikubur, dan mengapa makamnya masih tertutup?
+
+Pasukan itu menghadap keluar dari makam, menjaga kaisar yang telah memaksakan satu sistem tulisan, uang, ukuran, dan timbangan di seluruh wilayah yang disatukan [s1]. Sejarawan Sima Qian, yang menulis sekitar satu abad kemudian, menggambarkan para pekerja membangun kota bawah tanah di dalam gundukan raksasa sampai kaisar meninggal pada 210 SM [s1]. Kamar pusatnya sendiri belum digali. Para arkeolog membiarkannya tertutup karena membukanya tanpa sarana untuk melestarikan cat, tekstil, kayu, dan bahan rapuh lain dapat memusnahkan dalam beberapa hari apa yang dilindungi pemakaman lebih dari dua ribu tahun. Air raksa yang dilaporkan di tanah sekitar gundukan cocok dengan catatan kuno tentang sungai air raksa, tetapi kecocokan bukan peta kamar itu.
+
+## Apa yang pasti, kemungkinan besar, dan diperdebatkan?
+
+- **Pasti:** kompleksnya dimulai pada 246 SM; kaisar meninggal pada 210 SM; ribuan patung seukuran asli dan senjata perunggu sungguhan dikubur di lubang-lubang [s1][s2].
+- **Kemungkinan besar:** bengkel terorganisasi membuat bagian standar, dan penyelesaian dengan tangan serta cat mengindividualkan tiap patung.
+- **Diperdebatkan:** jumlah total persis yang masih di bawah tanah, keadaan kamar pusat, dan seberapa harfiah uraian Sima Qian harus dibaca.
+- **Belum diketahui:** apakah makamnya akan dibuka dalam masa hidup kita; untuk sekarang pelestarian berbicara sebaliknya.
+
+Kaisar yang sama yang memerintahkan penjaga ini juga menyambungkan tembok-tembok perbatasan, pokok bahasan [[articles/great-wall-of-china-built|bagaimana Tembok Besar dibangun]]. Untuk apa yang menyusul pada masa Han, baca [[articles/silk-road-origins|asal-usul Jalur Sutra]] dan [[articles/ancient-chinese-inventions|penemuan Tiongkok kuno]].
