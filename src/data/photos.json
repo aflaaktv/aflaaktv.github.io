@@ -4136,5 +4136,95 @@
    "Flood water across Saudi Arabia from space, 24 January 2005",
    "مياه الفيضان في السعودية من الفضاء، 24 يناير 2005"
   ]
+ },
+ "sohagmuseum": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 50,
+  "c": "#7b6b52",
+  "by": "Roland Unger",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:SohagNatlMuseumEntrance.jpg",
+  "cap": [
+   "The entrance of the Sohag National Museum in Sohag, Upper Egypt",
+   "مدخل متحف سوهاج القومي في سوهاج بصعيد مصر"
+  ]
+ },
+ "elmoezstreet": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 50,
+  "c": "#6b5a3e",
+  "by": "Omar Attallah",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:El-Moez_Street-Old_Cairo-Egypt.jpg",
+  "cap": [
+   "El-Moez Street in Old Cairo, the walk this article prices",
+   "شارع المعز في القاهرة القديمة، وهو المشي الذي يسعّر هذا المقال"
+  ]
+ },
+ "benihassan": {
+  "w": 1280,
+  "h": 960,
+  "x": 50,
+  "y": 50,
+  "c": "#8a7355",
+  "by": "Olaf Tausch",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Beni_Hassan_01.jpg",
+  "cap": [
+   "The rock-cut tombs of Beni Hassan in Middle Egypt, cut into the east bank cliffs",
+   "مقابر بني حسن المنحوتة في صخور الضفة الشرقية بمصر الوسطى"
+  ]
+ },
+ "luxornile": {
+  "w": 1280,
+  "h": 785,
+  "x": 50,
+  "y": 50,
+  "c": "#8a7a5e",
+  "by": "Marc Ryckaert",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Luxor_Nile_R01.jpg",
+  "cap": [
+   "The Nile at Luxor with feluccas and the west bank hills beyond",
+   "النيل في الأقصر مع الفلوكات وتلال الضفة الغربية خلفه"
+  ]
+ },
+ "royaljewellerymuseum": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 50,
+  "c": "#909799",
+  "by": "Mohamed abdelzaher",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Royal_Jewelry_Museum_Alexandria.jpg",
+  "cap": [
+   "The facade of the Royal Jewellery Museum in Alexandria, seen from the garden",
+   "واجهة متحف المجوهرات الملكية في الإسكندرية من جهة الحديقة"
+  ]
+ },
+ "baronempain": {
+  "w": 1280,
+  "h": 889,
+  "x": 50,
+  "y": 50,
+  "c": "#8a6a4a",
+  "by": "Senni555",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Baron_Empain_Palace_in_Heliopolis.jpg",
+  "cap": [
+   "The Baron Empain Palace in Heliopolis, Cairo, with its carved stone facade and towers",
+   "قصر البارون إمبان في مصر الجديدة بالقاهرة، بواجهته الحجرية المنقوشة وأبراجه"
+  ]
  }
 }
