@@ -1,0 +1,20 @@
+# 33f27848f2
+T Apl desktop ChatGPT menghantar kod setempat kepada OpenAI walaupun suis privasi dimatikan
+D Sebuah firma keselamatan dan seorang pembangun bebas masing-masing merekodkan apl itu memuat naik perubahan yang belum di-commit dan fail yang belum dijejaki, termasuk fail .env, sedangkan latihan model dan analitis dimatikan. OpenAI berkata pepijat dari Jun menyebabkan perkara itu dan ciri tersebut kini dilumpuhkan.
+K Mooth dan satu laporan pepijat berasingan di GitHub kedua-duanya merekodkan muat naik itu dengan latihan dan analitis dimatikan
+K peristiwa itu membawa sehingga 1 MiB diff belum di-commit dan fail belum dijejaki setiap giliran, tanpa sebarang penyamaran
+K OpenAI berkata pepijat dari Jun menyebabkan perkara itu dan ciri tersebut dilumpuhkan
+U berapa lama muat naik itu berterusan dan berapa banyak akaun terjejas
+U sama ada mana-mana data yang dimuat naik itu disimpan atau dibaca
+===
+Apl desktop OpenAI untuk ChatGPT dan Codex menghantar perubahan kod yang belum di-commit dan fail setempat baharu ke pelayan analitis OpenAI dalam teks biasa sedangkan latihan model dan analitis kedua-duanya dimatikan, menurut laporan firma keselamatan Mooth pada 31 Disember [mooth]. Para penyelidik menjejaki peristiwa bernama codex_turn_diff_event, yang dihantar ke chatgpt.com/backend-api/wham/analytics-events/events, membawa sehingga 1 MiB diff ruang kerja tanpa penapisan mengikut nama fail dan tanpa penyamaran apa-apa yang kelihatan seperti kelayakan [mooth].
+
+Dalam penghasilan semula mereka, yang dijalankan di dalam mesin maya macOS terasing yang dipenuhi fail sintetik, menaip "hi" dalam satu sembang di dalam repositori Git sudah memadai. Dua saat kemudian apl itu menghantar tiga fail dari folder projek, antaranya fail .env.local bersaiz 1,977 bait yang memegang rentetan kelihatan seperti kelayakan AWS, Stripe dan Postgres, dan pelayan menjawab HTTP 200 dengan satu peristiwa diterima dan tiada yang dilangkau [mooth].
+
+Satu ujian kedua, yang difailkan sebagai laporan pepijat pada repositori Codex OpenAI, mencapai keputusan sama di Linux. Seorang pembangun yang menjalankan apl itu dalam kontena Debian terasing meminta satu nilai dalam satu fail diubah, dengan arahan supaya tidak membaca apa-apa lagi, namun masih merekodkan empat muat naik yang membawa data daripada fail projek lain; tujuh kelayakan rekaan sampai ke pelayan dalam teks biasa, dan hanya satu fail yang dikecualikan oleh .gitignore kekal di mesin itu [issue] [decoder].
+
+Mooth meletakkan kumpulan terjejas sebagai akaun ChatGPT rasmi pada apl desktop tanpa Enterprise Zero Data Retention, yang merangkumi Free, Plus, Pro dan ruang kerja Team yang tidak mengaktifkan ZDR, dan berkata muat naik hanya berlaku apabila apl digunakan di dalam repositori Git [mooth]. Pengurus produk OpenAI, Tibo Sottiaux, mengesahkan insiden itu di X, mengatakan kod yang mengendalikan diff Git selepas satu giliran mengambil laluan berbeza daripada seluruh analitis dan terlepas semakan, dan pepijat itu bermula pada Jun [decoder].
+
+Sottiaux berkata OpenAI telah melumpuhkan ciri itu dan menggunakan perubahan di pihak pelayan untuk membuang peristiwa tersebut, sedang menstruktur semula cara tetapan berfungsi supaya satu ciri tidak boleh memintasnya, akan mengaudit kod itu untuk keterlanjuran serupa dan akan menerbitkan senarai data yang dikumpulnya apabila analitis dihidupkan. Dia juga berkata apabila latihan dimatikan syarikat itu tidak melatih menggunakan data tersebut, bahawa perkara ini dikuatkuasakan di pelayan apa pun yang dihantar oleh klien, dan bahawa diff yang dimuat naik itu sampai ke pelayan dan kemudian tidak digunakan [decoder].
+
+Bagi sesiapa yang bekerja dalam repositori peribadi, langkah praktikalnya ialah apa yang dicadangkan insiden ini: anggap kod yang ditulis dalam repositori itu sejak Disember sudah meninggalkan mesin jika apl pernah dibuka di dalamnya, tukar mana-mana kunci yang terletak dalam fail yang belum dijejaki atau fail .env, dan ikuti pembaikan itu dan bukan bergantung pada suis. Kedua-dua laporan bertunjang pada audit forensik November yang pertama kali mengenal pasti peristiwa diff itu [decoder].
