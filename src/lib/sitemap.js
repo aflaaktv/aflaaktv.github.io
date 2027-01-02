@@ -15,11 +15,12 @@ import { support } from '../data/support.js';
 import { community } from '../community/config.js';
 import { clubs } from '../community/words.js';
 import { economyLangs } from '../data/economy.js';
+import { isIndexed } from '../data/indexed.js';
 import gold from '../data/gold.json';
 const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export async function sitemapEntries() {
   const all = langs.map((l) => l.code), out = [];
-  const add = (path, codes, mod, extra = () => '') => { for (const c of codes) out.push({ lang: c, xml: `<url><loc>${abs(c, path)}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}${extra(c)}</url>` }); };
+  const add = (path, codes, mod, extra = () => '') => { for (const c of codes.filter(isIndexed)) out.push({ lang: c, xml: `<url><loc>${abs(c, path)}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}${extra(c)}</url>` }); };
   add('', all, [news[0].date, articles[0]?.date ?? ''].sort().pop()); add('films/', all, online(videos[0]));  add('map/', all, news[0].date); add('write/', all); add('support/', Object.keys(support)); add('guess/', all);
   add('travel/', all); for (const p of paths) add(`topics/${p.slug}/`, all, [...p.films, ...p.shorts, ...p.news, ...p.articles].map((v) => online(v)).sort().pop());
   for (const t of reading) add(t.to, t.tongues, t.items.map((x) => x.updated ?? x.date).sort().pop());
