@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Como é que os egípcios alinharam as pirâmides com o norte?
+D Pela astronomia, quase de certeza, mas ninguém sabe exatamente com que método. O lado leste da Grande Pirâmide desvia-se apenas cerca de três minutos de arco do norte verdadeiro, e duas explicações rivais, as estrelas e a sombra do equinócio, encaixam ambas nesse erro.
+S **Certo:** o lado leste da Grande Pirâmide está a cerca de três minutos de arco de uma linha norte-sul verdadeira.
+S **Provável:** um método astronómico fixou o meridiano, porque essa precisão é difícil de alcançar só a olho.
+S **Em debate:** Kate Spence propôs duas estrelas, Mizar e Kochab, alinhadas na vertical.
+S **Em debate:** Glen Dash propôs a sombra de uma haste no equinócio de outono, com um erro semelhante na sua experiência.
+K o lado leste da Grande Pirâmide está a cerca de três minutos de arco de uma linha norte-sul verdadeira.
+K um método astronómico fixou o meridiano, porque essa precisão é difícil de alcançar só a olho.
+K Kate Spence propôs duas estrelas, Mizar e Kochab, alinhadas na vertical.
+U que método usaram de facto os construtores; nenhum texto egípcio que o descreva sobrevive nas nossas fontes.
+===
+Pela astronomia, quase de certeza, mas o método exato ainda se discute. O lado leste da Grande Pirâmide aponta a apenas três minutos de arco de uma linha norte-sul verdadeira, um vigésimo de grau, e as outras pirâmides de Gizé não ficam muito pior [s1]. Uma precisão assim torna quase certo um método astronómico para encontrar o meridiano [s1].
+
+## Porque é tão difícil?
+
+Não havia uma estrela brilhante sobre o polo celeste norte para onde apontar. Polaris está hoje a cerca de 43 minutos de arco do polo, e na época das pirâmides ficava a cerca de 25 graus [s1]. O método solar óbvio, bissectar as direções do nascer e do pôr do sol, falha na prática: exige um horizonte perfeitamente plano, que Gizé não tem, o ar curva a imagem do sol perto do horizonte, e a posição do sol muda ao longo do dia [s1].
+
+## O método das duas estrelas
+
+Em 2000 a egiptóloga Kate Spence propôs que os construtores usaram duas estrelas em lados opostos do polo, Mizar e Kochab. A linha que as une passa quase pelo polo, por isso, quando as duas ficavam alinhadas na vertical, um fio de prumo largado nesse momento marcava o norte no chão [s1]. O seu apoio mais forte é um padrão: os pequenos erros das pirâmides de Gizé mudam de forma sistemática com as datas dos reis, exatamente como causaria a lenta deriva do polo, a precessão [s1]. A fraqueza é prática. O fio de prumo teria de ser muito comprido, o observador estar muito longe, e a linha é difícil de ver contra um céu escuro [s1].
+
+## O método da sombra do equinócio
+
+O engenheiro Glen Dash propôs uma alternativa solar: uma haste, ou gnómon, cuja sombra era seguida no equinócio de outono, quando o dia e a noite são quase iguais. Testou a técnica no Connecticut e obteve um erro semelhante ao do alinhamento das pirâmides [s2]. A Grande Pirâmide, a de Quéfren e a Pirâmide Vermelha de Dachur ficaram todas alinhadas com um erro inferior a um quinze avos de grau [s2]. O próprio Dash nota que podem ter sido usados o sol e as estrelas, ou uma combinação [s2].
+
+## O que é certo e o que não é
+
+- **Certo:** o alinhamento é exato até alguns minutos de arco [s1][s2].
+- **Provável:** a astronomia, e não o acaso, fixou a direção [s1].
+- **Desconhecido:** as estrelas, a sombra, ou ambas.
+
+Veja o resultado no local com o nosso [[articles/giza-guide|guia de Gizé]], leia [[articles/who-built-the-pyramids|quem construiu as pirâmides]] e veja [[films/pyramids|como foram construídas]].

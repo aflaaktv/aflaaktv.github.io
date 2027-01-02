@@ -1,0 +1,30 @@
+# 88e3684bb5
+T Quando foi a primeira greve registada da história?
+D No ano 29 de Ramsés III, quando os trabalhadores das tumbas reais de Deir el-Medina largaram as ferramentas porque as suas rações de grão não tinham sido pagas, e marcharam a gritar «Temos fome!». O Papiro da greve de Turim, escrito pelo escriba Amennakht, registou as paralisações dia a dia.
+S **Certo:** o papiro data a paralisação do ano 29 de Ramsés III, cujo reinado o museu dá como 1187-1157 a.C.
+S **Certo:** os trabalhadores fizeram greve por rações de grão por pagar, sentaram-se em templos funerários reais e exigiram queixar-se ao próprio faraó.
+S **Provável:** é a greve mais antiga de que temos registo escrito, o que não é o mesmo que a primeira greve alguma vez ocorrida.
+S **Desconhecido:** como o conflito terminou; o papiro relata pagamentos e novas greves, não um acordo.
+K o papiro data a paralisação do ano 29 de Ramsés III, cujo reinado o museu dá como 1187-1157 a.C.
+K os trabalhadores fizeram greve por rações de grão por pagar, sentaram-se em templos funerários reais e exigiram queixar-se ao próprio faraó.
+U como o conflito terminou; o papiro relata pagamentos e novas greves, não um acordo.
+===
+No ano 29 de Ramsés III, quando os trabalhadores das tumbas reais de Deir el-Medina largaram as ferramentas porque as suas rações de grão não tinham sido pagas, e marcharam a gritar «Temos fome!» [s1]. O Papiro da greve de Turim, escrito por Amennakht, escriba da tumba, registou as paralisações tal como aconteceram [s1].
+
+## Quem eram os grevistas?
+
+Deir el-Medina era uma aldeia construída por volta de 1500 a.C. num pequeno vale à beira do deserto, não longe do [[articles/valley-of-the-kings|Vale dos Reis]] e do Vale das Rainhas, no oeste de Tebas [s1]. Os seus trabalhadores e as suas famílias formavam uma mão de obra especial, supervisionada diretamente pelo vizir, com uma tarefa decisiva: construir e decorar as tumbas reais [s1].
+
+## O que diz o papiro?
+
+Os homens interromperam o trabalho pela primeira vez em novembro e passaram vários dias na necrópole tebana, depois nos templos de Tutmés III e Ramsés II, a reclamar o grão que não tinha sido pago naquele mês; a última greve do papiro é de janeiro do ano seguinte [s1].
+
+O escriba cita-os diretamente: «Ano 29, segundo mês da inundação, dia 10. Hoje a equipa de trabalho passou o posto de controlo a gritar "temos fome!". Vão 18 dias este mês que (os homens) vão e se sentam atrás do templo funerário de Tutmés III» [s1].
+
+As autoridades pagaram o grão devido, mas dias depois os homens voltaram à greve, refugiando-se no templo de Seti I [s1]. Mandados voltar à aldeia, recusaram, dizendo que queriam queixar-se das suas condições ao próprio faraó: «Estamos aqui por causa da fome e da sede. Não estamos habituados a não ter ungüentos, peixe e verduras. Escreve ao faraó, nosso perfeito senhor, toma nota das nossas palavras e escreve ao vizir, nosso superior, porque precisamos das nossas provisões» [s1].
+
+## Porque chamar-lhe a primeira?
+
+Porque é a greve mais antiga descrita num registo escrito que sobrevive, com datas, exigências e as palavras dos próprios trabalhadores. O contraste com a época das pirâmides é nítido: aí o trabalho era um dever para com o Estado, como explicamos em [[articles/who-built-the-pyramids|quem construiu as pirâmides: escravos ou trabalhadores?]]. Aqui, especialistas pagos podiam recusar o trabalho até serem alimentados.
+
+Para as tumbas que estes homens construíram e decoraram, leia [[articles/valley-of-the-kings|o Vale dos Reis]] e [[articles/photos-in-egyptian-tombs|as fotos nas tumbas egípcias]], e veja o nosso filme sobre [[films/king-tut|Tutankhamon]].

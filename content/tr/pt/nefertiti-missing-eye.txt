@@ -1,0 +1,25 @@
+# 6452cd65be
+T Porque é que o busto de Nefertiti tem um olho a menos?
+D Ninguém sabe ao certo. Quando o busto foi encontrado em 1912, a incrustação do olho esquerdo já faltava, e uma busca nos escombros não encontrou rasto dela. O escavador concluiu que o olho nunca tinha sido feito, mas o próprio museu de Berlim diz que hoje essa conclusão é discutida criticamente e que a questão continua aberta.
+S **Certo:** a incrustação do olho esquerdo faltava quando o busto foi encontrado a 6 de dezembro de 1912, e procurar e peneirar os escombros não deu rasto dela.
+S **Certo:** não se detetaram vestígios de aglutinante na órbita esquerda, e o seu fundo é liso, não rebaixado para uma incrustação.
+S **Em debate:** se o olho nunca foi feito porque o busto era um modelo de escultor; o museu chama-lhe uma questão aberta.
+S **Desconhecido:** porque é que o olho esquerdo ficou vazio, se ficou vazio de propósito.
+K a incrustação do olho esquerdo faltava quando o busto foi encontrado a 6 de dezembro de 1912, e procurar e peneirar os escombros não deu rasto dela.
+K não se detetaram vestígios de aglutinante na órbita esquerda, e o seu fundo é liso, não rebaixado para uma incrustação.
+U se o olho nunca foi feito porque o busto era um modelo de escultor; o museu chama-lhe uma questão aberta.
+U porque é que o olho esquerdo ficou vazio, se ficou vazio de propósito.
+===
+Ninguém sabe ao certo. Quando o busto foi encontrado em 1912, a incrustação do olho esquerdo já faltava, e uma busca nos escombros não encontrou rasto dela [s1]. O escavador concluiu que o olho nunca tinha sido feito, mas o próprio museu de Berlim diz que hoje essa conclusão é discutida criticamente e que a questão continua aberta [s1].
+
+## O que encontrou o escavador?
+
+O busto apareceu em Tell el-Amarna a 6 de dezembro de 1912, numa casa que os escavadores registaram como P 47.2, sala 19 [s1]. Ludwig Borchardt, que dirigiu a escavação, descreveu-o nesse dia no seu diário como um busto pintado da rainha, em tamanho natural [s1]. O museu data a peça de cerca de 1351-1334 a.C., na décima oitava dinastia, e dá-lhe 49 cm de altura; o núcleo é calcário sob estuque pintado, com quartzo e cera no olho [s1].
+
+Logo após o achado, Borchardt mandou procurar a incrustação que faltava do olho esquerdo [s1]. Na sua primeira publicação detalhada, em 1923, escreveu que os escombros, mesmo os já retirados, foram procurados e em parte peneirados: apareceram mais alguns fragmentos das orelhas, mas não a incrustação do olho, e concluiu que nunca tinha existido [s1]. A sua prova era a própria órbita: não se detetaram vestígios de aglutinante nela, e o fundo é liso e não está rebaixado para segurar uma incrustação [s1]. O olho direito, em contrapartida, tem íris e pupila de cera de abelha tingida de negro sob cristal de rocha polido [s1].
+
+## Era um modelo de escultor?
+
+Borchardt defendeu que o busto era um modelo de escultor, e o olho ausente foi uma das suas provas: a incrustação nunca precisou de ser feita, dizia, porque apenas repetiria o olho direito [s1]. O museu é prudente aqui. Diz que a definitividade da sua conclusão é hoje discutida criticamente e que saber se o olho ausente prova a teoria do modelo «continua uma questão aberta», sem que as investigações recentes tragam provas conclusivas [s1]. Nota também que os bustos de Nefertiti e Akhenaton parecem quase completamente acabados, ao contrário das cabeças-modelo por pintar encontradas com eles, por isso nenhuma interpretação ganha com clareza [s1].
+
+Para mais rainhas do Egito, leia [[articles/how-did-cleopatra-die|como morreu Cleópatra]] e [[articles/hatshepsut-statues-broken|porque é que as estátuas de Hatchepsut foram destruídas]], escolha um museu com [[articles/which-cairo-museum|que museu do Cairo visitar]] e veja o nosso filme sobre [[films/king-tut|Tutankhamon]].

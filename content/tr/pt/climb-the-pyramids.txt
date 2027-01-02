@@ -1,0 +1,39 @@
+# 06c8989c59
+T Pode-se subir às pirâmides?
+D Não. Subir sem autorização é crime desde a alteração de 2020, punível com pelo menos um mês de prisão e multa até 100.000 libras egípcias, ou com uma das duas. Entrar na Grande Pirâmide é permitido, com um bilhete à parte.
+S Subir está expressamente proibido desde março de 2020; antes não havia proibição escrita [s1].
+S A pena na lei em vigor: prisão de não menos de um mês e multa não superior a 100.000 libras egípcias, ou uma das duas [s3].
+S Os jornais que cobriram a alteração deram a multa como de 10.000 a 100.000 libras [s1][s2].
+S Entrar na Grande Pirâmide custa um bilhete adicional: 1.500 libras para um adulto estrangeiro, 150 para um egípcio, comprado com o bilhete do planalto [s5].
+S Fotografar com o telemóvel no planalto de Gizé é gratuito [s5].
+K O Parlamento aprovou a alteração a 5 de novembro de 2019, depois de incidentes que um membro da comissão legislativa chamou de «atos de arruaceiros» contra antiguidades [s1].
+K Em maio desse ano um egípcio subiu ao topo da Grande Pirâmide, retirou partes de uma tábua de madeira usada para medir a sua altura e atirou pedras aos guardas [s1].
+K Em novembro de 2018 um casal dinamarquês escalou a pirâmide e fotografou-se nu; o ministro das Antiguidades chamou-lhe «uma violação da moral pública» [s1].
+K O texto também pune estar num sítio arqueológico ou museu sem autorização, não só subir [s3].
+U Não se publicam números oficiais de quantas pessoas foram punidas ao abrigo da alteração.
+U Não se conhece nenhum caso publicado em que a duplicação por moral pública tenha sido aplicada [s2][s3].
+===
+## O que diz a lei
+A lei alterada é a Lei de Proteção das Antiguidades n.º 117 de 1983 [s3]. O Egypt Independent noticiou que a alteração incidia na «lei n.º 177 de 1983» [s2]; esse número está errado. Tanto a lei em vigor como o artigo acrescentado têm o 117.
+
+O artigo acrescentado é o 45 bis (1): quem estiver presente num sítio arqueológico ou museu sem autorização, ou subir a uma antiguidade sem licença, enfrenta prisão de não menos de um mês e multa não superior a 100.000 libras egípcias, ou uma destas penas; a pena duplica quando o ato está ligado a uma ofensa à moral pública ou a um insulto ao país [s3].
+
+## Porque diferem os dois números
+O artigo fixa apenas um teto: uma multa «não superior a 100.000 libras» [s3]. A imprensa que cobriu a alteração deu um mínimo de 10.000 libras, por isso o seu número vai de 10.000 a 100.000 [s1][s2]. A diferença está só no mínimo.
+
+## O que é permitido hoje no planalto de Gizé
+
+| Ato | Regra | Fonte |
+|---|---|---|
+| Subir a uma pirâmide ou antiguidade | Proibido e punível | [s1][s3] |
+| Estar no sítio sem autorização | Punível | [s3] |
+| Entrar na Grande Pirâmide | Permitido com bilhete adicional | [s5] |
+| Entrar na pirâmide de Quéfren | Permitido com bilhete adicional mais barato | [s5] |
+| Fotografar com o telemóvel | Gratuito | [s5] |
+
+Na página oficial de reservas do planalto de Gizé, a entrada no planalto custa 700 libras para um adulto estrangeiro e 350 para um estudante, e 60 e 30 para egípcios. Extras: a Grande Pirâmide 1.500 e 150, Quéfren 280 e 30, a tumba de Meresankh 200 e 20 [s5]. Quem quiser ver o interior paga outro bilhete; ninguém sobe pelo exterior.
+
+## Onde ver
+O planalto abre às 07:00 e a última entrada é às 16:00, no verão e no inverno. A entrada é gratuita para crianças com menos de seis anos, para egípcios com necessidades especiais e para egípcios com mais de sessenta [s5].
+
+Para o dia completo, dos bilhetes à Esfinge, leia [[articles/giza-guide|o nosso guia do planalto de Gizé]]. E para saber o que há dentro da Grande Pirâmide antes de pagar o extra, leia [[articles/inside-the-great-pyramid|Dentro da Grande Pirâmide]].
