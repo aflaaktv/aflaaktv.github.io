@@ -1,0 +1,39 @@
+# 06c8989c59
+T Peut-on grimper sur les pyramides ?
+D Non. Grimper sans autorisation est une infraction depuis la modification de 2020, punie d'au moins un mois de prison et d'une amende pouvant atteindre 100 000 livres égyptiennes, ou de l'une de ces deux peines. Entrer dans la Grande Pyramide est permis, avec un billet séparé.
+S L'escalade est explicitement interdite depuis mars 2020 ; avant, elle n'était pas interdite par écrit [s1].
+S La peine dans la loi en vigueur : une peine de prison d'au moins un mois et une amende ne dépassant pas 100 000 livres égyptiennes, ou l'une des deux [s3].
+S Les journaux qui ont couvert la modification ont annoncé l'amende de 10 000 à 100 000 livres [s1][s2].
+S Entrer dans la Grande Pyramide coûte un billet supplémentaire : 1 500 livres pour un adulte étranger, 150 pour un Égyptien, acheté avec le billet du plateau [s5].
+S La photographie au téléphone sur le plateau de Gizeh est gratuite [s5].
+K Le Parlement a approuvé la modification le 5 novembre 2019, après des incidents qu'un membre de la commission législative a qualifiés d'« actes de voyous » contre des antiquités [s1].
+K En mai de cette année-là, un Égyptien est monté au sommet de la Grande Pyramide, a retiré des morceaux d'une planche de bois servant à mesurer sa hauteur et a lancé des pierres sur les gardiens [s1].
+K En novembre 2018, un couple danois a escaladé la pyramide et s'est photographié nu ; le ministre des Antiquités a parlé d'« une atteinte à la morale publique » [s1].
+K Le texte punit aussi le fait de se trouver sur un site archéologique ou dans un musée sans autorisation, pas seulement l'escalade [s3].
+U Aucun chiffre officiel n'est publié sur le nombre de personnes punies en vertu de la modification.
+U Aucun cas publié n'est connu où le doublement pour morale publique a été appliqué [s2][s3].
+===
+## Ce que dit la loi
+La loi modifiée est la loi n° 117 de 1983 sur la protection des antiquités [s3]. Egypt Independent a rapporté que la modification touchait « la loi n° 177 de 1983 » [s2] ; ce numéro est faux. La loi en vigueur comme l'article ajouté portent le 117.
+
+L'article ajouté est le 45 bis (1) : quiconque se trouve sur un site archéologique ou dans un musée sans autorisation, ou escalade une antiquité sans licence, encourt une peine de prison d'au moins un mois et une amende ne dépassant pas 100 000 livres égyptiennes, ou l'une de ces peines ; la peine double lorsque l'acte est lié à une atteinte à la morale publique ou à une insulte au pays [s3].
+
+## Pourquoi les deux chiffres diffèrent
+L'article ne fixe qu'un plafond : une amende « ne dépassant pas 100 000 livres » [s3]. La presse qui a couvert la modification a annoncé un plancher de 10 000 livres, d'où un chiffre allant de 10 000 à 100 000 [s1][s2]. La différence tient au seul plancher.
+
+## Ce qui est permis aujourd'hui sur le plateau de Gizeh
+
+| Acte | Règle | Source |
+|---|---|---|
+| Escalader une pyramide ou une antiquité | Interdit et punissable | [s1][s3] |
+| Se trouver sur le site sans autorisation | Punissable | [s3] |
+| Entrer dans la Grande Pyramide | Permis avec un billet supplémentaire | [s5] |
+| Entrer dans la pyramide de Khéphren | Permis avec un billet supplémentaire moins cher | [s5] |
+| Photographier au téléphone | Gratuit | [s5] |
+
+Sur la page officielle de réservation du plateau de Gizeh, l'entrée du plateau coûte 700 livres pour un adulte étranger et 350 pour un étudiant, et 60 et 30 pour les Égyptiens. Suppléments : la Grande Pyramide 1 500 et 150, Khéphren 280 et 30, la tombe de Méresânkh 200 et 20 [s5]. Un visiteur qui veut voir l'intérieur paie donc un autre billet ; personne ne grimpe à l'extérieur.
+
+## Où le voir
+Le plateau ouvre à 07:00 et la dernière entrée est à 16:00, été comme hiver. L'entrée est gratuite pour les enfants de moins de six ans, pour les Égyptiens en situation de handicap et pour les Égyptiens de plus de soixante ans [s5].
+
+Pour la journée complète, des billets au Sphinx, lisez [[articles/giza-guide|notre guide du plateau de Gizeh]]. Et pour savoir ce qu'il y a dans la Grande Pyramide avant de payer le supplément, lisez [[articles/inside-the-great-pyramid|Dans la Grande Pyramide]].

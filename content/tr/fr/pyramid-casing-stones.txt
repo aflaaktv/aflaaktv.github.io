@@ -1,0 +1,33 @@
+# 5450324376
+T Qu'est-il arrivé au parement blanc des pyramides ?
+D La plus grande partie a été enlevée et réutilisée comme pierre de construction. Les pyramides étaient couvertes d'un calcaire blanc poli ; au 19e siècle, presque toute cette peau lisse avait disparu, laissant le noyau en gradins qu'on voit aujourd'hui.
+S **Certain :** la Grande Pyramide était couverte d'un calcaire blanc fin de Toura, poli jusqu'à briller.
+S **Certain :** au 19e siècle, la majeure partie du parement avait été retirée et utilisée pour d'autres constructions.
+S **Certain :** il reste du parement au pied de la Grande Pyramide, et un bloc est exposé à Édimbourg.
+S **Inconnu :** où ont abouti la plupart des blocs ; ils ont été réutilisés, pas répertoriés.
+K la Grande Pyramide était couverte d'un calcaire blanc fin de Toura, poli jusqu'à briller.
+K au 19e siècle, la majeure partie du parement avait été retirée et utilisée pour d'autres constructions.
+K il reste du parement au pied de la Grande Pyramide, et un bloc est exposé à Édimbourg.
+U où ont abouti la plupart des blocs ; ils ont été réutilisés, pas répertoriés.
+===
+La plus grande partie du parement blanc a été enlevée et réutilisée comme pierre de construction. Les pyramides ne se sont pas érodées en gradins : on a arraché leur peau extérieure lisse, et au 19e siècle il n'en restait presque rien [s1].
+
+## À quoi ressemblait le parement ?
+
+La Grande Pyramide de Khéops, bâtie vers 2500 av. J.-C. [s1], était couverte d'une couche extérieure de calcaire blanc fin. Elle rendait les faces parfaitement lisses et était polie jusqu'à briller, si bien que la pyramide devait étinceler au soleil [s1]. Les blocs de parement venaient de carrières de Toura, à 15 kilomètres en amont du Nil depuis Gizeh [s1]. Ce que l'on parcourt des yeux aujourd'hui, c'est le noyau plus rugueux en dessous, pas la surface finie. Pour la construction elle-même, voyez [[films/pyramids|comment les pyramides ont vraiment été bâties]].
+
+## Où sont allées les pierres ?
+
+Elles sont devenues une carrière. National Museums Scotland indique simplement qu'au 19e siècle la majeure partie des blocs de parement avait été retirée et utilisée pour d'autres constructions [s1]. Un récit de la Grande Pyramide dit que le revêtement a été arraché au Moyen Âge pour bâtir des palais et des mosquées au Caire [s3]. Un calcaire de haute qualité, taillé avec précision, à côté d'une ville en croissance était un matériau précieux, et le prendre était plus facile que d'extraire de la pierre neuve. Personne n'a noté la destination de chaque bloc : pour la plupart des pierres, la réponse honnête est qu'elles sont dans des bâtiments plus tardifs, non identifiées.
+
+## Que peut-on voir encore ?
+
+Quelques blocs de parement sont encore visibles au pied de la Grande Pyramide [s1], et le chapeau lisse près du sommet de la pyramide de Khéphren montre la même idée en place. Un bloc a voyagé bien plus loin. Trouvé dans les gravats à la base lors de travaux routiers, il a été emporté à Édimbourg en 1872 par Waynman Dixon et James Grant, avec l'autorisation du service des antiquités égyptien [s1]. Il est aujourd'hui exposé au National Museum of Scotland, qui le présente comme le seul bloc de parement de pyramide exposé hors d'Égypte [s1].
+
+## Ce qui est certain et ce qui ne l'est pas
+
+- **Certain :** le parement était un calcaire blanc poli de Toura, et sa majeure partie a été retirée pour être réutilisée [s1].
+- **Probable :** beaucoup a servi aux constructions médiévales et plus tardives du Caire [s3].
+- **Inconnu :** le sort de la plupart des blocs.
+
+Préparez la visite avec notre [[articles/giza-guide|guide des pyramides de Gizeh]], lisez [[articles/who-built-the-pyramids|qui a bâti les pyramides]], et vérifiez [[articles/climb-the-pyramids|si vous pouvez y grimper]] avant de partir.

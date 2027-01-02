@@ -1,0 +1,30 @@
+# 88e3684bb5
+T Quand a eu lieu la première grève attestée de l'histoire ?
+D En l'an 29 de Ramsès III, quand les ouvriers des tombes royales de Deir el-Médineh ont posé les outils parce que leurs rations de grain n'avaient pas été payées, et ont défilé en criant « Nous avons faim ! ». Le papyrus de la grève de Turin, écrit par le scribe Amennakht, consigne les arrêts de travail jour après jour.
+S **Certain :** le papyrus date l'arrêt de travail de l'an 29 de Ramsès III, dont le musée donne le règne comme 1187-1157 av. J.-C.
+S **Certain :** les ouvriers ont fait grève pour des rations de grain impayées, se sont installés dans des temples funéraires royaux et ont exigé de se plaindre au pharaon lui-même.
+S **Probable :** c'est la grève la plus ancienne dont nous ayons une trace écrite, ce qui n'est pas la même chose que la première grève jamais survenue.
+S **Inconnu :** comment le conflit s'est terminé ; le papyrus rapporte des paiements et de nouvelles grèves, pas un accord.
+K le papyrus date l'arrêt de travail de l'an 29 de Ramsès III, dont le musée donne le règne comme 1187-1157 av. J.-C.
+K les ouvriers ont fait grève pour des rations de grain impayées, se sont installés dans des temples funéraires royaux et ont exigé de se plaindre au pharaon lui-même.
+U comment le conflit s'est terminé ; le papyrus rapporte des paiements et de nouvelles grèves, pas un accord.
+===
+En l'an 29 de Ramsès III, quand les ouvriers des tombes royales de Deir el-Médineh ont posé les outils parce que leurs rations de grain n'avaient pas été payées, et ont défilé en criant « Nous avons faim ! » [s1]. Le papyrus de la grève de Turin, écrit par Amennakht, scribe de la tombe, consigne les arrêts de travail tels qu'ils se sont produits [s1].
+
+## Qui étaient les grévistes ?
+
+Deir el-Médineh était un village bâti vers 1500 av. J.-C. dans une petite vallée au bord du désert, non loin de [[articles/valley-of-the-kings|la Vallée des Rois]] et de la Vallée des Reines, dans l'ouest de Thèbes [s1]. Ses ouvriers et leurs familles formaient une main-d'œuvre particulière, dirigée directement par le vizir, avec une mission décisive : construire et décorer les tombes royales [s1].
+
+## Que dit le papyrus ?
+
+Les hommes ont d'abord interrompu le travail en novembre et passé plusieurs jours dans la nécropole thébaine, puis dans les temples de Thoutmosis III et de Ramsès II, réclamant le grain qui n'avait pas été payé ce mois-là ; la dernière grève du papyrus date de janvier de l'année suivante [s1].
+
+Le scribe les cite directement : « An 29, deuxième mois de l'inondation, jour 10. Aujourd'hui l'équipe de travail a passé le poste de contrôle en criant "nous avons faim !". Cela fait 18 jours ce mois-ci que (les hommes) vont s'asseoir derrière le temple funéraire de Thoutmosis III » [s1].
+
+Les autorités ont payé le grain dû, mais quelques jours plus tard les hommes ont repris la grève, se réfugiant dans le temple de Séthi Ier [s1]. Sommés de rentrer au village, ils ont refusé, disant vouloir se plaindre de leurs conditions au pharaon lui-même : « Nous sommes ici à cause de la faim et de la soif. Nous n'avons pas l'habitude de manquer d'onguents, de poisson et de légumes verts. Écris au pharaon, notre parfait seigneur, prends note de nos paroles, et écris au vizir, notre supérieur, car nous avons besoin de nos provisions » [s1].
+
+## Pourquoi parler de la première ?
+
+Parce que c'est la grève la plus ancienne décrite dans un document écrit conservé, avec des dates, des revendications et les mots des ouvriers eux-mêmes. Le contraste avec l'âge des pyramides est net : là, le travail était un devoir envers l'État, comme nous l'expliquons dans [[articles/who-built-the-pyramids|qui a bâti les pyramides : esclaves ou ouvriers ?]]. Ici, des spécialistes payés pouvaient refuser le travail jusqu'à être nourris.
+
+Pour les tombes que ces hommes ont bâties et décorées, lisez [[articles/valley-of-the-kings|la Vallée des Rois]] et [[articles/photos-in-egyptian-tombs|les photos dans les tombes égyptiennes]], et voyez notre film sur [[films/king-tut|Toutânkhamon]].
