@@ -235,3 +235,5 @@ footer{background:var(--black);color:#fff}footer .scene{min-height:min(86svh,820
 .calc-total-line{margin:20px 0 0;padding-top:18px;border-top:2px solid var(--ink);font-size:21px;font-weight:700}
 .cur-note{font-size:13px;margin-top:36px}.cur-note[hidden]{display:none}
 @media(max-width:560px){.calc{padding:20px 16px}.calc-items label{grid-template-columns:auto minmax(0,1fr)}.calc-price{grid-column:2;text-align:start}}
+
+.way{margin:34px 0;padding:18px 20px;background:var(--tint);border-radius:4px}.way p{margin:0 0 6px}.way small{opacity:.75;margin-inline-start:6px}.way ol{margin:0;padding-inline-start:1.5em}.way li{padding:5px 0}.way a{font-weight:600}

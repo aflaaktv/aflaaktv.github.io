@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Card from '../../../components/Card.astro';
 import Pieces from '../../../components/Pieces.astro';
 import Photo from '../../../components/Photo.astro';
+import Reading from '../../../components/Reading.astro';
 import Doors from '../../../components/Doors.astro';
 import GoldDoor from '../../../components/GoldDoor.astro';
 import { ui, num } from '../../../data/ui.js';
@@ -25,6 +26,7 @@ const ld = [{ '@type': 'CollectionPage', name, url: abs(lang, path), inLanguage:
     {slug === 'economy' && <GoldDoor lang={lang} />}
     <div class="secpieces"><Pieces list={top} lang={lang} shape="stories" />{more.length > 0 && <Pieces list={more} lang={lang} />}</div>
   </section>
+  <Reading lang={lang} field={slug} />
   {p.films.length > 0 && <section class="band" style="padding-top:10px"><h2>{u.films}</h2><div class="wall films">{p.films.map((v, i) => <Card v={v} lang={lang} sizes={p.films.length === 1 ? '100vw' : i < 2 ? '(max-width:860px) 100vw, 56vw' : '(max-width:860px) 100vw, 33vw'} />)}</div></section>}
   {p.shorts.length > 0 && <section class="band" style="padding-top:10px"><h2>{u.shorts}</h2><div class="wall small">{p.shorts.map((v) => <Card v={v} lang={lang} sizes="(max-width:860px) 50vw, 33vw" />)}</div></section>}
   <Doors lang={lang} not={slug} />

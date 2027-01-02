@@ -1,0 +1,8 @@
+---
+// Under an article: its reading path, where it stands there, and the pieces before and after it.
+import { readingOf, label } from '../data/reading.js';
+import { href } from '../data/langs.js';
+import { num } from '../data/ui.js';
+const { x, lang } = Astro.props, t = readingOf(x, lang), steps = t?.steps(lang) ?? [], i = steps.indexOf(x);
+---
+{t && <nav class="way" aria-label={label(lang)}><p>{label(lang)}: <a href={href(lang, t.to)}>{t.name(lang)}</a> <small>{num(lang, i + 1)} / {num(lang, steps.length)}</small></p><ol>{[i - 1, i + 1].filter((k) => steps[k]).map((k) => <li value={k + 1}><a href={href(lang, `articles/${steps[k].slug}/`)} rel={k < i ? 'prev' : 'next'}>{steps[k][lang].title}</a></li>)}</ol></nav>}
