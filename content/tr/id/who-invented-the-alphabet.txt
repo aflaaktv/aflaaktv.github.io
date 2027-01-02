@@ -1,0 +1,39 @@
+# 9d55c280b8
+T Siapa yang menemukan abjad: bangsa Fenisia atau orang yang lebih awal?
+D Bangsa Fenisia tidak menemukan abjad dari ketiadaan. Para pendahulu Kanaan, yang terilhami hieroglif Mesir, menciptakan tanda abjad pertama, mungkin sejak 1800 SM; pedagang Fenisia kemudian membakukan dan menyebarkan aksara 22 huruf konsonan.
+S **Pasti:** tanda abjad awal meminjam gambar yang mirip Mesir tetapi memberinya nilai bunyi Semit Barat dengan prinsip akrofonik.
+S **Kemungkinan besar:** para pendahulu Kanaan dari bangsa Fenisia menemukan abjad, mungkin sejak 1800 SM.
+S **Diperdebatkan:** silinder tanah liat dari Umm el-Marra yang bertanggal sekitar 2400 SM dapat memundurkan tulisan abjad sekitar 500 tahun.
+S **Belum diketahui:** nama para penemunya, tempat tinggal persisnya, dan mengapa tulisan abjad tetap jarang selama berabad-abad.
+K tanda abjad awal meminjam gambar yang mirip Mesir tetapi memberinya nilai bunyi Semit Barat dengan prinsip akrofonik.
+K para pendahulu Kanaan dari bangsa Fenisia menemukan abjad, mungkin sejak 1800 SM.
+K silinder tanah liat dari Umm el-Marra yang bertanggal sekitar 2400 SM dapat memundurkan tulisan abjad sekitar 500 tahun.
+U nama para penemunya, tempat tinggal persisnya, dan mengapa tulisan abjad tetap jarang selama berabad-abad.
+===
+Bangsa Fenisia tidak menemukan abjad dari ketiadaan. Para pendahulu Kanaan, yang terilhami hieroglif Mesir, menciptakan tanda abjad pertama, mungkin sejak 1800 SM; pedagang Fenisia kemudian membakukan dan menyebarkan aksara 22 huruf konsonan. Orang Yunani lalu memindahkan sebagian tanda konsonan menjadi vokal, menghasilkan leluhur abjad Latin.
+
+## Apa gagasan barunya?
+
+Tulisan paku dan hieroglif yang lebih tua memakai ratusan tanda yang menyampaikan bunyi atau kata utuh tergantung konteks. Abjad hanya perlu dua puluh sampai tiga puluh huruf untuk menuliskan bunyi dasar sebuah bahasa [s1]. Penn Museum menyebut Levant sebagai tempat lahir leluhur sebagian besar abjad yang dipakai hari ini [s1].
+
+Kuncinya adalah akrofoni. Sebuah gambar mengambil konsonan pertama dari kata Semit Barat untuk benda yang ditampilkannya [s1]. Kepala menjadi huruf r karena kata untuk kepala adalah raʾsh, sementara ʾaleph menyimpan ingatan kepala sapi dan bēt ingatan rumah [s1]. Bentuk Mesir menyumbang gambarnya, tetapi bahasa lain menyumbang bunyinya.
+
+## Apa yang ditemukan pasangan Petrie di Sinai?
+
+Pada 1905 Flinders dan Hilda Petrie menelusuri tambang pirus Mesir dan kuil Hathor di Serabit el-Khadim di Sinai [s1]. Di antara prasasti Mesir mereka mencatat beberapa lusin pahatan bergambar yang tampak seperti hieroglif tetapi tidak dapat dibaca sebagai bahasa Mesir [s1]. Alan Gardiner kemudian mengenalinya sebagai purwarupa abjad Fenisia linear [s1].
+
+Prasasti Proto-Sinai ini hanya dapat dipahami sebagian, namun sebagian besar sarjana menerima teori Gardiner bahwa para pendahulu Kanaan dari bangsa Fenisia menemukan abjad dengan ilham Mesir, mungkin sejak 1800 SM [s1]. Orang Kanaan bekerja di tambang itu dalam dinas firaun, menempatkan penutur Semit Barat di tempat tulisan abjad paling awal yang diketahui muncul [s1]. Seorang pakar mengusulkan bahwa para penambang yang sebelumnya buta huruf ingin menyatakan bakti dalam bahasa mereka sendiri [s1]. Itu motif manusiawi yang masuk akal, bukan biografi yang terbukti.
+
+## Mungkinkah abjadnya lebih tua lagi?
+
+Dua prasasti di Wadi el-Hol di Mesir dipahat di samping bahan Mesir yang bertanggal sekitar 1900–1800 SM, mendukung tanggal awal dan membuka kemungkinan bahwa Mesir sendiri adalah tempat lahirnya [s1]. Lebih mengejutkan adalah empat silinder tanah liat dari sebuah makam di Umm el-Marra, Suriah, bertanggal sekitar 2400–2300 SM [s1]. Smithsonian Magazine melaporkan penanggalan radiokarbon sekitar 2400 SM, sekitar 500 tahun sebelum aksara abjad lain yang diketahui, sambil mencatat bahwa tafsirnya tidak diterima semua pihak [s2].
+
+Silinder itu mungkin label yang diikatkan pada benda, tetapi tanpa terjemahan maknanya tetap dugaan [s2]. Semuanya peringatan terhadap garis waktu yang rapi. Beberapa tanda pendek dapat menggeser tanggal sebuah penemuan, tetapi hanya jika para pakar sepakat bahwa tanda itu benar-benar abjad.
+
+## Apa yang masing-masing ditambahkan bangsa Fenisia dan Yunani?
+
+Tulisan Fenisia menyusutkan warisan itu menjadi 22 huruf konsonan, ditulis dari kanan ke kiri, dan kapal-kapal Fenisia membawanya keliling Laut Tengah. Prasasti abjad Yunani paling awal yang diketahui berasal dari tahun 700-an SM [s1]. Herodotus mengatakan bangsa Fenisia mengajari orang Yunani abjad, dan pada titik ini arkeologi membenarkannya [s1].
+
+Bahasa Yunani perlu menuliskan vokal lebih jelas. Britannica menjelaskan bahwa konsonan Semit ʾalef, he, yod, ʿayin, dan vav menjadi huruf vokal Yunani alpha, epsilon, iota, omicron, dan upsilon [s3]. Abjad Yunani klasik akhirnya berjumlah 24 huruf, tujuh di antaranya vokal [s3]. Latin dan Kiril kemudian berkembang melalui Yunani, sementara aksara Ibrani dan Arab turun melalui cabang Semit yang berkaitan.
+
+Jadi jasanya terbagi sepanjang berabad-abad: pembuat tanda Kanaan tanpa nama, pembaku dan pembawa Fenisia, serta pengadaptasi Yunani. Untuk awal yang lebih luas, baca [[articles/who-invented-writing|Siapa yang menemukan tulisan?]]. Untuk aksara yang dipulihkan lewat perbandingan, baca [[articles/rosetta-stone-deciphered|Bagaimana Batu Rosetta diuraikan?]], dan untuk sistem yang masih menolak pembacanya, [[articles/undeciphered-ancient-scripts|Aksara kuno mana yang masih belum bisa dibaca?]].
