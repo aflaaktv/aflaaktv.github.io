@@ -8,7 +8,7 @@ import { sectionWords } from './section-words.js';
 const LIST = {
   'ancient-history': {
     pyramids: 'who-built-the-pyramids bent-pyramid pyramids-true-north pyramid-casing-stones why-stop-building-pyramids sudan-pyramids climb-the-pyramids',
-    pharaohs: 'how-mummies-were-made hatshepsut-statues-broken nefertiti-missing-eye how-did-tutankhamun-die curse-of-the-pharaohs unfinished-obelisk royal-mummies-cache memnon-singing-statue how-did-cleopatra-die',
+    pharaohs: 'how-mummies-were-made hatshepsut-statues-broken nefertiti-missing-eye how-did-tutankhamun-die curse-of-the-pharaohs royal-mummies-cache memnon-singing-statue how-did-cleopatra-die',
     rome: 'roman-daily-life roman-legion-organisation how-roman-engineering-worked roman-roads-straight roman-aqueducts-how roman-concrete-secret roman-hypocaust-heating colosseum-how-it-worked pompeii-eruption-79ad fall-of-western-roman-empire',
     greece: 'ancient-greek-democracy sparta-daily-life parthenon-how-built ancient-olympic-games alexander-great-empire',
     mesopotamia: 'mesopotamia-cities ziggurats-explained gilgamesh-epic hammurabi-code babylon-hanging-gardens cyrus-and-persian-empire persepolis-ancient-city',
@@ -16,16 +16,16 @@ const LIST = {
     phoenicia: 'phoenician-sailors phoenician-purple-dye ancient-tyre carthage-rise-and-fall hannibal-crossing-alps',
     maya: 'maya-civilization maya-writing-deciphered maya-calendar-explained chichen-itza-el-castillo why-maya-cities-were-abandoned',
     vikings: 'vikings-explained viking-ships-how-built viking-runestones vikings-in-north-america norman-conquest-1066',
-    stones: 'gobekli-tepe newgrange-passage-tomb stonehenge-how-it-was-built stonehenge-purpose easter-island-moai-moved',
+    stones: 'gobekli-tepe newgrange-passage-tomb stonehenge-how-it-was-built stonehenge-purpose unfinished-obelisk easter-island-moai-moved',
     india: 'indus-valley-civilization mohenjo-daro-ancient-city indus-script-undeciphered ashoka-pillars ajanta-caves',
-    china: 'terracotta-army great-wall-of-china-built silk-road-origins ancient-chinese-inventions forbidden-city-history',
+    china: 'terracotta-army great-wall-of-china-built ancient-chinese-inventions silk-road-origins forbidden-city-history',
     golden: 'house-of-wisdom-baghdad al-khwarizmi-algebra ibn-al-haytham-optics',
     objects: 'are-ancient-mystery-objects-real antikythera-mechanism baghdad-battery crystal-skulls piri-reis-map voynich-manuscript',
   },
   'space-science': {
     sky: 'sky-2027 eclipse-2027-cities eclipse-2027-egypt full-moons-2027 next-blood-moon meteor-showers-2027',
     visitors: 'tunguska-event apophis-2029 interstellar-visitors',
-    deepspace: 'orion-nebula-naked-eye dark-matter wow-signal roman-hubble-webb',
+    deepspace: 'orion-nebula-naked-eye dark-matter roman-hubble-webb wow-signal',
   },
   'earth-nature': {
     ecosystems: 'how-does-an-ecosystem-work what-is-a-food-web what-is-a-biome what-is-biodiversity what-is-a-keystone-species why-do-we-need-pollinators why-are-rainforests-so-biodiverse why-do-coral-reefs-bleach what-happens-when-a-species-goes-extinct',
