@@ -1,0 +1,33 @@
+# 5450324376
+T Mitä pyramidien valkoiselle verhoukselle tapahtui?
+D Suurin osa siitä vietiin pois ja käytettiin uudelleen rakennuskivenä. Pyramidit olivat aikoinaan hiillyn valkoisen kalkkikiven peitossa; 19. vuosisadalla suurin osa siitä sileästä pinnasta oli poistettu, ja jäljellä on porrasmainen ydin, jonka näet tänään.
+S **Varmaa:** Suuri pyramidi oli peitetty Turalaisella hienolla valkoisella kalkkikivellä, joka hiottiin kiiltäväksi.
+S **Varmaa:** 19. vuosisadalla suurin osa verhouskivistä oli poistettu ja käytetty muuhun rakentamiseen.
+S **Varmaa:** osa verhouksesta on yhä jäljellä Suuren pyramidin juurella, ja yksi lohkare on esillä Edinburghissa.
+S **Tuntematonta:** mihin useimmat yksittäiset lohkareet päätyivät; ne käytettiin uudelleen, ei luetteloitu.
+K Suuri pyramidi oli peitetty Turalaisella hienolla valkoisella kalkkikivellä, joka hiottiin kiiltäväksi.
+K 19. vuosisadalla suurin osa verhouskivistä oli poistettu ja käytetty muuhun rakentamiseen.
+K osa verhouksesta on yhä jäljellä Suuren pyramidin juurella, ja yksi lohkare on esillä Edinburghissa.
+U mihin useimmat yksittäiset lohkareet päätyivät; ne käytettiin uudelleen, ei luetteloitu.
+===
+Suurin osa valkoisesta verhouksesta vietiin pois ja käytettiin uudelleen rakennuskivenä. Pyramidit eivät rapautuneet portaiksi: ihmiset kuorivat niiden sileän ulkokuoren pois, ja 19. vuosisadalla suurin osa siitä oli mennyt [s1].
+
+## Miltä verhous näytti?
+
+Khufun Suuri pyramidi, rakennettu noin 2500 eaa. [s1], oli peitetty hienon valkoisen kalkkikiven ulkokerroksella. Se teki sivuista täysin sileät ja hiottiin kiiltäväksi, joten pyramidi on varmasti hohtanut auringossa [s1]. Verhouskivet tulivat Turalaisista louhoksista, 15 kilometriä jokea ylös Gizasta [s1]. Se, mitä katselee tänään, on karkeampi ydin alla, ei valmis pinta. Itse rakentamisesta katso [[films/pyramids|miten pyramidit todella rakennettiin]].
+
+## Minne kivet menivät?
+
+Niistä tuli louhos. National Museums Scotland sanoo suoraan, että 19. vuosisadalla suurin osa verhouskivistä oli poistettu ja käytetty muuhun rakentamiseen [s1]. Eräs Suurta pyramidia koskeva kertomus sanoo, että verhous kuorittiin keskiajalla palatsien ja moskeijoiden rakentamiseksi Kairoon [s3]. Tarkasti veistetty, laadukas kalkkikivi kasvavan kaupungin vieressä oli arvokasta materiaalia, ja sen ottaminen oli helpompaa kuin tuoreen kiven louhiminen. Kukaan ei kirjannut, minne kukin lohkare päätyi, joten useimpien kivien kohdalla rehellinen vastaus on, että ne ovat myöhemmissä rakennuksissa, tunnistamattomina.
+
+## Mitä voi vielä nähdä?
+
+Osa verhouskivistä näkyy yhä Suuren pyramidin juurella [s1], ja Khafren pyramidin huipun lähellä oleva sileä huippu näyttää saman ajatuksen paikallaan. Yksi lohkare kulki paljon kauemmas. Se löytyi työmaalta juurelta tienrakennuksen aikana, ja Waynman Dixon ja James Grant veivät sen Edinburghiin vuonna 1872 Egyptin muinaismuistohallituksen luvalla [s1]. Se on nyt esillä National Museum of Scotlandissa, joka kutsuu sitä ainoaksi Egyptin ulkopuolella esillä olevaksi pyramidin verhouskiveksi [s1].
+
+## Mikä on varmaa ja mikä ei
+
+- **Varmaa:** verhous oli hiottua valkoista Tura-kalkkikiveä, ja suurin osa siitä poistettiin uudelleenkäyttöä varten [s1].
+- **Todennäköistä:** suuri osa siitä päätyi keskiaikaiseen ja myöhempään rakentamiseen Kairossa [s3].
+- **Tuntematonta:** useimpien yksittäisten lohkareiden kohtalo.
+
+Suunnittele vierailu [[articles/giza-guide|Gizan pyramidien oppaamme]] avulla, lue [[articles/who-built-the-pyramids|ketkä pyramidit rakensivat]] ja tarkista [[articles/climb-the-pyramids|saako niille kiivetä]] ennen lähtöä.

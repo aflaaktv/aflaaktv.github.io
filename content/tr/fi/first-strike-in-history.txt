@@ -1,0 +1,30 @@
+# 88e3684bb5
+T Milloin oli historian ensimmäinen kirjattu lakko?
+D Ramesses III:n 29. hallitusvuonna, kun Deir el-Medinan kuninkaalliset hautatyöläiset laskivat työkalunsa, koska heidän vilja-annoksensa oli jäänyt maksamatta, ja marssivat huutaen »Me olemme nälkäisiä!». Torinon lakkopapyrus, jonka kirjoitti kirjuri Amunnakht, kirjaa työnseisaukset päivä päivältä.
+S **Varmaa:** papyrus ajoittaa työnseisauksen Ramesses III:n 29. vuoteen, jonka hallituskaudeksi museo ilmoittaa 1187–1157 eaa.
+S **Varmaa:** työläiset lakkoilivat maksamattomien vilja-annosten vuoksi, istuutuivat kuninkaallisiin hautatemppeleihin ja vaativat saada valittaa itse faaraolle.
+S **Todennäköistä:** tämä on varhaisin lakko, josta meillä on kirjallinen merkintä, mikä ei ole sama kuin ensimmäinen koskaan tapahtunut lakko.
+S **Tuntematonta:** miten kiista lopulta päättyi; papyrus kertoo maksuista ja uusista lakoista, ei sovinnosta.
+K papyrus ajoittaa työnseisauksen Ramesses III:n 29. vuoteen, jonka hallituskaudeksi museo ilmoittaa 1187–1157 eaa.
+K työläiset lakkoilivat maksamattomien vilja-annosten vuoksi, istuutuivat kuninkaallisiin hautatemppeleihin ja vaativat saada valittaa itse faaraolle.
+U miten kiista lopulta päättyi; papyrus kertoo maksuista ja uusista lakoista, ei sovinnosta.
+===
+Ramesses III:n 29. hallitusvuonna, kun Deir el-Medinan kuninkaalliset hautatyöläiset laskivat työkalunsa, koska heidän vilja-annoksensa oli jäänyt maksamatta, ja marssivat huutaen »Me olemme nälkäisiä!» [s1]. Torinon lakkopapyrus, jonka kirjoitti Amunnakht, haudan kirjuri, kirjaa työnseisaukset sellaisina kuin ne tapahtuivat [s1].
+
+## Keitä lakkoilijat olivat?
+
+Deir el-Medina oli kylä, joka rakennettiin noin 1500 eaa. pieneen laaksoon aavikon reunalle, ei kauas [[articles/valley-of-the-kings|Kuninkaiden laaksosta]] ja Kuningattarien laaksosta läntisessä Thebassa [s1]. Sen työläiset ja heidän perheensä muodostivat erityisen työvoiman, jota vesiri johti suoraan, ja jonka ratkaiseva tehtävä oli kuninkaallisten hautojen rakentaminen ja koristelu [s1].
+
+## Mitä papyrus kertoo?
+
+Miehet keskeyttivät työn ensin marraskuussa ja viettivät useita päiviä Theban nekropolissa, sitten Thutmose III:n ja Ramesses II:n temppeleissä, ja vaativat viljaa, joka oli jäänyt siltä kuukaudelta maksamatta; papyruksen viimeinen lakko on päivätty seuraavan vuoden tammikuulle [s1].
+
+Kirjuri siteeraa heitä suoraan: »Vuosi 29, tulvan toinen kuukausi, päivä 10. Tänään työryhmä kulki valvontapisteen ohi huutaen 'me olemme nälkäisiä!' Tässä kuussa on 18 päivää, joina miehet menevät istumaan Tuthmosis III:n hautatemppelin takaosaan» [s1].
+
+Viranomaiset maksoivat kuuluvan viljan, mutta muutamaa päivää myöhemmin miehet lakkoilivat jälleen ja hakeutuivat Seti I:n temppeliin [s1]. Kun heitä käskettiin takaisin kylään, he kieltäytyivät ja sanoivat haluavansa valittaa oloistaan itse faaraolle: »Olemme täällä nälän ja janon vuoksi. Emme ole tottuneet siihen, ettei ole voiteita, kalaa ja vihanneksia. Kirjoita faaraolle, täydelliselle herrallemme, merkitse sanamme, ja kirjoita vesirille, esimiehellemme, sillä meiltä puuttuvat muona-annoksemme» [s1].
+
+## Miksi kutsua sitä ensimmäiseksi?
+
+Koska se on varhaisin lakko, joka on kuvattu säilyneessä kirjallisessa merkinnässä, päivämäärineen, vaatimuksineen ja työläisten omin sanoin. Vastakohta pyramidikauteen on jyrkkä: siellä työ oli valtiolle kuuluva velvollisuus, kuten selitämme artikkelissa [[articles/who-built-the-pyramids|ketkä pyramidit rakensivat: orjia vai työläisiä?]]. Täällä palkatut ammattilaiset saattoivat kieltäytyä työstä, kunnes he saivat ruokaa.
+
+Niihin hautoihin, jotka nämä miehet rakensivat ja koristelivat, voit tutustua artikkeleissa [[articles/valley-of-the-kings|Kuninkaiden laakso]] ja [[articles/photos-in-egyptian-tombs|valokuvat egyptiläisissä haudoissa]], ja katsoa elokuvamme [[films/king-tut|King Tutista]].

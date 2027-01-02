@@ -1,0 +1,29 @@
+# 63b7780604
+T Miksi Hatshepsutin patsaat murskattiin?
+D Ehkä ei kostoksi. Vuoden 2025 tutkimus väittää, että patsaat »deaktivoitiin« rituaalisesti kuolleen kuningattaren yliluonnollisten voimien lopettamiseksi: ne halkaistiin kaulasta, vyötäröstä ja polvista, ei murskattu kasvoista, kuten kosto antaisi ymmärtää. Vanhempi ajatus, että Thutmose III yritti pyyhkiä hänet muistista, ei ole kuollut, mutta se ei enää selitä kaikkea.
+S **Varmaa:** monet Hatshepsutin patsaat hänen kuolin­temppelissään Deir el-Baharissa tuhottiin tahallaan hänen kuolemansa jälkeen.
+S **Todennäköistä:** murtumat seuraavat kiven heikkoja kohtia, kaulaa, vyötäröä ja polvia, mikä sopii rituaaliseen deaktivointiin eikä kostoon.
+S **Kiistanalaista:** kuinka paljon tuhosta oli rituaalista välttämättömyyttä ja kuinka paljon Thutmose III:n vainoa hänen muistoaan kohtaan.
+S **Tuntematonta:** kuka käski kunkin tuhon, ja milloin se tarkalleen tapahtui.
+K monet Hatshepsutin patsaat hänen kuolintemppelissään Deir el-Baharissa tuhottiin tahallaan hänen kuolemansa jälkeen.
+K murtumat seuraavat kiven heikkoja kohtia, kaulaa, vyötäröä ja polvia, mikä sopii rituaaliseen deaktivointiin eikä kostoon.
+U kuinka paljon tuhosta oli rituaalista välttämättömyyttä ja kuinka paljon Thutmose III:n vainoa hänen muistoaan kohtaan.
+U kuka käski kunkin tuhon, ja milloin se tarkalleen tapahtui.
+===
+Ehkä ei kostoksi. Vuoden 2025 tutkimus väittää, että patsaat »deaktivoitiin« rituaalisesti kuolleen kuningattaren yliluonnollisten voimien lopettamiseksi: ne halkaistiin kaulasta, vyötäröstä ja polvista, ei murskattu kasvoista, kuten kosto antaisi ymmärtää [s1]. Vanhempi ajatus, että Thutmose III yritti pyyhkiä hänet muistista, ei ole kuollut, mutta se ei enää selitä kaikkea [s1].
+
+## Mitä Deir el-Baharista löytyi?
+
+Kun arkeologit kaivoivat Hatshepsutin kuolintemppelin Deir el-Baharissa kahdennenkymmenennen vuosisadan alussa, he havaitsivat, että monet hänen patsaistaan oli tuhottu tahallaan hänen kuolemansa jälkeen [s1]. Hatshepsut hallitsi noin 1473–1458 eaa. ja Thutmose III, hänen kanssahallitsijansa ja seuraajansa, noin 1479–1425 eaa. [s1]. Kauan tutkijat lukivat tuhon hänen kostoretkekseen, jonka tarkoitus oli häpäistä Hatshepsut ja pyyhkiä hänet julkisesta muistista [s1].
+
+## Mitä uusi tutkimus sanoo?
+
+Toronton yliopiston egyptologi Jun Yi Wongin Antiquityssa vuonna 2025 julkaistu tutkimus tarkastelee, mistä patsaat murtuivat [s2]. Niitä ei murskattu kasvoista, kuten kostoksi tehty tuho antaisi odottaa; sen sijaan ne halkaistiin tiettyjä kiven heikkoja kohtia pitkin, kaulasta, vyötäröstä ja polvista [s1]. Wongin mukaan tämä sopii paremmin rituaalisiin käytäntöihin, jotka eivät olleet harvinaisia muiden faaraoiden kuoleman jälkeen: patsaiden »deaktivointiin« ja kuningattaren yliluonnollisten voimien poistamiseen hänen kuolemansa jälkeen [s1].
+
+## Eli eikö mitään pyyhkimistä ollut?
+
+Se menee liian pitkälle. Raportti huomauttaa itse, että Thutmose III vainosi armottomasti Hatshepsutin muistoa, ja ehdottaa tilaa hienovaraisemmalle tulkinnalle: hänen tekonsa saattoivat johtua rituaalisesta välttämättömyydestä eikä avoimesta vihamielisyydestä [s1]. Toisin sanoen patsaan rikkominen saattoi olla uskonnollinen teko, ei vain poliittinen, ja kahta motiivia on vaikea erottaa säilyneestä kivestä.
+
+Vielä tuntematonta on käsky sen takana: kuka määräsi tuhon, patsas patsaalta, ja kuinka kauan hänen kuolemastaan se tapahtui.
+
+Temppeli seisoo samojen kallioiden yllä, joihin yli 50 kuninkaallista muumiota myöhemmin kätkettiin, kuten kerromme artikkelissa [[articles/royal-mummies-cache|miksi yli 50 kuninkaallista muumiota kätkettiin yhteen hautaan?]]. Jos aiot vierailla alueella, lue [[articles/valley-of-the-kings|Kuninkaiden laakso]] ja [[articles/which-cairo-museum|mihin Kairon museoon kannattaa mennä?]], ja katso elokuvamme [[films/king-tut|King Tutista]].
