@@ -3266,5 +3266,155 @@
    "Leonardo da Vinci's drawing of a male figure in two superimposed poses, arms and legs spread to fit inside both a circle and a square, with mirror-written notes above and below.",
    "رسم ليوناردو دا فينشي لرجل في وضعين متراكبين، ذراعاه وساقاه ممدودتان ليملأ بهما دائرة ومربعًا، وفوق الرسم وتحته ملاحظات بخطّه المعكوس."
   ]
+ },
+ "airportnap": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 40,
+  "c": "#fff3ff",
+  "by": "Saimmx",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "src": "https://commons.wikimedia.org/wiki/File:",
+  "cap": [
+   "",
+   ""
+  ]
+ },
+ "phonescreen": {
+  "w": 1920,
+  "h": 3432,
+  "x": 50,
+  "y": 45,
+  "c": "#8a8a7a",
+  "by": "Acabashi",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Blackview_A60_Smartphone_Android_mobile_phone_front_face_logged_in_screen.jpg",
+  "cap": [
+   "A smartphone displaying its home screen.",
+   "هاتف ذكي يعرض شاشته الرئيسية."
+  ]
+ },
+ "eegrecording": {
+  "w": 1920,
+  "h": 1223,
+  "x": 50,
+  "y": 45,
+  "c": "#8a8a7a",
+  "by": "ULTRA NECTON",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:EEG_DIGITAL.jpg",
+  "cap": [
+   "An EEG amplifier of the kind used to record brain activity in sleep studies.",
+   "مضخّم تخطيط كهربية الدماغ من النوع المستعمل لتسجيل نشاط الدماغ في دراسات النوم."
+  ]
+ },
+ "coldsymptoms": {
+  "w": 1920,
+  "h": 1229,
+  "x": 50,
+  "y": 45,
+  "c": "#8a8a7a",
+  "by": "https://www.myupchar.com/en",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:A_lady_suffering_from_the_Common_Cold.png",
+  "cap": [
+   "An illustration of a man with a cold, holding a tissue.",
+   "رسم توضيحي لرجل مصاب بالزكام يمسك منديلًا."
+  ]
+ },
+ "alarmclock": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 40,
+  "c": "#2a2b2d",
+  "by": "Raul Petri raulpetri",
+  "lic": "CC0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "src": "https://commons.wikimedia.org/wiki/File:",
+  "cap": [
+   "",
+   ""
+  ]
+ },
+ "sleepstudy": {
+  "w": 1540,
+  "h": 2926,
+  "x": 50,
+  "y": 45,
+  "c": "#8a8a7a",
+  "by": "Clinique Somnomed",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Polysomnography_model_on_his_side.jpg",
+  "cap": [
+   "A person asleep during a sleep study, with sensors on the face and chest.",
+   "شخص نائم أثناء دراسة نوم، مع حساسات على الوجه والصدر."
+  ]
+ },
+ "sleepingperson": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 45,
+  "c": "#8a8a7a",
+  "by": "Morgan from Montreal, Quebec, Canada",
+  "lic": "CC BY 2.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:6am_(EST)_(2745520224).jpg",
+  "cap": [
+   "A person asleep in a darkened room.",
+   "شخص نائم في غرفة معتمة."
+  ]
+ },
+ "sunlighthallway": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 45,
+  "c": "#8a8a7a",
+  "by": "Famartin",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:2022-02-19_17_39_24_Sunlight_streaming_down_a_hallway_near_sunset_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+  "cap": [
+   "Sunlight streaming down a corridor at sunset.",
+   "ضوء الشمس يتدفق في ممر عند الغروب."
+  ]
+ },
+ "highschoolclass": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 45,
+  "c": "#8a8a7a",
+  "by": "Harrison Keely",
+  "lic": "CC BY 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
+  "cap": [
+   "A high school class in the United States, photographed in their classroom.",
+   "صف ثانوي في الولايات المتحدة، مصوَّر في صفّه."
+  ]
+ },
+ "sleepstudywired": {
+  "w": 1540,
+  "h": 2926,
+  "x": 50,
+  "y": 40,
+  "c": "#000200",
+  "by": "Joe Mabel",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Wired_up_for_a_sleep_study_01A.jpg",
+  "cap": [
+   "A volunteer wearing sleep-monitoring sensors and a portable recorder.",
+   "متطوع يرتدي حساسات مراقبة النوم وجهاز تسجيل محمول."
+  ]
  }
 }
