@@ -1,0 +1,33 @@
+# 5450324376
+T Hvað varð um hvíta húð pýramídanna?
+D Mest af henni var tekið burt og endurnýtt sem byggingarsteinn. Pýramídarnir voru eitt sinn þaktir fáguðum hvítum kalksteini; á 19. öld var mest af húðinni farin, og eftir er stigskiptur kjarninn sem þú sérð í dag.
+S **Víst:** Stóri pýramídinn var þakinn fínum hvítum kalksteini frá Tura, fáguðum þar til hann skein.
+S **Víst:** á 19. öld hafði flestum húðarsteinum verið eytt og þeir notaðir í aðra byggingarvinnu.
+S **Víst:** einhver húð er enn við fót Stóra pýramídans, og ein blokk er til sýnis í Edinborg.
+S **Óþekkt:** hvar nákvæmlega flestar einstakar blokkir enduðu; þær voru endurnýttar, ekki skráðar.
+K Stóri pýramídinn var þakinn fínum hvítum kalksteini frá Tura, fáguðum þar til hann skein.
+K á 19. öld hafði flestum húðarsteinum verið eytt og þeir notaðir í aðra byggingarvinnu.
+K einhver húð er enn við fót Stóra pýramídans, og ein blokk er til sýnis í Edinborg.
+U hvar nákvæmlega flestar einstakar blokkir enduðu; þær voru endurnýttar, ekki skráðar.
+===
+Mest af hvítu húðinni var tekið burt og endurnýtt sem byggingarsteinn. Pýramídarnir veðruðust ekki í stiga: menn flettu af þeim hinu slétta ytra skinni, og á 19. öld var mest af því farið [s1].
+
+## Hvernig leit húðin út?
+
+Stóri pýramídi Khufu, byggður um 2500 f.Kr. [s1], var þakinn ytra lagi af fínum hvítum kalksteini. Það gerði hliðarnar algerlega sléttar og var fægt þar til það skein, svo pýramídinn hlýtur að hafa glampað í sólinni [s1]. Húðarsteinarnir komu úr námu við Tura, 15 kílómetra ofar eftir ánni frá Giza [s1]. Það sem þú lætur augun renna yfir í dag er grófari kjarninn undir, ekki fullbúna yfirborðið. Um bygginguna sjálfa, sjáðu [[films/pyramids|hvernig pýramídarnir voru í raun byggðir]].
+
+## Hvert fóru steinarnir?
+
+Þeir urðu að námu. National Museums Scotland segir beint að á 19. öld hafi flestum húðarsteinum verið eytt og þeir notaðir í aðra byggingarvinnu [s1]. Ein frásögn um Stóra pýramídann segir að húðin hafi verið flett af á miðöldum til að byggja hallir og moskur í Kaíró [s3]. Nákvæmlega höggvinn kalksteinn af háum gæðum við vaxandi borg var dýrmætt efni, og auðveldara var að taka hann en að brjóta nýjan stein. Enginn skráði hvert hver blokk fór, svo fyrir flesta steina er heiðarlegt svar að þeir eru í síðari byggingum, óþekktir.
+
+## Hvað má enn sjá?
+
+Einhverja húðarsteina má enn sjá við fót Stóra pýramídans [s1], og slétti toppurinn nálægt toppi pýramída Khafre sýnir sömu hugmynd á sínum stað. Ein blokk fór miklu lengra. Hún fannst í rusli við grunninn við vegagerð og var flutt til Edinborgar 1872 af Waynman Dixon og James Grant, með leyfi egypsku fornminjastofnunarinnar [s1]. Hún er nú til sýnis í National Museum of Scotland, sem kallar hana eina húðarstein pýramída sem sýndur er utan Egyptalands [s1].
+
+## Hvað er víst og hvað ekki
+
+- **Víst:** húðin var fágaður hvítur Tura-kalksteinn, og mest af henni var fjarlægt til endurnýtingar [s1].
+- **Líklegt:** mikið af henni fór í miðaldabyggingar og síðari byggingar í Kaíró [s3].
+- **Óþekkt:** örlög flestra einstakra blokka.
+
+Skipuleggðu heimsókn með [[articles/giza-guide|leiðarvísinum okkar um Giza-pýramídana]], lestu [[articles/who-built-the-pyramids|hverjir byggðu pýramídana]] og athugaðu [[articles/climb-the-pyramids|hvort þú megir klifra á þá]] áður en þú ferð.

@@ -1,0 +1,30 @@
+# 88e3684bb5
+T Hvenær var fyrsta verkfallið í sögunni sem er skráð?
+D Á 29. stjórnarári Ramesses III, þegar konunglegu grafverkamennirnir í Deir el-Medina lögðu niður verkfærin því kornskammturinn þeirra hafði ekki verið greiddur, og gengu í göngu og kölluðu „Við erum svöng!“. Verkfallspapýrusinn í Tórínó, skrifaður af Amunnakht skrifara, skráir verkföllin dag fyrir dag.
+S **Víst:** papýrusinn dagsetur verkfallið á 29. ár Ramesses III, en safnið gefur stjórnartíð hans sem 1187–1157 f.Kr.
+S **Víst:** verkamennirnir fóru í verkfall vegna ógreiddra kornskammta, settust í konungleg musteri grafa og kröfðust þess að fá að kvarta við faraó sjálfan.
+S **Líklegt:** þetta er elsta verkfall sem við höfum skriflega heimild um, sem er ekki það sama og fyrsta verkfallið sem nokkurn tíma átti sér stað.
+S **Óþekkt:** hvernig deilunni lauk að lokum; papýrusinn segir frá greiðslum og nýjum verkföllum, ekki sátt.
+K papýrusinn dagsetur verkfallið á 29. ár Ramesses III, en safnið gefur stjórnartíð hans sem 1187–1157 f.Kr.
+K verkamennirnir fóru í verkfall vegna ógreiddra kornskammta, settust í konungleg musteri grafa og kröfðust þess að fá að kvarta við faraó sjálfan.
+U hvernig deilunni lauk að lokum; papýrusinn segir frá greiðslum og nýjum verkföllum, ekki sátt.
+===
+Á 29. stjórnarári Ramesses III, þegar konunglegu grafverkamennirnir í Deir el-Medina lögðu niður verkfærin því kornskammturinn þeirra hafði ekki verið greiddur, og gengu í göngu og kölluðu „Við erum svöng!“ [s1]. Verkfallspapýrusinn í Tórínó, skrifaður af Amunnakht, skrifara grafarinnar, skráir verkföllin eins og þau gerðust [s1].
+
+## Hverjir voru verkfallsbræðurnir?
+
+Deir el-Medina var þorp byggt um 1500 f.Kr. í litlum dal við eyðimerkurbakkann, skammt frá [[articles/valley-of-the-kings|Dal konunganna]] og Dal drottninganna í vesturhluta Þebu [s1]. Verkamenn þess og fjölskyldur þeirra mynduðu sérstakt vinnuafl, undir stjórn vesírsins beint, með eitt afgerandi hlutverk: að byggja og skreyta konunglegu grafirnar [s1].
+
+## Hvað segir papýrusinn?
+
+Mennirnir hættu fyrst vinnu í nóvember og eyddu nokkrum dögum í nekropolis Þebu, síðan í musterum Thutmose III og Ramesses II, og kröfðust kornsins sem ekki hafði verið greitt þann mánuð; síðasta verkfallið í papýrusnum er dagsett í janúar árið eftir [s1].
+
+Skrifarinn vitnar í þá beint: „Ár 29, annar mánuður flóðsins, dagur 10. Í dag fór vinnuhópurinn fram hjá eftirlitsstöðinni og kallaði 'við erum svöng!' Það eru 18 dagar í þessum mánuði sem mennirnir fara og setjast aftast í musteri grafar Tuthmosis III“ [s1].
+
+Yfirvöldin greiddu kornið sem skyldi, en nokkrum dögum síðar fóru mennirnir aftur í verkfall og leituðu skjóls í musteri Seti I [s1]. Þegar þeim var skipað aftur í þorpið neituðu þeir og sögðu að þeir vildu kvarta yfir aðstæðum sínum við faraó sjálfan: „Við erum hér vegna hungurs og þorsta. Við erum ekki vön að hafa enga smyrsl, enga fiska og ekkert grænmeti. Skrifaðu til faraós, hins fullkomna herra okkar, taktu eftir orðum okkar, og skrifaðu til vesírsins, yfirmanns okkar, því okkur vantar skammtana okkar“ [s1].
+
+## Hvers vegna að kalla það hið fyrsta?
+
+Af því að það er elsta verkfallið sem lýst er í varðveittri skriflegri heimild, með dagsetningum, kröfum og orðum verkamannanna sjálfra. Andstæðan við pýramídatímann er skörp: þar var vinna skylda gagnvart ríkinu, eins og við útskýrum í [[articles/who-built-the-pyramids|hverjir byggðu pýramídana: þrælar eða verkamenn?]]. Hér gátu launaðir sérfræðingar neitað að vinna þar til þeir fengu mat.
+
+Um grafirnar sem þessir menn byggðu og skreyttu má lesa í [[articles/valley-of-the-kings|Dal konunganna]] og [[articles/photos-in-egyptian-tombs|ljósmyndir í egypskum gröfum]], og sjá myndina okkar um [[films/king-tut|King Tut]].
