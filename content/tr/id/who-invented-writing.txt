@@ -1,0 +1,45 @@
+# d6a71c168e
+T Siapa yang menemukan tulisan, dan dari mana asalnya?
+D Tidak ada satu orang yang menemukan tulisan. Para pejabat di Mesopotamia selatan dan Mesir menghasilkan bentuk paling awal yang bertahan lebih dari 5.000 tahun lalu, dan tulisan kemudian diciptakan secara mandiri di Tiongkok dan Mesoamerika.
+S **Pasti:** tulisan paling awal yang bertahan berasal dari Mesopotamia dan Mesir pada akhir milenium keempat SM, dan penggunaan pertamanya sebagian besar administratif.
+S **Kemungkinan besar:** tulisan ditemukan secara mandiri empat kali: di Mesopotamia, Mesir, Tiongkok, dan Mesoamerika.
+S **Diperdebatkan:** apakah Mesir mengembangkan tulisan sepenuhnya sendiri atau setelah mendengar bahwa sistem semacam itu mungkin di Mesopotamia.
+S **Belum diketahui:** nama para penulis pertama dan momen persis ketika tanda menjadi catatan tutur yang utuh.
+K tulisan paling awal yang bertahan berasal dari Mesopotamia dan Mesir pada akhir milenium keempat SM, dan penggunaan pertamanya sebagian besar administratif.
+K tulisan ditemukan secara mandiri empat kali: di Mesopotamia, Mesir, Tiongkok, dan Mesoamerika.
+K apakah Mesir mengembangkan tulisan sepenuhnya sendiri atau setelah mendengar bahwa sistem semacam itu mungkin di Mesopotamia.
+U nama para penulis pertama dan momen persis ketika tanda menjadi catatan tutur yang utuh.
+===
+Tidak ada satu orang yang menemukan tulisan. Para pejabat di Mesopotamia selatan dan Mesir menghasilkan bentuk paling awal yang bertahan lebih dari 5.000 tahun lalu, dan tulisan kemudian diciptakan secara mandiri di Tiongkok dan Mesoamerika. Para penulis pertama tidak mengarang wiracarita: mereka menghitung gandum, hewan, pekerja, dan kiriman.
+
+## Apakah tulisan ditemukan sekali atau beberapa kali?
+
+Universitas Chicago menguraikan empat sistem tulisan berbeda yang muncul sendiri-sendiri: Mesopotamia, Mesir, Tiongkok, dan Mesoamerika [s1]. Aksara Mesir dan Mesopotamia muncul hampir bersamaan antara sekitar 3500 dan 3200 SM, sementara sistem Tiongkok muncul sekitar 1200 SM dan yang Mesoamerika antara sekitar 1200 dan 600 SM [s1]. Kronologi itu menyingkirkan kisah sederhana bahwa setiap aksara belakangan meniru yang pertama.
+
+Jarak juga penting. Huruf Tiongkok awal secara struktur berbeda dari tulisan paku atau hieroglif, dan Mesoamerika tidak punya kontak dengan Timur Dekat kuno. Karena itu para sarjana memperlakukannya sebagai penemuan terpisah, bukan cabang dari satu pohon keluarga [s1].
+
+## Mengapa Mesopotamia perlu tulisan?
+
+Di Uruk, di wilayah yang kini Irak selatan, tanah milik kuil harus membukukan pendapatan dan membagikan pangan serta barang. Metropolitan Museum mengaitkan pencatatan data ekonomi pada lempeng tanah liat dengan lembaga-lembaga besar itu [s2]. Satu teks awal mendaftar 120 pejabat, dari pemimpin kota sampai tenaga ahli yang bertanggung jawab atas para imam, tukang logam, dan tukang tembikar [s2]. Tulisan membuat hierarki semacam itu terlihat dan dapat diperiksa.
+
+Tanda paling awal menggambarkan jatah dan komoditas seperti gandum, ikan, dan hewan [s2]. Sebuah lempeng proto-paku bertanggal sekitar 3100–2900 SM, mungkin dari Uruk, mencatat pembagian jelai dan memuat jejak segel silinder [s3]. Tandanya digoreskan ke tanah liat, sementara tanda bulat mewakili angka [s3]. Langkah penting berikutnya adalah prinsip rebus: sebuah tanda dapat mewakili bukan hanya benda tetapi juga bunyi, sehingga nama dan kata abstrak dapat ditulis [s2].
+
+## Apakah Mesir menemukan hieroglif secara mandiri?
+
+Tulisan Mesir muncul pada waktu yang hampir sama. Label tulang dan gading dari Abydos, ditemukan pada akhir 1980-an, bertanggal kurang lebih sama dengan tulisan Mesopotamia awal [s1]. Sebuah studi radiokarbon atas nekropolis kerajaan di Umm el-Qaab mengidentifikasi label dan tembikar bertulis dari makam U-j sebagai bukti hieroglif paling awal di Mesir [s4].
+
+Tandanya sendiri khas Mesir, dan sistemnya berkembang berbeda dari tulisan paku. Namun kedua kawasan saling berhubungan, jadi sebagian sarjana membiarkan kemungkinan bahwa gagasan umumnya berpindah meski aksaranya tidak. Jawaban jujur: Mesir mungkin menemukan tulisan secara mandiri, tetapi keterasingan total tidak dapat dibuktikan.
+
+Catatan Mesir kelak menjadi dokumen kerja yang rinci. [Diari Inspektur Merer](/films/merer-diary/) menunjukkan bagaimana tulisan melacak regu yang mengangkut batu untuk proyek bangunan kerajaan, sementara artikel kami [[articles/who-built-the-pyramids|Siapa yang membangun piramida?]] menjelaskan tenaga kerja terorganisasi di balik catatan itu.
+
+## Apa yang terjadi di Tiongkok dan Mesoamerika?
+
+Di Tiongkok, Universitas Chicago menempatkan kemunculan tulisan sekitar 1200 SM dan mengusulkan bahwa ramalan, yaitu mengajukan pertanyaan kepada dewa, adalah tujuan awal [s1]. Itu berbeda dari pembukuan Mesopotamia, meski administrasi kerajaan segera memakai aksaranya juga.
+
+Tulisan Mesoamerika muncul antara sekitar 1200 dan 600 SM [s1]. Bentuk Maya yang belakangan menggabungkan tanda kata dan tanda suku kata, tetapi asalnya terpisah dari sistem Dunia Lama. Jadi polanya bukan satu penemuan yang menyebar ke mana-mana. Masyarakat rumit berulang kali menemukan bahwa ingatan tidak lagi cukup.
+
+## Siapa penulis pertama?
+
+Nama mereka hilang. Christopher Woods dari Universitas Chicago mengusulkan bahwa di Mesopotamia tulisan mungkin diciptakan sekelompok kecil pejabat imam [s1]. Sekitar 90 persen teks Mesopotamia awal yang diketahui adalah dokumen administratif, mendukung pandangan bahwa birokrasi yang mendorong penemuan itu [s1].
+
+Jadi jawabannya jamak. Pejabat, imam, dan juru tulis tanpa nama menemukan tulisan lebih dari sekali, pertama untuk mengendalikan barang dan orang, dan baru kemudian untuk menyimpan hukum, surat, doa, dan kisah. Baca berikutnya [[articles/cuneiform-first-writing|Apakah tulisan paku yang pertama?]], [[articles/rosetta-stone-deciphered|Bagaimana Batu Rosetta diuraikan?]], [[articles/who-invented-the-alphabet|Siapa yang menemukan abjad?]] dan [[articles/undeciphered-ancient-scripts|Aksara kuno mana yang masih belum bisa dibaca?]].
