@@ -1,5 +1,5 @@
-// The twelve fields of the encyclopedia as the home page shows them. Every one is a real page of the site, and its number
-// is the number of pieces that page lists, read from the same data the page reads: no number here is typed by hand.
+// The twelve fields of the encyclopedia as the home page shows them. Every one is a real page of the site.
+// The number of pieces (n) only puts the fields in order under the search. It is never shown: no page tells how many pieces a section holds.
 import { atlas, count, entries } from './atlas.js';
 import { ui } from './ui.js';
 import { sectionWords } from './section-words.js';

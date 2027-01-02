@@ -5,7 +5,7 @@ import State from '../../../components/State.astro';
 import Entries from '../../../components/Entries.astro';
 import Pager from '../../../components/Pager.astro';
 import { ui, num } from '../../../data/ui.js';
-import { atlas, entries, used, usedStates, count, thin } from '../../../data/atlas.js';
+import { atlas, entries, used, usedStates, thin } from '../../../data/atlas.js';
 import { subjects, subject, subjectEntries, pagesOf, PER } from '../../../data/subjects.js';
 import { pages } from '../../../data/pages.js';
 import { langPaths, abs } from '../../../lib/content.js';
@@ -28,7 +28,7 @@ const names = [...used.map((c) => A.cats[c]), ...subjects.map((x) => x.name(lang
   <section class="band atlas" style="padding-top:34px" data-cat={S ? undefined : cat}>
     <button class="encfind" type="button" data-open="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500" /><path d="m15.500 15.500 5 5" /></svg>{tw(lang).readAbout}</button>
     {!cat && n === 1 && <p class="lede">{A.lead}</p>}
-    <nav class="subjects" aria-label={A.subject}><a href={href(lang, 'encyclopedia/')} aria-current={cat ? undefined : 'page'}>{pages.evidence[lang].every} <small>{num(lang, entries(lang).length)}</small></a>{used.map((c) => <a href={href(lang, `encyclopedia/${c}/`)} aria-current={c === cat ? 'page' : undefined}>{A.cats[c]} <small>{num(lang, count(c))}</small></a>)}{subjects.map((x) => <a href={href(lang, `encyclopedia/${x.slug}/`)} aria-current={x.slug === cat ? 'page' : undefined}>{x.name(lang)} <small>{num(lang, subjectEntries(lang, x).length)}</small></a>)}</nav>
+    <nav class="subjects" aria-label={A.subject}><a href={href(lang, 'encyclopedia/')} aria-current={cat ? undefined : 'page'}>{pages.evidence[lang].every}</a>{used.map((c) => <a href={href(lang, `encyclopedia/${c}/`)} aria-current={c === cat ? 'page' : undefined}>{A.cats[c]}</a>)}{subjects.map((x) => <a href={href(lang, `encyclopedia/${x.slug}/`)} aria-current={x.slug === cat ? 'page' : undefined}>{x.name(lang)}</a>)}</nav>
     {states.length > 1 && <><h2 class="small">{A.state}</h2><div class="filter" role="group" aria-label={A.state} data-states><button data-s="" aria-pressed="true">{pages.evidence[lang].every}</button>{states.map((s) => <button data-s={s} aria-pressed="false"><State s={s} lang={lang} /></button>)}</div></>}
     <Entries list={list} lang={lang} />
     <Pager lang={lang} n={n} last={last} to={(x) => href(lang, page(x))} label={title} />

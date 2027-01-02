@@ -6,7 +6,7 @@ import State from '../../components/State.astro';
 import { ui, num, date } from '../../data/ui.js';
 import { home as words } from '../../data/home.js';
 import { domains } from '../../data/domains.js';
-import { atlas, entries, count, used } from '../../data/atlas.js';
+import { atlas, entries, used } from '../../data/atlas.js';
 import { pieces, sections } from '../../data/paths.js';
 import { subject, subjectEntries } from '../../data/subjects.js';
 import { films, langPaths } from '../../lib/content.js';
@@ -28,9 +28,9 @@ newsList.forEach((e) => shown.add(e.path));
 // No piece stands in two collections: the first one that claims it keeps it.
 const colls = ['civilizations', 'discoveries', 'mysteries', 'archaeology', 'engineering', 'tech'].map((c) => {
   const pool = c === 'archaeology' ? subjectEntries(lang, subject('archaeology')) : entries(lang, c);
-  const list = pool.filter((e) => !shown.has(e.path)).slice(0, 3), total = pool.length;
+  const list = pool.filter((e) => !shown.has(e.path)).slice(0, 3);
   list.forEach((e) => shown.add(e.path));
-  return { id: c, name: c === 'archaeology' ? u.arch : A.cats[c], to: c === 'archaeology' ? 'encyclopedia/archaeology/' : `encyclopedia/${c}/`, total, list };
+  return { id: c, name: c === 'archaeology' ? u.arch : A.cats[c], to: c === 'archaeology' ? 'encyclopedia/archaeology/' : `encyclopedia/${c}/`, list };
 }).filter((c) => c.list.length > 0).slice(0, 6);
 // Editor's picks: the pieces whose evidence stands strongest, and that the page has not shown yet.
 // A long article before a news story of the same weight, and one subject at a time: five picks that are not five pieces of one subject.
@@ -70,7 +70,7 @@ const more = used.filter((c) => !['civilizations', 'discoveries', 'mysteries', '
   <section class="band doms" id="doms">
     <h2 class="lab"><a href={href(lang, 'encyclopedia/')}>{A.title}</a><a class="all" href={href(lang, 'encyclopedia/')}>{w.more}<span class="vh">: {A.title}</span></a></h2>
     <nav class="domgrid" aria-label={A.subject}>{domains(lang).map((d) => <a href={href(lang, d.to)}>
-      <strong>{d.name}</strong><small>{num(lang, d.n())}</small>
+      <strong>{d.name}</strong>
     </a>)}</nav>
   </section>
 
@@ -84,7 +84,7 @@ const more = used.filter((c) => !['civilizations', 'discoveries', 'mysteries', '
   {colls.length > 0 && <section class="band colls" id="colls">
     <h2 class="lab"><span>{W.collections}</span></h2>
     <div class="collgrid">{colls.map((c) => <article>
-      <h3><a href={href(lang, c.to)}>{c.name}</a> <small>{num(lang, c.total)}</small></h3>
+      <h3><a href={href(lang, c.to)}>{c.name}</a></h3>
       <ul>{c.list.map((e) => <li><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}>{e.title}</a></li>)}</ul>
       <a class="all" href={href(lang, c.to)}>{w.more}<span class="vh">: {c.name}</span></a>
     </article>)}</div>

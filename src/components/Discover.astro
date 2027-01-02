@@ -1,10 +1,9 @@
 ---
 // Home: every subject of the encyclopedia, with the number of its pieces. The pieces themselves stand in the sections above.
-import { num } from '../data/ui.js';
-import { atlas, used, count } from '../data/atlas.js';
+import { atlas, used } from '../data/atlas.js';
 import { href } from '../data/langs.js';
 import '../styles/atlas.css';
 const { lang } = Astro.props, A = atlas(lang);
 ---
 <section class="band atlas discover"><h2><a class="quiet" href={href(lang, 'encyclopedia/')}>{A.title}</a></h2><p class="lede">{A.lead}</p>
-  <nav class="subjects" aria-label={A.subject}>{used.map((c) => <a href={href(lang, `encyclopedia/${c}/`)}>{A.cats[c]} <small>{num(lang, count(c))}</small></a>)}</nav></section>
+  <nav class="subjects" aria-label={A.subject}>{used.map((c) => <a href={href(lang, `encyclopedia/${c}/`)}>{A.cats[c]}</a>)}</nav></section>
