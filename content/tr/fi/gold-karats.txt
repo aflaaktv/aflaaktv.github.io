@@ -1,0 +1,42 @@
+# 8664f876b0
+T Kultakaraatit selitettynä: 24, 22, 18, 14 ja 10
+D Karaatti kertoo, kuinka suuri osa korusta on kultaa. Mitä leimat 999, 916, 750, 585 ja 417 tarkoittavat ja miksi matalampi karaatti maksaa vähemmän.
+S Karaatti laskee osia 24:stä. 18 karaatissa 18 osaa on kultaa ja 6 osaa muita metalleja.
+S Koruun leimattu luku sanoo saman tuhannesosina: 750 on 18 karaattia.
+S Muut metallit tekevät kullasta kovempaa ja muuttavat sen väriä.
+S Kulta grammassa 18 karaattia on arvoltaan kolme neljäsosaa kullasta grammassa 24 karaattia.
+===
+Kaksi sormusta voi painaa saman verran, näyttää samalta ja maksaa hyvin eri verran. Syy on usein pieni sisään leimattu luku.
+
+## Osia 24:stä
+
+Puhdas kulta on 24 karaattia. Jokainen karaatti on yksi osa 24:stä. Niinpä 18 karaattia tarkoittaa 18 osaa kultaa ja 6 osaa muita metalleja, eli 75% kultaa [mint].
+
+Leima käyttää usein tuhannesosia. Luku 750 tarkoittaa 750 osaa puhdasta metallia jokaista 1 000:ta kohti [uk]. Kaksi kirjoitustapaa sanovat saman.
+
+| Karaatti | Leima | Kultaa metallissa | Puhdasta kultaa 10 grammassa |
+|---|---|---|---|
+| 24 | 999 | 99,9% | 9,99 g |
+| 22 | 916 | 91,6% | 9,16 g |
+| 18 | 750 | 75% | 7,5 g |
+| 14 | 585 | 58,5% | 5,85 g |
+| 10 | 417 | 41,7% | 4,17 g |
+| 9 | 375 | 37,5% | 3,75 g |
+
+Kaikki kuusi leimaa ovat kansainvälisen korustandardin ISO 9202 mukaisia luokkia vuoden 2014 painoksessa [iso].
+
+## Miksei kaikkea tehdä 24 karaatista?
+
+Puhdas kulta on hyvin pehmeää ja taipuu helposti. Muut metallit tekevät korusta lujemman, jotta se kestää jokapäiväistä käyttöä. Ne antavat myös värin: kupari tekee rosekultaa, palladium tai hopea valkokultaa [mint]. Saman karaatin valko- ja keltakullassa on sama osuus kultaa.
+
+## Jokaisella maalla on tapansa
+
+World Gold Council kuvaa, kuinka paljon tapa vaihtelee paikasta toiseen [wgc]. Yhdysvalloissa 14 karaattia on suosituin, eikä alle 10 karaattia saa myydä kultana. Britannia ja Ranska menevät 9 karaattiin, Tanska ja Kreikka 8:aan. Kiinassa useimmat kultakorut ovat vähintään 99% puhdasta.
+
+Joissakin paikoissa käytetään luokkaa, jota vuoden 2014 kansainvälinen luettelo ei mainitse. Dubaissa virallisella laboratoriolla on leima 21 karaatille, luku 875 [dubai]. Se ei tee 21 karaatin rannerengasta huonommaksi. Se kuuluu vain toiseen perinteeseen.
+
+## Mitä karaatti tekee hinnalle
+
+Markkina asettaa hinnan puhtaalle kullalle. Korun kullan arvo on se hinta kerrottuna kullan osuudella. Grammassa 14 karaattia on 14 osaa 24:stä, hieman yli 58% kullasta grammassa 24 karaattia, joten sen kulta on arvoltaan hieman yli 58% yhtä paljon.
+
+Siksi halvempi hinta 18 karaatin grammasta ei ole alennus. Siinä on vähemmän kultaa. [[articles/gold-gram-price|Miten gramman hinta lasketaan]] näyttää koko laskun, ja [[economy/gold-price|hintasivu]] tekee sen puolestasi päivän hinnalla.

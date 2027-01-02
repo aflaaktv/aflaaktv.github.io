@@ -1,0 +1,31 @@
+# e24432d0ef
+T Näin lasket kullan grammahinnan unssista
+D Uutiset ilmoittavat kullan dollareina unssilta. Kaupat myyvät sitä grammoina. Kolme askelta vie sinut toisesta toiseen.
+S Jaa unssin hinta luvulla 31,1034768, niin saat gramman puhdasta kultaa dollareina.
+S Kerro oman valuuttasi kurssilla ja sitten karaatilla jaettuna 24:llä.
+S Kultaunssi on troy-unssi. Se on raskaampi kuin ruokapakkauksissa käytetty unssi.
+S Kauppa lisää työn hinnan, oman katteensa ja joskus veron.
+===
+Uutisissa sanotaan, että kulta on niin ja niin monta dollaria. Näyteikkunassa on toinen luku, grammalta, omassa valuutassasi. Molemmat voivat olla oikein, ja voit tarkistaa toisen toisella puhelimen laskimella.
+
+## Ensin: mikä unssi?
+
+Kulta noteerataan Yhdysvaltain dollareina puhtaalta troy-unssilta. »Puhdas« tarkoittaa, että mukaan lasketaan vain puhdas kulta, riippumatta siitä, miltä harkko näyttää [lbma]. Troy-unssi on 31,1034768 grammaa. Tavallinen ruokapakkauksen unssi on kevyempi, noin 28,35 grammaa [perth]. Väärän unssin käyttö nostaa tuloksen noin 10 % liian suureksi.
+
+## Kolme askelta
+
+Otetaan hinnaksi 3 600 dollaria unssilta. Se on esimerkkiä varten valittu pyöreä luku, ei tämän päivän hinta.
+
+- **Unssi grammoiksi:** 3 600 ÷ 31,1034768 = 115,74 dollaria grammalta puhdasta kultaa.
+- **Karaatti:** 18 karaatin kohdalla 115,74 × 18 ÷ 24 = 86,81 dollaria.
+- **Valuutta:** kerro kurssilla. Jos yksi dollari ostaa 0,90 omaa valuuttaasi, gramma on 86,81 × 0,90 = 78,13.
+
+22 karaatilla käytä 22 ÷ 24 ja 14 karaatilla 14 ÷ 24. [[articles/gold-karats|Mitä karaatit tarkoittavat]] selitetään omalla sivullaan.
+
+## Miksi kauppa pyytää enemmän
+
+Tulos on vain metallin arvo. Valmiissa korussa on myös työn hinta, kaupan kate ja monissa maissa vero. Tavallinen harkko vaatii vähän työtä. Hieno ketju pienine lenkkeineen vaatii paljon.
+
+Kun vertaat kahta kauppaa, jaa kunkin korun kokonaishinta sen painolla ja aseta tulos saman karaatin grammahinnan viereen. Jäljelle jäävä osa on se, mitä maksat kullan itsensä päälle.
+
+[[economy/gold-price|Hintasivu]] tekee nämä askeleet päivän hinnalla. Voit kirjoittaa painon, karaatin ja työn hinnan.

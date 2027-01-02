@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T Anonyymi tili väittää todistaneensa Langlandsin resiprookkisuuden Leanissä. Kuusi kahdeksasta tietokonetarkistuksesta on mennyt läpi
+D 29. joulukuuta julkaistu 18,16 miljoonan rivin Lean-koodin arkisto väittää kattavansa suuren osan Langlandsin ohjelmasta GL(n):lle lukukuntien yli. MIT:n matemaatikko on tarkistanut, että todistukset vastaavat tekijän väitteitä, ei vielä sitä, että väitteet tarkoittavat sitä, mitä nimet antavat ymmärtää.
+K Arkisto on julkinen, anonyymi ja sisältää 18 164 373 riviä Leania tarkistetussa commitissa
+K Sutherland raportoi 6/8 tarkistuksesta menneen läpi ja 2 jääneen ilman ratkaisua, eikä mitään hylätty
+K Tarkistukset kattavat 3 858 väitettä, joista 29 on päätuloksia
+U Saavatko 37 779 riviä määritelmiä otettua konjektuurit täysin kiinni
+U Kuka todistukset kirjoitti, ja käytettiinkö niiden tuottamiseen tekoälyä
+===
+29. joulukuuta anonyymi GitHub-tili constantterm julkaisi Lean-koodin arkiston, joka väittää sisältävänsä todistukset suurelle osalle Langlandsin ohjelmasta yleisen lineaarisen ryhmän tapauksessa lukukuntien yli. Siinä commitissa, jonka Andrew Sutherland tarkisti, arkisto sisältää 129 496 Lean-tiedostoa ja 18 164 373 riviä. Tekijä ei julkaissut mukana artikkelia; README on muutama rivi, allekirjoitettu »anonyymisti« [suth] [fork].
+
+Sutherland, MIT:n matemaatikko, kokosi kirjaston eristetyllä koneella, jonka verkko oli katkaistu, vei todistukset ulos ja tarkisti viennin toisella koneella, joka ei koskaan saanut lähteitä. Hänen sivunsa, viimeksi päivitetty 31. joulukuuta kello 23:42 UTC, kirjaa 6/8 tarkistuksesta menneen läpi ja 2, jotka eivät antaneet ratkaisua, koska vienti oli liian suuri yhdelle työkaluista. Mitään ei hylätty [suth].
+
+Se, mitä tarkistukset osoittavat, on kapeampaa kuin otsikot. Ne osoittavat, että todistukset vastaavat tekijän challenge-tiedoston 3 858 väitettä, joista 29 on päätuloksia, samoilla aksioomilla. Ne eivät osoita, että väitteet tarkoittavat sitä, mitä nimet antavat ymmärtää: challenge-tiedosto määrittelee kaiken käyttämänsä 37 779 rivillä, ja yksi määritelmä, joka hiljaa kaventaa konjektuuria, jättäisi jäljelle pätevän todistuksen heikommasta lauseesta. Määritelmien lukeminen on se arviointi, joka on vielä tekemättä, ja sen tekevät ihmiset, eivät ytimet [suth] [fork].
+
+Väitteet ovat, kuten Waterloon Michael Rubinstein ne tiivistää: lokaali Langlands GL(n):lle; resiprookkisuus molempiin suuntiin ja funktoriaalisuus skalaarien rajoitusten tuloille; motiivien automorfisuus, Hasse-Weil ja paino-monodromia; ja niihin liittyvät analyyttiset konjektuurit, mukaan lukien yleistetty Riemannin hypoteesi, Ramanujan joka paikassa, Selbergin ominaisarvokonjektuuri ja Sato-Tate [rubin].
+
+Kuka sen kirjoitti ja millä avulla, ei ole tiedossa. README sanoo vain »anonyymisti«, ja Lean tarkistaa todistuksen riippumatta siitä, kuka tai mikä sen tuotti. Rubinsteinin yleiskatsaus arkistoon ja 279-sivuinen artikkeli todistusten rakenteesta kirjoitettiin tekoälymallien, Claude Opus 5.6:n, Codex Astra 6.3:n ja Gemini Neonin, toimesta hänen pyynnöstään; se kuvaa dokumentaatiota, ei sitä, miten todistukset itse tehtiin. ForkLog mainitsee joulukuun aiemmat väitteet tekoälyn avustamista todistuksista, Levent Alpogen ja kollegoiden sekä OpenAI-esipainosten osalta, eikä raportoi osoitettua yhteyttä tähän arkistoon [rubin] [fork].
+
+Kaksi asiaa kannattaa pitää erillään. Jos määritelmät kestävät arvioinnin, tulos olisi sellainen, jota matemaatikot odottivat joutuvansa odottamaan paljon kauemmin; niin sanoi Hector Pasten Chilen paavillisesta katolisesta yliopistosta myös Scientific Americanille. Eikä mikään tässä murra salausta tai ratkaise konjektuuria lehdistötiedotteella: Riemannin hypoteesi on väitteiden joukossa, ja väite se pysyy, kunnes matemaatikot ovat lukeneet määritelmät ja niihin kuuluvat artikkelit [fork].

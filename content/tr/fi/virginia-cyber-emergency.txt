@@ -1,0 +1,20 @@
+# ebb761fb74
+T Virginia julisti kyberhätätilan ja kutsui kansalliskaartin
+D Kuvernööri Abigail Spanberger allekirjoitti Executive Order 27 -määräyksen 31. joulukuuta, julisti hätätilan osavaltion virastoihin kohdistuvien kiihtyvien kyberhyökkäysten vuoksi ja nimesi tekoälyn syyksi siihen, että hyökkäyksistä tulee nopeampia ja suurempia. Virginia on viides osavaltio, joka ottaa tällaisen askeleen tässä kuussa.
+K Executive Order 27 allekirjoitettiin 31. joulukuuta 2026 ja siinä julistetaan hätätila
+K Se aktivoi Virginia Emergency Support Teamin, sallii hätähankinnat ja aktivoi kansalliskaartin jäseniä
+K Kuvernöörin kanslia viittaa 3 000 prosentin kasvuun häiriöpuheluissa 1. joulukuun jälkeen
+U Kuka hyökkäysten takana on, ja mitä tietoja vietiin
+U Seuraavatko muut osavaltiot vastaavilla julistuksilla
+===
+Kuvernööri Abigail Spanberger allekirjoitti Executive Order 27 -määräyksen 31. joulukuuta ja julisti hätätilan vastauksena kiihtyviin kyberuhkiin ja käynnissä oleviin hyökkäyksiin, jotka koettelevat virastoja eri puolilla Virginiaa. Hänen kansliansa kuvaa uhkaa kiihtyväksi ja systeemiseksi Virginiassa, koko maassa ja maailmanlaajuisesti [gov].
+
+Määräys aktivoi Virginia Emergency Support Teamin, antaa luvan hätähankintoihin ja valmiustoimiin sekä aktivoi Virginian kansalliskaartin jäseniä tukemaan kybertoimintaa. Se myös velvoittaa osavaltion ja paikallishallinnon viranomaiset mobilisoimaan resurssinsa hyökkäyksiin varautumiseksi, niihin vastaamiseksi ja niistä toipumiseksi [gov].
+
+Julistuksen perustelu on tekoälyn osalta suora. Kuvernöörin kanslian mukaan tekoälyn kehitys lisää merkittävästi hyökkäysten nopeutta, laajuutta ja optimointia, ja maailmanlaajuiset häiriöhallinnan tarjoajat ovat nähneet 3 000 prosentin kasvun häiriöpuheluissa 1. joulukuun 2026 jälkeen. Spanbergerin mukaan julistus antaa Virginialle mahdollisuuden sijoittaa resursseja nopeasti ja vahvistaa puolustusta »pahantahtoisia toimijoita ja tekoälyagentteja vastaan, jotka pyrkivät häiritsemään keskeisiä palveluja« [gov] [nbc].
+
+Virginia on NBC Newsin mukaan viides osavaltio tässä kuussa, joka julistaa hätätilan suoraan kyberhyökkäysten tai tekoälyyn liittyvien kyberuhkien vuoksi: Maryland 11. joulukuuta tekoälypohjaisten hyökkäysten takia, muun muassa sen työttömyysvakuutusjärjestelmää vastaan, Missouri neljä päivää myöhemmin, Kansas 21. joulukuuta hyökkäyksen häirittyä sen työttömyysjärjestelmää, ja Wyoming [nbc].
+
+Se, mitä julistus ei kerro, on kuka hyökkäysten takana on tai mitä vietiin. Se ei nimeä hyökkääjää, ei anna lukua menetetyistä tiedoista eikä kuvaile yksittäisiä tapauksia muuten kuin kutsumalla niitä sarjaksi viimeaikaisia hyökkäyksiä osavaltion virastoja ja keskeisiä palveluja vastaan [gov]. Käytännön vaikutus on hankinta, koordinointi ja mobilisointi eikä rikostutkinta [gov] [nbc].
+
+Tekoälyä ja turvallisuutta seuraavalle merkittävintä on kehystys: yhdysvaltalainen osavaltio pitää tekoälyn avustamia hyökkäyksiä perusteena siviilihätätilalle, välineinä hätähankinnat ja kansalliskaarti, eikä pelkästään lainvalvonta-asiana [gov] [nbc].

@@ -1,0 +1,20 @@
+# 389a08a122
+T Grok 5 on betassa: kuka sitä voi kokeilla, mitä se maksaa ja miten se pärjää
+D SpaceX Super Intelligence avasi Grok 5:n betana 31. joulukuuta Ultra-tilaajille ja kutsutuille testaajille: 2 dollaria miljoonalta syötetokenilta ja 6 dollaria miljoonalta tuotetokenilta, betan aikana puoleen hintaan. Yhtiön oma taulukko sijoittaa mallin 60:een Artificial Analysis -indeksissä, Claude Opus 5.6:n alapuolelle.
+K Grok 5 avautui betana 31. joulukuuta 2026 Ultra-tilaajille ja kutsutuille testaajille
+K Betan API-hinta on 2 dollaria miljoonalta syötetokenilta ja 6 dollaria miljoonalta tuotetokenilta, betan aikana puoleen hintaan
+K SpaceX:n oma taulukko antaa sille 60 Artificial Analysis Intelligence Indexissä, kun Claude Opus 5.6 saa 65
+U Pitääkö etumatka SpaceX:n ja Teslan insinööritesteissä riippumattomassa testauksessa
+U Milloin täysi julkaisu tulee, ja mitä se maksaa
+===
+SpaceX Super Intelligence, SpaceX:n tekoälyyksikkö, julkaisi Grok 5:n betana 31. joulukuuta ja kutsuu sitä huippumalliksi koodaukseen, insinöörityöhön ja tietotyöhön aina sirujen suunnittelusta lentosoftaan ja ajoneuvojen simulointiin [spacexsi]. Beta on avoin Ultra-tilaajille ja testaajille, jotka hakevat betasivun kautta [9to5].
+
+Betan aikana API maksaa 2 dollaria miljoonalta syötetokenilta ja 6 dollaria miljoonalta tuotetokenilta, ja palautetta lähettäville on 50 %:n alennus ja selvästi korkeammat käyttörajat [spacexsi] [9to5]. Ultra maksaa verkossa 200 dollaria kuussa; sama tilaus App Storen kautta listataan 259,99 dollariksi [9to5].
+
+SpaceX:n oma taulukko sijoittaa Grok 5:n 60:een Artificial Analysisin Intelligence Index v5.1.1:ssä, kun Claude Opus 5.6 saa 65, GPT-6.3 Astra 61 ja Gemini 4 Neon 59, ja Grok 4.7:n 34:stä noustaan [spacexsi]. Artificial Analysis itse listaa korkeimmaksi Claude Opus 5.6:n, jota seuraavat Claude Fable 5.2 ja GPT-6.3 Astra, joten uusi malli on lähellä kärkeä eikä sen edellä [aa]. Sen sijaan SpaceX väittää johtavansa omissa insinööritesteissään: 85,3 % TeslaBenchissä, 85,0 % SWE-Marathonissa ja 83,44 pistettä 150:stä FrontierRSI:ssä, joka on tekoälyä parantavan tekoälyn vertailumittari [spacexsi].
+
+Grok Botissa, iPhone-sovelluksessa joka toimii myös Macissa Mailin, Viestien ja Muistiinpanojen kanssa, SpaceX:n mukaan ensimmäinen vastaus tulee noin 60 % nopeammin ja koko vaihto 25–40 % nopeammin [9to5]. Betatestauksen jatkajat voivat käyttää Grok 5:tä myös Grok Buildissa, koodaustyökalussa joka tunnettiin aiemmin nimellä Cursor ja joka voi ajaa Xcodea virtuaalisella Macilla iPhone-sovellusten rakentamiseen ja testaamiseen [9to5].
+
+Julkaisun demot ovat pelejä ja 3D-kohtauksia, jotka on rakennettu yhdessä istunnossa: pelattava Manhattan, jossa on yli 45 000 rakennusta valokuvista, lidarista ja kaupunkidatasta, liikenne joka noudattaa opasteita ja metro, jolla voi matkustaa, tuotettuna 29 000 agentista ja 4,5 miljoonasta koodirivistä; kilpa-ajopeli läpi San Franciscon yli 350 agentilla; ja lasinen kasvihuone, jossa on nestesimulaatio, kirjoitettuna ilman ulkopuolisia kirjastoja [spacexsi]. Manhattan-kohtaus on avoin kaikille, taksimatkalla Times Squaren läpi eikä beta-käyttöoikeutta tarvita [9to5].
+
+Lukuihin kuuluu kaksi varaumaa. Lähes kaikki tulevat yhtiöltä, joka rakensi mallin, ja Artificial Analysis -indeksi on yksi mittari muiden joukossa. Ja tämä on beta: käyttöoikeudet, rajat ja hinnat voivat muuttua ennen täyttä julkaisua, ja puolen hinnan API on nimenomaisesti väliaikainen [spacexsi].
