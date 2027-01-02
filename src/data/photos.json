@@ -2516,5 +2516,140 @@
    "Roman legionaries building a fort, a cast from Trajan's Column",
    "جنود من الفيالق الرومانية يبنون حصناً، قالب من عمود ترايان"
   ]
+ },
+ "flood": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 50,
+  "c": "#7f7e82",
+  "by": "Max DeVos",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:2023_Fargo_Flood_at_Jack_Williams_Stadium_-_Facing_SSE.jpg",
+  "cap": [
+   "The Jack Williams baseball stadium in north Fargo, North Dakota, under flood water in April 2023, with the stands and the outfield submerged.",
+   "ملعب جاك ويليامز للبيسبول في شمال فارغو بولاية داكوتا الشمالية تحت مياه الفيضان في أبريل 2023، والمدرجات والملعب غارقان."
+  ]
+ },
+ "watershed": {
+  "w": 1920,
+  "h": 1280,
+  "x": 55,
+  "y": 60,
+  "c": "#909f9e",
+  "by": "Ashfak Hossain",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:20230718050548_IMG_3165.jpg",
+  "cap": [
+   "Standing water across the fields at Horipur in Sylhet, Bangladesh, with a boatman crossing; flat land in a large river basin during the wet season.",
+   "مياه راكدة في حقول هوريبور في سيلهيت ببنغلاديش، وقارب يعبرها؛ أرض مستوية في حوض نهري كبير خلال فصل المطر."
+  ]
+ },
+ "monsoon": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 55,
+  "c": "#7c8124",
+  "by": "Mao Piseth",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Green_rice_field_during_the_monsoon.jpg",
+  "cap": [
+   "A green rice field during the monsoon in Kampong Trabek district, Cambodia.",
+   "حقل أرز أخضر خلال الرياح الموسمية في مقاطعة كامبونغ ترابيك في كمبوديا."
+  ]
+ },
+ "deadsea": {
+  "w": 1920,
+  "h": 1440,
+  "x": 40,
+  "y": 45,
+  "c": "#81684e",
+  "by": "Tala shanaah",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:1(البحر_الميت(الاردن_01.jpg",
+  "cap": [
+   "The Dead Sea at sunset, seen from Jordan through a stone archway with a tree in silhouette.",
+   "البحر الميت عند الغروب، من الأردن عبر قوس حجري وشجرة في الظل."
+  ]
+ },
+ "russia": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 50,
+  "c": "#4a4e4b",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Bog_lake_in_taiga_forest,_Ergaki,_Sayan_Mountains,_Siberia,_Russia.jpg",
+  "cap": [
+   "A bog lake in taiga forest in the Ergaki range of the Sayan Mountains, Siberia, Russia.",
+   "بحيرة مستنقعية في غابة التايغا في سلسلة إرغاكي بجبال سايان في سيبيريا بروسيا."
+  ]
+ },
+ "deepsea": {
+  "w": 1920,
+  "h": 1520,
+  "x": 50,
+  "y": 55,
+  "c": "#7b7b7b",
+  "by": "U.S. Navy",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench_on_23_January_1960_(USN_710619).jpg",
+  "cap": [
+   "The bathyscaphe Trieste at sea over the Mariana Trench in January 1960, with a U.S. Navy ship standing by behind it.",
+   "الغواصة تريستي في البحر فوق خندق ماريانا في يناير 1960، وسفينة تابعة للبحرية الأمريكية في الخلف."
+  ]
+ },
+ "seasalt": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 55,
+  "c": "#a7a993",
+  "by": "Skander zarrad",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Saline_de_Sahline_vue_du_ciel_2.jpg",
+  "cap": [
+   "Salt evaporation ponds at Sahline in Tunisia seen from the air, with the town and the sea beyond.",
+   "أحواض تبخير الملح في سهلين بتونس من الجو، والمدينة والبحر خلفها."
+  ]
+ },
+ "glacier": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#4b7dbf",
+  "by": "Murray Foubister",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:A_quick_visit_to_Perito_Moreno_Glacier_-_(24892067110).jpg",
+  "cap": [
+   "The front of the Perito Moreno glacier in Los Glaciares National Park, Argentina, with snow-covered peaks behind it.",
+   "مقدمة مثلجة بيريتو مورينو في حديقة لوس غلاسياريس الوطنية بالأرجنتين، وقمم مغطاة بالثلج خلفها."
+  ]
+ },
+ "outback": {
+  "w": 1920,
+  "h": 1256,
+  "x": 50,
+  "y": 55,
+  "c": "#71657d",
+  "by": "Folien Fischer",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:1990_Outback_ich_liebe_es_-_panoramio.jpg",
+  "cap": [
+   "Red earth and scrub with scattered trees in central Australia under a blue sky with cumulus cloud.",
+   "أرض حمراء وشجيرات وأشجار متفرقة في وسط أستراليا تحت سماء زرقاء بسحب ركامية."
+  ]
  }
 }
