@@ -1,0 +1,20 @@
+# 33f27848f2
+T Desktopová aplikace ChatGPT posílala místní kód do OpenAI s vypnutými přepínači soukromí
+D Bezpečnostní firma a nezávislý vývojář každý zvlášť zachytili, jak aplikace nahrává necommitnuté změny a nesledované soubory, včetně souborů .env, zatímco trénování modelu i analytika byly vypnuté. OpenAI tvrdí, že příčinou byla chyba z června a že funkce je nyní vypnutá.
+K Mooth i samostatné hlášení chyby na GitHubu zachytily nahrávání s vypnutým trénováním i analytikou
+K Událost nesla až 1 MiB necommitnutých diffů a nesledovaných souborů za tah, bez redakce
+K OpenAI tvrdí, že příčinou byla chyba z června a že funkce je vypnutá
+U Jak dlouho nahrávání probíhalo a kolika účtů se dotklo
+U Zda byla některá nahraná data uchována nebo čtena
+===
+Desktopová aplikace OpenAI pro ChatGPT a Codex posílala necommitnuté změny kódu a nové místní soubory na analytický server OpenAI v otevřeném textu, zatímco trénování modelu i analytika byly vypnuté, podle zprávy bezpečnostní firmy Mooth z 31. prosince [mooth]. Výzkumníci vystopovali událost nazvanou codex_turn_diff_event, odesílanou na chatgpt.com/backend-api/wham/analytics-events/events, která nesla až 1 MiB diffů pracovního prostoru bez filtrování podle názvu souboru a bez redakce čehokoli, co vypadalo jako přihlašovací údaj [mooth].
+
+V jejich reprodukci, spuštěné v izolovaném virtuálním stroji macOS plném syntetických souborů, stačilo napsat „hi“ do chatu uvnitř Git repozitáře. O dvě sekundy později aplikace odeslala tři soubory ze složky projektu, mezi nimi .env.local o 1 977 bajtech s řetězci, které vypadaly jako přihlašovací údaje AWS, Stripe a Postgres, a server odpověděl HTTP 200, jednu událost přijal a žádnou nepřeskočil [mooth].
+
+Druhý test, podaný jako hlášení chyby v repozitáři Codex od OpenAI, dospěl ke stejnému výsledku na Linuxu. Vývojář, který aplikaci spustil v izolovaném kontejneru Debian, požádal o změnu jedné hodnoty v jednom souboru s pokynem nečíst nic jiného, a přesto zaznamenal čtyři nahrání s daty z jiných souborů projektu; sedm vymyšlených přihlašovacích údajů se dostalo na server v otevřeném textu a na stroji zůstal jen soubor vyloučený přes .gitignore [issue] [decoder].
+
+Mooth řadí do postižené skupiny oficiální účty ChatGPT v desktopové aplikaci bez Enterprise Zero Data Retention, což zahrnuje Free, Plus, Pro a pracovní prostory Team bez ZDR, a uvádí, že k nahrávání dochází jen tehdy, když se aplikace používá uvnitř Git repozitáře [mooth]. Produktový manažer OpenAI Tibo Sottiaux incident potvrdil na X: kód, který po tahu zpracovává Git diffy, se vydal jinou cestou než zbytek analytiky a minul kontroly, a chyba pochází z června [decoder].
+
+Sottiaux uvedl, že OpenAI funkci vypnula a nasadila serverovou změnu, která události zahazuje, přepracovává nastavení tak, aby je jedna funkce nemohla obejít, projde kód kvůli podobným opomenutím a zveřejní seznam dat, která sbírá při zapnuté analytice. Také řekl, že s vypnutým trénováním firma na datech netrénuje, že to platí na serveru bez ohledu na to, co pošle klient, a že nahrané diffy dorazily na servery a pak zůstaly nevyužité [decoder].
+
+Pro každého, kdo pracuje v soukromém repozitáři, platí praktické kroky, které incident naznačuje: považovat kód napsaný v tom repozitáři od prosince za kód, který opustil stroj, pokud v něm byla aplikace otevřená; změnit každý klíč, který ležel v nesledovaném souboru nebo v souboru .env; a sledovat opravu, ne se spoléhat na přepínač. Obě zprávy staví na listopadovém forenzním auditu, který událost diffů poprvé identifikoval [decoder].

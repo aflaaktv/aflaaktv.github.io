@@ -1,0 +1,20 @@
+# 33f27848f2
+T Namizna aplikacija ChatGPT je pošiljala krajevno kodo v OpenAI z izklopljenimi stikali zasebnosti
+D Varnostno podjetje in neodvisni razvijalec sta vsak zase ujela aplikacijo pri nalaganju necommitane kode in nesledenih datotek, vključno z datotekami .env, medtem ko sta bila učenje modela in analitika izklopljena. OpenAI pravi, da je vzrok hrošč iz junija in da je funkcija zdaj onemogočena.
+K Mooth in ločena prijava hrošča na GitHubu sta oba ujela nalaganje z izklopljenim učenjem in analitiko
+K Dogodek je nosil do 1 MiB necommitane kode in nesledenih datotek na potezo, brez urejanja
+K OpenAI pravi, da je vzrok hrošč iz junija in da je funkcija onemogočena
+U Kako dolgo so nalaganja trajala in koliko računov so se dotaknila
+U Ali so bili kateri od naloženih podatkov shranjeni ali prebrani
+===
+Namizna aplikacija OpenAI za ChatGPT in Codex je pošiljala necommitane spremembe kode in nove krajevne datoteke na analitični strežnik OpenAI v odprtem besedilu, medtem ko sta bila učenje modela in analitika izklopljena, po poročilu varnostnega podjetja Mooth z 31. decembra [mooth]. Raziskovalci so izsledili dogodek z imenom codex_turn_diff_event, poslan na chatgpt.com/backend-api/wham/analytics-events/events, ki je nosil do 1 MiB razlik v delovnem prostoru brez filtriranja po imenu datoteke in brez urejanja česarkoli, kar je bilo videti kot poverilnice [mooth].
+
+V njuni ponovitvi, izvedeni v izoliranem navideznem stroju macOS, polnem sintetičnih datotek, je zadoščalo, da sta v klepetu znotraj repozitorija Git napisala »hi«. Dve sekundi pozneje je aplikacija poslala tri datoteke iz mape projekta, med njimi .env.local z 1 977 bajti z nizi, ki so bili videti kot poverilnice AWS, Stripe in Postgres, strežnik pa je odgovoril HTTP 200, sprejel en dogodek in nobenega preskočil [mooth].
+
+Drugi preizkus, vložen kot prijava hrošča v repozitoriju Codex podjetja OpenAI, je na Linuxu dal enak izid. Razvijalec, ki je aplikacijo zagnal v izoliranem vsebniku Debian, je zahteval spremembo ene vrednosti v eni datoteki z navodilom, naj ne bere ničesar drugega, pa je vseeno zabeležil štiri nalaganja s podatki iz drugih datotek projekta; sedem izmišljenih poverilnic je prišlo na strežnik v odprtem besedilu in na stroju je ostala le datoteka, izključena z .gitignore [issue] [decoder].
+
+Mooth v prizadeto skupino šteje uradne račune ChatGPT v namizni aplikaciji brez Enterprise Zero Data Retention, kar zajema Free, Plus, Pro in delovne prostore Team brez ZDR, in navaja, da do nalaganja pride le, ko se aplikacija uporablja znotraj repozitorija Git [mooth]. Produktni vodja OpenAI Tibo Sottiaux je dogodek potrdil na X: koda, ki po potezi obdela razlike Git, je šla po drugi poti kot preostala analitika in je zgrešila preverbe, hrošč pa izvira iz junija [decoder].
+
+Sottiaux je dejal, da je OpenAI funkcijo onemogočil in uvedel strežniško spremembo, ki dogodke zavrže, da preureja nastavitve, tako da jih ena funkcija ne more obiti, da bo kodo pregledal zaradi podobnih spregledov in objavil seznam podatkov, ki jih zbira ob vklopljeni analitiki. Povedal je tudi, da ob izklopljenem učenju podjetje na podatkih ne uči, da to velja na strežniku ne glede na to, kaj pošlje odjemalec, in da so naložene razlike prišle na strežnike in nato ostale neuporabljene [decoder].
+
+Za vsakogar, ki dela v zasebnem repozitoriju, veljajo praktični koraki, ki jih dogodek nakazuje: kodo, napisano v tem repozitoriju od decembra, imejte za kodo, ki je zapustila stroj, če je bila v njem odprta aplikacija; zamenjajte vsak ključ, ki je ležal v nesledeni datoteki ali datoteki .env; in sledite popravku, ne zanašajte se na stikalo. Obe poročili gradita na novembrskem forenzičnem pregledu, ki je dogodek z razlikami prvi zaznal [decoder].
