@@ -1,0 +1,29 @@
+# 63b7780604
+T Pourquoi les statues d'Hatchepsout ont-elles été brisées ?
+D Peut-être pas par vengeance. Une étude de 2025 soutient que les statues ont été « désactivées » rituellement pour mettre fin aux pouvoirs surnaturels de la reine morte : elles ont été fendues au cou, à la taille et aux genoux, et non brisées au visage comme le suggérerait une vendetta. L'idée plus ancienne, celle d'un Thoutmosis III cherchant à l'effacer de la mémoire, n'est pas morte, mais elle n'explique plus tout.
+S **Certain :** beaucoup de statues d'Hatchepsout dans son temple funéraire de Deir el-Bahari ont été détruites volontairement après sa mort.
+S **Probable :** les cassures suivent les points faibles de la pierre, au cou, à la taille et aux genoux, ce qui correspond à une désactivation rituelle plutôt qu'à une vendetta.
+S **Contesté :** quelle part de la destruction relève de la nécessité rituelle et quelle part d'une persécution de sa mémoire par Thoutmosis III.
+S **Inconnu :** qui a ordonné chaque destruction, et quand exactement elle a eu lieu.
+K beaucoup de statues d'Hatchepsout dans son temple funéraire de Deir el-Bahari ont été détruites volontairement après sa mort.
+K les cassures suivent les points faibles de la pierre, au cou, à la taille et aux genoux, ce qui correspond à une désactivation rituelle plutôt qu'à une vendetta.
+U quelle part de la destruction relève de la nécessité rituelle et quelle part d'une persécution de sa mémoire par Thoutmosis III.
+U qui a ordonné chaque destruction, et quand exactement elle a eu lieu.
+===
+Peut-être pas par vengeance. Une étude de 2025 soutient que les statues ont été « désactivées » rituellement pour mettre fin aux pouvoirs surnaturels de la reine morte : elles ont été fendues au cou, à la taille et aux genoux, et non brisées au visage comme le suggérerait une vendetta [s1]. L'idée plus ancienne, celle d'un Thoutmosis III cherchant à l'effacer de la mémoire, n'est pas morte, mais elle n'explique plus tout [s1].
+
+## Qu'a-t-on trouvé à Deir el-Bahari ?
+
+Quand les archéologues ont fouillé le temple funéraire d'Hatchepsout à Deir el-Bahari au début du vingtième siècle, ils ont trouvé beaucoup de ses statues détruites volontairement après sa mort [s1]. Hatchepsout a régné vers 1473-1458 av. J.-C., et Thoutmosis III, son corégent et successeur, vers 1479-1425 av. J.-C. [s1]. Les chercheurs ont longtemps lu cette destruction comme sa campagne de vengeance, destinée à déshonorer Hatchepsout et à l'effacer de la mémoire publique [s1].
+
+## Que dit la nouvelle étude ?
+
+Une recherche de Jun Yi Wong, égyptologue à l'université de Toronto, publiée dans Antiquity en 2025, examine où les statues ont été brisées [s2]. Elles ne l'ont pas été au visage, comme on s'y attendrait si on les avait brisées par vengeance ; elles ont été fendues le long de points faibles précis de la pierre, au cou, à la taille et aux genoux [s1]. Wong soutient que cela correspond mieux à des pratiques rituelles qui n'étaient pas rares après la mort d'autres pharaons : « désactiver » les statues et éliminer les pouvoirs surnaturels de la reine après sa mort [s1].
+
+## Il n'y a donc eu aucun effacement ?
+
+Cela va trop loin. Le rapport lui-même note que Thoutmosis III a poursuivi sans relâche la mémoire d'Hatchepsout, et laisse place à une compréhension plus nuancée : ses actes ont pu relever d'une nécessité rituelle plutôt que d'une animosité déclarée [s1]. Autrement dit, briser une statue pouvait être un acte religieux et pas seulement politique, et les deux motivations sont difficiles à séparer dans la pierre qui subsiste.
+
+Ce qui reste inconnu, c'est l'ordre derrière tout cela : qui a commandé la destruction, statue par statue, et combien de temps après sa mort elle a eu lieu.
+
+Le temple se dresse au-dessus des mêmes falaises où plus de 50 momies royales ont été cachées plus tard, comme nous le racontons dans [[articles/royal-mummies-cache|pourquoi plus de 50 momies royales ont-elles été cachées dans une seule tombe ?]]. Pour visiter la région, lisez [[articles/valley-of-the-kings|la Vallée des Rois]] et [[articles/which-cairo-museum|quel musée du Caire visiter ?]], et voyez notre film sur [[films/king-tut|Toutânkhamon]].

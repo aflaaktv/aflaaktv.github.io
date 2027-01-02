@@ -1,0 +1,33 @@
+# 5450324376
+T O que aconteceu ao revestimento branco das pirâmides?
+D A maior parte foi retirada e reutilizada como pedra de construção. As pirâmides estiveram cobertas de calcário branco polido; no século 19 quase toda essa pele lisa tinha desaparecido, e ficou o núcleo em degraus que se vê hoje.
+S **Certo:** a Grande Pirâmide estava coberta de calcário branco fino de Tura, polido até brilhar.
+S **Certo:** no século 19 a maior parte do revestimento tinha sido retirada e usada noutras obras.
+S **Certo:** ainda resta algum revestimento ao pé da Grande Pirâmide, e um bloco está exposto em Edimburgo.
+S **Desconhecido:** onde acabaram exatamente a maioria dos blocos; foram reutilizados, não catalogados.
+K a Grande Pirâmide estava coberta de calcário branco fino de Tura, polido até brilhar.
+K no século 19 a maior parte do revestimento tinha sido retirada e usada noutras obras.
+K ainda resta algum revestimento ao pé da Grande Pirâmide, e um bloco está exposto em Edimburgo.
+U onde acabaram exatamente a maioria dos blocos; foram reutilizados, não catalogados.
+===
+A maior parte do revestimento branco foi retirada e reutilizada como pedra de construção. As pirâmides não se erodiram até parecer degraus: foram pessoas que arrancaram a sua pele exterior lisa, e no século 19 já quase não restava nada [s1].
+
+## Como era o revestimento?
+
+A Grande Pirâmide de Khufu, construída por volta de 2500 a.C. [s1], estava coberta por uma camada exterior de calcário branco fino. Tornava os lados completamente lisos e era polida até brilhar, por isso a pirâmide cintilava ao sol [s1]. Os blocos do revestimento vinham de pedreiras de Tura, 15 quilómetros Nilo acima de Gizé [s1]. O que hoje se percorre com os olhos é o núcleo mais áspero por baixo, não a superfície acabada. Para a construção em si, veja [[films/pyramids|como as pirâmides foram realmente construídas]].
+
+## Para onde foram as pedras?
+
+Tornaram-se numa pedreira. O National Museums Scotland afirma sem rodeios que no século 19 a maior parte dos blocos do revestimento tinha sido retirada e usada noutras obras [s1]. Um relato da Grande Pirâmide diz que o revestimento foi arrancado na Idade Média para construir palácios e mesquitas no Cairo [s3]. Um calcário de alta qualidade e cortado com precisão junto a uma cidade em crescimento era material valioso, e levá-lo era mais fácil do que extrair pedra nova. Ninguém registou o destino de cada bloco, por isso, para a maioria das pedras, a resposta honesta é que estão dentro de edifícios posteriores, sem identificação.
+
+## O que ainda se pode ver?
+
+Ainda se veem alguns blocos do revestimento ao pé da Grande Pirâmide [s1], e a cobertura lisa perto do topo da pirâmide de Quéfren mostra a mesma ideia no lugar. Um bloco viajou muito mais longe. Encontrado nos escombros da base durante obras de estrada, foi levado para Edimburgo em 1872 por Waynman Dixon e James Grant, com autorização do Serviço de Antiguidades egípcio [s1]. Está hoje exposto no National Museum of Scotland, que o apresenta como o único bloco de revestimento de pirâmide exposto fora do Egito [s1].
+
+## O que é certo e o que não é
+
+- **Certo:** o revestimento era calcário branco polido de Tura, e a maior parte foi retirada para reutilização [s1].
+- **Provável:** muito foi para construções medievais e posteriores no Cairo [s3].
+- **Desconhecido:** o destino da maioria dos blocos.
+
+Planeie a visita com o nosso [[articles/giza-guide|guia das pirâmides de Gizé]], leia [[articles/who-built-the-pyramids|quem construiu as pirâmides]] e veja [[articles/climb-the-pyramids|se pode subir a elas]] antes de ir.

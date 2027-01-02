@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Wie richteten die Ägypter die Pyramiden nach Norden aus?
+D Durch Astronomie, fast sicher, doch niemand weiß genau, mit welcher Methode. Die Ostseite der Großen Pyramide weicht nur etwa drei Bogenminuten vom wahren Norden ab, und zwei konkurrierende Erklärungen, Sterne und der Schatten zur Tagundnachtgleiche, passen beide zu diesem Fehler.
+S **Sicher:** Die Ostseite der Großen Pyramide liegt etwa drei Bogenminuten neben einer wahren Nord-Süd-Linie.
+S **Wahrscheinlich:** Eine astronomische Methode legte den Meridian fest, denn solche Genauigkeit ist mit dem bloßen Auge kaum zu erreichen.
+S **Umstritten:** Kate Spence schlug zwei Sterne vor, Mizar und Kochab, senkrecht ausgerichtet.
+S **Umstritten:** Glen Dash schlug den Schatten eines Stabs zur Herbst-Tagundnachtgleiche vor, mit einem ähnlichen Fehler in seinem Versuch.
+K Die Ostseite der Großen Pyramide liegt etwa drei Bogenminuten neben einer wahren Nord-Süd-Linie.
+K Eine astronomische Methode legte den Meridian fest, denn solche Genauigkeit ist mit dem bloßen Auge kaum zu erreichen.
+K Kate Spence schlug zwei Sterne vor, Mizar und Kochab, senkrecht ausgerichtet.
+U welche Methode die Baumeister tatsächlich nutzten; kein ägyptischer Text, der sie beschreibt, ist in unseren Quellen erhalten.
+===
+Durch Astronomie, fast sicher, doch über die genaue Methode wird noch gestritten. Die Ostseite der Großen Pyramide weicht nur drei Bogenminuten von einer wahren Nord-Süd-Linie ab, ein Zwanzigstel Grad, und die anderen Pyramiden von Gizeh stehen kaum schlechter [s1]. Solche Genauigkeit macht eine astronomische Methode zur Bestimmung des Meridians praktisch sicher [s1].
+
+## Warum ist das so schwer?
+
+Über dem nördlichen Himmelspol stand kein heller Stern, auf den die Baumeister hätten zielen können. Polaris liegt heute etwa 43 Bogenminuten vom Pol entfernt, zur Zeit der Pyramiden waren es etwa 25 Grad [s1]. Die naheliegende Sonnenmethode, die Richtungen von Sonnenaufgang und Sonnenuntergang zu halbieren, scheitert in der Praxis: Sie braucht einen vollkommen ebenen Horizont, den Gizeh nicht hat, die Luft krümmt das Sonnenbild nahe dem Horizont, und die Sonnenposition ändert sich im Lauf des Tages [s1].
+
+## Die Zwei-Sterne-Methode
+
+Im Jahr 2000 schlug die Ägyptologin Kate Spence vor, die Baumeister hätten zwei Sterne auf gegenüberliegenden Seiten des Pols genutzt, Mizar und Kochab. Die Linie zwischen ihnen läuft fast durch den Pol, sodass ein Lot, das in dem Moment fallen gelassen wurde, als beide senkrecht übereinander standen, Norden auf dem Boden markierte [s1]. Ihre stärkste Stütze ist ein Muster: Die kleinen Fehler der Pyramiden von Gizeh ändern sich systematisch mit den Regierungsdaten der Könige, genau wie es die langsame Wanderung des Pols, die Präzession, bewirken würde [s1]. Die Schwäche ist praktischer Art. Das Lot müsste sehr lang sein, der Beobachter weit entfernt, und die Linie ist vor dunklem Himmel schwer zu sehen [s1].
+
+## Die Schattenmethode zur Tagundnachtgleiche
+
+Der Ingenieur Glen Dash schlug eine Sonnenvariante vor: einen Stab, ein Gnomon, dessen Schatten zur Herbst-Tagundnachtgleiche verfolgt wurde, wenn Tag und Nacht fast gleich lang sind. Er testete die Technik in Connecticut und erhielt einen Fehler ähnlich dem der Pyramidenausrichtung [s2]. Die Große Pyramide, die Pyramide des Chephren und die Rote Pyramide in Dahschur lagen alle innerhalb eines Fünfzehntels eines Grades [s2]. Dash selbst merkt an, es könnten Sonne und Sterne oder eine Kombination genutzt worden sein [s2].
+
+## Was sicher ist und was nicht
+
+- **Sicher:** Die Ausrichtung ist auf wenige Bogenminuten genau [s1][s2].
+- **Wahrscheinlich:** Astronomie, nicht Raten, legte die Richtung fest [s1].
+- **Unbekannt:** Sterne, Schatten oder beides.
+
+Sehen Sie das Ergebnis vor Ort mit unserem [[articles/giza-guide|Gizeh-Reiseführer]], lesen Sie [[articles/who-built-the-pyramids|wer die Pyramiden baute]], und sehen Sie [[films/pyramids|wie sie gebaut wurden]].

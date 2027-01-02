@@ -1,0 +1,29 @@
+# 63b7780604
+T ¿Por qué se destrozaron las estatuas de Hatshepsut?
+D Quizá no por venganza. Un estudio de 2025 sostiene que las estatuas fueron «desactivadas» ritualmente para acabar con los poderes sobrenaturales de la reina muerta: se partieron por el cuello, la cintura y las rodillas, no se destrozaron en la cara, como sugeriría una venganza. La idea más antigua, que Tutmosis III intentó borrarla de la memoria, no ha muerto, pero ya no lo explica todo.
+S **Confirmado:** muchas estatuas de Hatshepsut en su templo funerario de Deir el-Bahari fueron destruidas a propósito después de su muerte.
+S **Probable:** las roturas siguen los puntos débiles de la piedra, en cuello, cintura y rodillas, lo que encaja con una desactivación ritual y no con una venganza.
+S **Discutido:** cuánto de la destrucción fue necesidad ritual y cuánto fue Tutmosis III persiguiendo su memoria.
+S **Desconocido:** quién ordenó cada acto de destrucción, y cuándo ocurrió exactamente.
+K muchas estatuas de Hatshepsut en su templo funerario de Deir el-Bahari fueron destruidas a propósito después de su muerte.
+K las roturas siguen los puntos débiles de la piedra, en cuello, cintura y rodillas, lo que encaja con una desactivación ritual y no con una venganza.
+U cuánto de la destrucción fue necesidad ritual y cuánto fue Tutmosis III persiguiendo su memoria.
+U quién ordenó cada acto de destrucción, y cuándo ocurrió exactamente.
+===
+Quizá no por venganza. Un estudio de 2025 sostiene que las estatuas fueron «desactivadas» ritualmente para acabar con los poderes sobrenaturales de la reina muerta: se partieron por el cuello, la cintura y las rodillas, no se destrozaron en la cara, como sugeriría una venganza [s1]. La idea más antigua, que Tutmosis III intentó borrarla de la memoria, no ha muerto, pero ya no lo explica todo [s1].
+
+## ¿Qué se encontró en Deir el-Bahari?
+
+Cuando los arqueólogos excavaron el templo funerario de Hatshepsut en Deir el-Bahari a comienzos del siglo XX, encontraron muchas de sus estatuas destruidas a propósito después de su muerte [s1]. Hatshepsut reinó hacia 1473-1458 a. C., y Tutmosis III, su corregente y sucesor, hacia 1479-1425 a. C. [s1]. Durante mucho tiempo los especialistas leyeron la destrucción como su campaña de venganza, destinada a deshonrar a Hatshepsut y borrarla de la memoria pública [s1].
+
+## ¿Qué dice el nuevo estudio?
+
+Una investigación de Jun Yi Wong, egiptólogo de la Universidad de Toronto, publicada en Antiquity en 2025, examina dónde se rompieron las estatuas [s2]. No se rompieron en la cara, como cabría esperar si se hubieran destrozado por venganza; se partieron por puntos débiles concretos de la piedra, en el cuello, la cintura y las rodillas [s1]. Wong sostiene que esto encaja mejor con prácticas rituales que no eran raras tras la muerte de otros faraones: «desactivar» las estatuas y eliminar los poderes sobrenaturales de la reina después de su muerte [s1].
+
+## ¿Entonces no hubo borrado?
+
+Eso va demasiado lejos. El propio artículo señala que Tutmosis III persiguió sin descanso la memoria de Hatshepsut, y deja espacio a una lectura más matizada: sus actos pudieron deberse a una necesidad ritual y no a una animosidad abierta [s1]. En otras palabras, romper una estatua podía ser un acto religioso, no solo político, y los dos motivos son difíciles de separar en la piedra que queda.
+
+Lo que sigue sin saberse es la orden que hubo detrás: quién mandó la destrucción, estatua por estatua, y cuánto tiempo después de su muerte ocurrió.
+
+El templo se alza sobre los mismos acantilados donde más tarde se escondieron más de 50 momias reales, como contamos en [[articles/royal-mummies-cache|¿por qué se escondieron más de 50 momias reales en una sola tumba?]]. Para visitar la zona, lea [[articles/valley-of-the-kings|el Valle de los Reyes]] y [[articles/which-cairo-museum|qué museo de El Cairo visitar]], y vea nuestra película sobre [[films/king-tut|Tutankamón]].

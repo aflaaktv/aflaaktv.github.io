@@ -1,0 +1,29 @@
+# 63b7780604
+T Porque é que as estátuas de Hatchepsut foram destruídas?
+D Talvez não por vingança. Um estudo de 2025 defende que as estátuas foram «desativadas» ritualmente para acabar com os poderes sobrenaturais da rainha morta: foram fendidas no pescoço, na cintura e nos joelhos, e não despedaçadas na cara, como sugeriria uma vingança. A ideia mais antiga, a de que Tutmés III tentou apagá-la da memória, não morreu, mas já não explica tudo.
+S **Certo:** muitas estátuas de Hatchepsut no seu templo funerário de Deir el-Bahari foram destruídas de propósito depois da sua morte.
+S **Provável:** as ruturas seguem os pontos fracos da pedra, no pescoço, na cintura e nos joelhos, o que corresponde a uma desativação ritual e não a uma vingança.
+S **Em debate:** quanto da destruição foi necessidade ritual e quanto foi Tutmés III a perseguir a sua memória.
+S **Desconhecido:** quem ordenou cada ato de destruição, e quando aconteceu exatamente.
+K muitas estátuas de Hatchepsut no seu templo funerário de Deir el-Bahari foram destruídas de propósito depois da sua morte.
+K as ruturas seguem os pontos fracos da pedra, no pescoço, na cintura e nos joelhos, o que corresponde a uma desativação ritual e não a uma vingança.
+U quanto da destruição foi necessidade ritual e quanto foi Tutmés III a perseguir a sua memória.
+U quem ordenou cada ato de destruição, e quando aconteceu exatamente.
+===
+Talvez não por vingança. Um estudo de 2025 defende que as estátuas foram «desativadas» ritualmente para acabar com os poderes sobrenaturais da rainha morta: foram fendidas no pescoço, na cintura e nos joelhos, e não despedaçadas na cara, como sugeriria uma vingança [s1]. A ideia mais antiga, a de que Tutmés III tentou apagá-la da memória, não morreu, mas já não explica tudo [s1].
+
+## O que se encontrou em Deir el-Bahari?
+
+Quando os arqueólogos escavaram o templo funerário de Hatchepsut em Deir el-Bahari no início do século XX, encontraram muitas das suas estátuas destruídas de propósito depois da sua morte [s1]. Hatchepsut reinou cerca de 1473-1458 a.C., e Tutmés III, seu corregente e sucessor, cerca de 1479-1425 a.C. [s1]. Durante muito tempo os estudiosos leram a destruição como a sua campanha de vingança, destinada a desonrar Hatchepsut e a apagá-la da memória pública [s1].
+
+## O que diz o novo estudo?
+
+Uma investigação de Jun Yi Wong, egiptólogo da Universidade de Toronto, publicada na Antiquity em 2025, examina onde as estátuas foram quebradas [s2]. Não foram quebradas na cara, como se esperaria se tivessem sido despedaçadas por vingança; foram fendidas ao longo de pontos fracos concretos da pedra, no pescoço, na cintura e nos joelhos [s1]. Wong defende que isto corresponde melhor a práticas rituais que não eram raras após a morte de outros faraós: «desativar» as estátuas e eliminar os poderes sobrenaturais da rainha depois da sua morte [s1].
+
+## Então não houve apagamento nenhum?
+
+Isso vai longe demais. O próprio artigo nota que Tutmés III perseguiu sem descanso a memória de Hatchepsut, e deixa espaço a uma leitura mais matizada: os seus atos podem ter nascido de necessidade ritual e não de animosidade declarada [s1]. Por outras palavras, quebrar uma estátua podia ser um ato religioso e não apenas político, e os dois motivos são difíceis de separar na pedra que resta.
+
+O que continua por saber é a ordem por trás: quem mandou a destruição, estátua a estátua, e quanto tempo depois da sua morte aconteceu.
+
+O templo ergue-se sobre as mesmas falésias onde mais tarde se esconderam mais de 50 múmias reais, como contamos em [[articles/royal-mummies-cache|porque é que mais de 50 múmias reais foram escondidas numa só tumba?]]. Para visitar a zona, leia [[articles/valley-of-the-kings|o Vale dos Reis]] e [[articles/which-cairo-museum|que museu do Cairo visitar]], e veja o nosso filme sobre [[films/king-tut|Tutankhamon]].

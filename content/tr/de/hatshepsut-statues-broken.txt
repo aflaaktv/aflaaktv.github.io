@@ -1,0 +1,29 @@
+# 63b7780604
+T Warum wurden die Statuen der Hatschepsut zerschlagen?
+D Vielleicht nicht aus Rache. Eine Studie von 2025 argumentiert, die Statuen seien rituell „deaktiviert“ worden, um die übernatürlichen Kräfte der toten Königin zu beenden: Sie wurden an Hals, Taille und Knien gespalten, nicht im Gesicht zerschlagen, wie eine Rache nahelegen würde. Die ältere Idee, Thutmosis III. habe sie aus dem Gedächtnis tilgen wollen, ist nicht tot, erklärt aber nicht mehr alles.
+S **Sicher:** Viele Statuen der Hatschepsut in ihrem Totentempel in Deir el-Bahari wurden nach ihrem Tod absichtlich zerstört.
+S **Wahrscheinlich:** Die Brüche folgen Schwachstellen im Stein, an Hals, Taille und Knien, was zu einer rituellen Deaktivierung passt und nicht zu einer Rache.
+S **Umstritten:** wie viel der Zerstörung rituelle Notwendigkeit war und wie viel Thutmosis III., der ihr Gedächtnis verfolgte.
+S **Unbekannt:** wer jede Zerstörung anordnete und wann genau sie geschah.
+K viele Statuen der Hatschepsut in ihrem Totentempel in Deir el-Bahari wurden nach ihrem Tod absichtlich zerstört.
+K die Brüche folgen Schwachstellen im Stein, an Hals, Taille und Knien, was zu einer rituellen Deaktivierung passt und nicht zu einer Rache.
+U wie viel der Zerstörung rituelle Notwendigkeit war und wie viel Thutmosis III., der ihr Gedächtnis verfolgte.
+U wer jede Zerstörung anordnete und wann genau sie geschah.
+===
+Vielleicht nicht aus Rache. Eine Studie von 2025 argumentiert, die Statuen seien rituell „deaktiviert“ worden, um die übernatürlichen Kräfte der toten Königin zu beenden: Sie wurden an Hals, Taille und Knien gespalten, nicht im Gesicht zerschlagen, wie eine Rache nahelegen würde [s1]. Die ältere Idee, Thutmosis III. habe sie aus dem Gedächtnis tilgen wollen, ist nicht tot, erklärt aber nicht mehr alles [s1].
+
+## Was fand man in Deir el-Bahari?
+
+Als Archäologen den Totentempel der Hatschepsut in Deir el-Bahari im frühen zwanzigsten Jahrhundert ausgruben, fanden sie viele ihrer Statuen nach ihrem Tod absichtlich zerstört [s1]. Hatschepsut regierte etwa 1473–1458 v. Chr., und Thutmosis III., ihr Mitregent und Nachfolger, etwa 1479–1425 v. Chr. [s1]. Lange lasen Forscher die Zerstörung als seinen Rachefeldzug, der Hatschepsut entehren und aus dem öffentlichen Gedächtnis tilgen sollte [s1].
+
+## Was sagt die neue Studie?
+
+Eine Untersuchung von Jun Yi Wong, Ägyptologe an der University of Toronto, 2025 in Antiquity erschienen, betrachtet, wo die Statuen gebrochen wurden [s2]. Sie wurden nicht im Gesicht gebrochen, wie es zu erwarten wäre, wenn man sie aus Rache zerschlagen hätte; stattdessen wurden sie entlang bestimmter Schwachstellen im Stein gespalten, an Hals, Taille und Knien [s1]. Wong argumentiert, das passe besser zu rituellen Praktiken, die nach dem Tod anderer Pharaonen nicht selten waren: die Statuen zu „deaktivieren“ und die übernatürlichen Kräfte der Königin nach ihrem Tod zu beseitigen [s1].
+
+## Gab es also gar keine Tilgung?
+
+Das geht zu weit. Der Bericht selbst merkt an, Thutmosis III. habe das Gedächtnis der Hatschepsut unerbittlich verfolgt, und lässt Raum für ein differenzierteres Verständnis: Seine Taten könnten aus ritueller Notwendigkeit entsprungen sein und nicht aus offener Feindschaft [s1]. Anders gesagt, das Zerschlagen einer Statue konnte ein religiöser Akt sein und nicht nur ein politischer, und beide Motive sind im erhaltenen Stein schwer zu trennen.
+
+Unbekannt bleibt die Order dahinter: wer die Zerstörung anordnete, Statue für Statue, und wie lange nach ihrem Tod es geschah.
+
+Der Tempel steht über denselben Klippen, hinter denen später mehr als 50 Königsmumien versteckt wurden, wie wir in [[articles/royal-mummies-cache|warum wurden mehr als 50 Königsmumien in einem Grab versteckt?]] erzählen. Für einen Besuch der Gegend lesen Sie [[articles/valley-of-the-kings|das Tal der Könige]] und [[articles/which-cairo-museum|welches Museum in Kairo sollten Sie besuchen?]], und sehen Sie unseren Film über [[films/king-tut|Tutanchamun]].

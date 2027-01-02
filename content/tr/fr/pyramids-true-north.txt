@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Comment les Égyptiens ont-ils aligné les pyramides sur le nord ?
+D Par l'astronomie, presque à coup sûr, mais personne ne sait exactement par quelle méthode. Le côté est de la Grande Pyramide ne s'écarte que d'environ trois minutes d'arc du nord vrai, et deux explications rivales, les étoiles et l'ombre à l'équinoxe, collent toutes deux à cette erreur.
+S **Certain :** le côté est de la Grande Pyramide est à environ trois minutes d'arc d'une ligne nord-sud vraie.
+S **Probable :** une méthode astronomique a fixé le méridien, car une telle précision est difficile à atteindre à l'œil seul.
+S **Contesté :** Kate Spence a proposé deux étoiles, Mizar et Kochab, alignées à la verticale.
+S **Contesté :** Glen Dash a proposé l'ombre d'une tige à l'équinoxe d'automne, avec une erreur semblable dans son expérience.
+K le côté est de la Grande Pyramide est à environ trois minutes d'arc d'une ligne nord-sud vraie.
+K une méthode astronomique a fixé le méridien, car une telle précision est difficile à atteindre à l'œil seul.
+K Kate Spence a proposé deux étoiles, Mizar et Kochab, alignées à la verticale.
+U quelle méthode les bâtisseurs ont réellement employée ; aucun texte égyptien qui la décrive ne survit dans nos sources.
+===
+Par l'astronomie, presque à coup sûr, mais la méthode exacte fait toujours débat. Le côté est de la Grande Pyramide ne pointe qu'à trois minutes d'arc d'une ligne nord-sud vraie, un vingtième de degré, et les autres pyramides de Gizeh ne font guère pire [s1]. Une telle précision rend presque certaine une méthode astronomique pour trouver le méridien [s1].
+
+## Pourquoi est-ce si difficile ?
+
+Aucune étoile brillante ne se tenait sur le pôle céleste nord pour servir de repère. Polaris est aujourd'hui à environ 43 minutes d'arc du pôle, et du temps des pyramides elle en était à environ 25 degrés [s1]. La méthode solaire évidente, bissecter les directions du lever et du coucher du soleil, échoue en pratique : elle exige un horizon parfaitement plat, ce dont Gizeh manque, l'air courbe l'image du soleil près de l'horizon, et la position du soleil change au fil de la journée [s1].
+
+## La méthode des deux étoiles
+
+En 2000, l'égyptologue Kate Spence a proposé que les bâtisseurs aient utilisé deux étoiles de part et d'autre du pôle, Mizar et Kochab. La ligne qui les joint passe presque par le pôle : quand les deux se tenaient alignées à la verticale, un fil à plomb lâché à cet instant marquait le nord au sol [s1]. Son argument le plus fort est un motif : les petites erreurs des pyramides de Gizeh varient systématiquement avec les dates des rois, exactement comme le ferait la lente dérive du pôle, la précession [s1]. La faiblesse est pratique. Le fil à plomb devrait être très long, l'observateur très éloigné, et la ligne est difficile à voir sur un ciel sombre [s1].
+
+## La méthode de l'ombre à l'équinoxe
+
+L'ingénieur Glen Dash a proposé une variante solaire : une tige, ou gnomon, dont l'ombre était suivie à l'équinoxe d'automne, quand le jour et la nuit sont presque égaux. Il a testé la technique dans le Connecticut et obtenu une erreur proche de celle de l'alignement des pyramides [s2]. La Grande Pyramide, celle de Khéphren et la pyramide Rouge de Dahchour étaient toutes alignées à un quinzième de degré près [s2]. Dash lui-même note que le soleil et les étoiles, ou une combinaison, ont pu être employés [s2].
+
+## Ce qui est certain et ce qui ne l'est pas
+
+- **Certain :** l'alignement est exact à quelques minutes d'arc près [s1][s2].
+- **Probable :** l'astronomie, non le hasard, a fixé la direction [s1].
+- **Inconnu :** les étoiles, l'ombre, ou les deux.
+
+Voyez le résultat sur place avec notre [[articles/giza-guide|guide de Gizeh]], lisez [[articles/who-built-the-pyramids|qui a bâti les pyramides]], et regardez [[films/pyramids|comment elles ont été bâties]].

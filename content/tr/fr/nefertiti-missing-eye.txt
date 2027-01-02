@@ -1,0 +1,25 @@
+# 6452cd65be
+T Pourquoi le buste de Néfertiti a-t-il un œil manquant ?
+D Personne ne le sait avec certitude. Quand le buste a été découvert en 1912, l'incrustation de l'œil gauche manquait déjà, et une recherche dans les déblais n'en a trouvé aucune trace. Le fouilleur a conclu que l'œil n'avait jamais été fait, mais le musée de Berlin lui-même dit que cette conclusion est aujourd'hui discutée de façon critique et que la question reste ouverte.
+S **Certain :** l'incrustation de l'œil gauche manquait quand le buste a été découvert le 6 décembre 1912, et fouiller et tamiser les déblais n'en a trouvé aucune trace.
+S **Certain :** aucune trace de liant n'a été détectée dans l'orbite gauche, et son fond est lisse, non creusé pour une incrustation.
+S **Contesté :** si l'œil n'a jamais été fait parce que le buste était un modèle de sculpteur ; le musée parle d'une question ouverte.
+S **Inconnu :** pourquoi l'œil gauche a été laissé vide, s'il l'a été exprès.
+K l'incrustation de l'œil gauche manquait quand le buste a été découvert le 6 décembre 1912, et fouiller et tamiser les déblais n'en a trouvé aucune trace.
+K aucune trace de liant n'a été détectée dans l'orbite gauche, et son fond est lisse, non creusé pour une incrustation.
+U si l'œil n'a jamais été fait parce que le buste était un modèle de sculpteur ; le musée parle d'une question ouverte.
+U pourquoi l'œil gauche a été laissé vide, s'il l'a été exprès.
+===
+Personne ne le sait avec certitude. Quand le buste a été découvert en 1912, l'incrustation de l'œil gauche manquait déjà, et une recherche dans les déblais n'en a trouvé aucune trace [s1]. Le fouilleur a conclu que l'œil n'avait jamais été fait, mais le musée de Berlin lui-même dit que cette conclusion est aujourd'hui discutée de façon critique et que la question reste ouverte [s1].
+
+## Qu'a trouvé le fouilleur ?
+
+Le buste a été découvert à Tell el-Amarna le 6 décembre 1912, dans une maison que les fouilleurs ont notée P 47.2, salle 19 [s1]. Ludwig Borchardt, qui dirigeait la fouille, l'a décrit ce jour-là dans son journal comme un buste peint de la reine, de grandeur naturelle [s1]. Le musée date la pièce d'environ 1351-1334 av. J.-C., dans la XVIIIe dynastie, et donne sa hauteur comme 49 cm ; son noyau est en calcaire sous un stuc peint, avec du quartz et de la cire dans l'œil [s1].
+
+Immédiatement après la découverte, Borchardt a ordonné de chercher l'incrustation manquante de l'œil gauche [s1]. Dans sa première publication détaillée, en 1923, il a écrit que les déblais, même ceux déjà enlevés, avaient été fouillés et en partie tamisés : quelques fragments d'oreilles supplémentaires sont apparus, mais pas l'incrustation de l'œil, et il a conclu qu'elle n'avait jamais existé [s1]. Sa preuve était l'orbite elle-même : aucune trace de liant n'y a été détectée, et le fond est lisse, non creusé pour tenir une incrustation [s1]. L'œil droit, en revanche, a un iris et une pupille en cire d'abeille teintée de noir sous un cristal de roche poli [s1].
+
+## Était-ce un modèle de sculpteur ?
+
+Borchardt soutenait que le buste était un modèle de sculpteur, et l'œil manquant était l'une de ses preuves : l'incrustation n'avait jamais eu besoin d'être faite, disait-il, parce qu'elle n'aurait fait que refléter l'œil droit [s1]. Le musée se montre prudent. Il écrit que le caractère définitif de sa conclusion est aujourd'hui discuté de façon critique, et que savoir si l'œil manquant prouve la théorie du modèle « reste une question ouverte », les recherches récentes n'apportant aucune preuve concluante [s1]. Il note aussi que les bustes de Néfertiti et d'Akhenaton semblent presque entièrement achevés, à la différence des têtes-modèles non peintes trouvées avec eux, si bien qu'aucune interprétation ne l'emporte clairement [s1].
+
+Pour d'autres reines d'Égypte, lisez [[articles/how-did-cleopatra-die|comment Cléopâtre est-elle morte ?]] et [[articles/hatshepsut-statues-broken|pourquoi les statues d'Hatchepsout ont-elles été brisées ?]], choisissez un musée avec [[articles/which-cairo-museum|quel musée du Caire visiter ?]], et voyez notre film sur [[films/king-tut|Toutânkhamon]].

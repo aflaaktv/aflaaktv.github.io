@@ -1,0 +1,30 @@
+# 88e3684bb5
+T ¿Cuándo fue la primera huelga registrada de la historia?
+D En el año 29 de Ramsés III, cuando los trabajadores de las tumbas reales de Deir el-Medina dejaron las herramientas porque no se les habían pagado las raciones de grano, y marcharon gritando «¡Tenemos hambre!». El Papiro de la huelga de Turín, escrito por el escriba Amunnakht, recoge las protestas día a día.
+S **Confirmado:** el papiro fecha la protesta en el año 29 de Ramsés III, cuyo reinado da el museo como 1187-1157 a. C.
+S **Confirmado:** los trabajadores se declararon en huelga por las raciones de grano sin pagar, se sentaron en los templos funerarios reales y exigieron quejarse ante el propio faraón.
+S **Probable:** es la huelga más antigua de la que tenemos constancia escrita, lo que no es lo mismo que la primera que ocurrió.
+S **Desconocido:** cómo terminó el conflicto; el papiro habla de pagos y de nuevas huelgas, no de un acuerdo.
+K el papiro fecha la protesta en el año 29 de Ramsés III, cuyo reinado da el museo como 1187-1157 a. C.
+K los trabajadores se declararon en huelga por las raciones de grano sin pagar, se sentaron en los templos funerarios reales y exigieron quejarse ante el propio faraón.
+U cómo terminó el conflicto; el papiro habla de pagos y de nuevas huelgas, no de un acuerdo.
+===
+En el año 29 de Ramsés III, cuando los trabajadores de las tumbas reales de Deir el-Medina dejaron las herramientas porque no se les habían pagado las raciones de grano, y marcharon gritando «¡Tenemos hambre!» [s1]. El Papiro de la huelga de Turín, escrito por Amunnakht, escriba de la tumba, recoge las protestas tal como ocurrieron [s1].
+
+## ¿Quiénes eran los huelguistas?
+
+Deir el-Medina era un poblado construido hacia el 1500 a. C. en un pequeño valle al borde del desierto, no lejos de [[articles/valley-of-the-kings|el Valle de los Reyes]] y del Valle de las Reinas, en el oeste de Tebas [s1]. Sus trabajadores y sus familias formaban una mano de obra especial, supervisada directamente por el visir, con un encargo decisivo: construir y decorar las tumbas reales [s1].
+
+## ¿Qué dice el papiro?
+
+Los hombres interrumpieron el trabajo por primera vez en noviembre y pasaron varios días en la necrópolis tebana, y después en los templos de Tutmosis III y Ramsés II, reclamando el grano que no se había pagado ese mes; la última huelga del papiro es de enero del año siguiente [s1].
+
+El escriba los cita directamente: «Año 29, segundo mes de la inundación, día 10. Hoy el equipo de trabajo pasó el puesto de control gritando "¡tenemos hambre!". Van 18 días este mes que (los hombres) van y se sientan detrás del templo funerario de Tutmosis III» [s1].
+
+Las autoridades pagaron el grano debido, pero días después los hombres volvieron a la huelga y se refugiaron en el templo de Seti I [s1]. Se les ordenó volver al poblado y se negaron, diciendo que querían quejarse de sus condiciones ante el propio faraón: «Estamos aquí por el hambre y la sed. No estamos acostumbrados a no tener ungüentos, pescado y verduras. Escribe al faraón, nuestro perfecto señor, toma nota de nuestras palabras y escribe al visir, nuestro superior, porque tenemos necesidad de nuestras provisiones» [s1].
+
+## ¿Por qué llamarla la primera?
+
+Porque es la huelga más antigua descrita en un registro escrito que se conserva, con fechas, exigencias y las palabras de los propios trabajadores. El contraste con la época de las pirámides es tajante: allí el trabajo era un deber hacia el Estado, como explicamos en [[articles/who-built-the-pyramids|¿quiénes construyeron las pirámides: esclavos o trabajadores?]]. Aquí, especialistas pagados podían negarse a trabajar hasta que les dieran de comer.
+
+Para las tumbas que estos hombres construyeron y decoraron, lea [[articles/valley-of-the-kings|el Valle de los Reyes]] y [[articles/photos-in-egyptian-tombs|las fotos en las tumbas egipcias]], y vea nuestra película sobre [[films/king-tut|Tutankamón]].

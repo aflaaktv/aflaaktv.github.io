@@ -1,0 +1,29 @@
+# de07cc190b
+T Comment les Égyptiens faisaient-ils des momies ?
+D Des embaumeurs spécialisés desséchaient le corps au natron, retiraient le cerveau et les organes internes et le traitaient avec des huiles, des résines et des graisses qui combattaient la décomposition et l'odeur ; l'ensemble pouvait prendre jusqu'à 70 jours. Les résidus de vases étiquetés d'un atelier de Saqqarah montrent aujourd'hui exactement quelles substances ils mélangeaient, et d'où elles venaient.
+S **Certain :** l'embaumement combinait le séchage au natron, le retrait du cerveau et des organes et des baumes antibactériens et antifongiques ; il pouvait prendre jusqu'à 70 jours.
+S **Certain :** les vases de l'atelier de Saqqarah, datés d'environ 664-525 av. J.-C., portent des instructions comme « à mettre sur sa tête » et « bandage ou embaumement avec ceci ».
+S **Probable :** la plupart des substances étaient importées, certaines de loin : cèdre et genévrier ou cyprès de Méditerranée, bitume probablement de la mer Morte, et résines de forêts tropicales d'Asie ou d'Afrique.
+S **Inconnu :** la recette exacte derrière chaque nom ancien de substance ; l'étude montre que certains noms, comme antiu, étaient des mélanges préparés par les embaumeurs, pas une matière première unique.
+K l'embaumement combinait le séchage au natron, le retrait du cerveau et des organes et des baumes antibactériens et antifongiques ; il pouvait prendre jusqu'à 70 jours.
+K les vases de l'atelier de Saqqarah, datés d'environ 664-525 av. J.-C., portent des instructions comme « à mettre sur sa tête » et « bandage ou embaumement avec ceci ».
+K la plupart des substances étaient importées, certaines de loin : cèdre et genévrier ou cyprès de Méditerranée, bitume probablement de la mer Morte, et résines de forêts tropicales d'Asie ou d'Afrique.
+U la recette exacte derrière chaque nom ancien de substance ; l'étude montre que certains noms, comme antiu, étaient des mélanges préparés par les embaumeurs, pas une matière première unique.
+===
+Des embaumeurs spécialisés desséchaient le corps au natron, retiraient le cerveau et les organes internes et le traitaient avec des huiles, des résines et des graisses qui combattaient la décomposition et l'odeur ; l'ensemble pouvait prendre jusqu'à 70 jours [s1].
+
+## Que faisait-on au corps ?
+
+Dans la procédure pharaonique aboutie, les embaumeurs desséchaient le corps au natron, retiraient le cerveau et les organes internes et appliquaient des substances qui agissaient contre les bactéries et les champignons, scellaient la peau et tenaient les tissus ensemble [s1].
+
+## Qu'a révélé un atelier de Saqqarah ?
+
+Un atelier d'embaumement à Saqqarah, daté d'environ 664-525 av. J.-C. et situé à quelques mètres au sud de la pyramide du roi Ounas, a changé la donne [s1]. Il comportait une salle souterraine pour retirer les organes et une structure en surface, et sa poterie comprenait 121 gobelets et bols portant des instructions et des noms de substances, comme « à mettre sur sa tête » ou « bandage ou embaumement avec ceci » [s1]. Les chercheurs ont analysé les résidus des vases et associé chaque mélange à son étiquette [s1].
+
+Différents mélanges servaient à différentes parties : certains pour la tête, d'autres pour les bandelettes de lin, d'autres pour laver le corps, adoucir la peau ou traiter le foie et l'estomac [s1]. Les ingrédients comprenaient des huiles ou goudrons de genévrier ou de cyprès et de cèdre, de la graisse animale, des huiles végétales, de la cire d'abeille et des résines comme l'élémi, le pistachier et le dammar [s1]. Ce n'était pas décoratif : résines, bitume et cire d'abeille combattent les microbes et l'odeur, les graisses et les huiles hydrataient la peau, et les goudrons et résines scellaient les pores et traitaient les bandelettes [s1].
+
+## D'où venaient les substances ?
+
+Surtout de l'étranger. Le cèdre, le genévrier, le cyprès, l'olivier et le pistachier ne poussent pas en Égypte ; leurs produits venaient très probablement du Levant et du bassin méditerranéen [s1]. Le bitume venait très probablement de la mer Morte [s1]. La résine de dammar ne vient que des forêts tropicales d'Asie, et l'élémi des forêts d'Asie ou d'Afrique : l'embaumement dépendait donc de routes commerciales allant bien au-delà de l'Égypte [s1]. L'étude a aussi résolu une énigme de vocabulaire : l'antiu, souvent traduit par myrrhe, était à Saqqarah un mélange que les embaumeurs fabriquaient avec des huiles ou goudrons de conifères et de la graisse animale [s1].
+
+Pour visiter la nécropole où se dressait l'atelier, lisez notre [[articles/saqqara-guide|guide de Saqqarah]] ; pour un roi dont la momie attire encore les foules, voyez [[films/king-tut|Toutânkhamon]], et pour ce qui est arrivé des siècles plus tard aux momies royales, lisez [[articles/royal-mummies-cache|pourquoi plus de 50 momies royales ont été cachées dans une seule tombe]] et [[articles/how-did-tutankhamun-die|comment Toutânkhamon est mort]].

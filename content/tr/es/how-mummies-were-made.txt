@@ -1,0 +1,29 @@
+# de07cc190b
+T ¿Cómo hacían las momias los egipcios?
+D Embalzadores especialistas secaban el cuerpo con natrón, extraían el cerebro y los órganos internos y lo trataban con aceites, resinas y grasas que combatían la descomposición y el olor; todo el proceso podía durar hasta 70 días. Los residuos de vasijas etiquetadas de un taller de Saqqara muestran ahora qué sustancias mezclaban exactamente y de dónde venían.
+S **Confirmado:** el embalsamamiento combinaba el secado con natrón, la extracción del cerebro y los órganos y bálsamos antibacterianos y antifúngicos; podía durar hasta 70 días.
+S **Confirmado:** las vasijas del taller de Saqqara, fechadas hacia 664-525 a. C., llevan instrucciones como «para poner en su cabeza» y «vendar o embalsamar con esto».
+S **Probable:** la mayoría de las sustancias eran importadas, algunas de muy lejos: cedro y enebro o ciprés del Mediterráneo, betún probablemente del mar Muerto y resinas de selvas tropicales de Asia o África.
+S **Desconocido:** la receta exacta que hay detrás de cada nombre antiguo de sustancia; el estudio muestra que algunos nombres, como antiu, eran mezclas preparadas por los embalsamadores, no una materia prima única.
+K el embalsamamiento combinaba el secado con natrón, la extracción del cerebro y los órganos y bálsamos antibacterianos y antifúngicos; podía durar hasta 70 días.
+K las vasijas del taller de Saqqara, fechadas hacia 664-525 a. C., llevan instrucciones como «para poner en su cabeza» y «vendar o embalsamar con esto».
+K la mayoría de las sustancias eran importadas, algunas de muy lejos: cedro y enebro o ciprés del Mediterráneo, betún probablemente del mar Muerto y resinas de selvas tropicales de Asia o África.
+U la receta exacta que hay detrás de cada nombre antiguo de sustancia; el estudio muestra que algunos nombres, como antiu, eran mezclas preparadas por los embalsamadores, no una materia prima única.
+===
+Los embalsamadores especialistas secaban el cuerpo con natrón, extraían el cerebro y los órganos internos y lo trataban con aceites, resinas y grasas que combatían la descomposición y el olor; todo el proceso podía durar hasta 70 días [s1].
+
+## ¿Qué le hacían al cuerpo?
+
+En el procedimiento faraónico desarrollado, los embalsamadores secaban el cuerpo con natrón, extraían el cerebro y los órganos internos y aplicaban sustancias que actuaban contra bacterias y hongos, sellaban la piel y mantenían los tejidos unidos [s1].
+
+## ¿Qué reveló un taller de Saqqara?
+
+Un taller de embalsamamiento en Saqqara, fechado hacia 664-525 a. C. y situado unos metros al sur de la pirámide del rey Unas, lo cambió [s1]. Tenía una sala subterránea para extraer los órganos y una estructura en superficie, y su cerámica incluía 121 vasos y cuencos con instrucciones y nombres de sustancias, como «para poner en su cabeza» o «vendar o embalsamar con esto» [s1]. Los investigadores analizaron los residuos de las vasijas y emparejaron cada mezcla con su etiqueta [s1].
+
+Distintas mezclas servían para distintas partes: unas para la cabeza, otras para las vendas de lino, otras para lavar el cuerpo, suavizar la piel o tratar el hígado y el estómago [s1]. Los ingredientes incluían aceites o breas de enebro o ciprés y de cedro, grasa animal, aceites vegetales, cera de abejas y resinas como el elemi, la pistacia y el dammar [s1]. No eran adorno: las resinas, el betún y la cera de abejas combaten los microbios y el olor, las grasas y los aceites hidrataban la piel, y las breas y resinas sellaban los poros y trataban los vendajes [s1].
+
+## ¿De dónde venían las sustancias?
+
+Sobre todo del extranjero. El cedro, el enebro, el ciprés, el olivo y la pistacia no crecen en Egipto; sus productos llegaban muy probablemente del Levante y de la cuenca mediterránea [s1]. El betún venía muy probablemente del mar Muerto [s1]. La resina de dammar procede solo de selvas tropicales de Asia, y el elemi de selvas de Asia o África, así que el embalsamamiento dependía de rutas comerciales que llegaban mucho más allá de Egipto [s1]. El estudio también resolvió un enigma de nombres: el antiu, a menudo traducido como mirra, era en Saqqara una mezcla que los embalsamadores fabricaban con aceites o breas de conífera y grasa animal [s1].
+
+Para visitar la necrópolis donde estaba el taller, lea nuestra [[articles/saqqara-guide|guía de Saqqara]]; para un rey cuya momia sigue atrayendo multitudes, vea [[films/king-tut|Tutankamón]], y para lo que pasó siglos después con las momias reales, lea [[articles/royal-mummies-cache|por qué se escondieron más de 50 momias reales en una sola tumba]] y [[articles/how-did-tutankhamun-die|cómo murió Tutankamón]].

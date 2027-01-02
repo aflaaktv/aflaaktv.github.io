@@ -1,0 +1,39 @@
+# 06c8989c59
+T ¿Se puede subir a las pirámides?
+D No. Subir sin permiso es delito desde la enmienda de 2020, castigado con al menos un mes de prisión y una multa de hasta 100.000 libras egipcias, o con una de las dos. Entrar en la Gran Pirámide sí está permitido, con una entrada aparte.
+S Subir está expresamente prohibido desde marzo de 2020; antes no había una prohibición escrita [s1].
+S La pena en la ley vigente: prisión de no menos de un mes y multa de no más de 100.000 libras egipcias, o una de las dos [s3].
+S Los periódicos que cubrieron la enmienda dieron la multa como de 10.000 a 100.000 libras [s1][s2].
+S Entrar en la Gran Pirámide cuesta una entrada adicional: 1.500 libras para un adulto extranjero, 150 para un egipcio, comprada junto con la entrada de la meseta [s5].
+S Fotografiar con el móvil en la meseta de Guiza es gratis [s5].
+K El Parlamento aprobó la enmienda el 5 de noviembre de 2019, tras incidentes que un miembro de la comisión legislativa llamó «actos de matones» contra antigüedades [s1].
+K En mayo de ese año un egipcio subió a lo alto de la Gran Pirámide, quitó partes de un tablón de madera usado para medir su altura y lanzó piedras a los guardias [s1].
+K En noviembre de 2018 una pareja danesa escaló la pirámide y se fotografió desnuda; el ministro de Antigüedades lo llamó «una violación de la moral pública» [s1].
+K El texto también castiga estar en un yacimiento arqueológico o un museo sin permiso, no solo subir [s3].
+U No se publican cifras oficiales de cuántas personas han sido castigadas con la enmienda.
+U No se conoce ningún caso publicado en el que se aplicara la duplicación por moral pública [s2][s3].
+===
+## Qué dice la ley
+La ley enmendada es la Ley de Protección de Antigüedades n.º 117 de 1983 [s3]. Egypt Independent informó de que la enmienda afectaba a la «ley n.º 177 de 1983» [s2]; ese número es erróneo. Tanto la ley vigente como el artículo añadido llevan el 117.
+
+El artículo añadido es el 45 bis (1): quien esté presente en un yacimiento arqueológico o un museo sin permiso, o suba a una antigüedad sin licencia, se enfrenta a prisión de no menos de un mes y a una multa de no más de 100.000 libras egipcias, o a una de las dos penas; la pena se duplica cuando el acto se vincula a un atentado contra la moral pública o a una ofensa al país [s3].
+
+## Por qué difieren las dos cifras
+El artículo solo fija un techo: una multa «que no supere las 100.000 libras» [s3]. La prensa que cubrió la enmienda dio un mínimo de 10.000 libras, así que su cifra va de 10.000 a 100.000 [s1][s2]. La diferencia está solo en el mínimo.
+
+## Qué está permitido hoy en la meseta de Guiza
+
+| Acto | Norma | Fuente |
+|---|---|---|
+| Subir a una pirámide o a una antigüedad | Prohibido y castigado | [s1][s3] |
+| Estar en el yacimiento sin permiso | Castigado | [s3] |
+| Entrar en la Gran Pirámide | Permitido con una entrada adicional | [s5] |
+| Entrar en la pirámide de Jafre | Permitido con una entrada adicional más barata | [s5] |
+| Fotografiar con el móvil | Gratis | [s5] |
+
+En la página oficial de reservas de la meseta de Guiza, la entrada a la meseta cuesta 700 libras para un adulto extranjero y 350 para un estudiante, y 60 y 30 para egipcios. Extras: la Gran Pirámide 1.500 y 150, Jafre 280 y 30, la tumba de Meresankh 200 y 20 [s5]. Así que quien quiera ver el interior paga otra entrada; nadie sube por fuera.
+
+## Dónde verlo
+La meseta abre a las 07:00 y el último acceso es a las 16:00, en verano y en invierno. La entrada es gratis para menores de seis años, para egipcios con necesidades especiales y para egipcios mayores de sesenta [s5].
+
+Para el día completo, desde las entradas hasta la Esfinge, lea [[articles/giza-guide|nuestra guía de la meseta de Guiza]]. Y para saber qué hay dentro de la Gran Pirámide antes de pagar el extra, lea [[articles/inside-the-great-pyramid|Dentro de la Gran Pirámide]].

@@ -1,0 +1,33 @@
+# 5450324376
+T Was geschah mit der weißen Verkleidung der Pyramiden?
+D Der größte Teil wurde abgetragen und als Baustein wiederverwendet. Die Pyramiden waren einst mit poliertem weißem Kalkstein verkleidet; im 19. Jahrhundert war diese glatte Haut fast überall verschwunden, und übrig blieb der stufige Kern, den man heute sieht.
+S **Sicher:** Die Große Pyramide war mit feinem weißen Kalkstein aus Tura verkleidet, bis er glänzte.
+S **Sicher:** Im 19. Jahrhundert war der größte Teil der Verkleidung abgetragen und für andere Bauten verwendet.
+S **Sicher:** Am Fuß der Großen Pyramide ist noch etwas Verkleidung erhalten, und ein Block ist in Edinburgh ausgestellt.
+S **Unbekannt:** wohin die meisten einzelnen Blöcke gelangten; sie wurden wiederverwendet, nicht erfasst.
+K Die Große Pyramide war mit feinem weißen Kalkstein aus Tura verkleidet, bis er glänzte.
+K Im 19. Jahrhundert war der größte Teil der Verkleidung abgetragen und für andere Bauten verwendet.
+K Am Fuß der Großen Pyramide ist noch etwas Verkleidung erhalten, und ein Block ist in Edinburgh ausgestellt.
+U wohin die meisten einzelnen Blöcke gelangten; sie wurden wiederverwendet, nicht erfasst.
+===
+Der größte Teil der weißen Verkleidung wurde abgetragen und als Baustein wiederverwendet. Die Pyramiden sind nicht zu Stufen verwittert: Menschen haben ihre glatte Außenhaut abgetragen, und im 19. Jahrhundert war davon fast nichts mehr übrig [s1].
+
+## Wie sah die Verkleidung aus?
+
+Die Große Pyramide des Cheops, um 2500 v. Chr. gebaut [s1], war mit einer Außenschicht aus feinem weißen Kalkstein verkleidet. Sie machte die Seiten vollkommen glatt und war bis zum Glänzen poliert, sodass die Pyramide in der Sonne geleuchtet haben muss [s1]. Die Verkleidungsblöcke kamen aus Steinbrüchen bei Tura, 15 Kilometer nilaufwärts von Gizeh [s1]. Was man heute mit den Augen abfährt, ist der rauere Kern darunter, nicht die fertige Oberfläche. Zum Bau selbst lesen Sie [[films/pyramids|wie die Pyramiden wirklich gebaut wurden]].
+
+## Wohin kamen die Steine?
+
+Sie wurden zu einem Steinbruch. National Museums Scotland stellt schlicht fest, dass im 19. Jahrhundert der größte Teil der Verkleidungsblöcke abgetragen und für andere Bauten verwendet worden war [s1]. Ein Bericht über die Große Pyramide sagt, die Verkleidung sei im Mittelalter abgetragen worden, um Paläste und Moscheen in Kairo zu bauen [s3]. Präzise geschnittener, hochwertiger Kalkstein neben einer wachsenden Stadt war wertvolles Material, und ihn zu nehmen war leichter, als neuen Stein zu brechen. Niemand hielt fest, wohin jeder Block kam; für die meisten Steine lautet die ehrliche Antwort also: in späteren Gebäuden, unidentifiziert.
+
+## Was ist noch zu sehen?
+
+Am Fuß der Großen Pyramide sind noch einige Verkleidungssteine zu sehen [s1], und die glatte Haube nahe der Spitze der Chephren-Pyramide zeigt dieselbe Idee an Ort und Stelle. Ein Block reiste viel weiter. Beim Straßenbau im Schutt am Fuß gefunden, wurde er 1872 von Waynman Dixon und James Grant mit Erlaubnis des ägyptischen Antikendienstes nach Edinburgh gebracht [s1]. Heute ist er im National Museum of Scotland ausgestellt, das ihn als den einzigen außerhalb Ägyptens gezeigten Pyramidenverkleidungsstein bezeichnet [s1].
+
+## Was sicher ist und was nicht
+
+- **Sicher:** Die Verkleidung war polierter weißer Kalkstein aus Tura, und der größte Teil wurde zur Wiederverwendung abgetragen [s1].
+- **Wahrscheinlich:** Viel davon ging in mittelalterliche und spätere Bauten in Kairo [s3].
+- **Unbekannt:** das Schicksal der meisten einzelnen Blöcke.
+
+Planen Sie den Besuch mit unserem [[articles/giza-guide|Führer zu den Pyramiden von Gizeh]], lesen Sie [[articles/who-built-the-pyramids|wer die Pyramiden baute]], und prüfen Sie vorher [[articles/climb-the-pyramids|ob Sie sie besteigen dürfen]].

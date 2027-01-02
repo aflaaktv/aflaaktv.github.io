@@ -1,0 +1,29 @@
+# de07cc190b
+T Como é que os egípcios faziam múmias?
+D Embalsamadores especializados secavam o corpo com natrão, retiravam o cérebro e os órgãos internos e tratavam-no com óleos, resinas e gorduras que combatiam a decomposição e o cheiro; todo o processo podia levar até 70 dias. Resíduos em vasos rotulados de uma oficina de Sacará mostram agora exatamente que substâncias misturavam, e de onde vinham.
+S **Certo:** o embalsamamento combinava a secagem com natrão, a remoção do cérebro e dos órgãos e bálsamos antibacterianos e antifúngicos; podia levar até 70 dias.
+S **Certo:** os vasos da oficina de Sacará, datados de cerca de 664-525 a.C., trazem instruções como «para pôr na cabeça dele» e «enfaixar ou embalsamar com isto».
+S **Provável:** a maioria das substâncias era importada, algumas de muito longe: cedro e zimbro ou cipreste do Mediterrâneo, betume provavelmente do mar Morto e resinas de florestas tropicais da Ásia ou de África.
+S **Desconhecido:** a receita exata por trás de cada nome antigo de substância; o estudo mostra que alguns nomes, como antiu, eram misturas feitas pelos embalsamadores, não uma matéria-prima única.
+K o embalsamamento combinava a secagem com natrão, a remoção do cérebro e dos órgãos e bálsamos antibacterianos e antifúngicos; podia levar até 70 dias.
+K os vasos da oficina de Sacará, datados de cerca de 664-525 a.C., trazem instruções como «para pôr na cabeça dele» e «enfaixar ou embalsamar com isto».
+K a maioria das substâncias era importada, algumas de muito longe: cedro e zimbro ou cipreste do Mediterrâneo, betume provavelmente do mar Morto e resinas de florestas tropicais da Ásia ou de África.
+U a receita exata por trás de cada nome antigo de substância; o estudo mostra que alguns nomes, como antiu, eram misturas feitas pelos embalsamadores, não uma matéria-prima única.
+===
+Embalsamadores especializados secavam o corpo com natrão, retiravam o cérebro e os órgãos internos e tratavam-no com óleos, resinas e gorduras que combatiam a decomposição e o cheiro; todo o processo podia levar até 70 dias [s1].
+
+## O que se fazia ao corpo?
+
+No procedimento faraónico desenvolvido, os embalsamadores secavam o corpo com natrão, retiravam o cérebro e os órgãos internos e aplicavam substâncias que agiam contra bactérias e fungos, selavam a pele e mantinham os tecidos unidos [s1].
+
+## O que revelou uma oficina de Sacará?
+
+Uma oficina de embalsamamento em Sacará, datada de cerca de 664-525 a.C. e situada a poucos metros a sul da pirâmide do rei Unas, mudou isso [s1]. Tinha uma sala subterrânea para retirar os órgãos e uma estrutura à superfície, e a sua cerâmica incluía 121 copos e tigelas com instruções e nomes de substâncias, como «para pôr na cabeça dele» ou «enfaixar ou embalsamar com isto» [s1]. Os investigadores analisaram os resíduos dos vasos e associaram cada mistura ao seu rótulo [s1].
+
+Misturas diferentes serviam partes diferentes: umas para a cabeça, outras para as ligaduras de linho, outras para lavar o corpo, amaciar a pele ou tratar o fígado e o estômago [s1]. Os ingredientes incluíam óleos ou alcatrões de zimbro ou cipreste e de cedro, gordura animal, óleos vegetais, cera de abelha e resinas como o elemi, a pistácia e o dammar [s1]. Não eram decoração: resinas, betume e cera de abelha combatem micróbios e odor, as gorduras e os óleos hidratavam a pele, e os alcatrões e resinas selavam os poros e tratavam as ligaduras [s1].
+
+## De onde vinham as substâncias?
+
+Sobretudo do estrangeiro. O cedro, o zimbro, o cipreste, a oliveira e a pistácia não crescem no Egito; os seus produtos vinham muito provavelmente do Levante e da bacia do Mediterrâneo [s1]. O betume vinha muito provavelmente do mar Morto [s1]. A resina de dammar vem apenas de florestas tropicais da Ásia, e o elemi de florestas da Ásia ou de África, por isso o embalsamamento dependia de rotas comerciais que chegavam muito além do Egito [s1]. O estudo também resolveu um enigma de nomes: o antiu, muitas vezes traduzido como mirra, era em Sacará uma mistura que os embalsamadores preparavam com óleos ou alcatrões de conífera e gordura animal [s1].
+
+Para visitar a necrópole onde estava a oficina, leia o nosso [[articles/saqqara-guide|guia de Sacará]]; para um rei cuja múmia ainda atrai multidões, veja [[films/king-tut|Tutankhamon]], e para o que aconteceu séculos depois às múmias reais, leia [[articles/royal-mummies-cache|porque é que mais de 50 múmias reais foram escondidas numa só tumba]] e [[articles/how-did-tutankhamun-die|como morreu Tutankhamon]].
