@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Kako so Egipčani usmerili piramide na sever?
+D Skoraj zagotovo z astronomijo, a natančne metode nihče ne pozna. Vzhodna stranica Velike piramide se od pravega severa odklanja le za približno tri kotne minute in obe tekmujoči razlagi, zvezde in senca enakonočja, se ujemata s to napako.
+S **Zanesljivo:** vzhodna stranica Velike piramide je približno tri kotne minute od prave črte sever-jug.
+S **Verjetno:** poldnevnik je določila astronomska metoda, saj je tako natančnost s prostim očesom težko doseči.
+S **Sporno:** Kate Spence je predlagala dve zvezdi, Mizara in Kochab, navpično poravnani.
+S **Sporno:** Glen Dash je predlagal senco palice ob jesenskem enakonočju, s podobno napako v svojem poskusu.
+K vzhodna stranica Velike piramide je približno tri kotne minute od prave črte sever-jug.
+K poldnevnik je določila astronomska metoda, saj je tako natančnost s prostim očesom težko doseči.
+K Kate Spence je predlagala dve zvezdi, Mizara in Kochab, navpično poravnani.
+U katero metodo so graditelji res uporabili; nobeno egipčansko besedilo, ki bi jo opisovalo, se v naših virih ni ohranilo.
+===
+Skoraj zagotovo z astronomijo, a o natančni metodi se še vedno prepirajo. Vzhodna stranica Velike piramide se od prave črte sever-jug odklanja le za tri kotne minute, dvajsetino stopinje, druge piramide v Gizi pa niso veliko slabše [s1]. Takšna natančnost naredi astronomsko metodo iskanja poldnevnika praktično gotovo [s1].
+
+## Zakaj je to tako težko?
+
+Graditelji niso imeli svetle zvezde na severnem nebesnem polu, v katero bi se lahko usmerili. Severnica je danes od pola oddaljena približno 43 kotnih minut, v času piramid pa približno 25 stopinj [s1]. Očitna sončna metoda, razpolovitev smeri sončnega vzhoda in zahoda, v praksi odpove: potrebuje popolnoma raven obzor, ki ga Giza nima, zrak ob obzorju ukrivi podobo sonca, položaj sonca pa se čez dan spreminja [s1].
+
+## Metoda dveh zvezd
+
+Leta 2000 je egiptologinja Kate Spence predlagala, da so graditelji uporabili dve zvezdi na nasprotnih straneh pola, Mizara in Kochab. Črta, ki ju povezuje, gre skoraj natančno skozi pol, zato je, ko sta stali navpično poravnani, svinčnica, spuščena v tistem trenutku, na tleh označila sever [s1]. Njena najmočnejša podpora je vzorec: majhne napake piramid v Gizi se sistematično spreminjajo z datumi kraljev, natanko tako, kot bi povzročil počasen premik pola, precesija [s1]. Šibkost je praktična. Svinčnica bi morala biti zelo dolga, opazovalec daleč, črto pa bi bilo na temnem nebu težko videti [s1].
+
+## Metoda sence ob enakonočju
+
+Inženir Glen Dash je predlagal sončno različico: palico oziroma gnomon, katere senco so spremljali ob jesenskem enakonočju, ko sta dan in noč skoraj enaka. Metodo je preizkusil v Connecticutu in dobil napako, podobno napaki usmeritve piramid [s2]. Velika piramida, Kefrenova piramida in Rdeča piramida v Dahšurju so bile poravnane znotraj ene petnajstine stopinje [s2]. Dash sam ugotavlja, da so morda uporabili sonce in zvezde ali njuno kombinacijo [s2].
+
+## Kaj je zanesljivo in kaj ne
+
+- **Zanesljivo:** usmeritev je natančna na nekaj kotnih minut [s1][s2].
+- **Verjetno:** smer je določila astronomija, ne ugibanje [s1].
+- **Neznano:** zvezde, senca ali oboje.
+
+Izid si oglejte na kraju samem z našim [[articles/giza-guide|vodnikom po Gizi]], preberite [[articles/who-built-the-pyramids|kdo je zgradil piramide]] in poglejte, [[films/pyramids|kako so jih gradili]].
