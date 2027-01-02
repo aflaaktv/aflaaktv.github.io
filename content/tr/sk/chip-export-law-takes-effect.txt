@@ -1,0 +1,20 @@
+# e044a9bd38
+T Pravidlá vývozu amerických čipov sa stávajú zákonom a Kongres určuje minimum
+D Zákon o modernizácii exportných kontrol z roku 2026 vstupuje do platnosti 1. januára bez podpisu prezidenta, po tom, čo ho obe komory schválili bez jediného hlasu proti. Presúva pravidlá vývozu pokročilých čipov z vyhlášok ministerstva obchodu do zákona.
+K S. 6088 vstupuje do platnosti 1. januára 2027 bez podpisu prezidenta
+K Senát ho schválil jednomyseľným súhlasom a Snemovňa reprezentantov 331 ku 0
+K Presúva základné pravidlá vývozu čipov z vyhlášok ministerstva obchodu do zákona
+U Ako bude ministerstvo obchodu uplatňovať podrobnosti v praxi
+U Čo sa stane so zásielkami, ktoré sú už na ceste, a ako odpovie Čína
+===
+Zákon o modernizácii exportných kontrol z roku 2026, S. 6088, vstupuje do platnosti 1. januára 2027 bez podpisu prezidenta. Donald Trump 27. decembra uviedol, že ho ani nepodpíše, ani nevetuje. Kongres ho schválil o týždeň skôr bez jediného hlasu proti: Senát jednomyseľným súhlasom 20. decembra a Snemovňa reprezentantov 331 ku 0 21. decembra [congress] [tlc].
+
+Návrh sa dostal k prezidentovi 21. decembra a podľa článku I, oddielu 7 ústavy sa návrh, ktorý prezident do desiatich dní, okrem nedelí, ani nepodpíše, ani nevráti, stáva zákonom bez jeho podpisu, kým Kongres zasadá. Táto lehota sa končí 1. januára, a preto zákon vstupuje do platnosti dnes, a nie po podpise [tlc] [congress].
+
+Mení sa to, odkiaľ pravidlá pochádzajú. Doteraz kontroly vývozu pokročilých čipov určoval Úrad pre priemysel a bezpečnosť ministerstva obchodu vo vyhláškach vydaných podľa zákona o reforme exportných kontrol z roku 2018 a administratíva ich mohla sama sprísniť či uvoľniť. Zákon zapisuje hlavné obmedzenia do zákona, takže minimum teraz určuje Kongres; úrad kontroly naďalej vykonáva [tlc].
+
+Rozširuje sa aj rozsah: zákon zahŕňa vzdialený a cloudový prístup a spojeneckých dodávateľov zariadení na výrobu čipov, vrátane ASML v Holandsku, zvyšuje pokuty za porušenie, pridáva sledovanie pokročilých čipov a umožňuje spätné skúmanie na desať rokov [tlc] [ap].
+
+Trump 27. decembra v príspevku tvrdil, že zákon nie je potrebný, že výkonná moc už má dosť právomocí a že poškodí vzťah s Čínou a chystaný čínsky záväzok zdvojnásobiť nákupy amerického poľnohospodárskeho tovaru; 24. decembra NBC News povedal, že ho podpíše. Čínske ministerstvo obchodu 25. decembra varovalo, že ak sa návrh stane zákonom, prijme protiopatrenia, a Reuters uviedol, že Peking ako odpoveď zvažuje nové obmedzenia vývozu vzácnych zemín [tlc]. Associated Press píše, že opatrenia môžu napnúť vzťahy medzi Washingtonom a Pekingom a narušiť dodávateľské reťazce polovodičov [ap].
+
+Otvorené zostáva, ako bude Úrad pre priemysel a bezpečnosť uplatňovať podrobnosti, čo zákon urobí so zásielkami, ktoré sú už na ceste, a ako odpovie Peking. Text a dátum účinnosti nie sú sporné; vymáhanie áno [tlc] [ap].

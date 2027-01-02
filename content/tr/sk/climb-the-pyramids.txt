@@ -1,0 +1,39 @@
+# 06c8989c59
+T Dá sa vyliezť na pyramídy?
+D Nie. Lezenie bez povolenia je od novely z roku 2020 trestné, najmenej mesiacom väzenia a pokutou do 100 000 egyptských libier, alebo obojím. Do Veľkej pyramídy sa vstúpiť smie, so zvláštnym lístkom.
+S Lezenie je výslovne zakázané od marca 2020; predtým nebolo zakázané písomne [s1].
+S Trest v platnom zákone: odňatie slobody najmenej na jeden mesiac a pokuta najviac 100 000 egyptských libier, alebo jeden z týchto trestov [s3].
+S Noviny, ktoré o novele písali, uvádzali pokutu od 10 000 do 100 000 libier [s1][s2].
+S Vstup do Veľkej pyramídy stojí zvláštny lístok: 1 500 libier pre dospelého cudzinca, 150 pre Egypťana, kupuje sa s lístkom na plošinu [s5].
+S Fotografovanie telefónom na plošine v Gíze je zdarma [s5].
+K Parlament novelu schválil 5. novembra 2019, po incidentoch, ktoré člen legislatívneho výboru nazval „chuligánskymi činmi“ proti pamiatkam [s1].
+K V máji toho roku Egypťan vyliezol na vrchol Veľkej pyramídy, zhodil časti drevenej dosky, ktorou sa meria jej výška, a hádzal kamene na strážcov [s1].
+K V novembri 2018 dánsky pár vyliezol na pyramídu a vyfotografoval sa nahý; minister pamiatok to nazval „porušením verejnej morálky“ [s1].
+K Text trestá aj pobyt na archeologickej lokalite alebo v múzeu bez povolenia, nielen lezenie [s3].
+U Oficiálne čísla o tom, koľko ľudí bolo podľa novely potrestaných, sa nezverejňujú.
+U Nie je známy žiadny publikovaný prípad, keď bolo uplatnené zdvojnásobenie za verejnú morálku [s2][s3].
+===
+## Čo hovorí zákon
+Novelizovaným zákonom je zákon o ochrane pamiatok č. 117 z roku 1983 [s3]. Egypt Independent novelu opísal ako zásah do „zákona č. 177 z roku 1983“ [s2]; to číslo je chybné. Platný zákon aj pridaný článok nesú 117.
+
+Pridaný článok je 45 bis (1): kto je prítomný na archeologickej lokalite alebo v múzeu bez povolenia alebo kto lezie na pamiatku bez licencie, čelí odňatiu slobody najmenej na jeden mesiac a pokute najviac 100 000 egyptských libier, alebo jednému z týchto trestov; trest sa zdvojnásobí, ak je čin spojený s porušením verejnej morálky alebo s urážkou krajiny [s3].
+
+## Prečo sa obe čísla líšia
+Článok stanovuje len strop: pokutu „najviac 100 000 libier“ [s3]. Tlač, ktorá o novele písala, uvádzala spodnú hranicu 10 000 libier, takže jej číslo ide od 10 000 do 100 000 [s1][s2]. Rozdiel je len v spodnej hranici.
+
+## Čo je dnes na plošine v Gíze dovolené
+
+| Čin | Pravidlo | Zdroj |
+|---|---|---|
+| Lezenie na pyramídu alebo pamiatku | Zakázané a trestné | [s1][s3] |
+| Pobyt na lokalite bez povolenia | Trestný | [s3] |
+| Vstup do Veľkej pyramídy | Povolený so zvláštnym lístkom | [s5] |
+| Vstup do Chufuovej pyramídy | Povolený s lacnejším zvláštnym lístkom | [s5] |
+| Fotografovanie telefónom | Zdarma | [s5] |
+
+Na oficiálnej rezervačnej stránke plošiny v Gíze stojí vstup na plošinu 700 libier pre dospelého cudzinca a 350 pre študenta, pre Egypťanov 60 a 30. Príplatky: Veľká pyramída 1 500 a 150, Chufuova 280 a 30, hrobka Meresanch 200 a 20 [s5]. Návštevník, ktorý chce vidieť dovnútra, teda platí ďalší lístok; zvonku nelezie nikto.
+
+## Kde to vidieť
+Plošina sa otvára o 07:00 a posledný vstup je o 16:00, v lete aj v zime. Vstup je zdarma pre deti do šiestich rokov, pre Egypťanov so zdravotným postihnutím a pre Egypťanov nad šesťdesiat [s5].
+
+Na celý deň, od lístkov po Sfingu, čítajte [[articles/giza-guide|nášho sprievodcu plošinou v Gíze]]. A aby ste vedeli, čo je vo Veľkej pyramíde, skôr než zaplatíte za príplatok, čítajte [[articles/inside-the-great-pyramid|Vo Veľkej pyramíde]].
