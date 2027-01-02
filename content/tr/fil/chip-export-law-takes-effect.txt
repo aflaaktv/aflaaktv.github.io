@@ -1,0 +1,20 @@
+# e044a9bd38
+T Batas sa pag-export ng chip ng US, batas na ngayon, at ang Kongreso ang nagtatakda ng pinakamababa
+D Ang Export Controls Modernization Act of 2026 ay naging batas noong 1 Enero nang walang lagda ng pangulo, matapos naipasa ng dalawang kapulungan nang walang tutol na boto. Inilalabas nito ang mga tuntunin sa pag-export ng advanced na chip mula sa regulasyon ng Kagawaran ng Kalakalan papunta sa batas.
+K ang S. 6088 ay naging batas noong 1 Enero 2027 nang walang lagda ng pangulo
+K pinasa ito ng Senado sa pamamagitan ng unanimous consent at ng Kamara sa 331 laban sa 0
+K inilalabas nito ang mga pangunahing tuntunin sa pag-export ng chip mula sa regulasyon ng Kagawaran ng Kalakalan papunta sa batas
+U paano ipatutupad ng Kagawaran ng Kalakalan ang detalye sa praktika
+U ano ang mangyayari sa mga kargamentong nasa biyahe pa, at paano tutugon ang China
+===
+Ang Export Controls Modernization Act of 2026, S. 6088, ay naging batas noong 1 Enero 2027 nang walang lagda ng pangulo. Sinabi ni Donald Trump noong 27 Disyembre na hindi niya ito pipirmahan ni bibiguin. Ipinasá ng Kongreso ang panukala noong nakaraang linggo nang walang tutol na boto: ang Senado sa pamamagitan ng unanimous consent noong 20 Disyembre, at ang Kamara sa 331 laban sa 0 noong 21 Disyembre [congress] [tlc].
+
+Naabot ng panukala ang pangulo noong 21 Disyembre, at sa ilalim ng Artikulo I, Seksyon 7 ng Konstitusyon, ang panukalang hindi niya pinipirmahan ni ibinabalik sa loob ng sampung araw, maliban sa Linggo, ay nagiging batas nang walang lagda niya habang naka-sesyon pa ang Kongreso. Nagtatapos ang panahong iyon sa 1 Enero, kaya nga may bisa ang batas ngayon at hindi pagkatapos ng seremonya ng paglagda [tlc] [congress].
+
+Ang binabago nito ay kung saan nagmumula ang mga tuntunin. Hanggang ngayon, ang mga kontrol sa pag-export ng advanced na chip ay itinatakda ng Bureau of Industry and Security ng Kagawaran ng Kalakalan sa mga regulasyong inilabas sa ilalim ng Export Control Reform Act of 2018, na maaaring higpitan o luwagan ng isang administrasyon nang mag-isa. Isinusulat ng batas ang mga pangunahing paghihigpit sa batayan, kaya ang Kongreso na ngayon ang nagtatakda ng pinakamababa; ang bureau pa rin ang nagpapatupad ng mga kontrol [tlc].
+
+Lumalawak din ang saklaw: pinalalawak ng batas ang saklaw sa remote at cloud access at sa mga ally na tagapagtustos ng kagamitan sa paggawa ng chip, kasama ang ASML sa Netherlands, itinataas ang mga parusa sa paglabag, nagdaragdag ng pagsubaybay sa advanced na chip at nagpapahintulot ng sampung taong pagbabalik-tanaw [tlc] [ap].
+
+Nangatuwiran si Trump sa isang post noong 27 Disyembre na hindi kailangan ang batas, na sapat na ang awtoridad ng ehekutibo, at na makakasira ito sa ugnayan sa China at sa isang nakabinbing pangako ng China na doblehin ang pagbili ng mga produktong agrikultural ng Amerika; sinabi niya sa NBC News noong 24 Disyembre na pipirmahan niya ito. Nagbabala ang Ministri ng Kalakalan ng China noong 25 Disyembre na gagawa ito ng mga kontra-hakbang kung magiging batas ang panukala, at iniulat ng Reuters na tinatimbang ng Beijing ang mga bagong limitasyon sa pag-export ng rare earth bilang tugon [tlc]. Iniulat ng Associated Press na ang mga hakbang ay may panganib na papaniitin ang ugnayan ng Washington at Beijing at gambalain ang supply chain ng semiconductor [ap].
+
+Ang bukas pa ay kung paano ipatutupad ng Bureau of Industry and Security ang detalye, ano ang epekto ng batas sa mga kargamentong nasa biyahe pa, at paano tutugon ang Beijing. Ang teksto at ang petsa ng bisa ay hindi pinag-uusapan; ang pagpapatupad ang pinag-uusapan [tlc] [ap].
