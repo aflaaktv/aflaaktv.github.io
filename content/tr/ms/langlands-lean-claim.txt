@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T Akaun tanpa nama mendakwa bukti Lean bagi timbal balik Langlands. Enam daripada lapan semakan komputer telah lulus
+D Repositori 18.16 juta baris kod Lean, disiarkan pada 29 Disember, mendakwa sebahagian besar program Langlands untuk GL(n) atas medan nombor. Seorang ahli matematik MIT telah menyemak bahawa bukti itu sepadan dengan pernyataan penulis, belum lagi bahawa pernyataan itu bermaksud seperti namanya.
+K Repositori itu awam, tanpa nama, dan mengandungi 18,164,373 baris Lean pada commit yang disemak
+K Sutherland melaporkan 6 daripada 8 semakan lulus dan 2 tanpa keputusan, dan tiada yang ditolak
+K Semakan itu meliputi 3,858 pernyataan, 29 daripadanya hasil utama
+U Sama ada 37,779 baris takrif itu menangkap konjektur sepenuhnya
+U Siapa yang menulis bukti itu, dan sama ada AI digunakan untuk menghasilkannya
+===
+Pada 29 Disember sebuah akaun GitHub tanpa nama, constantterm, membuka kepada umum repositori kod Lean yang mendakwa bukti bagi sebahagian besar program Langlands untuk kumpulan linear umum atas medan nombor. Pada commit yang disemak Andrew Sutherland, repositori itu mengandungi 129,496 fail Lean dan 18,164,373 baris. Penulis tidak menerbitkan kertas bersama; README hanya beberapa baris, ditandatangani "anonymous" [suth] [fork].
+
+Sutherland, seorang ahli matematik di MIT, membina pustaka itu pada mesin terasing dengan rangkaian dipotong, mengeksport bukti, dan menyemak eksport itu pada mesin kedua yang tidak pernah menerima sumber. Halamannya, dikemas kini terakhir pada 31 Disember jam 23:42 UTC, merekodkan 6 daripada 8 semakan lulus dan 2 yang tidak memberi keputusan kerana eksport terlalu besar bagi salah satu alat. Tiada yang ditolak [suth].
+
+Apa yang semakan itu tetapkan lebih sempit daripada tajuk berita. Ia menunjukkan bukti itu sepadan dengan 3,858 pernyataan dalam fail cabaran penulis, 29 daripadanya hasil utama, dengan aksiom yang sama. Ia tidak menunjukkan pernyataan itu bermaksud seperti namanya: fail cabaran mentakrifkan segala yang digunakan dalam 37,779 baris, dan satu takrif yang secara senyap menyempitkan sesuatu konjektur akan meninggalkan bukti sah bagi teorem yang lebih lemah. Bacaan takrif itu ialah semakan yang masih perlu dibuat, oleh manusia bukan kernel [suth] [fork].
+
+Dakwaan itu, seperti yang diringkaskan Michael Rubinstein dari Waterloo, ialah Langlands setempat untuk GL(n); timbal balik dalam kedua-dua arah dan kefungsian bagi hasil darab sekatan skalar; keautomorfan motif, Hasse-Weil dan berat-monodromi; dan konjektur analitik yang menyertainya, termasuk hipotesis Riemann umum, Ramanujan pada setiap tempat, konjektur nilai eigen Selberg dan Sato-Tate [rubin].
+
+Siapa yang menulisnya, dan dengan bantuan apa, tidak diketahui. README hanya menyebut "anonymous", dan Lean menyemak bukti siapa pun atau apa pun yang menghasilkannya. Gambaran keseluruhan repositori oleh Rubinstein dan kertas 279 halaman tentang struktur bukti itu ditulis oleh model AI, Claude Opus 5.6, Codex Astra 6.3 dan Gemini Neon, atas permintaannya; itu menggambarkan dokumentasi, bukan cara bukti itu sendiri dibuat. ForkLog mencatat dakwaan Disember lebih awal tentang bukti berbantukan AI, oleh Levent Alpoge dan rakan-rakan serta dalam pracetak OpenAI, dan melaporkan tiada kaitan yang terbukti dengan repositori ini [rubin] [fork].
+
+Dua perkara patut diasingkan. Jika takrif itu bertahan semakan, ini akan menjadi hasil yang ahli matematik jangkakan perlu ditunggu jauh lebih lama; Hector Pasten dari Universiti Katolik Kepausan Chile memberitahu Scientific American begitu. Dan tiada apa di sini yang memecahkan penyulitan atau menyelesaikan konjektur melalui kenyataan akhbar: hipotesis Riemann antara dakwaan itu, dan dakwaan kekal sebagai dakwaan sehingga ahli matematik membaca takrif dan kertas yang menyertainya [fork].
