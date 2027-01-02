@@ -7,7 +7,6 @@ import { href } from '../data/langs.js';
 import { ui } from '../data/ui.js';
 import { atlas } from '../data/atlas.js';
 import { domains } from '../data/domains.js';
-import { num } from '../data/ui.js';
 const { lang, pic = 'hatdawn' } = Astro.props;
 const w = tw(lang), u = ui[lang], A = atlas(lang), p = credit(pic), egypt = guideHref(lang, 'egypt');
 const find = { lang, guides: Object.keys(guideTours), none: w.none, travel: [{ t: w.egypt, to: egypt, pic: 'giza' }, ...places(lang).map(({ name, to, pic }) => ({ t: name, to, pic }))] };
@@ -28,7 +27,7 @@ const top = domains(lang).slice().sort((a, b) => b.n() - a.n()).slice(0, 6);
       <button class="searchbtn" type="submit">{u.search}</button></div>
       <ol class="travelhits" id="travel-hits" aria-live="polite" hidden></ol>
     </form>
-    <nav class="jump" aria-label={A.subject}>{top.map((d) => <a href={href(lang, d.to)}>{d.name} <small>{num(lang, d.n())}</small></a>)}</nav>
+    <nav class="jump" aria-label={A.subject}>{top.map((d) => <a href={href(lang, d.to)}>{d.name}</a>)}</nav>
   </div>
 </header>
 <script type="application/json" id="travel-index" set:html={JSON.stringify(find).replace(/</g, '\\u003c')} />

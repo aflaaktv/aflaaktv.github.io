@@ -5,9 +5,9 @@ import { reading, label } from '../data/reading.js';
 import { paths } from '../data/paths.js';
 import { picOf } from '../data/pictures.js';
 import { href } from '../data/langs.js';
-import { ui, num } from '../data/ui.js';
+import { ui } from '../data/ui.js';
 import '../styles/atlas.css';
 const { lang, field, not } = Astro.props;
 const list = reading.filter((t) => t.slug !== not && t.tongues.includes(lang) && (t.within === field || paths.find((p) => p.slug === t.within)?.within === field));
 ---
-{list.length > 0 && <section class="band ways"><h2>{label(lang)}</h2><ul class="entries four">{list.map((t) => <li><a href={href(lang, t.to)}><Photo name={picOf(t.steps(lang)[0])} alt="" sizes="(max-width:860px) 34vw, 24vw" /><span class="words"><strong>{t.name(lang)}</strong><span class="sub">{ui[lang].articles} · {num(lang, t.steps(lang).length)}</span></span></a></li>)}</ul></section>}
+{list.length > 0 && <section class="band ways"><h2>{label(lang)}</h2><ul class="entries four">{list.map((t) => <li><a href={href(lang, t.to)}><Photo name={picOf(t.steps(lang)[0])} alt="" sizes="(max-width:860px) 34vw, 24vw" /><span class="words"><strong>{t.name(lang)}</strong></span></a></li>)}</ul></section>}
