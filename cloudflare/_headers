@@ -1,0 +1,16 @@
+/*
+  Cache-Control: max-age=600
+  X-Content-Type-Options: nosniff
+  Access-Control-Allow-Origin: *
+/_a/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/photo/*
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+/earth/*
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex, nofollow
+  Content-Security-Policy: connect-src 'self'; form-action 'self'
