@@ -9,6 +9,7 @@ import { speaks } from '../data/pages.js';
 import { used, thin, latest } from '../data/atlas.js';
 import { subjects } from '../data/subjects.js';
 import { paths } from '../data/paths.js';
+import { reading } from '../data/reading.js';
 import { posts, thin as short } from '../community/pages.js';
 import { support } from '../data/support.js';
 import { community } from '../community/config.js';
@@ -21,6 +22,7 @@ export async function sitemapEntries() {
   const add = (path, codes, mod, extra = () => '') => { for (const c of codes) out.push({ lang: c, xml: `<url><loc>${abs(c, path)}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}${extra(c)}</url>` }); };
   add('', all, [news[0].date, articles[0]?.date ?? ''].sort().pop()); add('films/', all, online(videos[0]));  add('map/', all, news[0].date); add('write/', all); add('support/', Object.keys(support)); add('guess/', all);
   add('travel/', all); for (const p of paths) add(`topics/${p.slug}/`, all, [...p.films, ...p.shorts, ...p.news, ...p.articles].map((v) => online(v)).sort().pop());
+  for (const t of reading) add(t.to, t.tongues, t.items.map((x) => x.updated ?? x.date).sort().pop());
   add('encyclopedia/', all, latest()); for (const c of used) if (!thin(c)) add(`encyclopedia/${c}/`, all, latest(c));
   for (const s of subjects) add(`encyclopedia/${s.slug}/`, all, latest());
   add('news/', newsLangs, news[0].date); add('evidence/', claimLangs); for (const p of ['about', 'privacy', 'credits']) add(`${p}/`, speaks(p));

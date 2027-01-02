@@ -1,0 +1,27 @@
+---
+// A reading path: the articles of one subject in order, each with its answer in short (src/data/reading.js).
+import Base from '../../../../layouts/Base.astro';
+import Photo from '../../../../components/Photo.astro';
+import State from '../../../../components/State.astro';
+import Crumbs from '../../../../components/Crumbs.astro';
+import Reading from '../../../../components/Reading.astro';
+import { ui, mins } from '../../../../data/ui.js';
+import { reading, label } from '../../../../data/reading.js';
+import { paths } from '../../../../data/paths.js';
+import { langPaths, abs, minutes } from '../../../../lib/content.js';
+import { trailLd } from '../../../../lib/trail.js';
+import { href, site } from '../../../../data/langs.js';
+import { picOf, credit } from '../../../../data/pictures.js';
+import '../../../../styles/atlas.css';
+export const getStaticPaths = () => reading.flatMap((t) => langPaths(t.tongues).map((p) => ({ params: { ...p.params, field: t.within, slug: t.slug }, props: { ...p.props, slug: t.slug } })));
+const { lang, slug } = Astro.props;
+const t = reading.find((x) => x.slug === slug), u = ui[lang], name = t.name(lang), steps = t.steps(lang), pic = picOf(steps[0]), field = paths.find((p) => p.slug === t.within);
+const trail = [[u.home, href(lang)], [field.name(lang), href(lang, field.to)], [name, href(lang, t.to)]];
+const ld = [{ '@type': 'CollectionPage', name, url: abs(lang, t.to), inLanguage: lang, mainEntity: { '@type': 'ItemList', itemListOrder: 'https://schema.org/ItemListOrderAscending', numberOfItems: steps.length, itemListElement: steps.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(lang, `articles/${x.slug}/`), name: x[lang].title })) } }, trailLd(trail)];
+---
+<Base lang={lang} path={t.to} title={name} desc={`${name}: ${steps.map((x) => x[lang].title).join(' · ')}`} alts={t.tongues} ld={ld} image={`${site}/photo/og-${pic}.jpg`}>
+  <header class="hero slim" style={`--c:${credit(pic).c}`}><div class="cam"><Photo name={pic} alt="" eager /></div><div class="say"><Crumbs trail={trail} /><h1>{name}</h1></div></header>
+  <section class="band"><p class="sub">{label(lang)} · {mins(lang, steps.reduce((n, x) => n + minutes(x[lang].body), 0))}</p>
+    <ol class="steps">{steps.map((x) => <li><a href={href(lang, `articles/${x.slug}/`)}><Photo name={picOf(x)} alt="" sizes="(max-width:700px) 34vw, 300px" /><span class="words"><strong>{x[lang].title}</strong><span class="dek">{x[lang].dek}</span><State s={x.state} lang={lang} /></span></a></li>)}</ol></section>
+  <Reading lang={lang} field={t.within} not={slug} />
+</Base>
