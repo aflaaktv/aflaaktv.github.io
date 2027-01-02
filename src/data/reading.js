@@ -7,9 +7,9 @@ import { articles } from '../lib/content.js';
 import { sectionWords } from './section-words.js';
 const LIST = {
   'ancient-history': {
-    pyramids: 'who-built-the-pyramids inside-the-great-pyramid bent-pyramid pyramids-true-north pyramid-casing-stones why-stop-building-pyramids sudan-pyramids climb-the-pyramids',
+    pyramids: 'who-built-the-pyramids inside-the-great-pyramid bent-pyramid pyramids-true-north pyramid-casing-stones why-stop-building-pyramids sudan-pyramids climb-the-pyramids sahure-burial-chamber-found',
     pharaohs: 'how-mummies-were-made hatshepsut-statues-broken abu-simbel-sun serapeum-saqqara nefertiti-missing-eye how-did-tutankhamun-die curse-of-the-pharaohs royal-mummies-cache memnon-singing-statue how-did-cleopatra-die ancient-alexandria-today',
-    rome: 'roman-daily-life roman-legion-organisation how-roman-engineering-worked roman-roads-straight roman-aqueducts-how roman-concrete-secret roman-hypocaust-heating colosseum-how-it-worked pompeii-eruption-79ad fall-of-western-roman-empire',
+    rome: 'why-the-year-starts-on-january-1 roman-daily-life roman-legion-organisation how-roman-engineering-worked roman-roads-straight roman-aqueducts-how roman-concrete-secret roman-hypocaust-heating colosseum-how-it-worked pompeii-eruption-79ad fall-of-western-roman-empire',
     greece: 'ancient-greek-democracy sparta-daily-life parthenon-how-built ancient-olympic-games alexander-great-empire',
     mesopotamia: 'mesopotamia-cities ziggurats-explained gilgamesh-epic hammurabi-code babylon-hanging-gardens cyrus-and-persian-empire persepolis-ancient-city',
     writing: 'who-invented-writing cuneiform-first-writing who-invented-the-alphabet rosetta-stone-deciphered undeciphered-ancient-scripts',
@@ -22,7 +22,7 @@ const LIST = {
     india: 'indus-valley-civilization mohenjo-daro-ancient-city indus-script-undeciphered ashoka-pillars ajanta-caves',
     china: 'terracotta-army great-wall-of-china-built ancient-chinese-inventions silk-road-origins forbidden-city-history',
     golden: 'house-of-wisdom-baghdad al-khwarizmi-algebra ibn-al-haytham-optics',
-    objects: 'are-ancient-mystery-objects-real antikythera-mechanism baghdad-battery dendera-light crystal-skulls piri-reis-map voynich-manuscript atlantis-evidence bermuda-triangle-evidence',
+    objects: 'are-ancient-mystery-objects-real antikythera-mechanism baghdad-battery dendera-light crystal-skulls piri-reis-map voynich-manuscript atlantis-evidence bermuda-triangle-evidence phaistos-disc tutankhamun-iron-dagger nebra-sky-disc nazca-lines saqqara-bird',
   },
   'space-science': {
     sky: 'sky-2027 eclipse-2027-cities eclipse-2027-egypt full-moons-2027 next-blood-moon meteor-showers-2027 quadrantids-2027-guide',
@@ -30,6 +30,7 @@ const LIST = {
     deepspace: 'orion-nebula-naked-eye dark-matter roman-hubble-webb wow-signal',
     skyfacts: 'northern-lights-explained why-is-the-sky-blue how-to-watch-solar-eclipse-safely',
   },
+  technology: { fire: 'how-flashover-works why-illegal-fireworks-kill' },
   'earth-nature': {
     ecosystems: 'how-does-an-ecosystem-work what-is-a-food-web what-is-a-biome what-is-biodiversity what-is-a-keystone-species why-do-we-need-pollinators why-are-rainforests-so-biodiverse why-do-coral-reefs-bleach what-happens-when-a-species-goes-extinct why-did-dinosaurs-go-extinct',
     migration: 'why-do-animals-migrate how-do-animals-know-when-to-migrate how-do-animals-navigate why-do-birds-fly-in-v-formation why-do-monarch-butterflies-migrate how-do-salmon-return-to-their-river',
@@ -42,7 +43,7 @@ const LIST = {
   geography: {
     continents: 'what-is-a-continent how-many-continents-are-there why-is-europe-a-continent how-many-countries-are-there what-is-the-largest-country-in-the-world what-is-the-smallest-country-in-the-world',
     land: 'how-were-the-himalayas-formed what-is-the-ring-of-fire how-do-glaciers-shape-the-land what-is-the-largest-desert why-is-australia-so-dry',
-    water: 'how-many-oceans-are-there how-deep-is-the-ocean why-is-the-ocean-salty what-is-a-monsoon what-is-a-watershed why-do-rivers-flood why-does-the-amazon-river-carry-so-much-water why-is-the-dead-sea-shrinking',
+    water: 'how-many-oceans-are-there how-deep-is-the-ocean why-is-the-ocean-salty what-is-a-monsoon what-is-a-watershed why-do-rivers-flood why-does-the-amazon-river-carry-so-much-water why-is-the-dead-sea-shrinking what-is-a-river-delta',
   },
   economy: {
     gold: 'gold-karats gold-gram-price why-gold-moves gold-forecasts-2027',

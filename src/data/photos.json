@@ -3866,5 +3866,170 @@
    "The facade and columns of the temple of Hathor at Dendera, near Luxor",
    "واجهة وأعمدة معبد حتحور في دندرة قرب الأقصر"
   ]
+ },
+ "flashover": {
+  "w": 1280,
+  "h": 897,
+  "x": 45,
+  "y": 45,
+  "c": "#3a1f14",
+  "by": "Airman 1st Class Kenneth Norman, U.S. Air Force",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:97th_CES_fire_department_conducts_flashover_training_120828-F-QX786-116.jpg",
+  "cap": [
+   "Firefighters watching a flashover during a training burn: the gas layer at the ceiling ignites across the whole room",
+   "رجال إطفاء يشاهدون فلاش أوفر في تدريب: طبقة الغاز عند السقف تشتعل في الغرفة كلها"
+  ]
+ },
+ "fasti": {
+  "w": 1280,
+  "h": 953,
+  "x": 50,
+  "y": 50,
+  "c": "#8d8574",
+  "by": "Juliana Bastos Marques",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Fasti_Antiates,_Palazzo_Massimo_alle_Terme,_Rome..jpg",
+  "cap": [
+   "The Fasti Antiates, a Roman calendar of 88-55 BC, in the Palazzo Massimo in Rome",
+   "الـ«فاستي أنتياتيس»، تقويم روماني من 88–55 ق.م، في قصر ماسيمو في روما"
+  ]
+ },
+ "shell": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 40,
+  "c": "#1a1414",
+  "by": "Freddy2001",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:2017-01-01_Roermond,_Feuerwerk_(04)_(freddy2001).jpg",
+  "cap": [
+   "A shell bursting over Roermond on New Year's night 2016-17: this is what a mortar bomb is made to do, at height and far from people",
+   "قذيفة تنفجر فوق رورموند ليلة رأس السنة 2016–17: هذا ما صُنعت له قذيفة الهاون، على ارتفاع وبعيدًا عن الناس"
+  ]
+ },
+ "niledelta": {
+  "w": 1920,
+  "h": 1278,
+  "x": 45,
+  "y": 50,
+  "c": "#908e97",
+  "by": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:ISS048-E-71329_-_View_of_Earth.jpg",
+  "cap": [
+   "The Nile delta photographed from the International Space Station on 3 September 2016: farmland in a green fan against the desert, cumulus cloud over it, and the Mediterranean along the bottom.",
+   "دلتا النيل مصوّرة من محطة الفضاء الدولية في 3 سبتمبر 2016: أرض زراعية في مروحة خضراء وسط الصحراء، وسحب ركامية فوقها، والبحر المتوسط أسفل الصورة."
+  ]
+ },
+ "phaistosdisc": {
+  "w": 1920,
+  "h": 1282,
+  "x": 50,
+  "y": 50,
+  "c": "#8a5a44",
+  "by": "Gleb Simonov",
+  "lic": "CC0 1.0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Phaistos_Disc_—_Side_A.jpg",
+  "cap": [
+   "Side A of the Phaistos Disc, its stamped signs spiralling to the centre, in the Heraklion Archaeological Museum",
+   "الوجه أ من قرص فايستوس، وعلاماته المختومة تحلزون نحو المركز، في متحف هيراكليون الأثري"
+  ]
+ },
+ "tutdagger": {
+  "w": 1920,
+  "h": 423,
+  "x": 45,
+  "y": 50,
+  "c": "#c19a3f",
+  "by": "Olaf Tausch",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Kairo_Museum_Eisendolch_Tutanchamun_01.jpg",
+  "cap": [
+   "Tutankhamun's iron dagger with its gold hilt and rock-crystal knob, in the Egyptian Museum in Cairo",
+   "خنجر توت عنخ آمون الحديدي بمقبضه الذهبي وكرة البلّور الصخري، في المتحف المصري بالقاهرة"
+  ]
+ },
+ "nebradisc": {
+  "w": 1920,
+  "h": 2217,
+  "x": 40,
+  "y": 42,
+  "c": "#2e7d6b",
+  "by": "Shonagon",
+  "lic": "CC0 1.0",
+  "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Himmelsscheibe_von_Nebra_-_Landesmuseum_für_Vorgeschichte_in_Halle.jpg",
+  "cap": [
+   "The Nebra Sky Disc: gold sun or full moon, crescent, stars and side arcs on green-patinated bronze, in Halle",
+   "قرص نبرا السماوي: شمس أو قمر كامل ذهبي وهلال ونجوم وقوسان جانبيان على برونز أخضر، في هاله"
+  ]
+ },
+ "nazcalines": {
+  "w": 1920,
+  "h": 1152,
+  "x": 52,
+  "y": 66,
+  "c": "#8d8578",
+  "by": "Unukorno",
+  "lic": "CC BY 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Nazca_Lines_Hummingbird.jpg",
+  "cap": [
+   "The hummingbird geoglyph and straight lines of Nazca seen from the air",
+   "رسم الطائر الطنان الأرضي وخطوط نازكا المستقيمة من الجو"
+  ]
+ },
+ "saqqarabird": {
+  "w": 1920,
+  "h": 1339,
+  "x": 45,
+  "y": 48,
+  "c": "#a67c52",
+  "by": "Dawoud Khalil Messiha",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Photo_1-plane_front_view1.jpg",
+  "cap": [
+   "The wooden Saqqara Bird from the front, its straight wings spread, in the Egyptian Museum",
+   "طائر سقارة الخشبي من الأمام، بجناحيه المستقيمين الممدودين، في المتحف المصري"
+  ]
+ },
+ "blackhole": {
+  "w": 1920,
+  "h": 1920,
+  "x": 50,
+  "y": 50,
+  "c": "#682509",
+  "by": "EHT Collaboration",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif",
+  "cap": [
+   "First image of Sagittarius A*, the black hole at the centre of the Milky Way: an orange ring of glowing gas around a dark shadow",
+   "أول صورة للثقب الأسود القوس أ* في مركز درب التبانة: حلقة غاز متوهجة برتقالية حول ظل داكن"
+  ]
+ },
+ "sahurepyramid": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 55,
+  "c": "#b39b72",
+  "by": "Chanel Wheeler",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Sahure_at_Abusir.jpg",
+  "cap": [
+   "The ruined pyramid of Sahure at Abusir seen from its causeway, with two columns of the mortuary temple in front",
+   "هرم ساحورع المتهدم في أبو صير من جهة الطريق الصاعد، وعمودان من معبده الجنائزي في المقدمة"
+  ]
  }
 }
