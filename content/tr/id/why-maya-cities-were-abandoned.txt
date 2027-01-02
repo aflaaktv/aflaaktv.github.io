@@ -1,0 +1,48 @@
+# e2b6bce42b
+T Mengapa kota-kota Maya ditinggalkan? Kekeringan, perang, dan sistem yang gagal
+D Kota-kota Maya besar di selatan tidak hancur dalam sehari. Selama sekitar dua abad raja-raja mereka jatuh, monumen berhenti, dan orang-orang pergi, di bawah tekanan kekeringan, peperangan, lahan pertanian yang tertekan, dan perdagangan yang bergeser. Peradaban Maya sendiri berlanjut di utara.
+S **Pasti:** pada Klasik Terminal, sekitar 800–1000 Masehi, negara-kota dataran rendah tengah runtuh dan populasi di dataran rendah tengah menurun hingga sekitar 90 persen [s1].
+S **Pasti:** isotop inti danau menunjukkan pengeringan yang lebih kuat di dataran rendah selatan daripada utara selama Klasik Terminal [s2].
+S **Kemungkinan besar:** kekeringan memperkuat tekanan yang diciptakan perubahan bentang alam, konflik, dan kegagalan elite, bukan bekerja sendiri [s1].
+S **Diperdebatkan:** berapa berat iklim dibandingkan perang dan politik di tiap kota.
+K pada Klasik Terminal, sekitar 800–1000 Masehi, negara-kota dataran rendah tengah runtuh dan populasi menurun hingga sekitar 90 persen [s1].
+K isotop inti danau menunjukkan pengeringan yang lebih kuat di dataran rendah selatan daripada utara selama Klasik Terminal [s2].
+K kekeringan memperkuat tekanan yang diciptakan perubahan bentang alam, konflik, dan kegagalan elite, bukan bekerja sendiri [s1].
+U berapa berat iklim dibandingkan perang dan politik di tiap kota.
+===
+Kota-kota Maya ditinggalkan karena sistem yang menopangnya patah di bawah beberapa tekanan sekaligus, bukan karena suatu bangsa lenyap. Kota-kota yang dimaksud adalah kerajaan Klasik di dataran rendah selatan dan tengah, dunia Tikal dan Calakmul yang diuraikan dalam [[articles/maya-civilization|peradaban Maya]]. Akhirnya berlangsung kota demi kota selama sekitar dua abad, dan kota-kota Maya di utara kemudian mengambil alih.
+
+## Apa yang sebenarnya terjadi?
+
+Pada Klasik Terminal, sekitar 800–1000 Masehi, banyak negara-kota dataran rendah tengah runtuh, pembangunan monumental dan prasasti bertanggal berhenti, dan dataran rendah tengah sebagian besar ditinggalkan, dengan penurunan populasi mendekati 90 persen di sana [s1]. Tanggal Hitungan Panjang terakhir pada monumen Klasik, di Toniná, berpadanan dengan 909 Masehi [s3]. Yang penting, ini bukan akhir peradaban Maya: penelitian yang sama menegaskan bahwa Klasik Terminal tidak mengakhiri peradaban Maya pra-Columbus, yang berlanjut di utara sampai penaklukan Spanyol pada abad ke-16 [s1]. Kebangkitan Chichén Itzá termasuk dalam kelanjutan utara itu [s4].
+
+## Bukti kekeringan
+
+Catatan paleoklimat menunjukkan rangkaian kekeringan parah yang terkait dengan kemunduran Klasik Terminal, sekitar 800–950 Masehi [s2]. Sebuah studi PNAS tahun 2015 memakai isotop lilin tumbuhan dalam inti sedimen danau dari utara dan selatan dan menemukan pengeringan yang relatif lebih kuat di dataran rendah selatan, tempat gangguan lebih awal dan lebih keras, daripada di utara yang lebih kering [s2]. Pola itu cocok dengan arkeologi: selatan yang lembap, bergantung pada hujan dan waduk, paling menderita ketika hujan gagal berulang kali. Inti yang sama menunjukkan pengeringan lebih awal, sekitar 200–500 Masehi, yang dijawab dengan peralihan ke pertanian jagung intensif yang hemat air; adaptasi berhasil sekali, lalu gagal di bawah kekeringan yang lebih parah [s2].
+
+## Perang, lahan, dan kekuasaan raja
+
+Iklim saja terlalu sederhana. Sebuah sintesis PNAS yang penting menyimpulkan bahwa perubahan bentang alam berskala besar dan tuntutan atas sumber daya menciptakan kondisi bertekanan tinggi yang diperkuat oleh kekeringan yang meningkat, sementara perdagangan bergeser dari jalur darat melintasi semenanjung ke jalur laut di sekelilingnya [s1]. Hasilnya adalah konflik yang tumbuh, kendali elite yang menyusut, dan keputusan pindah ke tempat lain daripada membayar biaya tinggi mempertahankan sistemnya [s1]. Prasasti yang diuraikan para ahli epigrafi menunjukkan kerajaan Klasik sering berperang jauh sebelum keruntuhan, jadi perpecahan politik sudah tertanam dalam dunia yang kemudian ditekan kekeringan. Bagaimana teks itu dibaca diuraikan dalam [[articles/maya-writing-deciphered|bagaimana tulisan Maya diuraikan]].
+
+## Mengapa utara bertahan lebih lama
+
+Kota-kota Yucatán utara punya akses air berbeda melalui cenote, hubungan dagang berbeda lewat laut, dan bentuk politik yang terbukti lebih lentur untuk sementara. Chichén Itzá memadukan tradisi Maya dan Meksiko tengah dan menguasai utara sebelum mundur setelah sekitar 1440 [s4]. Pertentangan itu adalah argumen terkuat melawan kisah satu penyebab: rezim iklim besar yang sama menghasilkan penelusuran di satu kawasan dan perkembangan pesat di kawasan lain, jadi ekologi, perdagangan, dan politik setempat yang menentukan hasilnya.
+
+## Timbangan penyebab
+
+| Faktor | Bukti | Peran |
+| --- | --- | --- |
+| Kekeringan | Pengeringan inti danau, lebih kuat di selatan [s2] | Pemicu dan penguat |
+| Tekanan lahan | Bentang alam berubah, tekanan sumber daya [s1] | Kerentanan latar |
+| Perang dan konflik | Prasasti; konflik sosial meningkat [s1] | Keruntuhan politik |
+| Pergeseran perdagangan | Dari jalur darat ke jalur laut [s1] | Melemahkan pusat pedalaman |
+| Kegagalan kekuasaan | Monumen berhenti; Hitungan Panjang terakhir 909 Masehi [s3] | Hilangnya otoritas pengorganisasi |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** penelusuran bersifat regional, bertahap, dan hampir menyeluruh di dataran rendah tengah, sementara peradaban Maya berlanjut di tempat lain [s1][s4].
+- **Pasti:** kekeringan Klasik Terminal yang parah terjadi, dengan pengeringan lebih kuat di selatan [s2].
+- **Kemungkinan besar:** tekanan manusia dan lingkungan yang saling berinteraksi, bukan satu penyebab, mengosongkan kota-kota itu [s1].
+- **Diperdebatkan:** seberapa besar berat iklim dibandingkan perang dan politik di kota tertentu.
+
+Baca berikutnya: [[articles/maya-civilization|peradaban Maya]], [[articles/chichen-itza-el-castillo|El Castillo di Chichén Itzá]], dan [[articles/maya-calendar-explained|penjelasan kalender Maya]].
