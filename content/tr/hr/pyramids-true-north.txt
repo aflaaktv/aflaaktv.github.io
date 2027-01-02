@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Kako su Egipćani usmjerili piramide prema sjeveru?
+D Gotovo sigurno astronomijom, ali nitko točno ne zna kojom metodom. Istočna strana Velike piramide odstupa od pravog sjevera samo oko tri kutne minute, a oba suprotstavljena objašnjenja, zvijezde i sjena ravnodnevnice, uklapaju se u tu pogrešku.
+S **Sigurno:** istočna strana Velike piramide udaljena je oko tri kutne minute od prave crte sjever-jug.
+S **Vjerojatno:** meridijan je odredila astronomska metoda, jer je takvu točnost golim okom teško postići.
+S **Sporno:** Kate Spence predložila je dvije zvijezde, Mizar i Kochab, okomito poravnane.
+S **Sporno:** Glen Dash predložio je sjenu motke na jesensku ravnodnevnicu, sa sličnom pogreškom u svom pokusu.
+K istočna strana Velike piramide udaljena je oko tri kutne minute od prave crte sjever-jug.
+K meridijan je odredila astronomska metoda, jer je takvu točnost golim okom teško postići.
+K Kate Spence predložila je dvije zvijezde, Mizar i Kochab, okomito poravnane.
+U koju su metodu graditelji doista upotrijebili; nijedan egipatski tekst koji bi je opisao nije se sačuvao u našim izvorima.
+===
+Gotovo sigurno astronomijom, ali o točnoj se metodi još raspravlja. Istočna strana Velike piramide odstupa od prave crte sjever-jug samo tri kutne minute, dvadesetinu stupnja, a ostale piramide u Gizi nisu mnogo lošije [s1]. Takva točnost astronomsku metodu traženja meridijana čini praktički sigurnom [s1].
+
+## Zašto je to tako teško?
+
+Graditelji nisu imali sjajnu zvijezdu na sjevernom nebeskom polu u koju bi se mogli usmjeriti. Sjevernjača je danas oko 43 kutne minute od pola, a u doba piramida bila je oko 25 stupnjeva daleko [s1]. Očita sunčeva metoda, raspolavljanje smjerova izlaska i zalaska sunca, u praksi ne uspijeva: traži savršeno ravan obzor kakav Giza nema, zrak uz obzor iskrivljuje sliku sunca, a položaj sunca mijenja se tijekom dana [s1].
+
+## Metoda dviju zvijezda
+
+Godine 2000. egiptologinja Kate Spence predložila je da su graditelji upotrijebili dvije zvijezde na suprotnim stranama pola, Mizar i Kochab. Crta koja ih spaja prolazi gotovo točno kroz pol, pa kada su obje stajale okomito poravnane, visak spušten u tom trenutku označio bi sjever na tlu [s1]. Njezina je najjača potpora obrazac: male pogreške piramida u Gizi sustavno se mijenjaju s datumima kraljeva, točno kako bi to uzrokovao spori pomak pola, precesija [s1]. Slabost je praktična. Visak bi morao biti vrlo dugačak, promatrač daleko, a crtu bi na tamnom nebu bilo teško vidjeti [s1].
+
+## Metoda sjene na ravnodnevnicu
+
+Inženjer Glen Dash predložio je sunčevu inačicu: motku, odnosno gnomon, čija se sjena pratila na jesenskoj ravnodnevnicu, kada su dan i noć gotovo jednaki. Tehniku je isprobao u Connecticutu i dobio pogrešku sličnu pogrešci usmjerenja piramida [s2]. Velika piramida, Kefrenova piramida i Crvena piramida u Dahšuru bile su poravnane unutar jedne petnaestine stupnja [s2]. Sam Dash napominje da su možda korišteni sunce i zvijezde, ili njihova kombinacija [s2].
+
+## Što je sigurno, a što nije
+
+- **Sigurno:** usmjerenje je točno na nekoliko kutnih minuta [s1][s2].
+- **Vjerojatno:** smjer je odredila astronomija, a ne nagađanje [s1].
+- **Nepoznato:** zvijezde, sjena ili oboje.
+
+Rezultat pogledajte na mjestu s našim [[articles/giza-guide|vodičem po Gizi]], pročitajte [[articles/who-built-the-pyramids|tko je sagradio piramide]] i pogledajte [[films/pyramids|kako su građene]].
