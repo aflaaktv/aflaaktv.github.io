@@ -3566,5 +3566,305 @@
    "A fragmentary Inca quipu with knotted pendant cords",
    "كيبو إنكي جزئي بحبال متدلية معقودة"
   ]
+ },
+ "northernlights": {
+  "w": 1920,
+  "h": 1251,
+  "x": 50,
+  "y": 35,
+  "c": "#6a8092",
+  "by": "United States Air Force photo by Senior Airman Joshua Strang",
+  "lic": "",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg",
+  "cap": [
+   "Green aurora borealis curtains over a snow-covered road and pines in Alaska",
+   "ستائر شفق قطبي خضراء فوق طريق مغطى بالثلج وصنوبر في ألاسكا"
+  ]
+ },
+ "skyblue": {
+  "w": 1920,
+  "h": 1280,
+  "x": 70,
+  "y": 60,
+  "c": "#7b4c4f",
+  "by": "Nicolás Valdés Ortega",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Monumento_Natural_La_Portada.jpg",
+  "cap": [
+   "A pink and red sunset over the sea and a natural rock arch at La Portada",
+   "غروب وردي وأحمر فوق البحر وقوس صخري طبيعي في لا بورتادا"
+  ]
+ },
+ "eclipseglasses": {
+  "w": 1920,
+  "h": 1474,
+  "x": 40,
+  "y": 45,
+  "c": "#4f5352",
+  "by": "NASA/Aubrey Gemignani",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(36739413175).jpg",
+  "cap": [
+   "A family watching the 2017 total solar eclipse through paper eclipse glasses in Madras, Oregon",
+   "عائلة تشاهد كسوف الشمس الكلي سنة 2017 بنظارات كسوف ورقية في مادرس بولاية أوريغون"
+  ]
+ },
+ "quadrantids2027": {
+  "w": 1920,
+  "h": 1281,
+  "x": 40,
+  "y": 53,
+  "c": "#4a5b74",
+  "by": "Coconino National Forest",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Night_sky_near_Flagstaff_with_meteor.jpg",
+  "cap": [
+   "A meteor streaking across a star-filled night sky above a hill and pine trees near Flagstaff",
+   "شهاب يخط سماء ليلية مرصعة بالنجوم فوق تل وأشجار قرب فلاغستاف"
+  ]
+ },
+ "petratreasury": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 50,
+  "c": "#b17547",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Al-Khazneh_(The_Treasury)_2,_Petra,_Jordan.jpg",
+  "cap": [
+   "The Treasury, Al-Khazneh, at Petra, its two-storey Hellenistic facade carved into rose-red sandstone",
+   "الخزنة في البتراء، واجهتها الهلنستية ذات الطابقين منحوتة في حجر رملي وردي أحمر"
+  ]
+ },
+ "atlantissantorini": {
+  "w": 1920,
+  "h": 1228,
+  "x": 50,
+  "y": 55,
+  "c": "#7c7c77",
+  "by": "Norbert Nagel",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Oia_-_Santorini_-_Greece_-_13.jpg",
+  "cap": [
+   "Oia on Santorini above the caldera cliffs, the island whose Bronze Age eruption is linked by hypothesis, not proof, to Plato's Atlantis",
+   "أويا في سانتوريني فوق جروف الكالدرا، الجزيرة التي يربط ثورانها في العصر البرونزي بفرضية، لا برهان، بأطلانتس أفلاطون"
+  ]
+ },
+ "bermudatriangle": {
+  "w": 1920,
+  "h": 1334,
+  "x": 50,
+  "y": 62,
+  "c": "#c2c2c2",
+  "by": "Unknown author",
+  "lic": "",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:USS_Cyclops_(1910-1918)_-_19-N-13451.jpg",
+  "cap": [
+   "The US Navy collier USS Cyclops, lost in March 1918 with no wreck found, in a black-and-white photograph",
+   "سفينة الفحم التابعة للبحرية الأمريكية سايكلوبس، المفقودة في آذار 1918 دون العثور على حطام، في صورة بالأبيض والأسود"
+  ]
+ },
+ "triceratops": {
+  "w": 1920,
+  "h": 1533,
+  "x": 25,
+  "y": 45,
+  "c": "#4e4236",
+  "by": "Balise42",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Triceratops_from_Boston_Museum_of_Science.jpg",
+  "cap": [
+   "A Triceratops skeleton in a museum, its horned skull in the foreground and shadow on the wall",
+   "هيكل ترايسيراتوبس في متحف، جمجمته ذات القرون في المقدمة وظله على الجدار"
+  ]
+ },
+ "silverprice": {
+  "w": 1920,
+  "h": 1165,
+  "x": 47,
+  "y": 42,
+  "c": "#494544",
+  "by": "Mauro Cateb",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Silver_and_gold_ingots.JPG",
+  "cap": [
+   "A small silver ingot and a small gold ingot resting on a dark metal casting mould",
+   "سبيكة فضة وسبيكة ذهب صغيرتان على قالب صب معدني داكن"
+  ]
+ },
+ "gizapyramids": {
+  "w": 4372,
+  "h": 2906,
+  "x": 50,
+  "y": 45,
+  "c": "#abbdcc",
+  "by": "Ricardo Liberato",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+  "cap": [
+   "The three pyramids of Giza seen together from the desert, with the city behind them",
+   "أهرامات الجيزة الثلاثة معًا من الصحراء، والمدينة خلفها"
+  ]
+ },
+ "egyptianmuseumticket": {
+  "w": 5345,
+  "h": 3009,
+  "x": 50,
+  "y": 50,
+  "c": "#9a8784",
+  "by": "Holger Uwe Schmitt",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:1897_bis_1902_wurde_das_%C3%84gyptische_Museum_in_Kairo_gebaut._04.jpg",
+  "cap": [
+   "The facade of the Egyptian Museum in Cairo, with its arched entrance and the garden in front",
+   "واجهة المتحف المصري في القاهرة، بمدخله المقوّس والحديقة أمامه"
+  ]
+ },
+ "egyptevisa": {
+  "w": 1280,
+  "h": 720,
+  "x": 50,
+  "y": 50,
+  "c": "#6f6f69",
+  "by": "Ovedc",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Cairo_International_Airport_1.jpg",
+  "cap": [
+   "Inside Cairo International Airport, with the departure hall and its check-in signage",
+   "داخل مطار القاهرة الدولي، مع صالة المغادرة ولوحات تسجيل الوصول"
+  ]
+ },
+ "saqqaradjoser": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 50,
+  "c": "#adbabb",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Saqqara,_Pyramid_of_Djoser,_Ancient_Egypt.jpg",
+  "cap": [
+   "The Step Pyramid of Djoser at Saqqara rising above the sand and the surrounding ruins",
+   "هرم زوسر المدرّج في سقارة فوق الرمل وأطلال الموقع المحيطة"
+  ]
+ },
+ "ramadanlanterns": {
+  "w": 1280,
+  "h": 759,
+  "x": 50,
+  "y": 50,
+  "c": "#352522",
+  "by": "Ibrahim.ID",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Fanous_Ramadan.jpg",
+  "cap": [
+   "Ramadan lanterns hanging in a Cairo street market before sunset",
+   "فوانيس رمضان معلّقة في سوق شارع بالقاهرة قبل الغروب"
+  ]
+ },
+ "luxormuseum": {
+  "w": 1280,
+  "h": 854,
+  "x": 50,
+  "y": 50,
+  "c": "#b67e6d",
+  "by": "Holger Uwe Schmitt",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:1975_wurde_das_Luxor-Museum_er%C3%B6ffnet._01.jpg",
+  "cap": [
+   "Inside the Luxor Museum, with statues and stone pieces on display in a bright gallery",
+   "داخل متحف الأقصر، تماثيل وقطع حجرية معروضة في قاعة مضيئة"
+  ]
+ },
+ "egyptticketwindow": {
+  "w": 1280,
+  "h": 960,
+  "x": 50,
+  "y": 50,
+  "c": "#908171",
+  "by": "Dennis G. Jarvis",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-4A-007.jpg",
+  "cap": [
+   "The entrance to the Valley of the Kings, where one ticket covers three tombs",
+   "مدخل وادي الملوك، حيث تغطي التذكرة الواحدة ثلاث مقابر"
+  ]
+ },
+ "cairocitadel": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 50,
+  "c": "#7b7d7d",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Cairo,_Cairo_Citadel,_Muhammad_Ali_Mosque,_Egypt.jpg",
+  "cap": [
+   "The Mosque of Muhammad Ali inside the Citadel of Saladin, with its dome and minarets above Cairo",
+   "مسجد محمد علي داخل قلعة صلاح الدين، بقبته ومآذنه فوق القاهرة"
+  ]
+ },
+ "valleyofthekings": {
+  "w": 1280,
+  "h": 853,
+  "x": 50,
+  "y": 50,
+  "c": "#bcaa7f",
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Thebes,_Luxor,_Egypt,_Panoramic_view_of_the_Valley_of_the_Kings.jpg",
+  "cap": [
+   "A panoramic view of the Valley of the Kings near Luxor, with its bare rock hills",
+   "منظر بانورامي لوادي الملوك قرب الأقصر وتلاله الصخرية الجرداء"
+  ]
+ },
+ "philaetemple": {
+  "w": 1280,
+  "h": 914,
+  "x": 50,
+  "y": 50,
+  "c": "#6387a3",
+  "by": "Hesham Farouk Ragab",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:PHILAE_TEMPLE.jpg",
+  "cap": [
+   "The temple of Philae on its island near Aswan, seen across the water",
+   "معبد فيلة على جزيرته قرب أسوان، من فوق الماء"
+  ]
+ },
+ "denderatemple": {
+  "w": 1280,
+  "h": 855,
+  "x": 50,
+  "y": 50,
+  "c": "#8da0b1",
+  "by": "Hamerani",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_at_Dendera.jpg",
+  "cap": [
+   "The facade and columns of the temple of Hathor at Dendera, near Luxor",
+   "واجهة وأعمدة معبد حتحور في دندرة قرب الأقصر"
+  ]
  }
 }
