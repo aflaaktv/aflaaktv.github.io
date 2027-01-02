@@ -21,13 +21,18 @@ import { atlas } from '../data/atlas.js';
 import { sections } from '../data/paths.js';
 import { foot } from '../data/foot.js';
 import { pageIn } from '../data/pages.js';
+import { isIndexed, indexedOnly } from '../data/indexed.js';
 import arHead from '@fontsource/readex-pro/files/readex-pro-arabic-700-normal.woff2?url';
 import arText from '@fontsource/readex-pro/files/readex-pro-arabic-400-normal.woff2?url';
 import laHead from '@fontsource/readex-pro/files/readex-pro-latin-700-normal.woff2?url';
 import laText from '@fontsource/readex-pro/files/readex-pro-latin-400-normal.woff2?url';
 import cyText from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-cyrillic-wght-normal.woff2?url';
 const fonts = { arabic: [arHead, arText], latin: Astro.props.lang === 'vi' ? [laText] : [laHead, laText], cyrillic: [cyText] };
-const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code), image = `${site}/photo/og-share.jpg`, ld = [], type = 'website', noindex = false, tone = '', video, published, modified, seo = alts } = Astro.props;
+const { lang = 'en', path = '', title, desc = '', alts = langs.map((l) => l.code), image = `${site}/photo/og-share.jpg`, ld = [], type = 'website', noindex: noindexProp = false, tone = '', video, published, modified, seo: seoProp = alts } = Astro.props;
+// Languages below the completeness bar stay readable for visitors but out of search
+// (src/data/indexed.js): noindex here, and no hreflang pointing at them from any page.
+const noindex = noindexProp || !isIndexed(lang);
+const seo = indexedOnly(seoProp);
 const to = path === '404/' || path === 'lost/' ? '' : path;
 const L = byCode[lang], u = ui[lang], home = path === '' && !noindex;
 const w = tw(lang);
