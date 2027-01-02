@@ -3416,5 +3416,155 @@
    "A volunteer wearing sleep-monitoring sensors and a portable recorder.",
    "متطوع يرتدي حساسات مراقبة النوم وجهاز تسجيل محمول."
   ]
+ },
+ "ringeclipse": {
+  "w": 1180,
+  "h": 784,
+  "x": 50,
+  "y": 50,
+  "c": "#2b3547",
+  "by": "Thammarith Likittheerameth",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:2019-12-26_Annular-Solar-Eclipse-in-Singapore.jpg",
+  "cap": [
+   "A ring eclipse through thin cloud, Singapore, 26 December 2019",
+   "كسوف حلقي خلف سحاب رقيق، سنغافورة، 26 ديسمبر 2019"
+  ]
+ },
+ "planetsparanal": {
+  "w": 1200,
+  "h": 784,
+  "x": 52,
+  "y": 45,
+  "c": "#1b2f66",
+  "by": "G. Hüdepohl/ESO",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Planetary_conjunction_over_Paranal_(conjunction-paranal).jpg",
+  "cap": [
+   "The crescent Moon with four planets before sunrise at the Paranal observatory in Chile, 1 May 2011. Venus is the brightest, near the top",
+   "الهلال مع أربعة كواكب قبل الشروق فوق مرصد بارانال في تشيلي، 1 مايو 2011. والزهرة ألمعها، قرب الأعلى"
+  ]
+ },
+ "bluemarble": {
+  "w": 1338,
+  "h": 883,
+  "x": 50,
+  "y": 60,
+  "c": "#3f5678",
+  "by": "NASA/Apollo 17 crew",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+  "cap": [
+   "The Earth on 7 December 1972, two weeks before the December solstice. The South Pole is in full sunlight and the North Pole is out of sight, in the dark",
+   "الأرض يوم 7 ديسمبر 1972، قبل الانقلاب الشتوي بأسبوعين. القطب الجنوبي في ضوء الشمس كله، والقطب الشمالي غائب في الظلام"
+  ]
+ },
+ "stationclock": {
+  "w": 1174,
+  "h": 784,
+  "x": 62,
+  "y": 52,
+  "c": "#8a5f45",
+  "by": "Jck",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Clock_at_Bogense_station.jpg",
+  "cap": [
+   "An old station clock in Bogense, Denmark",
+   "ساعة محطة قديمة في بوغنسه، الدنمارك"
+  ]
+ },
+ "voyagerprobe": {
+  "w": 1392,
+  "h": 784,
+  "x": 48,
+  "y": 45,
+  "c": "#4a35a8",
+  "by": "NASA/JPL-Caltech",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:NASA’s_Voyager_Probe_Speeds_Through_Space_(Artist’s_Concept)_(PIA26353).jpg",
+  "cap": [
+   "A Voyager spacecraft in deep space, as an artist imagines it",
+   "مركبة فوياجر في الفضاء العميق كما يتخيلها رسام"
+  ]
+ },
+ "moonseismometer": {
+  "w": 1392,
+  "h": 784,
+  "x": 62,
+  "y": 50,
+  "c": "#6f6a66",
+  "by": "NASA",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:AS11-40-5949_(21660108915)_(cropped).jpg",
+  "cap": [
+   "Buzz Aldrin with the first seismometer on the Moon, July 1969. The copper-coloured drum is the instrument",
+   "باز ألدرين مع أول مقياس زلازل على القمر، يوليو 1969. والأسطوانة النحاسية اللون هي الجهاز"
+  ]
+ },
+ "blackknight": {
+  "w": 1513,
+  "h": 767,
+  "x": 34,
+  "y": 68,
+  "c": "#5b6a94",
+  "by": "NASA",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Black_Knight_Satellite.jpg",
+  "cap": [
+   "NASA photograph STS088-724-66, December 1998. The dark object is a thermal cover that astronauts lost",
+   "صورة ناسا STS088-724-66، ديسمبر 1998. والجسم الداكن غطاء حراري أفلت من رواد الفضاء"
+  ]
+ },
+ "saturnhexagon": {
+  "w": 1100,
+  "h": 620,
+  "x": 40,
+  "y": 24,
+  "c": "#8a8458",
+  "by": "NASA/JPL-Caltech/SSI/Cornell",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+  "cap": [
+   "Saturn from above, photographed by Cassini on 10 October 2013. The blue-green shape around the pole is the hexagon",
+   "زحل من أعلى بعدسة كاسيني، 10 أكتوبر 2013. والشكل الأخضر المزرق حول القطب هو السداسي"
+  ]
+ },
+ "asteroidyr4": {
+  "w": 1134,
+  "h": 784,
+  "x": 52,
+  "y": 46,
+  "c": "#3a3a3a",
+  "by": "ESO/O. Hainaut",
+  "lic": "CC BY 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Asteroid_2024_YR4_observed_with_ESO’s_Very_Large_Telescope_(eso2505a).jpg",
+  "cap": [
+   "The faint dot in the circle is 2024 YR4, seen by the Very Large Telescope in Chile, January 2025",
+   "النقطة الخافتة في الدائرة هي 2024 YR4، بعدسة التلسكوب الكبير جدًا في تشيلي، يناير 2025"
+  ]
+ },
+ "earthshadow": {
+  "w": 1326,
+  "h": 882,
+  "x": 45,
+  "y": 50,
+  "c": "#1d2433",
+  "by": "NASA",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_from_space_29_Mar_2006.jpg",
+  "cap": [
+   "The Moon's shadow on the Earth during the total eclipse of 29 March 2006, seen from the space station. Cyprus is at the top, in daylight",
+   "ظل القمر على الأرض في الكسوف الكلي يوم 29 مارس 2006، من محطة الفضاء. وقبرص في الأعلى، في ضوء النهار"
+  ]
  }
 }

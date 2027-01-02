@@ -46,10 +46,10 @@ A message goes round at every Mars opposition saying that Mars will look as big 
 ## 2 August: the day goes dark
 The Moon covers the Sun completely along a strip that crosses southern Spain, North Africa, Saudi Arabia and Yemen [nasa]. [[articles/eclipse-2027-cities|Our table gives the duration in each city]], because a few kilometres change everything near the edge. There is a longer one for [[articles/eclipse-2027-egypt|the cities of Egypt]].
 
-There is a smaller one first. On 6 February a ring of Sun is left around the Moon over Chile, Argentina and West Africa, from Ivory Coast to Nigeria [nasa].
+There is a smaller one first. On 6 February a ring of Sun is left around the Moon over Chile, Argentina and West Africa, from Ivory Coast to Nigeria [nasa]: [[articles/ring-eclipse-february-2027|the time of the ring in each city]].
 
 ## The Moon in 2027
-The year's closest full moon is on 22 January, and [[articles/full-moons-2027|the full list of dates and times]] shows the others. The Moon passes only through the Earth's outer shadow this year, a shading few people notice. For a red Moon, wait for [[articles/next-blood-moon|the next total lunar eclipse]].
+The year's closest full moon is on 22 January, and [[articles/full-moons-2027|the full list of dates and times]] shows the others. The Moon passes only through the Earth's outer shadow this year, a shading few people notice. For a red Moon, wait for [[articles/next-blood-moon|the next total lunar eclipse]]. And if a bright star stands beside the Moon, [[articles/bright-star-near-moon-2027|this table names it for every month]].
 
 ## Shooting stars
 Moonlight decides which showers are worth a night, and in 2027 it spoils the two famous ones. [[articles/meteor-showers-2027|Our list of the showers]] says which to keep and which to skip.
@@ -105,10 +105,10 @@ Venus is the bright light low in the east before sunrise at the start of the yea
 ## 2 أغسطس: يُظلم النهار
 يغطي القمر الشمس كاملة على شريط يعبر جنوب إسبانيا وشمال أفريقيا والسعودية واليمن [nasa]. وفي [[articles/eclipse-2027-cities|جدول المدن]] كم يدوم في كل مدينة، لأن كيلومترات قليلة عند حافة الشريط تغيّر كل شيء. وهناك جدول أطول لـ[[articles/eclipse-2027-egypt|مدن مصر]].
 
-وقبله كسوف أصغر. ففي 6 فبراير تبقى حلقة من الشمس حول القمر فوق تشيلي والأرجنتين وغرب أفريقيا، من ساحل العاج إلى نيجيريا [nasa].
+وقبله كسوف أصغر. ففي 6 فبراير تبقى حلقة من الشمس حول القمر فوق تشيلي والأرجنتين وغرب أفريقيا، من ساحل العاج إلى نيجيريا [nasa]: [[articles/ring-eclipse-february-2027|وقت الحلقة في كل مدينة]].
 
 ## القمر في 2027
-أقرب بدر في السنة يوم 22 يناير، وتجد الباقي في [[articles/full-moons-2027|جدول مواعيد البدر كلها]]. ولا يمر القمر هذه السنة إلا في ظل الأرض الخارجي، وهو تعتيم خفيف قلّ من يلاحظه. أما القمر الأحمر فانتظر له [[articles/next-blood-moon|الخسوف الكلي القادم]].
+أقرب بدر في السنة يوم 22 يناير، وتجد الباقي في [[articles/full-moons-2027|جدول مواعيد البدر كلها]]. ولا يمر القمر هذه السنة إلا في ظل الأرض الخارجي، وهو تعتيم خفيف قلّ من يلاحظه. أما القمر الأحمر فانتظر له [[articles/next-blood-moon|الخسوف الكلي القادم]]. وإن رأيت نجمًا لامعًا بجانب القمر [[articles/bright-star-near-moon-2027|فهذا الجدول يسميه لك في كل شهر]].
 
 ## الشهب
 ضوء القمر هو الذي يقرر أي زخة تستحق السهر، وفي 2027 يُفسد أشهر زختين. وفي [[articles/meteor-showers-2027|قائمة زخات الشهب]] ما تسهر له وما تتركه.

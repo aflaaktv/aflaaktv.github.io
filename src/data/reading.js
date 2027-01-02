@@ -23,9 +23,9 @@ const LIST = {
     objects: 'are-ancient-mystery-objects-real antikythera-mechanism baghdad-battery crystal-skulls piri-reis-map voynich-manuscript',
   },
   'space-science': {
-    sky: 'sky-2027 eclipse-2027-cities eclipse-2027-egypt full-moons-2027 next-blood-moon meteor-showers-2027',
-    visitors: 'tunguska-event apophis-2029 interstellar-visitors',
-    deepspace: 'orion-nebula-naked-eye dark-matter roman-hubble-webb wow-signal',
+    sky: 'sky-2027 seasons-2027 clock-change-2027 ring-eclipse-february-2027 eclipse-2027-cities eclipse-2027-egypt will-earth-go-dark-2027 full-moons-2027 bright-star-near-moon-2027 next-blood-moon meteor-showers-2027',
+    visitors: 'tunguska-event asteroid-2024-yr4-moon apophis-2029 interstellar-visitors black-knight-satellite',
+    deepspace: 'saturn-hexagon voyager-1-light-day orion-nebula-naked-eye dark-matter roman-hubble-webb wow-signal',
   },
   'earth-nature': {
     ecosystems: 'how-does-an-ecosystem-work what-is-a-food-web what-is-a-biome what-is-biodiversity what-is-a-keystone-species why-do-we-need-pollinators why-are-rainforests-so-biodiverse why-do-coral-reefs-bleach what-happens-when-a-species-goes-extinct',
