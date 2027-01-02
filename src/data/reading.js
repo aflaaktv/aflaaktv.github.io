@@ -22,7 +22,7 @@ const LIST = {
     india: 'indus-valley-civilization mohenjo-daro-ancient-city indus-script-undeciphered ashoka-pillars ajanta-caves',
     china: 'terracotta-army great-wall-of-china-built ancient-chinese-inventions silk-road-origins forbidden-city-history',
     golden: 'house-of-wisdom-baghdad al-khwarizmi-algebra ibn-al-haytham-optics',
-    sites: 'sohag-museum-shunet islamic-cairo-walk minya-benihassan-amarna best-month-egypt alexandria-beyond-four baron-empain-cairo',
+    sites: 'sohag-museum-shunet islamic-cairo-walk minya-benihassan-amarna best-month-egypt alexandria-beyond-four baron-empain-cairo egypt-unesco-seven',
     objects: 'are-ancient-mystery-objects-real antikythera-mechanism baghdad-battery dendera-light crystal-skulls piri-reis-map voynich-manuscript atlantis-evidence bermuda-triangle-evidence phaistos-disc tutankhamun-iron-dagger nebra-sky-disc nazca-lines saqqara-bird',
   },
   'space-science': {
