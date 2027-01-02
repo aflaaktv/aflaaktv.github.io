@@ -1,0 +1,20 @@
+# ebb761fb74
+T Virginia erklærer cybernødstilstand og indkalder Nationalgarden
+D Guvernør Abigail Spanberger underskrev Executive Order 27 den 31. december, erklærede nødstilstand på grund af eskalerende cyberangreb på statslige myndigheder og pegede på kunstig intelligens som det, der gør angrebene hurtigere og større. Virginia er den femte stat, der tager et sådant skridt i denne måned.
+K Executive Order 27 blev underskrevet 31. december 2026 og erklærer nødstilstand
+K Den aktiverer Virginia Emergency Support Team, tillader nødindkøb og aktiverer medlemmer af Nationalgarden
+K Guvernørens kontor henviser til en stigning på 3.000 procent i opkald om hændelseshåndtering siden 1. december
+U Hvem der står bag angrebene, og hvilke data der blev taget
+U Om andre stater følger efter med lignende erklæringer
+===
+Guvernør Abigail Spanberger underskrev Executive Order 27 den 31. december og erklærede nødstilstand som svar på eskalerende cybertrusler og igangværende angreb, der rammer myndigheder over hele Virginia. Hendes kontor beskriver truslen som accelererende og systemisk, i Virginia, i hele landet og globalt [gov].
+
+Kendelsen aktiverer Virginia Emergency Support Team, giver adgang til nødindkøb og beredskabsforanstaltninger og aktiverer medlemmer af Virginias Nationalgarde til at støtte cyberoperationer. Den pålægger også statslige og lokale myndigheder at mobilisere deres ressourcer for at forberede sig på angreb, reagere på dem og komme sig [gov].
+
+Begrundelsen i erklæringen er udtrykkelig om AI. Guvernørens kontor siger, at udviklingen af kunstig intelligens i væsentlig grad øger angrebenes hastighed, omfang og optimering, og at globale udbydere af hændelseshåndtering har set en stigning på 3.000 procent i opkald siden 1. december 2026. Spanberger sagde, at erklæringen lader Virginia indsætte ressourcer hurtigt og styrke forsvaret »mod onde aktører og AI-agenter, der arbejder på at forstyrre essentielle tjenester« [gov] [nbc].
+
+Virginia er den femte stat i denne måned, der erklærer nødstilstand som direkte svar på cyberangreb eller AI-relaterede cybertrusler, ifølge NBC News: Maryland 11. december på grund af AI-drevne angreb, herunder et mod statens system for arbejdsløshedsforsikring, Missouri fire dage senere, Kansas 21. december efter et angreb, der forstyrrede statens arbejdsløshedssystem, og Wyoming [nbc].
+
+Det, erklæringen ikke siger, er, hvem der står bag angrebene, eller hvad der blev taget. Den nævner ingen angriber, giver ingen tal for tabte data og beskriver ikke de enkelte hændelser ud over at kalde dem en serie af nylige angreb på statslige myndigheder og essentielle tjenester [gov]. Dens praktiske virkning er indkøb, koordinering og mobilisering snarere end en strafferetlig efterforskning [gov] [nbc].
+
+For alle, der følger AI og sikkerhed, er det bemærkelsesværdige indramningen: en amerikansk stat behandler AI-assisterede angreb som grundlag for en civil nødstilstand, med nødindkøb og Nationalgarden som grebene, snarere end som en sag for retshåndhævelsen alene [gov] [nbc].

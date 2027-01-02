@@ -1,0 +1,31 @@
+# e24432d0ef
+T Sådan regner du prisen på et gram guld ud fra unsen
+D Nyhederne giver guld i dollar pr. unse. Butikker sælger det i gram. Tre trin fører dig fra det ene til det andet.
+S Divider prisen på unsen med 31,1034768, og du har et gram rent guld i dollar.
+S Gang med kursen for din valuta, og derefter med karaten divideret med 24.
+S Guldunsen er en troy ounce. Den er tungere end den ounce, man bruger til mad.
+S Butikken lægger udgiften til arbejdet, sin avance og nogle gange en afgift oveni.
+===
+Nyhederne siger, at guldet står i så og så mange dollar. Butiksruden viser et andet tal, for et gram, i din egen valuta. Begge kan være rigtige, og du kan tjekke det ene mod det andet på en lommeregner.
+
+## Først: hvilken unse?
+
+Guld noteres i amerikanske dollar pr. fin troy ounce. »Fin« betyder, at kun det rene guld tælles med, uanset hvordan barren ser ud [lbma]. En troy ounce er 31,1034768 gram. Den almindelige ounce på en pakke mad er lettere, omkring 28,35 gram [perth]. Bruger du den forkerte, bliver dit resultat cirka 10 % for højt.
+
+## De tre trin
+
+Tag en pris på 3.600 dollar pr. unse. Det er et rundt tal valgt til eksemplet, ikke dagens pris.
+
+- **Unse til gram:** 3.600 ÷ 31,1034768 = 115,74 dollar for et gram rent guld.
+- **Karat:** for 18 karat: 115,74 × 18 ÷ 24 = 86,81 dollar.
+- **Valuta:** gang med kursen. Hvis én dollar køber 0,90 af din valuta, er grammet 86,81 × 0,90 = 78,13.
+
+For 22 karat bruger du 22 ÷ 24, og for 14 karat bruger du 14 ÷ 24. [[articles/gold-karats|Hvad karatene betyder]] er forklaret på sin egen side.
+
+## Hvorfor butikken forlanger mere
+
+Resultatet er værdien af metallet alene. Et færdigt smykke bærer også udgiften til arbejdet, butikkens avance og, i mange lande, en afgift. En almindelig bar kræver lidt arbejde. En fin kæde med små led kræver meget.
+
+For at sammenligne to butikker deler du den fulde pris for hvert smykke med dets vægt og stiller resultatet ved siden af prisen på grammet i samme karat. Det, der er tilbage, er det, du betaler oven i guldet selv.
+
+[[economy/gold-price|Prisiden]] gør disse trin med dagens pris. Du kan skrive vægten, karaten og arbejdstillægget ind.

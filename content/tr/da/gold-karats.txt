@@ -1,0 +1,42 @@
+# 8664f876b0
+T Guldkarat forklaret: 24, 22, 18, 14 og 10
+D Karatet fortæller, hvor meget af et smykke der er guld. Hvad stemplerne 999, 916, 750, 585 og 417 betyder, og hvorfor et lavere karat koster mindre.
+S Karat tæller dele ud af 24. I 18 karat er 18 dele guld og 6 dele andre metaller.
+S Tallet stemplet på et smykke siger det samme i tusindedele: 750 er 18 karat.
+S Andre metaller gør guldet hårdere og ændrer dets farve.
+S Guldet i et gram 18 karat er værd tre fjerdedele af guldet i et gram 24 karat.
+===
+To ringe kan veje det samme, se ens ud og have meget forskellige priser. Årsagen er ofte et lille tal stemplet indeni.
+
+## Dele ud af 24
+
+Rent guld er 24 karat. Hvert karat er en del ud af 24. Så 18 karat betyder 18 dele guld og 6 dele andre metaller, hvilket er 75% guld [mint].
+
+Stemplet bruger ofte tusindedele i stedet. Tallet 750 betyder 750 dele rent metal i hver 1.000 [uk]. De to måder at skrive det på siger det samme.
+
+| Karat | Stempel | Guld i metallet | Rent guld i 10 gram |
+|---|---|---|---|
+| 24 | 999 | 99,9% | 9,99 g |
+| 22 | 916 | 91,6% | 9,16 g |
+| 18 | 750 | 75% | 7,5 g |
+| 14 | 585 | 58,5% | 5,85 g |
+| 10 | 417 | 41,7% | 4,17 g |
+| 9 | 375 | 37,5% | 3,75 g |
+
+Alle seks stempler er grader i den internationale standard for smykker, ISO 9202, i udgaven fra 2014 [iso].
+
+## Hvorfor ikke lave alt i 24 karat?
+
+Rent guld er meget blødt og bøjer let. Andre metaller gør et smykke stærkere, så det holder til daglig brug. De giver også farven: kobber giver rosaguld, mens palladium eller sølv giver hvidguld [mint]. Hvidguld og gult guld med samme karat indeholder samme andel guld.
+
+## Hvert land har sine vaner
+
+World Gold Council beskriver, hvor meget skikken skifter fra sted til sted [wgc]. I USA er 14 karat det mest populære, og intet under 10 karat må sælges som guld. Storbritannien og Frankrig går ned til 9 karat, Danmark og Grækenland til 8. I Kina er det meste guldsmykker mindst 99% rent.
+
+Nogle steder bruger en grad, som den internationale liste fra 2014 ikke nævner. I Dubai har det officielle laboratorium et stempel for 21 karat, tallet 875 [dubai]. Et armbånd i 21 karat er ikke dårligere af den grund. Det hører bare til en anden tradition.
+
+## Hvad karatet gør ved prisen
+
+Markedet sætter en pris for rent guld. Værdien af guldet i et smykke er den pris ganget med andelen af guld i det. Et gram 14 karat indeholder 14 af de 24 dele, lidt over 58% af guldet i et gram 24 karat, så dets guld er værd lidt over 58% så meget.
+
+En lavere pris for et gram 18 karat er derfor ikke en rabat. Der er mindre guld i det. [[articles/gold-gram-price|Hvordan prisen for et gram regnes ud]] viser hele regnestykket, og [[economy/gold-price|prissiden]] gør det for dig med dagens pris.

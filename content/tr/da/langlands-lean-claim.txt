@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T En anonym konto hævder at have et Lean-bevis for Langlands-reciprocitet. Seks af otte computerkontroller er bestået
+D Et lager på 18,16 millioner linjer Lean-kode, offentliggjort 29. december, hævder at dække store dele af Langlands-programmet for GL(n) over talkroppe. En matematiker fra MIT har kontrolleret, at beviserne svarer til forfatterens udsagn, endnu ikke at udsagnene betyder det, navnene antyder.
+K Lageret er offentligt, anonymt og indeholder 18.164.373 linjer Lean på det kontrollerede commit
+K Sutherland rapporterer 6 af 8 kontroller bestået og 2 uden afgørelse, og intet afvist
+K Kontrollerne dækker 3.858 udsagn, hvoraf 29 er hovedresultater
+U Om de 37.779 linjer definitioner fanger formodningerne fuldt ud
+U Hvem der skrev beviserne, og om AI blev brugt til at fremstille dem
+===
+29. december offentliggjorde en anonym GitHub-konto, constantterm, et lager af Lean-kode, der hævder at indeholde beviser for store dele af Langlands-programmet for den generelle lineære gruppe over talkroppe. På det commit Andrew Sutherland kontrollerede, indeholder lageret 129.496 Lean-filer og 18.164.373 linjer. Forfatteren offentliggjorde ingen ledsagende artikel; README'en er et par linjer, underskrevet »anonym« [suth] [fork].
+
+Sutherland, matematiker ved MIT, byggede biblioteket på en isoleret maskine med netværket afbrudt, eksporterede beviserne og kontrollerede eksporten på en anden maskine, der aldrig modtog kilderne. Hans side, sidst opdateret 31. december kl. 23:42 UTC, registrerer 6 af 8 kontroller bestået og 2, der ikke gav nogen afgørelse, fordi eksporten var for stor til et af værktøjerne. Intet blev afvist [suth].
+
+Det, kontrollerne fastslår, er snævrere end overskrifterne. De viser, at beviserne svarer til de 3.858 udsagn i forfatterens challenge-fil, hvoraf 29 er hovedresultater, med de samme aksiomer. De viser ikke, at udsagnene betyder det, navnene antyder: challenge-filen definerer alt, hvad den bruger, i 37.779 linjer, og en enkelt definition, der stille indsnævrer en formodning, ville efterlade et gyldigt bevis for en svagere sætning. Den læsning af definitionerne er den gennemgang, der mangler, og den skal gøres af mennesker, ikke kerner [suth] [fork].
+
+Påstandene er, som Michael Rubinstein fra Waterloo opsummerer dem: lokal Langlands for GL(n); reciprocitet i begge retninger og funktorialitet for produkter af restriktioner af skalarer; automorfi af motiver, Hasse-Weil og vægt-monodromi; og de analytiske formodninger, der følger med, herunder den generaliserede Riemann-hypotese, Ramanujan på hvert sted, Selbergs egenværdiformodning og Sato-Tate [rubin].
+
+Hvem der skrev det, og med hvilken hjælp, er ukendt. README'en siger kun »anonym«, og Lean kontrollerer et bevis, uanset hvem eller hvad der har lavet det. Rubinsteins oversigt over lageret og en 279 sider lang artikel om bevisernes struktur blev skrevet af AI-modeller, Claude Opus 5.6, Codex Astra 6.3 og Gemini Neon, på hans anmodning; det beskriver dokumentationen, ikke hvordan beviserne selv blev lavet. ForkLog nævner tidligere påstande i december om AI-assisterede beviser, af Levent Alpoge og kolleger og i OpenAI-forprint, og rapporterer ingen påvist forbindelse til dette lager [rubin] [fork].
+
+To ting er værd at holde adskilt. Hvis definitionerne holder til gennemgang, ville det være et resultat, som matematikere ventede meget længere på; det sagde Hector Pasten fra Det Pavelige Katolske Universitet i Chile også til Scientific American. Og intet her bryder kryptering eller afgør en formodning via pressemeddelelse: Riemann-hypotesen er blandt påstandene, og en påstand er, hvad den bliver ved med at være, indtil matematikere har læst definitionerne og de artikler, der hører til [fork].
