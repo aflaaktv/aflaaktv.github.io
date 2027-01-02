@@ -3866,5 +3866,53 @@
    "The facade and columns of the temple of Hathor at Dendera, near Luxor",
    "واجهة وأعمدة معبد حتحور في دندرة قرب الأقصر"
   ]
+ },
+ "guadalajarawall": {
+  "w": 1920,
+  "h": 1050,
+  "x": 50,
+  "y": 45,
+  "c": "#a85a3c",
+  "by": "Emilio J. Rodríguez Posada",
+  "lic": "CC BY-SA 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Alcázar_de_Guadalajara_(27766869666).jpg",
+  "cap": [
+   "Walls of the Alcázar of Guadalajara. This is not the newly found tower.",
+   "جدران قصر غوادالاخارا. هذا ليس البرج المكتشف حديثًا."
+  ],
+  "tall": 1100
+ },
+ "lmlkseals": {
+  "w": 1920,
+  "h": 1440,
+  "x": 35,
+  "y": 55,
+  "c": "#8a5a3c",
+  "by": "Tom Bahar",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:LMLK_Seals_on_Jar_Handles.jpg",
+  "cap": [
+   "Older LMLK seals on jar handles in a museum case. These are not the Hasmonean yršlm handles.",
+   "أختام LMLK أقدم على مقابض جرار في واجهة متحف. هذه ليست مقابض yršlm الحشمونية."
+  ],
+  "tall": 1100
+ },
+ "richatiss": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 55,
+  "c": "#b07a4a",
+  "by": "NASA",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:ISS-61_Richat_Structure_(1).jpg",
+  "cap": [
+   "The Richat Structure in Mauritania, photographed from the International Space Station. This is not NASA’s 2027 collage.",
+   "بنية ريشات في موريتانيا، صُورت من محطة الفضاء الدولية. هذه ليست مجمعة ناسا لعام 2027."
+  ],
+  "tall": 1100
  }
 }

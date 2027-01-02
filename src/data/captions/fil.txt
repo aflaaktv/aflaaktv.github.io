@@ -58,3 +58,6 @@ chelyabinsktrail|Ang bakas na iniwan ng bulalakaw ng Chelyabinsk noong Pebrero 1
 dimorphosdart|Ang Dimorphos na nakita ng spacecraft na DART ng NASA noong 2022, bago ang pagbangga. Hindi ito ang bagong larawan ng Hera.
 vikingbeads|Mga butil at bato ng Viking noong ikasiyam na siglo sa museo. Hindi ito ang mga butil ng Uthaug.
 mycenaeankrater|Isang krater na kampana ng Mycenae mula sa Midea, 1250-1200 BCE, sa Archaeological Museum ng Nafplio. Hindi ito mula sa Iklaina.
+guadalajarawall|Mga pader ng Alcázar ng Guadalajara. Hindi ito ang bagong natagpuang tore.
+lmlkseals|Mas matatandang selyong LMLK sa mga hawakan ng tapayan sa isang kahong pangmuseyo. Hindi ito ang mga hawakang yršlm na Hasmoneo.
+richatiss|Ang Estrukturang Richat sa Mauritania, kinunan mula sa International Space Station. Hindi ito ang kolah ng NASA para sa 2027.

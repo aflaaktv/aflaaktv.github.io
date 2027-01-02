@@ -58,3 +58,6 @@ chelyabinsktrail|Tšeljabinski meteoori jälg 15. veebruaril 2013. Fotol ei ole 
 dimorphosdart|Dimorphos NASA DART-sondi nähtuna 2022. aastal, enne kokkupõrget. See ei ole uus Hera pilt.
 vikingbeads|9. sajandi viikingihelmed ja -kivid muuseumis. Need ei ole Uthaugi helmed.
 mycenaeankrater|Mükene kellukujuline kraater Mideast, 1250-1200 eKr, Nafplio arheoloogiamuuseumis. See ei pärine Iklainast.
+guadalajarawall|Guadalajara Alcázari müürid. See ei ole äsja leitud torn.
+lmlkseals|Vanemad LMLK-pitsatid nõukäepidemetel muuseumivitriinis. Need ei ole hasmonea yršlm-käepidemed.
+richatiss|Richati struktuur Mauritaanias, pildistatud Rahvusvaheliselt kosmosejaamalt. See ei ole NASA 2027. aasta kollaaž.

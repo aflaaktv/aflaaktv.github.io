@@ -58,3 +58,6 @@ chelyabinsktrail|Çelyabinsk meteorunun 15 Şubat 2013’te bıraktığı iz. Fo
 dimorphosdart|NASA'nın DART uzay aracının 2022'de, çarpma öncesi gördüğü Dimorphos. Bu, Hera'nın yeni görüntüsü değil.
 vikingbeads|Bir müzede 9. yüzyıl Viking boncukları ve taşları. Bunlar Uthaug boncukları değil.
 mycenaeankrater|Nafplio Arkeoloji Müzesi'nde, Midea'dan MÖ 1250-1200 tarihli bir Miken çan krateri. Iklaina'dan değil.
+guadalajarawall|Guadalajara Alkazarının duvarları. Bu yeni bulunan kule değil.
+lmlkseals|Bir müze vitrininde küp kulpları üzerinde daha eski LMLK mühürleri. Bunlar Haşmonayim yršlm kulpları değil.
+richatiss|Uluslararası Uzay İstasyonu'ndan fotoğraflanan Moritanya'daki Richat Yapısı. Bu NASA'nın 2027 kolajı değil.

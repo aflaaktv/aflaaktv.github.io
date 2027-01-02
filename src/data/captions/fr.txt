@@ -76,3 +76,6 @@ komshoqafa|Anubis veille sur une momie, relief des catacombes de Kôm el-Chouqaf
 dimorphosdart|Dimorphos vu par la sonde DART de la NASA en 2022, avant l'impact. Ce n'est pas la nouvelle image de Hera.
 vikingbeads|Perles et pierres vikings du IXe siècle dans un musée. Ce ne sont pas les perles d'Uthaug.
 mycenaeankrater|Un cratère en cloche mycénien de Midéa, 1250-1200 av. J.-C., au musée archéologique de Nauplie. Il ne vient pas d'Iklaina.
+guadalajarawall|Murs de l'alcázar de Guadalajara. Ce n'est pas la tour nouvellement trouvée.
+lmlkseals|Sceaux LMLK plus anciens sur des anses de jarres dans une vitrine de musée. Ce ne sont pas les anses hasmonéennes yršlm.
+richatiss|La structure de Richat en Mauritanie, photographiée depuis la Station spatiale internationale. Ce n'est pas le collage 2027 de la NASA.

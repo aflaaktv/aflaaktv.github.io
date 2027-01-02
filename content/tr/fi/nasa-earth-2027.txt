@@ -1,0 +1,16 @@
+# 4fa2bdf740
+T Maa kirjoittaa 2027 sykloneilla, kalliolla, sedimentillä ja lumella
+D Nasan vuoden 2027 ensimmäinen päivän kuva asettaa riviin viisi näkymää lähes kahdelta vuosikymmeneltä: kaksoissyklonit, Richat-rakenteen, Skadarjärven, lumen koillisessa ja Andamaanit.
+K Kollaasi julkaistiin 1. tammikuuta 2027
+K Sen viisi kuvaa ulottuvat lähes kahdelle vuosikymmenelle ja ne rajattiin ja käännettiin, syklonit peilattuina
+K Aqua täyttää 25 vuotta 4. toukokuuta ja Landsat 55 vuotta 23. heinäkuuta
+U Kuinka kauan Aqua jatkaa toimintaansa sen radan ajautuessa
+U Kuinka nopeasti otsoniaukko toipuu
+===
+NASA Earth Observatory avasi vuoden 2027 1. tammikuuta kollaasilla, jossa luonnonpiirteet kirjoittavat uuden vuoden. Kaksoissyklonit Intian valtamerellä joulukuussa 2026 muodostavat ensimmäisen kakkosen, Richat-rakenne Luoteis-Afrikassa, astronauttien pitkäaikainen maamerkki, muodostaa nollan maaliskuun 2026 satelliittikuvassa, ja sedimenttipyörteet Skadarjärvessä muodostavat toisen kakkosen, helmikuulta 2020 [nasa].
+
+Järvivaikutus- ja vuoristolumi koillisessa lokakuussa 2008 maalaa seitsikon, ja Andamaanit Bengalinlahdella asettavat välimerkin kollaasiin. Satelliitit ja astronautit ottivat kuvat lähes kahden vuosikymmenen aikana; Nasa toteaa, että ne rajattiin ja käännettiin ja kaksoissyklonien kohtaus peilattiin [nasa].
+
+Vuosi tuo myös virstanpylväitä satelliiteille, jotka tarkkailevat Maata. Toukokuun 4. päivänä tulee 25 vuotta Aquan laukaisusta, Nasan Earth Observing Systemin toisesta lippulaivasta, joka on yhä toiminnassa. Heinäkuun 23. päivänä tulee 55 vuotta siitä, kun Landsat 1 nousi; se toimi vuoteen 1978 asti, ja myöhemmät Landsat-lennot rakensivat sen saavutusten varaan [nasa].
+
+Syyskuussa Montrealin pöytäkirja, sopimus, joka lopettaa otsonia tuhoavat kemikaalit asteittain, täyttää 40 vuotta. Sen jälkeen kun British Antarctic Surveyn tutkijat raportoivat otsonin ohenemisesta, Nasan satelliitit paljastivat otsoniaukon täyden laajuuden, ja satelliitit ovat seuranneet sen kokoa ja toipumisen merkkejä siitä lähtien [nasa].

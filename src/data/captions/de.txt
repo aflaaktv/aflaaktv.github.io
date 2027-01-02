@@ -76,3 +76,6 @@ komshoqafa|Anubis versorgt eine Mumie, Relief in den Katakomben von Kom el-Schoq
 dimorphosdart|Dimorphos, gesehen von der DART-Raumsonde der NASA im Jahr 2022, vor dem Einschlag. Dies ist nicht das neue Hera-Bild.
 vikingbeads|Wikingerperlen und -steine aus dem 9. Jahrhundert in einem Museum. Dies sind nicht die Perlen von Uthaug.
 mycenaeankrater|Ein mykenischer Glockenkrater aus Midea, 1250-1200 v. Chr., im Archäologischen Museum von Nafplio. Er stammt nicht aus Iklaina.
+guadalajarawall|Mauern der Alcázar von Guadalajara. Dies ist nicht der neu gefundene Turm.
+lmlkseals|Ältere LMLK-Siegel auf Krughenkeln in einer Museumsvitrine. Dies sind nicht die hasmonäischen yršlm-Henkel.
+richatiss|Die Richat-Struktur in Mauretanien, fotografiert von der Internationalen Raumstation. Dies ist nicht die Collage der NASA für 2027.
