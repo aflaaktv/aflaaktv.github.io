@@ -1,0 +1,43 @@
+# 555bebf63f
+T Untuk apa ziggurat dibangun?
+D Menara bata lumpur bertingkat yang mengangkat rumah seorang dewa di atas dataran rata. Itu bukan kuil umum dan bukan makam; hanya imam yang menaikinya, dan tidak ada kuil puncak yang bertahan.
+S **Pasti:** pada pertengahan milenium ketiga SM sejumlah kuil berdiri di atas landasan bertingkat raksasa yang disebut ziggurat dalam teks paku [s1].
+S **Pasti:** Ur-Nammu membangun ziggurat di Ur, Eridu, Uruk, dan Nippur sekitar 2100 SM [s1].
+S **Kemungkinan besar:** menara itu membuat kediaman dewa terlihat di seluruh dataran dan mengangkatnya ke arah langit.
+S **Diperdebatkan:** ritual persis yang dilakukan di puncak, karena tidak ada kuil puncak yang bertahan.
+K landasan bata lumpur raksasa berdiri di situs-situs Mesopotamia pada akhir milenium keempat SM [s1].
+K ziggurat terus dibangun sampai masa Persia, sekitar 500 SM [s1].
+K ziggurat Ur adalah menara kuil paling terawat di Irak [s2].
+U apa persisnya yang berdiri di puncak, dan upacara apa yang dilakukan di sana.
+===
+Ziggurat adalah tangga bagi seorang dewa. Di dataran aluvial Mesopotamia yang rata, tempat tak ada bukit menjulang, kota-kota membangun bukitnya sendiri: menara bata lumpur bertingkat yang padat, berlapis bata bakar, membawa kuil kecil di puncaknya. Metropolitan Museum menetapkan tanggal jenis bangunan ini dengan jelas: landasan bata lumpur raksasa sudah ada pada akhir milenium keempat SM, dan pada pertengahan milenium ketiga sejumlah kuil dibangun di atas landasan bertingkat raksasa, yang disebut ziggurat dalam teks paku [s1].
+
+## Siapa yang boleh menaiki ziggurat?
+
+Bukan masyarakat umum. Ziggurat adalah rumah dewa, bukan kuil untuk berjemaah. Para imam menaiki tangga luar untuk merawat arca dewa, membawa persembahan, dan menjalankan ritual, sementara orang biasa tetap di halaman bawah, tempat kompleks kuil menjalankan gudang, bengkel, dan dapur. Kuil adalah kekuatan ekonomi sekaligus kekuatan sakral, memiliki ladang dan ternak serta mempekerjakan ratusan orang, itulah sebabnya menara ini menguasai cakrawala dan pembukuan kota sekaligus.
+
+## Mengapa dibangun begitu tinggi?
+
+Metropolitan menawarkan tafsir utamanya dengan kehati-hatian yang semestinya: makna sebenarnya bangunan ini tidak diketahui, tetapi dewa-dewa Mesopotamia sering dikaitkan dengan pegunungan timur, dan ziggurat mungkin mewakili kediaman mereka yang tinggi [s1]. Ketinggian juga berguna secara praktis. Ia mengangkat tempat suci di atas air banjir, membuatnya terlihat bermil-mil jauhnya di seluruh dataran sebagai pernyataan dewa dan raja kota itu, dan memisahkan puncak yang sakral dari kebisingan jalan lewat tangga terkendali yang bisa ditutup beberapa penjaga.
+
+## Ziggurat mana yang masih bisa dilihat?
+
+| Ziggurat | Pembangun dan tanggal | Keadaan sekarang |
+| --- | --- | --- |
+| Ur | Ur-Nammu, sekitar 2100 SM, diselesaikan Shulgi [s1][s2] | Paling terawat di Irak; tingkat bawah dipugar [s1][s2] |
+| Eridu, Uruk, Nippur | Juga dibangun Ur-Nammu [s1] | Gundukan bata lumpur terkikis di dalam kota-kotanya yang runtuh [s3] |
+| Babel, Etemenanki | Dibangun ulang Nebukadnezar II, 604–562 SM [s4] | Hanya dasarnya yang bertahan; kemungkinan asal kisah Menara Babel [s4] |
+
+Ur adalah contoh paling jelas. Penggalian Woolley, dimulai pada 1922 oleh British Museum dan University of Pennsylvania Museum, membersihkan puing dari menara itu pada 1923; tingkat atasnya tidak bertahan, jadi ia merekonstruksinya dari uraian dan penggambaran kuno, dan Direktorat Barang Antik Irak kemudian memugar tingkat bawahnya [s1]. Intinya bata lumpur, lapis luarnya bata bakar yang direkatkan dengan bitumen, dan Nabonidus membangunnya ulang sekitar 1.500 tahun setelah Ur-Nammu [s2]. Jadi yang Anda potret di Ur hari ini sebagian kuno, sebagian rekonstruksi yang jujur, dan sambungannya harus diakui.
+
+Ziggurat dibangun selama sekitar dua ribu tahun, sampai masa Persia sekitar 500 SM, ketika gagasan keagamaan baru muncul; setelah itu bangunan itu lapuk dan batanya dijarah untuk bangunan lain, meski tradisinya bertahan dalam kisah seperti Menara Babel [s1].
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** menara kuil bertingkat berdiri di kota-kota Mesopotamia dari milenium ketiga SM sampai sekitar 500 SM [s1].
+- **Pasti:** bangunan itu landasan padat, bukan bangunan berongga dengan kamar dalam, dan aksesnya lewat tangga luar.
+- **Kemungkinan besar:** bangunan itu mewakili kediaman dewa di gunung dan mengangkat rumahnya ke arah langit [s1].
+- **Diperdebatkan:** bentuk kuil puncak dan ritual di atasnya, yang diketahui dari teks dan uraian Yunani belakangan, bukan dari sisa bangunan.
+- **Belum diketahui:** apakah setiap ziggurat selalu memiliki kuil, atau hanya pada hari raya.
+
+Menara-menara ini milik kota-kota [[articles/mesopotamia-cities|kota pertama Mesopotamia]]. Baca berikutnya [[articles/gilgamesh-epic|Epos Gilgames]], yang pahlawannya menguasai Uruk berdinding, dan [[articles/babylon-hanging-gardens|Taman Gantung Babilonia]], ketinggian lain yang terkenal dari Babel.
