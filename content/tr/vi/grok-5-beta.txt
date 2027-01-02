@@ -1,0 +1,20 @@
+# 389a08a122
+T Grok 5 đã ra bản beta: ai được thử, giá bao nhiêu và điểm số ra sao
+D SpaceX Super Intelligence mở Grok 5 dạng beta vào ngày 31 tháng 12 cho người đăng ký Ultra và người thử nghiệm được mời, với giá 2 đô la mỗi triệu token đầu vào và 6 đô la mỗi triệu token đầu ra, giảm nửa giá trong thời gian beta. Bảng của chính hãng đặt mô hình ở mức 60 trên chỉ số Artificial Analysis, dưới Claude Opus 5.6.
+K Grok 5 mở beta ngày 31 tháng 12 năm 2026 cho người đăng ký Ultra và người thử nghiệm được mời
+K Giá API bản beta là 2 đô la mỗi triệu token đầu vào và 6 đô la mỗi triệu token đầu ra, nửa giá trong thời gian beta
+K Bảng của chính SpaceX cho nó 60 điểm trên Chỉ số Trí tuệ Artificial Analysis, dưới Claude Opus 5.6 ở mức 65
+U Liệu thế dẫn trên các bài kiểm tra kỹ thuật của SpaceX và Tesla có giữ được trong thử nghiệm độc lập
+U Khi nào bản phát hành đầy đủ ra mắt và sẽ có giá bao nhiêu
+===
+SpaceX Super Intelligence, nhánh AI của SpaceX, đã phát hành Grok 5 dạng beta vào ngày 31 tháng 12, gọi đây là mô hình tiên phong cho lập trình, kỹ thuật và công việc tri thức, từ thiết kế chip và phần mềm bay đến mô phỏng xe [spacexsi]. Bản beta mở cho người đăng ký Ultra và cho những người thử nghiệm đăng ký qua trang beta [9to5].
+
+Trong thời gian beta, API có giá 2 đô la cho mỗi triệu token đầu vào và 6 đô la cho mỗi triệu token đầu ra, giảm 50% và hạn mức sử dụng cao hơn đáng kể cho ai sẵn sàng gửi phản hồi [spacexsi] [9to5]. Gói Ultra có giá 200 đô la một tháng trên web; cùng gói đăng ký đó mua qua App Store được niêm yết ở 259,99 đô la [9to5].
+
+Bảng của chính SpaceX đặt Grok 5 ở mức 60 trên Chỉ số Trí tuệ v5.1.1 của Artificial Analysis, so với 65 của Claude Opus 5.6, 61 của GPT-6.3 Astra và 59 của Gemini 4 Neon, và tăng từ 34 của Grok 4.7 [spacexsi]. Bản thân Artificial Analysis xếp Claude Opus 5.6 cao nhất, tiếp theo là Claude Fable 5.2 và GPT-6.3 Astra, nên mô hình mới đứng gần đầu nhóm chứ không vượt lên trước [aa]. Chỗ SpaceX tuyên bố dẫn đầu là ở các bài kiểm tra kỹ thuật của chính họ: 85,3% trên TeslaBench, 85,0% trên SWE-Marathon và 83,44 trên 150 ở FrontierRSI, một bộ đánh giá dành cho AI biết cải thiện AI [spacexsi].
+
+Trong Grok Bot, ứng dụng iPhone cũng chạy trên Mac với Mail, Messages và Notes, SpaceX nói câu trả lời đầu tiên đến nhanh hơn khoảng 60% và một cuộc trao đổi trọn vẹn nhanh hơn 25% đến 40% [9to5]. Người thử nghiệm beta cũng có thể dùng Grok 5 trong Grok Build, công cụ lập trình trước đây gọi là Cursor, có thể chạy Xcode trên một máy Mac ảo để xây dựng và kiểm thử ứng dụng iPhone [9to5].
+
+Các bản demo ra mắt là game và cảnh 3D dựng trong một phiên: một Manhattan chơi được với hơn 45.000 tòa nhà từ ảnh, lidar và dữ liệu thành phố, có giao thông tuân theo đèn tín hiệu và một tuyến tàu điện ngầm để đi, tạo ra từ 29.000 tác nhân và 4,5 triệu dòng mã; một game đua xe qua San Francisco với hơn 350 tác nhân; và một nhà kính bằng kính có mô phỏng chất lỏng, viết mà không dùng thư viện ngoài [spacexsi]. Cảnh Manhattan mở cho mọi người, có một chuyến taxi qua Quảng trường Thời đại và không cần quyền truy cập beta [9to5].
+
+Hai lưu ý đi kèm các con số này. Gần như tất cả đều đến từ công ty đã tạo ra mô hình, và chỉ số của Artificial Analysis chỉ là một thước đo trong nhiều thước đo. Và đây là bản beta: quyền truy cập, hạn mức và giá có thể thay đổi trước khi phát hành đầy đủ, còn API nửa giá là tạm thời rõ ràng [spacexsi].
