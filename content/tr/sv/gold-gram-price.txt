@@ -1,0 +1,31 @@
+# e24432d0ef
+T Så räknar du ut priset på ett gram guld från unset
+D Nyheterna anger guld i dollar per uns. Butikerna säljer det per gram. Tre steg tar dig från det ena till det andra.
+S Dela priset på unset med 31,1034768 så får du ett gram rent guld i dollar.
+S Multiplicera med din valutas kurs och sedan med karaten delat med 24.
+S Guldunset är ett troy uns. Det är tyngre än det uns man använder till mat.
+S Butiken lägger till arbetskostnaden, sin vinst och ibland en skatt.
+===
+Nyheterna säger att guldet står i si och så många dollar. Skyltfönstret visar en annan siffra, för ett gram, i din egen valuta. Båda kan vara rätt, och du kan kontrollera den ena mot den andra på en telefonkalkylator.
+
+## Först: vilket uns?
+
+Guld noteras i amerikanska dollar per fint troy uns. »Fint« betyder att bara det rena guldet räknas, hur tackan än ser ut [lbma]. Ett troy uns är 31,1034768 gram. Det vanliga unset på ett matpaket är lättare, omkring 28,35 gram [perth]. Använder du fel uns blir resultatet ungefär 10 % för högt.
+
+## De tre stegen
+
+Ta ett pris på 3 600 dollar per uns. Det är ett runt tal som valts för exemplet, inte dagens pris.
+
+- **Uns till gram:** 3 600 ÷ 31,1034768 = 115,74 dollar för ett gram rent guld.
+- **Karat:** för 18 karat, 115,74 × 18 ÷ 24 = 86,81 dollar.
+- **Valuta:** multiplicera med kursen. Om en dollar köper 0,90 av din valuta blir grammet 86,81 × 0,90 = 78,13.
+
+För 22 karat använder du 22 ÷ 24, och för 14 karat 14 ÷ 24. [[articles/gold-karats|Vad karaten betyder]] förklaras på en egen sida.
+
+## Varför butiken begär mer
+
+Resultatet är värdet av metallen allena. Ett färdigt smycke bär också kostnaden för arbetet, butikens vinst och, i många länder, en skatt. En vanlig tacka kräver lite arbete. En fin kedja med små länkar kräver mycket.
+
+För att jämföra två butiker delar du det fulla priset för varje smycke med dess vikt och ställer resultatet bredvid priset på grammet i samma karat. Det som blir kvar är det du betalar utöver guldet självt.
+
+[[economy/gold-price|Prissidan]] gör de här stegen med dagens pris. Du kan skriva in vikten, karaten och arbetsavgiften.

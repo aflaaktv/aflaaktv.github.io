@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T Ett anonymt konto hävdar ett Lean-bevis för Langlands reciprocitet. Sex av åtta datorkontroller har passerat
+D Ett arkiv med 18,16 miljoner rader Lean-kod, publicerat den 29 december, hävdar att det täcker stora delar av Langlandsprogrammet för GL(n) över talkroppar. En matematiker vid MIT har kontrollerat att bevisen motsvarar författarens påståenden, ännu inte att påståendena betyder det namnen antyder.
+K Arkivet är offentligt, anonymt och innehåller 18 164 373 rader Lean vid den kontrollerade commiten
+K Sutherland rapporterar 6 av 8 kontroller passerade och 2 utan utslag, och inget avvisat
+K Kontrollerna omfattar 3 858 påståenden, varav 29 är huvudresultat
+U Om de 37 779 raderna definitioner fångar förmodandena fullt ut
+U Vem som skrev bevisen, och om AI användes för att ta fram dem
+===
+Den 29 december offentliggjorde ett anonymt GitHub-konto, constantterm, ett arkiv med Lean-kod som hävdar bevis för stora delar av Langlandsprogrammet för den allmänna linjära gruppen över talkroppar. Vid den commit Andrew Sutherland kontrollerade innehåller arkivet 129 496 Lean-filer och 18 164 373 rader. Författaren publicerade ingen åtföljande artikel; README-filen är några rader, signerad »anonym« [suth] [fork].
+
+Sutherland, matematiker vid MIT, byggde biblioteket på en isolerad maskin med nätverket avstängt, exporterade bevisen och kontrollerade exporten på en andra maskin som aldrig fick källorna. Hans sida, senast uppdaterad den 31 december klockan 23:42 UTC, redovisar 6 av 8 kontroller passerade och 2 som inte gav något utslag eftersom exporten var för stor för ett av verktygen. Inget avvisades [suth].
+
+Vad kontrollerna fastställer är snävare än rubrikerna. De visar att bevisen motsvarar de 3 858 påståendena i författarens challenge-fil, varav 29 är huvudresultat, med samma axiom. De visar inte att påståendena betyder det namnen antyder: challenge-filen definierar allt den använder i 37 779 rader, och en enda definition som tyst snävar in en förmodan skulle lämna ett giltigt bevis för en svagare sats. Den läsningen av definitionerna är den granskning som återstår, och den ska göras av människor, inte av kärnor [suth] [fork].
+
+Påståendena är, som Michael Rubinstein i Waterloo sammanfattar dem: lokal Langlands för GL(n); reciprocitet i båda riktningarna och funktorialitet för produkter av restriktioner av skalärer; automorfi för motiv, Hasse-Weil och vikt-monodromi; och de analytiska förmodanden som följer med, däribland den generaliserade Riemannhypotesen, Ramanujan på varje ställe, Selbergs egenvärdesförmodan och Sato-Tate [rubin].
+
+Vem som skrev det, och med vilken hjälp, är okänt. README-filen säger bara »anonym«, och Lean kontrollerar ett bevis oavsett vem eller vad som tagit fram det. Rubinsteins översikt över arkivet och en 279 sidor lång artikel om bevisens struktur skrevs av AI-modeller, Claude Opus 5.6, Codex Astra 6.3 och Gemini Neon, på hans begäran; det beskriver dokumentationen, inte hur bevisen själva togs fram. ForkLog nämner tidigare påståenden i december om AI-assisterade bevis, av Levent Alpoge och kollegor och i OpenAI-förtryck, och rapporterar ingen påvisad koppling till detta arkiv [rubin] [fork].
+
+Två saker är värda att hålla isär. Om definitionerna klarar granskningen vore det ett resultat som matematiker väntade sig att få vänta mycket längre på; det sade Hector Pasten vid Påvliga katolska universitetet i Chile också till Scientific American. Och inget här knäcker kryptering eller avgör en förmodan via pressmeddelande: Riemannhypotesen finns bland påståendena, och ett påstående är vad det förblir tills matematiker har läst definitionerna och de artiklar som hör till [fork].

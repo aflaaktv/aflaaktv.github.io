@@ -1,0 +1,20 @@
+# ebb761fb74
+T Virginia utlyser cybernödläge och kallar in Nationalgardet
+D Guvernör Abigail Spanberger undertecknade Executive Order 27 den 31 december, utlyste nödläge med anledning av eskalerande cyberattacker mot delstatens myndigheter och pekade ut artificiell intelligens som det som gör attackerna snabbare och större. Virginia är den femte delstaten som tar ett sådant steg den här månaden.
+K Executive Order 27 undertecknades den 31 december 2026 och utlyser nödläge
+K Den aktiverar Virginia Emergency Support Team, tillåter nödinköp och aktiverar medlemmar av Nationalgardet
+K Guvernörens kansli hänvisar till en ökning med 3 000 procent av larmsamtal sedan den 1 december
+U Vem som ligger bakom attackerna, och vilka data som togs
+U Om andra delstater följer efter med liknande utlysningar
+===
+Guvernör Abigail Spanberger undertecknade Executive Order 27 den 31 december och utlyste nödläge som svar på eskalerande cyberhot och pågående attacker som drabbar myndigheter i hela Virginia. Hennes kansli beskriver hotet som accelererande och systemiskt, i Virginia, i hela landet och globalt [gov].
+
+Ordern aktiverar Virginia Emergency Support Team, ger tillstånd till nödinköp och beredskapsåtgärder och aktiverar medlemmar av Virginias Nationalgarde för att stödja cyberoperationer. Den ålägger också delstatliga och lokala myndigheter att mobilisera sina resurser för att förbereda sig på attacker, svara på dem och återhämta sig [gov].
+
+Motiveringen i utlysningen är tydlig när det gäller AI. Guvernörens kansli säger att utvecklingen av artificiell intelligens påtagligt ökar attackernas hastighet, omfattning och optimering, och att globala leverantörer av incidenthantering har sett en ökning med 3 000 procent av larmsamtal sedan den 1 december 2026. Spanberger sade att utlysningen låter Virginia sätta in resurser snabbt och stärka försvaret »mot illasinnade aktörer och AI-agenter som arbetar för att störa samhällsviktiga tjänster« [gov] [nbc].
+
+Virginia är den femte delstaten den här månaden som utlyser nödläge som direkt svar på cyberattacker eller AI-relaterade cyberhot, enligt NBC News: Maryland den 11 december med anledning av AI-drivna attacker, bland annat mot delstatens system för arbetslöshetsförsäkring, Missouri fyra dagar senare, Kansas den 21 december efter en attack som störde delstatens arbetslöshetssystem, och Wyoming [nbc].
+
+Det utlysningen inte säger är vem som ligger bakom attackerna eller vad som togs. Den namnger ingen angripare, ger ingen siffra för förlorade data och beskriver inte de enskilda händelserna mer än att den kallar dem en serie nyliga attacker mot delstatliga myndigheter och samhällsviktiga tjänster [gov]. Den praktiska effekten är inköp, samordning och mobilisering snarare än en brottsutredning [gov] [nbc].
+
+För den som följer AI och säkerhet är det anmärkningsvärda inramningen: en amerikansk delstat behandlar AI-assisterade attacker som grund för ett civilt nödläge, med nödinköp och Nationalgardet som verktygen, snarare än som enbart en polisiär fråga [gov] [nbc].

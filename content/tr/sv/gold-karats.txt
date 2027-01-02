@@ -1,0 +1,42 @@
+# 8664f876b0
+T Guldkarat förklarade: 24, 22, 18, 14 och 10
+D Karaten berättar hur mycket av ett smycke som är guld. Vad stämplarna 999, 916, 750, 585 och 417 betyder, och varför lägre karat kostar mindre.
+S Karat räknar delar av 24. I 18 karat är 18 delar guld och 6 delar andra metaller.
+S Siffran som är stämplad på ett smycke säger samma sak i tusendelar: 750 är 18 karat.
+S Andra metaller gör guldet hårdare och ändrar dess färg.
+S Guldet i ett gram 18 karat är värt tre fjärdedelar av guldet i ett gram 24 karat.
+===
+Två ringar kan väga lika mycket, se likadana ut och ha mycket olika pris. Orsaken är ofta en liten siffra stämplad inuti.
+
+## Delar av 24
+
+Rent guld är 24 karat. Varje karat är en del av 24. Så 18 karat betyder 18 delar guld och 6 delar andra metaller, vilket är 75% guld [mint].
+
+Stämpeln använder ofta tusendelar i stället. Siffran 750 betyder 750 delar ren metall av varje 1 000 [uk]. De två sätten att skriva det säger samma sak.
+
+| Karat | Stämpel | Guld i metallen | Rent guld i 10 gram |
+|---|---|---|---|
+| 24 | 999 | 99,9% | 9,99 g |
+| 22 | 916 | 91,6% | 9,16 g |
+| 18 | 750 | 75% | 7,5 g |
+| 14 | 585 | 58,5% | 5,85 g |
+| 10 | 417 | 41,7% | 4,17 g |
+| 9 | 375 | 37,5% | 3,75 g |
+
+Alla sex stämplar är grader i den internationella standarden för smycken, ISO 9202, i utgåvan från 2014 [iso].
+
+## Varför inte göra allt i 24 karat?
+
+Rent guld är mycket mjukt och böjs lätt. Andra metaller gör ett smycke starkare så att det klarar dagligt bruk. De ger också färgen: koppar ger roséguld, medan palladium eller silver ger vitguld [mint]. Vitguld och gult guld med samma karat innehåller samma andel guld.
+
+## Varje land har sina vanor
+
+World Gold Council beskriver hur mycket seden skiftar från plats till plats [wgc]. I USA är 14 karat populärast, och inget under 10 karat får säljas som guld. Storbritannien och Frankrike går ned till 9 karat, Danmark och Grekland till 8. I Kina är de flesta guldsmycken minst 99% rena.
+
+Vissa platser använder en grad som 2014 års internationella lista inte nämner. I Dubai har det officiella laboratoriet en stämpel för 21 karat, siffran 875 [dubai]. Ett armband i 21 karat är inte sämre för det. Det hör bara till en annan tradition.
+
+## Vad karaten gör med priset
+
+Marknaden sätter ett pris för rent guld. Värdet av guldet i ett smycke är det priset gånger andelen guld i det. Ett gram 14 karat innehåller 14 av de 24 delarna, lite över 58% av guldet i ett gram 24 karat, så dess guld är värt lite över 58% så mycket.
+
+Ett lägre pris för ett gram 18 karat är därför ingen rabatt. Det finns mindre guld i det. [[articles/gold-gram-price|Hur priset för ett gram räknas ut]] visar hela uträkningen, och [[economy/gold-price|prissidan]] gör den åt dig med dagens pris.
