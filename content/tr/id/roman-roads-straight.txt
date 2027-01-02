@@ -1,0 +1,41 @@
+# 673689f90e
+T Mengapa jalan Romawi begitu lurus?
+D Jalan Romawi lurus karena para juru ukur menetapkannya dalam garis lurus pandang jauh di tempat tanah mengizinkan, lalu membangunnya sebagai bangunan tinggi yang berdrainase. Jalan itu membelok ketika bukit, rawa, atau sungai membuat garis lurus menjadi pilihan teknik yang lebih buruk.
+S **Pasti:** juru ukur memakai groma, salib dengan unting-unting, untuk menandai garis lurus dan sudut siku.
+S **Pasti:** jalan yang digali menunjukkan tanggul yang ditinggikan, permukaan yang melengkung cembung, dan parit samping yang mengalirkan air hujan.
+S **Pasti:** Via Appia dimulai pada 312 SM, tumbuh melebihi 800 kilometer, dan dikembangkan sampai abad keempat Masehi.
+S **Diperdebatkan:** empat lapisan bernama yang rapi di banyak buku teks berasal dari petunjuk untuk lantai dalam ruangan, bukan dari buku panduan jalan.
+K juru ukur memakai groma untuk menandai garis lurus dan sudut siku.
+K jalan yang digali menunjukkan tanggul yang ditinggikan, permukaan cembung, dan parit samping.
+K Via Appia dimulai pada 312 SM dan tumbuh melebihi 800 kilometer.
+U apakah satu penampang standar dipakai di seluruh kekaisaran; penampang hasil galian berbeda-beda sesuai medan dan bahan.
+===
+Jalan Romawi lurus karena para juru ukur menetapkannya dalam garis lurus pandang jauh di tempat tanah mengizinkan, lalu membangunnya sebagai bangunan tinggi yang berdrainase [s1][s2]. Jalan itu membelok ketika bukit, rawa, atau sungai membuat garis lurus menjadi pilihan teknik yang lebih buruk.
+
+## Bagaimana garis lurus digambar di atas tanah?
+
+Dengan alat yang hampir tiada: groma adalah tongkat kayu yang ditancapkan di tanah, membawa penyangga dan salib yang bisa diputar dengan unting-unting menggantung di keempat ujungnya [s1]. Juru ukur berdiri di sampingnya dan membidik melalui dua tali yang berhadapan sementara asisten berjalan di depan membawa tongkat bidik; ketika tongkat dan tali sejajar, titiknya ditandai, dan prosesnya diulang sampai garis lurusnya tergambar [s1]. Pasangan tali yang lain memberi garis tegak lurus [s1].
+
+Museum Aquincum mencatat hanya satu groma yang tak diragukan bertahan dari zaman kuno, ditemukan pada 1912 di Pompeii, dengan penggambarannya pada nisan para juru ukur [s1]. Pemakainya, mensores atau agrimensores, sering dipekerjakan tentara, karena perkemahan dan pekerjaan militer memerlukan tenaga ahli [s1]. Angin adalah kelemahan alat itu: bila angin menggerakkan talinya, groma tidak dapat dipakai [s1].
+
+Kelurusan adalah alat, bukan obsesi. Garis lurus adalah rute terpendek, paling mudah ditetapkan kembali setelah tiap rintangan, dan paling mudah dibagi menjadi panjang terukur. Bila lereng curam atau rawa menghadang, para insinyur membelokkan jalan, memotong lereng bukit, menjembatani sungai, atau menaikkan jalurnya di atas tanggul.
+
+## Apa yang ada di bawah permukaannya?
+
+Penggalian memberi gambaran yang lebih beragam daripada diagram buku teks. Di Stane Street di West Sussex, para arkeolog menemukan sebagian agger, tanggul yang ditinggikan, dengan parit di sisinya dan jalur kerikil berlekuk roda; seluruh koridornya di situ sekitar 25 meter lebarnya [s2]. Laporan itu mencatat bahwa jalan Romawi biasanya dibangun di atas agger, kadang dengan dasar batu dan permukaan kerikil yang cembung, dengan parit di sisi yang mengalirkan air limpasan dari cembungan itu [s2].
+
+Cembungan itulah rincian kuncinya. Permukaan yang ditinggikan di tengah membuang hujan ke samping alih-alih membiarkannya menggenang dan melunakkan dasar jalan. Paritnya lalu membawa air pergi dan juga menyediakan bahan untuk tanggulnya.
+
+Empat lapisan terkenal bernama Latin yang diulang di banyak buku adalah bukti yang lebih lemah daripada kelihatannya. Resep itu berasal dari Vitruvius tentang lantai dan perkerasan di dalam bangunan, dan jalan hasil galian berbeda bahan serta ketebalannya sesuai medan, lalu lintas, dan batu setempat. Prinsipnya, yaitu fondasi kokoh berdrainase di bawah permukaan keras yang aus, memang Romawi; susunan lapis yang seragam di mana-mana tidak.
+
+## Mengapa jalan besar pertama itu penting?
+
+Via Appia dimulai pada 312 SM atas prakarsa sensor Appius Claudius Caecus, dan dibangun serta dikembangkan sampai abad keempat Masehi [s3]. UNESCO, yang mendaftarkannya pada 2024, menyebutnya jalan Romawi besar yang tertua dan terpenting, panjangnya lebih dari 800 kilometer, semula dibayangkan sebagai jalan strategis untuk penaklukan militer [s3]. Kelak jalan itu membuat kota-kota yang dihubungkannya tumbuh dan mendorong produksi pertanian serta perdagangan [s3].
+
+Urutan itu, tentara dulu dan perdagangan kemudian, menjelaskan banyak hal tentang jaringannya. Jalan mengangkut legiun dan perbekalan, lalu pajak, surat, batu, dan pangan menyusuri jalur berdrainase yang sama. Tonggak jarak, jembatan, dan pos perhentian mengubah garis terukur menjadi rute yang terpelihara.
+
+## Bagaimana sebuah jalan termasuk sistem yang sama?
+
+Jalan, akuaduk, dan kubah terlihat berbeda, tetapi ketiganya bertumpu pada geometri terukur dan pemeliharaan yang terorganisasi, itulah argumen [[articles/how-roman-engineering-worked|bagaimana teknik Romawi bekerja?]]. Saluran yang menyeberangi lembah di atas lengkungan diuraikan dalam [[articles/roman-aqueducts-how|bagaimana akuaduk Romawi mengalirkan air tanpa pompa?]], dan bahan yang melapisi saluran serta melengkung di atas aula pemandian ditelaah dalam [[articles/roman-concrete-secret|mengapa beton Romawi bertahan begitu lama?]].
+
+Jadi kelurusannya nyata, tetapi bukan sihir dan tidak universal. Itu yang terjadi ketika sebuah negara membayar juru ukur untuk membidik garis, regu kerja untuk menaikkan dan mengalirkannya, dan pejabat untuk menjaga paritnya tetap bersih selama berabad-abad.
