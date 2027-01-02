@@ -1,0 +1,42 @@
+# 8664f876b0
+T Les carats de l'or expliqués : 24, 22, 18, 14 et 10
+D Le carat dit quelle part d'une pièce est de l'or. Ce que signifient les poinçons 999, 916, 750, 585 et 417, et pourquoi un carat plus bas coûte moins cher.
+S Les carats comptent des parts sur 24. En 18 carats, 18 parts sont de l'or et 6 d'autres métaux.
+S Le nombre poinçonné sur une pièce dit la même chose en millièmes : 750, c'est 18 carats.
+S Les autres métaux rendent l'or plus dur et changent sa couleur.
+S L'or d'un gramme de 18 carats vaut trois quarts de l'or d'un gramme de 24 carats.
+===
+Deux bagues peuvent peser le même poids, se ressembler et coûter très cher l'une et très peu l'autre. La raison est souvent un petit nombre poinçonné à l'intérieur.
+
+## Des parts sur 24
+
+L'or pur est à 24 carats. Chaque carat est une part sur 24. Ainsi, 18 carats signifie 18 parts d'or et 6 parts d'autres métaux, soit 75% d'or [mint].
+
+Le poinçon utilise souvent les millièmes. Le nombre 750 signifie 750 parts de métal pur sur 1 000 [uk]. Les deux façons de l'écrire disent la même chose.
+
+| Carat | Poinçon | Or dans le métal | Or pur dans 10 grammes |
+|---|---|---|---|
+| 24 | 999 | 99,9% | 9,99 g |
+| 22 | 916 | 91,6% | 9,16 g |
+| 18 | 750 | 75% | 7,5 g |
+| 14 | 585 | 58,5% | 5,85 g |
+| 10 | 417 | 41,7% | 4,17 g |
+| 9 | 375 | 37,5% | 3,75 g |
+
+Les six poinçons sont des titres de la norme internationale pour la bijouterie, ISO 9202, dans son édition de 2014 [iso].
+
+## Pourquoi ne pas tout faire en 24 carats ?
+
+L'or pur est très tendre et se plie facilement. Les autres métaux rendent une pièce plus solide, pour qu'elle survive à l'usure quotidienne. Ils donnent aussi la couleur : le cuivre fait l'or rose, le palladium ou l'argent font l'or blanc [mint]. L'or blanc et l'or jaune de même carat contiennent la même part d'or.
+
+## Chaque pays a ses habitudes
+
+Le World Gold Council décrit combien la coutume change d'un endroit à l'autre [wgc]. Aux États-Unis, 14 carats est le plus courant, et rien sous 10 carats ne peut être vendu comme de l'or. La Grande-Bretagne et la France descendent à 9 carats, le Danemark et la Grèce à 8. En Chine, la plupart des bijoux en or sont purs à au moins 99%.
+
+Certains endroits utilisent un titre que la liste internationale de 2014 ne mentionne pas. À Dubaï, le laboratoire officiel a un poinçon pour 21 carats, le nombre 875 [dubai]. Un bracelet de 21 carats n'en est pas moins bon. Il relève seulement d'une autre tradition.
+
+## Ce que le carat fait au prix
+
+Le marché fixe un prix pour l'or pur. La valeur de l'or d'une pièce est ce prix multiplié par la part d'or qu'elle contient. Un gramme de 14 carats contient 14 des 24 parts, un peu plus de 58% de l'or d'un gramme de 24 carats, son or vaut donc un peu plus de 58% de celui-ci.
+
+Un prix plus bas pour un gramme de 18 carats n'est donc pas une remise. Il y a moins d'or dedans. [[articles/gold-gram-price|Comment on calcule le prix d'un gramme]] montre tout le calcul, et la [[economy/gold-price|page des prix]] le fait pour vous avec le prix du jour.
