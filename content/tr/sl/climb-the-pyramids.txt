@@ -1,0 +1,39 @@
+# 06c8989c59
+T Ali se da splezati na piramide?
+D Ne. Plezanje brez dovoljenja je kaznivo od novele iz leta 2020, z najmanj mesecem zapora in denarno kaznijo do 100 000 egiptovskih funtov ali z eno od teh kazni. V Veliko piramido je vstop dovoljen, z ločeno vstopnico.
+S Plezanje je izrecno prepovedano od marca 2020; prej ni bilo prepovedano pisno [s1].
+S Kazen v veljavnem zakonu: zapor najmanj en mesec in denarna kazen največ 100 000 egiptovskih funtov ali ena od teh kazni [s3].
+S Časopisi, ki so poročali o noveli, so kazen navedli od 10 000 do 100 000 funtov [s1][s2].
+S Vstop v Veliko piramido stane dodatno vstopnico: 1 500 funtov za odraslega tujca, 150 za Egipčana, kupi se z vstopnico za planoto [s5].
+S Fotografiranje s telefonom na planoti v Gizi je brezplačno [s5].
+K Parlament je novelo sprejel 5. novembra 2019, po dogodkih, ki jih je član zakonodajnega odbora označil za »huliganska dejanja« proti starinam [s1].
+K Maja tistega leta se je Egipčan povzpel na vrh Velike piramide, snel dele lesene deske, s katero merijo njeno višino, in metal kamenje v stražarje [s1].
+K Novembra 2018 se je danski par povzpel na piramido in se fotografiral gol; minister za starine je to označil za »kršitev javne morale« [s1].
+K Besedilo kaznuje tudi zadrževanje na arheološkem najdišču ali v muzeju brez dovoljenja, ne le plezanja [s3].
+U Uradnih številk o tem, koliko ljudi je bilo po noveli kaznovanih, ne objavljajo.
+U Ni znanega objavljenega primera, v katerem bi uporabili podvojitev zaradi javne morale [s2][s3].
+===
+## Kaj pravi zakon
+Novelirani zakon je zakon o varstvu starin št. 117 iz leta 1983 [s3]. Egypt Independent je novelo opisal kot poseg v »zakon št. 177 iz leta 1983« [s2]; ta številka je napačna. Veljavni zakon in dodani člen nosita 117.
+
+Dodani člen je 45 bis (1): kdor je prisoten na arheološkem najdišču ali v muzeju brez dovoljenja ali kdor pleza na starino brez licence, se sooči z zaporom najmanj en mesec in denarno kaznijo največ 100 000 egiptovskih funtov ali z eno od teh kazni; kazen se podvoji, kadar je dejanje povezano s kršitvijo javne morale ali žalitvijo države [s3].
+
+## Zakaj se številki razlikujeta
+Člen določa le zgornjo mejo: kazen »največ 100 000 funtov« [s3]. Tisk, ki je poročal o noveli, je navedel spodnjo mejo 10 000 funtov, zato njegova številka teče od 10 000 do 100 000 [s1][s2]. Razlika je le v spodnji meji.
+
+## Kaj je danes na planoti v Gizi dovoljeno
+
+| Dejanje | Pravilo | Vir |
+|---|---|---|
+| Plezanje na piramido ali starino | Prepovedano in kaznivo | [s1][s3] |
+| Zadrževanje na najdišču brez dovoljenja | Kaznivo | [s3] |
+| Vstop v Veliko piramido | Dovoljen z dodatno vstopnico | [s5] |
+| Vstop v Kefrenovo piramido | Dovoljen s cenejšo dodatno vstopnico | [s5] |
+| Fotografiranje s telefonom | Brezplačno | [s5] |
+
+Na uradni strani za rezervacije planote v Gizi vstop na planoto stane 700 funtov za odraslega tujca in 350 za študenta, za Egipčane 60 in 30. Dodatki: Velika piramida 1 500 in 150, Kefrenova 280 in 30, grobnica Meresankh 200 in 20 [s5]. Obiskovalec, ki hoče videti notranjost, torej plača še eno vstopnico; zunaj ne pleza nihče.
+
+## Kje si to ogledati
+Planota se odpre ob 07:00, zadnji vstop je ob 16:00, poleti in pozimi. Vstop je brezplačen za otroke do šest let, za Egipčane s posebnimi potrebami in za Egipčane nad šestdeset let [s5].
+
+Za cel dan, od vstopnic do Sfinge, preberite [[articles/giza-guide|naš vodnik po planoti v Gizi]]. In da boste vedeli, kaj je v Veliki piramidi, preden plačate dodatek, preberite [[articles/inside-the-great-pyramid|V Veliki piramidi]].
