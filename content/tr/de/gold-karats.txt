@@ -1,0 +1,42 @@
+# 8664f876b0
+T Goldkarat erklärt: 24, 22, 18, 14 und 10
+D Das Karat sagt, wie viel eines Stücks Gold ist. Was die Stempel 999, 916, 750, 585 und 417 bedeuten, und warum ein niedrigeres Karat weniger kostet.
+S Karat zählt Teile von 24. Bei 18 Karat sind 18 Teile Gold und 6 andere Metalle.
+S Die Zahl auf einem Stück sagt dasselbe in Tausendsteln: 750 ist 18 Karat.
+S Andere Metalle machen Gold härter und verändern seine Farbe.
+S Das Gold in einem Gramm 18 Karat ist drei Viertel des Goldes in einem Gramm 24 Karat wert.
+===
+Zwei Ringe können gleich viel wiegen, gleich aussehen und sehr verschiedene Preise haben. Der Grund ist oft eine kleine Zahl, die innen eingestempelt ist.
+
+## Teile von 24
+
+Reines Gold ist 24 Karat. Jedes Karat ist ein Teil von 24. 18 Karat bedeutet also 18 Teile Gold und 6 Teile anderer Metalle, das sind 75% Gold [mint].
+
+Der Stempel nutzt oft Tausendstel. Die Zahl 750 bedeutet 750 Teile reines Metall von 1.000 [uk]. Beide Schreibweisen sagen dasselbe.
+
+| Karat | Stempel | Gold im Metall | Reingold in 10 Gramm |
+|---|---|---|---|
+| 24 | 999 | 99,9% | 9,99 g |
+| 22 | 916 | 91,6% | 9,16 g |
+| 18 | 750 | 75% | 7,5 g |
+| 14 | 585 | 58,5% | 5,85 g |
+| 10 | 417 | 41,7% | 4,17 g |
+| 9 | 375 | 37,5% | 3,75 g |
+
+Alle sechs Stempel sind Grade der internationalen Norm für Schmuck, ISO 9202, in ihrer Ausgabe von 2014 [iso].
+
+## Warum nicht alles in 24 Karat?
+
+Reines Gold ist sehr weich und verbiegt leicht. Andere Metalle machen ein Stück fester, sodass es den Alltag übersteht. Sie geben auch die Farbe: Kupfer macht Roségold, Palladium oder Silber machen Weißgold [mint]. Weißgold und Gelbgold desselben Karats enthalten denselben Goldanteil.
+
+## Jedes Land hat seine Gewohnheiten
+
+Der World Gold Council beschreibt, wie stark der Brauch von Ort zu Ort wechselt [wgc]. In den Vereinigten Staaten ist 14 Karat am beliebtesten, und unter 10 Karat darf nichts als Gold verkauft werden. Großbritannien und Frankreich gehen bis 9 Karat, Dänemark und Griechenland bis 8. In China ist der meiste Goldschmuck mindestens 99% rein.
+
+Manche Orte nutzen einen Grad, den die internationale Liste von 2014 nicht aufführt. In Dubai hat das offizielle Labor eine Punze für 21 Karat, die Zahl 875 [dubai]. Ein Armband mit 21 Karat ist deshalb nicht schlechter. Es gehört nur einer anderen Tradition.
+
+## Was das Karat mit dem Preis macht
+
+Der Markt setzt einen Preis für reines Gold. Der Wert des Goldes in einem Stück ist dieser Preis mal dem Goldanteil darin. Ein Gramm 14 Karat enthält 14 der 24 Teile, etwas über 58% des Goldes in einem Gramm 24 Karat, sein Gold ist also etwas über 58% davon wert.
+
+Ein niedrigerer Preis für ein Gramm 18 Karat ist deshalb kein Rabatt. Es ist weniger Gold darin. [[articles/gold-gram-price|Wie der Preis eines Gramms berechnet wird]] zeigt die ganze Rechnung, und die [[economy/gold-price|Preisseite]] macht sie mit dem Preis von heute für Sie.
