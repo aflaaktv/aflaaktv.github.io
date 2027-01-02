@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T Một tài khoản ẩn danh tuyên bố có chứng minh Lean cho luật tương hỗ Langlands. Sáu trong tám bước kiểm tra máy tính đã đạt
+D Một kho mã 18,16 triệu dòng mã Lean, đăng ngày 29 tháng 12, tuyên bố chứng minh phần lớn chương trình Langlands cho GL(n) trên các trường số. Một nhà toán học MIT đã kiểm tra rằng các chứng minh khớp với phát biểu của tác giả, chưa phải rằng các phát biểu có nghĩa như tên gọi của chúng.
+K Kho mã công khai, ẩn danh, chứa 18.164.373 dòng Lean ở commit được kiểm tra
+K Sutherland báo cáo 6 trong 8 bước kiểm tra đã đạt và 2 chưa có kết luận, không có gì bị bác
+K Các bước kiểm tra bao phủ 3.858 phát biểu, 29 trong đó là kết quả chính
+U Liệu 37.779 dòng định nghĩa có nắm trọn các phỏng đoán hay không
+U Ai đã viết các chứng minh, và liệu AI có được dùng để tạo ra chúng
+===
+Ngày 29 tháng 12, một tài khoản GitHub ẩn danh, constantterm, công khai một kho mã Lean tuyên bố chứng minh phần lớn chương trình Langlands cho nhóm tuyến tính tổng quát trên các trường số. Ở commit mà Andrew Sutherland kiểm tra, kho mã có 129.496 tệp Lean và 18.164.373 dòng. Tác giả không công bố bài báo kèm theo; phần README chỉ vài dòng, ký tên "anonymous" [suth] [fork].
+
+Sutherland, nhà toán học ở MIT, đã dựng thư viện trên một máy cô lập với mạng bị cắt, xuất các chứng minh ra và kiểm tra bản xuất trên một máy thứ hai chưa từng nhận mã nguồn. Trang của ông, cập nhật lần cuối ngày 31 tháng 12 lúc 23:42 UTC, ghi 6 trong 8 bước kiểm tra đã đạt và 2 bước không cho kết luận vì bản xuất quá lớn với một trong các công cụ. Không có gì bị bác [suth].
+
+Điều các bước kiểm tra đó xác lập thì hẹp hơn các tiêu đề. Chúng cho thấy các chứng minh khớp với 3.858 phát biểu trong tệp thử thách của tác giả, 29 trong đó là kết quả chính, với cùng các tiên đề. Chúng không cho thấy các phát biểu có nghĩa như tên gọi: tệp thử thách định nghĩa mọi thứ nó dùng trong 37.779 dòng, và một định nghĩa lặng lẽ thu hẹp một phỏng đoán sẽ để lại một chứng minh hợp lệ cho một định lý yếu hơn. Cách đọc các định nghĩa đó là phần phản biện còn phải làm, do người chứ không phải kernel [suth] [fork].
+
+Các tuyên bố, như Michael Rubinstein ở Waterloo tóm tắt, là Langlands địa phương cho GL(n); luật tương hỗ theo cả hai chiều và tính hàm tử cho tích các hạn chế vô hướng; tính tự đẳng cấu của motive, Hasse-Weil và trọng số-đơn điệu; và các phỏng đoán giải tích đi kèm, gồm giả thuyết Riemann tổng quát, Ramanujan tại mọi chỗ, phỏng đoán trị riêng của Selberg và Sato-Tate [rubin].
+
+Ai viết, và với sự trợ giúp nào, thì chưa rõ. README chỉ ghi "anonymous", và Lean kiểm tra một chứng minh bất kể ai hay cái gì tạo ra nó. Bản tổng quan của Rubinstein về kho mã và một bài báo 279 trang về cấu trúc các chứng minh do các mô hình AI viết, Claude Opus 5.6, Codex Astra 6.3 và Gemini Neon, theo yêu cầu của ông; điều đó nói về tài liệu, không phải cách tạo ra chính các chứng minh. ForkLog ghi nhận các tuyên bố hồi tháng 12 trước đó về chứng minh có AI hỗ trợ, của Levent Alpoge và đồng nghiệp và trong các bản in trước của OpenAI, và báo cáo không có liên hệ nào được xác lập với kho mã này [rubin] [fork].
+
+Hai điều nên tách riêng. Nếu các định nghĩa đứng vững qua phản biện, đây sẽ là kết quả mà giới toán học tưởng còn phải chờ lâu hơn nhiều; Hector Pasten ở Đại học Công giáo Giáo hoàng Chile đã nói với Scientific American như vậy. Và không có gì ở đây phá được mã hóa hay giải quyết một phỏng đoán bằng thông cáo báo chí: giả thuyết Riemann nằm trong số các tuyên bố, và một tuyên bố vẫn là tuyên bố cho đến khi giới toán học đọc các định nghĩa và các bài báo đi kèm [fork].
