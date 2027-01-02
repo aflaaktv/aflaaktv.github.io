@@ -20,3 +20,29 @@ jobs:
       - run: bash cloudflare/records.sh $NEW
       - if: always()
         run: bash cloudflare/after.sh
+  # Every page of the last publishing, asked from the copy (or from the site itself) and compared letter by letter. No key.
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: read
+      checks: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 22
+      - run: |
+          t=$(cat cloudflare/target.txt)
+          [ "$t" != copy ] || t=$(gh api "repos/$GITHUB_REPOSITORY/check-runs/164742208635/annotations" --jq '.[].message' | grep -oE 'https://aflaak-trial\.[a-z0-9-]+\.workers\.dev' | head -1 | sed 's/aflaak-trial/aflaak-site/')
+          run=$(gh run list -R "$GITHUB_REPOSITORY" -w publish-pages.yml -b main -s success -L 1 --json databaseId --jq '.[0].databaseId')
+          gh run download "$run" -R "$GITHUB_REPOSITORY" -n github-pages -D got && mkdir dist && tar -xf got/artifact.tar -C dist
+          bash cloudflare/edge.sh "$t"
+          set -o pipefail; ok=0
+          node cloudflare/compare.mjs dist "$t" 50 | tee out.txt || ok=1
+          echo "::notice title=compare::run $run: $(tr '\n' ' ' < out.txt | cut -c1-900)"; exit $ok
