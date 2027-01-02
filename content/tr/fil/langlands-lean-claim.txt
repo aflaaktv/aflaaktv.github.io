@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T Isang anonymous na account ang nagsasabing may Lean proof ng Langlands reciprocity. Anim sa walong computer check ang pumasa
+D Isang repository na 18.16 milyong linya ng Lean code, na inilathala noong 29 Disyembre, ang nagsasabing may patunay ng malaking bahagi ng Langlands program para sa GL(n) sa mga number field. Sinuri ng isang matematiko sa MIT na tugma ang mga patunay sa mga pahayag ng may-akda, hindi pa na ang mga pahayag ay tumutugma sa ibig sabihin ng kanilang mga pangalan.
+K Pampubliko at anonymous ang repository, may 18,164,373 linya ng Lean sa commit na sinuri
+K Iniulat ni Sutherland na 6 sa 8 check ang pumasa at 2 ang walang hatol, at walang tinanggihan
+K Sakop ng mga check ang 3,858 pahayag, 29 sa mga ito ay headline results
+U Kung nakuha ba ng 37,779 linya ng depinisyon ang mga konhetura nang buo
+U Sino ang sumulat ng mga patunay, at kung ginamitan ito ng AI
+===
+Noong 29 Disyembre, isang anonymous na GitHub account, constantterm, ang naglathala sa publiko ng isang repository ng Lean code na nagsasabing may mga patunay ng malaking bahagi ng Langlands program para sa general linear group sa mga number field. Sa commit na sinuri ni Andrew Sutherland, may 129,496 Lean file at 18,164,373 linya ang repository. Walang kasamang papel na inilathala ang may-akda; ilang linya lang ang README, may lagda na "anonymous" [suth] [fork].
+
+Itinayo ni Sutherland, isang matematiko sa MIT, ang library sa isang isolated na makina na putol ang network, inilabas ang mga patunay, at sinuri ang export sa pangalawang makina na hindi kailanman nakatanggap ng source. Ang kanyang pahina, huling na-update noong 31 Disyembre nang 23:42 UTC, ay nagtatala ng 6 sa 8 check na pumasa at 2 na walang hatol dahil masyadong malaki ang export para sa isa sa mga tool. Walang tinanggihan [suth].
+
+Ang itinatag ng mga check na iyon ay mas makitid kaysa sa mga headline. Ipinapakita nito na tugma ang mga patunay sa 3,858 pahayag sa challenge file ng may-akda, 29 sa mga ito ay headline results, na may parehong axioms. Hindi nito ipinapakita na ang mga pahayag ay tumutugma sa ibig sabihin ng kanilang mga pangalan: tinutukoy ng challenge file ang lahat ng ginagamit nito sa 37,779 linya, at isang depinisyon na tahimik na nagpapakitid ng isang konhetura ay mag-iiwan ng valid na patunay ng isang mas mahinang theorem. Ang pagbasa sa mga depinyong iyon ang review na dapat pang gawin, ng mga tao at hindi ng kernel [suth] [fork].
+
+Ang mga claim, ayon sa buod ni Michael Rubinstein ng Waterloo, ay local Langlands para sa GL(n); reciprocity sa dalawang direksyon at functoriality para sa mga produkto ng restrictions of scalars; automorphy ng motives, Hasse-Weil at weight-monodromy; at ang mga analytic conjecture na kasama nila, kabilang ang generalized Riemann hypothesis, Ramanujan sa bawat lugar, eigenvalue conjecture ni Selberg at Sato-Tate [rubin].
+
+Hindi alam kung sino ang sumulat, at sa anong tulong. "anonymous" lang ang sinasabi ng README, at sinusuri ng Lean ang isang patunay kahit sino o ano man ang gumawa nito. Ang overview ni Rubinstein sa repository at isang 279-pahinang papel tungkol sa estruktura ng mga patunay ay isinulat ng mga AI model, Claude Opus 5.6, Codex Astra 6.3 at Gemini Neon, sa kanyang kahilingan; inilalarawan niyon ang dokumentasyon, hindi kung paano ginawa ang mga patunay mismo. Itinatala ng ForkLog ang mga claim noong Disyembre na mas maaga tungkol sa mga patunay na tinulungan ng AI, nina Levent Alpoge at mga kasamahan at sa mga preprint ng OpenAI, at iniuulat na walang napatunayang koneksyon sa repository na ito [rubin] [fork].
+
+Dalawang bagay ang dapat ihiwalay. Kung makakalampas ang mga depinisyon sa review, magiging resulta ito na inaasahan ng mga matematiko na mas matagal pang hinihintay; sinabi ni Hector Pasten ng Pontifical Catholic University of Chile ang gayon sa Scientific American. At walang anuman dito na bumabasag ng encryption o nagtatapos ng isang konhetura sa press release: kasama ang Riemann hypothesis sa mga claim, at claim pa rin ito hangga't hindi pa nababasa ng mga matematiko ang mga depinisyon at ang mga papel na kasama [fork].
