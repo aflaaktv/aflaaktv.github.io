@@ -1,0 +1,44 @@
+# 9504f5b680
+T Adakah yang bisa membaca manuskrip Voynich?
+D Tidak. Buku ini adalah kodeks asli abad kelima belas yang perkamennya telah bertanggal radiokarbon, tetapi aksaranya belum pernah diuraikan, dan apakah isinya sebuah bahasa, sandi, atau karangan tak bermakna yang rumit masih diperdebatkan.
+S **Pasti:** perkamennya bertanggal 1404-1438, dan buku itu sudah berada di Praha pada abad ketujuh belas.
+S **Kemungkinan besar:** buku itu dibuat di Eropa Tengah pada abad kelima belas, seperti disarankan bahan dan gambarnya.
+S **Diperdebatkan:** apakah tulisannya sebuah bahasa, sebuah sandi, atau tiruan tulisan tanpa makna.
+S **Belum diketahui:** siapa yang membuatnya, tepatnya di mana, dan apa isi halaman mana pun.
+K perkamennya bertanggal 1404-1438, dan buku itu sudah berada di Praha pada abad ketujuh belas.
+K buku itu kemungkinan besar dibuat di Eropa Tengah pada abad kelima belas, seperti disarankan bahan dan gambarnya.
+K belum ada penguraian yang diusulkan yang diverifikasi secara independen.
+U siapa yang membuatnya, tepatnya di mana, apa isi halaman mana pun, atau apakah tulisannya bermakna sama sekali.
+===
+Tak seorang pun dapat membaca manuskrip Voynich. Buku ini adalah kodeks asli abad kelima belas yang perkamennya telah bertanggal radiokarbon, tetapi aksaranya belum pernah diuraikan, dan apakah isinya sebuah bahasa, sandi, atau karangan tak bermakna yang rumit masih diperdebatkan. Ini kasus terbuka dalam [[articles/are-ancient-mystery-objects-real|tinjauan kami atas klaim misteri kuno]].
+
+## Apa isi buku ini?
+
+Perpustakaan Beinecke Yale menyimpannya sebagai MS 408, Manuskrip Sandi, ditulis dalam aksara tak dikenal oleh penulis tak dikenal [s1]. Ilustrasinya terbagi dalam enam bagian: tumbuhan, diagram astronomi dan astrologi, pemandian, medali kosmologis, herba dan akar farmasi, serta teks tanpa ilustrasi yang mungkin berisi resep [s1]. Struktur itulah sebabnya ia tampak seperti buku rujukan sungguhan, bukan coretan: seseorang menatanya menurut pokok bahasan, menggambar diagram lipat, dan menjaga tulisannya tetap rapi baris demi baris halaman demi halaman.
+
+Namanya berasal dari Wilfrid Voynich, penjual buku antik yang membelinya pada 1912 dari Kolese Yesuit di Frascati dekat Roma [s1]. Ia mempromosikan gagasan bahwa biarawan abad ketiga belas Roger Bacon yang menulisnya. Perpustakaan itu menyebut kaitan tersebut sebagai spekulasi belaka [s1], dan penanggalan di bawah mengesampingkannya.
+
+## Seberapa tua sebenarnya?
+
+Pada 2009 Greg Hodgins dari Universitas Arizona melakukan penanggalan radiokarbon atas empat sampel perkamen yang diambil dari daun berbeda, dan hasil gabungannya menempatkan kulit hewan antara 1404 dan 1438 dengan peluang sekitar 95 persen [s2] [s3]. Itu menentukan tanggal perkamennya, bukan saat penulisannya: secara prinsip kulit kosong lama bisa ditulisi kemudian [s2].
+
+Dua hal mempersempit jarak itu. Analisis tinta dan pigmen menemukan bahan yang cocok dengan manuskrip abad kelima belas, dan perpustakaan menyatakan uji ilmiah menunjukkan kesesuaian bahan dengan periode itu [s1]. Dan riwayat terdokumentasi buku ini dimulai pada abad ketujuh belas, jauh sebelum pemalsu modern mana pun dapat menanamnya: apoteker Jacobus Horčicky de Tepenec memilikinya, lalu alkemis Georgius Barschius pada 1637, dan Johannes Marcus Marci mengirimkannya kepada sarjana Yesuit Athanasius Kircher pada 1666 dengan surat yang masih tersimpan bersama manuskripnya [s1]. Bahkan saat itu orang sudah meminta Kircher membacanya. Teka-teki ini setidaknya setua itu.
+
+## Mengapa belum ada yang menguraikannya?
+
+Karena setiap bacaan yang diusulkan gagal dalam ujian yang dilalui penguraian sungguhan: verifikasi independen. Perpustakaan Beinecke menyebut pendekatan kriptografi gagal menguraikan teks itu, jika memang ia disandikan [s1]. Klaim datang teratur, menyebut sebuah bahasa dan menerjemahkan satu halaman, tetapi klaim itu tidak memungkinkan sarjana lain mengambil kunci yang sama dan membaca halaman berikutnya menjadi bermakna.
+
+Tiga kemungkinan besar tetap terbuka. Ia bisa berupa bahasa sungguhan, tak dikenal atau ditulis dalam aksara ciptaan. Ia bisa berupa sandi, menyembunyikan bahasa yang dikenal di bawah sistem yang kuncinya hilang. Atau ia bisa berupa tulisan tanpa makna, dihasilkan agar tampak seperti buku terpelajar, mungkin untuk dijual kepada kolektor kaya yang juga tidak bisa membacanya. Kaisar Rudolf II konon membayar 600 dukat emas untuknya karena percaya itu karya Bacon [s1], yang menunjukkan pasar bagi buku semacam itu memang ada. Tetapi penipuan sebesar ini, di atas perkamen mahal, bertahan ratusan halaman, sendiri merupakan klaim besar, dan buktinya tidak memutuskannya.
+
+## Bagaimana solusi sungguhan akan tampak?
+
+Ia akan membaca seluruh buku, bukan satu halaman. Ia akan menjelaskan label tumbuhan, diagram bintang, dan entri seperti resep dalam satu sistem, meramalkan bacaan pada halaman yang tidak dipakai pemecahnya, dan menjelaskan mengapa tulisannya berbeda antar bagian. Sampai sebuah klaim melakukan itu, jawaban jujur tetap di tempat perpustakaan menaruhnya: belum terurai [s1].
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** perkamennya bertanggal 1404-1438 [s2], dan buku itu berada di tangan orang Praha pada abad ketujuh belas [s1].
+- **Kemungkinan besar:** buku itu dibuat di Eropa Tengah pada abad kelima belas; perpustakaan menempatkan pembuatannya di sana, pada akhir abad itu atau abad berikutnya [s1], sementara perkamennya menunjuk lebih awal, dan itu bagian dari perdebatannya.
+- **Diperdebatkan:** apakah tulisannya sebuah bahasa, sebuah sandi, atau tiruan tanpa makna.
+- **Belum diketahui:** siapa yang membuatnya, dan apa isi halaman mana pun.
+
+Berbeda dari [[articles/crystal-skulls|tengkorak kristal]], yang ditunjukkan laboratorium sebagai benda modern, objek ini lulus uji bahannya dan menjaga rahasianya. Berbeda dari [[articles/baghdad-battery|baterai Bagdad]], tempat penjelasan biasa cocok dengan kerabatnya, di sini belum ada penjelasan biasa yang cocok dengan teksnya. Itu misteri sungguhan, dinyatakan dengan tepat, dan tidak perlu hiasan. Citra beresolusi tinggi seluruh manuskrip tersedia dari perpustakaan itu bagi siapa pun yang ingin mencoba [s1].

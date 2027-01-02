@@ -1,0 +1,51 @@
+# ff3b246add
+T Persepolis: ibu kota seremonial Persia
+D Persepolis bukan ibu kota biasa, melainkan citra kekaisaran yang dipentaskan: teras raksasa yang mulai dibangun sekitar 518 SM oleh Darius I, tempat rombongan utusan dari bangsa-bangsa taklukan berarak dalam batu menuju raja. Alexander membakarnya pada 330 SM, dan reruntuhannya masih memperlihatkan bagaimana Achaemenid ingin kekuasaan terlihat.
+S **Pasti:** teras itu mulai dibangun sekitar 518 SM oleh Darius Agung [s1].
+S **Pasti:** Darius I, Xerxes I, dan Artaxerxes I membangun kompleks istana di teras seluas 13 hektare [s1].
+S **Kemungkinan besar:** tempat itu terutama panggung untuk penerimaan tamu dan perayaan, meski juga pusat pemerintahan [s1].
+S **Diperdebatkan:** tahun pendirian yang tepat; Oriental Institute di Chicago menyebut 518–516 SM sebagai asumsi, bukan tanggal yang diketahui [s2].
+K teras itu mulai dibangun sekitar 518 SM oleh Darius Agung [s1].
+K kompleksnya mencakup 13 hektare berisi tangga, ruang singgasana, dan balai penerimaan [s1].
+K Alexander menaklukkan dan menjarah Persepolis pada 330 SM, dan balai-balainya hancur dalam api [s2].
+U tanggal pendirian yang tepat, dan seberapa besar pembakaran pada 330 SM merupakan kebijakan yang disengaja, bukan balas dendam atau kecelakaan [s2].
+===
+Persepolis adalah Kekaisaran Achaemenid yang dibuat terlihat. Di teras raksasa yang separuh alami dan separuh buatan di kaki Kuh-e Rahmat, Iran barat daya, raja-raja Persia berturut-turut membangun balai audiensi yang tangganya memuat pahatan barisan pengawal, pejabat, dan pembawa upeti yang bergerak tanpa henti menuju singgasana [s1]. UNESCO menyebut kompleks seluas 13 hektare itu salah satu situs arkeologi terbesar di dunia, dan menegaskan bahwa tempat itu dirancang terutama sebagai panggung dan pusat spektakuler bagi penerimaan tamu serta perayaan raja, meskipun juga menjadi pusat pemerintahan [s1].
+
+## Siapa yang mendirikan Persepolis, dan kapan?
+
+Pendirinya adalah Darius I, yang memerintah dari 522 sampai 486 SM, penata kekaisaran yang telah ditaklukkan [[articles/cyrus-and-persian-empire|Koresh Agung]] [s1][s3]. UNESCO menetapkan awal pembangunan teras pada sekitar 518 SM [s1]. Oriental Institute Universitas Chicago, yang menggali situs ini, lebih hati-hati: tanggal pendirian yang tepat tidak diketahui, dan pekerjaan pada landasannya dianggap dimulai antara 518 dan 516 SM [s2]. Putranya Xerxes I, yang memerintah dari 486 sampai 465 SM, dan cucunya Artaxerxes I, yang memerintah dari 465 sampai 424 SM, melanjutkan pembangunan [s1].
+
+## Apa fungsi bangunannya?
+
+Balai audiensi besar, Apadana, dan Balai Singgasana yang juga disebut Balai Seratus Kolom adalah inti seremonialnya [s1]. Arsitek Achaemenid memakai atap lebih ringan dan balok kayu agar kolom yang luar biasa ramping, berdiameter sekitar 1,60 meter dan tinggi sekitar 20 meter, dapat menopang balai terbuka, dan setiap puncak kolom dihiasi kepala banteng kembar [s1]. Tangga masuk kembar, dinding berhias relief, dan banteng bersayap raksasa menjadikan kedatangan itu sendiri sebagai ritual pangkat [s1].
+
+## Apa yang dikatakan reliefnya?
+
+Pahatannya adalah teori politik dalam batu. Para pembawa upeti dari berbagai bagian kekaisaran berarak menuju raja yang bertakhta, memberi, seperti kata Metropolitan Museum, kesan kekaisaran harmonis yang ditopang banyak bangsa [s3]. Keharmonisan itu klaim kekaisaran, bukan sensus kepuasan: kekaisaran yang sama memungut pajak, menarik wajib militer, dan menumpas pemberontakan [s3].
+
+## Bagaimana Persepolis jatuh?
+
+Kemegahannya hanya bertahan dua abad. Pada 330 SM Alexander Agung menaklukkan dan menjarah Persepolis, dan balai audiensi serta istana tempat tinggalnya hancur dalam api [s2]. Oriental Institute mengutip catatan Plutarch bahwa hartanya diangkut dengan 20.000 bagal dan 5.000 unta, angka yang sebaiknya dibaca sebagai penekanan kuno pada skala, bukan daftar hasil hitungan [s2]. Apakah api itu balas dendam terencana atas penjarahan Athena oleh Persia, kecelakaan karena mabuk, atau penghancuran simbol yang diperhitungkan, masih diperdebatkan; pembakarannya sendiri tidak.
+
+## Bagaimana situs ini ditemukan kembali?
+
+Menurut Oriental Institute, sejak kehancurannya sampai 1620, ketika situs itu pertama kali dikenali di masa modern, Persepolis terkubur di bawah reruntuhannya sendiri [s2]. Penggalian yang direncanakan secara ilmiah baru dimulai pada 1931 di bawah Ernst Herzfeld dan berlanjut di bawah Erich Schmidt sampai akhir 1939 [s2]. UNESCO mencatat tidak ada rekonstruksi modern di Persepolis; sisa-sisanya asli [s1].
+
+| Unsur | Apa yang ditunjukkan bukti | Sumber |
+| --- | --- | --- |
+| Teras | Mulai dibangun sekitar 518 SM oleh Darius I | [s1] |
+| Pembangun | Darius I, Xerxes I, Artaxerxes I | [s1] |
+| Kolom | Diameter sekitar 1,60 m, tinggi sekitar 20 m | [s1] |
+| Fungsi | Panggung penerimaan tamu dan perayaan; pusat pemerintahan | [s1] |
+| Kehancuran | Ditaklukkan, dijarah, dan dibakar pada 330 SM | [s2] |
+| Penggalian | Ekspedisi Oriental Institute, 1931–1939 | [s2] |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** Darius memulai teras sekitar 518 SM, dan Alexander menghancurkan kota itu pada 330 SM [s1][s2].
+- **Kemungkinan besar:** tujuan utama situs ini adalah seremoni, bukan hanya administrasi harian [s1].
+- **Diperdebatkan:** tahun pendirian yang tepat di antara 518–516 SM, dan motif Alexander membakar [s2].
+- **Belum diketahui:** bagaimana bentuk lengkap kompleks itu saat beratap, berwarna, dan dihiasi kain.
+
+Baca berikutnya: [[articles/cyrus-and-persian-empire|Koresh dan Kekaisaran Persia]], [[articles/house-of-wisdom-baghdad|Rumah Kebijaksanaan di Bagdad]] dan [[articles/al-khwarizmi-algebra|al-Khwarizmi dan aljabar]], tempat budaya istana Persia kelak muncul lagi dalam pakaian Arab.

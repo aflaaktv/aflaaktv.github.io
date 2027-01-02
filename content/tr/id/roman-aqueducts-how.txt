@@ -1,0 +1,43 @@
+# 0573962bf9
+T Bagaimana akuaduk Romawi mengalirkan air tanpa pompa?
+D Akuaduk Romawi adalah saluran tertutup yang ditahan pada lereng menurun yang landai dan tak terputus dari mata air tinggi ke kota. Gravitasi yang mengangkutnya; pengukuranlah bagian yang sulit, dan sebagian besar jalurnya berjalan di bawah tanah, bukan di atas lengkungan.
+S **Pasti:** semua sistem pasokan air Romawi bekerja dengan gravitasi, tanpa pompa yang mengangkat air di sepanjang jalur.
+S **Pasti:** sebagian besar akuaduk berjalan di bawah tanah; lengkungan hanya dipakai di tempat tanahnya menurun jauh.
+S **Pasti:** Frontinus mencatat sembilan akuaduk yang masuk ke Roma dan mengukur berapa bagian masing-masing yang berjalan di bawah tanah, di atas dinding, atau di atas lengkungan.
+S **Belum diketahui:** debit harian tepat tiap jalur, karena ukuran Romawi dan konversi modernnya sama-sama diperdebatkan.
+K semua sistem pasokan air Romawi bekerja dengan gravitasi.
+K sebagian besar akuaduk berjalan di bawah tanah; lengkungan hanya dipakai di tempat tanahnya menurun jauh.
+K Frontinus mencatat sembilan akuaduk yang masuk ke Roma.
+U debit harian tepat tiap jalur, karena ukuran Romawi dan konversi modernnya sama-sama diperdebatkan.
+===
+Akuaduk Romawi adalah saluran tertutup yang ditahan pada lereng menurun yang landai dan tak terputus dari mata air tinggi ke kota [s1]. Gravitasi yang mengangkutnya; pengukuranlah bagian yang sulit, dan sebagian besar jalurnya berjalan di bawah tanah, bukan di atas lengkungan [s2].
+
+## Dari mana airnya bermula?
+
+Saluran harus mulai lebih tinggi daripada tempat yang dilayaninya, karena tidak ada yang mendorong airnya [s1]. Karena itu para insinyur mengambil mata air atau sungai di perbukitan dan menerima jalur panjang yang berkelok bila itulah yang diperlukan untuk menjaga lereng. Frontinus menyebut saluran Anio Lama mencapai panjang 43.000 langkah karena tuntutan ketinggian, dan 42.779 langkah di antaranya berjalan di bawah tanah [s2].
+
+Jalur pertama Roma, Appia, dibawa masuk oleh sensor Appius Claudius [s2]. Salurannya berukuran 11.190 langkah, dan 11.130 di antaranya di bawah tanah; hanya 60 langkah dekat kota yang berdiri di atas pondasi dan lengkungan [s2]. Gambaran air berbaris melintasi pedesaan di atas arkade tinggi hanya benar untuk bentang-bentang pendek.
+
+## Seberapa landai lerengnya?
+
+Cukup landai sehingga kesalahan pengukuran kecil bisa membuat air menggenang atau mengalir balik. Vitruvius memulai petunjuknya untuk mengalirkan air dengan penyipatan, dan menganjurkan chorobates, penggaris lurus sepanjang sekitar dua puluh kaki dengan unting-unting di kedua ujungnya [s3]. Bila angin mengganggu unting-unting itu, pengukur menuangkan air ke alur sepanjang lima kaki yang dipahat di bagian atas dan membaca dataran dari permukaan airnya [s3].
+
+Setelah dataran diketahui, kemiringannya bisa ditetapkan di sepanjang rute [s3]. Di tempat cekungan memutus jalur, kata Vitruvius, para pembangun memakai pondasi: dinding dan arkade yang menahan saluran pada ketinggian rancangannya, bukan membiarkannya turun mengikuti tanah [s3].
+
+## Apa fungsi lengkungan sebenarnya?
+
+Lengkungan menahan saluran pada ketinggian yang dituntut lereng. Pont du Gard di Prancis, dibangun pada abad pertama Masehi, membawa akuaduk hampir 50 kilometer melintasi Sungai Gard ke Nîmes [s4]. UNESCO menyebutnya mahakarya teknik Romawi dan pencapaian seni yang luar biasa [s4]. Sehebat apa pun jembatannya, itu hanya satu penyeberangan dalam jalur yang selebihnya mengikuti kontur perbukitan.
+
+Pola yang sama berlaku di Roma. Saluran Marcia membentang 61.710½ langkah, dengan 54.247½ langkah di bawah tanah dan sisanya di atas struktur permukaan, sebagian besarnya di atas lengkungan hanya dekat kota [s2]. Lengkungan adalah jawaban mahal untuk tanah rendah, bukan pilihan bawaan.
+
+## Bagaimana airnya dibagi?
+
+Di kota, saluran mengalirkan air ke tangki pembagi, air mancur umum, pemandian, dan atas izin kaisar ke beberapa rumah pribadi [s1][s2]. Sebagian besar orang tetap mengambil air dari air mancur umum [s1]. Frontinus, yang diangkat Nerva sebagai komisaris air, menulis risalatnya sebagai buku panduan kerja: nama dan tanggal jalur, panjang dan ketinggiannya, keran, hukum tentang pembangunan dan pemeliharaan, serta hukuman bagi yang merusak bangunannya [s2].
+
+Ia juga mengukur apa yang benar-benar tiba. Membandingkan catatan kekaisaran dengan pengiriman nyata, ia menemukan kota menerima air lebih banyak daripada yang dicatat tersedia, dan melacak selisihnya ke penyambungan liar dan pengukuran yang keliru [s2]. Jadi akuaduk adalah sistem yang dikelola, bukan monumen yang sudah selesai.
+
+## Apa yang membuatnya tetap mengalir berabad-abad?
+
+Pemeliharaan. Saluran menjadi dangkal oleh lumpur, akar dan endapan kapur menyempitkannya, dan perlindungan hukum yang diuraikan Frontinus ada karena para petani dan penghuni rumah terus menyambung atau merusak jalurnya [s2]. Lapisan beton yang membuat saluran kedap air adalah pokok bahasan [[articles/roman-concrete-secret|mengapa beton Romawi bertahan begitu lama]], dan pemandian di ujung jalur dijelaskan dalam [[articles/roman-hypocaust-heating|bagaimana pemanas bawah lantai Romawi bekerja]]. Untuk sistem lengkungan, jalan, dan kubah yang lebih luas, lihat [[articles/how-roman-engineering-worked|bagaimana teknik Romawi bekerja]].
+
+Debit harian tepat setiap akuaduk masih belum pasti, karena Frontinus mengukur dalam quinariae, satuan yang berdasarkan ukuran pipa, dan mengubahnya ke liter modern bergantung pada asumsi tentang tekanan dan kecepatan [s2]. Yang tidak diragukan adalah prinsipnya: pilih air yang tinggi, ukur kemiringan yang terlalu landai untuk terlihat, dan jangan pernah biarkan salurannya naik.

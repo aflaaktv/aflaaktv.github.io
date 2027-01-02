@@ -1,0 +1,43 @@
+# 6682aefd1a
+T Bagaimana pemanas bawah lantai Romawi bekerja?
+D Tungku di luar ruangan mengalirkan gas panas ke bawah lantai yang ditinggikan di atas tumpukan bata pendek, lalu naik melalui ubin berongga di dalam dinding. Lantai dan dinding menjadi radiator lambat, dan ruangan terdekat dengan api paling panas.
+S **Pasti:** lantai yang dipanaskan berdiri di atas tumpukan bernama pilae, dengan panas dialirkan dari tungku melalui lubang bahan bakar.
+S **Pasti:** ruangan terpanas dijaga sekitar 40°C dan ruangan hangat sekitar 30°C, diatur oleh jarak dari tungku.
+S **Pasti:** Vitruvius menetapkan pilar setinggi dua kaki dan tiga wadah perunggu untuk air panas, hangat, dan dingin di atas satu api.
+S **Belum diketahui:** siapa persisnya yang menemukan sistem ini; kemungkinan dikembangkan pada abad pertama SM.
+K lantai yang dipanaskan berdiri di atas tumpukan bernama pilae, dengan panas dialirkan dari tungku melalui lubang bahan bakar.
+K ruangan terpanas dijaga sekitar 40°C dan ruangan hangat sekitar 30°C.
+K Vitruvius menetapkan pilar setinggi dua kaki.
+U siapa persisnya yang menemukan sistem ini; kemungkinan dikembangkan pada abad pertama SM.
+===
+Tungku di luar ruangan mengalirkan gas panas ke bawah lantai yang ditinggikan di atas tumpukan bata pendek, lalu naik melalui ubin berongga di dalam dinding [s1]. Lantai dan dinding menjadi radiator lambat, dan ruangan terdekat dengan api paling panas [s1].
+
+## Apa arti namanya?
+
+Hypocaust secara harfiah berarti tempat yang dipanaskan dari bawah [s1]. English Heritage menempatkan penemuannya kemungkinan pada abad pertama SM, dan mencatat bahwa sistem itu dipakai untuk pemandian dan juga untuk ruang lain seperti ruang resepsi rumah Romawi [s1]. Itu bukan pemanas sentral untuk semua orang: sistem itu milik rumah pemandian dan rumah yang cukup kaya untuk membakar bahan bakar sepanjang hari dan membayar orang menjaga apinya.
+
+## Bagaimana lantainya dibangun?
+
+Ruangan yang perlu dipanaskan memiliki lantai yang ditinggikan di atas tumpukan bernama pilae, biasanya dari batu atau ubin keramik, sehingga tercipta rongga bawah [s1]. Panas dialirkan ke rongga itu oleh tungku, praefurnium, melalui lubang bahan bakar [s1]. Karena mulut tungkunya di luar ruangan yang dipanaskan, asap dan abu tetap di area kerja sementara hanya gas panas yang lewat di bawah lantai.
+
+Vitruvius memberikan spesifikasi pembangunnya. Tanah di bawah ruangan panas dilapisi ubin yang miring ke arah tungku, sehingga bola yang dilempar ke dalam akan menggelinding kembali ke mulut tungku dan nyalanya menyebar lebih mudah di bawah lantai yang tergantung [s2]. Di atas lapisan itu, pilar dari bata delapan inci dibangun setinggi dua kaki, menopang ubin dua kaki yang menyangga lantai di atasnya [s2].
+
+## Ke mana panasnya pergi berikutnya?
+
+Naik ke dinding. Panas ditarik dari rongga bawah lantai melalui saluran di dinding, dibangun dari ubin kotak keramik khusus, sebelum keluar lewat atap [s1]. Itu penting karena lantai hangat saja akan membiarkan dinding dingin dan basah oleh embun; dinding yang dipanaskan memancarkan panas secara merata dan menjaga ruangan tetap kering. Britannica menyebut prinsip yang sama sebagai pemanasan radiasi tak langsung, dengan batu-bata panas memberi kehangatan merata dan asap dikeluarkan dari ruang yang ditempati [s3].
+
+Hasilnya bisa kebablasan. English Heritage mencatat bahwa lantai, bak, dan dinding ruangan panas akan terlalu panas untuk disentuh, dan orang yang mandi memakai sandal kayu untuk melindungi kaki [s1].
+
+## Bagaimana suhu diatur tanpa termostat?
+
+Dengan jarak. Ruangan terpanas, caldarium, dijaga sekitar 40°C dan biasanya langsung bersambung dengan tungku sehingga menerima panas paling banyak [s1]. Tepidarium yang hangat, biasanya sekitar 30°C, terletak lebih jauh dan lebih sejuk karena udara harus menempuh jarak lebih panjang [s1]. Frigidarium yang dingin tidak dipanaskan, dan orang yang mandi bergerak dari dingin ke hangat ke panas sebelum kembali untuk berendam dingin [s1].
+
+Api yang sama memanaskan airnya. Vitruvius menguraikan tiga wadah perunggu di atas tungku, untuk air panas, hangat, dan dingin, yang ditata sehingga air yang diambil dari wadah panas diganti dari yang hangat, dan yang hangat dari yang dingin [s2]. English Heritage menambahkan bahwa tangki air sering diletakkan tepat di atas titik masuknya udara panas ke bangunan, sehingga pemandian bisa mencapai panas tertingginya [s1].
+
+## Berapa biaya menjalankannya?
+
+Bahan bakar dan tenaga kerja, terus-menerus. Seseorang harus mengisi tungku, membersihkan abu, dan menjaga saluran tetap menghisap, di ruang kerja yang tidak pernah dilihat orang yang mandi. Kerja tersembunyi itulah sebabnya sistem ini menandai kekayaan dan investasi publik, bukan perumahan biasa.
+
+Sistem ini juga bergantung pada bagian lain teknik Romawi. Akuaduk memasok airnya, seperti diuraikan [[articles/roman-aqueducts-how|bagaimana akuaduk Romawi mengalirkan air tanpa pompa?]]; beton kedap air melapisi kolam dan melengkung di atas aula, material dalam [[articles/roman-concrete-secret|mengapa beton Romawi bertahan begitu lama?]]; dan seluruh tatanan lengkungan, beton, air, serta panas dipaparkan dalam [[articles/how-roman-engineering-worked|bagaimana teknik Romawi bekerja?]].
+
+Ketika bahan bakar, petugas api, atau pasokan air gagal, bangunannya menjadi dingin mulai dari lantai ke atas. Jadi hypocaust bukan alat kecil, melainkan sebuah layanan, dan ia bertahan hanya selama organisasi di belakangnya bertahan.

@@ -1,0 +1,39 @@
+# 0200c56b89
+T Bagaimana Batu Rosetta diuraikan?
+D Batu Rosetta diuraikan dengan membandingkan maklumat Yunaninya yang terbaca dengan teks yang sama dalam aksara Demotik dan hieroglif. Thomas Young menunjukkan bahwa sebagian hieroglif menuliskan bunyi, dan Jean-François Champollion membuktikan pada 1822 bahwa sistem itu mencatat bahasa Mesir.
+S **Pasti:** batu itu memuat satu maklumat imam dalam hieroglif, Demotik, dan Yunani Kuno, dipahat pada 196 SM.
+S **Kemungkinan besar:** pengetahuan Champollion tentang bahasa Koptik, yang berasal dari bahasa Mesir kuno, sangat penting untuk membaca tanda-tanda itu sebagai bahasa.
+S **Diperdebatkan:** berapa besar jasa Young dibandingkan Champollion, yang terobosannya melangkah lebih jauh.
+S **Belum diketahui:** keadaan persis penemuan batu itu pada 1799, yang disebut British Museum tidak jelas.
+K batu itu memuat satu maklumat imam dalam hieroglif, Demotik, dan Yunani Kuno, dipahat pada 196 SM.
+K pengetahuan Champollion tentang bahasa Koptik, yang berasal dari bahasa Mesir kuno, sangat penting untuk membaca tanda-tanda itu sebagai bahasa.
+K berapa besar jasa Young dibandingkan Champollion, yang terobosannya melangkah lebih jauh.
+U keadaan persis penemuan batu itu pada 1799, yang disebut British Museum tidak jelas.
+===
+Batu Rosetta diuraikan dengan membandingkan maklumat Yunaninya yang terbaca dengan teks yang sama dalam aksara Demotik dan hieroglif. Thomas Young menunjukkan bahwa sebagian hieroglif menuliskan bunyi, dan Jean-François Champollion membuktikan pada 1822 bahwa sistem itu mencatat bahasa Mesir. Batu itu sendiri bukan kunci ajaib: ia berhasil karena para sarjana dapat menyamakan nama, membandingkan aksara, dan menghubungkan tandanya dengan bahasa Koptik.
+
+## Apa yang sebenarnya tertulis di batu itu?
+
+Prasastinya dipahat pada 196 SM dan menandai ulang tahun pertama penobatan Ptolemy V [s1]. Maklumat itu menyebut bahwa para imam di Memphis menegaskan kedudukan raja muda itu sebagai penguasa ilahi [s1]. Salinannya ditujukan untuk kuil-kuil di seluruh Mesir, dan kini diketahui tiga salinan maklumat ini yang hampir persis sama [s1].
+
+Batu yang bertahan tidak utuh. Ia menyimpan 14 baris hieroglif, 32 baris Demotik, dan 54 baris Yunani Kuno [s1]. Hieroglif adalah aksara suci yang cocok untuk maklumat imam, Demotik adalah tulisan Mesir bersambung untuk kehidupan sehari-hari, dan Yunani adalah bahasa para penguasa Yunani-Makedonia di Mesir [s1]. Karena para sarjana masih bisa membaca Yunani, teks paralel itu menjadi kuncinya [s1].
+
+## Bagaimana ditemukan, dan ke mana perginya?
+
+Batu itu mengambil namanya dari Rashid, pelabuhan Delta Nil yang disebut orang Prancis Rosetta [s1]. Kisah yang umum diterima menyebut para tentara menemukannya secara kebetulan pada 15 Juli 1799 ketika menggali fondasi dekat sebuah benteng, tempat batu itu pernah tertanam di dinding lama [s1]. Perwira Pierre-François Bouchard mengenali kepentingannya [s1].
+
+Setelah Napoleon kalah, batu itu menjadi milik Inggris berdasarkan Perjanjian Aleksandria 1801, tiba di Portsmouth pada Februari 1802, dan diserahkan kepada British Museum pada Juli tahun itu [s1]. Batu itu dipamerkan di sana sejak 1802, kecuali satu pemindahan demi keamanan selama Perang Dunia Pertama [s1]. Pemindahan itu tetap bagian dari sejarah benda tersebut, bukan catatan kaki baginya.
+
+## Apa yang ditemukan Thomas Young?
+
+Pengetahuan tentang hieroglif hilang setelah aksara itu tidak dipakai lagi tak lama setelah abad keempat Masehi [s1]. Young, seorang fisikawan Inggris, termasuk yang pertama menunjukkan bahwa sebagian hieroglif di batu itu menuliskan bunyi nama raja Ptolemy [s1]. Itu meruntuhkan anggapan bahwa setiap tanda hanyalah gambar sebuah gagasan.
+
+Tetapi Young tidak menuntaskan penguraiannya. Dalam surat yang ditulisnya pada 1818 ia mengusulkan makna yang sebagian besar benar, namun ia tidak dapat menganalisis bagaimana tanda-tanda itu menyampaikan maknanya [s1]. Langkah yang hilang adalah menunjukkan bahwa tanda bunyi bukan alat khusus untuk nama raja asing, melainkan bagian dari tulisan Mesir biasa.
+
+## Apa yang ditambahkan Champollion pada 1822?
+
+Champollion menyadari bahwa hieroglif mencatat bunyi bahasa Mesir [s1]. Ia mengumumkan penemuannya, berdasarkan Batu Rosetta dan teks-teks lain, di Paris pada 27 September 1822, dengan Young hadir di antara pendengar [s1]. Smithsonian Magazine juga menetapkan tanggal pengumuman penguraiannya pada 27 September 1822 [s2].
+
+Terobosan keduanya adalah mengenali bahwa tanda abjad dipakai untuk nama Mesir maupun nama asing. Bersama pengetahuannya tentang bahasa Koptik, yang berasal dari bahasa Mesir kuno, itu memungkinkannya mulai membaca prasasti hieroglif secara penuh [s1]. Jadi penguraian itu bukan satu momen eureka di atas satu batu. Ia sebuah rantai: teks paralel, nama raja, nilai bunyi, prasasti lain, dan bahasa turunan.
+
+Pemulihan itu mengubah apa yang bisa dikatakan bukti Mesir. Catatan seperti yang melatari [[articles/who-built-the-pyramids|Siapa yang membangun piramida?]] bisa dibaca sebagai administrasi, bukan hiasan. Untuk awal ceritanya, lihat [[articles/who-invented-writing|Siapa yang menemukan tulisan?]]; untuk penyederhanaan berikutnya, [[articles/who-invented-the-alphabet|Siapa yang menemukan abjad?]]; dan untuk aksara yang lebih awal, [[articles/cuneiform-first-writing|Apakah tulisan paku yang pertama?]].

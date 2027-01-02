@@ -1,0 +1,49 @@
+# 206ac9eccc
+T Siapa para pelaut Fenisia?
+D Mereka bukan satu bangsa melainkan kota-kota pelabuhan yang bersaing: Tirus, Sidon, Biblos, dan Arwad, yang kapal-kapalnya menghubungkan seluruh Laut Tengah dan, jika Herodotus dipercaya, pernah mengelilingi Afrika. Koloni, muatan, dan abjad mereka pasti; pelayaran terpanjang itu bersandar pada satu laporan kuno.
+S **Pasti:** kota-kota utama Fenisia adalah Tirus, Sidon, Biblos, dan Arwad, saingan yang gigih mempertahankan kemerdekaan di pesisir Levant [s1].
+S **Pasti:** pada akhir abad kedelapan SM mereka telah mendirikan pos dagang di seluruh Laut Tengah [s1].
+S **Kemungkinan besar:** awak Fenisia dalam dinas Firaun Nekho II, yang memerintah sekitar 610–595 SM, mengelilingi Afrika, seperti dilaporkan Herodotus [s1][s2].
+S **Diperdebatkan:** sejauh mana perdagangan tetap mereka melampaui Gibraltar, dan apakah pelayaran Afrika itu terjadi persis seperti yang diceritakan [s1][s2].
+K kota-kota utama Fenisia adalah Tirus, Sidon, Biblos, dan Arwad, saingan yang gigih mempertahankan kemerdekaan di pesisir Levant [s1].
+K pada akhir abad kedelapan SM mereka telah mendirikan pos dagang di seluruh Laut Tengah [s1].
+K tulisan abjad mereka menjadi akar abjad Barat ketika orang Yunani mengadopsinya [s1].
+U apakah pelayaran mengelilingi Afrika terjadi persis seperti yang diceritakan Herodotus, karena tidak ada catatan Fenisia tentangnya yang bertahan [s2].
+===
+Para pelaut Fenisia berasal dari kota-kota pelabuhan yang bersaing, bukan dari satu kerajaan. Metropolitan Museum of Art menyebut Tirus, Sidon, Biblos, dan Arwad sebagai kota utama mereka, semuanya gigih mempertahankan kemerdekaan, dan menggambarkan orang Fenisia sebagai persekutuan pedagang laut, bukan negara berbatas jelas [s1].
+
+## Mengapa mereka turun ke laut?
+
+Pesisir mereka mendorong mereka ke luar. Metropolitan menjelaskan bahwa kota-kota ini terkurung di jalur pesisir sempit dengan sumber daya pertanian terbatas, sehingga perdagangan laut adalah perkembangan yang wajar [s1]. Sumber daya mereka adalah kayu aras Lebanon dan cangkang murex untuk pewarna ungu [s1]. Logika itu melahirkan [[articles/ancient-tyre|Tirus kuno]], pelabuhan induk terbesar, dan perdagangan pewarna yang diuraikan dalam [[articles/phoenician-purple-dye|pewarna ungu Fenisia]].
+
+## Sejauh mana mereka berlayar?
+
+Pada akhir abad kedelapan SM, orang Fenisia, bersama orang Yunani, telah mendirikan pos dagang di seluruh Laut Tengah [s1]. Menurut Metropolitan, pedagang laut dari Fenisia dan dari Kartago, koloni yang menurut tradisi didirikan pada 814 SM, bahkan memberanikan diri melewati Selat Gibraltar sampai ke Britania untuk mencari timah [s1]. UNESCO juga menghargai Tirus karena mendirikan koloni makmur seperti Cadiz dan Kartago, serta karena kuasi-monopoli perdagangan laut penting [s3]. Naik dan runtuhnya koloni terbesar diuraikan dalam [[articles/carthage-rise-and-fall|naik dan runtuhnya Kartago]].
+
+## Apakah mereka mengelilingi Afrika?
+
+Herodotus mengatakan ya. Dalam Buku 4 Histories-nya ia melaporkan bahwa Nekos, raja Mesir, mengirim orang Fenisia dengan kapal dari Laut Merah, memerintahkan mereka kembali melewati Pilar Herakles ke laut utara lalu ke Mesir [s2]. Setiap musim gugur, katanya, mereka berlabuh, menanami tanah tempat mereka tiba, dan menunggu panen; setelah dua tahun berlalu, pada tahun ketiga mereka melewati Pilar Herakles dan sampai di Mesir [s2]. Di sana mereka berkata, yang sebagian orang mungkin percaya meski Herodotus tidak, bahwa saat berlayar mengelilingi Libya matahari ada di tangan kanan mereka [s2]. Metropolitan menetapkan firaun di balik kisah itu, Nekho II, memerintah sekitar 610–595 SM [s1].
+
+Rincian matahari itulah argumen terkuat bagi pelayaran ini. Kapal yang berlayar ke barat mengelilingi ujung selatan Afrika memang akan mendapati matahari di sebelah kanannya, di langit utara, dan edisi Perseus dari Herodotus mencatat bahwa kini sebagian besar ahli menerima kisah pelayaran keliling itu [s2]. Tetapi tidak ada catatan pelayaran Fenisia yang bertahan, tidak ada bangkai kapal ditemukan di pesisir itu, dan laporan itu sampai kepada kita dari tangan kedua. Pelayaran itu mungkin, bukan terbukti.
+
+## Apa lagi yang mereka bawa selain muatan?
+
+Mereka membawa tulisan. Metropolitan menyebut sistem tulisan abjad mereka mungkin sumbangan terpenting mereka: sistem itu menjadi akar abjad Barat ketika orang Yunani mengadopsinya [s1].
+
+## Bukti dan inferensi
+
+| Pertanyaan | Bukti yang ada | Inferensi yang dibangun di atasnya |
+| --- | --- | --- |
+| Siapa mereka? | Penulis klasik menyebut Tirus, Sidon, Biblos, dan Arwad sebagai kota bersaing [s1] | Bahwa mereka pernah bertindak sebagai satu bangsa |
+| Seberapa luas perdagangan mereka? | Pos dagang di seluruh Laut Tengah pada akhir abad kedelapan SM [s1] | Pelayaran tetap sampai ke Britania untuk timah [s1] |
+| Apakah mereka mengelilingi Afrika? | Laporan Herodotus, dengan matahari di tangan kanan [s2] | Bahwa pelayaran itu terjadi persis seperti diuraikan |
+| Apa yang mereka tinggalkan? | Abjad yang diadopsi orang Yunani [s1] | Bahwa perdagangan saja yang menyebarkannya |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** kota-kota pelabuhan yang bersaing membangun jaringan pos dagang selebar Laut Tengah pada akhir abad kedelapan SM [s1].
+- **Pasti:** kayu aras, ungu murex, gading, kerajinan logam, dan tekstil adalah barang dagangan pokok mereka [s1].
+- **Kemungkinan besar:** awak Fenisia mengelilingi Afrika untuk Nekho II, sekitar 610–595 SM, dalam pelayaran yang berlanjut sampai tahun ketiga [s1][s2].
+- **Diperdebatkan:** jangkauan tepat perdagangan Atlantik mereka, dan rincian pelayaran Afrika itu, yang tidak dikonfirmasi sumber Fenisia mana pun [s1][s2].
+
+Baca berikutnya: [[articles/carthage-rise-and-fall|naik dan runtuhnya Kartago]], [[articles/phoenician-purple-dye|pewarna ungu Fenisia]], [[articles/ancient-tyre|Tirus kuno]], dan [[articles/hannibal-crossing-alps|Hannibal menyeberangi Alpen]].

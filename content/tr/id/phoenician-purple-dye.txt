@@ -1,0 +1,47 @@
+# 0bd92edb13
+T Mengapa pewarna ungu Fenisia begitu mahal?
+D Karena kekayaan warna tersembunyi dalam setetes lendir siput. Ungu terbaik datang dari Tirus, ribuan siput menghasilkan satu ons pewarna, dan satu ponnya di Roma abad pertama harganya sekitar setengah gaji tahunan seorang tentara. Siput, baunya, dan harganya terdokumentasi; anjing yang konon menemukannya adalah legenda.
+S **Pasti:** pewarna ungu terbaik berasal dari kota pesisir Tirus di wilayah yang kini Lebanon [s1].
+S **Pasti:** pewarna itu berasal dari lendir siput laut pemangsa di Mediterania, dan ribuan siput diperlukan untuk satu ons pewarna [s1].
+S **Pasti:** di Tel Shiqmona, produksi ungu berlangsung dari sekitar 1100 hingga 600 SM, dan dalam skala besar sejak abad kesembilan SM [s2].
+S **Diperdebatkan:** resep kuno yang tepat, karena uraian Plinius dari abad pertama Masehi sulit dijelaskan dan belum tentu sama dengan praktik sebelumnya [s2][s3].
+K pewarna ungu terbaik berasal dari kota pesisir Tirus di wilayah yang kini Lebanon [s1].
+K pewarna itu berasal dari lendir siput laut pemangsa di Mediterania [s1].
+K di Tel Shiqmona, produksi ungu berlangsung dari sekitar 1100 hingga 600 SM, dan dalam skala besar sejak abad kesembilan SM [s2].
+U resep tepat yang dipakai para pencelup Fenisia paling awal, karena uraian terlengkap, yaitu Plinius, berasal dari abad pertama Masehi [s2].
+===
+Ungu Fenisia mahal karena hampir tidak ada yang bisa diambil dari tiap hewan. Menurut Kelsey Museum Universitas Michigan, pewarna ungu terbaik berasal dari kota pesisir Tirus di wilayah yang kini Lebanon, dan orang Yunani menyebut kawasan itu Fenisia, nama yang diyakini berarti tanah ungu [s1]. Warna itu bukan pigmen yang digali dari tanah atau pewarna yang direbus dari tumbuhan. Sumbernya adalah lendir yang dihasilkan siput laut pemangsa di Laut Tengah [s1]. Lihat [[articles/phoenician-sailors|para pelaut Fenisia]].
+
+## Berapa banyak pewarna dari seekor siput?
+
+Hampir tidak ada. Menurut Kelsey Museum, berdasarkan penulis Romawi Plinius Tua, ribuan siput diperlukan hanya untuk menghasilkan satu ons pewarna [s1]. Kelenjarnya diambil dan ditaruh di kuali timbal berisi air garam, lalu dipanaskan perlahan sekitar sepuluh hari sampai campurannya berubah warna ungu kemerahan, dalam proses yang panjang dan sangat berbau [s1]. Resep Plinius sendiri, ditulis pada abad pertama Masehi, bahkan lebih rinci: garam ditambahkan ke urat yang telah diambil, direndam tiga hari, direbus hingga menyusut, dan wol dibiarkan menyerap selama lima jam, lalu digaruk dan dicelup lagi sampai benar-benar menyerap warnanya [s3].
+
+## Mengapa hanya raja yang memakainya?
+
+Karena hampir tidak ada orang lain yang mampu membayarnya. Kelsey Museum menyatakan bahwa di Roma pada abad pertama Masehi, satu pon pewarna ungu Tirus berharga sekitar setengah gaji tahunan seorang tentara Romawi [s1]. UNESCO juga menyebut pigmen ungu Tirus disediakan untuk keluarga kerajaan dan bangsawan [s4]. Kartago, koloninya, juga membuat pewarna ungu berharga di antara barang mewahnya [s5], seperti diuraikan [[articles/carthage-rise-and-fall|naik dan runtuhnya Kartago]].
+
+## Di mana pabriknya?
+
+Sampai belum lama ini, bengkel-bengkel itu lebih mudah diandaikan daripada ditemukan. Sebuah studi yang terbit di PLOS ONE pada 2025 menyajikan Tel Shiqmona, tell kecil di pesisir Karmel, sebagai satu-satunya situs di dunia tempat rangkaian bengkel pewarna ungu telah digali, dengan bukti jelas produksi besar-besaran dan berkelanjutan selama setengah milenium, pada Zaman Besi, sekitar 1100–600 SM [s2]. Sejak abad kesembilan SM, tulis para penulisnya, ada industri khusus di sana dalam skala yang belum pernah tercatat sebelumnya [s2]. Pewarnanya sendiri terutama berasal dari kelenjar hipobrankial tiga spesies moluska laut: Hexaplex trunculus, Bolinus brandaris, dan Stramonita haemastoma [s2]. Studi yang sama memperingatkan bahwa uraian Plinius, yang berasal dari abad pertama Masehi, belum tentu meniru proses kuno yang sebenarnya, apalagi proses yang dipakai ratusan tahun sebelumnya [s2].
+
+## Siapa yang menemukannya?
+
+Legenda memberi penghargaan kepada seekor anjing. Kelsey Museum menempatkan pembuatan pertama oleh orang Fenisia pada abad keenam belas SM, dan mencatat legenda yang diceritakan cendekiawan Yunani Julius Pollux pada abad kedua Masehi, bahwa dewa Melqart sedang berjalan di pantai bersama anjingnya dan nimfa Tyros ketika anjing itu menggigit siput laut besar dan mulutnya ternoda ungu [s1].
+
+## Bukti dan inferensi
+
+| Pertanyaan | Bukti yang ada | Inferensi yang dibangun di atasnya |
+| --- | --- | --- |
+| Di mana pewarna terbaik dibuat? | Tirus, di wilayah yang kini Lebanon [s1] | Bahwa setiap bengkel ungu menyamai mutu Tirus |
+| Dari apa dibuat? | Lendir siput laut pemangsa; tiga spesies bernama [s1][s2] | Bahwa hanya spesies itu yang pernah dipakai |
+| Berapa mahalnya? | Satu pon sekitar setengah gaji tahunan tentara di Roma abad pertama Masehi [s1] | Harga yang sama di setiap abad |
+| Bagaimana dibuatnya? | Resep Plinius dan bengkel Shiqmona [s2][s3] | Bahwa Plinius menguraikan cara Fenisia paling awal [s2] |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** pewarna itu berasal dari lendir siput laut, dan ribuan siput menghasilkan satu ons [s1].
+- **Pasti:** produksi besar-besaran digali di Tel Shiqmona sejak abad kesembilan SM, dalam rentang sekitar 1100–600 SM [s2].
+- **Kemungkinan besar:** produk Tirus menetapkan standar yang membuat ungu menjadi warna kerajaan [s1][s4].
+- **Diperdebatkan:** resep paling awal dan kisah penemuannya, yang bersandar pada legenda yang dicatat pada abad kedua Masehi [s1][s2].
+
+Baca berikutnya: [[articles/phoenician-sailors|para pelaut Fenisia]], [[articles/carthage-rise-and-fall|naik dan runtuhnya Kartago]], dan [[articles/ancient-tyre|Tirus kuno]].

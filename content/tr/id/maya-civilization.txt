@@ -1,0 +1,49 @@
+# f4f789d4f9
+T Peradaban Maya: kota, tulisan dan waktu
+D Bangsa Maya bukan satu kekaisaran melainkan banyak kerajaan saingan di Meksiko selatan dan Amerika Tengah, yang berbagi bahasa, tulisan, kalender dan seni. Kota-kota Klasik mereka bangkit lalu kosong, namun bangsa dan bahasa Maya tidak pernah hilang.
+S **Pasti:** negara-kota dinasti Klasik berkembang sekitar 250–900 M, diperintah raja-raja saingan dan bukan satu kaisar [s1].
+S **Pasti:** lidar di Guatemala utara merekam 61.480 bangunan kuno, menyiratkan 7 sampai 11 juta orang di dataran rendah Klasik Akhir [s2].
+S **Pasti:** tulisan Maya memadukan tanda kata utuh dengan suku kata, dengan sekitar 800 tanda [s4].
+S **Diperdebatkan:** seberapa besar bobot kekeringan, perang dan kegagalan politik masing-masing dalam ditinggalkannya kota-kota selatan [s5].
+K negara-kota dinasti Klasik berkembang sekitar 250–900 M, diperintah raja-raja saingan dan bukan satu kaisar [s1].
+K lidar di Guatemala utara merekam 61.480 bangunan kuno, menyiratkan 7 sampai 11 juta orang di dataran rendah Klasik Akhir [s2].
+K tulisan Maya memadukan tanda kata utuh dengan suku kata, dengan sekitar 800 tanda [s4].
+U seberapa besar bobot kekeringan, perang dan kegagalan politik masing-masing dalam ditinggalkannya kota-kota selatan [s5].
+===
+Peradaban Maya adalah dunia banyak kerajaan, bukan satu kekaisaran. Di wilayah yang kini Meksiko selatan, Guatemala, Belize, Honduras dan El Salvador, bangsa Maya membangun kota, memahat monumen bertanggal, menulis buku dan mengamati langit selama jauh lebih dari seribu tahun. Reruntuhan yang terkenal hanyalah sebagian kisahnya: jutaan keturunan Maya masih tinggal di kawasan itu hari ini [s6].
+
+## Di mana dan kapan peradaban itu berkembang?
+
+Para arkeolog membagi sejarah Maya menjadi masa Prakklasik, Klasik dan Pascaklasik. Masa Klasik, sekitar 250–900 M, adalah zaman negara-kota dinasti besar di dataran rendah seperti Tikal, Calakmul, Palenque dan Copán, masing-masing diperintah rajanya sendiri dan bersaing untuk sekutu, upeti dan tawanan [s1]. Kota-kota Prakklasik yang lebih awal sudah meninggikan landasan raksasa, dan setelah kota-kota Klasik selatan kosong, pusat-pusat utara seperti Chichén Itzá dan kemudian Mayapán meneruskan kehidupan kota Maya selama berabad-abad [s6].
+
+## Seberapa besar dunia Maya?
+
+Jauh lebih besar daripada yang ditunjukkan reruntuhan yang terlihat. Pada 2018 survei lidar, pemetaan laser yang menyingkap tajuk hutan, mencakup lebih dari 2.100 kilometer persegi Guatemala utara dan mengenali 61.480 bangunan kuno: rumah, istana, pusat upacara dan piramida [s2]. Dari kepadatan itu tim memperkirakan 7 sampai 11 juta orang di dataran rendah tengah pada puncak Klasik Akhir, sekitar 650–800 M [s2]. Survei yang sama menemukan 362 kilometer persegi lahan bertingkat atau yang dimodifikasi dan sekitar 106 kilometer jalan tanggul, bukti lanskap yang direkayasa berat, bukan kuil berserak di hutan kosong [s2].
+
+## Apa yang ditulis dan dihitung bangsa Maya?
+
+Bangsa Maya mengembangkan sistem tulisan terlengkap di Amerika kuno: sekitar 800 tanda hieroglif yang memadukan lambang kata utuh dengan suku kata, dipahat di batu, dilukis di tembikar dan ditulis dalam buku kertas kulit kayu [s4]. Matematika mereka menghitung dengan kelipatan dua puluh dan memakai nol, dan kalender mereka menyatukan hitungan sakral 260 hari, tahun 365 hari dan Hitungan Panjang hari-hari yang menjangkau kembali ke tanggal penciptaan mitis [s3]. Mesin itu dijelaskan di [[articles/maya-calendar-explained|kalender Maya dijelaskan]], dan bagaimana para sarjana belajar membaca aksaranya lagi dituturkan di [[articles/maya-writing-deciphered|bagaimana tulisan Maya dipecahkan]].
+
+## Mengapa kota-kota besar di selatan kosong?
+
+Antara sekitar 800 dan 1000 M banyak kota dataran rendah selatan berhenti mendirikan monumen bertanggal, kehilangan penduduk dan ditinggalkan, perubahan yang disebut keruntuhan Klasik [s5]. Penelitian menunjuk tekanan yang saling terkait: kekeringan parah, perang antar kerajaan, tekanan pada lahan pertanian dan air, jalur perdagangan yang bergeser, dan kegagalan raja-raja ilahi menahan rakyatnya [s5]. Itu bersifat kawasan, bukan menyeluruh. Kota-kota Yucatán utara tumbuh ketika kota selatan menurun, dan Chichén Itzá menjadi kekuatan besar yang piramidanya masih menarik orang banyak pada ekuinoks [s6]. Timbangan buktinya ada di [[articles/why-maya-cities-were-abandoned|mengapa kota-kota Maya ditinggalkan]], dan piramida utara itu menjadi pokok bahasan [[articles/chichen-itza-el-castillo|El Castillo di Chichén Itzá]].
+
+## Dunia Maya sekilas
+
+| Ciri | Apa yang ditunjukkan bukti |
+| --- | --- |
+| Bentuk politik | Negara-kota dinasti saingan, tanpa kaisar tunggal [s1] |
+| Puncak Klasik | Sekitar 250–900 M di dataran rendah [s1] |
+| Skala penduduk | 61.480 bangunan lidar; perkiraan 7 sampai 11 juta orang [s2] |
+| Tulisan | Sekitar 800 tanda, tanda kata dan suku kata [s4] |
+| Penanggalan | Siklus 260 dan 365 hari ditambah Hitungan Panjang [s3] |
+| Setelah 900 M | Kota selatan kosong; pusat utara berlanjut [s5][s6] |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** dunia Maya terpecah secara politik, berpenduduk padat dan melek huruf, dengan monumen kerajaan bertanggal di seluruh dataran rendah [s1][s2][s4].
+- **Kemungkinan besar:** pertanian intensif, waduk dan jalan tanggul menopang penduduk jauh lebih besar daripada yang diizinkan perkiraan awal [s2].
+- **Diperdebatkan:** keseimbangan persis antara kekeringan, perang dan keruntuhan politik di balik ditinggalkannya setiap kota [s5].
+- **Pasti:** bangsa Maya tidak lenyap; bahasa dan masyarakat Maya berlanjut hingga kini [s6].
+
+Baca berikutnya: [[articles/maya-calendar-explained|kalender Maya dijelaskan]], [[articles/chichen-itza-el-castillo|El Castillo di Chichén Itzá]], [[articles/why-maya-cities-were-abandoned|mengapa kota-kota Maya ditinggalkan]], dan [[articles/maya-writing-deciphered|bagaimana tulisan Maya dipecahkan]].

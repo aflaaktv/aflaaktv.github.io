@@ -1,0 +1,47 @@
+# a477373244
+T El Castillo di Chichén Itzá: piramida ular cahaya
+D El Castillo, Kuil Kukulcán, adalah piramida sembilan tingkat setinggi sekitar 30 meter yang tangganya mungkin menyandikan tahun 365 hari dan bayangan ekuinoksnya membentuk ular yang turun. Efek cahayanya nyata; seberapa banyak numerologi itu disengaja masih diperdebatkan.
+S **Pasti:** INAH menanggalkan pembangunan El Castillo pada masa kejayaan kota, sekitar abad ke-9 sampai ke-12 M; tingginya sekitar 30 meter dan 55,5 meter tiap sisinya [s1].
+S **Pasti:** dekat ekuinoks, segitiga cahaya dan bayangan di langkan utara memberi kesan ular yang turun [s1].
+S **Kemungkinan besar:** efek itu dirancang, menghubungkan arsitektur, pengamatan langit, dan ular berbulu Kukulcán [s1].
+S **Diperdebatkan:** apakah 91 anak tangga per tangga ditambah landasan, berjumlah 365, adalah maksud pembangunnya, mengingat restorasi abad ke-20 [s1].
+K INAH menanggalkan pembangunan El Castillo pada masa kejayaan kota, sekitar abad ke-9 sampai ke-12 M; tingginya sekitar 30 meter dan 55,5 meter tiap sisinya [s1].
+K dekat ekuinoks, segitiga cahaya dan bayangan di langkan utara memberi kesan ular yang turun [s1].
+K efek itu dirancang, menghubungkan arsitektur, pengamatan langit, dan ular berbulu Kukulcán [s1].
+U apakah 91 anak tangga per tangga ditambah landasan, berjumlah 365, adalah maksud pembangunnya, mengingat restorasi abad ke-20 [s1].
+===
+El Castillo, "istana" dalam bahasa Spanyol, adalah Kuil Kukulcán, ular berbulu, di Chichén Itzá, Yucatán utara. Itu lambang kota yang bangkit ketika kerajaan Klasik selatan memudar, bagian dari dunia Maya akhir yang digambarkan di [[articles/maya-civilization|peradaban Maya]]. UNESCO menyebut Chichén Itzá contoh peradaban Maya-Toltec paling penting yang bertahan di Yucatán, perpaduan tradisi bangunan Maya dengan unsur dari Meksiko tengah [s2].
+
+## Bangunan apa ini?
+
+Institut Antropologi dan Sejarah Nasional Meksiko (INAH) menanggalkan El Castillo pada masa perkembangan terbesar kota itu, antara abad ke-9 dan ke-12 M. Bangunan ini menjulang sekitar 30 meter dalam sembilan tingkat bertangga, berukuran sekitar 55,5 meter pada tiap sisinya, dan membawa sebuah kuil di puncaknya dengan satu tangga di tiap dari empat sisinya [s1]. UNESCO menggambarkan kota yang lebih luas dalam dua fase: kota Maya awal di dekat dua cenote, sumur alami yang memberi nama Chichén Itzá, dan fase kemudian sejak abad ke-10 ketika tradisi Maya dan Toltec berbaur, dengan El Castillo dan observatorium Caracol yang bundar sebagai contoh jelas [s2]. Setelah abad ke-13 tidak ada monumen besar yang dibangun, dan kota itu merosot cepat setelah sekitar 1440 [s2].
+
+## Ular cahaya
+
+Pada hari-hari dekat ekuinoks musim semi dan musim gugur, matahari sore melemparkan rangkaian segitiga cahaya dan bayangan ke bawah langkan tangga utara. Bersambung dengan kepala ular yang dipahat di kakinya, segitiga itu tampak membentuk tubuh ular yang menuruni piramida, terkait dengan Kukulcán [s1]. INAH menyajikan efek itu sebagai bukti hubungan erat antara arsitektur, pengamatan langit, dan simbolisme agama di Chichén Itzá [s1]. Efeknya tidak terbatas pada satu hari: ia terbentuk dan memudar selama hari-hari di sekitarnya, dan awan bisa menyembunyikannya sepenuhnya, karena itulah kerumunan ekuinoks kadang pulang kecewa.
+
+## Kalender dalam batu?
+
+Empat tangga yang terlihat hari ini masing-masing punya 91 anak tangga, seluruhnya 364, dan menambahkan landasan atas menjadi 365, jumlah hari dalam tahun Haab yang dijelaskan di [[articles/maya-calendar-explained|penjelasan kalender Maya]] [s1][s3]. Sembilan tingkatnya juga telah dihubungkan dengan gagasan kosmologis tentang alam semesta berlapis [s1]. Di sini kehati-hatian diperlukan: INAH sendiri mencatat bahwa sebagian peneliti mendesak kehati-hatian atas tafsir 365 karena pekerjaan restorasi pada monumen ini di abad ke-20 [s1]. Anak tangga yang dihitung hari ini mungkin sebagian mencerminkan pilihan para pemugar, jadi numerologinya bersifat sugestif, bukan terbukti. Kajian terbaru juga mengusulkan hubungan antara geometri piramida dan siklus waktu Maya yang lebih panjang, tetapi INAH menempatkannya sebagai usulan di luar satu tafsir tunggal [s1].
+
+## Mengapa penting
+
+El Castillo menunjukkan astronomi Maya yang menjadi arsitektur: bangunan yang diorientasikan agar sinar matahari memainkan mitos tepat waktu. Entah setiap angka disengaja atau sebagian dibaca ke dalamnya belakangan, efek ular, citra ular berbulu, dan observatorium kota itu bersama-sama membuat pengamatan langit yang disengaja sangat mungkin [s1][s2]. Para pembangunnya adalah pewaris para penjaga kalender dan juru tulis zaman Klasik, yang aksaranya menjadi pokok bahasan [[articles/maya-writing-deciphered|bagaimana tulisan Maya diuraikan]].
+
+## Bukti dan kesimpulan
+
+| Klaim | Bukti yang ada | Kehati-hatian |
+| --- | --- | --- |
+| Ular cahaya | Segitiga di langkan utara dekat ekuinoks [s1] | Terlihat selama beberapa hari, tergantung cuaca |
+| 365 anak tangga | Hari ini 91 × 4 tangga + landasan [s1] | Restorasi abad ke-20 bisa memengaruhi hitungan [s1] |
+| Perpaduan Maya-Toltec | Gaya campuran; El Castillo dan Caracol [s2] | Kisah migrasi Toltec sebagian bersandar pada catatan belakangan [s2] |
+| Tanggal | Dibangun pada abad ke-9 sampai ke-12 M [s1] | Urutan pembangunan persisnya masih diteliti |
+
+## Apa yang pasti dan apa yang diperdebatkan
+
+- **Pasti:** ukuran piramida, sembilan tingkat, dan efek cahaya ekuinoks [s1].
+- **Kemungkinan besar:** efek ular itu disengaja dan terkait Kukulcán [s1].
+- **Diperdebatkan:** maksud 365 anak tangga dan pembacaan kalender yang lebih panjang atas geometrinya [s1].
+- **Pasti:** Chichén Itzá berkembang setelah runtuhnya Klasik selatan, lalu merosot setelah sekitar 1440 [s2].
+
+Baca berikutnya: [[articles/maya-civilization|peradaban Maya]], [[articles/maya-calendar-explained|penjelasan kalender Maya]], dan [[articles/why-maya-cities-were-abandoned|mengapa kota-kota Maya ditinggalkan]].
