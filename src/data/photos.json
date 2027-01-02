@@ -2951,5 +2951,155 @@
    "A herd of pronghorn moving across sagebrush country, seen from above.",
    "قطيع من الظباء الشائكة يعبر أرض الشيح، منظورًا من الأعلى."
   ]
+ },
+ "continents": {
+  "w": 1920,
+  "h": 1921,
+  "x": 50,
+  "y": 50,
+  "c": "#626472",
+  "by": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+  "cap": [
+   "The Blue Marble, photographed from Apollo 17 on 7 December 1972: Africa, the Arabian Peninsula and Antarctica under cloud.",
+   "«الرخام الأزرق» كما صوّره طاقم أبولو 17 في 7 ديسمبر 1972: أفريقيا وشبه الجزيرة العربية وأنتاركتيكا تحت السحاب."
+  ]
+ },
+ "continent": {
+  "w": 1920,
+  "h": 1549,
+  "x": 55,
+  "y": 45,
+  "c": "#7b6750",
+  "by": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Horn_of_Africa_(MODIS_2016-09-28).jpg",
+  "cap": [
+   "The Horn of Africa seen by NASA's MODIS on 16 September 2016: the arid peninsula of Somalia and the Gulf of Aden, with cloud streets over the Indian Ocean.",
+   "القرن الأفريقي كما رصده موديس في ناسا في 16 سبتمبر 2016: شبه الجزيرة الجافة في الصومال وخليج عدن، وصفوف سحابية فوق المحيط الهندي."
+  ]
+ },
+ "ural": {
+  "w": 1920,
+  "h": 2976,
+  "x": 50,
+  "y": 55,
+  "c": "#41574a",
+  "by": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Ural_Mountains,_Russia_(ASTER).jpg",
+  "cap": [
+   "The southern Urals from the ASTER instrument on NASA's Terra satellite: parallel ridges with snow on the crests, dark forest between them, and a meandering river across the top.",
+   "جنوب جبال الأورال من جهاز أستر على قمر تيرا: سلاسل متوازية عليها ثلج، وغابات داكنة بينها، ونهر متعرّج في أعلى الصورة."
+  ]
+ },
+ "pacific": {
+  "w": 1920,
+  "h": 1278,
+  "x": 50,
+  "y": 55,
+  "c": "#676c70",
+  "by": "ISS Expedition 34 crew, NASA Johnson Space Center; derivative work by Julian Herzog",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg",
+  "cap": [
+   "Stratocumulus cloud over the northwestern Pacific, about 740 km east of northern Japan, photographed from the International Space Station in January 2013, with the curve of the atmosphere at the top.",
+   "سحاب طبقي فوق شمال غرب المحيط الهادئ، على نحو 740 كم شرق شمال اليابان، صوّرته محطة الفضاء الدولية في يناير 2013، ويظهر انحناء الغلاف الجوي في أعلى الصورة."
+  ]
+ },
+ "antarcticdesert": {
+  "w": 1920,
+  "h": 1604,
+  "x": 50,
+  "y": 45,
+  "c": "#afb7a9",
+  "by": "Commander Jim Waldron USNR (Retired), National Science Foundation",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Dugdale_and_Murray_Glacier_-_Antarctica.jpg",
+  "cap": [
+   "The Dugdale and Murray glaciers in Antarctica in the southern summer of 1956-57, photographed from the air on a US Navy flight, with Mount Sabine in the background.",
+   "مثالج دغديل وموري في أنتاركتيكا في الصيف الجنوبي 1956-1957، مصوّرة من الجو في رحلة للبحرية الأمريكية، وجبل سابين في الخلفية."
+  ]
+ },
+ "himalaya": {
+  "w": 1920,
+  "h": 2880,
+  "x": 50,
+  "y": 35,
+  "c": "#5b718c",
+  "by": "Pavel Novak",
+  "lic": "CC BY-SA 2.5",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+  "src": "https://commons.wikimedia.org/wiki/File:Everest_kalapatthar.jpg",
+  "cap": [
+   "The north face of Mount Everest seen from Kala Patthar, with the Khumbu glacier and moraine in the foreground.",
+   "الوجه الشمالي لجبل إيفرست من كالا باتار، مع مثلجة خومبو وركامها في المقدمة."
+  ]
+ },
+ "ringoffire": {
+  "w": 1920,
+  "h": 2886,
+  "x": 50,
+  "y": 45,
+  "c": "#63605a",
+  "by": "Austin Post",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_05-18-80-dramatic-edit.jpg",
+  "cap": [
+   "The eruption column of Mount St. Helens on 18 May 1980, photographed by Austin Post: an ash cloud rising above the volcano's north face.",
+   "عمود ثوران جبل سانت هيلينز في 18 مايو 1980، تصوير أوستن بوست: سحابة رماد ترتفع فوق الوجه الشمالي للبركان."
+  ]
+ },
+ "amazon": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 55,
+  "c": "#646363",
+  "by": "Carolina Teixeira de Melo Franco",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:25-Entardecer_no_Rio_Amazonas_Pará_a_caminho_para_Santarém_-_Foto_de_Carolina_de_Melo_Franco.JPG",
+  "cap": [
+   "Sunset over the Amazon near Santarem, Para, Brazil: the river's surface at dusk with the far bank's forest on the horizon.",
+   "غروب على الأمازون قرب سانتاريم في بارا بالبرازيل: سطح النهر عند المغيب وغابة الضفة البعيدة في الأفق."
+  ]
+ },
+ "unflags": {
+  "w": 1920,
+  "h": 1280,
+  "x": 35,
+  "y": 50,
+  "c": "#919ba4",
+  "by": "Joe Mabel",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:UN_Building_and_north_from_the_East_River_01.jpg",
+  "cap": [
+   "The United Nations headquarters on the East River in New York, with the Secretariat building at the left, seen from the water.",
+   "مقر الأمم المتحدة على نهر إيست ريفر في نيويورك، ومبنى الأمانة العامة إلى اليسار، من على الماء."
+  ]
+ },
+ "vatican": {
+  "w": 1920,
+  "h": 1003,
+  "x": 50,
+  "y": 45,
+  "c": "#60748e",
+  "by": "Alvesgaspar",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+  "cap": [
+   "The facade and dome of St. Peter's Basilica above the steps of St. Peter's Square, Vatican City.",
+   "واجهة كاتدرائية القديس بطرس وقبّتها فوق درج ساحة القديس بطرس في مدينة الفاتيكان."
+  ]
  }
 }
