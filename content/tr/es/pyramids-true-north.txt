@@ -1,0 +1,33 @@
+# c0c9b7e493
+T ¿Cómo alinearon los egipcios las pirámides con el norte?
+D Por la astronomía, casi con seguridad, pero nadie sabe exactamente con qué método. El lado este de la Gran Pirámide se desvía solo unos tres minutos de arco del norte verdadero, y dos explicaciones rivales, las estrellas y la sombra del equinoccio, encajan con ese error.
+S **Confirmado:** el lado este de la Gran Pirámide está a unos tres minutos de arco de una línea norte-sur verdadera.
+S **Probable:** un método astronómico fijó el meridiano, porque esa precisión es difícil de alcanzar solo a ojo.
+S **Discutido:** Kate Spence propuso dos estrellas, Mizar y Kochab, alineadas en vertical.
+S **Discutido:** Glen Dash propuso la sombra de una varilla en el equinoccio de otoño, con un error parecido en su experimento.
+K el lado este de la Gran Pirámide está a unos tres minutos de arco de una línea norte-sur verdadera.
+K un método astronómico fijó el meridiano, porque esa precisión es difícil de alcanzar solo a ojo.
+K Kate Spence propuso dos estrellas, Mizar y Kochab, alineadas en vertical.
+U qué método usaron de verdad los constructores; ningún texto egipcio que lo describa sobrevive en nuestras fuentes.
+===
+Por la astronomía, casi con seguridad, pero el método exacto todavía se discute. El lado este de la Gran Pirámide apunta a solo tres minutos de arco de una línea norte-sur verdadera, una vigésima de grado, y las demás pirámides de Guiza no van mucho peor [s1]. Una precisión así hace casi segura la existencia de un método astronómico para encontrar el meridiano [s1].
+
+## ¿Por qué es tan difícil?
+
+No había una estrella brillante sobre el polo celeste norte a la que apuntar. Polaris está hoy a unos 43 minutos de arco del polo, y en la época de las pirámides quedaba a unos 25 grados [s1]. El método solar obvio, bisecar las direcciones del amanecer y del atardecer, falla en la práctica: necesita un horizonte perfectamente plano, que Guiza no tiene, el aire desvía la imagen del sol cerca del horizonte, y la posición del sol cambia a lo largo del día [s1].
+
+## El método de las dos estrellas
+
+En 2000 la egiptóloga Kate Spence propuso que los constructores usaron dos estrellas a lados opuestos del polo, Mizar y Kochab. La línea que las une pasa casi por el polo, así que cuando las dos quedaban alineadas en vertical, una plomada soltada en ese momento marcaba el norte en el suelo [s1]. Su apoyo más fuerte es un patrón: los pequeños errores de las pirámides de Guiza cambian de forma sistemática con las fechas de los reyes, justo como lo causaría la lenta deriva del polo, la precesión [s1]. La debilidad es práctica. La plomada tendría que ser muy larga, el observador estar muy lejos, y la línea es difícil de ver contra un cielo oscuro [s1].
+
+## El método de la sombra del equinoccio
+
+El ingeniero Glen Dash propuso una alternativa solar: una varilla, o gnomon, cuya sombra se seguía en el equinoccio de otoño, cuando el día y la noche son casi iguales. Probó la técnica en Connecticut y obtuvo un error parecido al de la alineación de las pirámides [s2]. La Gran Pirámide, la de Jafre y la Pirámide Roja de Dahshur quedaron alineadas con un margen de una decimoquinta parte de grado [s2]. El propio Dash señala que pudieron usarse el sol y las estrellas, o una combinación [s2].
+
+## Lo que es seguro y lo que no
+
+- **Seguro:** la alineación es exacta hasta unos pocos minutos de arco [s1][s2].
+- **Probable:** la astronomía, no la improvisación, fijó la dirección [s1].
+- **Desconocido:** las estrellas, la sombra, o ambas cosas.
+
+Vea el resultado sobre el terreno con nuestra [[articles/giza-guide|guía de Guiza]], lea [[articles/who-built-the-pyramids|quién construyó las pirámides]] y vea [[films/pyramids|cómo se construyeron]].

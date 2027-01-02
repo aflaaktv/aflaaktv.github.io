@@ -1,0 +1,31 @@
+# 9ff1c1f5c2
+T ¿Por qué escondieron más de 50 momias reales en una sola tumba?
+D Los sacerdotes las trasladaron allí para protegerlas. Sus tumbas originales habían sido profanadas o saqueadas, así que los cuerpos se envolvieron de nuevo y se reunieron, tras varios traslados, en una tumba oculta en Deir el-Bahari, donde se encontraron en 1881.
+S **Confirmado:** en 1881 se sacaron de la tumba más de 50 momias y casi 6.000 objetos funerarios.
+S **Probable:** los sacerdotes trasladaron los cuerpos varias veces para protegerlos después de que sus enterramientos originales fueran profanados o saqueados.
+S **Discutido:** para quién se abrió primero la tumba: Pinedjem II, o antes para Amenhotep I.
+S **Desconocido:** si quitar las joyas de los cuerpos fue un saqueo tolerado por el Estado, hecho por los mismos sacerdotes que los reenvolvían.
+K en 1881 se sacaron de la tumba más de 50 momias y casi 6.000 objetos funerarios.
+K los sacerdotes trasladaron los cuerpos varias veces para protegerlos después de que sus enterramientos originales fueran profanados o saqueados.
+K para quién se abrió primero la tumba: Pinedjem II, o antes para Amenhotep I.
+U si quitar las joyas de los cuerpos fue un saqueo tolerado por el Estado, hecho por los mismos sacerdotes que los reenvolvían.
+===
+Los sacerdotes las trasladaron allí para protegerlas. Sus tumbas originales habían sido profanadas o saqueadas, así que los cuerpos se envolvieron de nuevo y se reunieron, tras varios traslados, en una tumba oculta en Deir el-Bahari, donde se encontraron en 1881 [s1].
+
+## ¿Quiénes estaban dentro?
+
+El escondite guardaba momias reales de las dinastías decimoséptima y decimoctava, entre ellas Seqenenra Tao, Ahmose I, Ahmose-Nefertari, Amenhotep I, Tutmosis I, II y III, Sety I y Ramsés II y III [s1]. También estaba Pinedjem II, sumo sacerdote de Amón de la dinastía vigesimoprimera [s1].
+
+Estos reyes habían sido enterrados primero en sus propias tumbas, muchas de ellas en [[articles/valley-of-the-kings|el Valle de los Reyes]]. Investigaciones posteriores mostraron que esos enterramientos fueron profanados o saqueados a finales del periodo ramésida, así que las momias se trasladaron una y otra vez para protegerlas antes de acabar en esta tumba, conocida como TT320 [s1] [s2].
+
+## ¿En qué estado estaban?
+
+No en uno ordenado. Varios cuerpos aparecieron en ataúdes equivocados, y las vendas de la mayoría se habían rasgado para llegar a los amuletos y las joyas que había dentro, y luego se habían vuelto a colocar [s1]. Es posible que, en aquel periodo de grave decadencia económica, llevarse las joyas fuera una forma de saqueo tolerada por el Estado, hecha por los propios sacerdotes encargados de reenvolver los cuerpos [s1].
+
+## ¿Cómo se encontró la tumba?
+
+La historia empieza con una cabra: Ahmed Abd el-Rassul, buscando un animal perdido junto a los acantilados de Deir el-Bahari, bajó por un pozo y encontró un corredor lleno de ataúdes de madera polvorientos [s1]. Solo cuando empezaron a aparecer objetos valiosos en el mercado de antigüedades de Luxor se avisó a las autoridades, en 1881 [s1]. Émile Brugsch y Ahmed Kamal investigaron, y Brugsch hizo vaciar la tumba en solo dos días: más de 50 momias y casi 6.000 objetos funerarios viajaron en vapor al Museo de Bulaq [s1].
+
+## ¿Dónde están ahora?
+
+En 2021 las momias reales fueron llevadas en el Desfile Dorado de los Faraones al Museo Nacional de la Civilización Egipcia, en Fustat, donde se preparó una sala para exponer cada momia junto a su ataúd [s3]. Para elegir entre los museos de El Cairo en una visita, lea [[articles/which-cairo-museum|¿qué museo de El Cairo visitar?]], y para las tumbas donde muchos de estos reyes reposaron primero, vea [[articles/valley-of-the-kings|el Valle de los Reyes]] y nuestra película sobre [[films/king-tut|Tutankamón]].

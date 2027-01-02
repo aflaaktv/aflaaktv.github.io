@@ -1,0 +1,33 @@
+# 5450324376
+T ¿Qué pasó con el revestimiento blanco de las pirámides?
+D La mayor parte se retiró y se reutilizó como piedra de construcción. Las pirámides estuvieron cubiertas de caliza blanca pulida; para el siglo 19 casi toda esa piel lisa había desaparecido, y queda el núcleo escalonado que se ve hoy.
+S **Confirmado:** la Gran Pirámide estaba cubierta de caliza blanca fina de Tura, pulida hasta brillar.
+S **Confirmado:** para el siglo 19 se había retirado la mayor parte del revestimiento y se había usado en otras obras.
+S **Confirmado:** aún queda algo de revestimiento al pie de la Gran Pirámide, y un bloque se expone en Edimburgo.
+S **Desconocido:** dónde acabaron exactamente la mayoría de los bloques; se reutilizaron, no se catalogaron.
+K la Gran Pirámide estaba cubierta de caliza blanca fina de Tura, pulida hasta brillar.
+K para el siglo 19 se había retirado la mayor parte del revestimiento y se había usado en otras obras.
+K aún queda algo de revestimiento al pie de la Gran Pirámide, y un bloque se expone en Edimburgo.
+U dónde acabaron exactamente la mayoría de los bloques; se reutilizaron, no se catalogaron.
+===
+La mayor parte del revestimiento blanco se retiró y se reutilizó como piedra de construcción. Las pirámides no se erosionaron hasta parecer escalones: fueron las personas quienes arrancaron su piel exterior lisa, y para el siglo 19 ya no quedaba casi nada [s1].
+
+## ¿Cómo era el revestimiento?
+
+La Gran Pirámide de Jufu, construida hacia el 2500 a. C. [s1], estaba cubierta por una capa exterior de caliza blanca fina. Hacía que los lados fueran completamente lisos y estaba pulida hasta brillar, así que la pirámide relucía al sol [s1]. Los bloques del revestimiento venían de canteras de Tura, 15 kilómetros Nilo arriba desde Guiza [s1]. Lo que hoy se recorre con la mirada es el núcleo más basto de debajo, no la superficie acabada. Para la construcción en sí, vea [[films/pyramids|cómo se construyeron de verdad las pirámides]].
+
+## ¿Adónde fueron las piedras?
+
+Se convirtieron en una cantera. National Museums Scotland afirma sin rodeos que para el siglo 19 se había retirado la mayor parte de los bloques del revestimiento y se habían usado en otras obras [s1]. Un relato de la Gran Pirámide dice que el recubrimiento se arrancó en la Edad Media para construir palacios y mezquitas en El Cairo [s3]. Una caliza de alta calidad y cortada con precisión junto a una ciudad en crecimiento era material valioso, y tomarla resultaba más fácil que extraer piedra nueva. Nadie anotó el destino de cada bloque, así que para la mayoría de las piedras la respuesta honesta es que están dentro de edificios posteriores, sin identificar.
+
+## ¿Qué se puede ver todavía?
+
+Todavía se ven algunos bloques del revestimiento al pie de la Gran Pirámide [s1], y el casquete liso cerca de la cima de la pirámide de Jafre muestra la misma idea en su sitio. Un bloque viajó mucho más lejos. Hallado entre escombros en la base durante unas obras de carretera, Waynman Dixon y James Grant se lo llevaron a Edimburgo en 1872, con permiso del Servicio de Antigüedades egipcio [s1]. Hoy se expone en el Museo Nacional de Escocia, que lo presenta como el único bloque de revestimiento de pirámide expuesto fuera de Egipto [s1].
+
+## Lo que es seguro y lo que no
+
+- **Seguro:** el revestimiento era caliza blanca pulida de Tura, y la mayor parte se retiró para reutilizarla [s1].
+- **Probable:** mucho acabó en construcciones medievales y posteriores de El Cairo [s3].
+- **Desconocido:** el destino de la mayoría de los bloques.
+
+Planifique la visita con nuestra [[articles/giza-guide|guía de las pirámides de Guiza]], lea [[articles/who-built-the-pyramids|quién construyó las pirámides]] y consulte [[articles/climb-the-pyramids|si se puede subir a ellas]] antes de ir.

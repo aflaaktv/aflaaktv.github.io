@@ -1,0 +1,25 @@
+# 6452cd65be
+T ¿Por qué le falta un ojo al busto de Nefertiti?
+D Nadie lo sabe con certeza. Cuando el busto se encontró en 1912, la incrustación del ojo izquierdo ya faltaba, y una búsqueda entre los escombros no halló rastro de ella. El excavador concluyó que el ojo nunca se había hecho, pero el propio museo de Berlín dice que hoy esa conclusión se discute críticamente y que la pregunta sigue abierta.
+S **Confirmado:** la incrustación del ojo izquierdo faltaba cuando el busto se encontró el 6 de diciembre de 1912, y buscar y cribar los escombros no dio rastro de ella.
+S **Confirmado:** no se detectaron restos de aglutinante en la cuenca del ojo izquierdo, y su fondo es liso, no rebajado para una incrustación.
+S **Discutido:** si el ojo nunca se hizo porque el busto era un modelo de escultor; el museo lo llama una cuestión abierta.
+S **Desconocido:** por qué se dejó vacío el ojo izquierdo, si se dejó vacío a propósito.
+K la incrustación del ojo izquierdo faltaba cuando el busto se encontró el 6 de diciembre de 1912, y buscar y cribar los escombros no dio rastro de ella.
+K no se detectaron restos de aglutinante en la cuenca del ojo izquierdo, y su fondo es liso, no rebajado para una incrustación.
+U si el ojo nunca se hizo porque el busto era un modelo de escultor; el museo lo llama una cuestión abierta.
+U por qué se dejó vacío el ojo izquierdo, si se dejó vacío a propósito.
+===
+Nadie lo sabe con certeza. Cuando el busto se encontró en 1912, la incrustación del ojo izquierdo ya faltaba, y una búsqueda entre los escombros no halló rastro de ella [s1]. El excavador concluyó que el ojo nunca se había hecho, pero el propio museo de Berlín dice que hoy esa conclusión se discute críticamente y que la pregunta sigue abierta [s1].
+
+## ¿Qué encontró el excavador?
+
+El busto apareció en Tell el-Amarna el 6 de diciembre de 1912, en una casa que los excavadores registraron como P 47.2, habitación 19 [s1]. Ludwig Borchardt, que dirigió la excavación, lo describió ese día en su diario como un busto pintado de tamaño natural de la reina [s1]. El museo data la pieza hacia 1351-1334 a. C., en la dinastía XVIII, y le da una altura de 49 cm; su núcleo es caliza bajo estuco pintado, con cuarzo y cera en el ojo [s1].
+
+Inmediatamente después del hallazgo, Borchardt ordenó buscar la incrustación que faltaba del ojo izquierdo [s1]. En su primera publicación detallada, en 1923, escribió que se buscó entre los escombros, incluso en lo ya retirado, y que parte se cribó: aparecieron algunos fragmentos más de las orejas, pero no la incrustación del ojo, y concluyó que nunca había existido [s1]. Su prueba era la propia cuenca: no se detectaron restos de aglutinante en ella, y el fondo es liso y no está rebajado para sostener una incrustación [s1]. El ojo derecho, en cambio, tiene iris y pupila de cera de abejas teñida de negro bajo cristal de roca pulido [s1].
+
+## ¿Era un modelo de escultor?
+
+Borchardt sostuvo que el busto era un modelo de escultor, y el ojo ausente fue una de sus pruebas: la incrustación nunca necesitó hacerse, decía, porque solo repetiría el ojo derecho [s1]. El museo es prudente aquí. Dice que hoy se discute críticamente la contundencia de su conclusión y que si el ojo ausente demuestra la teoría del modelo «sigue siendo una cuestión abierta», sin que las investigaciones recientes aporten pruebas concluyentes [s1]. También señala que los bustos de Nefertiti y Akenatón parecen casi completamente acabados, a diferencia de las cabezas modelo sin pintar halladas con ellos, así que ninguna interpretación gana con claridad [s1].
+
+Para más reinas de Egipto, lea [[articles/how-did-cleopatra-die|cómo murió Cleopatra]] y [[articles/hatshepsut-statues-broken|por qué se destrozaron las estatuas de Hatshepsut]], elija museo con [[articles/which-cairo-museum|qué museo de El Cairo visitar]] y vea nuestra película sobre [[films/king-tut|Tutankamón]].
