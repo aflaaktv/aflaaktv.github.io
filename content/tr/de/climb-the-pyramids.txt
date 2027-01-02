@@ -1,0 +1,39 @@
+# 06c8989c59
+T Kann man die Pyramiden besteigen?
+D Nein. Das Besteigen ohne Genehmigung ist seit der Änderung von 2020 strafbar, mit mindestens einem Monat Haft und einer Geldstrafe bis 100.000 ägyptische Pfund, oder einem von beidem. In die Große Pyramide selbst darf man hinein, mit einer eigenen Eintrittskarte.
+S Das Besteigen ist seit März 2020 ausdrücklich verboten; davor war es nicht schriftlich untersagt [s1].
+S Die Strafe im geltenden Recht: Haft von nicht weniger als einem Monat und eine Geldstrafe von nicht mehr als 100.000 ägyptischen Pfund, oder eines von beidem [s3].
+S Die Zeitungen, die über die Änderung berichteten, nannten die Geldstrafe 10.000 bis 100.000 Pfund [s1][s2].
+S Der Eintritt in die Große Pyramide kostet eine Zusatzkarte: 1.500 Pfund für einen ausländischen Erwachsenen, 150 für einen Ägypter, gekauft zusammen mit der Karte für das Plateau [s5].
+S Fotografieren mit dem Handy auf dem Plateau von Gizeh ist kostenlos [s5].
+K Das Parlament billigte die Änderung am 5. November 2019, nach Vorfällen, die ein Mitglied des Rechtsausschusses „rowdyhafte Taten“ gegen Altertümer nannte [s1].
+K Im Mai jenes Jahres stieg ein Ägypter auf die Spitze der Großen Pyramide, entfernte Teile eines Holzbretts, das zur Höhenmessung diente, und warf Steine auf die Wächter [s1].
+K Im November 2018 erklomm ein dänisches Paar die Pyramide und fotografierte sich nackt; der Altertümer-Minister nannte es „einen Verstoß gegen die öffentliche Moral“ [s1].
+K Der Text bestraft auch den Aufenthalt an einer Ausgrabungsstätte oder in einem Museum ohne Genehmigung, nicht nur das Klettern [s3].
+U Es werden keine offiziellen Zahlen veröffentlicht, wie viele Menschen nach der Änderung bestraft wurden.
+U Es ist kein veröffentlichter Fall bekannt, in dem die Verdopplung wegen öffentlicher Moral angewandt wurde [s2][s3].
+===
+## Was das Gesetz sagt
+Das geänderte Gesetz ist das Gesetz zum Schutz der Altertümer Nr. 117 von 1983 [s3]. Egypt Independent berichtete, die Änderung betreffe „Gesetz Nr. 177 von 1983“ [s2]; diese Nummer ist falsch. Sowohl das geltende Gesetz als auch der hinzugefügte Artikel tragen die 117.
+
+Der hinzugefügte Artikel ist 45 bis (1): Wer ohne Genehmigung an einer Ausgrabungsstätte oder in einem Museum anwesend ist oder ein Altertum ohne Lizenz besteigt, dem drohen Haft von nicht weniger als einem Monat und eine Geldstrafe von nicht mehr als 100.000 ägyptischen Pfund oder eine dieser Strafen; die Strafe verdoppelt sich, wenn die Tat mit einem Verstoß gegen die öffentliche Moral oder einer Beleidigung des Landes verbunden ist [s3].
+
+## Warum die zwei Zahlen abweichen
+Der Artikel setzt nur eine Obergrenze: eine Geldstrafe „von nicht mehr als 100.000 Pfund“ [s3]. Die Presse, die über die Änderung berichtete, nannte eine Untergrenze von 10.000 Pfund, daher reicht ihre Zahl von 10.000 bis 100.000 [s1][s2]. Der Unterschied liegt allein in der Untergrenze.
+
+## Was heute auf dem Plateau von Gizeh erlaubt ist
+
+| Handlung | Regel | Quelle |
+|---|---|---|
+| Eine Pyramide oder ein Altertum besteigen | Verboten und strafbar | [s1][s3] |
+| Ohne Genehmigung an der Stätte sein | Strafbar | [s3] |
+| Die Große Pyramide betreten | Mit Zusatzkarte erlaubt | [s5] |
+| Die Pyramide des Chephren betreten | Mit einer billigeren Zusatzkarte erlaubt | [s5] |
+| Fotografieren mit dem Handy | Kostenlos | [s5] |
+
+Auf der offiziellen Buchungsseite des Plateaus von Gizeh kostet der Zutritt zum Plateau 700 Pfund für einen ausländischen Erwachsenen und 350 für einen Studenten, und 60 und 30 für Ägypter. Zusatzkarten: die Große Pyramide 1.500 und 150, Chephren 280 und 30, das Grab der Meresanch 200 und 20 [s5]. Wer hineinsehen will, zahlt also eine weitere Karte; außen klettert niemand.
+
+## Wo man es sieht
+Das Plateau öffnet um 07:00, letzter Einlass ist um 16:00, im Sommer wie im Winter. Der Eintritt ist frei für Kinder unter sechs Jahren, für Ägypter mit Behinderung und für Ägypter über sechzig [s5].
+
+Für den ganzen Tag, von den Karten bis zur Sphinx, lesen Sie [[articles/giza-guide|unseren Führer zum Plateau von Gizeh]]. Und um zu wissen, was in der Großen Pyramide steckt, bevor Sie die Zusatzkarte zahlen, lesen Sie [[articles/inside-the-great-pyramid|In der Großen Pyramide]].

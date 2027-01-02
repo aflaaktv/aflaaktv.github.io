@@ -1,0 +1,31 @@
+# 9ff1c1f5c2
+T Warum wurden mehr als 50 Königsmumien in einem Grab versteckt?
+D Priester brachten sie dorthin, um sie zu schützen. Ihre ursprünglichen Gräber waren gestört oder geplündert worden, also wurden die Leichname neu gewickelt und über mehrere Umsetzungen hinweg in einem verborgenen Grab in Deir el-Bahari gesammelt, wo man sie 1881 fand.
+S **Sicher:** 1881 wurden mehr als 50 Mumien und fast 6.000 Grabbeigaben aus dem Grab geholt.
+S **Wahrscheinlich:** Priester setzten die Leichname mehrfach um, um sie zu schützen, nachdem ihre ursprünglichen Bestattungen gestört oder geplündert worden waren.
+S **Umstritten:** für wen das Grab zuerst angelegt wurde: für Pinedjem II. oder früher für Amenhotep I.
+S **Unbekannt:** ob das Entfernen des Schmucks von den Leichnamen ein staatlich gedeckter Raub der Priester war, die sie neu wickelten.
+K 1881 wurden mehr als 50 Mumien und fast 6.000 Grabbeigaben aus dem Grab geholt.
+K Priester setzten die Leichname mehrfach um, um sie zu schützen, nachdem ihre ursprünglichen Bestattungen gestört oder geplündert worden waren.
+K für wen das Grab zuerst angelegt wurde: für Pinedjem II. oder früher für Amenhotep I.
+U ob das Entfernen des Schmucks von den Leichnamen ein staatlich gedeckter Raub der Priester war, die sie neu wickelten.
+===
+Priester brachten sie dorthin, um sie zu schützen. Ihre ursprünglichen Gräber waren gestört oder geplündert worden, also wurden die Leichname neu gewickelt und über mehrere Umsetzungen hinweg in einem verborgenen Grab in Deir el-Bahari gesammelt, wo man sie 1881 fand [s1].
+
+## Wer lag darin?
+
+Das Versteck barg Königsmumien der siebzehnten und achtzehnten Dynastie, darunter Seqenenra Tao, Ahmose I., Ahmose-Nefertari, Amenhotep I., Thutmosis I., II. und III., Sety I. sowie Ramses II. und III. [s1]. Auch Pinedjem II. lag dort, ein Hohepriester des Amun aus der einundzwanzigsten Dynastie [s1].
+
+Diese Könige waren zuerst in ihren eigenen Gräbern bestattet worden, viele davon im [[articles/valley-of-the-kings|Tal der Könige]]. Spätere Forschung zeigte, dass diese Bestattungen in der späten Ramessidenzeit gestört oder geplündert worden waren, also wurden die Mumien immer wieder umgesetzt, um sie zu schützen, bevor sie in diesem als TT320 bekannten Grab endeten [s1] [s2].
+
+## In welchem Zustand waren sie?
+
+Nicht in einem ordentlichen. Mehrere Leichname lagen in den falschen Särgen, und die Binden der meisten waren aufgerissen worden, um an die Amulette und den Schmuck darin zu gelangen, und dann ersetzt [s1]. Es ist möglich, dass das Mitnehmen des Schmucks in jener Zeit schweren wirtschaftlichen Niedergangs eine staatlich gedeckte Form des Raubs war, ausgeführt von genau den Priestern, die mit dem Neuwickeln der Leichname beauftragt waren [s1].
+
+## Wie wurde das Grab gefunden?
+
+Die Geschichte beginnt mit einer Ziege: Ahmed Abd el-Rassul, der in der Nähe der Klippen von Deir el-Bahari ein entlaufenes Tier suchte, stieg einen Schacht hinab und fand einen Gang voller staubiger Holzsärge [s1]. Erst als feine Stücke auf dem Antikenmarkt von Luxor auftauchten, wurden 1881 die Behörden verständigt [s1]. Émile Brugsch und Ahmed Kamal untersuchten den Fund, und Brugsch ließ das Grab in nur zwei Tagen räumen: mehr als 50 Mumien und fast 6.000 Grabbeigaben gingen per Dampfer zum Museum von Bulaq [s1].
+
+## Wo sind sie heute?
+
+2021 wurden die Königsmumien in der Goldenen Parade der Pharaonen in das Nationalmuseum der Ägyptischen Zivilisation in Fustat getragen, wo eine Halle vorbereitet wurde, um jede Mumie neben ihrem Sarg zu zeigen [s3]. Um bei einem Besuch zwischen Kairoer Museen zu wählen, lesen Sie [[articles/which-cairo-museum|welches Museum in Kairo sollten Sie besuchen?]], und für die Gräber, in denen viele dieser Könige zuerst lagen, sehen Sie [[articles/valley-of-the-kings|das Tal der Könige]] und unseren Film über [[films/king-tut|Tutanchamun]].

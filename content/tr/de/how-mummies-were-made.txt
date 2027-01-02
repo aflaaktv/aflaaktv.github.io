@@ -1,0 +1,29 @@
+# de07cc190b
+T Wie machten die Ägypter Mumien?
+D Spezialisierte Balsamierer trockneten den Körper mit Natron, entfernten das Gehirn und die inneren Organe und behandelten ihn mit Ölen, Harzen und Fetten, die Verwesung und Geruch bekämpften; das ganze Verfahren konnte bis zu 70 Tage dauern. Rückstände in beschrifteten Gefäßen aus einer Werkstatt in Sakkara zeigen nun genau, welche Stoffe sie mischten und woher diese kamen.
+S **Sicher:** Das Einbalsamieren verband Trocknung mit Natron, die Entnahme von Gehirn und Organen und antibakterielle, pilzhemmende Balsame; es konnte bis zu 70 Tage dauern.
+S **Sicher:** Die Gefäße der Werkstatt in Sakkara, um 664–525 v. Chr. datiert, tragen Anweisungen wie „auf seinen Kopf zu geben“ und „damit zu wickeln oder einzubalsamieren“.
+S **Wahrscheinlich:** Die meisten Stoffe waren eingeführt, manche von weit her: Zedernholz und Wacholder oder Zypresse aus dem Mittelmeerraum, Bitumen wahrscheinlich vom Toten Meer und Harze aus asiatischen oder afrikanischen Regenwäldern.
+S **Unbekannt:** das genaue Rezept hinter jedem alten Stoffnamen; die Studie zeigt, dass manche Namen wie antiu Mischungen waren, die die Balsamierer herstellten, kein einzelner Rohstoff.
+K das Einbalsamieren verband Trocknung mit Natron, die Entnahme von Gehirn und Organen und antibakterielle, pilzhemmende Balsame; es konnte bis zu 70 Tage dauern.
+K die Gefäße der Werkstatt in Sakkara, um 664–525 v. Chr. datiert, tragen Anweisungen wie „auf seinen Kopf zu geben“ und „damit zu wickeln oder einzubalsamieren“.
+K die meisten Stoffe waren eingeführt, manche von weit her: Zedernholz und Wacholder oder Zypresse aus dem Mittelmeerraum, Bitumen wahrscheinlich vom Toten Meer und Harze aus asiatischen oder afrikanischen Regenwäldern.
+U das genaue Rezept hinter jedem alten Stoffnamen; die Studie zeigt, dass manche Namen wie antiu Mischungen waren, die die Balsamierer herstellten, kein einzelner Rohstoff.
+===
+Spezialisierte Balsamierer trockneten den Körper mit Natron, entfernten das Gehirn und die inneren Organe und behandelten ihn mit Ölen, Harzen und Fetten, die Verwesung und Geruch bekämpften; das ganze Verfahren konnte bis zu 70 Tage dauern [s1].
+
+## Was geschah mit dem Körper?
+
+Im ausgebildeten pharaonischen Verfahren trockneten die Balsamierer den Körper mit Natron, entfernten das Gehirn und die inneren Organe und brachten Stoffe auf, die gegen Bakterien und Pilze wirkten, die Haut versiegelten und Gewebe zusammenhielten [s1].
+
+## Was zeigte eine Werkstatt in Sakkara?
+
+Eine Einbalsamierungswerkstatt in Sakkara, um 664–525 v. Chr. datiert und wenige Meter südlich der Pyramide des Königs Unas gelegen, änderte das [s1]. Sie hatte einen unterirdischen Raum zum Entnehmen der Organe und einen Bau darüber, und zu ihrer Keramik gehörten 121 Becher und Schalen mit Anweisungen und Stoffnamen, etwa „auf seinen Kopf zu geben“ oder „damit zu wickeln oder einzubalsamieren“ [s1]. Forschende analysierten die Rückstände in den Gefäßen und ordneten jede Mischung ihrer Beschriftung zu [s1].
+
+Verschiedene Mischungen dienten verschiedenen Teilen: einige dem Kopf, einige den Leinenbinden, einige dem Waschen des Körpers, dem Weichmachen der Haut oder der Behandlung von Leber und Magen [s1]. Zu den Zutaten gehörten Wacholder- oder Zypressen- und Zedernöle oder -teere, tierisches Fett, Pflanzenöle, Bienenwachs und Harze wie Elemi, Pistacia und Dammar [s1]. Das war kein Schmuck: Harze, Bitumen und Bienenwachs bekämpfen Keime und Geruch, Fette und Öle befeuchteten die Haut, und Teere und Harze versiegelten die Poren und behandelten die Wickel [s1].
+
+## Woher kamen die Stoffe?
+
+Überwiegend aus dem Ausland. Zeder, Wacholder, Zypresse, Olive und Pistacia wachsen nicht in Ägypten; ihre Erzeugnisse kamen höchstwahrscheinlich aus der Levante und dem Mittelmeerraum [s1]. Das Bitumen kam höchstwahrscheinlich vom Toten Meer [s1]. Dammarharz stammt nur aus asiatischen Tropenwäldern, Elemi aus asiatischen oder afrikanischen Regenwäldern, das Einbalsamieren hing also an Handelswegen, die weit über Ägypten hinausreichten [s1]. Die Studie löste auch ein Namensrätsel: antiu, oft als Myrrhe übersetzt, war in Sakkara eine Mischung, die die Balsamierer aus Nadelholzölen oder -teeren und tierischem Fett herstellten [s1].
+
+Um die Nekropole zu besuchen, in der die Werkstatt stand, lesen Sie unseren [[articles/saqqara-guide|Sakkara-Führer]]; für einen König, dessen Mumie noch immer Menschen anzieht, sehen Sie [[films/king-tut|Tutanchamun]], und für das, was Jahrhunderte später mit den Königsmumien geschah, lesen Sie [[articles/royal-mummies-cache|warum mehr als 50 Königsmumien in einem Grab versteckt wurden]] und [[articles/how-did-tutankhamun-die|wie Tutanchamun starb]].

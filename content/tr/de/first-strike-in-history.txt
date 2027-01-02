@@ -1,0 +1,30 @@
+# 88e3684bb5
+T Wann war der erste überlieferte Streik der Geschichte?
+D Im 29. Jahr Ramses' III., als die Arbeiter der Königsgräber von Deir el-Medina die Werkzeuge niederlegten, weil ihre Getreiderationen nicht gezahlt worden waren, und mit dem Ruf „Wir haben Hunger!“ marschierten. Der Turiner Streikpapyrus, geschrieben vom Schreiber Amunnacht, hält die Ausstände Tag für Tag fest.
+S **Sicher:** Der Papyrus datiert den Ausstand ins 29. Jahr Ramses' III., dessen Regierungszeit das Museum mit 1187–1157 v. Chr. angibt.
+S **Sicher:** Die Arbeiter streikten wegen unbezahlter Getreiderationen, setzten sich in königliche Totentempel und verlangten, sich beim Pharao selbst beschweren zu dürfen.
+S **Wahrscheinlich:** Es ist der früheste Streik, von dem eine schriftliche Aufzeichnung erhalten ist, was nicht dasselbe ist wie der erste Streik überhaupt.
+S **Unbekannt:** wie der Streit endete; der Papyrus berichtet von Zahlungen und neuen Streiks, nicht von einer Einigung.
+K der Papyrus datiert den Ausstand ins 29. Jahr Ramses' III., dessen Regierungszeit das Museum mit 1187–1157 v. Chr. angibt.
+K die Arbeiter streikten wegen unbezahlter Getreiderationen, setzten sich in königliche Totentempel und verlangten, sich beim Pharao selbst beschweren zu dürfen.
+U wie der Streit endete; der Papyrus berichtet von Zahlungen und neuen Streiks, nicht von einer Einigung.
+===
+Im 29. Jahr Ramses' III., als die Arbeiter der Königsgräber von Deir el-Medina die Werkzeuge niederlegten, weil ihre Getreiderationen nicht gezahlt worden waren, und mit dem Ruf „Wir haben Hunger!“ marschierten [s1]. Der Turiner Streikpapyrus, geschrieben von Amunnacht, dem Schreiber des Grabes, hält die Ausstände so fest, wie sie geschahen [s1].
+
+## Wer waren die Streikenden?
+
+Deir el-Medina war ein Dorf, das um 1500 v. Chr. in einem kleinen Tal am Wüstenrand gebaut wurde, nicht weit vom [[articles/valley-of-the-kings|Tal der Könige]] und dem Tal der Königinnen im westlichen Theben [s1]. Seine Arbeiter und ihre Familien bildeten eine besondere Arbeitskraft, direkt vom Wesir beaufsichtigt, mit einer entscheidenden Aufgabe: die Königsgräber zu bauen und auszuschmücken [s1].
+
+## Was sagt der Papyrus?
+
+Die Männer unterbrachen die Arbeit zuerst im November und verbrachten mehrere Tage in der thebanischen Nekropole, dann in den Tempeln Thutmosis' III. und Ramses' II., und verlangten das Getreide, das in jenem Monat nicht gezahlt worden war; der letzte Streik im Papyrus stammt aus dem Januar des folgenden Jahres [s1].
+
+Der Schreiber zitiert sie wörtlich: „29. Jahr, zweiter Monat der Überschwemmung, Tag 10. Heute zog die Arbeitsmannschaft am Kontrollposten vorbei und rief ‚wir haben Hunger!‘. Es sind 18 Tage in diesem Monat, dass (die Männer) hingehen und sich hinter dem Totentempel Thutmosis' III. hinsetzen“ [s1].
+
+Die Behörden zahlten das fällige Getreide, doch Tage später streikten die Männer erneut und flüchteten in den Tempel Sethos' I. [s1]. Zurück ins Dorf befohlen, weigerten sie sich und sagten, sie wollten sich über ihre Bedingungen beim Pharao selbst beschweren: „Wir sind hier wegen des Hungers und des Durstes. Wir sind es nicht gewohnt, keine Salben, keinen Fisch und kein Grün zu haben. Schreib dem Pharao, unserem vollkommenen Herrn, nimm unsere Worte zur Kenntnis, und schreib dem Wesir, unserem Vorgesetzten, denn wir brauchen unsere Rationen“ [s1].
+
+## Warum der erste?
+
+Weil es der früheste Streik ist, der in einer erhaltenen schriftlichen Aufzeichnung beschrieben wird, mit Daten, Forderungen und den Worten der Arbeiter selbst. Der Gegensatz zum Pyramidenzeitalter ist scharf: Dort war Arbeit eine Pflicht gegenüber dem Staat, wie wir in [[articles/who-built-the-pyramids|wer die Pyramiden baute: Sklaven oder Arbeiter?]] erklären. Hier konnten bezahlte Fachleute die Arbeit verweigern, bis man sie ernährte.
+
+Für die Gräber, die diese Männer bauten und ausmalten, lesen Sie [[articles/valley-of-the-kings|das Tal der Könige]] und [[articles/photos-in-egyptian-tombs|Fotos in ägyptischen Gräbern]], und sehen Sie unseren Film über [[films/king-tut|Tutanchamun]].

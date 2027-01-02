@@ -1,0 +1,25 @@
+# 6452cd65be
+T Warum fehlt der Büste der Nofretete ein Auge?
+D Niemand weiß es sicher. Als die Büste 1912 gefunden wurde, fehlte die Einlage des linken Auges bereits, und eine Suche im Schutt fand keine Spur davon. Der Ausgräber schloss, das Auge sei nie gemacht worden, doch das Berliner Museum selbst sagt, dieser Schluss werde heute kritisch diskutiert und die Frage bleibe offen.
+S **Sicher:** Die Einlage des linken Auges fehlte, als die Büste am 6. Dezember 1912 gefunden wurde, und Suchen und Sieben des Schutts fanden keine Spur davon.
+S **Sicher:** In der linken Augenhöhle wurden keine Reste eines Bindemittels gefunden, und ihr Grund ist glatt, nicht für eine Einlage vertieft.
+S **Umstritten:** ob das Auge nie gemacht wurde, weil die Büste ein Bildhauermodell war; das Museum nennt das eine offene Frage.
+S **Unbekannt:** warum das linke Auge leer blieb, wenn es absichtlich leer blieb.
+K Die Einlage des linken Auges fehlte, als die Büste am 6. Dezember 1912 gefunden wurde, und Suchen und Sieben des Schutts fanden keine Spur davon.
+K In der linken Augenhöhle wurden keine Reste eines Bindemittels gefunden, und ihr Grund ist glatt, nicht für eine Einlage vertieft.
+U ob das Auge nie gemacht wurde, weil die Büste ein Bildhauermodell war; das Museum nennt das eine offene Frage.
+U warum das linke Auge leer blieb, wenn es absichtlich leer blieb.
+===
+Niemand weiß es sicher. Als die Büste 1912 gefunden wurde, fehlte die Einlage des linken Auges bereits, und eine Suche im Schutt fand keine Spur davon [s1]. Der Ausgräber schloss, das Auge sei nie gemacht worden, doch das Berliner Museum selbst sagt, dieser Schluss werde heute kritisch diskutiert und die Frage bleibe offen [s1].
+
+## Was fand der Ausgräber?
+
+Die Büste wurde am 6. Dezember 1912 in Tell el-Amarna gefunden, in einem Haus, das die Ausgräber als P 47.2, Raum 19 verzeichneten [s1]. Ludwig Borchardt, der die Grabung leitete, beschrieb sie an jenem Tag in seinem Tagebuch als lebensgroße bemalte Büste der Königin [s1]. Das Museum datiert das Stück um 1351–1334 v. Chr., in die achtzehnte Dynastie, und gibt seine Höhe mit 49 cm an; der Kern ist Kalkstein unter bemaltem Stuck, im Auge Quarz und Wachs [s1].
+
+Unmittelbar nach dem Fund ließ Borchardt nach der fehlenden Einlage des linken Auges suchen [s1]. In seiner ersten ausführlichen Veröffentlichung 1923 schrieb er, der Schutt sei durchsucht, teils gesiebt worden, auch das bereits Abgeräumte: Einige weitere Fragmente der Ohren kamen zum Vorschein, die Augeneinlage nicht, und er schloss, sie habe nie existiert [s1]. Sein Beweis war die Höhle selbst: Darin wurden keine Reste eines Bindemittels gefunden, und der Grund ist glatt und nicht vertieft, um eine Einlage zu halten [s1]. Das rechte Auge dagegen hat Iris und Pupille aus schwarz gefärbtem Bienenwachs unter poliertem Bergkristall [s1].
+
+## War es ein Bildhauermodell?
+
+Borchardt argumentierte, die Büste sei ein Bildhauermodell, und das fehlende Auge war einer seiner Beweise: Die Einlage habe nie gemacht werden müssen, sagte er, weil sie nur das rechte Auge gespiegelt hätte [s1]. Das Museum ist hier vorsichtig. Es schreibt, die Endgültigkeit seines Schlusses werde heute kritisch diskutiert, und ob das fehlende Auge die Modelltheorie beweise, „bleibt eine offene Frage“, wobei neuere Untersuchungen keine schlüssigen Belege liefern [s1]. Es merkt auch an, die Büsten der Nofretete und des Echnaton wirkten fast vollständig fertig, anders als die unbemalten Modellköpfe, die mit ihnen gefunden wurden, sodass keine Deutung klar gewinnt [s1].
+
+Für weitere Königinnen Ägyptens lesen Sie [[articles/how-did-cleopatra-die|wie starb Kleopatra?]] und [[articles/hatshepsut-statues-broken|warum wurden die Statuen der Hatschepsut zerschlagen?]], wählen Sie ein Museum mit [[articles/which-cairo-museum|welches Museum in Kairo sollten Sie besuchen?]] und sehen Sie unseren Film über [[films/king-tut|Tutanchamun]].
