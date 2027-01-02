@@ -1,0 +1,42 @@
+# 8664f876b0
+T Os quilates do ouro explicados: 24, 22, 18, 14 e 10
+D O quilate diz quanto de uma peça é ouro. O que significam os selos 999, 916, 750, 585 e 417, e porque é que um quilate mais baixo custa menos.
+S Os quilates contam partes em 24. Em 18 quilates, 18 partes são ouro e 6 são outros metais.
+S O número gravado numa peça diz o mesmo em milésimos: 750 é 18 quilates.
+S Os outros metais tornam o ouro mais duro e mudam a sua cor.
+S O ouro de um grama de 18 quilates vale três quartos do ouro de um grama de 24 quilates.
+===
+Dois anéis podem pesar o mesmo, parecer-se e ter preços muito diferentes. A razão é muitas vezes um número pequeno gravado por dentro.
+
+## Partes em 24
+
+O ouro puro é de 24 quilates. Cada quilate é uma parte em 24. Assim, 18 quilates significa 18 partes de ouro e 6 partes de outros metais, ou seja, 75% de ouro [mint].
+
+O selo usa muitas vezes milésimos. O número 750 significa 750 partes de metal puro em cada 1.000 [uk]. As duas formas de o escrever dizem o mesmo.
+
+| Quilate | Selo | Ouro no metal | Ouro puro em 10 gramas |
+|---|---|---|---|
+| 24 | 999 | 99,9% | 9,99 g |
+| 22 | 916 | 91,6% | 9,16 g |
+| 18 | 750 | 75% | 7,5 g |
+| 14 | 585 | 58,5% | 5,85 g |
+| 10 | 417 | 41,7% | 4,17 g |
+| 9 | 375 | 37,5% | 3,75 g |
+
+Os seis selos são graus da norma internacional para joalharia, ISO 9202, na edição de 2014 [iso].
+
+## Porque não fazer tudo em 24 quilates?
+
+O ouro puro é muito mole e dobra-se com facilidade. Os outros metais tornam a peça mais forte, para resistir ao uso diário. Também dão a cor: o cobre faz o ouro rosa, enquanto o paládio ou a prata fazem o ouro branco [mint]. O ouro branco e o amarelo do mesmo quilate têm a mesma proporção de ouro.
+
+## Cada país tem os seus hábitos
+
+O World Gold Council descreve quanto o costume muda de lugar para lugar [wgc]. Nos Estados Unidos o mais popular é 14 quilates, e nada abaixo de 10 quilates pode ser vendido como ouro. A Grã-Bretanha e a França descem a 9 quilates, a Dinamarca e a Grécia a 8. Na China a maior parte da joalharia de ouro tem pelo menos 99% de pureza.
+
+Alguns lugares usam um grau que a lista internacional de 2014 não inclui. No Dubai o laboratório oficial tem uma marca para 21 quilates, o número 875 [dubai]. Uma pulseira de 21 quilates não é pior por isso. Pertence apenas a outra tradição.
+
+## O que o quilate faz ao preço
+
+O mercado fixa um preço para o ouro puro. O valor do ouro de uma peça é esse preço multiplicado pela proporção de ouro que tem. Um grama de 14 quilates tem 14 das 24 partes, um pouco mais de 58% do ouro de um grama de 24 quilates, por isso o seu ouro vale um pouco mais de 58%.
+
+Um preço mais baixo por um grama de 18 quilates não é, portanto, um desconto. Há menos ouro. [[articles/gold-gram-price|Como se calcula o preço de um grama]] mostra toda a conta, e a [[economy/gold-price|página de preços]] faz a conta por si com o preço de hoje.
