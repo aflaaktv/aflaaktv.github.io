@@ -1,0 +1,37 @@
+# ea1689d01c
+T Aksara kuno mana yang masih belum bisa dibaca?
+D Linear A, aksara Indus, dan Proto-Elam masih belum punya penguraian yang diterima. Ketiganya menolak dibaca karena alasan berbeda: bahasa yang tidak diketahui, prasasti yang sangat pendek, atau catatan yang angkanya masuk akal tetapi katanya tidak.
+S **Pasti:** Linear A, aksara Indus, dan Proto-Elam belum punya penguraian yang diterima, meski sebagian tiap sistem sudah dipahami.
+S **Kemungkinan besar:** teks dwibahasa atau korpus yang jauh lebih besar akan mengubah keadaan lebih cepat daripada klaim lain yang tanpa dasar.
+S **Diperdebatkan:** apakah setiap rangkaian tanda Indus mencatat bahasa, dan bagaimana Proto-Elam berhubungan dengan aksara-aksara belakangan di Iran.
+S **Belum diketahui:** bahasa di balik Linear A dan Proto-Elam, serta nama atau gelar pada sebagian besar segel Indus.
+K Linear A, aksara Indus, dan Proto-Elam belum punya penguraian yang diterima, meski sebagian tiap sistem sudah dipahami.
+K teks dwibahasa atau korpus yang jauh lebih besar akan mengubah keadaan lebih cepat daripada klaim lain yang tanpa dasar.
+K apakah setiap rangkaian tanda Indus mencatat bahasa, dan bagaimana Proto-Elam berhubungan dengan aksara-aksara belakangan di Iran.
+U bahasa di balik Linear A dan Proto-Elam, serta nama atau gelar pada sebagian besar segel Indus.
+===
+Linear A, aksara Indus, dan Proto-Elam masih belum punya penguraian yang diterima. Ketiganya menolak dibaca karena alasan berbeda: bahasa yang tidak diketahui, prasasti yang sangat pendek, atau catatan yang angkanya masuk akal tetapi katanya tidak. Klaim solusi tidak cukup; sarjana lain harus dapat menerapkannya pada semua teks yang bertahan dan memperoleh bahasa yang runtut.
+
+## Mengapa Linear A bisa dilafalkan tetapi tidak dipahami?
+
+Linear A dipakai terutama di Kreta dari sekitar 1800 sampai 1450 SM dan menuliskan bahasa Minoa yang masih sedikit dipahami [s1]. Ia menggabungkan tanda suku kata dengan tanda untuk benda nyata, dan melayani administrasi istana maupun keperluan kultus [s1]. Lempeng tanah liat, cakram, dan segel mencatat transaksi ekonomi, sementara batu, logam, dan wadah bercat bertulis muncul dalam konteks lain [s1].
+
+Kerabat mudanya, Linear B, diuraikan sebagai bahasa Yunani awal, sehingga para sarjana dapat meminjam banyak nilai bunyi yang mungkin. Hasilnya sering bisa dilafalkan tetapi tanpa makna, karena bahasa Minoa di bawahnya tetap tidak diketahui. Universitas Cambridge mencatat nama tempat, nama orang, komoditas, dan istilah transaksi masih bisa ditangkap, tetapi prasasti rumus yang pendek, korpus yang relatif kecil, dan pelestarian yang buruk menghambat pemahaman [s1]. Jadi Linear A bukan dinding kosong; ia buku besar yang judul-judulnya sebagian tembus terlihat.
+
+## Mengapa segel Indus begitu sulit?
+
+Segel Indus biasanya memuat seekor hewan dan prasasti pendek, dan British Museum menyatakan terus terang bahwa aksaranya belum diuraikan [s2]. Sebuah segel cetak steatit dari Mohenjo-daro, bertanggal 2600–1900 SM, memuat lima aksara di atas banteng berdiri, dan prasastinya terdaftar sebagai belum terurai [s3]. Segel Harappa umumnya memuat beberapa aksara dari aksara yang belum terbaca itu, sering bersama seekor hewan yang maknanya juga belum diketahui [s3].
+
+Teks pendek adalah masalah intinya. Nama atau gelar pada segel memberi sedikit tata bahasa untuk diuji, dan tidak ada prasasti dwibahasa yang mencocokkan tandanya dengan bahasa yang diketahui. Tanpa kalimat yang lebih panjang, bacaan yang diusulkan bisa cocok pada satu segel dan gagal di tempat lain. Itulah sebabnya aksara Indus menguji metode sama banyaknya dengan imajinasi.
+
+## Apa yang bisa kita baca dalam Proto-Elam?
+
+Proto-Elam lebih tua dan lebih besar. Jacob Dahl dari Universitas Oxford menyebutnya sistem tulisan terakhir di Timur Dekat kuno yang belum terurai tetapi punya cukup banyak sumber: lebih dari 1.600 lempeng yang terbagi antara Louvre dan Museum Nasional Iran [s4]. Ia dipakai dari sekitar 3100 sampai 2900 SM di sebagian besar wilayah Iran sekarang dan pada awalnya terilhami tulisan paku arkais dari Mesopotamia [s4].
+
+Isinya administratif, berkaitan dengan produksi, penyimpanan, dan distribusi pangan. Karya Dahl menunjukkan bahwa sebagian tanda untuk hewan dan produk dapat dipisahkan dengan yakin, sementara banyak yang lain tidak [s5]. Angka dan struktur pembukuan sering mengungkap jenis catatan sebuah lempeng, meski bahasa di balik tanda nonangka tetap belum teridentifikasi. Ia sebagian terbaca sebagai sistem, belum terbaca sebagai tuturan.
+
+## Apa yang dihitung sebagai terobosan?
+
+Batu Rosetta berhasil karena maklumat yang sama bertahan dalam bahasa yang terbaca. Penguraian tulisan paku terkonfirmasi ketika terjemahan yang independen sebagian besar sepakat. Aksara yang belum terurai memerlukan ujian yang setara: teks baru terbaca dengan benar, nama cocok dengan orang atau tempat yang diketahui, dan tata bahasa yang bekerja di luar contoh yang dipakai untuk menemukan solusinya.
+
+Sampai saat itu, kehati-hatian bukan kegagalan. Ia melindungi bukti nyata dari tebakan yang menarik, termasuk klaim tentang perpustakaan tersembunyi seperti yang ditelaah dalam [film the Hall of Records](/films/hall-of-records/). Mulailah kelompok ini dengan [[articles/who-invented-writing|Siapa yang menemukan tulisan?]], bandingkan [[articles/cuneiform-first-writing|lempeng paku paling awal]], dan lihat [[articles/who-invented-the-alphabet|bagaimana abjad menyederhanakan tulisan]].
