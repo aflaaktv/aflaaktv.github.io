@@ -1,0 +1,20 @@
+# cc10822517
+T Huawei laittaa 12 100 mAh:n akun nova 17 Super Editioniin
+D Huawein Weibo-teaser vahvistaa 12 100 mAh:n tyypillisen kapasiteetin, suurimman, jonka yhtiö on laittanut puhelimeen, kun ennakkovaraukset ovat auki Kiinassa ja koko nova 17 -sarja esitellään 5. tammikuuta.
+K Huawei ilmoitti 12 100 mAh:n tyypillisestä akusta, 11 800 mAh nimellisestä, 31. joulukuuta
+K Ennakkovaraukset avautuivat Kiinassa 31. joulukuuta, ja nova 17 -sarja julkaistaan 5. tammikuuta
+K Kolme väriä ja 256 Gt tai 512 Gt tallennustilaa on listattu, ilman hintaa
+U Hinta, paino ja latausnopeus
+U Myydäänkö puhelinta Kiinan ulkopuolella, ja miten akku pärjää riippumattomissa testeissä
+===
+Huawei kertoi virallisella Weibo-tilillään 31. joulukuuta, että nova 17 Super Editioniin tulee 12 100 mAh:n akku, suurin, jonka yhtiö on laittanut puhelimeen, ja 3 300 mAh enemmän kuin Enjoy 100 Pro Maxissa [nb] [gizmo]. Mainostettu luku on tyypillinen kapasiteetti; Huawein julisteen pienellä painetussa tekstissä nimelliseksi kapasiteetiksi ilmoitetaan 11 800 mAh [nb].
+
+Ennakkovaraukset avautuivat samana päivänä kello 12:08 Kiinassa Huawein Vmall-kaupan, yhtiön Experience Stores -liikkeiden sekä valtuutettujen verkko- ja kivijalkakauppiaiden kautta, ja ne kestävät 5. tammikuuta pidettävään julkaisutilaisuuteen, jossa myös muu nova 17 -sarja odotetaan [gizmo] [nb].
+
+Teaserissa näkyy tummanpunainen puhelin, jonka yläosan takana kulkee leveä vaakasuora kamerapalkki: siinä on kaksi suurta linssiä, pienempi kolmas aukko ja pitkänomainen salama, kehys samanvärisenä ja HarmonyOS-merkki lähellä alaosaa [gizmo]. Valikoimassa on Phantom Night Black, Velvet Red ja Zero Degree White, 256 Gt tai 512 Gt tallennustilaa ja molemmissa versioissa dual SIM; muistia ja hintaa ei ole listattu [gizmo].
+
+Huawei mainostaa myös vahvempaa suojausta kertomatta, mitä se kattaa: teaserissa ei ole IP-luokitusta eikä putoamiskorkeutta, ja Notebookcheck huomauttaa, ettei yhtiö ole sanonut, tarkoittaako väite vettä, putoamista vai molempia [nb] [gizmo].
+
+Akkuennätys voi kestää kolme päivää. Honor aikoo julkaista X90 Pro Maxin 13 500 mAh:n akulla 4. tammikuuta, päivää ennen Huawein tilaisuutta [nb]. Vertailun vuoksi nova 16 SE:ssä, jonka Huawei julkaisi elokuussa, oli 8 500 mAh:n akku, ja se alkoi 2 499 yuanista, noin 373 dollarista [nb].
+
+Puuttuu se, mitä ostajat yleensä kysyvät ensin: hinta, paino, latausnopeus ja se, lähteekö puhelin Kiinasta. Riippumattomat akkutestit näyttävät myös, kuinka paljon 12 100 mAh:sta säilyy todellisessa käytössä, koska tyypillinen ja nimellinen luku eroavat jo 300 mAh [nb].

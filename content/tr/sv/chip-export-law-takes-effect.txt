@@ -1,0 +1,20 @@
+# e044a9bd38
+T USA:s exportregler för chips blir lag i dag, och kongressen sätter golvet
+D Export Controls Modernization Act of 2026 blir lag den 1 januari utan presidentens underskrift, efter att ha passerat båda kamrarna utan en enda avvikande röst. Den flyttar reglerna för export av avancerade chips från handelsdepartementets föreskrifter till lagen.
+K S. 6088 blir lag den 1 januari 2027 utan presidentens underskrift
+K Senaten antog den med enhälligt samtycke och representanthuset med 331 mot 0
+K Den flyttar de centrala exportreglerna för chips från handelsdepartementets föreskrifter till lagen
+U Hur handelsdepartementet kommer att tillämpa detaljerna i praktiken
+U Vad som händer med sändningar som redan är på väg, och hur Kina svarar
+===
+Export Controls Modernization Act of 2026, S. 6088, blir lag den 1 januari 2027 utan presidentens underskrift. Donald Trump sade den 27 december att han varken skulle skriva under eller lägga veto mot den. Kongressen antog den veckan innan utan en enda avvikande röst: senaten med enhälligt samtycke den 20 december och representanthuset med 331 mot 0 den 21 december [congress] [tlc].
+
+Lagförslaget nådde presidenten den 21 december, och enligt artikel I, avsnitt 7 i grundlagen blir ett förslag som han varken undertecknar eller återsänder inom tio dagar, söndagar undantagna, lag utan hans underskrift så länge kongressen är samlad. Perioden slutar den 1 januari, och därför träder lagen i kraft i dag i stället för efter en underskrift [tlc] [congress].
+
+Det den ändrar är varifrån reglerna kommer. Fram till nu har kontrollen av export av avancerade chips satts av handelsdepartementets Bureau of Industry and Security i föreskrifter utfärdade enligt Export Control Reform Act från 2018, som en regering själv kunde skärpa eller lätta på. Lagen skriver in de centrala begränsningarna i lagtexten, så kongressen sätter nu miniminivån; byrån administrerar fortfarande kontrollen [tlc].
+
+Omfattningen vidgas också: lagen utökar täckningen till fjärråtkomst och molnåtkomst och till allierade leverantörer av utrustning för chiptillverkning, bland dem ASML i Nederländerna, höjer straffen för överträdelser, lägger till spårning av avancerade chips och tillåter tio års tillbakablick [tlc] [ap].
+
+Trump hävdade i ett inlägg den 27 december att lagen var onödig, att den verkställande makten redan hade tillräckliga befogenheter och att den skulle skada förhållandet till Kina och ett väntande kinesiskt åtagande att fördubbla inköpen av amerikanska jordbruksvaror; han hade den 24 december sagt till NBC News att han skulle skriva under den. Kinas handelsministerium varnade den 25 december för att det skulle vidta motåtgärder om förslaget blev lag, och Reuters rapporterade att Peking övervägde nya begränsningar för export av sällsynta jordartsmetaller som svar [tlc]. Associated Press rapporterar att åtgärderna hotar att belasta förbindelserna mellan Washington och Peking och störa halvledarnas leveranskedjor [ap].
+
+Det som återstår är hur Bureau of Industry and Security kommer att tillämpa detaljerna, vad lagen gör med sändningar som redan är på väg och hur Peking svarar. Texten och ikraftträdandet står inte i fråga; verkställigheten gör det [tlc] [ap].

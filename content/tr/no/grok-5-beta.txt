@@ -1,0 +1,20 @@
+# 389a08a122
+T Grok 5 er ute i beta: hvem som kan prøve den, hva den koster og hvordan den skårer
+D SpaceX Super Intelligence åpnet Grok 5 i beta 31. desember for Ultra-abonnenter og inviterte testere, til 2 dollar per million input-tokens og 6 dollar per million output-tokens, halv pris i betaen. Selskapets egen tabell plasserer modellen på 60 i Artificial Analysis-indeksen, under Claude Opus 5.6.
+K Grok 5 åpnet i beta 31. desember 2026 for Ultra-abonnenter og inviterte testere
+K Beta-prisen for API-et er 2 dollar per million input-tokens og 6 dollar per million output, halv pris i betaen
+K SpaceX' egen tabell gir den 60 i Artificial Analysis Intelligence Index, under Claude Opus 5.6 på 65
+U Om ledelsen på SpaceX' og Teslas ingeniørtester holder i uavhengig testing
+U Når den fulle utgivelsen kommer, og hva den vil koste
+===
+SpaceX Super Intelligence, SpaceX' KI-enhet, slapp Grok 5 i beta 31. desember og kaller den en frontiermodell for koding, ingeniørarbeid og kunnskapsarbeid, fra chipdesign og flyprogramvare til simulering av kjøretøy [spacexsi]. Betaen er åpen for Ultra-abonnenter og for testere som søker via betasiden [9to5].
+
+I betaperioden koster API-et 2 dollar per million input-tokens og 6 dollar per million output-tokens, med 50% rabatt og betydelig høyere bruksgrenser for dem som vil sende tilbakemelding [spacexsi] [9to5]. Ultra koster 200 dollar i måneden på nettet; samme abonnement kjøpt via App Store er listet til 259,99 dollar [9to5].
+
+SpaceX' egen tabell plasserer Grok 5 på 60 i Artificial Analysiss Intelligence Index v5.1.1, mot 65 for Claude Opus 5.6, 61 for GPT-6.3 Astra og 59 for Gemini 4 Neon, og opp fra 34 for Grok 4.7 [spacexsi]. Artificial Analysis fører selv Claude Opus 5.6 som den høyeste, fulgt av Claude Fable 5.2 og GPT-6.3 Astra, så den nye modellen ligger nær fronten av feltet snarere enn foran det [aa]. Der SpaceX hevder å lede, er på sine egne ingeniørtester: 85,3% på TeslaBench, 85,0% på SWE-Marathon og 83,44 av 150 på FrontierRSI, en benchmark for KI som forbedrer KI [spacexsi].
+
+I Grok Bot, iPhone-appen som også virker på Mac med Mail, Meldinger og Notater, sier SpaceX at det første svaret kommer rundt 60% raskere og en hel utveksling 25% til 40% raskere [9to5]. Betatestere kan også bruke Grok 5 i Grok Build, kodeverktøyet som tidligere het Cursor, som kan kjøre Xcode på en virtuell Mac for å bygge og teste iPhone-apper [9to5].
+
+Demoene ved lanseringen er spill og 3D-scener bygget i én økt: et spillbart Manhattan med mer enn 45 000 bygninger fra bilder, lidar og bydata, med trafikk som følger signaler og en T-bane man kan kjøre med, laget av 29 000 agenter og 4,5 millioner linjer kode; et racerspill gjennom San Francisco med mer enn 350 agenter; og et glassdrivhus med en væskesimulering, skrevet uten eksterne biblioteker [spacexsi]. Manhattan-scenen er åpen for alle, med en taxitur gjennom Times Square og uten beta-tilgang [9to5].
+
+To forbehold hører med til tallene. Nesten alle kommer fra selskapet som bygde modellen, og Artificial Analysis-indeksen er ett mål blant flere. Og dette er en beta: tilgang, grenser og priser kan endre seg før den fulle utgivelsen, og API-et til halv pris er uttrykkelig midlertidig [spacexsi].

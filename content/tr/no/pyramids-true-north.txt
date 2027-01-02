@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Hvordan rettet egypterne pyramidene mot nord?
+D Ved astronomi, nesten helt sikkert, men ingen vet nøyaktig hvilken metode. Østsiden av Den store pyramiden peker bare rundt tre bueminutter fra sann nord, og to konkurrerende forklaringer, stjerner og en jevndøgnsskygge, passer begge på feilen.
+S **Sikkert:** østsiden av Den store pyramiden ligger rundt tre bueminutter fra en sann nord-sør-linje.
+S **Sannsynlig:** en astronomisk metode fastslo meridianen, siden slik nøyaktighet er vanskelig å nå bare med øyemål.
+S **Omstridt:** Kate Spence foreslo to stjerner, Mizar og Kochab, i loddrett linje.
+S **Omstridt:** Glen Dash foreslo skyggen av en stang ved høstjevndøgn, med en lignende feil i sitt eksperiment.
+K østsiden av Den store pyramiden ligger rundt tre bueminutter fra en sann nord-sør-linje.
+K en astronomisk metode fastslo meridianen, siden slik nøyaktighet er vanskelig å nå bare med øyemål.
+K Kate Spence foreslo to stjerner, Mizar og Kochab, i loddrett linje.
+U hvilken metode byggherrene faktisk brukte; ingen egyptisk tekst som beskriver den finnes i kildene våre.
+===
+Ved astronomi, nesten helt sikkert, men den nøyaktige metoden diskuteres fortsatt. Østsiden av Den store pyramiden peker bare tre bueminutter fra en sann nord-sør-linje, en tjuendedel av en grad, og de andre pyramidene i Giza er ikke mye dårligere [s1]. Slik nøyaktighet gjør en astronomisk metode for å finne meridianen så godt som sikker [s1].
+
+## Hvorfor er det så vanskelig?
+
+Det fantes ingen lys stjerne på den nordlige himmelpolen som byggherrene kunne sikte på. Polaris ligger rundt 43 bueminutter fra polen i dag, og i pyramidetiden var den rundt 25 grader unna [s1]. Den opplagte solmetoden, å halvere retningene til soloppgang og solnedgang, svikter i praksis: den krever en fullstendig flat horisont, som Giza mangler, luften bøyer solbildet nær horisonten, og solens posisjon endrer seg i løpet av dagen [s1].
+
+## Tostjernemetoden
+
+I 2000 foreslo egyptologen Kate Spence at byggherrene brukte to stjerner på hver sin side av polen, Mizar og Kochab. En linje mellom dem går nesten gjennom polen, så når de to sto loddrett på linje, ville et lodd senket i det øyeblikket markere nord på bakken [s1]. Hennes sterkeste støtte er et mønster: de små feilene i Giza-pyramidene endrer seg systematisk med kongenes dateringer, akkurat slik polens langsomme vandring, presesjonen, ville forårsake [s1]. Svakheten er praktisk. Loddet måtte være svært langt, observatøren langt borte, og linjen vanskelig å se mot en mørk himmel [s1].
+
+## Jevndøgnsskyggemetoden
+
+Ingeniøren Glen Dash foreslo et solalternativ: en stang, en gnomon, hvis skygge ble fulgt ved høstjevndøgn, da dag og natt er nesten like lange. Han testet teknikken i Connecticut og fikk en feil som ligner retningsfeilen til pyramidene [s2]. Den store pyramiden, Khafres pyramide og Den røde pyramiden ved Dahshur var alle rettet inn innen en femtendedel av en grad [s2]. Dash bemerker selv at sol og stjerner, eller en kombinasjon, kan ha vært brukt [s2].
+
+## Hva som er sikkert og hva som ikke er det
+
+- **Sikkert:** retningen er nøyaktig til noen bueminutter [s1][s2].
+- **Sannsynlig:** astronomi, ikke gjetting, satte retningen [s1].
+- **Ukjent:** stjerner, skygge eller begge.
+
+Se resultatet på stedet med vår [[articles/giza-guide|Giza-guide]], les [[articles/who-built-the-pyramids|hvem som bygde pyramidene]], og se [[films/pyramids|hvordan de ble bygget]].

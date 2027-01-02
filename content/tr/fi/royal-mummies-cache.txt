@@ -1,0 +1,33 @@
+# 9ff1c1f5c2
+T Miksi yli 50 kuninkaallista muumiota kätkettiin yhteen hautaan?
+D Papit siirsivät heidät sinne suojellakseen heitä. Alkuperäiset haudat oli häpäisty tai ryöstetty, joten ruumiit käärittiin uudelleen ja koottiin toistuvien siirtojen kautta yhteen kätkettyyn hautaan Deir el-Baharissa, josta ne löydettiin vuonna 1881.
+S **Varmaa:** yli 50 muumiota ja lähes 6 000 hautalahjaa siirrettiin haudasta vuonna 1881.
+S **Todennäköistä:** papit siirsivät ruumiita toistuvasti suojellakseen niitä, kun alkuperäiset hautaukset oli häpäisty tai ryöstetty.
+S **Kiistanalaista:** kenelle hauta ensin kaiverrettiin: Pinedjem II:lle vai aiemmin Amenhotep I:lle.
+S **Tuntematonta:** oliko korujen poistaminen ruumiista valtion hyväksymää ryöstöä niiden pappien toimesta, jotka kääriivät ne uudelleen.
+K yli 50 muumiota ja lähes 6 000 hautalahjaa siirrettiin haudasta vuonna 1881.
+K papit siirsivät ruumiita toistuvasti suojellakseen niitä, kun alkuperäiset hautaukset oli häpäisty tai ryöstetty.
+K kenelle hauta ensin kaiverrettiin: Pinedjem II:lle vai aiemmin Amenhotep I:lle.
+U oliko korujen poistaminen ruumiista valtion hyväksymää ryöstöä niiden pappien toimesta, jotka kääriivät ne uudelleen.
+===
+Papit siirsivät heidät sinne suojellakseen heitä. Alkuperäiset haudat oli häpäisty tai ryöstetty, joten ruumiit käärittiin uudelleen ja koottiin toistuvien siirtojen kautta yhteen kätkettyyn hautaan Deir el-Baharissa, josta ne löydettiin vuonna 1881 [s1].
+
+## Ketä siellä oli?
+
+Hautakammio sisälsi kuninkaallisia muumioita seitsemänneltätoista ja kahdeksanneltatoista dynastialta, heidän joukossaan Seqenenra Tao, Ahmose I, Ahmose-Nefertari, Amenhotep I, Thutmose I, II ja III, Sety I sekä Ramesses II ja III [s1]. Siellä oli myös Pinedjem II, Amunin ylipappi kahdenneltakymmenenneltäensimmäiseltä dynastialta [s1].
+
+Nämä kuninkaat oli ensin haudattu omiin hautoihinsa, monet heistä [[articles/valley-of-the-kings|Kuninkaiden laaksoon]]. Myöhempi tutkimus osoitti, että hautaukset oli häpäisty tai ryöstetty myöhäisellä ramessidikaudella, joten muumioita siirrettiin yhä uudelleen ja uudelleen suojaamiseksi ennen kuin ne päätyivät tähän hautaan, joka tunnetaan nimellä TT320 [s1] [s2].
+
+## Missä kunnossa ne olivat?
+
+Eivät siistissä. Useita ruumiita löydettiin vääristä arkkuista, ja useimpien siteet oli revitty auki amulettien ja korujen saamiseksi kääreiden sisältä ja asetettu sitten takaisin [s1].
+On mahdollista, että korujen poistaminen vakavan taloudellisen taantuman aikana oli valtion hyväksymä ryöstön muoto, jonka suorittivat juuri ne papit, joiden tehtävänä oli kääriä ruumiit [s1].
+
+## Miten hauta löydettiin?
+
+Tarina alkaa vuohesta: Ahmed Abd el-Rassul, joka etsi karannutta eläintä Deir el-Baharin kallioiden lähellä, laskeutui kuiluun ja löysi käytävän, joka oli täynnä pölyisiä puisia arkkoja [s1].
+Vasta kun hienoja esineitä alkoi ilmestyä Luxorin antiikkimarkkinoille, viranomaiset hälytettiin, vuonna 1881 [s1]. Émile Brugsch ja Ahmed Kamal tutkivat asiaa, ja Brugsch tyhjensi haudan vain kahdessa päivässä: yli 50 muumiota ja lähes 6 000 hautalahjaa vietiin höyrylaivalla Bulaqin museoon [s1].
+
+## Missä ne ovat nyt?
+
+Vuonna 2021 kuninkaalliset muumiot kannettiin faaraoiden kultaisessa kulkueessa Egyptin sivilisaation kansallismuseoon Fustatissa, jossa sali valmisteltiin esittämään jokainen muumio arkkunsa vieressä [s3]. Jos valitset Kairon museoista vierailulla, lue [[articles/which-cairo-museum|mihin Kairon museoon kannattaa mennä?]], ja niihin hautoihin, joissa monet näistä kuninkaista ensin lepäsivät, tutustu [[articles/valley-of-the-kings|Kuninkaiden laaksoon]] ja elokuvaamme [[films/king-tut|King Tutista]].

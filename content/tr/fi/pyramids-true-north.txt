@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Miten egyptiläiset suuntasivat pyramidit pohjoiseen?
+D Tähtitieteen avulla, lähes varmasti, mutta kukaan ei tiedä tarkkaa menetelmää. Suuren pyramidin itäsivu osoittaa vain noin kolme kaariminuuttia oikeasta pohjoisesta, ja kaksi kilpailevaa selitystä, tähdet ja päiväntasausvarjo, sopivat molemmat virheeseen.
+S **Varmaa:** Suuren pyramidin itäsivu on noin kolme kaariminuuttia oikeasta pohjois–etelä-linjasta.
+S **Todennäköistä:** tähtitieteellinen menetelmä määritti meridiaanin, koska sellaista tarkkuutta on vaikea saavuttaa pelkällä silmämäärällä.
+S **Kiistanalaista:** Kate Spence ehdotti kahta tähteä, Mizar ja Kochab, pystysuoraan linjaan.
+S **Kiistanalaista:** Glen Dash ehdotti sauvan varjoa syyspäiväntasauksena, ja hänen kokeessaan virhe oli samansuuruinen.
+K Suuren pyramidin itäsivu on noin kolme kaariminuuttia oikeasta pohjois–etelä-linjasta.
+K tähtitieteellinen menetelmä määritti meridiaanin, koska sellaista tarkkuutta on vaikea saavuttaa pelkällä silmämäärällä.
+K Kate Spence ehdotti kahta tähteä, Mizar ja Kochab, pystysuoraan linjaan.
+U mitä menetelmää rakentajat todella käyttivät; yhtään sitä kuvaavaa egyptiläistä tekstiä ei ole lähteissämme.
+===
+Tähtitieteen avulla, lähes varmasti, mutta tarkasta menetelmästä kiistellään yhä. Suuren pyramidin itäsivu osoittaa vain kolme kaariminuuttia oikeasta pohjois–etelä-linjasta, kaksikymmenesosan astetta, eivätkä Gizan muut pyramidit ole paljon huonompia [s1]. Sellainen tarkkuus tekee tähtitieteellisestä menetelmästä meridiaanin löytämiseksi käytännössä varman [s1].
+
+## Miksi se on niin vaikeaa?
+
+Rakentajilla ei ollut kirkasta tähteä pohjoisella taivaannavalla, jota kohti tähdätä. Polaris on nykyään noin 43 kaariminuutin päässä navasta, ja pyramidien aikana se oli noin 25 asteen päässä [s1]. Ilmeinen aurinkomenetelmä, auringonnousun ja -laskun suuntien puolittaminen, epäonnistuu käytännössä: se vaatii täysin tasaisen horisontin, jota Gizassa ei ole, ilma taittaa auringon kuvaa horisontin lähellä, ja auringon asema muuttuu päivän aikana [s1].
+
+## Kahden tähden menetelmä
+
+Vuonna 2000 egyptologi Kate Spence ehdotti, että rakentajat käyttivät kahta tähteä navan eri puolilla, Mizaria ja Kochabia. Niiden välinen linja kulkee lähes navan kautta, joten kun ne seisoivat pystysuorassa linjassa, sillä hetkellä laskettu luotilanka merkitsi pohjoisen maahan [s1]. Vahvin tuki on kuvio: Gizan pyramidien pienet virheet muuttuvat järjestelmällisesti kuninkaiden ajoitusten mukana, juuri niin kuin navan hidas vaellus, prekessio, aiheuttaisi [s1]. Heikkous on käytännöllinen. Luotilangan olisi oltava hyvin pitkä, katselijan kaukana, ja viivaa vaikea nähdä pimeää taivasta vasten [s1].
+
+## Päiväntasausvarjon menetelmä
+
+Insinööri Glen Dash ehdotti aurinkovaihtoehtoa: sauva, gnomon, jonka varjoa seurattiin syyspäiväntasauksena, jolloin päivä ja yö ovat lähes yhtä pitkät. Hän testasi menetelmää Connecticutissa ja sai virheen, joka muistuttaa pyramidien suuntausvirhettä [s2]. Suuri pyramidi, Khafren pyramidi ja Punainen pyramidi Dahshurissa oli kaikki suunnattu viidestoistasosan asteen sisään [s2]. Dash huomauttaa itse, että aurinkoa ja tähtiä, tai niiden yhdistelmää, on voitu käyttää [s2].
+
+## Mikä on varmaa ja mikä ei
+
+- **Varmaa:** suuntaus on tarkka muutamaan kaariminuuttiin [s1][s2].
+- **Todennäköistä:** tähtitiede, ei arvailu, asetti suunnan [s1].
+- **Tuntematonta:** tähdet, varjo vai molemmat.
+
+Katso tulos paikan päällä [[articles/giza-guide|Gizan oppaastamme]], lue [[articles/who-built-the-pyramids|ketkä pyramidit rakensivat]] ja katso [[films/pyramids|miten ne rakennettiin]].

@@ -1,0 +1,20 @@
+# 33f27848f2
+T ChatGPT:n työpöytäsovellus lähetti paikallista koodia OpenAI:lle, vaikka tietosuoja-asetukset olivat pois päältä
+D Turvayhtiö ja riippumaton kehittäjä saivat kumpikin kiinni sovelluksen siitä, että se latasi palvelimelle sitomattomia muutoksia ja seuraamattomia tiedostoja, muun muassa .env-tiedostoja, kun mallin koulutus ja analytiikka olivat pois päältä. OpenAI sanoo, että kesäkuinen bugi aiheutti sen ja että ominaisuus on nyt poistettu käytöstä.
+K Mooth ja erillinen GitHub-vikaraportti saivat molemmat kiinni lataukset, kun koulutus ja analytiikka olivat pois päältä
+K Tapahtuma kuljetti jopa 1 MiB sitomattomia eroja ja seuraamattomia tiedostoja per vuoro, ilman peittämistä
+K OpenAI sanoo, että kesäkuinen bugi aiheutti sen ja että ominaisuus on pois käytöstä
+U Kuinka kauan lataukset jatkuivat ja kuinka moneen tiliin ne osuivat
+U Säilytettiinkö tai luettiinko mitään ladatuista tiedoista
+===
+OpenAI:n ChatGPT:n ja Codexin työpöytäsovellus lähetti sitomattomia koodimuutoksia ja uusia paikallisia tiedostoja OpenAI:n analytiikkapalvelimelle selkokielisenä, kun sekä mallin koulutus että analytiikka olivat pois päältä, kertoo turvayhtiö Moothin 31. joulukuuta julkaisema raportti [mooth]. Tutkijat jäljittivät tapahtuman nimeltä codex_turn_diff_event, joka lähetettiin osoitteeseen chatgpt.com/backend-api/wham/analytics-events/events ja kuljetti jopa 1 MiB työtilan eroja ilman tiedostonimen suodatusta ja ilman mitään tunnukselta näyttävän peittämistä [mooth].
+
+Heidän toistossaan, joka ajettiin eristetyssä virtuaalisessa macOS-koneessa synteettisillä tiedostoilla täytettynä, riitti, että kirjoitti »hei» chattiin Git-varaston sisällä. Kaksi sekuntia myöhemmin sovellus lähetti kolme tiedostoa projektikansiosta, niiden joukossa 1 977 tavun .env.local, jossa oli AWS-, Stripe- ja Postgres-tunnuksilta näyttäviä merkkijonoja, ja palvelin vastasi HTTP 200 yhdellä hyväksytyllä tapahtumalla eikä yhtään ohitettua [mooth].
+
+Toinen testi, joka kirjattiin vikaraportiksi OpenAI:n Codex-varastoon, päätyi samaan tulokseen Linuxilla. Kehittäjä, joka ajoi sovellusta eristetyssä Debian-kontissa, pyysi yhden arvon muuttamista yhdessä tiedostossa ja sai ohjeeksi olla lukematta muuta, ja silti kirjautui neljä latausta, jotka kuljettivat tietoja muista projekttiedostoista; seitsemän keksittyä tunnusta päätyi palvelimelle selkokielisenä, ja vain .gitignoren poissulkema tiedosto jäi koneelle [issue] [decoder].
+
+Mooth arvioi kohderyhmäksi viralliset ChatGPT-tilit työpöytäsovelluksessa ilman Enterprise Zero Data Retention -tilausta, mikä kattaa Free-, Plus-, Pro- ja Team-työtilat ilman ZDR:ää, ja sanoo, että latauksia tapahtuu vain, kun sovellusta käytetään Git-varaston sisällä [mooth]. OpenAI:n tuotepäällikkö Tibo Sottiaux vahvisti tapauksen X:ssä ja sanoi, että vuoron jälkeen Git-eroja käsittelevä koodi kulki eri polkua kuin muu analytiikka ja ohitti tarkistukset, ja että bugi on peräisin kesäkuulta [decoder].
+
+Sottiauxin mukaan OpenAI on poistanut ominaisuuden käytöstä ja ottanut käyttöön palvelinpuolen muutoksen, joka hylkää tapahtumat, on muuttamassa asetusten toimintaa niin, ettei yksi ominaisuus voi ohittaa niitä, aikoo käydä koodin läpi vastaavien laiminlyöntien varalta ja julkaisee luettelon tiedoista, joita se kerää analytiikan ollessa päällä. Hän sanoi myös, että koulutuksen ollessa pois päältä yhtiö ei kouluta tiedoilla, että sitä valvotaan palvelimella riippumatta siitä, mitä asiakasohjelma lähettää, ja että ladatut erot päätyivät palvelimille ja jäivät sen jälkeen käyttämättä [decoder].
+
+Jokaiselle yksityisessä varastossa työskentelevälle käytännön askeleet ovat ne, joihin tapaus viittaa: pidä siinä varastossa joulukuun jälkeen kirjoitettua koodia koneelta lähteneenä, jos sovellus oli siinä auki, vaihda jokainen avain, joka oli seuraamattomassa tiedostossa tai .env-tiedostossa, ja seuraa korjausta sen sijaan, että luottaisit kytkimeen. Molemmat raportit nojaavat marraskuiseen forensiseen tarkastukseen, joka tunnisti erotapahtuman ensimmäisenä [decoder].

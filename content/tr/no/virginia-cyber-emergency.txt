@@ -1,0 +1,20 @@
+# ebb761fb74
+T Virginia erklærer cyberberedskap og kaller inn Nasjonalgarden
+D Guvernør Abigail Spanberger signerte Executive Order 27 31. desember, erklærte unntakstilstand på grunn av eskalerende cyberangrep mot statlige etater og pekte på kunstig intelligens som det som gjør angrepene raskere og større. Virginia er den femte delstaten som tar et slikt skritt denne måneden.
+K Executive Order 27 ble signert 31. desember 2026 og erklærer unntakstilstand
+K Den aktiverer Virginia Emergency Support Team, tillater nødinnkjøp og aktiverer medlemmer av Nasjonalgarden
+K Guvernørens kontor viser til en økning på 3 000 prosent i henvendelser om hendelseshåndtering siden 1. desember
+U Hvem som står bak angrepene, og hvilke data som ble tatt
+U Om andre delstater følger etter med lignende erklæringer
+===
+Guvernør Abigail Spanberger signerte Executive Order 27 31. desember og erklærte unntakstilstand som svar på eskalerende cybertrusler og pågående angrep som rammer etater over hele Virginia. Kontoret hennes beskriver trusselen som akselererende og systemisk, i Virginia, i hele landet og globalt [gov].
+
+Ordren aktiverer Virginia Emergency Support Team, gir adgang til nødinnkjøp og beredskapstiltak og aktiverer medlemmer av Virginias Nasjonalgarde for å støtte cyberoperasjoner. Den pålegger også statlige og lokale myndigheter å mobilisere ressursene sine for å forberede seg på angrep, svare på dem og komme seg etter dem [gov].
+
+Begrunnelsen i erklæringen er tydelig om KI. Guvernørens kontor sier at utviklingen av kunstig intelligens i betydelig grad øker angrepenes hastighet, omfang og optimalisering, og at globale leverandører av hendelseshåndtering har sett en økning på 3 000 prosent i henvendelser siden 1. desember 2026. Spanberger sa at erklæringen lar Virginia sette inn ressurser raskt og styrke forsvaret «mot ondsinnede aktører og KI-agenter som arbeider for å forstyrre viktige tjenester» [gov] [nbc].
+
+Virginia er den femte delstaten denne måneden som erklærer unntakstilstand som direkte svar på cyberangrep eller KI-relaterte cybertrusler, ifølge NBC News: Maryland 11. desember på grunn av KI-drevne angrep, blant annet mot delstatens system for arbeidsledighetstrygd, Missouri fire dager senere, Kansas 21. desember etter et angrep som forstyrret delstatens arbeidsledighetssystem, og Wyoming [nbc].
+
+Det erklæringen ikke sier, er hvem som står bak angrepene eller hva som ble tatt. Den navngir ingen angriper, gir ingen tall for tapte data og beskriver ikke de enkelte hendelsene ut over å kalle dem en serie nylige angrep på statlige etater og viktige tjenester [gov]. Den praktiske virkningen er innkjøp, koordinering og mobilisering snarere enn en straffeetterforskning [gov] [nbc].
+
+For alle som følger KI og sikkerhet, er det bemerkelsesverdige innrammingen: en amerikansk delstat behandler KI-assisterte angrep som grunnlag for en sivil unntakstilstand, med nødinnkjøp og Nasjonalgarden som virkemidler, snarere enn som en sak for politiet alene [gov] [nbc].

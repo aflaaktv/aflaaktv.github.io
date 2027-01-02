@@ -1,0 +1,20 @@
+# 389a08a122
+T Grok 5 er komin í beta: hverjir mega prófa hana, hvað hún kostar og hvernig hún stendur sig
+D SpaceX Super Intelligence opnaði Grok 5 í beta 31. desember fyrir Ultra-áskrifendur og boðna prófendur, á 2 dollara á milljón inntakstóka og 6 dollara á milljón úttakstóka, hálft verð í betanum. Eigin tafla fyrirtækisins setur módelið í 60 á Artificial Analysis-vísitölunni, undir Claude Opus 5.6.
+K Grok 5 opnaði í beta 31. desember 2026 fyrir Ultra-áskrifendur og boðna prófendur
+K Betaverð API-sins er 2 dollarar á milljón inntakstóka og 6 dollarar á milljón úttakstóka, hálft verð í betanum
+K Eigin tafla SpaceX gefur henni 60 á Artificial Analysis Intelligence Index, undir Claude Opus 5.6 sem fær 65
+U Hvort forystan í verkfræðiprófum SpaceX og Tesla stendur í óháðum prófum
+U Hvenær full útgáfa kemur, og hvað hún mun kosta
+===
+SpaceX Super Intelligence, gervigreindardeild SpaceX, sendi Grok 5 frá sér í beta 31. desember og kallar hana framlínusniðmát fyrir kóðun, verkfræðivinnu og þekkingarvinnu, frá hönnun flísar og flugbúnaðar til hermunar ökutækja [spacexsi]. Betan er opin Ultra-áskrifendum og prófendum sem sækja um á betasíðunni [9to5].
+
+Í betanum kostar API-ið 2 dollara á milljón inntakstóka og 6 dollara á milljón úttakstóka, með 50% afslætti og verulega hærri notkunarmörkum fyrir þá sem vilja senda endurgjöf [spacexsi] [9to5]. Ultra kostar 200 dollara á mánuði á vefnum; sama áskrift keypt í gegnum App Store er skráð á 259,99 dollara [9to5].
+
+Eigin tafla SpaceX setur Grok 5 í 60 á Intelligence Index v5.1.1 hjá Artificial Analysis, á móti 65 fyrir Claude Opus 5.6, 61 fyrir GPT-6.3 Astra og 59 fyrir Gemini 4 Neon, og upp úr 34 fyrir Grok 4.7 [spacexsi]. Artificial Analysis sjálft skráir Claude Opus 5.6 efst, næst Claude Fable 5.2 og GPT-6.3 Astra, svo nýja módelið er nálægt fremstu röðinni frekar en á undan henni [aa]. Þar sem SpaceX segir sig leiða er í eigin verkfræðiprófum: 85,3% á TeslaBench, 85,0% á SWE-Marathon og 83,44 af 150 á FrontierRSI, viðmið fyrir gervigreind sem bætir gervigreind [spacexsi].
+
+Í Grok Bot, iPhone-forritinu sem einnig virkar á Mac með Mail, Skilaboðum og Minnispunktum, segir SpaceX að fyrsta svarið komi um 60% hraðar og heil samskipti 25% til 40% hraðar [9to5]. Betaprófendur geta einnig notað Grok 5 í Grok Build, kóðunarverkfærinu sem áður hét Cursor og getur keyrt Xcode á sýndar-Mac til að byggja og prófa iPhone-forrit [9to5].
+
+Kynningardæmi útgáfunnar eru leikir og 3D-senur byggðar í einni lotu: spilanlegt Manhattan með meira en 45 000 byggingum úr ljósmyndum, lidar og borgargögnum, með umferð sem hlýðir ljósum og neðanjarðarlest sem hægt er að ferðast með, framleitt úr 29 000 umboðum og 4,5 milljónum kóðalína; kappakstursleikur í gegnum San Francisco með meira en 350 umboðum; og glerhús með vökvahermun, skrifað án utanaðkomandi safna [spacexsi]. Manhattan-senan er opin öllum, með leigubílsferð um Times Square og án betaaðgangs [9to5].
+
+Tvö fyrirvarar fylgja tölunum. Næstum allar koma frá fyrirtækinu sem byggði módelið, og Artificial Analysis-vísitalan er eitt mælitæki meðal fleiri. Og þetta er beta: aðgangur, mörk og verð geta breyst fyrir fulla útgáfu, og API-ið á hálfu verði er beinlínis tímabundið [spacexsi].

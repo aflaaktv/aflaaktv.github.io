@@ -1,0 +1,31 @@
+# e24432d0ef
+T Slik regner du ut prisen på et gram gull fra unsen
+D Nyhetene oppgir gull i dollar per unse. Butikkene selger det per gram. Tre trinn tar deg fra det ene til det andre.
+S Del prisen på unsen med 31,1034768 og du har et gram rent gull i dollar.
+S Gang med kursen for valutaen din, og deretter med karaten delt på 24.
+S Gullunsen er en troy unse. Den er tyngre enn unsen man bruker til mat.
+S Butikken legger til kostnaden for arbeidet, sin fortjeneste og noen ganger en avgift.
+===
+Nyhetene sier at gullet står i så og så mange dollar. Butikkvinduet viser et annet tall, for et gram, i din egen valuta. Begge kan være riktige, og du kan sjekke det ene mot det andre på en telefonkalkulator.
+
+## Først: hvilken unse?
+
+Gull noteres i amerikanske dollar per fin troy unse. «Fin» betyr at bare det rene gullet telles, uansett hvordan barren ser ut [lbma]. En troy unse er 31,1034768 gram. Den vanlige unsen på en matpakke er lettere, rundt 28,35 gram [perth]. Bruker du den gale, blir resultatet rundt 10 % for høyt.
+
+## De tre trinnene
+
+Ta en pris på 3 600 dollar per unse. Det er et rundt tall valgt for eksempelet, ikke dagens pris.
+
+- **Unse til gram:** 3 600 ÷ 31,1034768 = 115,74 dollar for et gram rent gull.
+- **Karat:** for 18 karat, 115,74 × 18 ÷ 24 = 86,81 dollar.
+- **Valuta:** gang med kursen. Hvis én dollar kjøper 0,90 av valutaen din, er grammet 86,81 × 0,90 = 78,13.
+
+For 22 karat bruker du 22 ÷ 24, og for 14 karat 14 ÷ 24. [[articles/gold-karats|Hva karatene betyr]] er forklart på sin egen side.
+
+## Hvorfor butikken krever mer
+
+Resultatet er verdien av metallet alene. Et ferdig smykke bærer også kostnaden for arbeidet, butikkens fortjeneste og, i mange land, en avgift. En vanlig bar krever lite arbeid. En fin kjede med små ledd krever mye.
+
+For å sammenligne to butikker deler du den fulle prisen for hvert smykke på vekten, og setter resultatet ved siden av prisen på grammet i samme karat. Det som blir igjen, er det du betaler utover gullet selv.
+
+[[economy/gold-price|Prissiden]] gjør disse trinnene med dagens pris. Du kan skrive inn vekten, karaten og arbeidstillegget.
