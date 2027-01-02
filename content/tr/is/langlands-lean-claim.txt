@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T Nafnlaus reikningur segist hafa Lean-sönnun fyrir gagnkvæmni Langlands. Sex af átta tölvuprufum hafa staðist
+D Geymsla með 18,16 milljón línum af Lean-kóða, birt 29. desember, segist ná yfir stóran hluta Langlandsáætlunarinnar fyrir GL(n) yfir talnasviðum. Stærðfræðingur við MIT hefur staðfest að sannanirnar passi við fullyrðingar höfundarins, ekki enn að fullyrðingarnar þýði það sem nöfnin gefa til kynna.
+K Geymslan er opin, nafnlaus og inniheldur 18 164 373 línur af Lean í þeirri útgáfu sem var prófuð
+K Sutherland greinir frá því að 6 af 8 prufum hafi staðist og 2 hafi ekki gefið úrskurð, og engu hafnað
+K Prufurnar ná yfir 3 858 fullyrðingar, þar af 29 aðalniðurstöður
+U Hvort 37 779 línur skilgreininganna grípi tilgáturnar að fullu
+U Hver skrifaði sannanirnar, og hvort gervigreind var notuð við að búa þær til
+===
+29. desember birti nafnlaus GitHub-reikningur, constantterm, geymslu af Lean-kóða sem segist innihalda sannanir fyrir stóran hluta Langlandsáætlunarinnar fyrir almenna línulega hópinn yfir talnasviðum. Í þeirri útgáfu sem Andrew Sutherland prófaði inniheldur geymslan 129 496 Lean-skrár og 18 164 373 línur. Höfundurinn birti enga fylgiritgerð; README er nokkrar línur, undirritaðar „nafnlaust“ [suth] [fork].
+
+Sutherland, stærðfræðingur við MIT, byggði safnið á einangruðu tölvunni með netið skorið, flutti sannanirnar út og prófaði útflutninginn á annarri tölvu sem aldrei fékk frumgögnin. Síða hans, síðast uppfærð 31. desember klukkan 23:42 UTC, skráir að 6 af 8 prufum hafi staðist og 2 sem gáfu engan úrskurð því útflutningurinn var of stór fyrir eitt verkfæranna. Engu var hafnað [suth].
+
+Það sem prufurnar sýna er þrengra en fyrirsagnirnar. Þær sýna að sannanirnar passi við 3 858 fullyrðingar í áskorunarskrá höfundarins, þar af 29 aðalniðurstöður, með sömu frumsendum. Þær sýna ekki að fullyrðingarnar þýði það sem nöfnin gefa til kynna: áskorunarskráin skilgreinir allt sem hún notar í 37 779 línum, og ein skilgreining sem þrengir tilgátu hljóðlega myndi skilja eftir gilda sönnun fyrir veikari setningu. Sú lestur skilgreininganna er yfirferðin sem eftir stendur, og hana eiga menn að gera, ekki kjarnar [suth] [fork].
+
+Fullyrðingarnar eru, eins og Michael Rubinstein í Waterloo dregur þær saman: staðbundið Langlands fyrir GL(n); gagnkvæmni í báðar áttir og virknifræði fyrir margfeldi af takmörkunum stika; sjálfvirkni hvatamála, Hasse-Weil og þyngdar-einhverfu; og greiningartilgáturnar sem fylgja, þar á meðal hið almennu Riemann-tilgátu, Ramanujan á hverjum stað, eigin-gildistilgátu Selbergs og Sato-Tate [rubin].
+
+Hver skrifaði það og með hvaða aðstoð er óþekkt. README segir aðeins „nafnlaust“, og Lean prófar sönnun hver sem hún er og hvað sem bjó hana til. Yfirlit Rubinsteins yfir geymsluna og 279 blaðsíðna ritgerð um uppbyggingu sannanna voru skrifuð af gervigreindarlíkönum, Claude Opus 5.6, Codex Astra 6.3 og Gemini Neon, að hans beiðni; það lýsir skjöluninni, ekki hvernig sannanirnar sjálfar voru búnar til. ForkLog nefnir fyrri fullyrðingar í desember um sannanir með aðstoð gervigreindar, frá Levent Alpoge og kollegum og í forprentunum OpenAI, og greinir ekki frá staðfestu sambandi við þessa geymslu [rubin] [fork].
+
+Tvennt er vert að halda aðskildu. Ef skilgreiningarnar standast yfirferð væri þetta niðurstaða sem stærðfræðingar bjuggust við að þyrftu að bíða miklu lengur eftir; það sagði Hector Pasten við Páfagarða kaþólska háskólann í Síle einnig við Scientific American. Og ekkert hér brýtur dulkóðun eða útkljar tilgátu með fréttatilkynningu: Riemann-tilgátan er meðal fullyrðinganna, og fullyrðing er það sem hún verður áfram þar til stærðfræðingar hafa lesið skilgreiningarnar og ritgerðirnar sem fylgja [fork].

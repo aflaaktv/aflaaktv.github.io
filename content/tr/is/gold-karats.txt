@@ -1,0 +1,42 @@
+# 8664f876b0
+T Gullkaröt útskýrð: 24, 22, 18, 14 og 10
+D Karatið segir hversu mikið af skartgripnum er gull. Hvað stimplarnir 999, 916, 750, 585 og 417 þýða, og hvers vegna lægra karat kostar minna.
+S Karat telur hluta af 24. Í 18 karati eru 18 hlutar gull og 6 hlutar annarra málma.
+S Talan sem stimpluð er á gripinn segir það sama í þúsundustu hlutum: 750 er 18 karat.
+S Aðrir málmar gera gullið harðara og breyta lit þess.
+S Gullið í grammi af 18 karati er þess virði sem þrír fjórðu af gullinu í grammi af 24 karati.
+===
+Tveir hringar geta verið jafnþungir, litið eins út og kostað mjög mismunandi. Ástæðan er oft lítil tala stimpluð inni.
+
+## Hlutar af 24
+
+Hreint gull er 24 karat. Hvert karat er einn hluti af 24. Svo 18 karat þýðir 18 hlutar gull og 6 hlutar annarra málma, sem er 75% gull [mint].
+
+Stimpillinn notar oft þúsundustu hluta í staðinn. Talan 750 þýðir 750 hlutar af hreinum málmi í hverjum 1 000 [uk]. Báðir skrifmátarnir segja það sama.
+
+| Karat | Stimpill | Gull í málminum | Hreint gull í 10 grömmum |
+|---|---|---|---|
+| 24 | 999 | 99,9% | 9,99 g |
+| 22 | 916 | 91,6% | 9,16 g |
+| 18 | 750 | 75% | 7,5 g |
+| 14 | 585 | 58,5% | 5,85 g |
+| 10 | 417 | 41,7% | 4,17 g |
+| 9 | 375 | 37,5% | 3,75 g |
+
+Allir sex stimplarnir eru flokkar í alþjóðlega staðlinum fyrir skartgripi, ISO 9202, í útgáfunni frá 2014 [iso].
+
+## Hvers vegna ekki að gera allt úr 24 karati?
+
+Hreint gull er mjög mjúkt og beygist auðveldlega. Aðrir málmar gera gripinn sterkari svo hann þoli daglega notkun. Þeir gefa líka litinn: kopar gefur rósagull, en palladín eða silfur gefur hvítt gull [mint]. Hvítt og gult gull af sama karati heldur sama hlutfalli af gulli.
+
+## Hvert land hefur sína venju
+
+World Gold Council lýsir því hversu mikið venjan breytist frá stað til staðar [wgc]. Í Bandaríkjunum er 14 karat vinsælast, og ekkert undir 10 karati má selja sem gull. Bretland og Frakkland fara niður í 9 karat, Danmörk og Grikkland í 8. Í Kína er flest gullskartgripir að minnsta kosti 99% hreint.
+
+Sumir staðir nota flokk sem alþjóðlegi listinn frá 2014 nefnir ekki. Í Dúbai hefur opinbera rannsóknarstofan stimpil fyrir 21 karat, töluna 875 [dubai]. Armband í 21 karati er ekki verra fyrir það. Það tilheyrir bara annarri hefð.
+
+## Hvað karatið gerir við verðið
+
+Markaðurinn setur verð á hreint gull. Virði gullsins í gripnum er það verð margfaldað með hlut gull síns. Gramm af 14 karati heldur 14 af 24 hlutum, aðeins yfir 58% af gullinu í grammi af 24 karati, svo gull þess er þess virði aðeins yfir 58% jafn mikið.
+
+Lægra verð fyrir gramm af 18 karati er því ekki afsláttur. Það er minna gull í því. [[articles/gold-gram-price|Hvernig verðið á gramm er reiknað út]] sýnir alla útreikningana, og [[economy/gold-price|verðsíðan]] gerir það fyrir þig með verði dagsins.

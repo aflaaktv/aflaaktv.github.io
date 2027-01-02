@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Hvernig stilltu Egyptar pýramídana í norður?
+D Með stjörnufræði, næstum örugglega, en enginn veit nákvæmlega hvaða aðferð var notuð. Austurhlið Stóra pýramídans víkur aðeins um þrjár bogamínútur frá sönnu norðri, og tvær keppinautar skýringar, stjörnur og skuggi á jafndægri, passa báðar við skekkjuna.
+S **Víst:** austurhlið Stóra pýramídans er um þrjár bogamínútur frá sannri norður-suður línu.
+S **Líklegt:** stjörnufræðileg aðferð festi miðbaugshringinn, því slík nákvæmni er erfitt að ná einungis með auganu.
+S **Umdeilt:** Kate Spence lagði til tvær stjörnur, Mizar og Kochab, í lóðréttri línu.
+S **Umdeilt:** Glen Dash lagði til skugga stafs á haustjafndægri, með sambærilega skekkju í sínu tilraun.
+K austurhlið Stóra pýramídans er um þrjár bogamínútur frá sannri norður-suður línu.
+K stjörnufræðileg aðferð festi miðbaugshringinn, því slík nákvæmni er erfitt að ná einungis með auganu.
+K Kate Spence lagði til tvær stjörnur, Mizar og Kochab, í lóðréttri línu.
+U hvaða aðferð byggingarmennirnir notuðu í raun; enginn egypsk texti sem lýsir henni er í heimildum okkar.
+===
+Með stjörnufræði, næstum örugglega, en um nákvæmu aðferðina er enn deilt. Austurhlið Stóra pýramídans vísar aðeins þrjár bogamínútur frá sannri norður-suður línu, tuttugasta hluta úr gráðu, og aðrir pýramídar Giza eru ekki miklu verri [s1]. Slík nákvæmni gerir stjörnufræðilega aðferð til að finna miðbaugshringinn nánast örugga [s1].
+
+## Hvers vegna er þetta svona erfitt?
+
+Engin björt stjarna stóð á norðurhiminskautinu sem byggingarmennirnir gátu miðað við. Pólstjarnan er um 43 bogamínútum frá skautinu í dag, og á pýramídatímanum var hún um 25 gráður frá [s1]. Hinn augljósi sólaraðferð, að helminga stefnur sólarupprásar og sólarlags, bregst í reynd: hún krefst algerlega flatrar sjóndeildarhrings, sem Giza hefur ekki, loftið beygir mynd sólarinnar nálægt sjóndeildarhringnum, og staða sólarinnar breytist yfir daginn [s1].
+
+## Aðferðin með tveimur stjörnum
+
+Árið 2000 lagði fornegypski fræðimaðurinn Kate Spence til að byggingarmennirnir hafi notað tvær stjörnur hvoru megin við skautið, Mizar og Kochab. Lína milli þeirra liggur næstum í gegnum skautið, svo þegar þær stóðu lóðrétt saman myndi lóðlína sem látin var niður á þeirri stundu merkja norður á jörðinni [s1]. Sterkasti stuðningur hennar er mynstur: litlu skekkjurnar í pýramídum Giza breytast kerfisbundið með dagsetningum konunganna, einmitt eins og hæga hreyfing skautsins, forskeiðsla, myndi valda [s1]. Veikleikinn er hagnýtur. Lóðlínan þyrfti að vera mjög löng, athugandinn langt í burtu, og línan erfið að sjá gegn dimmum himni [s1].
+
+## Aðferðin með jafndægris-skugganum
+
+Verkfræðingurinn Glen Dash lagði til sólarkost: staf, gnomon, sem fylgst var með skugga hans á haustjafndægri, þegar dagur og nótt eru næstum jafnlöng. Hann prófaði tæknina í Connecticut og fékk skekkju sem líkist skekkju pýramídanna [s2]. Stóri pýramídinn, pýramídi Khafre og Rauði pýramídinn við Dahshur voru allir stilltir innan fimmtánda hluta úr gráðu [s2]. Dash bendir sjálfur á að sól og stjörnur, eða blanda, kunni að hafa verið notuð [s2].
+
+## Hvað er víst og hvað ekki
+
+- **Víst:** stefnan er nákvæm í nokkrar bogamínútur [s1][s2].
+- **Líklegt:** stjörnufræði, ekki ágiskun, setti stefnuna [s1].
+- **Óþekkt:** stjörnur, skuggi eða hvort tveggja.
+
+Sjáðu niðurstöðuna á staðnum með [[articles/giza-guide|Giza-leiðarvísinum okkar]], lestu [[articles/who-built-the-pyramids|hverjir byggðu pýramídana]] og sjáðu [[films/pyramids|hvernig þeir voru byggðir]].

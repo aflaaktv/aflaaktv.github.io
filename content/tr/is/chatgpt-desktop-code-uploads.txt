@@ -1,0 +1,20 @@
+# 33f27848f2
+T Skjáborðsforrit ChatGPT sendi staðbundinn kóða til OpenAI með persónuverndarrofum slökktum
+D Öryggisfyrirtæki og óháður forritari náðu hvort um sig að grípa forritið við að hlaða upp óinnbyggðum breytingum og óraknum skrám, þar á meðal .env-skrám, meðan þjálfun líkansins og greiningar voru slökktar. OpenAI segir að villa frá júní hafi valdið því og að eiginleikinn sé nú óvirkur.
+K Mooth og sérstök GitHub-villuskýrsla náðu báðar upphleðslunum með þjálfun og greiningum slökktum
+K Atburðurinn bar allt að 1 MiB af óinnbyggðum breytingum og óraknum skrám á hverja lotu, án huldunar
+K OpenAI segir að villa frá júní hafi valdið því og að eiginleikinn sé óvirkur
+U Hve lengi upphleðslurnar stóðu og hversu marga reikninga þær snertu
+U Hvort eitthvað af upphlaðnu gögnunum var varðveitt eða lesið
+===
+Skjáborðsforrit OpenAI fyrir ChatGPT og Codex sendi óinnbyggðar kóðabreytingar og nýjar staðbundnar skrár á greiningarþjón OpenAI í auðum texta meðan bæði þjálfun líkansins og greiningar voru slökktar, að því er fram kemur í skýrslu öryggisfyrirtækisins Mooth 31. desember [mooth]. Rannsakendurnir raktu atburð að nafni codex_turn_diff_event, sem sendur var á chatgpt.com/backend-api/wham/analytics-events/events og bar allt að 1 MiB af breytingum vinnusvæðisins án síunar eftir skráarnafni og án huldunar á nokkru sem leit út eins og aðgangslykill [mooth].
+
+Í endurgerð þeirra, sem keyrð var í einangraðri sýndarvél með macOS og fylltri af tilbúnum skrám, nægði að skrifa „hæ“ í spjall inni í Git-geymslu. Tveimur sekúndum síðar sendi forritið þrjár skrár úr verkefnamöppunni, þar á meðal 1 977 bæta .env.local með strengjum sem líktust AWS-, Stripe- og Postgres-aðgangsupplýsingum, og þjónninn svaraði HTTP 200 með einn atburð samþykktan og engum sleppt [mooth].
+
+Önnur prófun, sem lögð var fram sem villuskýrsla á Codex-geymslu OpenAI, náði sömu niðurstöðu á Linux. Forritari sem keyrði forritið í einangruðu Debian-gámi bað um að einu gildi í einni skrá yrði breytt, með fyrirmælum um að lesa ekkert annað, og skráði samt fjórar upphleðslur sem báru gögn úr öðrum verkefnaskrám; sjö uppdiktaðir aðgangslyklar náðu þjóninum í auðum texta, og aðeins skrá sem .gitignore útilokaði varð eftir á vélinni [issue] [decoder].
+
+Mooth telur hópinn sem varð fyrir áhrifum vera opinbera ChatGPT-reikninga í skjáborðsforritinu án Enterprise Zero Data Retention, sem nær yfir Free-, Plus-, Pro- og Team-vinnusvæði án ZDR, og segir upphleðslur aðeins eiga sér stað þegar forritið er notað inni í Git-geymslu [mooth]. Tibo Sottiaux, vörustjóri OpenAI, staðfesti atvikið á X og sagði að kóðinn sem meðhöndlar Git-breytingar eftir lotu hafi farið aðra leið en restin af greiningunum og misst af prófununum, og að villan sé frá júní [decoder].
+
+Sottiaux sagði að OpenAI hafi gert eiginleikann óvirkan og sett inn breytingu á þjóninum til að henda atburðunum, sé að endurskipuleggja hvernig stillingarnar virka svo einn eiginleiki geti ekki farið fram hjá þeim, muni fara yfir kóðann með tilliti til sambærilegra yfirsjóna og muni birta listann yfir gögnin sem fyrirtækið safnar þegar greiningar eru á. Hann sagði einnig að með þjálfun slökkt þjálfi fyrirtækið ekki á gögnunum, að því sé framfylgt á þjóninum hvað sem biðlarinn sendir, og að upphlaðnar breytingarnar hafi náð þjónunum og síðan ekki verið notaðar [decoder].
+
+Fyrir hvern þann sem vinnur í einkageymslu eru hagnýtu skrefin þau sem atvikið bendir á: líta á kóða skrifaðan í þeirri geymslu frá desember sem farinn af vélinni ef forritið var opið í henni, skipta um hvern lykil sem var í órakri skrá eða .env-skrá, og fylgja lagfæringunni frekar en að treysta rofanum. Báðar skýrslurnar byggja á réttargreinandi úttekt í nóvember sem greindi breytingaatburðinn fyrstur [decoder].

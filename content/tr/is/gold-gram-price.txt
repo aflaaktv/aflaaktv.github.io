@@ -1,0 +1,31 @@
+# e24432d0ef
+T Hvernig reikna má út verð á grammi af gulli út frá únsunni
+D Fréttirnar gefa gull upp í dollurum á únsu. Búðir selja það í grömmum. Þrjú skref flytja þig frá öðru til hins.
+S Deildu verði únsunnar með 31,1034768 og þú hefur gramm af hreinu gulli í dollurum.
+S Margfaldaðu með gengi þinnar myntar og síðan með karatinu deilt með 24.
+S Gullúnsan er troy-únsa. Hún er þyngri en únsan sem notuð er fyrir mat.
+S Búðin bætir við kostnaði vinnunnar, sínum hagnaði og stundum skatti.
+===
+Fréttirnar segja að gullið standi í svo og svo mörgum dollurum. Búðarglugginn sýnir aðra tölu, fyrir gramm, í þinni eigin mynt. Báðar geta verið réttar, og þú getur borið aðra saman við hina á vasareikni í símanum.
+
+## Fyrst: hvaða únsa?
+
+Gull er skráð í bandarískum dollurum fyrir hreina troy-únsu. „Hrein“ þýðir að aðeins hið hreina gull er talið, hvernig svo sem stöngin lítur út [lbma]. Troy-únsa er 31,1034768 grömm. Venjulega únsan á matvælapakka er léttari, um 28,35 grömm [perth]. Ef röng únsan er notuð verður niðurstaðan um 10 % of há.
+
+## Skrefin þrjú
+
+Tökum verð upp á 3 600 dollara á únsu. Það er slétt tala valin fyrir dæmið, ekki verð dagsins.
+
+- **Únsa í gramm:** 3 600 ÷ 31,1034768 = 115,74 dollarar fyrir gramm af hreinu gulli.
+- **Karat:** fyrir 18 karat, 115,74 × 18 ÷ 24 = 86,81 dollarar.
+- **Mynt:** margfaldaðu með genginu. Ef einn dollari kaupir 0,90 af þinni mynt er grammið 86,81 × 0,90 = 78,13.
+
+Fyrir 22 karat notar þú 22 ÷ 24 og fyrir 14 karat 14 ÷ 24. [[articles/gold-karats|Hvað karötin þýða]] er útskýrt á eigin síðu.
+
+## Hvers vegna búðin biður um meira
+
+Niðurstaðan er verðmæti málmsins eins og hann er. Fullbúið skartgripur ber líka kostnað vinnunnar, hagnað búðarinnar og í mörgum löndum skatt. Venjuleg stöng krefst lítillar vinnu. Fín keðja með smáum hlekkjum krefst mikillar.
+
+Til að bera saman tvær búðir skaltu deila fullu verði hvers grips með þyngd þess og setja niðurstöðuna við hlið verðsins á gramminu í sama karati. Það sem eftir er, er það sem þú borgar ofan á gullið sjálft.
+
+[[economy/gold-price|Verðsíðan]] gerir þessi skref með verði dagsins. Þú getur slegið inn þyngdina, karatið og gjaldið fyrir vinnuna.
