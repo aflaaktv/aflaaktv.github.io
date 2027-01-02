@@ -1,0 +1,29 @@
+# 63b7780604
+T Hvorfor blev Hatshepsuts statuer knust?
+D Måske ikke af hævn. En undersøgelse fra 2025 hævder, at statuerne blev rituelt »deaktiveret« for at afslutte den døde dronnings overnaturlige kræfter: de blev kløvet ved hals, talje og knæ, ikke smadret i ansigtet, som en vendetta ville antyde. Den ældre idé, at Thutmose III forsøgte at slette hende af erindringen, er ikke død, men forklarer ikke længere alt.
+S **Sikkert:** mange statuer af Hatshepsut i hendes gravtempel ved Deir el-Bahari blev bevidst ødelagt efter hendes død.
+S **Sandsynligt:** bruddene følger svage punkter i stenen, ved hals, talje og knæ, hvilket passer på rituel deaktivering snarere end en vendetta.
+S **Omstridt:** hvor meget af ødelæggelsen var rituel nødvendighed, og hvor meget var Thutmose III's forfølgelse af hendes minde.
+S **Ukendt:** hvem der beordrede hver ødelæggelse, og præcis hvornår den skete.
+K mange statuer af Hatshepsut i hendes gravtempel ved Deir el-Bahari blev bevidst ødelagt efter hendes død.
+K bruddene følger svage punkter i stenen, ved hals, talje og knæ, hvilket passer på rituel deaktivering snarere end en vendetta.
+U hvor meget af ødelæggelsen var rituel nødvendighed, og hvor meget var Thutmose III's forfølgelse af hendes minde.
+U hvem der beordrede hver ødelæggelse, og præcis hvornår den skete.
+===
+Måske ikke af hævn. En undersøgelse fra 2025 hævder, at statuerne blev rituelt »deaktiveret« for at afslutte den døde dronnings overnaturlige kræfter: de blev kløvet ved hals, talje og knæ, ikke smadret i ansigtet, som en vendetta ville antyde [s1]. Den ældre idé, at Thutmose III forsøgte at slette hende af erindringen, er ikke død, men forklarer ikke længere alt [s1].
+
+## Hvad blev fundet ved Deir el-Bahari?
+
+Da arkæologer udgravede Hatshepsuts gravtempel ved Deir el-Bahari i begyndelsen af det tyvende århundrede, fandt de, at mange af hendes statuer var bevidst ødelagt efter hendes død [s1]. Hatshepsut regerede omkring 1473–1458 f.Kr., og Thutmose III, hendes medregent og efterfølger, regerede omkring 1479–1425 f.Kr. [s1]. Længe læste forskere ødelæggelsen som hans hævntogt, ment for at vanære Hatshepsut og slette hende af den offentlige erindring [s1].
+
+## Hvad siger den nye undersøgelse?
+
+Forskning af Jun Yi Wong, egyptolog ved University of Toronto, offentliggjort i Antiquity i 2025, ser på, hvor statuerne blev brudt [s2]. De blev ikke brudt i ansigtet, som man ville forvente, hvis de var smadret af hævn; i stedet blev de kløvet langs bestemte svage punkter i stenen, ved hals, talje og knæ [s1]. Wong argumenterer for, at det stemmer bedre med rituelle praksisser, der ikke var ualmindelige efter andre faraoners død: at »deaktivere« statuerne og fjerne dronningens overnaturlige kræfter efter hendes død [s1].
+
+## Så var der slet ingen udslettelse?
+
+Det går for vidt. Rapporten bemærker selv, at Thutmose III ubarmhjertigt forfulgte Hatshepsuts minde, og antyder plads til en mere nuanceret forståelse: hans handlinger kan have været drevet af rituel nødvendighed snarere end åbenlys fjendtlighed [s1]. Med andre ord kan det at brække en statue være en religiøs handling, ikke kun en politisk, og de to motiver er svære at skille i den bevarede sten.
+
+Det, der stadig er ukendt, er ordren bag: hvem der befalede ødelæggelsen, statue for statue, og hvor længe efter hendes død den skete.
+
+Templet ligger over de samme klipper, hvor mere end 50 kongelige mumier senere blev skjult, som vi fortæller i [[articles/royal-mummies-cache|hvorfor blev mere end 50 kongelige mumier gemt i én grav?]]. Skal du besøge området, så læs [[articles/valley-of-the-kings|Kongernes Dal]] og [[articles/which-cairo-museum|hvilket museum i Cairo du bør besøge?]], og se vores film om [[films/king-tut|King Tut]].

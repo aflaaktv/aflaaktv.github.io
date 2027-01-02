@@ -1,0 +1,29 @@
+# 63b7780604
+T Hvers vegna voru styttur Hatshepsut mölvaðar?
+D Kannski ekki af hefnd. Rannsókn frá 2025 heldur því fram að stytturnar hafi verið „afvirkjaðar“ með helgisiði til að binda enda á yfirnáttúrulega krafta hinnar látnu drottningar: þær voru klofnar við háls, mitti og kné, ekki mölvaðar í andlitið eins og hefnd myndi benda til. Eldri hugmyndin, að Thutmose III hafi reynt að þurrka hana út úr minningunni, er ekki dauð, en útskýrir ekki lengur allt.
+S **Víst:** margar styttur af Hatshepsut í grafarmusteri hennar við Deir el-Bahari voru eyðilagðar viljandi eftir dauða hennar.
+S **Líklegt:** brotin fylgja veikum stöðum í steininum, við háls, mitti og kné, sem passar við helgisiða-afvirkjun frekar en hefnd.
+S **Umdeilt:** hversu mikið af eyðileggingunni var helgisiða-nauðsyn og hversu mikið var ofsókn Thutmose III á minningu hennar.
+S **Óþekkt:** hver skipaði hverja eyðileggingu, og nákvæmlega hvenær hún átti sér stað.
+K margar styttur af Hatshepsut í grafarmusteri hennar við Deir el-Bahari voru eyðilagðar viljandi eftir dauða hennar.
+K brotin fylgja veikum stöðum í steininum, við háls, mitti og kné, sem passar við helgisiða-afvirkjun frekar en hefnd.
+U hversu mikið af eyðileggingunni var helgisiða-nauðsyn og hversu mikið var ofsókn Thutmose III á minningu hennar.
+U hver skipaði hverja eyðileggingu, og nákvæmlega hvenær hún átti sér stað.
+===
+Kannski ekki af hefnd. Rannsókn frá 2025 heldur því fram að stytturnar hafi verið „afvirkjaðar“ með helgisiði til að binda enda á yfirnáttúrulega krafta hinnar látnu drottningar: þær voru klofnar við háls, mitti og kné, ekki mölvaðar í andlitið eins og hefnd myndi benda til [s1]. Eldri hugmyndin, að Thutmose III hafi reynt að þurrka hana út úr minningunni, er ekki dauð, en útskýrir ekki lengur allt [s1].
+
+## Hvað fannst við Deir el-Bahari?
+
+Þegar fornleifafræðingar grófu grafarmusteri Hatshepsut við Deir el-Bahari snemma á tuttugustu öld fundu þeir að margar styttur hennar höfðu verið eyðilagðar viljandi eftir að hún dó [s1]. Hatshepsut réði um 1473–1458 f.Kr., og Thutmose III, meðstjórnandi hennar og arftaki, réði um 1479–1425 f.Kr. [s1]. Lengi lásu fræðimenn eyðilegginguna sem hefndarherferð hans, ætlaða að svívirða Hatshepsut og þurrka hana út úr opinberri minningu [s1].
+
+## Hvað segir nýja rannsóknin?
+
+Rannsókn Jun Yi Wong, fornegypsks fræðimanns við University of Toronto, birt í Antiquity árið 2025, skoðar hvar stytturnar brotnuðu [s2]. Þær voru ekki brotnar í andlitinu, eins og vænta mætti ef þær hefðu verið mölvaðar af hefnd; í staðinn voru þær klofnar eftir ákveðnum veikum stöðum í steininum, við háls, mitti og kné [s1]. Wong færir rök fyrir því að þetta passi betur við helgisiðavenjur sem voru ekki óalgengar eftir dauða annarra faraóa: að „afvirkja“ stytturnar og eyða yfirnáttúrulegum kröftum drottningarinnar eftir dauða hennar [s1].
+
+## Svo var engin útryming yfirleitt?
+
+Það gengur of langt. Skýrslan bendir sjálf á að Thutmose III hafi ofsótt minningu Hatshepsut miskunnarlaust, og bendir á svigrúm fyrir fíngerðari skilning: gjörðir hans kunni að hafa verið knúnar af helgisiða-nauðsyn frekar en beinum fjandskap [s1]. Með öðrum orðum getur það að brjóta styttu verið trúarleg gjörð, ekki aðeins pólitísk, og erfitt er að greina hvötin tvær í varðveitta steininum.
+
+Það sem er enn óþekkt er skipunin á bak við: hver fyrirskipaði eyðilegginguna, styttu fyrir styttu, og hve löngu eftir dauða hennar það gerðist.
+
+Musterið stendur yfir sömu klettum þar sem meira en 50 konunglegar múmíur voru síðar faldar, eins og við segjum í [[articles/royal-mummies-cache|hvers vegna voru meira en 50 konunglegir múmíur faldar í einni gröf?]]. Ef þú ætlar að heimsækja svæðið skaltu lesa [[articles/valley-of-the-kings|Dal konunganna]] og [[articles/which-cairo-museum|hvaða safn í Kaíró þú ættir að heimsækja?]], og sjá myndina okkar um [[films/king-tut|King Tut]].

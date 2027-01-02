@@ -1,0 +1,33 @@
+# 5450324376
+T Vad hände med pyramidernas vita beklädnad?
+D Det mesta togs bort och återanvändes som byggsten. Pyramiderna var en gång täckta av polerad vit kalksten; under det 19. århundradet försvann det mesta av det släta skalet, och kvar är den trappstegsformade kärnan du ser i dag.
+S **Säkert:** den stora pyramiden var täckt av fin vit kalksten från Tura, polerad tills den lyste.
+S **Säkert:** under det 19. århundradet hade de flesta beklädnadsstenar tagits bort och använts till annat byggnadsarbete.
+S **Säkert:** en del beklädnad finns kvar vid foten av den stora pyramiden, och ett block visas i Edinburgh.
+S **Okänt:** exakt var de flesta enskilda blocken hamnade; de återanvändes, inte katalogiserades.
+K den stora pyramiden var täckt av fin vit kalksten från Tura, polerad tills den lyste.
+K under det 19. århundradet hade de flesta beklädnadsstenar tagits bort och använts till annat byggnadsarbete.
+K en del beklädnad finns kvar vid foten av den stora pyramiden, och ett block visas i Edinburgh.
+U exakt var de flesta enskilda blocken hamnade; de återanvändes, inte katalogiserades.
+===
+Det mesta av den vita beklädnaden togs bort och återanvändes som byggsten. Pyramiderna vittrade inte till trappsteg: människor skalade av deras släta yttre hud, och under det 19. århundradet var det mesta borta [s1].
+
+## Hur såg beklädnaden ut?
+
+Khufus stora pyramid, byggd omkring 2500 f.Kr. [s1], var täckt av ett yttre lager fin vit kalksten. Det gjorde sidorna helt släta och polerades tills det lyste, så pyramiden måste ha glänst i solen [s1]. Beklädnadsstenarna kom från brott vid Tura, 15 kilometer uppströms från Giza [s1]. Det du låter blicken glida över i dag är den grövre kärnan under, inte den färdiga ytan. Om själva bygget, se [[films/pyramids|hur pyramiderna egentligen byggdes]].
+
+## Vart tog stenarna vägen?
+
+De blev ett stenbrott. National Museums Scotland säger rakt ut att under det 19. århundradet hade de flesta beklädnadsstenar tagits bort och använts till annat byggnadsarbete [s1]. En skildring av den stora pyramiden säger att beklädnaden skalades av under medeltiden för att bygga palats och moskéer i Kairo [s3]. Exakt tillhuggen kalksten av hög kvalitet intill en växande stad var värdefullt material, och det var lättare att ta den än att bryta ny sten. Ingen antecknade vart varje block tog vägen, så för de flesta stenar är det ärliga svaret att de sitter i senare byggnader, oidentifierade.
+
+## Vad kan man fortfarande se?
+
+En del beklädnadsstenar syns fortfarande vid foten av den stora pyramiden [s1], och den släta toppen nära toppen av Khafres pyramid visar samma idé på plats. Ett block reste mycket längre. Det hittades i spillning vid basen under vägbygget och togs till Edinburgh 1872 av Waynman Dixon och James Grant, med tillstånd från den egyptiska antikvitetsmyndigheten [s1]. Det visas nu på National Museum of Scotland, som kallar det den enda pyramidbeklädnadssten som visas utanför Egypten [s1].
+
+## Vad som är säkert och vad som inte är det
+
+- **Säkert:** beklädnaden var polerad vit kalksten från Tura, och det mesta togs bort för återanvändning [s1].
+- **Sannolikt:** mycket av den gick till medeltida och senare byggen i Kairo [s3].
+- **Okänt:** ödet för de flesta enskilda block.
+
+Planera ett besök med vår [[articles/giza-guide|guide till Gizapyramiderna]], läs [[articles/who-built-the-pyramids|vilka som byggde pyramiderna]] och kontrollera [[articles/climb-the-pyramids|om du får klättra på dem]] innan du åker.
