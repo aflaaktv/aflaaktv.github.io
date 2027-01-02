@@ -1,0 +1,30 @@
+# 88e3684bb5
+T Når var den første streiken i historien som er skrevet ned?
+D I år 29 av Ramesses III, da de kongelige grav arbeiderne i Deir el-Medina la ned verktøyet fordi kornrasjonen deres ikke var betalt, og marsjerte under ropet «Vi er sultne!». Turin-streikepapyrusen, skrevet av skriveren Amunnakht, registrerer arbeidsnedleggelsene dag for dag.
+S **Sikkert:** papyrusen daterer arbeidsnedleggelsen til år 29 av Ramesses III, hvis regjeringstid museet oppgir som 1187–1157 f.Kr.
+S **Sikkert:** arbeiderne streiket for ubetalte kornrasjoner, satte seg i kongelige gravtempler og krevde å få klage til faraoen selv.
+S **Sannsynlig:** dette er den tidligste streiken vi har en skriftlig opptegnelse av, noe som ikke er det samme som den første streiken som noen gang fant sted.
+S **Ukjent:** hvordan konflikten til slutt endte; papyrusen rapporterer betalinger og nye streiker, ikke et forlik.
+K papyrusen daterer arbeidsnedleggelsen til år 29 av Ramesses III, hvis regjeringstid museet oppgir som 1187–1157 f.Kr.
+K arbeiderne streiket for ubetalte kornrasjoner, satte seg i kongelige gravtempler og krevde å få klage til faraoen selv.
+U hvordan konflikten til slutt endte; papyrusen rapporterer betalinger og nye streiker, ikke et forlik.
+===
+I år 29 av Ramesses III, da de kongelige gravarbeiderne i Deir el-Medina la ned verktøyet fordi kornrasjonen deres ikke var betalt, og marsjerte under ropet «Vi er sultne!» [s1]. Turin-streikepapyrusen, skrevet av Amunnakht, skriveren ved graven, registrerer arbeidsnedleggelsene slik de skjedde [s1].
+
+## Hvem var streikerne?
+
+Deir el-Medina var en landsby bygget rundt 1500 f.Kr. i en liten dal ved ørkenkanten, ikke langt fra [[articles/valley-of-the-kings|Kongenes dal]] og Dronningenes dal i vestlige Teben [s1]. Arbeiderne og familiene deres utgjorde en spesiell arbeidsstyrke, ledet direkte av vesiren, med én avgjørende oppgave: å bygge og dekorere de kongelige gravene [s1].
+
+## Hva sier papyrusen?
+
+Mennene avbrøt først arbeidet i november og tilbrakte flere dager i den tebanske nekropolen, deretter i templene til Thutmose III og Ramesses II, og krevde kornet som ikke var betalt den måneden; den siste streiken i papyrusen er datert til januar året etter [s1].
+
+Skriveren siterer dem direkte: «År 29, flommens andre måned, dag 10. I dag gikk arbeidslaget forbi kontrollposten og ropte 'vi er sultne!' Det er 18 dager denne måneden at mennene går og setter seg bakerst i gravtempelet til Tuthmosis III» [s1].
+
+Myndighetene betalte kornet som skulle betales, men noen dager senere streiket mennene igjen og søkte tilflukt i tempelet til Seti I [s1]. Da de ble beordret tilbake til landsbyen, nektet de og sa at de ville klage på forholdene sine til faraoen selv: «Vi er her på grunn av sulten og tørsten. Vi er ikke vant til å ikke ha salver, fisk og grønnsaker. Skriv til faraoen, vår fullkomne herre, noter ordene våre, og skriv til vesiren, vår overordnede, for vi mangler rasjonene våre» [s1].
+
+## Hvorfor kalle den den første?
+
+Fordi det er den tidligste streiken som er beskrevet i en bevart skriftlig opptegnelse, med datoer, krav og arbeidernes egne ord. Kontrasten til pyramidealderen er skarp: der var arbeid en plikt overfor staten, som vi forklarer i [[articles/who-built-the-pyramids|hvem som bygde pyramidene: slaver eller arbeidere?]]. Her kunne betalte spesialister nekte å arbeide til de fikk mat.
+
+Om gravene disse mennene bygde og dekorerte, kan du lese [[articles/valley-of-the-kings|Kongenes dal]] og [[articles/photos-in-egyptian-tombs|foto i egyptiske graver]], og se filmen vår om [[films/king-tut|King Tut]].
