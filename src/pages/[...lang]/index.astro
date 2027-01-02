@@ -68,14 +68,14 @@ const more = used.filter((c) => !['civilizations', 'discoveries', 'mysteries', '
   </section>}
 
   <section class="band doms" id="doms">
-    <h2 class="lab"><a href={href(lang, 'encyclopedia/')}>{A.title}</a><a class="all" href={href(lang, 'encyclopedia/')}>{w.more}</a></h2>
+    <h2 class="lab"><a href={href(lang, 'encyclopedia/')}>{A.title}</a><a class="all" href={href(lang, 'encyclopedia/')}>{w.more}<span class="vh">: {A.title}</span></a></h2>
     <nav class="domgrid" aria-label={A.subject}>{domains(lang).map((d) => <a href={href(lang, d.to)}>
       <strong>{d.name}</strong><small>{num(lang, d.n())}</small>
     </a>)}</nav>
   </section>
 
   {newsList.length > 0 && <section class="band latest2" id="latest2">
-    <h2 class="lab"><a href={href(lang, 'news/')}>{u.news}</a><a class="all" href={href(lang, 'news/')}>{w.more}</a></h2>
+    <h2 class="lab"><a href={href(lang, 'news/')}>{u.news}</a><a class="all" href={href(lang, 'news/')}>{w.more}<span class="vh">: {u.news}</span></a></h2>
     <ol class="stream">{newsList.map((e, i) => <li class={i === 0 ? 'lead' : ''}><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}>
       <span class="frame"><Photo name={e.pic} alt="" sizes={i === 0 ? '(max-width:860px) 100vw, 46vw' : '(max-width:860px) 34vw, 22vw'} /></span>
       <span class="words"><strong>{e.title}</strong>{i === 0 && <span class="dek">{e.dek}</span>}<span class="sub">{sub(e)}</span></span></a></li>)}</ol>
@@ -86,7 +86,7 @@ const more = used.filter((c) => !['civilizations', 'discoveries', 'mysteries', '
     <div class="collgrid">{colls.map((c) => <article>
       <h3><a href={href(lang, c.to)}>{c.name}</a> <small>{num(lang, c.total)}</small></h3>
       <ul>{c.list.map((e) => <li><a href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}>{e.title}</a></li>)}</ul>
-      <a class="all" href={href(lang, c.to)}>{w.more}</a>
+      <a class="all" href={href(lang, c.to)}>{w.more}<span class="vh">: {c.name}</span></a>
     </article>)}</div>
   </section>}
 
@@ -106,7 +106,7 @@ const more = used.filter((c) => !['civilizations', 'discoveries', 'mysteries', '
   </section>}
 
   {docs.length > 0 && <section class="band docs" id="docs">
-    <h2 class="lab"><a href={href(lang, 'films/')}>{u.films}</a><a class="all" href={href(lang, 'films/')}>{w.more}</a></h2>
+    <h2 class="lab"><a href={href(lang, 'films/')}>{u.films}</a><a class="all" href={href(lang, 'films/')}>{w.more}<span class="vh">: {u.films}</span></a></h2>
     <div class="docgrid">{docs.map((e) => <a class="doc" href={href(e.lang, e.path)} lang={e.lang} hreflang={e.lang}>
       <span class="frame"><Photo name={e.pic} alt="" sizes="(max-width:860px) 60vw, 30vw" /></span>
       <span class="over"><strong>{e.title}</strong><span class="sub">{e.kind}</span></span></a>)}</div>

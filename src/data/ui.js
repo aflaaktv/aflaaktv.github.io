@@ -4,8 +4,8 @@ const [head, ...rows] = fs.readFileSync('src/data/ui.txt', 'utf8').trim().split(
 const keys = head.slice(1).split('|');
 export const ui = {};
 for (const r of rows) { const [c, ...v] = r.split('|'); ui[c] = Object.fromEntries(keys.map((k, i) => [k, v[i]])); }
-// The two topics that carry the name of their section.
-for (const c in ui) { ui[c].tech = sectionWords[c].tech; ui[c].econ = sectionWords[c].economy; }
+// The topics that carry the name of their section.
+for (const c in ui) { ui[c].tech = sectionWords[c].tech; ui[c].econ = sectionWords[c].economy; for (const k of ['geo', 'body', 'china']) ui[c][k] = sectionWords[c][k]; }
 // The site's headline, what it is about and its promise, each in the natural words of its language.
 for (const r of fs.readFileSync('src/data/motto.txt', 'utf8').trim().split('\n').slice(1)) { const [c, ...v] = r.split('|'); ui[c].motto = v[0]; ui[c].themes = v[1]; ui[c].proof = v[2]; }
 export const num = (lang, n) => new Intl.NumberFormat(lang === 'ar' ? 'ar-u-nu-latn' : lang === 'fa' ? 'fa' : lang, { maximumFractionDigits: 0 }).format(n);
