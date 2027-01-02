@@ -2651,5 +2651,155 @@
    "Red earth and scrub with scattered trees in central Australia under a blue sky with cumulus cloud.",
    "أرض حمراء وشجيرات وأشجار متفرقة في وسط أستراليا تحت سماء زرقاء بسحب ركامية."
   ]
+ },
+ "bisongrassland": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 40,
+  "c": "#2e5b9e",
+  "by": "NetwonsBucket",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Bison_at_Yellowstone_National_Park_July_2022.jpg",
+  "cap": [
+   "A herd of bison grazing in sagebrush grassland in Yellowstone National Park, United States.",
+   "قطيع من البيسون يرعى في مرج من الشيح داخل متنزه يلوستون الوطني في الولايات المتحدة."
+  ]
+ },
+ "lionkill": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 40,
+  "c": "#313c34",
+  "by": "amanderson2  (No real name given)",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Lion_male_with_prey_Serengeti_1.jpg",
+  "cap": [
+   "A male lion standing over a carcass at the edge of water in the Serengeti, Tanzania.",
+   "أسد ذكر يقف فوق فريسة على حافة الماء في السيرينغيتي بتنزانيا."
+  ]
+ },
+ "seaotterkelp": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 40,
+  "c": "#aabbc5",
+  "by": "Mike Baird from Morro Bay, USA",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Sea_Otters_(Enhydra_lutris),_from_a_raft_of_about_15,_(8625968237).jpg",
+  "cap": [
+   "A sea otter floating on its back among kelp fronds off the California coast, with other otters of the raft behind it.",
+   "ثعلب بحر يطفو على ظهره بين أعشاب الكِلْب قبالة ساحل كاليفورنيا، وخلفه ثعالب أخرى من المجموعة نفسها."
+  ]
+ },
+ "rainforestcreek": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 40,
+  "c": "#161616",
+  "by": "Hugo Innes",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Creek_flowing_through_Mount_Lewis_National_Park_(Queensland,_Australia).jpg",
+  "cap": [
+   "A creek running through dense rainforest vegetation in Mount Lewis National Park, Queensland, Australia.",
+   "جدول يجري بين نباتات غابة مطيرة كثيفة في متنزه جبل لويس الوطني في كوينزلاند بأستراليا."
+  ]
+ },
+ "marthapigeon": {
+  "w": 1587,
+  "h": 2206,
+  "x": 50,
+  "y": 40,
+  "c": "#d9d9d9",
+  "by": "Enno Meyer",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Martha_last_passenger_pigeon_1912.jpg",
+  "cap": [
+   "A 1912 photograph of Martha, the last known passenger pigeon.",
+   "صورة من سنة 1912 لمارثا، آخر حمامة مسافرة معروفة."
+  ]
+ },
+ "bleachedcoral": {
+  "w": 1920,
+  "h": 1122,
+  "x": 50,
+  "y": 40,
+  "c": "#013476",
+  "by": "Vardhanjp",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Bleached_colony_of_Acropora_coral.jpg",
+  "cap": [
+   "A bleached colony of Acropora coral, white where the algae that give it colour have been expelled.",
+   "مستعمرة مرجانية من نوع Acropora مبيضّة، بيضاء حيث طُردت الطحالب التي تمنحها لونها."
+  ]
+ },
+ "acaciasavanna": {
+  "w": 1920,
+  "h": 1256,
+  "x": 50,
+  "y": 40,
+  "c": "#c8d1e0",
+  "by": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservation Training Center. 10/1997-8888",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:WO124_Umbrella_Thorn_Acacia_Tree_-_DPLA_-_fe73ffcc3b695806850aae36a566f331.jpg",
+  "cap": [
+   "An umbrella thorn acacia standing on open grassland, the structure typical of a savanna.",
+   "شجرة سنط مظلية واقفة في مرج مفتوح، وهي البنية المعتادة للسافانا."
+  ]
+ },
+ "beedaisy": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 40,
+  "c": "#191a15",
+  "by": "Nirajan pant",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Honey_bee_pollinating_Daisy_Flower.jpg",
+  "cap": [
+   "A honey bee on a daisy-like flower, collecting pollen.",
+   "نحلة عسل على زهرة تشبه الأقحوان تجمع حبوب اللقاح."
+  ]
+ },
+ "meadowyellowstone": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 40,
+  "c": "#222b32",
+  "by": "Jrmichae",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Beautiful_Meadow_in_Yellowstone_National_Park.JPG",
+  "cap": [
+   "A meadow with grasses and scattered trees in Yellowstone National Park, United States.",
+   "مرج فيه أعشاب وأشجار متفرقة في متنزه يلوستون الوطني بالولايات المتحدة."
+  ]
+ },
+ "polarbearice": {
+  "w": 1920,
+  "h": 1079,
+  "x": 50,
+  "y": 40,
+  "c": "#5a5c68",
+  "by": "KylePiira",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:A_polar_bear.jpg",
+  "cap": [
+   "A polar bear on snow at the edge of sea ice in the Arctic.",
+   "دب قطبي على الثلج عند حافة جليد البحر في القطب الشمالي."
+  ]
  }
 }
