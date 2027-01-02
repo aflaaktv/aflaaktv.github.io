@@ -4226,5 +4226,20 @@
    "The Baron Empain Palace in Heliopolis, Cairo, with its carved stone facade and towers",
    "قصر البارون إمبان في مصر الجديدة بالقاهرة، بواجهته الحجرية المنقوشة وأبراجه"
   ]
+ },
+ "saintcatherine": {
+  "w": 1280,
+  "h": 857,
+  "x": 50,
+  "y": 50,
+  "c": "#8a6a4a",
+  "by": "Berthold Werner",
+  "lic": "CC BY-SA 3.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg",
+  "cap": [
+   "Saint Catherine's Monastery in Sinai, with the mountains around it",
+   "دير سانت كاترين في سيناء والجبال حوله"
+  ]
  }
 }
