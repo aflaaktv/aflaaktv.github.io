@@ -4031,5 +4031,110 @@
    "The ruined pyramid of Sahure at Abusir seen from its causeway, with two columns of the mortuary temple in front",
    "هرم ساحورع المتهدم في أبو صير من جهة الطريق الصاعد، وعمودان من معبده الجنائزي في المقدمة"
   ]
+ },
+ "moab": {
+  "w": 1280,
+  "h": 960,
+  "x": 50,
+  "y": 50,
+  "c": "#734b34",
+  "by": "U.S. Department of Defense photograph 030311-D-9085M-007",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:MOAB_bomb.jpg",
+  "cap": [
+   "A GBU-43/B Massive Ordnance Air Blast, the MOAB, in its handling cradle",
+   "قنبلة GBU-43/B «أم القنابل» على حاملها"
+  ]
+ },
+ "cascade": {
+  "w": 1280,
+  "h": 1024,
+  "x": 50,
+  "y": 50,
+  "c": "#684e39",
+  "by": "U.S. Department of Energy",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Gas_centrifuge_cascade.jpg",
+  "cap": [
+   "Gas centrifuges in a cascade at a uranium enrichment plant",
+   "أجهزة طرد مركزي للغاز في سلسلة داخل منشأة لتخصيب اليورانيوم"
+  ]
+ },
+ "irondome": {
+  "w": 1280,
+  "h": 850,
+  "x": 50,
+  "y": 50,
+  "c": "#edebea",
+  "by": "Israel Defense Forces",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Iron_Dome_Battery_Deployed_Near_Ashkelon.jpg",
+  "cap": [
+   "An Iron Dome battery deployed near Ashkelon",
+   "بطارية القبة الحديدية منتشرة قرب عسقلان"
+  ]
+ },
+ "dxb": {
+  "w": 1280,
+  "h": 960,
+  "x": 50,
+  "y": 50,
+  "c": "#88878a",
+  "by": "Rupumped",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_Terminal_3.jpg",
+  "cap": [
+   "Terminal 3 at Dubai International Airport",
+   "المبنى 3 في مطار دبي الدولي"
+  ]
+ },
+ "hormuz": {
+  "w": 1280,
+  "h": 997,
+  "x": 50,
+  "y": 50,
+  "c": "#333b3b",
+  "by": "MODIS Land Rapid Response Team, NASA GSFC",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
+  "cap": [
+   "The Strait of Hormuz from space, December 2020",
+   "مضيق هرمز من الفضاء، ديسمبر 2020"
+  ]
+ },
+ "pump": {
+  "w": 1280,
+  "h": 719,
+  "x": 50,
+  "y": 50,
+  "c": "#4f5351",
+  "by": "Collins Musonda",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "src": "https://commons.wikimedia.org/wiki/File:Fuel_Price_Sign_At_A_Filling_Station.jpg",
+  "cap": [
+   "A fuel price sign at a filling station",
+   "لوحة أسعار الوقود في محطة بنزين"
+  ]
+ },
+ "wadi": {
+  "w": 1280,
+  "h": 1361,
+  "x": 50,
+  "y": 50,
+  "c": "#7b6b5e",
+  "by": "NASA Earth Observatory, Jesse Allen (MODIS on Terra)",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Floods_in_Saudi_Arabia_(14554).jpg",
+  "cap": [
+   "Flood water across Saudi Arabia from space, 24 January 2005",
+   "مياه الفيضان في السعودية من الفضاء، 24 يناير 2005"
+  ]
  }
 }

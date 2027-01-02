@@ -30,7 +30,10 @@ const LIST = {
     deepspace: 'orion-nebula-naked-eye dark-matter roman-hubble-webb wow-signal',
     skyfacts: 'northern-lights-explained why-is-the-sky-blue how-to-watch-solar-eclipse-safely',
   },
-  technology: { fire: 'how-flashover-works why-illegal-fireworks-kill' },
+  technology: {
+    war: 'what-is-the-moab-bomb how-air-defence-works why-nuclear-sites-are-underground why-airspace-closes-in-war strait-of-hormuz-explained why-oil-prices-jump-in-war why-desert-wadis-flood',
+    fire: 'how-flashover-works why-illegal-fireworks-kill',
+  },
   'earth-nature': {
     ecosystems: 'how-does-an-ecosystem-work what-is-a-food-web what-is-a-biome what-is-biodiversity what-is-a-keystone-species why-do-we-need-pollinators why-are-rainforests-so-biodiverse why-do-coral-reefs-bleach what-happens-when-a-species-goes-extinct why-did-dinosaurs-go-extinct',
     migration: 'why-do-animals-migrate how-do-animals-know-when-to-migrate how-do-animals-navigate why-do-birds-fly-in-v-formation why-do-monarch-butterflies-migrate how-do-salmon-return-to-their-river',
