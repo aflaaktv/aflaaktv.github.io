@@ -17,7 +17,8 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - run: bash cloudflare/records.sh $NEW
+      - if: always()
+        run: bash cloudflare/records.sh $NEW
       - if: always()
         run: bash cloudflare/after.sh
   # Every page of the last publishing, asked from the copy (or from the site itself) and compared letter by letter. No key.
