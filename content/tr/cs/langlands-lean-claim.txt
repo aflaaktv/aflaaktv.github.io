@@ -1,0 +1,20 @@
+# a0e1b43bf4
+T Anonymní účet tvrdí, že má důkaz Langlandsovy reciprocity v Leanu. Šest z osmi počítačových kontrol prošlo
+D Repozitář s 18,16 milionu řádků kódu v Leanu, zveřejněný 29. prosince, si nárokuje velkou část Langlandsova programu pro GL(n) nad číselnými tělesy. Matematik z MIT ověřil, že důkazy odpovídají autorovým tvrzením, zatím ne to, že tvrzení znamenají to, co naznačují jejich názvy.
+K Repozitář je veřejný, anonymní a v ověřeném commitu obsahuje 18 164 373 řádků Leanu
+K Sutherland uvádí 6 z 8 kontrol prošlých a 2 bez verdiktu, nic nebylo zamítnuto
+K Kontroly pokrývají 3 858 tvrzení, z toho 29 hlavních výsledků
+U Zda 37 779 řádků definic vystihuje domněnky v plné šíři
+U Kdo důkazy napsal a zda k jejich vytvoření byla použita umělá inteligence
+===
+29. prosince zveřejnil anonymní účet na GitHubu constantterm repozitář kódu v Leanu, který si nárokuje důkazy velké části Langlandsova programu pro obecnou lineární grupu nad číselnými tělesy. V commitu, který Andrew Sutherland ověřoval, obsahuje repozitář 129 496 souborů Leanu a 18 164 373 řádků. Autor neuveřejnil žádný doprovodný článek; README má pár řádků a je podepsané „anonymous“ [suth] [fork].
+
+Sutherland, matematik na MIT, sestavil knihovnu na izolovaném stroji s odpojenou sítí, exportoval důkazy a export ověřil na druhém stroji, který zdroje nikdy nedostal. Jeho stránka, naposledy aktualizovaná 31. prosince ve 23:42 UTC, uvádí 6 z 8 kontrol prošlých a 2, které nedaly verdikt, protože export byl pro jeden z nástrojů příliš velký. Nic nebylo zamítnuto [suth].
+
+To, co tyto kontroly prokazují, je užší než titulky. Ukazují, že důkazy odpovídají 3 858 tvrzením v autorově souboru zadání, z nichž 29 jsou hlavní výsledky, se stejnými axiomy. Neukazují, že tvrzení znamenají to, co naznačují jejich názvy: zadání definuje vše, co používá, ve 37 779 řádcích, a jediná definice, která potichu zúží domněnku, by zanechala platný důkaz slabší věty. Právě to čtení definic je recenze, kterou ještě musí udělat lidé, ne jádra [suth] [fork].
+
+Tvrzení, jak je shrnuje Michael Rubinstein z Waterloo, jsou lokální Langlands pro GL(n); reciprocita v obou směrech a funktorialita pro součiny restrikcí skalárů; automorfnost motivů, Hasseho-Weilova a váhová monodromie; a analytické domněnky, které k nim patří, včetně zobecněné Riemannovy hypotézy, Ramanujanu na každém místě, Selbergovy domněnky o vlastních číslech a Sato-Tate [rubin].
+
+Kdo to napsal a s jakou pomocí, není známo. README říká jen „anonymous“ a Lean ověřuje důkaz bez ohledu na to, kdo nebo co ho vytvořil. Rubinsteinův přehled repozitáře a 279stránkový článek o struktuře důkazů napsaly jazykové modely Claude Opus 5.6, Codex Astra 6.3 a Gemini Neon na jeho žádost; to popisuje dokumentaci, ne jak vznikly samotné důkazy. ForkLog zmiňuje prosincová tvrzení o důkazech s pomocí umělé inteligence od Leventa Alpogeho s kolegy a v preprintu OpenAI a uvádí, že s tímto repozitářem nebyla prokázána souvislost [rubin] [fork].
+
+Dvě věci je třeba držet odděleně. Pokud definice projdou recenzí, byl by to výsledek, na který matematici čekali mnohem déle; Héctor Pastén z Pontifikální katolické univerzity v Chile to řekl Scientific American. A nic tady neláme šifrování ani neřeší domněnku tiskovou zprávou: Riemannova hypotéza je mezi tvrzeními a tvrzením zůstává, dokud matematici nepřečtou definice a články, které k nim patří [fork].
