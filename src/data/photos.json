@@ -2801,5 +2801,155 @@
    "A polar bear on snow at the edge of sea ice in the Arctic.",
    "دب قطبي على الثلج عند حافة جليد البحر في القطب الشمالي."
   ]
+ },
+ "migrationflock": {
+  "w": 1800,
+  "h": 1125,
+  "x": 50,
+  "y": 45,
+  "c": "#665f64",
+  "by": "Travel Manitoba",
+  "lic": "CC BY 2.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Bird_Migration_at_Oak_Hammock_Marsh_(48241173106).jpg",
+  "cap": [
+   "A large flock of birds rising from a marsh during migration.",
+   "سرب كبير من الطيور ينهض من مستنقع أثناء الهجرة."
+  ]
+ },
+ "bartailedgodwit": {
+  "w": 1920,
+  "h": 1440,
+  "x": 50,
+  "y": 45,
+  "c": "#96917e",
+  "by": "USFWSAlaska",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Banded_and_Flagged_Bar-tailed_Godwit_(6928338880).jpg",
+  "cap": [
+   "A bar-tailed godwit with leg flags standing at the edge of water.",
+   "كجوية مخططة بأعلام على ساقيها واقفة عند حافة الماء."
+  ]
+ },
+ "arctictern": {
+  "w": 1920,
+  "h": 1389,
+  "x": 50,
+  "y": 45,
+  "c": "#4d95e7",
+  "by": "USFWSAlaska",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Arctic_Tern_in_flight_(15237334617).jpg",
+  "cap": [
+   "An arctic tern in flight against a clear sky.",
+   "خرشنة قطبية تحلّق في سماء صافية."
+  ]
+ },
+ "hibernatingbat": {
+  "w": 1920,
+  "h": 2003,
+  "x": 50,
+  "y": 45,
+  "c": "#8e8784",
+  "by": "Magne Flåten",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Eptesicus_nilssonii_hibernating.JPG",
+  "cap": [
+   "A bat in hibernation, torpid on rock.",
+   "خفاش في البيات الشتوي، خامل على الصخر."
+  ]
+ },
+ "geesevformation": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#54728e",
+  "by": "Ryan Hodnett",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Canada_Geese_(Branta_canadensis)_in_Flight_-_Saskatoon_01.jpg",
+  "cap": [
+   "Geese flying in a V formation against a blue sky.",
+   "إوز يطير في تشكيل V في سماء زرقاء."
+  ]
+ },
+ "salmonwaterfall": {
+  "w": 1920,
+  "h": 1252,
+  "x": 50,
+  "y": 45,
+  "c": "#646a6f",
+  "by": "Marvina Munch, U.S. Fish and Wildlife Service",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Adult_sockeye_salmon_encounter_a_waterfall_on_their_way_up_river_to_spawn.jpg",
+  "cap": [
+   "Sockeye salmon leaping a waterfall on their way upriver to spawn.",
+   "سلمون سوكاي يقفز شلالًا في طريقه صعودًا إلى أعلى النهر للتفريخ."
+  ]
+ },
+ "monarchbutterfly": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#163f5b",
+  "by": "Jairmoreirafotografia",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Borboleta-monarca.jpg",
+  "cap": [
+   "A monarch butterfly on a branch.",
+   "فراشة مَلَك على غصن."
+  ]
+ },
+ "leafbutterfly": {
+  "w": 1920,
+  "h": 2560,
+  "x": 50,
+  "y": 45,
+  "c": "#d2d1ce",
+  "by": "Danysy",
+  "lic": "CC BY-SA 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Borboleta_folha_de_outono.jpg",
+  "cap": [
+   "A butterfly whose closed wings resemble a dry leaf, resting on a window frame.",
+   "فراشة تشبه أجنحتها المغلقة ورقة يابسة، تستريح على إطار نافذة."
+  ]
+ },
+ "rattlesnake": {
+  "w": 1920,
+  "h": 1280,
+  "x": 50,
+  "y": 45,
+  "c": "#b2b4b1",
+  "by": "Jolieokefenokee",
+  "lic": "CC BY 4.0",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Pygmy_rattlesnake_at_Okefenokee_Swamp_Park_2.jpg",
+  "cap": [
+   "A pygmy rattlesnake coiled on sand.",
+   "أفعى مجلجلة قزمة ملتفة على الرمل."
+  ]
+ },
+ "pronghornherd": {
+  "w": 1920,
+  "h": 1285,
+  "x": 50,
+  "y": 45,
+  "c": "#3a3a3a",
+  "by": "NPS Photo",
+  "lic": "Public domain",
+  "licUrl": "",
+  "src": "https://commons.wikimedia.org/wiki/File:Antilocapra_americana_(Pronghorn,_North_End)_(12).jpg",
+  "cap": [
+   "A herd of pronghorn moving across sagebrush country, seen from above.",
+   "قطيع من الظباء الشائكة يعبر أرض الشيح، منظورًا من الأعلى."
+  ]
  }
 }
