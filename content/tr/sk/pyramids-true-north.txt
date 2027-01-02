@@ -1,0 +1,33 @@
+# c0c9b7e493
+T Ako Egypťania orientovali pyramídy k severu?
+D Takmer isto astronómiou, ale nikto presne nevie akou metódou. Východná strana Veľkej pyramídy sa od skutočného severu odchyľuje len asi o tri uhlové minúty a obe súperiace vysvetlenia, hviezdy aj tieň rovnodennosti, sa do tej chyby zmestia.
+S **Isté:** východná strana Veľkej pyramídy je asi tri uhlové minúty od skutočnej severojužnej línie.
+S **Pravdepodobné:** poludník určila astronomická metóda, pretože takú presnosť je voľným okom ťažké dosiahnuť.
+S **Sporné:** Kate Spenceová navrhla dve hviezdy, Mizara a Kochab, zvisle zrovnané.
+S **Sporné:** Glen Dash navrhol tieň tyče na jesennej rovnodennosti, s podobnou chybou vo svojom pokuse.
+K východná strana Veľkej pyramídy je asi tri uhlové minúty od skutočnej severojužnej línie.
+K poludník určila astronomická metóda, pretože takú presnosť je voľným okom ťažké dosiahnuť.
+K Kate Spenceová navrhla dve hviezdy, Mizara a Kochab, zvisle zrovnané.
+U ktorú metódu stavitelia skutočne použili; žiadny egyptský text, ktorý by ju opisoval, sa v našich prameňoch nezachoval.
+===
+Takmer isto astronómiou, ale o presnej metóde sa stále vedú spory. Východná strana Veľkej pyramídy sa od skutočnej severojužnej línie odchyľuje len o tri uhlové minúty, dvadsatinu stupňa, a ostatné pyramídy v Gíze nie sú oveľa horšie [s1]. Taká presnosť robí astronomickú metódu hľadania poludníka prakticky istou [s1].
+
+## Prečo je to také ťažké?
+
+Stavitelia nemali jasnú hviezdu na severnom nebeskom póle, na ktorú by sa mohli zamerať. Polárka je dnes od pólu asi 43 uhlových minút a v čase pyramíd bola asi 25 stupňov ďaleko [s1]. Zjavná slnečná metóda, polenie smerov východu a západu slnka, v praxi zlyháva: potrebuje dokonale rovný obzor, ktorý Gíza nemá, vzduch pri obzore ohýba obraz slnka a poloha slnka sa počas dňa mení [s1].
+
+## Metóda dvoch hviezd
+
+V roku 2000 navrhla egyptologička Kate Spenceová, že stavitelia použili dve hviezdy na opačných stranách pólu, Mizara a Kochab. Spojnica medzi nimi prechádza takmer presne pólom, a tak keď obe stáli zvisle nad sebou, olovnica spustená v tej chvíli vyznačila na zemi sever [s1]. Jej najsilnejším argumentom je pravidelnosť: malé chyby pyramíd v Gíze sa systematicky menia s dátumami kráľov, presne tak, ako by to spôsoboval pomalý posun pólu, precesia [s1]. Slabina je praktická. Olovnica by musela byť veľmi dlhá, pozorovateľ ďaleko a líniu by bolo na tmavej oblohe ťažké nájsť [s1].
+
+## Metóda tieňa na rovnodennosť
+
+Inžinier Glen Dash navrhol slnečnú alternatívu: tyč, čiže gnómon, ktorej tieň sa sledoval na jesennej rovnodennosti, keď sú deň a noc takmer rovnaké. Techniku vyskúšal v Connecticute a dostal chybu podobnú chybe orientácie pyramíd [s2]. Veľká pyramída, Chufuova pyramída aj Červená pyramída v Dahšúre boli zrovnané v rozmedzí jednej pätnástiny stupňa [s2]. Sám Dash podotýka, že mohlo byť použité slnko aj hviezdy, alebo ich kombinácia [s2].
+
+## Čo je isté a čo nie
+
+- **Isté:** orientácia je presná na niekoľko uhlových minút [s1][s2].
+- **Pravdepodobné:** smer určila astronómia, nie odhad [s1].
+- **Neznáme:** hviezdy, tieň, alebo oboje.
+
+Výsledok uvidíte na mieste s naším [[articles/giza-guide|sprievodcom Gízou]], prečítajte si [[articles/who-built-the-pyramids|kto postavil pyramídy]] a pozrite sa, [[films/pyramids|ako sa stavali]].
